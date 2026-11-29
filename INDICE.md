@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 161 (153 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Total de arquivos:** 164 (156 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -103,7 +103,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 03-portarias-ministeriais/ (23 documentos — portarias do Ministério da Saúde, inclusive portarias de consolidação, e resoluções da Comissão Intergestores Tripartite)
+## 03-portarias-ministeriais/ (26 documentos — portarias do Ministério da Saúde, inclusive portarias de consolidação, e resoluções da Comissão Intergestores Tripartite)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -114,7 +114,10 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PORTARIA-SAESMS-2326-2024-TELESSAUDE-TABELA-SUS.md` | Portaria SAES/MS 2.326/2024 — Telessaúde Tabela SUS | ~302 |
 | `PORTARIA-GMMS-841-2012-RENASES-1A-VERSAO.md` | Portaria GM/MS 841/2012 — publica a RENASES; inclui a lista completa da 1ª versão (2012), com 201 ações e serviços e os critérios de acesso 1 a 6 | ~601 |
 | `RESOLUCAO-CIT-2-2012-DIRETRIZES-RENASES.md` | Resolução CIT 2/2012 — Diretrizes nacionais para a elaboração da RENASES (revogada por consolidação; texto nos arts. 26 a 46 da Resolução de Consolidação CIT nº 1/2021) | ~169 |
-| `RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT.md` | Resolução de Consolidação CIT 1/2021 — consolida as resoluções da CIT (3 títulos, 123 artigos e 11 anexos): regionalização e planejamento regional integrado, comissões intergestores, RENASES (arts. 26 a 46), RENAME, RAPS, cuidados paliativos, transporte sanitário, saúde digital; Anexo I é o Regimento Interno da CIT; o art. 122 revoga 58 resoluções | ~3.132 |
+| `RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT.md` | Resolução de Consolidação CIT 1/2021 — consolida as resoluções da CIT (3 títulos, 123 artigos e 11 anexos) (v2.0, Saúde Legis; texto original — alterada pelas Resoluções CIT 2/2024, 3/2025, 4/2026 e 5/2026; Anexo I revogado) | ~3092 |
+| `RESOLUCAO-CIT-2-2024-MACRORREGIOES-INTERESTADUAIS-DE-SAUDE.md` | Resolução CIT 2/2024 — Macrorregiões Interestaduais de Saúde (acrescenta o Capítulo III-A à Resolução de Consolidação CIT 1/2021) | ~143 |
+| `RESOLUCAO-CIT-3-2025-DECISOES-DE-DIREITOS-HUMANOS-NO-SUS.md` | Resolução CIT 3/2025 — cumprimento de decisões internacionais de direitos humanos no SUS (acrescenta o Capítulo IV à Resolução de Consolidação CIT 1/2021) | ~198 |
+| `RESOLUCAO-CIT-4-2026-REGIMENTO-INTERNO-DA-CIT.md` | Resolução CIT 4/2026 — novo Regimento Interno da CIT (Anexo I-A; revoga o Anexo I da Resolução de Consolidação CIT 1/2021) | ~317 |
 | `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS.md` | Portaria de Consolidação GM/MS 1/2017 — direitos e deveres dos usuários, organização e funcionamento do SUS (v2.0: texto compilado do Saúde Legis em 29/11/2026, alterações até a PRT GM/MS 12.263/2026; 2.530 trechos riscados) | ~15253 |
 | `PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` | Portaria de Consolidação GM/MS 2/2017 — políticas nacionais de saúde (texto compilado do Saúde Legis em 29/11/2026; Anexo XXVI, antiga Política Nacional de Regulação, tachado e revogado pela Portaria GM/MS 9.262/2025) | ~29.915 |
 | `PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.md` | Portaria de Consolidação GM/MS 3/2017 — redes do SUS (RAS, RUE no Anexo III, Rede Alyne, RAPS, Rede de Cuidados à Pessoa com Deficiência e outras; alterações até 14/09/2026) | ~26.547 |

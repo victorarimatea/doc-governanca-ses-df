@@ -41,7 +41,7 @@ versao_transcricao: '2.0'
 - **Texto compilado:** 2.530 trechos riscados (redações revogadas ou alteradas) e 3.607 anotações datadas de alteração, inclusão ou revogação, a mais recente da Portaria GM/MS nº 12.263, de 01/10/2026; as mais frequentes são das Portarias GM/MS nº 4.228/2022, 7.325/2025, 4.777/2022, 12.096/2026 e 9.886/2025. As notas "(Origem: …)" (2.785) ficam no texto.
 - **Imagem:** a página traz uma imagem com endereço local inválido (`file:///Z|/gm/2017/prc0001_03_10_2017_37256-2.jpg`), que não aparece no portal; registrada por marcador.
 - **Versão 2.0:** refeita em 29/11/2026 na revisão da Trilha M, no lugar da versão 1.0. A versão anterior foi feita do PDF do texto compilado gerado em 07/12/2018, com redações só até a Portaria GM/MS nº 3.440/2018, e não marcava o texto riscado; faltavam quase oito anos de alterações (cerca de 116 mil palavras a menos que a página atual).
-- **Conferência:** palavra a palavra. o PDF (sem a advertência e a linha final) e a transcrição têm 245.862 palavras cada. sem nenhuma faltando ou sobrando; na extração do PDF, 12 ocorrências de "redação" e uma de "de" saíram partidas ("redaçã o", "redaç ão"), tratadas como iguais.
+- **Conferência:** palavra a palavra, o PDF (sem a advertência e a linha final) e a transcrição têm 245.862 palavras cada, sem nenhuma faltando ou sobrando; na extração do PDF, 12 ocorrências de "redação" e uma de "de" saíram partidas ("redaçã o", "redaç ão"), tratadas como iguais.
 
 ---
 

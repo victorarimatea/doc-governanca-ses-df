@@ -1,18 +1,19 @@
 ---
-id_documento: "RESOLUCAO-CONSOLIDACAO-CIT-1-2021"
-titulo: "Resolução de Consolidação CIT nº 1, de 30 de março de 2021 — Consolida as Resoluções da Comissão Intergestores Tripartite (CIT) do Sistema Único de Saúde (SUS)"
-tipo_documental: "Resolução de Consolidação da Comissão Intergestores Tripartite"
-instituicao_origem: "Ministério da Saúde — Comissão Intergestores Tripartite (CIT)"
-autor: "Comissão Intergestores Tripartite (Ministério da Saúde, CONASS e CONASEMS)"
-data_criacao: "2021-03-30"
-data_publicacao: "2021-06-02"
-idioma: "Português (Brasil)"
-status_documental: "Vigente (texto do Saúde Legis impresso em 25/10/2022, sem notas de alteração; alterações posteriores não conferidas)"
-arquivo_original: "RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT.pdf"
-fonte_externa: "https://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/articulacao-interfederativa/cit/resolucoes/2021/resolucao-consolidacao-cit-01-2021.pdf"
-data_transcricao: "2026-10-25"
-versao_transcricao: "1.0"
+id_documento: RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT
+titulo: Resolução de Consolidação CIT nº 1, de 30 de março de 2021 — Consolida as Resoluções da Comissão Intergestores Tripartite (CIT) do Sistema Único de Saúde (SUS)
+tipo_documental: Resolução de Consolidação da Comissão Intergestores Tripartite
+instituicao_origem: Ministério da Saúde — Comissão Intergestores Tripartite (CIT)
+autor: Comissão Intergestores Tripartite (Ministério da Saúde, CONASS e CONASEMS)
+data_criacao: '2021-03-30'
+data_publicacao: '2021-06-02'
+idioma: Português (Brasil)
+status_documental: Vigente com alterações — texto original do Saúde Legis em 29/11/2026, sem as alterações das Resoluções CIT nº 2/2024, 3/2025, 4/2026 e 5/2026 (o Anexo I foi revogado pela Resolução CIT nº 4/2026)
+arquivo_original: RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT.pdf
+fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/rsc0001_02_06_2021.html
+data_transcricao: '2026-11-29'
+versao_transcricao: '2.0'
 ---
+
 # Ficha Técnica Documental
 
 | Campo | Valor |
@@ -22,38 +23,36 @@ versao_transcricao: "1.0"
 | Instituição de Origem | Ministério da Saúde — Comissão Intergestores Tripartite (CIT) |
 | Autor(es) | Comissão Intergestores Tripartite (Ministério da Saúde, CONASS e CONASEMS) |
 | Data de Criação | 2021-03-30 |
-| Data de Publicação | 2021-06-02 (DOU, Seção 1, p. 94) |
-| Data de Transcrição | 2026-10-25 |
+| Data de Publicação | 2021-06-02 (DOU) |
+| Data de Transcrição | 2026-11-29 |
 | Idioma | Português (Brasil) |
-| Número de Páginas | 58 |
+| Número de Páginas | 69 |
 | Nome do Arquivo Original | RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT.pdf |
-| Link Externo de Acesso | https://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/articulacao-interfederativa/cit/resolucoes/2021/resolucao-consolidacao-cit-01-2021.pdf |
-| Versão da Transcrição | 1.0 |
+| Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/rsc0001_02_06_2021.html |
+| Versão da Transcrição | 2.0 |
 
 ---
 
 # Observações da Conversão
 
-- **Fonte:** PDF publicado pelo Ministério da Saúde na página de resoluções da CIT (gov.br), com o texto da resolução no Saúde Legis impresso pelo navegador em 25/10/2022 (metadados do arquivo). Não é o fac-símile do DOU; a publicação no DOU de 02/06/2021, Seção 1, p. 94, foi conferida em 24/10/2026 (registro na transcrição da Resolução CIT nº 2/2012). Baixado em 25/10/2026, com autorização do Victor, pelo navegador do app (o site recusa a conexão da sessão); 1.607.671 bytes, SHA-256 `39caca28e98bb5c113f048d272c1ad20b2d153bf7c3cc416c1d7b3ae2e342cc8`. PDF guardado na pasta compartilhada de normas com o nome-base deste Markdown.
-- **Conteúdo:** 3 títulos, 123 artigos e 11 anexos (o Anexo I é o Regimento Interno da CIT, com numeração própria de artigos). Cada dispositivo traz a remissão "(Origem: ...)" à resolução de onde veio. O art. 122 revoga por consolidação 58 resoluções da CIT; o inciso IV é a Resolução CIT nº 2/2012 (diretrizes da RENASES), cujo texto está nos arts. 26 a 46. O texto não traz notas de alteração; alterações posteriores a 2022 não foram conferidas.
-- **Método:** extração por blocos com reflow e separação por marcadores jurídicos, o mesmo procedimento usado na Portaria de Consolidação GM/MS nº 1/2017, que também veio do Saúde Legis. Removidos a advertência do topo da página 1 ("ADVERTÊNCIA" / "Este texto não substitui o publicado no Diário Oficial da União") e a linha final "Saúde Legis - Sistema de Legislação da Saúde", que no PDF aparecem com caracteres trocados ("nεo", "Saεde", "Legislaεεo") por falha de fonte do arquivo; o corpo do texto não tem essa falha.
-- **Títulos para navegação:** TÍTULO e ANEXO com `###`, CAPÍTULO com `####`, Seção com `#####`, sem mudar o texto; títulos quebrados em mais de uma linha foram reunidos (estratégia D11). Marcadores `<!-- página N do PDF -->` no início de cada página (estratégia D10).
-- **Tabelas:** [{'pagina': 23, 'linhas': 28, 'colunas': 4, 'colunas_acrescentadas': False}, {'pagina': 24, 'linhas': 54, 'colunas': 4, 'colunas_acrescentadas': False}, {'pagina': 25, 'linhas': 22, 'colunas': 4, 'colunas_acrescentadas': False}, {'pagina': 42, 'linhas': 8, 'colunas': 4, 'colunas_acrescentadas': False}, {'pagina': 43, 'linhas': 33, 'colunas': 4, 'colunas_acrescentadas': False}, {'pagina': 44, 'linhas': 28, 'colunas': 5, 'colunas_acrescentadas': False}, {'pagina': 45, 'linhas': 14, 'colunas': 5, 'colunas_acrescentadas': False}, {'pagina': 48, 'linhas': 17, 'colunas': 2, 'colunas_acrescentadas': False}, {'pagina': 49, 'linhas': 14, 'colunas': 5, 'colunas_acrescentadas': False}, {'pagina': 50, 'linhas': 23, 'colunas': 5, 'colunas_acrescentadas': False}, {'pagina': 51, 'linhas': 34, 'colunas': 5, 'colunas_acrescentadas': False}, {'pagina': 52, 'linhas': 15, 'colunas': 5, 'colunas_acrescentadas': False}, {'pagina': 55, 'linhas': 17, 'colunas': 2, 'colunas_acrescentadas': False}, {'pagina': 56, 'linhas': 19, 'colunas': 5, 'colunas_acrescentadas': False}, {'pagina': 57, 'linhas': 41, 'colunas': 5, 'colunas_acrescentadas': False}, {'pagina': 57, 'linhas': 2, 'colunas': 4, 'colunas_acrescentadas': False}, {'pagina': 58, 'linhas': 7, 'colunas': 5, 'colunas_acrescentadas': False}, {'pagina': 58, 'linhas': 4, 'colunas': 9, 'colunas_acrescentadas': False}] tabelas, nos anexos (modelos de informação e formulários), detectadas pelas bordas e convertidas para Markdown. Tabelas que continuam na página seguinte ficam como tabelas separadas, uma por página. Em duas continuações (páginas 45 e 51), a primeira linha da tabela tinha células que o detector deixou vazias; as palavras dessas células foram devolvidas à coluna certa pela posição na página.
-- **Repetição do título:** o nome "RESOLUÇÃO DE CONSOLIDAÇÃO CIT N° 1, DE 30 DE MARÇO DE 2021" aparece outras dez vezes no meio dos anexos (páginas 8 a 57), como no original; foi mantido.
-- **Conferência:** palavra a palavra, o PDF (sem a advertência e a linha final do Saúde Legis) e a transcrição têm 38.055 palavras cada, sem nenhuma faltando ou sobrando. Os 123 artigos do corpo aparecem uma vez cada, em ordem.
-- **Imagem:** brasão da República no topo da página 1 (não transcrito).
+- **Fonte:** página oficial da norma no Saúde Legis (Ministério da Saúde) (https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/rsc0001_02_06_2021.html), baixada em 29/11/2026, às 14h20 (horário de Brasília). O PDF guardado na pasta `00-entrada` foi gerado a partir dessa mesma página (HTML convertido em PDF com WeasyPrint 70, largura limitada à página A4, tabelas largas em página deitada); não é o fac-símile do DOU (§HTML da skill).
+- **Retirado do corpo:** advertência do topo ("ADVERTÊNCIA" / "Este texto não substitui o publicado no Diário Oficial da União") e linha final do Saúde Legis. Brasão no topo registrado por marcador.
+- **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); TÍTULO, LIVRO e ANEXO com `###`, CAPÍTULO com `####`, Seção com `#####` e Subseção com `######`, com o nome reunido por travessão (D11) — 48 títulos; 10 tabelas em Markdown, com as células mescladas distribuídas na grade. Sem marcadores de página.
+- **Conteúdo:** 3 títulos, 123 artigos e 11 anexos (o Anexo I é o Regimento Interno da CIT de 2021, com numeração própria de artigos). Cada dispositivo traz a remissão "(Origem: ...)" à resolução de onde veio. O art. 122 revoga por consolidação 58 resoluções da CIT. O nome "RESOLUÇÃO DE CONSOLIDAÇÃO CIT N° 1, DE 30 DE MARÇO DE 2021" se repete no meio dos anexos, como na página.
+- **Alterações não incorporadas:** a página do Saúde Legis traz o texto original, sem notas de alteração. A resolução foi alterada pelas Resoluções CIT nº 2/2024 (Capítulo III-A, Macrorregiões Interestaduais de Saúde), nº 3/2025 (Capítulo IV, decisões internacionais de direitos humanos), nº 4/2026 (novo Regimento Interno no Anexo I-A e revogação do Anexo I) e nº 5/2026 (Anexo I-B, Rede Vera Coelho). As três primeiras estão transcritas nesta pasta; a nº 5/2026, publicada em edição extra do DOU de 21/10/2026, ainda não está no Saúde Legis.
+- **Publicação:** DOU de 02/06/2021, Seção 1, p. 94 (conferida em 24/10/2026).
+- **Versão 2.0:** refeita em 29/11/2026 na revisão da Trilha M, no lugar da versão 1.0. A versão anterior veio do PDF do gov.br com o texto do Saúde Legis impresso em 25/10/2022 (extração por blocos, com marcadores de página); o texto é o mesmo. A versão nova vem do código HTML da página, com as tabelas dos anexos completas, e registra os quatro atos que alteraram a resolução desde 2024.
+- **Conferência:** palavra a palavra, o PDF (sem a advertência e a linha final) e a transcrição têm 38.052 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 
 # Conteúdo Integral Transcrito
 
-<!-- página 1 do PDF -->
-
-> [Imagem identificada na página 1 — brasão da República]
+> [Imagem identificada — brasão da República]
 
 Ministério da Saúde
 
-Gabinete do Ministro Comissão Intergestores Tripartite
+Gabinete do Ministro
 
 RESOLUÇÃO DE CONSOLIDAÇÃO CIT N° 1, DE 30 DE MARÇO DE 2021
 
@@ -90,8 +89,6 @@ IX - a alocação de recursos de capital e custeio pelas três esferas de gestã
 X - a CIB deverá instituir, nas macrorregiões de saúde, onde se organizam as RAS, observadas as realidades locais, Comitês Executivos de Governança das RAS, de natureza técnica e operacional, com o objetivo de monitorar, acompanhar, avaliar e propor soluções para o adequado funcionamento das RAS, contemplando a participação dos diversos atores envolvidos no seu funcionamento e resultados, incluindo os prestadores de serviços, o controle social e representantes do Ministério da Saúde; (Origem: Res. CIT 23/2017, art. 1º, X)
 
 XI - a CIB definirá a composição, atribuições e funcionamento dos Comitês Executivos de Governança das RAS; (Origem: Res. CIT 23/2017, art. 1º, XI)
-
-<!-- página 2 do PDF -->
 
 XII - os Comitês Executivos de Governança das RAS deverão subsidiar a CIB nas tomadas de decisões acerca do seu espaço regional, no que se refere à implementação das RAS, bem como contribuirão para a efetivação dos acordos pactuados na CIB e CIR; (Origem: Res. CIT 23/2017, art. 1º, XII)
 
@@ -139,7 +136,7 @@ V - a macrorregião de saúde será referência para a alocação dos recursos f
 
 § 1º A CIB deverá pactuar as diretrizes que orientarão o processo de planejamento regional integrado, bem como o monitoramento do Plano Regional. (Origem: Res. CIT 37/2018, art. 2º, § 1º)
 
-§ 2º O Plano Regional resultante do PRI deverá ser pactuado na CIB que terá a responsabilidade de monitorar a sua execução a partir das informações fornecidas pelas Comissões Intergestores Regionais (CIR) já organizadas nas <!-- página 3 do PDF --> regiões de saúde. (Origem: Res. CIT 37/2018, art. 2º, § 2º)
+§ 2º O Plano Regional resultante do PRI deverá ser pactuado na CIB que terá a responsabilidade de monitorar a sua execução a partir das informações fornecidas pelas Comissões Intergestores Regionais (CIR) já organizadas nas regiões de saúde. (Origem: Res. CIT 37/2018, art. 2º, § 2º)
 
 § 3º A consolidação dos Planos Regionais será parte integrante do Plano Estadual de Saúde. (Origem: Res. CIT 37/2018, art. 2º, § 3º)
 
@@ -182,8 +179,6 @@ III - observância das políticas de saúde na organização e execução das a�
 IV - reconhecimento de necessidades econômicas, sociais e de saúde da população da região para o processo de pactuação dos fluxos assistenciais; (Origem: Res. CIT 1/2011, art. 4º, IV)
 
 V - instituição, quanto à composição político-administrativa, de regiões de saúde intraestaduais, quando dentro de um mesmo estado, e interestaduais, quando os partícipes se situarem em 2 (dois) ou mais estados; e (Origem: Res. CIT 1/2011, art. 4º, V)
-
-<!-- página 4 do PDF -->
 
 VI - constituição da Comissão Intergestores Regional (CIR) como foro interfederativo regional de negociação e pactuação de matérias relacionadas à organização e ao funcionamento das ações e serviços de saúde integrados em rede de atenção à saúde, composta por todos os gestores municipais da região de saúde e o(s) gestor(es) estadual(is) ou seu(s) representante(s). (Origem: Res. CIT 1/2011, art. 4º, VI)
 
@@ -239,8 +234,6 @@ V - criar câmaras técnicas permanentes para assessoramento, apoio e análise t
 
 Parágrafo Único. A CIR reunir-se-á ordinariamente, mediante cronograma previamente definido em consenso, para pactuar aspectos operacionais, financeiros e administrativos da gestão compartilhada do SUS. (Origem: Res. CIT 1/2011, art. 5º, caput)
 
-<!-- página 5 do PDF -->
-
 ##### Seção II — Da Participação dos Representantes dos Distritos Sanitários Especiais de Saúde Indígena (DSEI/SESAI/MS), nas Comissões Intergestores Regionais (CIR) e Comissões Intergestores Bipartites (CIB)
 
 Art. 14. Fica aprovada a participação dos representantes dos Distritos Sanitários Especiais Indígenas (DSEI/Sesai/MS), na qualidade de convidados, nas reuniões e atividades realizadas pelas Comissões Intergestores Regionais (CIR) e Comissões Intergestores Bipartites (CIB) de modo a promover a articulação e integração dos gestores do Subsistema de Atenção à Saúde Indígena (SASISUS) com os gestores estaduais e municipais do Sistema Único de Saúde (SUS) em torno de temas afetos à Política Nacional de Atenção à Saúde dos Povos Indígenas e sua relação com as políticas públicas de saúde do SUS. (Origem: Res. CIT 10/2013, art. 1º, caput)
@@ -280,8 +273,6 @@ VII - a Câmara Técnica da CIT avaliará e encaminhará o recurso, devidamente 
 Art. 16. O acordo de colaboração entre os entes federados, disposto no inciso II do art. 2º do Decreto 7.508/2011, resultado do Planejamento Regional Integrado, será expresso no Plano Regional e observará as diretrizes contidas nos Capítulos I e II deste título. (Origem: Res. CIT 44/2019, art. 1º, caput)
 
 Art. 17. As normas e fluxos de que trata o art. 39 do Decreto nº 7.508/2011, para conformação de acordo de colaboração entre entes federados, estão dispostas no Capítulo II deste título. (Origem: Res. CIT 44/2019, art. 2º, caput)
-
-<!-- página 6 do PDF -->
 
 Art. 18. Caberá ao Grupo de Trabalho de Gestão da Comissão Intergestores Tripartite, elaborar proposta de adequação do disposto na Seção II do Capítulo V do Decreto nº 7.508/2011, em consonância aos arts. 16 e 17. (Origem: Res. CIT 44/2019, art. 3º, caput)
 
@@ -330,8 +321,6 @@ Art. 26. Este capítulo dispõe sobre as diretrizes nacionais para a elaboraçã
 Art. 27. A Renases é o conjunto de ações e serviços de promoção, proteção e recuperação da saúde oferecidos pelo SUS à população para atender à integralidade da assistência à saúde. (Origem: Res. CIT 2/2012, art. 2º, caput)
 
 Art. 28. A Renases atenderá os seguintes princípios: (Origem: Res. CIT 2/2012, art. 3º, caput)
-
-<!-- página 7 do PDF -->
 
 I - universalidade do acesso às ações e serviços de saúde constantes da Renases, em todos os níveis de assistência, de forma universal, igualitária e ordenada, com base nas necessidades de saúde da população; (Origem: Res. CIT 2/2012, art. 3º, I)
 
@@ -383,8 +372,6 @@ Art. 38. A Renases será estruturada de forma que expresse a organização dos s
 
 Art. 39. O acesso às ações e serviços de saúde dispostos na Renases se efetivará nas redes de atenção à saúde, organizadas conforme diretrizes do Anexo I, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017. (Origem: Res. CIT 2/2012, art. 14, caput)
 
-<!-- página 8 do PDF -->
-
 Parágrafo Único. O acesso às ações e aos serviços de saúde observará as portas de entrada do SUS, conforme definido no artigo 9º do Decreto nº 7.508, de 28 de junho de 2011. (Origem: Res. CIT 2/2012, art. 14, parágrafo único)
 
 Art. 40. O acesso às ações e serviços de saúde deverá respeitar os fluxos regulatórios, a avaliação da gravidade do risco individual e coletivo e o critério cronológico, observadas as especificidades previstas para pessoas com proteção especial. (Origem: Res. CIT 2/2012, art. 15, caput)
@@ -430,8 +417,6 @@ Art. 55. Os estados, o Distrito Federal e os municípios podem definir medicamen
 Art. 56. A seleção dos medicamentos que serão ofertados pelos estados, Distrito Federal e municípios a partir da Rename deverá considerar o perfil epidemiológico, a organização dos serviços e a complexidade do atendimento oferecido. (Origem: Res. CIT 25/2017, art. 10, caput)
 
 Parágrafo Único. Outros critérios poderão ser definidos pelos entes federativos, observando-se aqueles previstos no caput, devendo os mesmos serem pactuados nas Comissões Intergestores e nos conselhos de Saúde. (Origem: Res. CIT 25/2017, art. 10, parágrafo único)
-
-<!-- página 9 do PDF -->
 
 Art. 57. Ao Ministério da Saúde compete incluir, excluir ou alterar medicamentos na Rename, de forma contínua e oportuna, nos termos do art. 19-Q da Lei nº 8.080, de 19 de setembro de 1990. (Origem: Res. CIT 25/2017, art. 11, caput)
 
@@ -488,8 +473,6 @@ IV - Unidades de Acolhimento (Adulto e Infanto-Juvenil); (Origem: Res. CIT 32/20
 V - Serviços Residenciais Terapêuticos (SRT) I e II; (Origem: Res. CIT 32/2017, art. 2º, V)
 
 VI - Hospital Dia; (Origem: Res. CIT 32/2017, art. 2º, VI)
-
-<!-- página 10 do PDF -->
 
 VII - Unidades de Referência Especializadas em Hospitais Gerais; (Origem: Res. CIT 32/2017, art. 2º, VII)
 
@@ -549,8 +532,6 @@ IX - trabalho em equipe multiprofissional e interdisciplinar para abordar as nec
 
 X - comunicação sensível e empática, com respeito à verdade e à honestidade em todas as questões que envolvem pacientes, familiares e profissionais; (Origem: Res. CIT 41/2018, art. 4º, X)
 
-<!-- página 11 do PDF -->
-
 XI - respeito à autodeterminação do indivíduo; (Origem: Res. CIT 41/2018, art. 4º, XI)
 
 XII - promoção da livre manifestação de preferências para tratamento médico através de Diretiva Antecipada de Vontade (DAV); e (Origem: Res. CIT 41/2018, art. 4º, XII)
@@ -593,8 +574,6 @@ Art. 73. As diretrizes para a organização do transporte sanitário eletivo que
 
 I - adotar a região de saúde como a base territorial do transporte sanitário eletivo, considerando que são referência para a organização, o planejamento e a execução das ações e serviços de saúde, por meio da rede de atenção à saúde; (Origem: Res. CIT 13/2017, art. 5º, I)
 
-<!-- página 12 do PDF -->
-
 II - racionalizar os custos com transporte de usuários para a realização de procedimentos eletivos por meio da oferta de um serviço de transporte seguro e de qualidade, adequado às condições geográficas e de trafegabilidade das vias em zonal rural, urbana e fluvial; (Origem: Res. CIT 13/2017, art. 5º, II)
 
 III - garantir uma estrutura de regulação de acesso à atenção à saúde desenvolvida por meio de mecanismos operacionais (Centrais de Regulação/Complexos Reguladores) e/ou ações regulatórias que articulam uma oferta determinada e uma demanda por serviços de saúde, de forma a racionalizar o acesso de acordo com a classificação de risco e protocolo de regulação do acesso pré-definidos e pactuados; (Origem: Res. CIT 13/2017, art. 5º, III)
@@ -636,8 +615,6 @@ Art. 78. Para os fins desta seção, o Ministério da Saúde deverá designar, n
 Art. 79. O Ministério da Saúde disporá, a partir de pactuação na CIT, por meio de Portaria específica, sobre os meios e prazos para a adequação dos estabelecimentos de saúde ao disposto nesta seção. (Origem: Res. CIT 28/2017, art. 5º, caput)
 
 ##### Seção II — Do Conjunto Mínimo de Dados da Atenção à Saúde (CMD)
-
-<!-- página 13 do PDF -->
 
 Art. 80. Fica instituído o Conjunto Mínimo de Dados da Atenção à Saúde (CMD), bem como estabelecidos o seu conteúdo e estrutura. (Origem: Res. CIT 6/2016, art. 1º, caput)
 
@@ -697,7 +674,7 @@ IX - Sistema de Regulação Controle e Avaliação (SISRCA). (Origem: Res. CIT 6
 
 Art. 86. A integração dos sistemas de informação ocorrerá por meio de serviço web (webservice) específico para o CMD, que será gerido conforme as atribuições do Departamento de Informática do SUS (DATASUS/SE/MS) em seu portfólio de serviços do Barramento da Saúde. (Origem: Res. CIT 6/2016, art. 10, caput)
 
-Art. 87. Para aqueles estabelecimentos de saúde que não tiverem condições para envio das informações diretamente via webservice, será disponibilizada pelo Ministério da Saúde uma aplicação de coleta de dados <!-- página 14 do PDF --> simplificada, integrada ao webservice do CMD. (Origem: Res. CIT 6/2016, art. 11, caput)
+Art. 87. Para aqueles estabelecimentos de saúde que não tiverem condições para envio das informações diretamente via webservice, será disponibilizada pelo Ministério da Saúde uma aplicação de coleta de dados simplificada, integrada ao webservice do CMD. (Origem: Res. CIT 6/2016, art. 11, caput)
 
 Art. 88. As informações de identificação dos usuários serão integradas e atualizadas à base do Sistema Cartão Nacional de Saúde por meio do Barramento de Saúde, conforme especificado em sua portaria. (Origem: Res. CIT 6/2016, art. 12, caput)
 
@@ -747,8 +724,6 @@ IV - de Motivo de Desfecho: (Origem: Res. CIT 34/2017, art. 2º, IV)
 
 a) Alta Clínica: conclusão do contato assistencial, sem necessidade imediata de continuidade do cuidado, confirmada pelo profissional responsável; (Origem: Res. CIT 34/2017, art. 2º, IV, a)
 
-<!-- página 15 do PDF -->
-
 b) Encaminhamento: conclusão do contato assistencial com orientação do profissional responsável para continuidade do cuidado em outro ponto de atenção; (Origem: Res. CIT 34/2017, art. 2º, IV, b)
 
 c) Transferência: conclusão do contato assistencial por necessidade imediata de continuidade do cuidado em outro estabelecimento de saúde, confirmada pelo profissional responsável; (Origem: Res. CIT 34/2017, art. 2º, IV, c)
@@ -796,8 +771,6 @@ Art. 95. Na terceira etapa de implantação serão integradas ao CMD as informa�
 Art. 96. Ficam instituídos os seguintes documentos clínicos: (Origem: Res. CIT 33/2017, art. 1º, caput)
 
 I - Sumário de Alta; e (Origem: Res. CIT 33/2017, art. 1º, I)
-
-<!-- página 16 do PDF -->
 
 II - Registro de Atendimento Clínico. (Origem: Res. CIT 33/2017, art. 1º, II)
 
@@ -849,8 +822,6 @@ Art. 105. Compete à Secretaria de Atenção Especializada à Saúde, por meio d
 
 Parágrafo Único. A gestão das classificações, nomenclaturas, terminologias, modelos de informação e definições comuns contidas no RTS será objeto de normativas específicas. (Origem: Res. CIT 39/2018, art. 5º, parágrafo único)
 
-<!-- página 17 do PDF -->
-
 ##### Seção VI — Do Envio das Informações Necessárias à Alimentação do Banco de Preços em Saúde pela União, Estados, Distrito Federal, e Municípios
 
 Art. 106. É obrigatório o envio das informações necessárias à alimentação do Banco de Preços em Saúde (BPS) pela União, estados, Distrito Federal e municípios. (Origem: Res. CIT 18/2017, art. 1º, caput)
@@ -885,7 +856,7 @@ Art. 115. Todos os sistemas de informação ou aplicativos a serem implantados n
 
 Art. 116. A validação e a homologação dos sistemas e aplicativos de que trata este capítulo serão realizadas por equipe técnica composta por representantes indicados pelo Ministério da Saúde, Conselho Nacional de Secretários de Saúde e Conselho Nacional de Secretarias Municipais de Saúde. (Origem: Res. CIT 6/2013, art. 3º, caput)
 
-Art. 117. Será garantido o acesso automático e integral às informações dos bancos de dados dos sistemas de que trata este capítulo, produzidas no seu território, às secretarias estaduais, do Distrito Federal e municipais de Saúde, em <!-- página 18 do PDF --> conformidade com os princípios e diretrizes da Lei nº 12.527, de 18 de novembro de 2011. (Origem: Res. CIT 6/2013, art. 4º, caput)
+Art. 117. Será garantido o acesso automático e integral às informações dos bancos de dados dos sistemas de que trata este capítulo, produzidas no seu território, às secretarias estaduais, do Distrito Federal e municipais de Saúde, em conformidade com os princípios e diretrizes da Lei nº 12.527, de 18 de novembro de 2011. (Origem: Res. CIT 6/2013, art. 4º, caput)
 
 Art. 118. Será disponibilizado às secretarias de saúde dos estados, do Distrito Federal e municípios o dicionário de dados dos sistemas e aplicativos de que trata este capítulo, em data prévia ao início da operação, de forma a facilitar que aplicativos e sistemas próprios das respectivas unidades federadas sejam integrados ao novo produto. (Origem: Res. CIT 6/2013, art. 5º, caput)
 
@@ -930,8 +901,6 @@ V - Resolução CIT nº 4, de 19 de julho de 2012, publicada no Diário Oficial 
 VI - Resolução CIT nº 1, de 27 de fevereiro de 2013, publicada no Diário Oficial da União, Seção 1, de 28 de fevereiro de 2013, p. 149;
 
 VII - Resolução CIT nº 2, de 27 de fevereiro de 2013, publicada no Diário Oficial da União, Seção 1, de 28 de fevereiro de 2013, p. 149;
-
-<!-- página 19 do PDF -->
 
 VIII - Resolução CIT nº 3, de 28 de fevereiro de 2013, publicada no Diário Oficial da União, Seção 2, de 04 de março de 2013, p. 45;
 
@@ -988,8 +957,6 @@ XXXIII - Resolução CIT nº 20, de 27 de julho de 2017, publicada no Diário Of
 XXXIV - Resolução CIT nº 21, de 27 de julho de 2017, publicada no Diário Oficial da União, Seção 1, de 31 de julho de 2017, p. 245;
 
 XXXV - Resolução CIT nº 23, de 17 de agosto de 2017, publicada no Diário Oficial da União, Seção 1, de 18 de agosto de 2017, p. 96;
-
-<!-- página 20 do PDF -->
 
 XXXVI - Resolução CIT nº 24, de 17 de agosto de 2017, publicada no Diário Oficial da União, Seção 1, de 08 de setembro de 2017, p. 704;
 
@@ -1051,15 +1018,19 @@ WILAMES FREIRE BEZERRA
 
 Presidente do Conselho Nacional de Secretarias Municipais de Saúde
 
-### ANEXO I — REGIMENTO INTERNO DA COMISSÃO INTERGESTORES TRIPARTITE (CIT) (Origem: Res. CIT 1/2016)
+### ANEXO I — REGIMENTO INTERNO DA COMISSÃO INTERGESTORES TRIPARTITE (CIT)
 
-<!-- página 21 do PDF -->
+(Origem: Res. CIT 1/2016)
 
-#### CAPÍTULO I — DA NATUREZA E DA FINALIDADE (Origem: Res. CIT 1/2016, Capítulo I)
+#### CAPÍTULO I — DA NATUREZA E DA FINALIDADE
+
+(Origem: Res. CIT 1/2016, Capítulo I)
 
 Art. 1º A Comissão Intergestores Tripartite (CIT) é a instância de negociação e pactuação entre os gestores da saúde dos entes federativos para a operacionalização das políticas de saúde no âmbito do Sistema Único de Saúde (SUS), vinculando-se ao Ministério da Saúde para efeito de apoio administrativo e operacional. (Origem: Res. CIT 1/2016, art. 2º, caput)
 
-#### CAPÍTULO II — DAS COMPETÊNCIAS DA CIT (Origem: Res. CIT 1/2016, Capítulo II)
+#### CAPÍTULO II — DAS COMPETÊNCIAS DA CIT
+
+(Origem: Res. CIT 1/2016, Capítulo II)
 
 Art. 2º Compete à CIT: (Origem: Res. CIT 1/2016, art. 3º, caput)
 
@@ -1087,7 +1058,9 @@ XI - decidir sobre casos específicos, controvérsias e omissões relativas às 
 
 Parágrafo Único. Matérias controversas oriundas da CIR devem primeiramente ser discutidas no âmbito da CIB com vistas à sua resolução, devendo ser encaminhadas pela CIB à CIT somente no caso de persistência do conflito. (Origem: Res. CIT 1/2016, art. 3º, parágrafo único)
 
-#### CAPÍTULO III — DA ORGANIZAÇÃO (Origem: Res. CIT 1/2016, Capítulo III)
+#### CAPÍTULO III — DA ORGANIZAÇÃO
+
+(Origem: Res. CIT 1/2016, Capítulo III)
 
 Art. 3º A CIT tem a seguinte organização: (Origem: Res. CIT 1/2016, art. 4º, caput)
 
@@ -1102,8 +1075,6 @@ IV - Secretaria Executiva (SE-CIT). (Origem: Res. CIT 1/2016, art. 4º, IV)
 Art. 4º O Plenário da CIT é composto pelos seguintes membros natos: (Origem: Res. CIT 1/2016, art. 5º, caput)
 
 I - os titulares das secretarias do Ministério da Saúde; (Origem: Res. CIT 1/2016, art. 5º, I)
-
-<!-- página 22 do PDF -->
 
 II - 7 (sete) membros do Conselho Nacional de Secretários de Saúde (Conass); e (Origem: Res. CIT 1/2016, art. 5º, II)
 
@@ -1165,8 +1136,6 @@ Parágrafo Único. O regulamento do Comitê de Conciliação será pactuado no P
 
 Art. 12. A CT-CIT assessora o Plenário, subsidiando tecnicamente as matérias submetidas à deliberação e à pactuação, além de ter as seguintes funções específicas: (Origem: Res. CIT 1/2016, art. 13, caput)
 
-<!-- página 23 do PDF -->
-
 I - coordenar e avaliar as atividades desenvolvidas pelos Grupos de Trabalho; (Origem: Res. CIT 1/2016, art. 13, I)
 
 II - elaborar a pauta das reuniões do Plenário, com antecedência mínima de 1 (uma) semana da reunião seguinte; (Origem: Res. CIT 1/2016, art. 13, II)
@@ -1187,7 +1156,9 @@ Art. 13. Compete ao Ministério da Saúde organizar a estrutura técnica, financ
 
 Parágrafo Único. Na ausência da estrutura formal de que trata o art. 3º deste anexo, o Ministro da Saúde designará o Secretário Executivo da CIT, servidor ocupante de cargo DAS 4 ou superior, com a aprovação prévia do Plenário da CIT. (Origem: Res. CIT 1/2016, art. 14, parágrafo único)
 
-### ANEXO II — MUNICÍPIOS QUE NÃO POSSUEM A GESTÃO DAS AÇÕES DE VIGILÂNCIA EM SAÚDE, PARA OS QUAIS AS CIBS DEVEM ENCAMINHAR RESOLUÇÃO DA PACTUAÇÃO DOS RECURSOS DE VIGILÂNCIA EM SAÚDE. (Origem: Anexo 3 da Res. CIT 4/2012)
+### ANEXO II — MUNICÍPIOS QUE NÃO POSSUEM A GESTÃO DAS AÇÕES DE VIGILÂNCIA EM SAÚDE, PARA OS QUAIS AS CIBS DEVEM ENCAMINHAR RESOLUÇÃO DA PACTUAÇÃO DOS RECURSOS DE VIGILÂNCIA EM SAÚDE.
+
+(Origem: Anexo 3 da Res. CIT 4/2012)
 
 Municípios que não possuem a gestão das ações de vigilância em saúde, para os quais as CIBs devem encaminhar Resolução da pactuação dos recursos de Vigilância em Saúde.
 
@@ -1220,13 +1191,8 @@ Municípios que não possuem a gestão das ações de vigilância em saúde, par
 | 25 | AM | 130180 | Ipixuna |
 | 26 | AM | 130195 | Itamarati |
 | 27 | AM | 130200 | Itapiranga |
-
-<!-- página 24 do PDF -->
-
-28 AM 130210 Japurá
-
+| 28 | AM | 130210 | Japurá |
 | 29 | AM | 130220 | Juruá |
-|---|---|---|---|
 | 30 | AM | 130230 | Jutaí |
 | 31 | AM | 130300 | Nhamundá |
 | 32 | AM | 130310 | Nova Olinda do Norte |
@@ -1280,13 +1246,8 @@ Municípios que não possuem a gestão das ações de vigilância em saúde, par
 | 80 | RS | 431162 | Lindolfo Collor |
 | 81 | RS | 431198 | Mariana Pimentel |
 | 82 | RS | 431225 | Minas do Leão |
-
-<!-- página 25 do PDF -->
-
-83 RS 431247 Morro Reuter
-
+| 83 | RS | 431247 | Morro Reuter |
 | 84 | RS | 431303 | Nova Esperança do Sul |
-|---|---|---|---|
 | 85 | RS | 431337 | Nova Santa Rita |
 | 86 | RS | 431420 | Pedro Osório |
 | 87 | RS | 431480 | Portão |
@@ -1309,11 +1270,15 @@ Municípios que não possuem a gestão das ações de vigilância em saúde, par
 | 104 | RS | 432237 | Unistalda |
 | 105 | RS | 432345 | Vila Nova do Sul |
 
-### ANEXO III — RESPONSABILIDADES SANITÁRIAS (Origem: Anexo 1 da Res. CIT 4/2012)
+### ANEXO III — RESPONSABILIDADES SANITÁRIAS
+
+(Origem: Anexo 1 da Res. CIT 4/2012)
 
 1. Responsabilidades Gerais da Gestão do SUS
 
-1.1 Municípios a. Garantir de forma solidária a integralidade da atenção à saúde da sua população, exercendo essa responsabilidade de forma solidária com o estado e com a União;
+1.1 Municípios
+
+a. Garantir de forma solidária a integralidade da atenção à saúde da sua população, exercendo essa responsabilidade de forma solidária com o estado e com a União;
 
 b. Garantir a integralidade das ações de saúde prestadas de forma interdisciplinar, por meio da abordagem integral e contínua do indivíduo no seu contexto familiar, social e do trabalho; englobando atividades de promoção da saúde, prevenção de riscos, danos e agravos; ações de assistência, assegurando o acesso ao atendimento às urgências;
 
@@ -1333,7 +1298,7 @@ i. Formular e implementar políticas para áreas prioritárias, conforme definid
 
 j. Organizar o acesso a serviços de saúde resolutivos e de qualidade na atenção básica, viabilizando o planejamento, a programação pactuada e integrada da atenção à saúde e a atenção à saúde no seu território, explicitando a responsabilidade, o compromisso e o vínculo do serviço e equipe de saúde com a população do seu território, desenhando a rede de atenção e promovendo a humanização do atendimento;
 
-k. Organizar e pactuar o acesso a ações e serviços de atenção especializada a partir das necessidades da atenção básica, configurando a rede de atenção, por meio dos processos de integração e articulação dos serviços de <!-- página 26 do PDF --> atenção básica com os demais níveis do sistema, com base no processo da programação pactuada e integrada da atenção à saúde;
+k. Organizar e pactuar o acesso a ações e serviços de atenção especializada a partir das necessidades da atenção básica, configurando a rede de atenção, por meio dos processos de integração e articulação dos serviços de atenção básica com os demais níveis do sistema, com base no processo da programação pactuada e integrada da atenção à saúde;
 
 l. Pactuar e fazer o acompanhamento da referência da atenção que ocorre fora do seu território, em cooperação com o estado, Distrito Federal e com os demais municípios envolvidos no âmbito regional e estadual, conforme a programação pactuada e integrada da atenção à saúde;
 
@@ -1347,7 +1312,9 @@ p. Assumir a gestão e execução das ações de vigilância em saúde realizada
 
 q. Elaborar, pactuar e implantar a política de promoção da saúde, considerando as diretrizes estabelecidas no âmbito nacional.
 
-1.2 Estados a. Responder, solidariamente com municípios, Distrito Federal e União, pela integralidade da atenção à saúde da população;
+1.2 Estados
+
+a. Responder, solidariamente com municípios, Distrito Federal e União, pela integralidade da atenção à saúde da população;
 
 b. Participar do financiamento tripartite do Sistema Único de Saúde, observando os preceitos vigentes (EC 29/2000 e LC 141/2012);
 
@@ -1385,11 +1352,11 @@ r. Elaborar, pactuar e implantar a política de promoção da saúde, consideran
 
 s. Coordenar, normatizar e gerir os laboratórios de saúde pública;
 
-<!-- página 27 do PDF -->
-
 t. Assumir a gestão e a gerência de unidades públicas de hemonúcleos / hemocentros e elaborar normas complementares para a organização e funcionamento desta rede de serviço.
 
-1.3 Distrito Federal a. Responder, solidariamente com a união, pela integralidade da atenção à saúde da população;
+1.3 Distrito Federal
+
+a. Responder, solidariamente com a união, pela integralidade da atenção à saúde da população;
 
 b. Garantir a integralidade das ações de saúde prestadas de forma interdisciplinar, por meio da abordagem integral e contínua do indivíduo no seu contexto familiar, social e do trabalho; englobando atividades de promoção da saúde, prevenção de riscos, danos e agravos; ações de assistência, assegurando o acesso ao atendimento às urgências;
 
@@ -1433,13 +1400,13 @@ u. Assumir a gestão e a gerência de unidades públicas de hemonúcleos / hemoc
 
 RESOLUÇÃO DE CONSOLIDAÇÃO CIT N° 1, DE 30 DE MARÇO DE 2021
 
-1.4 União a. Responder, solidariamente com os municípios, o Distrito Federal e os estados, pela integralidade da atenção à saúde da população;
+1.4 União
+
+a. Responder, solidariamente com os municípios, o Distrito Federal e os estados, pela integralidade da atenção à saúde da população;
 
 b. Participar do financiamento tripartite do Sistema Único de Saúde;
 
 c. Formular e implementar políticas para áreas prioritárias, conforme definido nas diferentes instâncias de pactuação;
-
-<!-- página 28 do PDF -->
 
 d. Apoiar o Distrito Federal, os estados e, conjuntamente com estes, os municípios, para que assumam integralmente as suas responsabilidades de gestores da atenção à saúde;
 
@@ -1473,7 +1440,9 @@ r. Elaborar, pactuar e implementar a política de promoção da saúde.
 
 2. Responsabilidades na Regionalização
 
-2.1 Municípios a. Contribuir para a constituição e fortalecimento do processo de regionalização solidária e cooperativa, assumindo os compromissos pactuados;
+2.1 Municípios
+
+a. Contribuir para a constituição e fortalecimento do processo de regionalização solidária e cooperativa, assumindo os compromissos pactuados;
 
 b. Participar da constituição da regionalização, disponibilizando de forma cooperativa os recursos humanos, tecnológicos e financeiros, conforme pactuação estabelecida;
 
@@ -1483,7 +1452,9 @@ d. Participar dos projetos prioritários das regiões de saúde, conforme defini
 
 e. Executar as ações de referência regional sob sua responsabilidade em conformidade com a programação da saúde pactuada nas Comissões Intergestores.
 
-2.2 Estados a. Contribuir para a constituição e fortalecimento do processo de regionalização solidária e cooperativa, assumindo os compromissos pactuados;
+2.2 Estados
+
+a. Contribuir para a constituição e fortalecimento do processo de regionalização solidária e cooperativa, assumindo os compromissos pactuados;
 
 b. Coordenar a regionalização em seu território, propondo e pactuando diretrizes e normas gerais sobre a regionalização, observando as normas vigentes e pactuações na CIB;
 
@@ -1495,11 +1466,11 @@ e. Apoiar técnica e financeiramente as regiões de saúde, promovendo a equidad
 
 f. Participar das Comissões Intergestores Regionais (CIR), cumprindo suas obrigações técnicas e financeiras;
 
-<!-- página 29 do PDF -->
-
 g. Participar dos projetos prioritários das regiões de saúde, conforme definido no Plano Estadual de Saúde, e no planejamento regional integrado.
 
-2.3 Distrito Federal a. Contribuir para a constituição e fortalecimento do processo de regionalização solidária e cooperativa, assumindo os compromissos pactuados;
+2.3 Distrito Federal
+
+a. Contribuir para a constituição e fortalecimento do processo de regionalização solidária e cooperativa, assumindo os compromissos pactuados;
 
 b. Coordenar o processo de organização, reconhecimento e atualização das regiões de saúde;
 
@@ -1509,7 +1480,9 @@ d. Participar dos projetos prioritários das regiões de saúde, conforme defini
 
 e. Propor e pactuar diretrizes e normas gerais sobre a regionalização, observando as normas vigentes, participando da sua constituição, disponibilizando de forma cooperativa os recursos humanos, tecnológicos e financeiros, conforme pactuação estabelecida.
 
-2.4 União a. Contribuir para a constituição e fortalecimento do processo de regionalização solidária e cooperativa, assumindo os compromissos pactuados;
+2.4 União
+
+a. Contribuir para a constituição e fortalecimento do processo de regionalização solidária e cooperativa, assumindo os compromissos pactuados;
 
 b. Coordenar o processo de regionalização no âmbito nacional, propondo e pactuando diretrizes e normas gerais sobre a regionalização, observando as normas vigentes e pactuações na CIT;
 
@@ -1519,7 +1492,9 @@ d. Apoiar e participar da constituição da regionalização, disponibilizando d
 
 3. Responsabilidades no Planejamento e Programação
 
-3.1 Municípios a. Formular, gerenciar, implementar e avaliar o processo de planejamento e orçamento do Sistema Único de Saúde, a ser elaborado de forma ascendente, ouvidos seus órgãos deliberativos, compatibilizando-se a política de saúde com as necessidades de saúde da população e a disponibilidade de recursos, em planos de saúde municipais;
+3.1 Municípios
+
+a. Formular, gerenciar, implementar e avaliar o processo de planejamento e orçamento do Sistema Único de Saúde, a ser elaborado de forma ascendente, ouvidos seus órgãos deliberativos, compatibilizando-se a política de saúde com as necessidades de saúde da população e a disponibilidade de recursos, em planos de saúde municipais;
 
 b. Formular, no Plano Municipal de Saúde, a Política Municipal de Atenção em Saúde, incluindo ações intersetoriais voltadas para a promoção da saúde; elaborar relatório de gestão anual, a ser apresentado e submetido à aprovação do conselho de Saúde correspondente;
 
@@ -1533,7 +1508,9 @@ f. Elaborar a programação da atenção à saúde, incluída a assistência e v
 
 g. Gerir os sistemas de informação epidemiológica e sanitária, bem como assegurar a divulgação de informações e análises.
 
-3.2 Estados a. Formular, gerenciar, implementar e avaliar o processo de planejamento e orçamento do Sistema Único de Saúde, a ser elaborado de forma ascendente, ouvidos seus órgão deliberativos, compatibilizando-se a política de saúde com as necessidades de saúde da população e a disponibilidade de recursos, em planos de saúde estaduais;
+3.2 Estados
+
+a. Formular, gerenciar, implementar e avaliar o processo de planejamento e orçamento do Sistema Único de Saúde, a ser elaborado de forma ascendente, ouvidos seus órgão deliberativos, compatibilizando-se a política de saúde com as necessidades de saúde da população e a disponibilidade de recursos, em planos de saúde estaduais;
 
 b. Formular, no Plano Estadual de Saúde, e pactuar no âmbito da Comissão Intergestores Bipartite (CIB), a política estadual de atenção em saúde, incluindo ações intersetoriais voltadas para a promoção da saúde;
 
@@ -1543,11 +1520,11 @@ d. Coordenar, acompanhar e apoiar os municípios na elaboração da programaçã
 
 e. Apoiar, acompanhar, consolidar e operar quando couber, no âmbito estadual e regional, a alimentação dos sistemas de informação, conforme normas do Ministério da Saúde;
 
-<!-- página 30 do PDF -->
-
 f. Operar os sistemas de informação epidemiológica e sanitária de sua competência, bem como assegurar a divulgação de informações e análises e apoiar os municípios naqueles sistemas de responsabilidade municipal.
 
-3.3 Distrito Federal a. Formular, gerenciar, implementar e avaliar o processo de planejamento e orçamento do SUS, de base local e ascendente, orientado por problemas e necessidades em saúde, com a constituição de ações para a promoção, a proteção, a recuperação e a reabilitação em saúde, construindo nesse processo o plano de saúde e submetendo-o à aprovação do conselho de Saúde correspondente;
+3.3 Distrito Federal
+
+a. Formular, gerenciar, implementar e avaliar o processo de planejamento e orçamento do SUS, de base local e ascendente, orientado por problemas e necessidades em saúde, com a constituição de ações para a promoção, a proteção, a recuperação e a reabilitação em saúde, construindo nesse processo o plano de saúde e submetendo-o à aprovação do conselho de Saúde correspondente;
 
 b. Formular, no Plano Estadual de Saúde, a política estadual de atenção em saúde, incluindo ações intersetoriais voltadas para a promoção da saúde;
 
@@ -1559,7 +1536,9 @@ e. Assumir a responsabilidade pela coordenação e execução das atividades de 
 
 f. Elaborar a programação da saúde, incluída a assistência e vigilância em saúde, em conformidade com o Plano Estadual de Saúde, no âmbito da programação da saúde pactuada nas Comissões Intergestores.
 
-3.4 União a. Formular, gerenciar, implementar e avaliar o processo de planejamento e orçamento do Sistema Único de Saúde, a ser elaborado de forma ascendente, ouvidos seus órgão deliberativos, compatibilizando-se a política de saúde com as necessidades de saúde da população e a disponibilidade de recursos no plano de saúde nacional;
+3.4 União
+
+a. Formular, gerenciar, implementar e avaliar o processo de planejamento e orçamento do Sistema Único de Saúde, a ser elaborado de forma ascendente, ouvidos seus órgão deliberativos, compatibilizando-se a política de saúde com as necessidades de saúde da população e a disponibilidade de recursos no plano de saúde nacional;
 
 b. Formular, no plano nacional de saúde, e pactuar no âmbito da Comissão Intergestores Tripartite (CIT), a política nacional de atenção em saúde, incluindo ações intersetoriais voltadas para a promoção da saúde;
 
@@ -1577,7 +1556,9 @@ h. Desenvolver e gerenciar sistemas de informação epidemiológica e sanitária
 
 4. Responsabilidades na Regulação, Controle, Avaliação e Auditoria
 
-4.1 Municípios a. Monitorar e fiscalizar a aplicação dos recursos financeiros provenientes de transferência regular e automática (fundo a fundo) e por convênios;
+4.1 Municípios
+
+a. Monitorar e fiscalizar a aplicação dos recursos financeiros provenientes de transferência regular e automática (fundo a fundo) e por convênios;
 
 b. Realizar a identificação dos usuários do SUS, com vistas à vinculação de clientela e à sistematização da oferta dos serviços;
 
@@ -1588,8 +1569,6 @@ d. Manter atualizado o Sistema Nacional de Cadastro de Estabelecimentos e Profis
 e. Adotar protocolos clínicos e diretrizes terapêuticas, em consonância com os protocolos e diretrizes nacionais e estaduais;
 
 f. Adotar protocolos de regulação de acesso, em consonância com os protocolos e diretrizes nacionais, estaduais e regionais;
-
-<!-- página 31 do PDF -->
 
 g. Controlar a referência a ser realizada em outros municípios, de acordo com a programação pactuada e integrada da atenção à saúde, procedendo à solicitação e/ou autorização prévia, quando couber;
 
@@ -1617,7 +1596,9 @@ r. Realizar auditoria assistencial da produção de serviços de saúde, públic
 
 s. Elaborar normas técnicas, complementares às das esferas estadual e federal, para o seu território.
 
-4.2 Estados a. Elaborar as normas técnicas complementares à da esfera federal, para o seu território;
+4.2 Estados
+
+a. Elaborar as normas técnicas complementares à da esfera federal, para o seu território;
 
 b. Monitorar a aplicação dos recursos financeiros recebidos por meio de transferência regular e automática (fundo a fundo) e por convênios;
 
@@ -1646,8 +1627,6 @@ m. Operar os complexos reguladores no que se refere no que se refere à referenc
 n. Monitorar a implementação e operacionalização das centrais de regulação;
 
 o. Cooperar tecnicamente com os municípios para a qualificação das atividades de cadastramento, contratação, controle, avaliação, auditoria e pagamento aos prestadores dos serviços localizados no território municipal e vinculados ao SUS;
-
-<!-- página 32 do PDF -->
 
 p. Monitorar e fiscalizar contratos e convênios com prestadores contratados e conveniados, bem como das unidades públicas;
 
@@ -1681,7 +1660,9 @@ dd. Implementar auditoria sobre toda a produção de serviços de saúde, públi
 
 ee. Realizar auditoria assistencial da produção de serviços de saúde, públicos e privados e contratados, sob sua gestão.
 
-4.3 Distrito Federal a. Elaborar as normas técnicas complementares à da esfera federal, para o seu território;
+4.3 Distrito Federal
+
+a. Elaborar as normas técnicas complementares à da esfera federal, para o seu território;
 
 b. Monitorar a aplicação dos recursos financeiros recebidos por meio de transferência regular e automática (fundo a fundo) e por convênios;
 
@@ -1705,8 +1686,6 @@ k. Executar o controle do acesso do seu usuário aos leitos disponíveis, às co
 
 l. Definir a programação físico-financeira por estabelecimento de saúde; observar as normas vigentes de solicitação e autorização dos procedimentos hospitalares e ambulatoriais; processar a produção dos estabelecimentos de saúde próprios e contratados e realizar o pagamento dos prestadores de serviços;
 
-<!-- página 33 do PDF -->
-
 m. Monitorar e fiscalizar contratos e convênios com prestadores contratados e conveniados, bem como das unidades públicas;
 
 n. Elaborar contratos com os prestadores de acordo com a política nacional de contratação de serviços de saúde, em conformidade com o planejamento e a programação da atenção;
@@ -1725,7 +1704,9 @@ t. Elaborar normas complementares para a avaliação tecnológica em saúde, res
 
 u. Implementar auditoria sobre toda a produção de serviços de saúde, pública e privada contratada, em articulação com as ações de controle, avaliação e regulação assistencial.
 
-4.4 União a. Cooperar tecnicamente com os estados, o Distrito Federal e os municípios para a qualificação das atividades de cadastramento, contratação, regulação, controle, avaliação, auditoria e pagamento aos prestadores dos serviços vinculados ao SUS;
+4.4 União
+
+a. Cooperar tecnicamente com os estados, o Distrito Federal e os municípios para a qualificação das atividades de cadastramento, contratação, regulação, controle, avaliação, auditoria e pagamento aos prestadores dos serviços vinculados ao SUS;
 
 b. Monitorar e fiscalizar a aplicação dos recursos financeiros transferidos fundo a fundo e por convênio aos fundos de saúde dos estados, do Distrito Federal e dos municípios;
 
@@ -1767,7 +1748,9 @@ t. avaliar e auditar os sistemas de saúde estaduais e municipais.
 
 5. Responsabilidades na Participação e Controle Social
 
-5.1 Municípios <!-- página 34 do PDF --> a. Apoiar o processo de mobilização social e institucional em defesa do SUS;
+5.1 Municípios
+
+a. Apoiar o processo de mobilização social e institucional em defesa do SUS;
 
 b. Prover as condições materiais, técnicas e administrativas necessárias ao funcionamento do conselho municipal de Saúde, que deverá ser organizado em conformidade com a legislação vigente;
 
@@ -1783,7 +1766,9 @@ g. Apoiar os processos de educação popular em saúde, com vistas ao fortalecim
 
 h. Implementar ouvidoria municipal com vistas ao fortalecimento da gestão estratégica do SUS, conforme diretrizes nacionais.
 
-5.2 Estados a. Apoiar o processo de mobilização social e institucional em defesa do SUS;
+5.2 Estados
+
+a. Apoiar o processo de mobilização social e institucional em defesa do SUS;
 
 b. Prover as condições materiais, técnicas e administrativas necessárias ao funcionamento do conselho estadual de Saúde, que deverá ser organizado em conformidade com a legislação vigente;
 
@@ -1803,7 +1788,9 @@ i. Implementar ouvidoria estadual, com vistas ao fortalecimento da gestão estra
 
 RESOLUÇÃO DE CONSOLIDAÇÃO CIT N° 1, DE 30 DE MARÇO DE 2021
 
-5.3 Distrito Federal a. Apoiar o processo de mobilização social e institucional em defesa do SUS;
+5.3 Distrito Federal
+
+a. Apoiar o processo de mobilização social e institucional em defesa do SUS;
 
 b. Prover as condições materiais, técnicas e administrativas necessárias ao funcionamento do conselho estadual de Saúde, que deverá ser organizado em conformidade com a legislação vigente;
 
@@ -1819,15 +1806,15 @@ g. Apoiar os processos de educação popular em saúde, com vistas ao fortalecim
 
 h. Implementar ouvidoria estadual, com vistas ao fortalecimento da gestão estratégica do SUS, conforme diretrizes nacionais
 
-5.4 União a. Apoiar o processo de mobilização social e institucional em defesa do SUS;
+5.4 União
+
+a. Apoiar o processo de mobilização social e institucional em defesa do SUS;
 
 b. Prover as condições materiais, técnicas e administrativas necessárias ao funcionamento do Conselho Nacional de Saúde, que deverá ser organizado em conformidade com a legislação vigente;
 
 c. Organizar e prover as condições necessárias à realização de Conferências Nacionais de Saúde;
 
 d. Apoiar o processo de educação do conselho de Saúde disponibilizando programa permanente de educação na saúde para qualificar sua atuação na formulação de estratégias e assegurar efetivo controle social da execução da política de saúde;
-
-<!-- página 35 do PDF -->
 
 e. Promover ações de informação e conhecimento acerca do SUS, junto à população em geral;
 
@@ -1839,7 +1826,9 @@ h. Formular e pactuar a política nacional de ouvidoria e implementar o componen
 
 6. Responsabilidades na Gestão do Trabalho
 
-6.1 Municípios a. Promover e desenvolver políticas de gestão do trabalho, considerando os princípios da humanização, da participação e da democratização das relações de trabalho;
+6.1 Municípios
+
+a. Promover e desenvolver políticas de gestão do trabalho, considerando os princípios da humanização, da participação e da democratização das relações de trabalho;
 
 b. Adotar vínculos de trabalho que garantam os direitos sociais e previdenciários dos trabalhadores de saúde na sua esfera de gestão e de serviços, promovendo ações de adequação de vínculos, onde for necessário, conforme legislação vigente;
 
@@ -1847,9 +1836,13 @@ c. Estabelecer, sempre que possível, espaços de negociação permanente entre 
 
 d. Desenvolver estudos e propor estratégias e financiamento tripartite com vistas à adoção de política referente aos recursos humanos descentralizados;
 
-e. Considerar as diretrizes nacionais para Planos de Carreiras, Cargos e Salários para o SUS (PCCS/SUS), quando da elaboração, implementação e/ou reformulação de Planos de Cargos e Salários no âmbito da gestão local f. Implementar e pactuar diretrizes para políticas de educação e gestão do trabalho que favoreçam o provimento e a fixação de trabalhadores de saúde, no âmbito municipal, notadamente em regiões onde a restrição de oferta afeta diretamente a implantação de ações estratégicas para a atenção básica.
+e. Considerar as diretrizes nacionais para Planos de Carreiras, Cargos e Salários para o SUS (PCCS/SUS), quando da elaboração, implementação e/ou reformulação de Planos de Cargos e Salários no âmbito da gestão local
 
-6.2 Estados a. Promover e desenvolver políticas de gestão do trabalho, considerando os princípios da humanização, da participação e da democratização das relações de trabalho;
+f. Implementar e pactuar diretrizes para políticas de educação e gestão do trabalho que favoreçam o provimento e a fixação de trabalhadores de saúde, no âmbito municipal, notadamente em regiões onde a restrição de oferta afeta diretamente a implantação de ações estratégicas para a atenção básica.
+
+6.2 Estados
+
+a. Promover e desenvolver políticas de gestão do trabalho, considerando os princípios da humanização, da participação e da democratização das relações de trabalho;
 
 b. Desenvolver estudos e propor estratégias e financiamento tripartite com vistas à adoção de política referente aos recursos humanos descentralizados;
 
@@ -1861,7 +1854,9 @@ e. Considerar as diretrizes nacionais para Planos de Carreiras, Cargos e Salári
 
 f. Propor e pactuar diretrizes para políticas de educação e gestão do trabalho que favoreçam o provimento e a fixação de trabalhadores de saúde, no âmbito estadual, notadamente em regiões onde a restrição de oferta afeta diretamente a implantação de ações estratégicas para a atenção básica.
 
-6.3 Distrito Federal a. Desenvolver estudos quanto às estratégias e financiamento tripartite de política de reposição da força de trabalho descentralizada;
+6.3 Distrito Federal
+
+a. Desenvolver estudos quanto às estratégias e financiamento tripartite de política de reposição da força de trabalho descentralizada;
 
 b. Implementar espaços de negociação permanente entre trabalhadores e gestores, no âmbito do Distrito Federal e regional;
 
@@ -1871,11 +1866,11 @@ d. Considerar as diretrizes nacionais para Planos de Carreiras, Cargos e Salári
 
 e. Propor e pactuar diretrizes para políticas de educação e de gestão do trabalho que favoreçam o provimento e a fixação de trabalhadores de saúde, no âmbito do Distrito Federal, notadamente em regiões onde a restrição de oferta afeta diretamente a implantação de ações estratégicas para a atenção básica.
 
-6.4 União a. Promover, desenvolver e pactuar políticas de gestão do trabalho considerando os princípios da humanização, da participação e da democratização das relações de trabalho, apoiando os gestores estaduais e municipais na implementação das mesmas;
+6.4 União
+
+a. Promover, desenvolver e pactuar políticas de gestão do trabalho considerando os princípios da humanização, da participação e da democratização das relações de trabalho, apoiando os gestores estaduais e municipais na implementação das mesmas;
 
 b. Desenvolver estudos e propor estratégias e financiamento tripartite com vistas à adoção de políticas referentes à força de trabalho descentralizada;
-
-<!-- página 36 do PDF -->
 
 c. Fortalecer a Mesa Nacional de Negociação Permanente do SUS como um espaço de negociação entre trabalhadores e gestores e contribuir para o desenvolvimento de espaços de negociação no âmbito estadual, regional e/ou municipal;
 
@@ -1887,7 +1882,9 @@ f. Propor e pactuar diretrizes para políticas de educação e de gestão do tra
 
 7 Responsabilidades na Educação na Saúde
 
-7.1 Municípios a. Formular e promover a gestão da educação permanente em saúde e processos relativos à mesma, orientados pela integralidade da atenção à saúde, criando quando for o caso, estruturas de coordenação e de execução da política de formação e desenvolvimento, participando no seu financiamento;
+7.1 Municípios
+
+a. Formular e promover a gestão da educação permanente em saúde e processos relativos à mesma, orientados pela integralidade da atenção à saúde, criando quando for o caso, estruturas de coordenação e de execução da política de formação e desenvolvimento, participando no seu financiamento;
 
 b. Promover diretamente ou em cooperação com o estado, com os municípios da sua região e com a União, processos conjuntos de educação permanente em saúde;
 
@@ -1899,7 +1896,9 @@ e. Articular e cooperar com a construção e implementação de iniciativas pol�
 
 f. Promover e articular junto às Escolas Técnicas de Saúde uma nova orientação para a formação de profissionais técnicos para o SUS, diversificando os campos de aprendizagem.
 
-7.2 Estados a. Formular, promover e apoiar a gestão da educação permanente em saúde e processos relativos à mesma no âmbito estadual;
+7.2 Estados
+
+a. Formular, promover e apoiar a gestão da educação permanente em saúde e processos relativos à mesma no âmbito estadual;
 
 b. Promover a integração de todos os processos de capacitação e desenvolvimento de recursos humanos à política de educação permanente, no âmbito da gestão estadual do SUS;
 
@@ -1913,7 +1912,9 @@ f. Articular e pactuar com o Sistema Estadual de Educação, processos de forma�
 
 g. Desenvolver ações e estruturas formais de educação técnica em saúde com capacidade de execução descentralizada no âmbito estadual;
 
-7.3 Distrito Federal a. Formular e promover a gestão da educação permanente em saúde e processos relativos à mesma, orientados pela integralidade da atenção à saúde, criando quando for o caso, estruturas de coordenação e de execução da política de formação e desenvolvimento, participando no seu financiamento;
+7.3 Distrito Federal
+
+a. Formular e promover a gestão da educação permanente em saúde e processos relativos à mesma, orientados pela integralidade da atenção à saúde, criando quando for o caso, estruturas de coordenação e de execução da política de formação e desenvolvimento, participando no seu financiamento;
 
 b. Promover a integração de todos os processos de capacitação e desenvolvimento de recursos humanos à política de educação permanente;
 
@@ -1927,13 +1928,13 @@ f. Desenvolver ações e estruturas formais de educação técnica em saúde com
 
 g. Promover e articular junto às Escolas Técnicas de Saúde uma nova orientação para a formação de profissionais técnicos para o SUS, diversificando os campos de aprendizagem;
 
-<!-- página 37 do PDF -->
-
 h. Apoiar e promover a aproximação dos movimentos de educação popular em saúde da formação dos profissionais de saúde, em consonância com as necessidades sociais em saúde;
 
 i. Incentivar, junto à rede de ensino, a realização de ações educativas e de conhecimento do SUS.
 
-7.4 União a. Formular, promover e pactuar políticas de educação permanente em saúde, apoiando técnica e financeiramente estados e municípios no desenvolvimento das mesmas;
+7.4 União
+
+a. Formular, promover e pactuar políticas de educação permanente em saúde, apoiando técnica e financeiramente estados e municípios no desenvolvimento das mesmas;
 
 b. Promover a integração de todos os processos de capacitação e desenvolvimento de recursos humanos à política de educação permanente, no âmbito da gestão nacional do SUS;
 
@@ -1943,7 +1944,9 @@ d. Articular e propor políticas de indução de mudanças na graduação das pr
 
 e. Propor e pactuar com o sistema federal de educação, processos de formação de acordo com as necessidades do SUS, articulando os demais gestores na mesma direção.
 
-### ANEXO IV — APRESENTAÇÃO DE JUSTIFICATIVA PARA A PRESCRIÇÃO DE MEDICAMENTO(S) NÃO PADRONIZADO(S) NO SUS E CENTRALIZAÇÃO DE DADOS (Origem: Res. CIT 29/2017)
+### ANEXO IV — APRESENTAÇÃO DE JUSTIFICATIVA PARA A PRESCRIÇÃO DE MEDICAMENTO(S) NÃO PADRONIZADO(S) NO SUS E CENTRALIZAÇÃO DE DADOS
+
+(Origem: Res. CIT 29/2017)
 
 Art. 1º Caberá ao gestor do SUS informar os prescritores sobre os medicamentos padronizados no SUS e garantir a sua disponibilização, respeitada a pactuação de responsabilidades dos entes federados e a complexidade dos serviços. (Origem: Res. CIT 29/2017, art. 1º, caput)
 
@@ -1969,7 +1972,9 @@ III - subsidiar a CIT com informações para a definição e priorização de me
 
 Art. 5º O estabelecimento de fluxo, pelo Ministério da Saúde, secretarias estaduais, do Distrito Federal e municipais de Saúde, para o uso de formulário para a justificativa de prescrição de medicamento não padronizado no SUS, deve dar-se conforme a organização local da gestão, considerada a necessária alimentação de dados em sistema informatizado indicado no art. 2º deste anexo. (Origem: Res. CIT 29/2017, art. 5º, caput)
 
-### ANEXO V — JUSTIFICATIVA PARA PRESCRIÇÃO DE MEDICAMENTO NÃO PADRONIZADO NO SUS (Origem: Anexo 1 da Res. CIT 29/2017)
+### ANEXO V — JUSTIFICATIVA PARA PRESCRIÇÃO DE MEDICAMENTO NÃO PADRONIZADO NO SUS
+
+(Origem: Anexo 1 da Res. CIT 29/2017)
 
 PREENCHER UM FORMULÁRIO PARA CADA MEDICAMENTO
 
@@ -1978,8 +1983,6 @@ PREENCHER UM FORMULÁRIO PARA CADA MEDICAMENTO
 1.1 Nome do profissional
 
 1.2 ( ) CRM ( ) CRO Estado
-
-<!-- página 38 do PDF -->
 
 2-SOBRE O PACIENTE
 
@@ -2035,7 +2038,13 @@ PREENCHER UM FORMULÁRIO PARA CADA MEDICAMENTO
 
 6-SOBRE O MOTIVO PARA A PRESCRIÇÃO DE MEDICAMENTO NÃO PADRONIZADO
 
-6.1 Marque a alternativa que se aplica ao caso ( ) É o único tratamento existente ( ) as opções existentes no SUS foram usadas e não foram eficazes ( ) as opções disponíveis no SUS são contraindicadas. Por quê?
+6.1 Marque a alternativa que se aplica ao caso
+
+( ) É o único tratamento existente
+
+( ) as opções existentes no SUS foram usadas e não foram eficazes
+
+( ) as opções disponíveis no SUS são contraindicadas. Por quê?
 
 ( ) Outro motivo Especificar
 
@@ -2059,8 +2068,6 @@ PREENCHER UM FORMULÁRIO PARA CADA MEDICAMENTO
 
 Eliminará o risco dessas consequências? ( ) Sim ( ) Não
 
-<!-- página 39 do PDF -->
-
 Justificar
 
 Reduzirá esse risco? ( ) Sim ( ) Não
@@ -2079,7 +2086,9 @@ __________________________________________________
 
 ASSINATURA
 
-### ANEXO VI — DIRETRIZES E ESTRATÉGIAS PARA ELABORAÇÃO DO PLANO DE ENFRENTAMENTO DA MORTALIDADE MATERNA E NA INFÂNCIA (Origem: Anexo 1 da Res. CIT 42/2018)
+### ANEXO VI — DIRETRIZES E ESTRATÉGIAS PARA ELABORAÇÃO DO PLANO DE ENFRENTAMENTO DA MORTALIDADE MATERNA E NA INFÂNCIA
+
+(Origem: Anexo 1 da Res. CIT 42/2018)
 
 DIRETRIZ 1. Saúde Materna e Infantil na Rede de Atenção à Saúde.
 
@@ -2122,8 +2131,6 @@ ESTRATÉGIAS:
 2.2. Fortalecer os Comitês de Prevenção da Morte Materna e Comitês de Prevenção da Mortalidade Infantil, integrados aos Grupos Técnicos de Vigilância do Óbito (arts. 396 a 418, da Portaria de Consolidação nº 1/GM/MS, de 28 de setembro de 2017);
 
 2.3. Avaliar modelos de notificação/acompanhamento de Near Miss na perspectiva de implantar estratégia nacional com enfoque na "segurança do paciente";
-
-<!-- página 40 do PDF -->
 
 2.4. Fortalecer o diagnóstico, atenção e vigilância das anomalias congênitas e a triagem neonatal de modo a promover tratamento oportuno e alta qualificada;
 
@@ -2173,7 +2180,7 @@ ESTRATÉGIAS:
 
 3.8. Apoiar o estabelecimento de identificação periódica de mulheres em idade fértil com risco reprodutivo no território e a garantia do acesso às ações de Saúde Sexual e Saúde Reprodutiva, incluindo a oferta de métodos contraceptivos de longa duração e anticoncepção de emergência;
 
-3.9. Priorizar a atenção em Saúde Sexual e Saúde Reprodutiva para a população adolescente, por meio da elaboração de protocolos, rotinas e fluxos para as ações relacionadas ao planejamento reprodutivo de adolescentes, <!-- página 41 do PDF --> incluindo o componente educativo sistemático, com enfoque de gênero, dos direitos sexuais e direitos reprodutivos e da corresponsabilidade masculina nos eventos sexuais e reprodutivos, respeitando a diversidade sexual;
+3.9. Priorizar a atenção em Saúde Sexual e Saúde Reprodutiva para a população adolescente, por meio da elaboração de protocolos, rotinas e fluxos para as ações relacionadas ao planejamento reprodutivo de adolescentes, incluindo o componente educativo sistemático, com enfoque de gênero, dos direitos sexuais e direitos reprodutivos e da corresponsabilidade masculina nos eventos sexuais e reprodutivos, respeitando a diversidade sexual;
 
 3.10. Ampliar o acesso às testagens rápidas de gravidez, sífilis, HIV e hepatites virais com ações estratégicas para tratamento e acompanhamento do cuidado na Atenção Básica, em todos os territórios, incluindo a população adolescente;
 
@@ -2225,8 +2232,6 @@ DIRETRIZ 4. Educação Permanente em Saúde.
 
 ESTRATÉGIAS:
 
-<!-- página 42 do PDF -->
-
 4.1. Recomendar aos responsáveis pela elaboração dos Planos Estaduais de Educação Permanente na Saúde (Peeps), tendo por base o Objetivo 3 "Saúde e Bem estar" dos Objetivos de Desenvolvimento Sustentável (ODS), e suas respectivas metas de redução da Mortalidade Materna e na Infância, que seja priorizada a temática, atenção integral à saúde materna e infantil;
 
 4.2. Apoiar as ações de divulgação do Manual de Acolhimento e Classificação de Risco (ACR) em Obstetrícia e a metodologia de oficinas para sua implementação, elaborado pela Coordenação Geral da Saúde das Mulheres do Dapes/SAPS/MS;
@@ -2257,7 +2262,9 @@ ESTRATÉGIAS:
 
 5.8. Divulgação das ações desenvolvidas por Unidades da Federação e nacionalmente.
 
-### ANEXO VII — MODELO DE INFORMAÇÃO DO CONJUNTO MÍNIMO DE DADOS (Origem: Anexo 1 da Res. CIT 6/2016)
+### ANEXO VII — MODELO DE INFORMAÇÃO DO CONJUNTO MÍNIMO DE DADOS
+
+(Origem: Anexo 1 da Res. CIT 6/2016)
 
 Modelo de informação do Conjunto Mínimo de Dados
 
@@ -2286,13 +2293,8 @@ coluna 2 - Ocorrência - descreve o número de vezes que o elemento deve/pode ap
 | 2 | [0..1] | Nome completo da mãe | Sequência de caracteres alfanuméricos. |
 | 2 | [1..1] | Sexo | Texto Codificado: Masculino; Feminino; Ignorado. |
 | 2 | [0..1] | Raça/Cor | Texto Codificado conforme IBGE: Branca; Preta; Parda; Amarela; Indígena; Sem Informação. |
-
-<!-- página 43 do PDF -->
-
-2 [1..1] Data de nascimento Data, conforme ISO 8601.
-
+| 2 | [1..1] | Data de nascimento | Data, conforme ISO 8601. |
 | 2 | [0..1] | País de Nascimento | Texto Codificado conforme CADSUS. |
-|---|---|---|---|
 | 2 | [0..1] | Município de Nascimento | Texto Codificado conforme IBGE. |
 | 2 | [0..1] | País de Residência | Texto Codificado conforme CADSUS. |
 | 2 | [0..1] | Município de Residência | Texto Codificado conforme IBGE. |
@@ -2326,7 +2328,9 @@ coluna 2 - Ocorrência - descreve o número de vezes que o elemento deve/pode ap
 | 8 | [0..1] | Estabelecimento Terceiro | Número de CNES válido de um estabelecimento de saúde. |
 | 8 | [0..1] | Identificador Nacional de Equipe | Número de Identificador Nacional de Equipe (INE) válido. |
 
-### ANEXO VIII — MODELO DE INFORMAÇÃO DO CONJUNTO MÍNIMO DE DADOS (Origem: Anexo 1 da Res. CIT 34/2017)
+### ANEXO VIII — MODELO DE INFORMAÇÃO DO CONJUNTO MÍNIMO DE DADOS
+
+(Origem: Anexo 1 da Res. CIT 34/2017)
 
 A Tabela abaixo apresenta os elementos que compõem o modelo de informação do Conjunto Mínimo de Dados da Atenção à Saúde.
 
@@ -2347,8 +2351,6 @@ Coluna 2 (Ocorrência): demonstra a obrigatoriedade e a quantidade de ocorrênci
 Coluna 3 (Seção/Item): descrição do elemento ou de um agrupador de elementos (seção).
 
 Coluna 4 (Tipo de Dados): demonstra a forma de representar o elemento.
-
-<!-- página 44 do PDF -->
 
 Coluna 5 (Conceito/Observações): conceitua ou esclarece a forma de utilizar o elemento.
 
@@ -2381,12 +2383,8 @@ Coluna 5 (Conceito/Observações): conceitua ou esclarece a forma de utilizar o 
 | 2 | [1..N] | Terminologia que descreve o problema/diagnóstico | Texto codificado conforme OID | Identificador da terminologia que será utilizada para informar os problemas/diagnósticos avaliados. |
 | 3 | [1..1] | Versão da terminologia | Caracteres numéricos representando uma data em formato YYYYMMDD | Identificador da edição da terminologia utilizada para descrever o problema/diagnóstico no contato assistencial. |
 | 4 | [1..N] | Problema/Diagnóstico | Texto codificado por terminologia externa |  |
-
-5 [1..1] Indicador de presença na Texto Codificado: Sim; Não; Identifica se o problema/diagnóstico é previamente <!-- página 45 do PDF --> admissão Desconhecido conhecido na admissão do indivíduo para o contato assistencial.
-
-| 5 | [1..1] |  |  | Condição estabelecida após estudo de forma a esclarecer qual o mais importante ou principal motivo responsável pela demanda do contato assistencial. O diagnóstico primário reflete achados clínicos descobertos durante a permanência do indivíduo no estabelecimento de saúde, podendo portanto ser diferente do diagnóstico de admissão. (PRT. nº 1.324/SAS/MS/2014). |
-|---|---|---|---|---|
-|  |  | Categoria do diagnóstico | Texto Codificado: Principal; Secundário |  |
+| 5 | [1..1] | Indicador de presença na admissão | Texto Codificado: Sim; Não; Desconhecido | Identifica se o problema/diagnóstico é previamente conhecido na admissão do indivíduo para o contato assistencial. |
+| 5 | [1..1] | Categoria do diagnóstico | Texto Codificado: Principal; Secundário | Condição estabelecida após estudo de forma a esclarecer qual o mais importante ou principal motivo responsável pela demanda do contato assistencial. O diagnóstico primário reflete achados clínicos descobertos durante a permanência do indivíduo no estabelecimento de saúde, podendo portanto ser diferente do diagnóstico de admissão. (PRT. nº 1.324/SAS/MS/2014). |
 | 1 | [1..1] | Procedimento(s) Realizado(s) |  |  |
 | 2 | [1..N] | Financiamento | Texto codificado | Terminologia que descreve o agente, instituição ou entidade responsável por custear as ações e serviços de saúde. |
 | 3 | [1..N] | Terminologia que descreve o procedimento realizado | Texto codificado conforme OID | Identificador da terminologia que será utilizada para informar o(s) procedimento(s) realizado(s). |
@@ -2400,7 +2398,9 @@ Coluna 5 (Conceito/Observações): conceitua ou esclarece a forma de utilizar o 
 | 8 | [0..1] | Estabelecimento de saúde terceiro | Número de CNES | Número válido de um estabelecimento de saúde que identifica o serviço terceiro do estabelecimento de saúde do contato assistencial. |
 | 8 | [0..1] | Equipe de saúde | Número do Identificador Nacional de Equipe (INE) | Número válido do INE no CNES do estabelecimento de saúde ou do terceiro que realizou o procedimento e que identifica um conjunto de profissionais de saúde destinado a um contato assistencial |
 
-### ANEXO IX — MODELO DE INFORMAÇÃO - SUMÁRIO DE ALTA (Origem: Anexo A da Res. CIT 33/2017)
+### ANEXO IX — MODELO DE INFORMAÇÃO - SUMÁRIO DE ALTA
+
+(Origem: Anexo A da Res. CIT 33/2017)
 
 Introdução
 
@@ -2417,8 +2417,6 @@ A Joint Commission International (JCI) ressalta que o sumário também pode ser 
 Estabelecer a estrutura do modelo de informação do Sumário de Alta, no intuito de estabelecer consenso nacional sobre os dados indispensáveis à continuidade do cuidado pós alta do indivíduo.
 
 1.1 Objetivos específicos
-
-<!-- página 46 do PDF -->
 
 - Garantir que um conjunto mínimo de informações clínicas padronizadas possa ser encaminhado e processado para múltiplos sistemas de informação em saúde, apoiando a comunicação entre os diversos níveis de atenção e subsidiando a continuidade do cuidado do indivíduo;
 
@@ -2486,8 +2484,6 @@ Determinação da natureza de uma doença ou estado, ou a diferenciação entre 
 
 Diagnóstico principal
 
-<!-- página 47 do PDF -->
-
 É a condição estabelecida após estudo de forma a esclarecer qual o mais importante ou principal motivo responsável pela demanda do contato assistencial. O diagnóstico principal reflete achados clínicos descobertos durante a permanência do indivíduo no estabelecimento de saúde, podendo, portanto, ser diferente do diagnóstico de admissão.
 
 Efeitos adversos
@@ -2547,8 +2543,6 @@ Procedimento em saúde
 Atividade sistemática dirigida a, ou realizada em um indivíduo com o objetivo de rastrear, monitorar, prevenir, diagnosticar, tratar a doença ou reabilitar o indivíduo.
 
 Procedimento diagnóstico
-
-<!-- página 48 do PDF -->
 
 Métodos, procedimentos e ensaios feitos para diagnosticar doenças, distúrbios ou incapacidades de função.
 
@@ -2615,8 +2609,6 @@ Melhorar a qualidade da atenção em saúde e a segurança para o indivíduo com
 
 Contribuir para reduzir o número de reinternações evitáveis;
 
-<!-- página 49 do PDF -->
-
 Garantir que um conjunto mínimo de informações clínicas padronizadas possa ser encaminhado e processado para múltiplos sistemas de informações em saúde, tais como prontuários eletrônicos dos indivíduos, registros eletrônicos em saúde e outros sistemas que utilizam as informações clínicas como insumos em seus processos de trabalho, facilitando a agregação e análise desses dados para tomada de decisão e produção de conhecimento;
 
 Reduzir o custo com entradas manuais, integrações, mapeamento de sistemas independentes e manutenção dos sistemas de informação em saúde;
@@ -2668,15 +2660,8 @@ Tabela 1 - Modelo de informação do sumário de alta
 |  |  |  | Unidade prisional ou congêneresUnidade socioeducativa |  |
 |  |  |  | No próprio estabelecimentoOutros |  |
 | 2 | [0..1] | Estabelecimento de Saúde | Caracteres numéricos | CNES válido.Número de identificação no CNES do estabelecimento de saúde que realizou o atendimento. |
-
-2 [1..1] Procedência Texto codificado:Ordem Identifica o serviço que
-
-<!-- página 50 do PDF -->
-
-JudicialRetornoDemanda espontâneaDemanda referenciada encaminhou o indivíduo ou a sua iniciativa/de seu responsável na busca pelo acesso ao serviço de saúde.
-
+| 2 | [1..1] | Procedência | Texto codificado:Ordem JudicialRetornoDemanda espontâneaDemanda referenciada | Identifica o serviço que encaminhou o indivíduo ou a sua iniciativa/de seu responsável na busca pelo acesso ao serviço de saúde. |
 | 2 | [0..1] | Identificação da equipe de saúde | Caracteres numéricos | Número válido do Identificador Nacional de Equipe (INE) no CNES. |
-|---|---|---|---|---|
 | 2 | [1..1] | Caráter da internação | Texto codificado:EletivaUrgência | Identifica a internação de acordo com a prioridade de sua realização. |
 | 2 | [1..1] | Data e hora da internação | Data e hora. | Conforme ISO 8601. Data e hora da aceitação do indivíduo para início da internação. |
 | 2 | [1..1] | Modalidade assistencial | Texto codificado:Atenção DomiciliarAtenção HospitalarAtenção Intermediária Atenção Psicossocial | Classificação do contato com o serviço de saúde de acordo com as especificidades do modo, local e duração do atendimento. |
@@ -2699,13 +2684,8 @@ JudicialRetornoDemanda espontâneaDemanda referenciada encaminhou o indivíduo o
 | 2 | [1..1] | Status da restrição funcional ou incapacidade | Texto codificado:AtivoInativo |  |
 | 1 | [1..1] | Procedimento (s) realizado (s) ou solicitado (s) |  |  |
 | 2 | [1..1] | Terminologia que descreve o procedimento | Identificador único do objeto | Identificador da terminologia que será utilizada para informar o(s) procedimento(s) realizado(s) |
-
-2 [1..1] Nome e versão da terminologia que descreve
-
-Texto livre Identificador da edição da terminologia utilizada para o procedimento <!-- página 51 do PDF --> descrever o procedimento realizado.
-
+| 2 | [1..1] | Nome e versão da terminologia que descreve o procedimento | Texto livre | Identificador da edição da terminologia utilizada para descrever o procedimento realizado. |
 | 2 | [1..N] | Procedimentos |  |  |
-|---|---|---|---|---|
 | 3 | [1..1] | Procedimento | Texto codificado por terminologia externa: SIGTAP, CBHPM ou Tuss | Ação de saúde realizada no indivíduo durante o atendimento. |
 | 3 | [1..1] | Status do procedimento | Texto codificado:Concluído |  |
 |  |  |  | SuspensoSolicitado |  |
@@ -2720,7 +2700,9 @@ Texto livre Identificador da edição da terminologia utilizada para o procedime
 | 3 | [0..1] | Grau de certeza | Texto codificado:ConfirmadoResolvido |  |
 |  |  |  | RefutadoSuspeito |  |
 | 3 | [0..1] | Criticidade | Texto codificado:AltaBaixaIndeterminada | Uma indicação do potencial de danos nos órgãos críticos do sistema ou consequência de ameaça à vida. |
+
 | 3 | [0..1] | Data/hora da instalação da reação adversa | ISO 8601 |  |
+|---|---|---|---|---|
 | 3 | [0..1] | Evolução da alergia/reação adversa | Texto livre |  |
 | 1 | [1..1] | Prescrição da alta |  |  |
 | 2 | [0..1] | Lista de medicamentos da alta (estruturada) |  |  |
@@ -2739,13 +2721,8 @@ Texto livre Identificador da edição da terminologia utilizada para o procedime
 | 2 | [0..1] | Medicamentos prescritos na alta (não estruturado) |  |  |
 | 3 | [1..1] | Descrição da prescrição | Texto livre |  |
 | 1 | [0..1] | Plano de cuidados, instruções e recomendações (na alta) |  |  |
-
-2 [1..1] Descrição do plano de cuidados, instruções e
-
-Texto livre <!-- página 52 do PDF --> recomendações
-
+| 2 | [1..1] | Descrição do plano de cuidados, instruções e recomendações | Texto livre |  |
 | 1 | [1..1] | Informações da alta |  |  |
-|---|---|---|---|---|
 | 2 | [1..1] | Data e hora da saída da internação | Data e hora | Conforme ISO 8601.Data e hora da saída do indivíduo da internação. |
 | 2 | [1..1] | Desfecho da internação | Texto codificado:Alta clínicaAlta voluntária | Caracteriza o motivo de conclusão da internação. |
 |  |  |  | EncaminhamentoEvasãoÓbitoOrdem Judicial |  |
@@ -2763,7 +2740,9 @@ Texto livre <!-- página 52 do PDF --> recomendações
 
 RESOLUÇÃO DE CONSOLIDAÇÃO CIT N° 1, DE 30 DE MARÇO DE 2021
 
-### ANEXO X — MODELO DE INFORMAÇÃO - REGISTRO DE ATENDIMENTO CLÍNICO (Origem: Anexo B da Res. CIT 33/2017)
+### ANEXO X — MODELO DE INFORMAÇÃO - REGISTRO DE ATENDIMENTO CLÍNICO
+
+(Origem: Anexo B da Res. CIT 33/2017)
 
 Introdução
 
@@ -2790,8 +2769,6 @@ Objetivos específicos
 - Facilitar a agregação e a análise de dados para tomada de decisão e produção de conhecimento.
 
 2 Escopo
-
-<!-- página 53 do PDF -->
 
 Esta resolução estabelece o conjunto de informações que fazem parte do Registro de Atendimento Clínico, documento que visa a comunicar à equipe profissional responsável pela continuidade da assistência ao indivíduo as informações clínicas mais relevantes de um episódio de cuidado.
 
@@ -2852,8 +2829,6 @@ Diagnóstico principal
 Efeitos adversos
 
 Reações ou complicações de procedimentos diagnósticos, terapêuticos, profiláticos, anestésicos, cirúrgicos e outros, exclui contraindicações para os quais são usados.
-
-<!-- página 54 do PDF -->
 
 Estabelecimento de saúde
 
@@ -2919,8 +2894,6 @@ Procedimentos com interesse no tratamento curativo ou preventivo de doença.
 
 Procedimento cirúrgico
 
-<!-- página 55 do PDF -->
-
 Operações conduzidas para correção de deformidades e defeitos, reparos de lesões, diagnóstico e cura de certas doenças.
 
 Profissional de saúde
@@ -2980,8 +2953,6 @@ Garantir que um conjunto mínimo de informações clínicas padronizadas possa s
 
 Reduzir o custo com entradas manuais, integrações, mapeamento de sistemas independentes e manutenção dos sistemas de informação em saúde;
 
-<!-- página 56 do PDF -->
-
 Prover aos desenvolvedores a especificação do conjunto de dados, mensagens de interface padronizada para a comunicação do atendimento clínico, reduzindo o tempo entre o desenvolvimento e implantação da comunicação do registro de atendimento clínico;
 
 Promover a simplificação e padronização das comunicações sobre os eventos de saúde entre os diversos envolvidos na atenção à saúde;
@@ -3036,15 +3007,8 @@ Tabela 1 - Modelo de informação do Registro de Atendimento Clínico
 | 2 | [0..1] | Identificação da equipe de saúde | Caracteres numéricos. | Número válido do Identificador Nacional de Equipe (INE) no CNES. |
 | 2 | [1..1] | Data e hora do atendimento | Data e hora | Conforme ISO 8601. Data e hora da aceitação do indivíduo para início do atendimento. |
 | 2 | [1..1] | Modalidade assistencial | Texto codificado:Atenção BásicaAmbulatorialEspecializadaAtenção Domiciliar | Classificação do contato com o serviço de saúde de acordo com as especificidades do modo, local e duração do atendimento. |
-
-<!-- página 57 do PDF -->
-
-Atenção PsicossocialAtenção à
-
-Urgência/Emergência
-
+|  |  |  | Atenção PsicossocialAtenção à Urgência/Emergência |  |
 | 2 | [1..1] | Caráter de atendimento | Texto codificado:Consulta agendadaConsulta agendada programada: cuidado continuado | Identifica o contato assistencial de acordo com a prioridade de sua realização. |
-|---|---|---|---|---|
 |  |  |  | Demanda espontânea (DE): consulta no dia |  |
 |  |  |  | Demanda espontânea (DE): atendimento de urgência |  |
 | 2 | [1..1] | Profissionais do atendimento |  |  |
@@ -3088,16 +3052,11 @@ Urgência/Emergência
 
 RESOLUÇÃO DE CONSOLIDAÇÃO CIT N° 1, DE 30 DE MARÇO DE 2021
 
-| 1 | [0..1] | Plano de cuidados, instruções e recomendações (na alta) |  |
-|---|---|---|---|
-| 2 | [1..1] | Descrição do plano de cuidados, instruções e recomendações | Texto livre |
-
-<!-- página 58 do PDF -->
-
-1 [0..1] Dados do desfecho
-
-| 2 | [0..1] | Desfecho | Texto codificado: Alta Clínica; Encaminhamento; Transferência; Retorno; | Caracteriza o motivo de conclusão do atendimento. |
+| 1 | [0..1] | Plano de cuidados, instruções e recomendações (na alta) |  |  |
 |---|---|---|---|---|
+| 2 | [1..1] | Descrição do plano de cuidados, instruções e recomendações | Texto livre |  |
+| 1 | [0..1] | Dados do desfecho |  |  |
+| 2 | [0..1] | Desfecho | Texto codificado: Alta Clínica; Encaminhamento; Transferência; Retorno; | Caracteriza o motivo de conclusão do atendimento. |
 |  |  |  | Alta Voluntária; Ordem Judicial; Evasão;Óbito; Permanência |  |
 | 2 | [0..1] | Outras informações | Texto livre |  |
 | 1 | [0..N] | Anexos com os Resultados de Exames |  |  |
@@ -3105,15 +3064,16 @@ RESOLUÇÃO DE CONSOLIDAÇÃO CIT N° 1, DE 30 DE MARÇO DE 2021
 | 1 | [0..1] | Informações Adicionais/Complementares |  |  |
 | 2 | [1..1] | Descrição das informações | Texto livre |  |
 
-### ANEXO XI — TECNOLOGIAS DE MONITORAMENTO DE INFESTAÇÃO (Origem: Anexo I da Res. CIT 12/2017)
+### ANEXO XI — TECNOLOGIAS DE MONITORAMENTO DE INFESTAÇÃO
 
-|  |  |  | Tecnologias de monitoramento de infestação |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|
-| Estado: |  |  | Ovitrampa |  | Larvi-trampa | Armadilhas para mosquito adulto (3) |  | Observações |
-| Código IBGE | Município |  |  |  |  |  |  |  |
-|  |  | IPO (% ovitrampa | positivas) (1) | IDO (Num. Ovos por armadilha positiva) (2) | % Larvitrampas positiva |  |  |  |
+(Origem: Anexo I da Res. CIT 12/2017)
 
-(1) - Índice de Positividade de Ovos; (2) Índice de Densidade de Ovos; (3) Tipo de armadilha e indicador obtido
+| Tecnologias de monitoramento de infestação |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| Estado: |  | Ovitrampa |  | Larvi-trampa | Armadilhas para mosquito adulto (3) |  | Observações |
+| Código IBGE | Município |  |  |  |  |  |  |
+|  |  | IPO (% ovitrampa positivas) (1) | IDO (Num. Ovos por armadilha positiva) (2) | % Larvitrampas positiva |  |  |  |
+| (1) - Índice de Positividade de Ovos; (2) Índice de Densidade de Ovos; (3) Tipo de armadilha e indicador obtido |  |  |  |  |  |  |  |
 
 ---
 
@@ -3121,8 +3081,8 @@ RESOLUÇÃO DE CONSOLIDAÇÃO CIT N° 1, DE 30 DE MARÇO DE 2021
 
 ## Resultado da Conversão
 
-- Total de páginas identificadas: 58
-- Total de páginas processadas: 58
+- Total de páginas identificadas: 69
+- Total de páginas processadas: 69
 - OCR utilizado: Não
 - Falhas de leitura: Não
 - Conteúdo parcialmente recuperado: Não

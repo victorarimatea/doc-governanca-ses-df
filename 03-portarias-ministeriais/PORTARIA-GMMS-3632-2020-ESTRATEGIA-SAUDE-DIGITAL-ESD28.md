@@ -39,7 +39,7 @@ versao_transcricao: '2.0'
 - **Retirado do corpo:** advertência do topo ("ADVERTÊNCIA" / "Este texto não substitui o publicado no Diário Oficial da União") e linha final do Saúde Legis. Brasão no topo registrado por marcador.
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); TÍTULO, LIVRO e ANEXO com `###`, CAPÍTULO com `####`, Seção com `#####` e Subseção com `######`, com o nome reunido por travessão (D11). Sem marcadores de página.
 - **Versão 2.0:** refeita em 29/11/2026 na revisão da Trilha M, no lugar da versão 1.2. Texto igual ao da versão anterior, que tinha "Ministério da Saúde" com letras perdidas por erro de codificação ("Minist rio da Sa de").
-- **Conferência:** palavra a palavra. o PDF (sem a advertência e a linha final) e a transcrição têm 685 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem a advertência e a linha final) e a transcrição têm 685 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

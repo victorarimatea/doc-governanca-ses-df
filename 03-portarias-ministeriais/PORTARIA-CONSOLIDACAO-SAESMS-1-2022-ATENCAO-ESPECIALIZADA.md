@@ -41,7 +41,7 @@ versao_transcricao: '2.0'
 - **Texto compilado:** 1.666 trechos riscados e 363 anotações datadas de alteração, inclusão ou revogação, a mais recente da Portaria GM/MS nº 6.100, de 17/12/2024. As notas "(Origem: …)" (1.422) ficam no texto.
 - **Imagens:** a página traz duas imagens do DOU ("sus01" e "sus02", do Anexo 1 da PRT SAS/MS 496/2006). A primeira, a Ficha da Programação Físico-Orçamentária (FPO) do SIA/SUS, foi guardada em `assets/PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA/p333-figura-1.jpg` (página 333 do PDF) e ligada ao marcador; a segunda não carregou na página nem no endereço do DOU (resposta 404) e ficou só com o marcador.
 - **Versão 2.0:** refeita em 29/11/2026 na revisão da Trilha M, no lugar da versão 1.0. A versão anterior foi feita do texto publicado no DOU de 31/03/2022, sem as alterações posteriores (cerca de 24 mil palavras a menos, entre redações novas e trechos revogados).
-- **Conferência:** palavra a palavra. o PDF (sem a advertência e a linha final) e a transcrição têm 161.344 palavras cada. sem nenhuma faltando ou sobrando; o texto alternativo "sus02" da imagem que não carregou aparece no PDF e foi descontado.
+- **Conferência:** palavra a palavra, o PDF (sem a advertência e a linha final) e a transcrição têm 161.344 palavras cada, sem nenhuma faltando ou sobrando; o texto alternativo "sus02" da imagem que não carregou aparece no PDF e foi descontado.
 
 ---
 

@@ -40,7 +40,7 @@ versao_transcricao: '2.0'
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); TÍTULO, LIVRO e ANEXO com `###`, CAPÍTULO com `####`, Seção com `#####` e Subseção com `######`, com o nome reunido por travessão (D11) — 3 títulos; 56 tabelas em Markdown, com as células mescladas distribuídas na grade. Sem marcadores de página.
 - **Anexos:** 56 tabelas (valores por estado e por macrorregião e município); as linhas de soma da página ("Soma") ficam como na página.
 - **Versão 2.0:** refeita em 29/11/2026 na revisão da Trilha M, no lugar da versão 1.2. A versão anterior foi feita do PDF do DOU, sem reflow das linhas e com cerca de 1.330 valores do Anexo II ausentes (marcados N/I) por limitação de leitura da coluna direita; os anexos agora vêm completos, das tabelas da página.
-- **Conferência:** palavra a palavra. o PDF (sem a advertência e a linha final) e a transcrição têm 57.842 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem a advertência e a linha final) e a transcrição têm 57.842 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 
