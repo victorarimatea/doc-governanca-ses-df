@@ -1,6 +1,6 @@
 ---
 id_documento: IMDRF-SAMD-RISK-CATEGORIZATION-2014
-titulo: "Software como Dispositivo Médico": Possível Estrutura para Categorização de Risco e Considerações Correspondentes
+titulo: '"Software como Dispositivo Médico": Possível Estrutura para Categorização de Risco e Considerações Correspondentes'
 tipo_documental: Documento Técnico Final — International Medical Device Regulators Forum
 instituicao_origem: International Medical Device Regulators Forum (IMDRF)
 autor: IMDRF Software as a Medical Device (SaMD) Working Group
@@ -10,11 +10,11 @@ idioma: Português (Brasil)
 idioma_original: Inglês (EN)
 versao_idioma: Tradução integral PT-BR
 documento_par: IMDRF-SAMD-RISK-CATEGORIZATION-2014-EN.md
-status_documental: Vigente
+status_documental: 'Vigente — complementado, sem substituição, pelo documento IMDRF/SaMD WG/N81 FINAL:2025 (Characterization Considerations for Medical Device Software and Software-Specific Risk, janeiro de 2025)'
 arquivo_original: IMDRF - SaMD - RISK CATEGORIZATION.pdf
 fonte_externa: https://www.imdrf.org/sites/default/files/docs/imdrf/final/technical/imdrf-tech-140918-samd-framework-risk-categorization-141013.pdf
 data_transcricao: 2026-05-31
-versao_transcricao: 1.0
+versao_transcricao: 1.1
 ---
 
 # Ficha Técnica Documental
@@ -35,13 +35,14 @@ versao_transcricao: 1.0
 | Número de Páginas | 30 |
 | Nome do Arquivo Original | IMDRF - SaMD - RISK CATEGORIZATION.pdf |
 | Link Externo de Acesso | https://www.imdrf.org/sites/default/files/docs/imdrf/final/technical/imdrf-tech-140918-samd-framework-risk-categorization-141013.pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
 # Observações da Conversão
 
 Tradução integral para o Português do Brasil do documento original em inglês IMDRF/SaMD WG/N12FINAL:2014. A tradução preserva a estrutura, numeração de seções, notas de rodapé e exemplos do documento original. Termos técnicos consolidados no campo regulatório de dispositivos médicos de software foram mantidos conforme o uso estabelecido pela ANVISA e pela literatura regulatória nacional. Documento complementar ao IMDRF/SaMD WG/N10FINAL:2013 (Definições-Chave). Diretamente referenciado pela RDC ANVISA nº 657/2022. Documento par em EN: IMDRF-SAMD-RISK-CATEGORIZATION-2014-EN.md.
+- **Versão 1.1 (29/11/2026):** o cabeçalho YAML passou a ter os valores com dois-pontos entre aspas (antes não era lido por leitores de YAML); o texto não mudou. Na revisão da Trilha M, conferido no portal do IMDRF que o N12 continua publicado e foi complementado pelo N81 (janeiro de 2025), que trata da caracterização de risco de todo software médico e não substitui as quatro categorias do N12.
 
 ---
 

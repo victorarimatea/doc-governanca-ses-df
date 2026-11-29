@@ -1,51 +1,52 @@
 ---
-id_documento: RESOLUCAO-CFM-2227-2018
-titulo: "Resolução CFM nº 2.227/2018 — Define e disciplina a telemedicina como forma de prestação de serviços médicos mediados por tecnologias"
-tipo_documental: Resolução
-instituicao_origem: "Conselho Federal de Medicina (CFM)"
-autor: "Carlos Vital Tavares Corrêa Lima (Presidente); Henrique Batista e Silva (Secretário-geral); Aldemir Humberto Soares (Conselheiro-relator)"
-data_criacao: "2018-12-13"
-data_publicacao: "2019-02-06"
-idioma: "pt-BR"
-status_documental: "REVOGADA"
-revogacao:
-  tipo: total
-  instrumento: "Resolução CFM nº 2.228/2019"
-  data_revogacao: "Não identificada"
-arquivo_original: "RESOLUÇÃO CFM Nº 2227 DE 2018.pdf"
-fonte_externa: "https://www.cfm.org.br/index.php?option=com_resolucoes&task=busca&tipo=R&numero=2227&ano=2018"
-data_transcricao: "2026-05-31"
-versao_transcricao: "1.1"
+id_documento: RESOLUCAO-CFM-2227-2018-TELEMEDICINA
+titulo: Resolução CFM nº 2.227, de 13 de dezembro de 2018 — Define e disciplina a telemedicina como forma de prestação de serviços médicos mediados por tecnologias
+tipo_documental: Resolução CFM
+instituicao_origem: Conselho Federal de Medicina
+autor: Conselho Federal de Medicina
+data_criacao: '2018-12-13'
+data_publicacao: '2019-02-06'
+idioma: Português (Brasil)
+status_documental: Revogada pela Resolução CFM nº 2.228/2019
+arquivo_original: RESOLUCAO-CFM-2227-2018-TELEMEDICINA.pdf
+fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2227_2018.pdf
+data_transcricao: '2026-11-29'
+versao_transcricao: '2.0'
 ---
 
 # Ficha Técnica Documental
 
 | Campo | Valor |
 |---|---|
-| Título do Documento | Resolução CFM nº 2.227/2018 |
-| Tipo Documental | Resolução |
-| Instituição de Origem | Conselho Federal de Medicina (CFM) |
-| Autor(es) | Carlos Vital Tavares Corrêa Lima (Presidente); Henrique Batista e Silva (Secretário-geral); Aldemir Humberto Soares (Conselheiro-relator) |
-| Data de Criação | 13 de dezembro de 2018 |
-| Data de Publicação | 6 de fevereiro de 2019 (D.O.U., Seção I, p. 58) |
-| Data de Transcrição | 31 de maio de 2026 |
+| Título do Documento | Resolução CFM nº 2.227, de 13 de dezembro de 2018 — Define e disciplina a telemedicina como forma de prestação de serviços médicos mediados por tecnologias |
+| Tipo Documental | Resolução CFM |
+| Instituição de Origem | Conselho Federal de Medicina |
+| Autor(es) | Conselho Federal de Medicina |
+| Data de Criação | 2018-12-13 |
+| Data de Publicação | 2019-02-06 (DOU, Seção I, p. 58) |
+| Data de Transcrição | 2026-11-29 |
 | Idioma | Português (Brasil) |
 | Número de Páginas | 8 |
-| Nome do Arquivo Original | RESOLUÇÃO CFM Nº 2227 DE 2018.pdf |
-| Link Externo de Acesso | https://www.cfm.org.br/index.php?option=com_resolucoes&task=busca&tipo=R&numero=2227&ano=2018 |
-| Versão da Transcrição | 1.1 |
+| Nome do Arquivo Original | RESOLUCAO-CFM-2227-2018-TELEMEDICINA.pdf |
+| Link Externo de Acesso | https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2227_2018.pdf |
+| Versão da Transcrição | 2.0 |
 
 ---
 
 # Observações da Conversão
 
-PDF extraído do portal do Conselho Federal de Medicina (portalmedico.org.br), processado localmente. As 8 páginas referem-se ao PDF processado. Extração por blocos com detecção de estrutura jurídica e reflow intra-bloco. Cabeçalho CFM (SGAS 915 Lote 72...) filtrado — presente em todas as páginas. O marcador CONSIDERANDO foi adicionado ao LEGAL_STRUCT do pipeline para garantir a separação correta dos fundamentos do preâmbulo. A data de assinatura está no formato "Brasília, DF, 13 de dezembro de 2018." — o verificador automático de assinatura emitirá ALERTA esperado por não corresponder ao padrão "Brasília, DD de Mês de AAAA". O documento está integralmente REVOGADO pela Resolução CFM nº 2.228/2019, conforme indicado no original. Conteúdo preservado para fins de auditoria histórica e pesquisa da evolução normativa.
+- **Fonte:** PDF publicado pelo Conselho Federal de Medicina no sistema de normas (https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2227_2018.pdf), baixado em 29/11/2026, às 14h05 (horário de Brasília); gerado no Microsoft Word em 06/02/2025 (metadados do arquivo). Não é o fac-símile do DOU.
+- **Publicação:** DOU de 06/02/2019, Seção I, p. 58, conforme a linha abaixo do título.
+- **Retirado do corpo:** rodapé de endereço do CFM em todas as páginas ("SGAS 915 Lote 72 | CEP: 70390-150 | Brasília-DF | FONE: (61) 3445 5900 | FAX: (61) 3346 0231| http://www.portalmedico.org.br") e o logotipo do topo de cada página.
+- **Revogação:** o PDF traz, abaixo da publicação, "REVOGADA" e "Resolução CFM nº 2.228/2019" (em `RESOLUCAO-CFM-2228-2019-REVOGA-RES-2227-2018.md`); mantidos no corpo. O texto não está riscado.
+- **Hífen no fim da linha:** o PDF foi gerado no Word, que não divide palavras; o hífen no fim da linha é real e foi mantido ("off-line", "médico-paciente"). A versão anterior apagava esse hífen.
+- **Versão 2.0:** refeita em 29/11/2026 na revisão de conformidade (Trilha M), no lugar da versão 1.1, de 31/05/2026, feita antes da conferência palavra a palavra da skill.
+- **Método:** extração por linhas com PyMuPDF (`get_text("rawdict")`, caractere a caractere); parágrafo novo pelo início em negrito (CONSIDERANDO, Art., Parágrafo, §), por marcador de inciso ou alínea, pela linha anterior curta ou pelo recuo depois de linha curta; pedaços de linha justificada reunidos; texto riscado detectado pelo traço desenhado sobre as letras e marcado com `~~ ~~` (D9). "EXPOSIÇÃO DE MOTIVOS" com `###` (D11). Duas "tabelas" que o detector achou nas páginas 5 e 8 são texto comum e ficaram como texto. As assinaturas em duas colunas foram transcritas por coluna (nome e cargo).
+- **Conferência:** palavra a palavra, o PDF (sem o rodapé) e a transcrição têm 3.146 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 
 # Conteúdo Integral Transcrito
-
-> **Nota de status:** Este documento encontra-se integralmente **REVOGADO** pela Resolução CFM nº 2.228/2019. Conteúdo preservado para fins de auditoria histórica e pesquisa da evolução normativa.
 
 RESOLUÇÃO CFM nº 2.227/2018
 
@@ -101,7 +102,7 @@ RESOLVE:
 
 Art. 1º Definir a telemedicina como o exercício da medicina mediado por tecnologias para fins de assistência, educação, pesquisa, prevenção de doenças e lesões e promoção de saúde.
 
-Art. 2º A telemedicina e a teleassistência médica, em tempo real on-line (síncrona) ou offline (assíncrona), por multimeios em tecnologia, é permitida dentro do território nacional, nos termos desta resolução.
+Art. 2º A telemedicina e a teleassistência médica, em tempo real on-line (síncrona) ou off-line (assíncrona), por multimeios em tecnologia, é permitida dentro do território nacional, nos termos desta resolução.
 
 Art. 3º Nos serviços prestados por telemedicina, os dados e imagens dos pacientes devem trafegar na rede mundial de computadores (internet) com infraestrutura, gerenciamento de riscos e requisitos obrigatórios para assegurar o registro digital apropriado e seguro, obedecendo às normas do CFM pertinentes a guarda, manuseio, integridade, veracidade, confidencialidade, privacidade e garantia do sigilo profissional das informações.
 
@@ -287,13 +288,13 @@ Brasília, DF, 13 de dezembro de 2018.
 
 CARLOS VITAL TAVARES CORRÊA LIMA
 
-HENRIQUE BATISTA E SILVA
-
 Presidente
+
+HENRIQUE BATISTA E SILVA
 
 Secretário-geral
 
-EXPOSIÇÃO DE MOTIVOS DA RESOLUÇÃO CFM Nº 2.227/2018
+### EXPOSIÇÃO DE MOTIVOS DA RESOLUÇÃO CFM Nº 2.227/2018
 
 A telemedicina foi originalmente criada como uma forma de atender pacientes situados em locais remotos, longe das instituições de saúde ou em áreas com escassez de profissionais médicos. Enquanto ela ainda é usada para resolver esses tipos de problemas, ao mesmo tempo vem se tornando cada vez mais uma ferramenta para cuidados médicos.
 
@@ -307,11 +308,11 @@ O impacto da ascensão da telemedicina com o crescente e variável número de ap
 
 O uso da telemedicina possibilita a verificação pontual da resposta do paciente ao tratamento introduzido, permitindo ao médico personalizar o tratamento, intervir em tempo hábil e reduzir o número de visitas de acompanhamento. Além disso, o monitoramento constante reduz a frequência de admissões relacionadas ao início de situações críticas que, se identificadas prontamente, podem ser controladas dentro dos limites esperados, sem ter que forçar o paciente a procurar uma sala de emergência. Isto contribui para melhorar a qualidade de vida dos pacientes e suas famílias e reduzir os custos da assistência de saúde.
 
-Segundo a Federation of State Medical Boards (FSMB) dos Estados Unidos, a saúde e o bemestar dos pacientes dependem de um esforço colaborativo entre o médico e o paciente. A relação entre médico e paciente é complexa e baseia-se na compreensão mútua da responsabilidade compartilhada pelos cuidados com a saúde do paciente. A FSMB reconhece que embora possa ser difícil em algumas circunstâncias definir com precisão o início da relação médico-paciente, particularmente quando o médico e o paciente estão em locais distintos, ela tende a começar quando um indivíduo com uma questão relacionada à saúde procura um médico que possa prestar assistência. O relacionamento será claramente estabelecido quando o médico concordar em realizar o diagnóstico e tratamento do paciente e o paciente concordar em ser tratado.
+Segundo a Federation of State Medical Boards (FSMB) dos Estados Unidos, a saúde e o bem-estar dos pacientes dependem de um esforço colaborativo entre o médico e o paciente. A relação entre médico e paciente é complexa e baseia-se na compreensão mútua da responsabilidade compartilhada pelos cuidados com a saúde do paciente. A FSMB reconhece que embora possa ser difícil em algumas circunstâncias definir com precisão o início da relação médico-paciente, particularmente quando o médico e o paciente estão em locais distintos, ela tende a começar quando um indivíduo com uma questão relacionada à saúde procura um médico que possa prestar assistência. O relacionamento será claramente estabelecido quando o médico concordar em realizar o diagnóstico e tratamento do paciente e o paciente concordar em ser tratado.
 
 Nos tempos atuais, é importante registrar que a telemedicina é a ferramenta com maior potencial para agregar novas soluções em saúde e que muitos dos procedimentos e atendimentos presenciais poderão ser substituídos por interações intermediadas por tecnologias. Porém, não se deve esperar que se torne um remédio para todos os problemas de assistência à saúde.
 
-Os mesmos problemas éticos que podem ser encontrados no atendimento pessoal estão presentes na telemedicina. Se os médicos se concentrarem em manter uma boa relação médicopaciente, proteger a privacidade do paciente, promover a equidade no acesso e no tratamento e buscar os melhores resultados possíveis, a telemedicina pode melhorar a prática médica e o cuidado ao paciente.
+Os mesmos problemas éticos que podem ser encontrados no atendimento pessoal estão presentes na telemedicina. Se os médicos se concentrarem em manter uma boa relação médico-paciente, proteger a privacidade do paciente, promover a equidade no acesso e no tratamento e buscar os melhores resultados possíveis, a telemedicina pode melhorar a prática médica e o cuidado ao paciente.
 
 Mesmo sabendo que o conhecimento sobre telemedicina ainda se encontra em evolução, devido ao contínuo aparecimento de tecnologias, o estágio atual já recomenda a atualização dos atos normativos que estabelecem balizas éticas para suas aplicações.
 
@@ -327,8 +328,8 @@ Conselheiro-relator
 
 - Total de páginas identificadas: 8
 - Total de páginas processadas: 8
-- Uso de OCR: Não — PDF com camada de texto nativa
-- Falhas de leitura: Nenhuma
+- OCR utilizado: Não
+- Falhas de leitura: Não
 - Conteúdo parcialmente recuperado: Não
 
 ## Status da Conversão

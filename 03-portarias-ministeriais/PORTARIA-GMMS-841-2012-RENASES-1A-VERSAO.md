@@ -7,11 +7,11 @@ autor: "Ministério da Saúde (Grupo Técnico RENASES)"
 data_criacao: "2012-05-02"
 data_publicacao: "2012-05-02"
 idioma: "Português (Brasil)"
-status_documental: "Vigente; única edição localizada (atualização bienal prevista não localizada até 22/10/2026)"
+status_documental: "Vigente — sem alteração anotada no Saúde Legis em 29/11/2026; única edição localizada (atualização bienal prevista não localizada)"
 arquivo_original: "PORTARIA-GMMS-841-2012-RENASES-1A-VERSAO.pdf"
 fonte_externa: "https://bvsms.saude.gov.br/bvs/publicacoes/relacao_nacional_acoes_saude.pdf"
 data_transcricao: "2026-10-22"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 ---
 # Ficha Técnica Documental
 
@@ -28,7 +28,7 @@ versao_transcricao: "1.1"
 | Número de Páginas | 38 |
 | Nome do Arquivo Original | PORTARIA-GMMS-841-2012-RENASES-1A-VERSAO.pdf |
 | Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/publicacoes/relacao_nacional_acoes_saude.pdf |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -42,6 +42,7 @@ versao_transcricao: "1.1"
 - **Títulos:** PARTE marcada com `###` e subcomponentes 4.1–4.3 com `####` (Estratégia D11).
 - **Achados (fidelidade ao original, não corrigidos):** (1) a página 8 atribui a lista de critérios ao "art. 7º da Portaria nº **842**/GM/MS"; a portaria publicada nas páginas 5–7 é a nº **841**. (2) A portaria cita o "art. 42" do Decreto 7.508/2011; no texto compilado o dispositivo é o art. 43. (3) Erros de digitação do original mantidos (ex.: "Priocedimento ciururgico", "estruras", "parecentese").
 - **Camada derivada (fora desta transcrição):** a lista de ações e serviços com os critérios marcados foi exportada também em CSV (`RENASES-2012-ACOES-SERVICOS-CRITERIOS.csv`), para uso analítico; a fonte de verdade documental é este Markdown.
+- **Conferência de vigência (versão 1.2, 29/11/2026):** a página da norma no Saúde Legis (https://bvsms.saude.gov.br/bvs/saudelegis/gm/2012/prt0841_02_05_2012.html) não traz nota de alteração, inclusão ou revogação; o texto transcrito não mudou.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 id_documento: IMDRF-SAMD-KEY-DEFINITIONS-2013
-titulo: Software as a Medical Device (SaMD): Key Definitions
+titulo: 'Software as a Medical Device (SaMD): Key Definitions'
 tipo_documental: Documento Técnico Final — International Medical Device Regulators Forum
 instituicao_origem: International Medical Device Regulators Forum (IMDRF)
 autor: IMDRF SaMD Working Group
@@ -14,7 +14,7 @@ status_documental: Vigente
 arquivo_original: IMDRF - Software as a Medical Device (SaMD)- Key Definitions.pdf
 fonte_externa: https://www.imdrf.org/sites/default/files/docs/imdrf/final/technical/imdrf-tech-131209-samd-key-definitions-140901.pdf
 data_transcricao: 2026-05-31
-versao_transcricao: 1.0
+versao_transcricao: 1.1
 ---
 
 # Ficha Técnica Documental
@@ -35,13 +35,14 @@ versao_transcricao: 1.0
 | Número de Páginas | 9 |
 | Nome do Arquivo Original | IMDRF - Software as a Medical Device (SaMD)- Key Definitions.pdf |
 | Link Externo de Acesso | https://www.imdrf.org/sites/default/files/docs/imdrf/final/technical/imdrf-tech-131209-samd-key-definitions-140901.pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
 # Observações da Conversão
 
 PDF extraído do portal oficial do IMDRF. Documento de 9 páginas. Extração por blocos com filtros de cabeçalho corrente e sumário. Imagens de capa identificadas e notadas com referência à fonte original. Versão EN original — documento par em PT-BR: IMDRF-SAMD-KEY-DEFINITIONS-2013-PT.md.
+- **Versão 1.1 (29/11/2026):** o cabeçalho YAML passou a ter os valores com dois-pontos entre aspas (antes não era lido por leitores de YAML); o texto não mudou. Na revisão da Trilha M, conferido no portal do IMDRF que o N10 continua publicado como documento final do grupo de trabalho de SaMD.
 
 ---
 

@@ -2,6 +2,613 @@
 
 ---
 
+## v1.38.0 — 2026-11-29
+
+**Tipo de alteração:** Revisão de conformidade (Trilha M, M-02) e conferência de vigência (M-03) das pastas 02 a 05 e das resoluções do CFM; lista única de pendências no roadmap
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu a mesma checagem da v1.37.0 nas transcrições antigas das demais pastas, em ordem, e que nenhuma pendência fosse esquecida.
+
+### Resoluções do CFM (`03-resolucoes-cfm/`)
+- Refeitas em v2.0: Resoluções CFM nº 2.227/2018, 2.314/2022 e 2.454/2026 (na 2.454, vigência desde 26/08/2026 e a retificação do art. 16 marcada como riscada).
+- Conferidas sem mudança de texto: 1.638, 1.779, 1.821, 2.077, 2.217, 2.218, 2.381, 2.382 e 2.418.
+
+### Portarias ministeriais e resoluções CIT (`03-portarias-ministeriais/`)
+- Refeitas do HTML do Saúde Legis, com conferência palavra a palavra (0 faltando ou sobrando):
+  - `PORTARIA-CONSOLIDACAO-GMMS-1-2017-…` v1.0 → v2.0: a versão anterior era o texto compilado de 2018; a nova tem as alterações até a Portaria GM/MS nº 12.263/2026 (245.862 palavras, 2.530 trechos riscados).
+  - `PORTARIA-CONSOLIDACAO-SAESMS-1-2022-…` v1.0 → v2.0: a versão anterior era o texto original do DOU; a nova é o compilado, com alterações até dezembro de 2024 (1.666 trechos riscados) e a ficha FPO em `assets/`.
+  - Portarias GM/MS nº 3.233/2024 (v2.0; os ~1.330 valores "N/I" do Anexo II agora completos, em 56 tabelas), 3.632/2020 e 7.495/2025 (v2.0; erro de codificação em "Ministério da Saúde") e 3.727/2024 (v2.0; título de impressão repetido no corpo).
+  - `RESOLUCAO-CONSOLIDACAO-CIT-1-2021-…` v1.0 → v2.0: tabelas dos anexos completas e registro dos quatro atos que a alteraram desde 2024, entre eles a revogação do Anexo I (Regimento Interno de 2021).
+- Novos: Resoluções CIT nº 2/2024 (Macrorregiões Interestaduais de Saúde), 3/2025 (decisões internacionais de direitos humanos) e 4/2026 (novo Regimento Interno da CIT).
+- Vigência conferida no Saúde Legis, sem alteração anotada: Portarias GM/MS nº 1.604/2023 (v1.1), 841/2012 (v1.2), 11.211/2026 (v1.1, com as aspas do art. 4º, I, restauradas) e SAES/MS nº 2.326/2024 (v1.3).
+- Sem nova conferência: atos revogados por consolidação (Portarias 1.646/2015, 2.022/2017, SAS 118/2014 ×2 e Resolução CIT 2/2012) e a Portaria SAS 511/2000, fora do Saúde Legis.
+
+### Legislação distrital (`02-legislacao-distrital/`)
+- Ficha e texto do DFLegis conferidos para 8 leis e decretos transcritos do SINJ-DF ou em maio: as alterações anotadas no acervo coincidem com as do DFLegis (Regimento Interno da SES-DF até o Decreto 47.780/2025; PDPAS até o Decreto 48.796/2026).
+- `LEI-DISTRITAL-GDF-7215-2023-TELEMEDICINA-DF.md` v1.2 → v2.0, do DFLegis: a versão anterior não trazia a frase de promulgação e usava "°" no lugar de "º".
+- Portarias, instruções e ordens de serviço da SES-DF dependem do SINJ-DF: ficam na pendência P-06.
+
+### Referências internacionais (`05-referencias-internacionais/`)
+- Os 4 documentos IMDRF (v1.1) tinham front matter YAML inválido (títulos com dois-pontos sem aspas); corrigido. N10 e N12 seguem publicados; o N12 foi complementado, sem substituição, pelo N81 (janeiro de 2025).
+- Todo o acervo passa agora na leitura do front matter (só os dois README de `09-artigos/` não têm, como previsto).
+
+### Roadmap
+- `ROADMAP-ACERVO.md` v1.1: nova seção "Pendências abertas" (P-01 a P-16), lista única das pendências de todas as ondas e trilhas; situação de M-02 e M-03 atualizada.
+
+### Pendências novas
+- P-02 (Resolução CIT nº 5/2026), P-06 (normas do SINJ-DF) e P-14 (IMDRF N81).
+
+---
+
+## v1.37.0 — 2026-11-29
+
+**Tipo de alteração:** Conferência de vigência (Trilha M, M-03) e revisão de conformidade (M-02) da legislação federal
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu o passo seguinte: conferir no Planalto as leis e decretos federais do acervo.
+
+### Resultado
+- 13 das 19 normas de `01-legislacao-federal/` foram transcritas em 29/11/2026 com a página atual do Planalto e não precisaram de nova conferência.
+- As 6 transcritas antes (maio e outubro de 2026) foram baixadas de novo, comparadas palavra a palavra com o acervo e refeitas pelo §HTML:
+  - `LEI-FEDERAL-13709-2018-LGPD.md` v2.3 → v3.0: a versão anterior trazia o texto riscado da página como texto comum (61 trechos, entre eles redações revogadas pela Lei 13.853/2019 e textos de medidas provisórias); alterações até as Leis 15.352/2026 (ANPD vira Agência Nacional de Proteção de Dados) e 15.452/2026.
+  - `LEI-FEDERAL-12965-2014-MARCO-CIVIL-DA-INTERNET.md` v2.3 → v3.0: 74 trechos da MP 1.068/2021, marcada "(Rejeitada)", estavam como texto comum; data do DOU corrigida para 24/04/2014.
+  - `LEI-FEDERAL-13989-2020-TELEMEDICINA.md` v1.2 → v2.0: revogada pela Lei 14.510/2022 (o acervo a dava como vigente); a versão anterior tinha 253 das 488 palavras, com letras soltas, por erro de codificação (página em UTF-8 declarada ISO-8859-1).
+  - `LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD.md` v1.3 → v2.0 (5 trechos riscados não marcados antes).
+  - `DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS.md` v1.1 → v2.0 e `LEI-FEDERAL-13787-2018-DIGITALIZACAO-DOCUMENTOS.md` v1.3 → v2.0: sem mudança de texto; refeitos no padrão atual (frase de publicação, conferência).
+- Todas com conferência palavra a palavra: 0 faltando ou sobrando (na LGPD, 3 palavras grudadas pela extração do PDF, registradas).
+
+### Ajustes no conversor
+- Leitura da página: tentar UTF-8 antes do conjunto de caracteres declarado.
+- Quadro de topo do Planalto também com "Secretaria-Geral" (páginas de 2014 a 2022), não só "Casa Civil"; controles de página ("Não remover", "Down", "Up", "Texto para impressão") retirados.
+- Título com anotação entre o rótulo e o nome ("CAPÍTULO IX" / "(Redação dada pela …)" / nome): reunido como "CAPÍTULO IX (Redação dada pela …) — NOME".
+
+### Pendências
+- Lei 14.510/2022 (telessaúde), que revogou a Lei 13.989/2020: R4-01 da Onda 4.
+- Trilha M: o mesmo problema de texto riscado não marcado pode existir em outras transcrições de maio de 2026; conferir as pastas 02 a 05 pelo mesmo método.
+
+---
+
+## v1.36.0 — 2026-11-29
+
+**Tipo de alteração:** Conferência de vigência (Trilha M, M-03) e registro de pendência
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor tentou obter a decisão do Processo nº 1017752-74.2026.4.01.3400 e o sistema informou que o acesso é restrito às partes; pediu o passo seguinte (conferir as demais RDCs na AnvisaLegis).
+
+### Conferência na AnvisaLegis (todas as 14 RDCs do acervo)
+- RDC 657/2022: "Vigente"; retificação no DOU de 08/06/2022 corrige o art. 22 ("RDC nº 546, de 2021", e não "de 2001"). Texto mantido como publicado, com a leitura vigente registrada; v1.2 → v1.3. O quadro do art. 11 é imagem na AnvisaLegis e tabela aqui.
+- RDC 1.000/2025: "Vigente com Alterações"; texto compilado idêntico ao do acervo; v1.0 → v1.1.
+- RDC 1.028/2026 e 1.046/2026: "Alterador"; textos idênticos; v1.1 → v1.2.
+- RDC 307/2002: "Alterador", DOU de 18/11/2002 confirmado (registro `seqAto=002`); v1.0 → v1.1.
+- RDC 307/2002, 51/2011 e 920/2024: observações que diziam que a RDC 50/2002 estava na redação original atualizadas para a versão 2.0.
+- As demais (7/2010, 26/2012, 137/2017, 51/2011, 920/2024, 50/2002, 36/2013, 53/2013, 63/2011) já tinham sido conferidas nas v1.34.0 e v1.35.0.
+
+### Pendência registrada
+- `RESOLUCAO-CFM-2448-2025-AUDITORIA-MEDICA.md`: a decisão que suspende dispositivos tem acesso restrito às partes; fica fora do acervo por ora (observação atualizada, versão mantida).
+
+### Arquivos atualizados
+- `INDICE.md`, `README.md` (v1.35.0 → v1.36.0), `ROADMAP-ACERVO.md` (v0.9 → v1.0; M-03 com o primeiro ciclo nas RDCs).
+
+---
+
+## v1.35.0 — 2026-11-29
+
+**Tipo de alteração:** Revisão de documentos (texto compilado da AnvisaLegis)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou a página da RDC 50/2002 na AnvisaLegis impressa pelo iPhone e pediu o passo seguinte (refazer a RDC 36/2013 pela AnvisaLegis).
+
+### Achado técnico
+- O endereço-padrão da AnvisaLegis (`seqAto=000`) responde "Este ato está sendo processado" para a RDC 50/2002; o texto compilado está no registro `seqAto=002`, achado pela busca de normas do portal (navegador do app). Quando um ato aparecer "sendo processado", procurar pela busca antes de desistir.
+
+### Arquivos revistos
+- `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md`: v1.1 → v2.0, texto compilado da AnvisaLegis (81 anotações de alteração: RDC 307/2002, 918/2024, 51/2011 e 38/2008; notas da ANVISA sobre a RDC 920/2024 e a nulidade do prazo de 24 h no hospital-dia), 45 tabelas, áreas com "m²". Conferência: 54.792 palavras, 0 faltando ou sobrando; comparação com a impressão do iPhone sem diferença de texto.
+- `assets/RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS/`: `p016-figura-1.jpg` (Saúde Legis, cortada) substituída por `p020-figura-1.png` (AnvisaLegis, com as oito atribuições).
+- `RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE.md`: v1.1 → v2.0, texto compilado (art. 12 na redação da RDC 53/2013).
+- `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.md`: v1.0 → v2.0, da AnvisaLegis; revogada pela RDC 292/2019 (a alteração continua no texto da RDC 36/2013); data do DOU (20/11/2013) preenchida.
+- PDFs novos na `00-entrada` (os da versão anterior de 36 e 53 continuam na pasta onde estavam, intocados); impressão do iPhone guardada como `RDC-ANVISA-50-2002-ANVISALEGIS-IMPRESSO-IPHONE-2026-11-29.pdf`.
+- `INDICE.md`, `README.md` (v1.34.0 → v1.35.0), `ROADMAP-ACERVO.md` (v0.8 → v0.9).
+
+### Ajuste no conversor
+- `alclean.py`: retirar também os "Redações Anteriores" que vêm dentro de parágrafos e células, não só os parágrafos isolados.
+
+### Pendências
+- RDC 918/2024 (banco de leite humano) e RDC 38/2008, que alteram a RDC 50/2002, fora do acervo.
+- Trilha M: conferir na AnvisaLegis as demais RDCs do acervo (657/2022, 1.000/2025, 1.028/2026, 1.046/2026).
+
+---
+
+## v1.34.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documentos (R4-11) e revisão
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu o passo seguinte proposto ao fim da Onda 3: tratar os atos que alteram normas da onda e não estavam incorporados ao texto.
+
+### Fonte nova
+- **AnvisaLegis** (anvisalegis.datalegis.net), base oficial de normas da ANVISA: traz a situação do ato ("Vigente", "Vigente com Alterações", "Alterador"), a linha de publicação no DOU e, para atos alterados, o texto compilado com "(Redação dada pela …)". Passa a ser a fonte preferida para RDCs. Limite: atos ainda não processados (RDC 50/2002 e 307/2002) aparecem sem texto.
+
+### Arquivos incluídos (8)
+- `04-resolucoes-anvisa/`: RDC 26/2012 e 137/2017 (alteram a RDC 7/2010), RDC 51/2011 e 920/2024 (AnvisaLegis) e RDC 307/2002 (Saúde Legis, 22 tabelas).
+- `03-resolucoes-cfm/`: Resoluções CFM 2.448/2025 (auditoria médica, 19 trechos riscados por suspensão judicial), 2.132/2015 (revogada) e 2.139/2016.
+- Todos com conferência palavra a palavra: 0 palavra faltando ou sobrando. PDFs na `00-entrada` com o nome-base.
+
+### Arquivos revistos
+- `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md`: v1.0 → v2.0, refeita do texto compilado da AnvisaLegis (RDC 26/2012 e 137/2017 incorporadas; 5 links "Redações Anteriores" retirados).
+- `RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.md`: v1.0 → v1.1, DOU de 28/11/2011 e situação "Vigente" conferidos na AnvisaLegis.
+- `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md`: v1.0 → v1.1, observação ligada às RDC alteradoras.
+- `RESOLUCAO-CFM-2147-2016-…` e `RESOLUCAO-CFM-2110-2014-…`: nota de ligação às resoluções alteradoras (texto inalterado; versão mantida).
+- `INDICE.md` (153 documentos), `README.md` (v1.33.0 → v1.34.0), `ROADMAP-ACERVO.md` (v0.7 → v0.8; R4-11 concluído; M-03 cita a AnvisaLegis).
+
+### Pendências
+- RDC 50/2002: texto compilado oficial (tentar a AnvisaLegis de novo mais tarde, ou o Victor baixar o `RDC_50_2002_COMP.pdf` do portal da ANVISA pelo navegador).
+- Decisão liminar do Processo nº 1017752-74.2026.4.01.3400 (suspende dispositivos da Res. CFM 2.448/2025): texto não localizado em fonte pública.
+- Trilha M: a RDC 36/2013 do acervo também está na redação original do Saúde Legis (sem a RDC 53/2013); refazer da AnvisaLegis.
+
+---
+
+## v1.33.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documentos (Onda 3 do roadmap) e correção de codificação
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor escolheu seguir com a Onda 3 (exercício profissional e regulação sanitária) e criar a pasta `06-resolucoes-conselhos-profissionais` para o Cofen e outros conselhos, sem renumerar as demais.
+
+### Arquivos incluídos (15)
+- `01-legislacao-federal/`: Lei 3.268/1957, Decreto 44.045/1958, Lei 12.842/2013, Lei 7.498/1986, Decreto 94.406/1987, Lei 6.932/1981 e Lei 11.788/2008 — §HTML pelo Planalto (texto compilado de 29/11/2026). O Planalto não respondeu ao download direto; as páginas foram abertas pelo Chromium sem interface.
+- `03-resolucoes-cfm/`: Resoluções CFM 2.147/2016, 2.156/2016, 2.110/2014 e 2.228/2019 — PDF do CFM lido caractere a caractere (`rawdict`), com detecção de risco: a 2.147/2016 traz riscados 8 incisos da Res. 2.448/2025 suspensos pela decisão no Processo nº 1017752-74.2026.4.01.3400.
+- `06-resolucoes-conselhos-profissionais/` (pasta nova): Resolução Cofen 564/2017 — Código de Ética dos Profissionais de Enfermagem, §HTML da página do Cofen (o portal recusa download direto; PDFs da resolução e do anexo são digitalizados sem texto). Página do DOU de 06/12/2017 guardada na `00-entrada` para referência.
+- `04-resolucoes-anvisa/`: RDC 50/2002 (122 páginas, 52 tabelas), RDC 63/2011 e RDC 7/2010 — §HTML pelo Saúde Legis, redação original.
+- `assets/RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS/p016-figura-1.jpg`: diagrama das atribuições (imagem do Saúde Legis).
+- Todos com conferência palavra a palavra: 0 palavra faltando ou sobrando. PDFs na `00-entrada` com o nome-base.
+
+### Arquivos corrigidos
+- `LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO.md`, `LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.md` e `LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.md`: v1.0 → v1.1. As páginas do Planalto se declaram ISO-8859-1 mas gravam travessões e aspas em Windows-1252; 26 caracteres tinham ficado como caracteres de controle invisíveis. Nenhuma palavra mudou.
+
+### Ajustes no conversor (para a skill)
+- Página do Planalto: decodificar ISO-8859-1 declarado como Windows-1252.
+- Tabelas HTML: `rowspan` agora distribuído na grade (antes só o `colspan`), o que desalinhava colunas em tabelas com cabeçalho de duas linhas.
+- PDF gerado de página do Saúde Legis: limitar a largura ao A4 (`max-width: 100%`); a folha de estilo do portal fixa largura maior e o PyMuPDF cortava as letras fora da página (achado na RDC 7/2010 pela conferência).
+
+### Arquivos atualizados
+- `INDICE.md` (145 documentos), `README.md` (v1.32.0 → v1.33.0; pasta 06; nota da numeração), `ROADMAP-ACERVO.md` (v0.6 → v0.7; R3-01 a R3-15 transcritos; R4-11 com os atos alteradores não incorporados).
+
+### Pendências
+- R4-11: transcrever os atos que alteram a RDC 50/2002, a RDC 7/2010 e as Resoluções CFM 2.147/2016 e 2.110/2014, ou procurar texto compilado oficial.
+- Data de publicação no DOU da RDC 50/2002 e da RDC 63/2011 (o Saúde Legis não informa).
+- Outras normas do Planalto transcritas antes desta versão por outro caminho (CF, Decreto 7.508, LGPD etc.) não tinham o defeito de codificação; a Trilha M deve conferir a cada revisão.
+
+---
+
+## v1.32.0 — 2026-11-29
+
+**Tipo de alteração:** Correção de metadados
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor informou os endereços públicos dos dois PDFs.
+
+### Arquivos atualizados
+- `07-instrumentos-planejamento/PAS-SESDF-2026.md`: v2.0 → v2.1; `fonte_externa` e link no portal info.saude.df.gov.br.
+- `08-documentos-tecnicos/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.md`: v1.0 → v1.1; `fonte_externa` e link no site do IgesDF.
+- `README.md`: v1.31.0 → v1.32.0.
+
+### Pendências resolvidas
+- `fonte_externa` da PAS 2026 e do Relatório de Gestão do IgesDF (v1.30.0 e v1.31.0).
+
+---
+
+## v1.31.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (teste de carga do piloto I-02)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou o Relatório de Gestão do IgesDF do 2º quadrimestre de 2025 e pediu a transcrição com guarda das imagens.
+
+### Arquivos incluídos
+- `08-documentos-tecnicos/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.md`: 232 páginas, 76.585 palavras, 145 tabelas, 205 gráficos (108 de série mensal com os valores por mês em tabela) e 151 imagens. Conferência palavra a palavra sem palavra faltando além das repetições de aba e título de abertura. Status "com ressalva": nos 97 gráficos que não são de série mensal, os valores ficam em texto corrido.
+- `assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/`: 356 arquivos, 9,2 MB.
+- PDF guardado na `00-entrada` com o nome-base.
+
+### Arquivos atualizados
+- `INDICE.md` (130 documentos), `README.md` (v1.30.0 → v1.31.0), `ROADMAP-ACERVO.md` (I-02 concluído; I-03 aguarda avaliação).
+
+### Dados para a avaliação do piloto (I-03)
+- Plano de Ação da RUE: 13 imagens, 0,7 MB. PAS 2026: 3 imagens, 0,4 MB. Relatório do IgesDF: 356 arquivos, 9,2 MB. Total em `assets/`: cerca de 10 MB.
+- Em documentos diagramados com muitos gráficos, a imagem do gráfico é o registro fiel; a tabela por mês cobre só os gráficos de série mensal.
+
+### Pendências
+- Gráficos que não são de série mensal (barras horizontais, setores, rosca, medidores): associar valor a categoria, se o Victor quiser.
+- `fonte_externa`: localizar o endereço público do relatório no portal do IgesDF.
+
+---
+
+## v1.30.0 — 2026-11-29
+
+**Tipo de alteração:** Revisão de transcrição (piloto M-02 da Trilha M, com imagens da Trilha I)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou o PDF da PAS 2026 aprovado pelo Colegiado e autorizou a revisão com conferência completa e imagens.
+
+### Arquivos atualizados
+- `07-instrumentos-planejamento/PAS-SESDF-2026.md`: v1.0 → v2.0, transcrição refeita por inteiro. A conferência da v1.0 achou 27 das 194 ações ausentes (com suas atividades), vinculações dos Programas de Trabalho deslocadas para a linha anterior, siglas cortadas nas atividades e áreas responsáveis agrupadas por indicador em vez de por ação. Mantidos os formatos aprovados em junho (D1 a D5, D7, D8); conferência palavra a palavra sem palavra faltando.
+- `INDICE.md`, `ROADMAP-ACERVO.md` (M-02 e I-02), `README.md` (v1.29.0 → v1.30.0).
+
+### Arquivos incluídos
+- `assets/PAS-SESDF-2026/`: Figuras 1 a 3 (0,4 MB).
+- PDF-fonte guardado na `00-entrada` como `PAS-SESDF-2026.pdf`.
+
+### Pendências
+- `fonte_externa` da PAS 2026: localizar o endereço público do PDF.
+- Lição para a Trilha M: transcrições anteriores à v1.4 da skill (sem conferência palavra a palavra) podem ter perdas reais; priorizá-las na revisão.
+
+---
+
+## v1.29.0 — 2026-11-29
+
+**Tipo de alteração:** Revisão de transcrição (piloto I-02 da Trilha I)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor autorizou o piloto de guarda das imagens dos documentos, começando pelo Plano de Ação Regional da RUE.
+
+### Arquivos incluídos
+- `assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/`: 13 imagens (8 figuras, 4 gráficos e a Tabela 1), 0,7 MB. Imagens embutidas extraídas no formato e na resolução originais; gráficos vetoriais e a tabela de células coloridas recortados da página em 200 dpi.
+
+### Arquivos atualizados
+- `08-documentos-tecnicos/PLANO-ACAO-REGIONAL-RUE-SESDF-2018.md`: v1.0 → v1.1; link de cada imagem depois do marcador, com a legenda como texto alternativo; observação nova. Conferência palavra a palavra refeita, sem mudança.
+- `ROADMAP-ACERVO.md`: I-02 com o piloto da RUE concluído.
+- `README.md`: v1.28.0 → v1.29.0; pasta `assets/` na árvore.
+- `INDICE.md`: menção às imagens em `assets/`.
+
+### Pendências
+- I-02: Relatório de Gestão do IgesDF; I-03: avaliação do piloto.
+- M-02: PAS 2026 v1.1 com conferência completa e imagens.
+
+---
+
+## v1.28.0 — 2026-11-29
+
+**Tipo de alteração:** Planejamento (roadmap v0.6)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu incluir no roadmap a revisão periódica do acervo, a vigilância do panorama normativo por tarefa agendada e a guarda das imagens dos documentos.
+
+### Arquivos atualizados
+- `ROADMAP-ACERVO.md`: v0.5 → v0.6; trilhas permanentes M (revisão e vigilância, M-01 a M-05) e I (imagens dos documentos, I-01 a I-03).
+- `README.md`: v1.27.0 → v1.28.0.
+
+### Pendências
+- M-01: criar o controle de revisão antes de agendar qualquer tarefa.
+- I-02: piloto de imagens no Plano de Ação Regional da RUE e no Relatório de Gestão do IgesDF; M-02: piloto de revisão na PAS 2026 (v1.1).
+
+---
+
+## v1.27.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 2, E2-11)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu a transcrição do Plano de Ação Regional da RUE localizado no portal da SES-DF.
+
+### Arquivos incluídos
+- `08-documentos-tecnicos/PLANO-ACAO-REGIONAL-RUE-SESDF-2018.md`: Plano de Ação Regional da Rede de Atenção às Urgências e Emergências do DF (2018), 119 páginas. Conversão Revisada: Figura 2 (tabela em imagem) e Gráfico 3 (setores em imagem) por leitura visual; Tabela 1 reconstruída das células coloridas; Gráficos 1, 2 e 4 com os rótulos de dados em tabelas. Conferência palavra a palavra: 29.185 palavras do PDF presentes, salvo os 27 valores das escalas dos eixos.
+
+### Arquivos atualizados
+- `README.md`: v1.26.0 → v1.27.0; pasta 08 com 2 documentos.
+- `INDICE.md`: 1 linha nova; total de 136 para 137 arquivos.
+- `ROADMAP-ACERVO.md`: R2-01 com o E2-11.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-11 transcrito.
+
+### Pendências
+- E2-11: registrar o endereço exato do PDF no portal da SES-DF; procurar o PAR com vigência 2023-2026.
+
+---
+
+## v1.26.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documentos (Onda 2, item R2-07) e situação de E2-11 e E2-17
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu a busca dos itens da Onda 2 que não dependem de outras áreas.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/ORDEM-SERVICO-SRSSU-956-2020-NIR-HOSPITAL-REGIONAL-DO-GAMA.md` (DODF nº 133, de 16/07/2020)
+- `02-legislacao-distrital/ORDEM-SERVICO-SRSNO-147-2020-NIR-HOSPITAL-REGIONAL-DE-SOBRADINHO.md` e `ORDEM-SERVICO-SRSNO-148-2020-NIR-HOSPITAL-REGIONAL-DE-PLANALTINA.md` (DODF nº 140, de 27/07/2020)
+
+Transcritas do fac-símile do DODF, baixado na íntegra do portal do DODF e guardado na `00-entrada`; conferência palavra a palavra sem diferença.
+
+### Arquivos atualizados
+- `README.md`: v1.25.0 → v1.26.0; pasta 02 com 50 documentos.
+- `INDICE.md`: 3 linhas novas; total de 133 para 136 arquivos.
+- `ROADMAP-ACERVO.md`: R2-07 transcrito.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-11 (PDF localizado, transcrição pendente) e E2-17 (versão aprovada não localizada).
+
+### Pendências
+- E2-11: transcrever o Plano de Ação Regional da RUE do DF (2018), 119 páginas com 46 tabelas.
+- E2-17: pedir à CPPAS a versão aprovada do protocolo de cirurgia vascular em urgência na terapia renal substitutiva.
+- NIR dos demais hospitais da SES-DF: não procurados.
+
+---
+
+## v1.25.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento e revisão de transcrição (Onda 2)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou a Deliberação nº 33/2021 do Colegiado de Gestão da SES-DF (SINJ-DF) e uma cópia de 2018 da Portaria SES-DF 386/2017, buscando os itens E2-01 e E2-02.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/DELIBERACAO-CGSESDF-33-2021-QUALIFICACAO-DA-REGULACAO-AMBULATORIAL.md`: qualificação do processo regulatório ambulatorial (SISREG III); DODF nº 135 de 20/07/2021; conferência sem diferença (801 palavras). Não é a Deliberação nº 33/2014 do E2-01.
+
+### Arquivos atualizados
+- `02-legislacao-distrital/PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE.md`: v1.0 → v1.1; observação sobre o Anexo III.A, conferido no fac-símile do DODF nº 148/2017 (só traz um endereço, hoje fora do ar).
+- `README.md`: v1.24.0 → v1.25.0; pasta 02 com 47 documentos.
+- `INDICE.md`: linha nova; total de 132 para 133 arquivos.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-01 e E2-02 com a situação atual.
+
+### Pendências
+- E2-01: Deliberação nº 33/2014 do Colegiado de Gestão (linha de cuidado do trauma) não localizada; procurar no SINJ-DF filtrando o ano de 2014.
+- E2-02: pedir à SES-DF (SAIS/CATES) o fluxo do Anexo III.A.
+
+---
+
+## v1.24.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 2, item E2-07)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor salvou no iPhone a página da Portaria SES-DF 1.321/2018 no SINJ-DF.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/PORTARIA-SESDF-1321-2018-VINCULACAO-PARTO-E-NASCIMENTO.md` (E2-07): vinculação do componente Parto e Nascimento; publicada no DODF nº 88 (extra) de 18/12/2018 e republicada no DODF nº 247 de 31/12/2018; Anexo VII acrescido pela Portaria 269/2024. Status "Conversão Revisada": as tabelas dos Anexos I, II, IV e V são imagens e foram transcritas por leitura visual. Texto conferido palavra a palavra sem diferença (4.286 palavras).
+
+### Arquivos atualizados
+- `README.md`: v1.23.0 → v1.24.0; pasta 02 com 46 documentos.
+- `INDICE.md`: linha nova; total de 131 para 132 arquivos.
+- `ROADMAP-ACERVO.md`: R2-01 com o E2-07.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-07 concluído.
+
+### Pendências
+- Portaria SES-DF 269/2024 (acrescenta o Anexo VII) e Portaria SES-DF 47/2014 (revogada pelo art. 15): avaliar se entram no acervo.
+
+---
+
+## v1.23.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 2, item E2-06)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor salvou no iPhone a página da Portaria SES-DF 188/2026 no SINJ-DF.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/PORTARIA-SESDF-188-2026-GRUPOS-CONDUTORES-DAS-REDES.md` (E2-06): Grupos Condutores das Redes de Atenção à Saúde, publicada no DODF nº 61 de 01/04/2026; 19 páginas, 7 anexos, conferência palavra a palavra sem diferença (6.093 palavras).
+
+### Arquivos atualizados
+- `README.md`: v1.22.0 → v1.23.0; pasta 02 com 45 documentos.
+- `INDICE.md`: linha nova; total de 130 para 131 arquivos.
+- `ROADMAP-ACERVO.md`: R2-01 com o E2-06.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-06 concluído.
+
+### Pendências
+- A página do SINJ-DF associa ao Anexo II a Portaria SES-DF 365/2024 como legislação correlata; avaliar se entra no acervo.
+
+---
+
+## v1.22.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 2, item E2-05)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor salvou no iPhone a página da Portaria SES-DF 632/2025 no SINJ-DF.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/PORTARIA-SESDF-632-2025-ATENCAO-AMBULATORIAL-ESPECIALIZADA.md` (E2-05): Política Distrital de Atenção Ambulatorial Especializada, publicada no DODF nº 9 de 15/01/2026; 19 páginas, conferência palavra a palavra sem diferença (8.765 palavras).
+
+### Arquivos atualizados
+- `README.md`: v1.21.0 → v1.22.0; pasta 02 com 44 documentos.
+- `INDICE.md`: linha nova; total de 129 para 130 arquivos.
+- `ROADMAP-ACERVO.md`: R2-01 com o E2-05.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-05 concluído.
+
+### Pendências
+- A portaria revoga as Portarias SES-DF 773/2018 e 132/2020; avaliar se entram no acervo como histórico.
+
+---
+
+## v1.21.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documentos (Onda 2 do roadmap, primeiro lote)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** início da Onda 2 (DF operacional). O DFLegis, portal de legislação da Casa Civil do GDF, abre do computador do Victor e traz leis e decretos distritais compilados; as normas foram baixadas e transcritas sem passo manual.
+
+### Arquivos incluídos
+- `01-legislacao-federal/CONSTITUICAO-FEDERAL-1988-ART-32-DISTRITO-FEDERAL.md` (E2-14)
+- `01-legislacao-federal/LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO.md` (R2-04)
+- `02-legislacao-distrital/DECRETO-DISTRITAL-39674-2019-REGULAMENTA-IGESDF.md` (R2-02)
+- `02-legislacao-distrital/DECRETO-DISTRITAL-46833-2025-COMITE-GESTOR-DE-SAUDE.md` e `DECRETO-DISTRITAL-46855-2025-COMITE-DE-PLANEJAMENTO-DA-SAUDE.md` (R2-03)
+- `02-legislacao-distrital/LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF.md` e `DECRETO-DISTRITAL-34276-2013-REGULAMENTA-LAI-DF.md` (R2-05)
+- `02-legislacao-distrital/LEI-DISTRITAL-975-1995-SAUDE-MENTAL.md` (R2-06)
+- `02-legislacao-distrital/LEI-DISTRITAL-5899-2017-INSTITUTO-HOSPITAL-DE-BASE.md` e `LEI-DISTRITAL-6270-2019-IGESDF.md` (E2-12)
+- `02-legislacao-distrital/DECRETO-DISTRITAL-37515-2016-GESTAO-REGIONAL-DA-SAUDE.md` (E2-13)
+- `02-legislacao-distrital/LEI-DISTRITAL-7417-2024-IGESDF-UNIDADE-CIDADE-DO-SOL.md` e `LEI-DISTRITAL-7552-2024-ALTERA-LEI-7417-2024.md` (E2-15)
+- `02-legislacao-distrital/LEI-DISTRITAL-7923-2026-POPULACAO-EM-SITUACAO-DE-RUA.md` e `DECRETO-DISTRITAL-49089-2026-REGULAMENTA-LEI-7923-2026.md` (E2-10)
+- `03-resolucoes-cfm/RESOLUCAO-CFM-2079-2014-UNIDADES-DE-PRONTO-ATENDIMENTO.md` (E2-08)
+
+### Arquivos atualizados
+- `README.md`: v1.20.0 → v1.21.0; pastas 01 (12), 02 (43) e 03-resolucoes-cfm (13).
+- `INDICE.md`: 16 linhas novas; total de 113 para 129 arquivos.
+- `ROADMAP-ACERVO.md`: v0.4 → v0.5; R2-02 a R2-06 transcritos; R2-01 em andamento.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-08, E2-10, E2-13, E2-14 e E2-15 concluídos; E2-12 parcial (falta o contrato de gestão).
+
+### Método
+- DFLegis: o portal monta o texto compilado (riscados e notas) por código da página. Cada norma foi aberta num Chrome sem interface no computador do Victor; a transcrição veio do HTML montado e o PDF foi impresso pelo mesmo Chrome. Publicação e situação tiradas da ficha da norma no DFLegis.
+- Conferência palavra a palavra sem diferença nas 16 transcrições.
+
+### Achados
+- O Decreto 46.833/2025 (Comitê Gestor de Saúde, previsto como R2-03) foi revogado em 12/02/2025 pelo Decreto 46.855/2025, que criou o Comitê de Planejamento da Saúde do DF, vinculado à SES-DF. A ficha do DFLegis ainda registra "Sem revogação expressa" para o 46.833.
+
+### Pendências
+- Portarias SES-DF 632/2025, 188/2026 e 1.321/2018, Deliberação CGSES-DF 33/2014 e Portaria SES-DF 386/2017, Anexo III.A: não estão no DFLegis; salvar pelo SINJ-DF no iPhone.
+- E2-03, E2-04 e E2-16: pedir à SAIS e ao HSVP. E2-11 (Plano de Ação Regional da RUE) e E2-17 (protocolo da CPPAS): procurar no portal da SES-DF. Contrato de gestão do IGES-DF (E2-12): SEI ou transparência.
+- R2-07 (atos dos NIR, DODF 2020): localizar no DODF.
+
+---
+
+## v1.20.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 1 do roadmap concluída)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor salvou no iPhone a página da LC distrital 840/2011 no DFLegis, portal de legislação da Casa Civil do GDF. Com ela, os 15 itens da Onda 1 estão transcritos.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES.md` (R1-15): texto compilado, 96 páginas, 57 trechos riscados, alterações até a LC 1.039/2024; conferência palavra a palavra sem diferença (29.979 palavras) e linha a linha (3.011 linhas).
+
+### Arquivos atualizados
+- `README.md`: v1.19.0 → v1.20.0; pasta 02 com 30 documentos.
+- `INDICE.md`: linha nova; total de 112 para 113 arquivos.
+- `ROADMAP-ACERVO.md`: v0.3 → v0.4; R1-15 como "Transcrita"; fonte trocada para o DFLegis.
+
+### Pendências
+- Lei 5.321/2014: trocar a fonte do Jusbrasil pelo SINJ-DF ou pelo DFLegis.
+- Classificar os documentos da Onda 1 na taxonomia, depois da validação.
+
+---
+
+## v1.19.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 1 do roadmap)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor salvou no iPhone a página da Lei distrital 4.604/2011 no SINJ-DF, que abre pelo Safari do celular, e informou o endereço do Jusbrasil usado para a Lei 5.321/2014.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.md` (R1-14): texto compilado do SINJ-DF, 7 páginas, 14 dispositivos com redação anterior riscada (Lei 7.121/2022), conferência palavra a palavra sem diferença (2.762 palavras).
+
+### Arquivos atualizados
+- `02-legislacao-distrital/LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.md`: endereço completo da página do Jusbrasil.
+- `README.md`: v1.18.0 → v1.19.0; pasta 02 com 29 documentos.
+- `INDICE.md`: linha nova; total de 111 para 112 arquivos.
+- `ROADMAP-ACERVO.md`: R1-14 como "Transcrita"; fontes de R1-06 e R1-14 atualizadas.
+
+### Pendências
+- R1-15 (LC distrital 840/2011) ainda sem PDF.
+- Lei 5.321/2014: trocar a fonte pelo SINJ-DF, que abre no Safari do iPhone.
+
+---
+
+## v1.18.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 1 do roadmap) e correção de fonte
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou o PDF da Lei distrital 5.321/2014 salvo do Jusbrasil, já que o SINJ-DF não abre, e informou que o PDF da Lei Orgânica do DF veio do portal do Senado.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.md` (R1-06): texto integral, 91 páginas, 29.147 palavras, conferência palavra a palavra sem diferença. Status "Conversão Completa com ressalva": fonte não oficial (Jusbrasil, cópia do texto compilado do SINJ-DF), conferida com a cópia oficial da SEJUS-DF (SINJ-DF, 12/10/2022), cujas palavras estão todas na transcrição.
+
+### Arquivos atualizados
+- `02-legislacao-distrital/LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.md`: fonte externa corrigida para o portal do Senado (www2.senado.leg.br).
+- `README.md`: v1.17.0 → v1.18.0; pasta 02 com 28 documentos.
+- `INDICE.md`: linha nova; total de 110 para 111 arquivos.
+- `ROADMAP-ACERVO.md`: R1-06 como "Transcrita"; fontes de R1-05 e R1-06 atualizadas.
+
+### Pendências
+- Trocar a fonte da Lei 5.321/2014 pelo texto do SINJ-DF quando o site abrir (no Jusbrasil, a redação revogada só aparece riscada em três títulos).
+- Endereços completos das páginas do Senado (Lei Orgânica) e do Jusbrasil (Lei 5.321/2014).
+- Itens do SINJ-DF ainda sem PDF: R1-14 e R1-15.
+
+---
+
+## v1.17.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 1 do roadmap)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou o PDF da Lei Orgânica do DF publicado pela CLDF, já que o SINJ-DF não abriu por erro de certificado do site.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.md` (R1-05): Capítulo II do Título VI (Da Saúde), arts. 204 a 216, com as notas de rodapé 165 a 169. Conferência palavra a palavra sem diferença (2.608 palavras).
+
+### Arquivos atualizados
+- `README.md`: v1.16.0 → v1.17.0; pasta 02 com 27 documentos.
+- `INDICE.md`: linha nova; total de 109 para 110 arquivos.
+- `ROADMAP-ACERVO.md`: R1-05 como "Transcrita"; fonte trocada para a CLDF.
+
+### Pendências
+- Alterações da Lei Orgânica posteriores a 08/01/2025 (data da atualização do texto da CLDF) não verificadas.
+- Itens do SINJ-DF ainda sem PDF: R1-06, R1-14 e R1-15.
+
+---
+
+## v1.16.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documentos (Onda 1 do roadmap)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu para baixar e transcrever os 11 itens da Onda 1 com fonte em portal federal. Os downloads foram feitos de forma automática a partir das páginas oficiais (Planalto, Saúde Legis e gov.br), em 29/11/2026; os PDFs ficaram na pasta `00-entrada` do Drive.
+
+### Arquivos incluídos
+- `01-legislacao-federal/CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE.md` (R1-01)
+- `01-legislacao-federal/LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.md` (R1-02)
+- `01-legislacao-federal/LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS.md` (R1-03)
+- `01-legislacao-federal/LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.md` (R1-04)
+- `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` (R1-07)
+- `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.md` (R1-08)
+- `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.md` (R1-09)
+- `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.md` (R1-10)
+- `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO.md` (R1-11)
+- `03-portarias-ministeriais/PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO.md` (R1-12)
+- `03-portarias-ministeriais/PORTARIA-GMMS-1604-2023-PNAES.md` (R1-13)
+
+### Arquivos atualizados
+- `README.md`: v1.15.0 → v1.16.0; contagem das pastas 01 (6 → 10) e 03-portarias-ministeriais (16 → 23).
+- `INDICE.md`: 11 linhas novas; total de 98 para 109 arquivos.
+- `ROADMAP-ACERVO.md`: v0.2 → v0.3; R1-01 a R1-04 e R1-07 a R1-13 como "Transcrita"; fontes de R1-12 (Saúde Legis, porque o endereço do DOU deixou de responder) e R1-13 (PDF da página do DOU) corrigidas.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-09 atendido pela PRC 3/2017 integral; E2-14 parcial (falta a CF, art. 32).
+
+### Método
+- Dez normas vieram de páginas HTML oficiais. O PDF de cada uma foi gerado da mesma página (WeasyPrint, tabelas largas em páginas na horizontal) e a transcrição foi feita do HTML, com texto riscado marcado como `~~ ~~` e títulos pela estratégia D11. A conferência palavra a palavra entre PDF e transcrição deu diferença zero em seis normas; nas quatro consolidações restantes, as diferenças residuais (de 3 a 55 palavras em até 940 mil) vêm do gerador de PDF e estão explicadas nas Observações de cada arquivo.
+- A PNAES veio do PDF publicado pelo Ministério da Saúde (página do DOU impressa pelo navegador), extraída pelo §WEB da skill, sem diferença na conferência.
+
+### Pendências
+- Leitura visual das imagens de anexos não transcritas: PRC 2 (1), PRC 3 (3), PRC 4 (2) e PRC 5 (12). Os quatro arquivos estão com status "Conversão Completa com ressalva".
+- PRC 2/2017: nota de alteração com data "26.12.2026", posterior à consulta; mantida como está na página e a conferir numa próxima atualização.
+- Itens do SINJ-DF da Onda 1 (R1-05, R1-06, R1-14 e R1-15): o download automático falhou por erro de certificado do site.
+- CF, art. 32 (E2-14).
+- Classificar os 11 documentos na taxonomia (campo `temas:`), depois da validação da taxonomia.
+
+---
+
+## v1.15.0 — 2026-11-28
+
+**Tipo de alteração:** Planejamento do acervo (sem documentos novos)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor definiu o objetivo do acervo: um domínio de normas amplo, completo e detalhado para pesquisa, documentos, respostas técnicas e projetos de gestão em saúde, com cobertura especial do DF. A fila de normas a pesquisar, baixar e transcrever passa a ficar neste repositório, ligada à taxonomia de gestão em saúde (esboço v0.1, 27 temas em 6 eixos) e à ferramenta Biblioteca Normativa (repositório `biblioteca`).
+
+### Arquivos incluídos
+- `ROADMAP-ACERVO.md` (v0.2): objetivo; definição de tema completo por cinco camadas normativas; critérios de entrada e de ordem; 47 itens em quatro ondas (Alicerce, DF operacional, Exercício profissional e regulação sanitária, Complementos), com arquivo previsto e situação.
+
+### Arquivos atualizados
+- `README.md`: v1.14.1 → v1.15.0; linha do `ROADMAP-ACERVO.md` na estrutura.
+- `INDICE.md`: linha do `ROADMAP-ACERVO.md` nos arquivos da raiz; total de 97 para 98 arquivos.
+
+### Conferência feita na montagem da fila (28/11/2026)
+- Citações nas pastas 01 a 04: as normas mais citadas e ainda ausentes são a Lei 8.080/1990 (12 obras), a Lei 3.268/1957 e o Decreto 44.045/1958 (12 cada), a Lei 12.842/2013 (6), a Lei 12.527/2011 (5) e a LC distrital 840/2011 (4).
+- A Política Nacional de Regulação do Anexo XXVI da Portaria de Consolidação GM/MS nº 2/2017 foi revogada pela Portaria GM/MS nº 9.262/2025 (PNR-SUS), que entra como R1-12.
+- A fila E2 (Fase 9 do `WORKFLOW-ESPECIFICACAO.md`) continua controlada lá; o roadmap a referencia como R2-01. O item E2-14 passa a pedir a Lei 8.080/1990 integral (R1-02), não só o art. 19.
+
+### Fontes da Onda 1 (v0.2 do roadmap)
+- 13 dos 15 itens com fonte oficial localizada (Planalto, Saúde Legis, DOU, SINJ-DF). Faltam as páginas do SINJ-DF da Lei distrital 5.321/2014 (R1-06) e da Lei distrital 4.604/2011 (R1-14).
+
+### Pendências
+- Validar a taxonomia (esboço v0.1) e criar `taxonomia-temas.yml`.
+- Baixar os PDFs da Onda 1 para a `00-entrada` e localizar no SINJ-DF os itens R1-06 e R1-14.
+- Definir a pasta das resoluções de conselhos não médicos (R3-06), junto com a correção da numeração das pastas (SEV4).
+
+---
+
 ## v1.14.1 — 2026-11-18
 
 **Tipo de alteração:** Planejamento de lote (sem documentos novos)

@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-11-12
-**Total de arquivos:** 97 (90 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + backlog + 2 README de pasta em 09-artigos)
+**Última atualização:** 2026-11-29
+**Total de arquivos:** 164 (156 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -13,30 +13,68 @@
 | [`README.md`](./README.md) | Apresentação do repositório | Porta de entrada |
 | [`INDICE.md`](./INDICE.md) | Este arquivo | Navegação rápida |
 | [`WORKFLOW-ESPECIFICACAO.md`](./WORKFLOW-ESPECIFICACAO.md) | Especificação técnica completa do pipeline de transcrição — 10 problemas documentados, protocolo de exceção, critérios de auto-verificação | Para entender ou reproduzir o processo de transcrição |
+| [`ROADMAP-ACERVO.md`](./ROADMAP-ACERVO.md) | Objetivo do acervo, camadas que definem um tema completo e fila de 47 normas em quatro ondas | Para planejar o que pesquisar, baixar e transcrever |
 | [`backlog-versoes.md`](./backlog-versoes.md) | Histórico de versões do repositório | Rastreabilidade |
 
 ---
 
-## 01-legislacao-federal/ (6 documentos)
+## 01-legislacao-federal/ (19 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
-| `DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS.md` | Decreto 7.508/2011 — Regulamenta a Lei 8.080/1990: Regiões de Saúde, RENASES, RENAME, COAP (texto compilado, com alteração do Decreto 11.161/2022) | ~390 |
-| `LEI-FEDERAL-12965-2014-MARCO-CIVIL-DA-INTERNET.md` | Lei 12.965/2014 — Marco Civil da Internet | ~526 |
-| `LEI-FEDERAL-13709-2018-LGPD.md` | Lei 13.709/2018 — LGPD | ~1304 |
-| `LEI-FEDERAL-13787-2018-DIGITALIZACAO-DOCUMENTOS.md` | Lei 13.787/2018 — Digitalização de Documentos | ~100 |
-| `LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD.md` | Lei 13.853/2019 — Altera LGPD e cria ANPD | ~328 |
-| `LEI-FEDERAL-13989-2020-TELEMEDICINA.md` | Lei 13.989/2020 — Telemedicina | ~88 |
+| `CONSTITUICAO-FEDERAL-1988-ART-32-DISTRITO-FEDERAL.md` | Constituição Federal — art. 32 (Seção I do Capítulo V do Título III: Do Distrito Federal), texto compilado do Planalto | ~83 |
+| `LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO.md` | Lei 12.527/2011 — Lei de Acesso à Informação (texto compilado, alterações até a Lei 15.141/2025) | ~633 |
+| `CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE.md` | Constituição Federal de 1988 — Seção II (Da Saúde), arts. 196 a 200, do texto compilado do Planalto (29/11/2026) | ~178 |
+| `LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.md` | Lei 8.080/1990 — Lei Orgânica da Saúde, integral (texto compilado do Planalto, alterações até a Lei 15.471/2026) | ~997 |
+| `LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS.md` | Lei 8.142/1990 — participação da comunidade na gestão do SUS (conferências e conselhos) e transferências intergovernamentais | ~137 |
+| `LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.md` | LC 141/2012 — aplicação mínima em ações e serviços públicos de saúde, rateio e fiscalização (texto compilado, alterações até a LC 234/2026) | ~450 |
+| `DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS.md` | Decreto 7.508/2011 — Regulamenta a Lei 8.080/1990: Regiões de Saúde, RENASES, RENAME, COAP (v2.0: texto compilado do Planalto em 29/11/2026, com o Decreto 11.161/2022) | ~360 |
+| `LEI-FEDERAL-12965-2014-MARCO-CIVIL-DA-INTERNET.md` | Lei 12.965/2014 — Marco Civil da Internet (v3.0: texto compilado; trechos da MP 1.068/2021, rejeitada, riscados) | ~562 |
+| `LEI-FEDERAL-13709-2018-LGPD.md` | Lei 13.709/2018 — LGPD (v3.0: texto compilado com alterações até 2026; a ANPD passa a Agência Nacional de Proteção de Dados pela Lei 15.352/2026) | ~1370 |
+| `LEI-FEDERAL-13787-2018-DIGITALIZACAO-DOCUMENTOS.md` | Lei 13.787/2018 — Digitalização e guarda de prontuário de paciente (v2.0) | ~122 |
+| `LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD.md` | Lei 13.853/2019 — Altera a LGPD e cria a ANPD (v2.0) | ~490 |
+| `LEI-FEDERAL-13989-2020-TELEMEDICINA.md` | Lei 13.989/2020 — Telemedicina durante a pandemia de covid-19 (revogada pela Lei 14.510/2022; v2.0) | ~131 |
+| `LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA.md` | Lei 3.268/1957 — Conselhos de Medicina (texto compilado, alterações até a Lei 15.527/2026 e a MP 1.370/2026, inclusive o Enamed como requisito de inscrição) | ~360 |
+| `DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957.md` | Decreto 44.045/1958 — Regulamento do CFM e dos CRMs (texto compilado, reescrito em boa parte pelo Decreto 10.911/2021) | ~537 |
+| `LEI-FEDERAL-12842-2013-ATO-MEDICO.md` | Lei 12.842/2013 — Lei do Ato Médico (texto compilado, alteração da Lei 13.270/2016) | ~202 |
+| `LEI-FEDERAL-7498-1986-EXERCICIO-DA-ENFERMAGEM.md` | Lei 7.498/1986 — Exercício da enfermagem (texto compilado, com o piso salarial da Lei 14.434/2022) | ~299 |
+| `DECRETO-FEDERAL-94406-1987-REGULAMENTA-LEI-7498-1986.md` | Decreto 94.406/1987 — Regulamenta a Lei 7.498/1986 (sem alterações) | ~279 |
+| `LEI-FEDERAL-6932-1981-RESIDENCIA-MEDICA.md` | Lei 6.932/1981 — Atividades do médico residente (texto compilado, alterações até 2026) | ~256 |
+| `LEI-FEDERAL-11788-2008-ESTAGIOS.md` | Lei 11.788/2008 — Estágio de estudantes (texto compilado, alterações até a Lei 14.913/2024) | ~274 |
 
 ---
 
-## 02-legislacao-distrital/ (26 documentos)
+## 02-legislacao-distrital/ (50 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
-| `LEI-DISTRITAL-GDF-7215-2023-TELEMEDICINA-DF.md` | Lei GDF 7.215/2023 — Telemedicina DF | ~126 |
+| `ORDEM-SERVICO-SRSSU-956-2020-NIR-HOSPITAL-REGIONAL-DO-GAMA.md` | Ordem de Serviço da Região de Saúde Sul 956/2020 — institui o Núcleo Interno de Regulação (NIR) do HRG (DODF nº 133, 16/07/2020) | ~123 |
+| `ORDEM-SERVICO-SRSNO-147-2020-NIR-HOSPITAL-REGIONAL-DE-SOBRADINHO.md` | Ordem de Serviço da Região de Saúde Norte 147/2020 — atualiza o NIR do HRS e cessa a OS 127/2019 (DODF nº 140, 27/07/2020) | ~91 |
+| `ORDEM-SERVICO-SRSNO-148-2020-NIR-HOSPITAL-REGIONAL-DE-PLANALTINA.md` | Ordem de Serviço da Região de Saúde Norte 148/2020 — institui o NIR do HRPL (DODF nº 140, 27/07/2020) | ~91 |
+| `DELIBERACAO-CGSESDF-33-2021-QUALIFICACAO-DA-REGULACAO-AMBULATORIAL.md` | Deliberação do Colegiado de Gestão da SES-DF 33/2021 — qualificação do processo regulatório ambulatorial: critérios das notas técnicas, solicitações devolvidas no SISREG III e cancelamento após 90 dias | ~102 |
+| `PORTARIA-SESDF-1321-2018-VINCULACAO-PARTO-E-NASCIMENTO.md` | Portaria SES-DF 1.321/2018 — vinculação do componente Parto e Nascimento da Rede Cegonha: maternidade de referência por região administrativa do DF e município da RIDE, conforme a idade gestacional, critérios de admissão, fluxos de urgência gineco-obstétrica e de cardiopatia congênita crítica; Anexo VII acrescido pela Portaria 269/2024 | ~570 |
+| `PORTARIA-SESDF-188-2026-GRUPOS-CONDUTORES-DAS-REDES.md` | Portaria SES-DF 188/2026 — Grupos Condutores distritais e regionais das Redes de Atenção à Saúde (RMI, RUE, RDC, RAPS, RCPD e RAV): natureza, princípios, competências, organização em subgrupos, reuniões; composição em anexos e modelo de ata; revoga a Portaria 182/2023 | ~864 |
+| `PORTARIA-SESDF-632-2025-ATENCAO-AMBULATORIAL-ESPECIALIZADA.md` | Portaria SES-DF 632/2025 — Política Distrital de Atenção Ambulatorial Especializada (83 artigos, 9 capítulos; responsabilidades, organização da AAE, saúde digital, monitoramento, criação e extinção de serviços); revoga as Portarias 773/2018 e 132/2020 | ~579 |
+| `LEI-DISTRITAL-975-1995-SAUDE-MENTAL.md` | Lei distrital 975/1995 — diretrizes para a atenção à saúde mental no DF | ~140 |
+| `LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF.md` | Lei distrital 4.990/2012 — acesso a informações no DF (LAI distrital) | ~619 |
+| `DECRETO-DISTRITAL-34276-2013-REGULAMENTA-LAI-DF.md` | Decreto distrital 34.276/2013 — regulamenta a Lei 4.990/2012 | ~711 |
+| `DECRETO-DISTRITAL-37515-2016-GESTAO-REGIONAL-DA-SAUDE.md` | Decreto distrital 37.515/2016 — Programa de Gestão Regional da Saúde (PRS), Regiões de Saúde e Unidades de Referência Distrital | ~300 |
+| `LEI-DISTRITAL-5899-2017-INSTITUTO-HOSPITAL-DE-BASE.md` | Lei distrital 5.899/2017 — autoriza a instituição do Instituto Hospital de Base do DF (IHBDF) | ~252 |
+| `LEI-DISTRITAL-6270-2019-IGESDF.md` | Lei distrital 6.270/2019 — muda o IHBDF para IGESDF | ~100 |
+| `DECRETO-DISTRITAL-39674-2019-REGULAMENTA-IGESDF.md` | Decreto distrital 39.674/2019 — regulamenta o IGESDF | ~262 |
+| `LEI-DISTRITAL-7417-2024-IGESDF-UNIDADE-CIDADE-DO-SOL.md` | Lei distrital 7.417/2024 — gestão da Unidade Cidade do Sol pelo IGESDF | ~89 |
+| `LEI-DISTRITAL-7552-2024-ALTERA-LEI-7417-2024.md` | Lei distrital 7.552/2024 — altera a Lei 7.417/2024 | ~82 |
+| `DECRETO-DISTRITAL-46833-2025-COMITE-GESTOR-DE-SAUDE.md` | Decreto distrital 46.833/2025 — Comitê Gestor de Saúde do DF (revogado pelo Decreto 46.855/2025; texto riscado) | ~137 |
+| `DECRETO-DISTRITAL-46855-2025-COMITE-DE-PLANEJAMENTO-DA-SAUDE.md` | Decreto distrital 46.855/2025 — Comitê de Planejamento da Saúde do DF (SES-DF, Economia, Casa Civil, CSDF; IGESDF, ICT e HCB consultivos) | ~144 |
+| `LEI-DISTRITAL-7923-2026-POPULACAO-EM-SITUACAO-DE-RUA.md` | Lei distrital 7.923/2026 — acolhimento humanizado e atenção integral à população em situação de rua | ~326 |
+| `DECRETO-DISTRITAL-49089-2026-REGULAMENTA-LEI-7923-2026.md` | Decreto distrital 49.089/2026 — regulamenta a Lei 7.923/2026 (republicado) | ~380 |
+| `LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES.md` | LC distrital 840/2011 — regime jurídico dos servidores públicos civis do DF (provimento, estágio probatório, remuneração, vantagens, licenças, afastamentos, regime disciplinar e processo disciplinar); texto compilado do DFLegis com alterações até a LC 1.039/2024 | ~3.341 |
+| `LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.md` | Lei distrital 4.604/2011 — organização, composição (32 titulares, paritário) e atribuições do Conselho de Saúde do DF; texto compilado do SINJ-DF com as alterações da Lei 7.121/2022 | ~314 |
+| `LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.md` | Lei distrital 5.321/2014 — Código de Saúde do DF (272 artigos: vigilância ambiental, epidemiológica, sanitária e de saúde do trabalhador, estabelecimentos, licença sanitária). Título III (infrações e processo administrativo) revogado pela Lei 5.547/2015; alteração mais recente anotada: Lei 6.345/2019. Fonte não oficial (Jusbrasil, cópia do texto compilado do SINJ-DF), conferida com a cópia da SEJUS-DF | ~2.933 |
+| `LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.md` | Lei Orgânica do DF (1993) — Capítulo II do Título VI (Da Saúde), arts. 204 a 216: SUS no DF, competências, saúde mental, saúde do trabalhador, Conferência, Conselho e Conselhos Regionais de Saúde (art. 215) e financiamento; texto da CLDF atualizado até a Emenda à Lei Orgânica nº 133 (08/01/2025) | ~253 |
+| `LEI-DISTRITAL-GDF-7215-2023-TELEMEDICINA-DF.md` | Lei distrital 7.215/2023 — Telemedicina no DF (v2.0, texto do DFLegis) | ~133 |
 | `PORTARIA-SESDF-513-2022-SERVICO-TELEMEDICINA-DF.md` | Portaria SESDF 513/2022 — Serviço de Telemedicina DF | ~132 |
 | `IN-SESDF-01-2023-TELEMEDICINA-DF.md` | IN SES-DF 01/2023 — Telemedicina DF | ~162 |
 | `DECRETO-DISTRITAL-39048-2018-REGULAMENTA-TPD.md` | Decreto 39.048/2018 — Regulamenta a Lei 6.137/2018 (TPD) e a jornada nas unidades de saúde (texto compilado, alterado pelo Decreto 39.060/2018) | ~137 |
@@ -65,20 +103,30 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 03-portarias-ministeriais/ (16 documentos — portarias do Ministério da Saúde, inclusive portarias de consolidação, e resoluções da Comissão Intergestores Tripartite)
+## 03-portarias-ministeriais/ (26 documentos — portarias do Ministério da Saúde, inclusive portarias de consolidação, e resoluções da Comissão Intergestores Tripartite)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
-| `PORTARIA-GMMS-3632-2020-ESTRATEGIA-SAUDE-DIGITAL-ESD28.md` | Portaria GM/MS 3.632/2020 — ESD 2020-2028 | ~132 |
-| `PORTARIA-GMMS-3233-2024-PROGRAMA-SUS-DIGITAL.md` | Portaria GM/MS 3.233/2024 — Programa SUS Digital | ~6064 |
-| `PORTARIA-GMMS-3727-2024-INMSD.md` | Portaria GM/MS 3.727/2024 — INMSD | ~200 |
-| `PORTARIA-GMMS-7495-2025-SUS-DIGITAL-AGORA-TEM-ESPECIALISTAS.md` | Portaria GM/MS 7.495/2025 — SUS Digital Agora Tem Especialistas | ~248 |
+| `PORTARIA-GMMS-3632-2020-ESTRATEGIA-SAUDE-DIGITAL-ESD28.md` | Portaria GM/MS 3.632/2020 — ESD 2020-2028 (v2.0, Saúde Legis) | ~128 |
+| `PORTARIA-GMMS-3233-2024-PROGRAMA-SUS-DIGITAL.md` | Portaria GM/MS 3.233/2024 — Programa SUS Digital, etapa 1 (v2.0, Saúde Legis; anexos com 56 tabelas completas) | ~5867 |
+| `PORTARIA-GMMS-3727-2024-INMSD.md` | Portaria GM/MS 3.727/2024 — INMSD (v2.0, Saúde Legis) | ~198 |
+| `PORTARIA-GMMS-7495-2025-SUS-DIGITAL-AGORA-TEM-ESPECIALISTAS.md` | Portaria GM/MS 7.495/2025 — SUS Digital Agora Tem Especialistas (v2.0, Saúde Legis) | ~234 |
 | `PORTARIA-SAESMS-2326-2024-TELESSAUDE-TABELA-SUS.md` | Portaria SAES/MS 2.326/2024 — Telessaúde Tabela SUS | ~302 |
 | `PORTARIA-GMMS-841-2012-RENASES-1A-VERSAO.md` | Portaria GM/MS 841/2012 — publica a RENASES; inclui a lista completa da 1ª versão (2012), com 201 ações e serviços e os critérios de acesso 1 a 6 | ~601 |
 | `RESOLUCAO-CIT-2-2012-DIRETRIZES-RENASES.md` | Resolução CIT 2/2012 — Diretrizes nacionais para a elaboração da RENASES (revogada por consolidação; texto nos arts. 26 a 46 da Resolução de Consolidação CIT nº 1/2021) | ~169 |
-| `RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT.md` | Resolução de Consolidação CIT 1/2021 — consolida as resoluções da CIT (3 títulos, 123 artigos e 11 anexos): regionalização e planejamento regional integrado, comissões intergestores, RENASES (arts. 26 a 46), RENAME, RAPS, cuidados paliativos, transporte sanitário, saúde digital; Anexo I é o Regimento Interno da CIT; o art. 122 revoga 58 resoluções | ~3.132 |
-| `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS.md` | Portaria de Consolidação GM/MS 1/2017 — direitos e deveres dos usuários. organização e funcionamento do SUS (561 artigos e 37 anexos; texto compilado do Saúde Legis com alterações até 24/10/2018). Inclui a RENASES (arts. 14 a 21) e o CNES (arts. 358 a 390) | ~9.388 |
-| `PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA.md` | Portaria de Consolidação SAES/MS 1/2022 — normas sobre atenção especializada (4 títulos, 433 artigos e 61 anexos; redação do DOU de 31/03/2022). Inclui habilitações e critérios de alta complexidade, TFD, centrais de regulação, sistemas de informação (SCNES, SIA, SIH, CIHA, BPA, AIH) e o CNES (arts. 217 a 290); o art. 432 lista as normas revogadas por consolidação | ~13.528 |
+| `RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT.md` | Resolução de Consolidação CIT 1/2021 — consolida as resoluções da CIT (3 títulos, 123 artigos e 11 anexos) (v2.0, Saúde Legis; texto original — alterada pelas Resoluções CIT 2/2024, 3/2025, 4/2026 e 5/2026; Anexo I revogado) | ~3092 |
+| `RESOLUCAO-CIT-2-2024-MACRORREGIOES-INTERESTADUAIS-DE-SAUDE.md` | Resolução CIT 2/2024 — Macrorregiões Interestaduais de Saúde (acrescenta o Capítulo III-A à Resolução de Consolidação CIT 1/2021) | ~143 |
+| `RESOLUCAO-CIT-3-2025-DECISOES-DE-DIREITOS-HUMANOS-NO-SUS.md` | Resolução CIT 3/2025 — cumprimento de decisões internacionais de direitos humanos no SUS (acrescenta o Capítulo IV à Resolução de Consolidação CIT 1/2021) | ~198 |
+| `RESOLUCAO-CIT-4-2026-REGIMENTO-INTERNO-DA-CIT.md` | Resolução CIT 4/2026 — novo Regimento Interno da CIT (Anexo I-A; revoga o Anexo I da Resolução de Consolidação CIT 1/2021) | ~317 |
+| `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS.md` | Portaria de Consolidação GM/MS 1/2017 — direitos e deveres dos usuários, organização e funcionamento do SUS (v2.0: texto compilado do Saúde Legis em 29/11/2026, alterações até a PRT GM/MS 12.263/2026; 2.530 trechos riscados) | ~15253 |
+| `PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` | Portaria de Consolidação GM/MS 2/2017 — políticas nacionais de saúde (texto compilado do Saúde Legis em 29/11/2026; Anexo XXVI, antiga Política Nacional de Regulação, tachado e revogado pela Portaria GM/MS 9.262/2025) | ~29.915 |
+| `PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.md` | Portaria de Consolidação GM/MS 3/2017 — redes do SUS (RAS, RUE no Anexo III, Rede Alyne, RAPS, Rede de Cuidados à Pessoa com Deficiência e outras; alterações até 14/09/2026) | ~26.547 |
+| `PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.md` | Portaria de Consolidação GM/MS 4/2017 — sistemas e subsistemas do SUS (vigilância, notificação compulsória, transplantes, sangue, laboratórios e outros; alterações até 24/07/2026) | ~20.958 |
+| `PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.md` | Portaria de Consolidação GM/MS 5/2017 — ações e serviços de saúde do SUS (alterações até 21/09/2026); 12 imagens de anexos pendentes de leitura visual | ~59.446 |
+| `PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO.md` | Portaria de Consolidação GM/MS 6/2017 — financiamento e transferência dos recursos federais (blocos de custeio e investimento, incentivos e valores; alterações até 28/11/2026) | ~31.922 |
+| `PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO.md` | Portaria GM/MS 9.262/2025 — Política Nacional de Regulação em Saúde do SUS (PNR-SUS); revoga o Anexo XXVI da PRC GM/MS 2/2017 | ~655 |
+| `PORTARIA-GMMS-1604-2023-PNAES.md` | Portaria GM/MS 1.604/2023 — Política Nacional de Atenção Especializada em Saúde (PNAES); base da Portaria SES-DF 632/2025 | ~583 |
+| `PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA.md` | Portaria de Consolidação SAES/MS 1/2022 — atenção especializada (v2.0: texto compilado do Saúde Legis, alterações até 2024; 1.666 trechos riscados; ficha FPO em imagem) | ~14784 |
 | `PORTARIA-SASMS-118-2014-DESATIVACAO-CNES-REPUBLICADA.md` | Portaria SAS/MS 118/2014, redação republicada (DOU de 16/06/2014) — desativa no CNES o estabelecimento sem atualização por mais de seis meses e lista os impedimentos (revogada por consolidação; texto nos arts. 227 a 230 da Portaria de Consolidação SAES/MS nº 1/2022). Fonte em imagem, transcrita por leitura visual | ~124 |
 | `PORTARIA-SASMS-118-2014-DESATIVACAO-CNES-ORIGINAL.md` | Portaria SAS/MS 118/2014, redação original (DOU de 19/02/2014), substituída pela republicação; guardada como registro histórico | ~102 |
 | `PORTARIA-SASMS-511-2000-FICHA-CADASTRAL-CNES.md` | Portaria SAS/MS 511/2000 — Ficha Cadastral dos Estabelecimentos de Saúde e Banco de Dados Nacional: origem do cadastro atual (sem os Anexos I a III; vigência não conferida) | ~160 |
@@ -88,10 +136,11 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 03-resolucoes-cfm/ (12 documentos)
+## 03-resolucoes-cfm/ (20 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
+| `RESOLUCAO-CFM-2079-2014-UNIDADES-DE-PRONTO-ATENDIMENTO.md` | Resolução CFM 2.079/2014 — funcionamento das UPAs 24h, classificação de risco, fluxo e dimensionamento da equipe médica (com anexo e diagrama de fluxo) | ~233 |
 | `RESOLUCAO-CFM-1638-2002-PRONTUARIO-MEDICO.md` | Resolução CFM 1.638/2002 — Define prontuário médico, responsabilidade pelo prontuário e Comissão de Revisão de Prontuários (itens obrigatórios do prontuário) | ~140 |
 | `RESOLUCAO-CFM-1779-2005-DECLARACAO-DE-OBITO.md` | Resolução CFM 1.779/2005 — Responsabilidade médica no fornecimento da Declaração de Óbito (morte natural com e sem assistência, morte fetal, mortes violentas) | ~157 |
 | `RESOLUCAO-CFM-1821-2007-PRONTUARIO-ELETRONICO.md` | Resolução CFM 1.821/2007 — Digitalização e sistemas informatizados para o prontuário (NGS1 e NGS2, guarda permanente, 20 anos para o papel); art. 10 revogado pela Res. 2.218/2018 | ~249 |
@@ -100,23 +149,38 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RESOLUCAO-CFM-2218-2018-REVOGA-ART-10-RES-1821-2007.md` | Resolução CFM 2.218/2018 — Revoga o art. 10 da Res. 1.821/2007 (selo SBIS-CFM) | ~107 |
 | `RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS.md` | Resolução CFM 2.381/2024 — Emissão de documentos médicos (conteúdo mínimo, art. 3º com a redação da Res. 2.418/2024) | ~215 |
 | `RESOLUCAO-CFM-2382-2024-ATESTADOS-MEDICOS-ATESTA-CFM.md` | Resolução CFM 2.382/2024 — Atestados médicos e plataforma Atesta CFM (suspensa por decisão judicial) | ~341 |
-| `RESOLUCAO-CFM-2227-2018-TELEMEDICINA.md` | Resolução CFM 2.227/2018 — Telemedicina | ~336 |
-| `RESOLUCAO-CFM-2314-2022-TELEMEDICINA.md` | Resolução CFM 2.314/2022 — Telemedicina | ~306 |
+| `RESOLUCAO-CFM-2227-2018-TELEMEDICINA.md` | Resolução CFM 2.227/2018 — Telemedicina (revogada pela Res. 2.228/2019; v2.0) | ~337 |
+| `RESOLUCAO-CFM-2314-2022-TELEMEDICINA.md` | Resolução CFM 2.314/2022 — Telemedicina (vigente; revoga a Res. 1.643/2002; v2.0) | ~316 |
 | `RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024.md` | Resolução CFM 2.418/2024 — Nova redação do art. 3º da Res. 2.381/2024 (identificação do examinado; certidão de nascimento para menores de 16 anos no BPC) | ~116 |
-| `RESOLUCAO-CFM-2454-2026-INTELIGENCIA-ARTIFICIAL.md` | Resolução CFM 2.454/2026 — Normatiza IA | ~353 |
+| `RESOLUCAO-CFM-2454-2026-INTELIGENCIA-ARTIFICIAL.md` | Resolução CFM 2.454/2026 — Uso de IA na medicina (vigente desde 26/08/2026; art. 16 retificado; v2.0) | ~339 |
+| `RESOLUCAO-CFM-2110-2014-ATENDIMENTO-PRE-HOSPITALAR-MOVEL.md` | Resolução CFM 2.110/2014 — Serviços pré-hospitalares móveis de urgência e emergência (regulação médica, vaga zero, anexo e exposição de motivos; modificada pelas Res. 2.132/2015 e 2.139/2016) | ~265 |
+| `RESOLUCAO-CFM-2147-2016-DIRETORES-TECNICOS-E-CLINICOS.md` | Resolução CFM 2.147/2016 — Diretores técnicos, diretores clínicos e chefias de serviço (modificada pela Res. 2.448/2025, com dispositivos suspensos por decisão judicial de 2026, riscados como no PDF do CFM) | ~330 |
+| `RESOLUCAO-CFM-2156-2016-ADMISSAO-E-ALTA-EM-UTI.md` | Resolução CFM 2.156/2016 — Critérios de admissão e alta em UTI (prioridades 1 a 5) | ~196 |
+| `RESOLUCAO-CFM-2228-2019-REVOGA-RES-2227-2018.md` | Resolução CFM 2.228/2019 — Revoga a Res. 2.227/2018 (telemedicina) e restabelece a Res. 1.643/2002 | ~106 |
+| `RESOLUCAO-CFM-2132-2015-ALTERA-ART-23-RES-2110-2014.md` | Resolução CFM 2.132/2015 — Alterava o art. 23 da Res. 2.110/2014 (revogada pela Res. 2.139/2016) | ~110 |
+| `RESOLUCAO-CFM-2139-2016-ALTERA-ART-23-RES-2110-2014.md` | Resolução CFM 2.139/2016 — Nova redação do art. 23 da Res. 2.110/2014 (óbito no atendimento pré-hospitalar) e revogação da Res. 2.132/2015 | ~107 |
+| `RESOLUCAO-CFM-2448-2025-AUDITORIA-MEDICA.md` | Resolução CFM 2.448/2025 — Ato médico de auditoria; altera a Res. 2.147/2016 (19 dispositivos suspensos por liminar de 2026, riscados como no PDF do CFM) | ~250 |
 
 ---
 
-## 04-resolucoes-anvisa/ (6 documentos)
+## 04-resolucoes-anvisa/ (14 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
 | `RDC-ANVISA-1000-2025-RECEITUARIOS-ELETRONICOS-CONTROLE-ESPECIAL.md` | RDC ANVISA 1.000/2025 — Notificações de Receita, Receitas de Controle Especial e Receitas sujeitas à retenção em meio eletrônico (SNCR); altera as Portarias SVS/MS 344/1998 e 6/1999 e as RDC 58/2007 e 11/2011; texto compilado com as alterações das RDC 1.028/2026 e 1.046/2026 | ~474 |
 | `RDC-ANVISA-1028-2026-ALTERA-RDC-1000-2025-SNCR.md` | RDC ANVISA 1.028/2026 — altera os arts. 5º e 16 da RDC 1.000/2025 (SNCR disponível até 30/09/2026) | ~92 |
 | `RDC-ANVISA-1046-2026-ALTERA-RDC-1000-2025-PRAZO-SNCR.md` | RDC ANVISA 1.046/2026 — nova redação do art. 18 da RDC 1.000/2025 (receitas de controle especial e sujeitas à retenção sem numeração do SNCR até 03/03/2027; numeração obrigatória a partir de 04/03/2027) | ~86 |
-| `RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE.md` | RDC ANVISA 36/2013 — Ações para a segurança do paciente em serviços de saúde: Núcleo de Segurança do Paciente (NSP), Plano de Segurança do Paciente (PSP) e notificação de eventos adversos (óbito em até 72 horas); texto original do Saúde Legis, sem a alteração do art. 12 pela RDC 53/2013 | ~237 |
-| `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.md` | RDC ANVISA 53/2013 — Nova redação do art. 12 da RDC 36/2013 (180 dias para NSP e PSP; 210 dias para a notificação mensal de eventos adversos) | ~80 |
-| `RDC-ANVISA-657-2022-SAMD.md` | RDC ANVISA 657/2022 — SaMD | ~315 |
+| `RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE.md` | RDC ANVISA 36/2013 — Ações para a segurança do paciente em serviços de saúde: NSP, PSP e notificação de eventos adversos (v2.0: texto compilado da AnvisaLegis, art. 12 com a redação da RDC 53/2013) | ~241 |
+| `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.md` | RDC ANVISA 53/2013 — Nova redação do art. 12 da RDC 36/2013 (prazos do NSP e do PSP); revogada pela RDC 292/2019, com a alteração mantida no texto da RDC 36/2013 | ~91 |
+| `RDC-ANVISA-657-2022-SAMD.md` | RDC ANVISA 657/2022 — SaMD (art. 22 retificado no DOU de 08/06/2022: "RDC nº 546, de 2021") | ~315 |
+| `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` | RDC ANVISA 50/2002 — Regulamento técnico de projetos físicos de estabelecimentos assistenciais de saúde (v2.0: texto compilado da AnvisaLegis, com as RDC 307/2002, 38/2008, 51/2011 e 918/2024 e as notas sobre a RDC 920/2024 e o hospital-dia; 45 tabelas e o diagrama das atribuições) | ~5866 |
+| `RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.md` | RDC ANVISA 63/2011 — Boas práticas de funcionamento dos serviços de saúde | ~439 |
+| `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md` | RDC ANVISA 7/2010 — Requisitos mínimos para funcionamento de UTI (v2.0: texto compilado da AnvisaLegis, com as RDC 26/2012 e 137/2017) | ~917 |
+| `RDC-ANVISA-26-2012-ALTERA-RDC-7-2010-UTI.md` | RDC ANVISA 26/2012 — Altera a RDC 7/2010 (equipe mínima da UTI, art. 14) | ~102 |
+| `RDC-ANVISA-137-2017-ALTERA-ART-13-RDC-7-2010.md` | RDC ANVISA 137/2017 — Altera o art. 13 da RDC 7/2010 (títulos do RT e dos coordenadores) | ~90 |
+| `RDC-ANVISA-307-2002-ALTERA-RDC-50-2002.md` | RDC ANVISA 307/2002 — Altera o Regulamento Técnico da RDC 50/2002 (considerações e itens das Partes I a III, com tabelas) | ~749 |
+| `RDC-ANVISA-51-2011-ANALISE-DE-PROJETOS-FISICOS.md` | RDC ANVISA 51/2011 — Análise, avaliação e aprovação de projetos físicos de estabelecimentos de saúde no SNVS; revoga os itens 1.2.2.1, 1.3 e 1.6 da RDC 50/2002 e a RDC 189/2003 | ~324 |
+| `RDC-ANVISA-920-2024-ATENCAO-OBSTETRICA-E-NEONATAL.md` | RDC ANVISA 920/2024 — Funcionamento dos serviços de atenção obstétrica e neonatal (texto republicado); altera os itens obstétricos e neonatais da RDC 50/2002 e revoga a RDC 36/2008 | ~867 |
 
 ---
 
@@ -139,11 +203,19 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
+## 06-resolucoes-conselhos-profissionais/ (1 documento)
+
+| Arquivo | Documento | Linhas |
+|---|---|---|
+| `RESOLUCAO-COFEN-564-2017-CODIGO-DE-ETICA-DA-ENFERMAGEM.md` | Resolução Cofen 564/2017 — Código de Ética dos Profissionais de Enfermagem (direitos, deveres, proibições e penalidades) | ~500 |
+
+---
+
 ## 07-instrumentos-planejamento/ (3 documentos + 1 nota comparativa)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
-| `PAS-SESDF-2026.md` | Programação Anual de Saúde 2026 — PAS SES-DF (instrumento de planejamento estratégico-orçamentário; 22 OE, 82 indicadores PDS, 8 diretrizes LOA) | ~3739 |
+| `PAS-SESDF-2026.md` | Programação Anual de Saúde 2026 — PAS SES-DF (v2.0; 22 OE, 82 indicadores, 194 ações, 588 atividades, Programas de Trabalho da LOA por diretriz) | ~3700 |
 | `PDS-SESDF-2024-2027-REVISAO-2-2025.md` | **Plano Distrital de Saúde 2024-2027 — Revisão 2/2025 (versão vigente publicada, v3.0 do controle de versões, 231 páginas)**: análise situacional, eixos, diretrizes, objetivos, metas e indicadores (capítulo V), gestão do plano; Anexos I (inclusões de 2024), II (revisão de 17 indicadores para 2025) e III (2 indicadores novos do "Agora Tem Especialistas"). Não inclui a revisão para 2026 (Deliberação nº 02/2026) | ~6900 |
 | `PDS-SESDF-2024-2027-REVISADO-2025.md` | PDS 2024-2027, rascunho de março de 2025 da versão 2.0 (230 páginas). **Substituído** pela Revisão 2/2025; guardado como registro histórico | ~6950 |
 | `PDS-SESDF-2024-2027-COMPARATIVO-VERSOES.md` | Nota comparativa (não é transcrição): versões e aprovações do PDS 2024-2027, composição da versão intermediária de maio de 2025 ("pós-aprovação do CG"), divergências entre o rascunho de março de 2025 e a Revisão 2/2025 e alterações propostas para 2026 no Catálogo de Indicadores PDS (dez/2025), com a transcrição do trecho do Catálogo | ~370 |
@@ -155,13 +227,15 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 08-documentos-tecnicos/ (1 documento)
+## 08-documentos-tecnicos/ (3 documentos)
 
 Documentos técnicos e de pauta, sem força normativa, guardados pelo valor histórico ou interpretativo.
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
 | `INFORME-CIT-RENASES-2012-OFICINA-TRIPARTITE.md` | Informe RENASES (pauta da CIT, fev/2012) — recomendações da oficina tripartite para a 1ª versão | ~90 |
+| `PLANO-ACAO-REGIONAL-RUE-SESDF-2018.md` | Plano de Ação Regional da Rede de Atenção às Urgências e Emergências do DF (SES-DF, 2018; ações 2018-2022) — diagnóstico, componentes da RUE, linhas de cuidado e Quadros 1 a 19 de ações | ~2022 |
+| `RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.md` | Relatório de Gestão do IgesDF, 2º quadrimestre de 2025 (2ª ed., ISBN 978-65-80768-15-8) — contrato de gestão, orçamento, contratos, pessoas, indicadores por unidade (HBDF, HRSM, HSol, 13 UPAs) | ~9270 |
 
 ---
 
@@ -188,6 +262,6 @@ Artigos e literatura técnica, por tema. Formato conforme a licença: transcriç
 
 ---
 
-> **Nota:** 64 documentos transcritos e publicados, organizados por categoria. Os PDFs originais ficam na pasta compartilhada de normas do Google Drive, com o mesmo nome-base de cada Markdown.
+> **Nota:** 153 documentos transcritos e publicados, organizados por categoria. Os PDFs originais ficam na pasta compartilhada de normas do Google Drive, com o mesmo nome-base de cada Markdown.
 
 *Mantido por victorarimatea — DTD/SETIS/SES-DF*

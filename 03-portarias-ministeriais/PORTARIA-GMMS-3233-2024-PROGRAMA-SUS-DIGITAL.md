@@ -1,17 +1,17 @@
 ---
-id_documento: PORTARIA-GMMS-3233-2024
+id_documento: PORTARIA-GMMS-3233-2024-PROGRAMA-SUS-DIGITAL
 titulo: Portaria GM/MS nº 3.233, de 1º de março de 2024 — Regulamenta a etapa 1 do Programa SUS Digital
 tipo_documental: Portaria Ministerial
 instituicao_origem: Ministério da Saúde — Gabinete do Ministro
 autor: Ministério da Saúde
-data_criacao: 2024-03-01
-data_publicacao: 2024-03-04
+data_criacao: '2024-03-01'
+data_publicacao: '2024-03-04'
 idioma: Português (Brasil)
-status_documental: Vigente
-arquivo_original: PORTARIA GM MS Nº 3.233, DE 1º DE MARÇO DE 2024  - INSTITUI PROGRAMA SUS DIGITAL.pdf
-fonte_externa: https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-3.233-de-1-de-marco-de-2024
-data_transcricao: 2026-05-31
-versao_transcricao: 1.2
+status_documental: Vigente — sem alteração anotada no Saúde Legis em 29/11/2026
+arquivo_original: PORTARIA-GMMS-3233-2024-PROGRAMA-SUS-DIGITAL.pdf
+fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3233_04_03_2024.html
+data_transcricao: '2026-11-29'
+versao_transcricao: '2.0'
 ---
 
 # Ficha Técnica Documental
@@ -23,218 +23,151 @@ versao_transcricao: 1.2
 | Instituição de Origem | Ministério da Saúde — Gabinete do Ministro |
 | Autor(es) | Ministério da Saúde |
 | Data de Criação | 2024-03-01 |
-| Data de Publicação | 2024-03-04 |
-| Data de Transcrição | 2026-05-31 |
+| Data de Publicação | 2024-03-04 (DOU) |
+| Data de Transcrição | 2026-11-29 |
 | Idioma | Português (Brasil) |
-| Número de Páginas | 118 |
-| Nome do Arquivo Original | PORTARIA GM MS Nº 3.233, DE 1º DE MARÇO DE 2024  - INSTITUI PROGRAMA SUS DIGITAL.pdf |
-| Link Externo de Acesso | https://www.in.gov.br/en/web/dou/-/portaria-gm/ms-n-3.233-de-1-de-marco-de-2024 |
-| Versão da Transcrição | 1.2 |
+| Número de Páginas | 130 |
+| Nome do Arquivo Original | PORTARIA-GMMS-3233-2024-PROGRAMA-SUS-DIGITAL.pdf |
+| Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3233_04_03_2024.html |
+| Versão da Transcrição | 2.0 |
 
 ---
 
 # Observações da Conversão
 
-Documento de 118 páginas extraído do DOU. Extração por blocos com detecção de estrutura jurídica. ANEXO I e ANEXO III convertidos integralmente. ANEXO II: 5.571 municípios identificados; valores (R$) ausentes em ~1.330 linhas por limitação de layout da coluna direita do PDF — marcados como N/I.
+- **Fonte:** página oficial da norma no Saúde Legis (Ministério da Saúde) (https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3233_04_03_2024.html), baixada em 29/11/2026, às 14h20 (horário de Brasília). O PDF guardado na pasta `00-entrada` foi gerado a partir dessa mesma página (HTML convertido em PDF com WeasyPrint 70, largura limitada à página A4, tabelas largas em página deitada); não é o fac-símile do DOU (§HTML da skill).
+- **Retirado do corpo:** advertência do topo ("ADVERTÊNCIA" / "Este texto não substitui o publicado no Diário Oficial da União") e linha final do Saúde Legis. Brasão no topo registrado por marcador.
+- **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); TÍTULO, LIVRO e ANEXO com `###`, CAPÍTULO com `####`, Seção com `#####` e Subseção com `######`, com o nome reunido por travessão (D11) — 3 títulos; 56 tabelas em Markdown, com as células mescladas distribuídas na grade. Sem marcadores de página.
+- **Anexos:** 56 tabelas (valores por estado e por macrorregião e município); as linhas de soma da página ("Soma") ficam como na página.
+- **Versão 2.0:** refeita em 29/11/2026 na revisão da Trilha M, no lugar da versão 1.2. A versão anterior foi feita do PDF do DOU, sem reflow das linhas e com cerca de 1.330 valores do Anexo II ausentes (marcados N/I) por limitação de leitura da coluna direita; os anexos agora vêm completos, das tabelas da página.
+- **Conferência:** palavra a palavra, o PDF (sem a advertência e a linha final) e a transcrição têm 57.842 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 
 # Conteúdo Integral Transcrito
 
-PORTARIA GM/MS Nº 3.233, DE 1º DE MARÇO DE 2024 - PORTARIA GM/MS Nº 3.233, DE 1º DE MARÇO DE 2024 - DOU - Imprensa Nacional
+> [Imagem identificada — brasão da República]
+
+Ministério da Saúde
+
+Gabinete do Ministro
+
+Documentação Técnica
 
 PORTARIA GM/MS Nº 3.233, DE 1º DE MARÇO DE 2024
 
-Regulamenta a etapa 1: planejamento, referente ao Programa
-SUS Digital, de que trata o Anexo CVIII à Portaria de
-Consolidação GM/MS nº 5, de 28 de setembro de 2017, para o
-ano de 2024.
+Regulamenta a etapa 1: planejamento, referente ao Programa SUS Digital, de que trata o Anexo CVIII à Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017, para o ano de 2024.
 
-A MINISTRA DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do
+A MINISTRA DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, resolve:
 
-parágrafo único do art. 87 da Constituição, resolve:
+Art. 1º Esta Portaria regulamenta a etapa 1: planejamento, referente ao Programa SUS Digital, de que trata o Anexo CVIII à Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017, para o ano de 2024.
 
-Art. 1º Esta Portaria regulamenta a etapa 1: planejamento, referente ao Programa SUS Digital, de
-que trata o Anexo CVIII à Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017, para o ano de
-2024.
+Art. 2º A etapa 1: planejamento terá por objeto a elaboração dos Planos de Ação de Transformação para a Saúde Digital - PA Saúde Digital pelos estados, Distrito Federal e municípios que aderirem ao Programa, na forma desta Portaria.
 
-Art. 2º A etapa 1: planejamento terá por objeto a elaboração dos Planos de Ação de
-Transformação para a Saúde Digital - PA Saúde Digital pelos estados, Distrito Federal e municípios que
-aderirem ao Programa, na forma desta Portaria.
-
-Parágrafo único. Os PA Saúde Digital deverão estar apoiados em ações do Programa SUS Digital,
-categorizadas nos eixos constantes do Capítulo III do Anexo CVIII à Portaria de Consolidação GM/MS nº 5,
-de 2017, bem como alinhados aos instrumentos de planejamento das respectivas macrorregiões de saúde.
+Parágrafo único. Os PA Saúde Digital deverão estar apoiados em ações do Programa SUS Digital, categorizadas nos eixos constantes do Capítulo III do Anexo CVIII à Portaria de Consolidação GM/MS nº 5, de 2017, bem como alinhados aos instrumentos de planejamento das respectivas macrorregiões de saúde.
 
 Art. 3º Os PA Saúde Digital deverão ser elaborados em três fases:
 
-I - diagnóstico situacional do território, observando-se a macrorregião de saúde a que se refere
-o Plano;
+I - diagnóstico situacional do território, observando-se a macrorregião de saúde a que se refere o Plano;
 
-II - estabelecimento do grau de maturidade digital com base na aplicação do Índice Nacional de
-Maturidade em Saúde Digital - INMSD; e
+II - estabelecimento do grau de maturidade digital com base na aplicação do Índice Nacional de Maturidade em Saúde Digital - INMSD; e
 
-III - análise do diagnóstico situacional do território e das recomendações decorrentes da
-aplicação do INMSD.
+III - análise do diagnóstico situacional do território e das recomendações decorrentes da aplicação do INMSD.
 
-§ 1º O diagnóstico situacional do território e o INMSD, de que tratam os incisos I e II do caput
-respectivamente, deverão seguir a estrutura apresentada em instrumentos orientativos específicos a
-serem divulgados pela Secretaria de Informação e Saúde Digital em até 30 (trinta) dias após a publicação
-desta Portaria.
+§ 1º O diagnóstico situacional do território e o INMSD, de que tratam os incisos I e II do caput respectivamente, deverão seguir a estrutura apresentada em instrumentos orientativos específicos a serem divulgados pela Secretaria de Informação e Saúde Digital em até 30 (trinta) dias após a publicação desta Portaria.
 
-§ 2º O INMSD norteará a elaboração dos PA Saúde Digital, na forma do inciso III do caput, e não
-implicará no cálculo do incentivo financeiro de que trata esta Portaria.
+§ 2º O INMSD norteará a elaboração dos PA Saúde Digital, na forma do inciso III do caput, e não implicará no cálculo do incentivo financeiro de que trata esta Portaria.
 
-§ 3º A execução das três fases referentes à elaboração dos PA Saúde Digital deverá atender aos
-seguintes prazos:
+§ 3º A execução das três fases referentes à elaboração dos PA Saúde Digital deverá atender aos seguintes prazos:
 
-I - em até 30 (trinta) dias contados da data de publicação desta Portaria, deve ser encaminhada
-a solicitação de adesão;
+I - em até 30 (trinta) dias contados da data de publicação desta Portaria, deve ser encaminhada a solicitação de adesão;
 
-II - em até 90 (noventa) dias contados da data de publicação da portaria de homologação da
-adesão, deve ser enviado o diagnóstico situacional do território; e
+II - em até 90 (noventa) dias contados da data de publicação da portaria de homologação da adesão, deve ser enviado o diagnóstico situacional do território; e
 
-III - em até 120 (cento e vinte) dias contados da data de envio do diagnóstico situacional do
-território, deve ser enviado o PA Saúde Digital por macrorregião, conforme incisos II e III do caput.
+III - em até 120 (cento e vinte) dias contados da data de envio do diagnóstico situacional do território, deve ser enviado o PA Saúde Digital por macrorregião, conforme incisos II e III do caput.
 
-§ 4º O não atendimento do prazo previsto no inciso II do § 3º acarretará na suspensão dos
-repasses de que trata esta Portaria.
+§ 4º O não atendimento do prazo previsto no inciso II do § 3º acarretará na suspensão dos repasses de que trata esta Portaria.
 
-§ 5º Caso o ente aderente deixe de executar as ações dispostas nesta Portaria, estará sujeito aos
-procedimentos previstos na Portaria GM/MS nº 885, de 4 de maio de 2021.
+§ 5º Caso o ente aderente deixe de executar as ações dispostas nesta Portaria, estará sujeito aos procedimentos previstos na Portaria GM/MS nº 885, de 4 de maio de 2021.
 
-PORTARIA GM/MS Nº 3.233, DE 1º DE MARÇO DE 2024 - PORTARIA GM/MS Nº 3.233, DE 1º DE MARÇO DE 2024 - DOU - Imprensa Nacional
+Art. 4º Fica instituído incentivo financeiro para custeio da elaboração dos PA Saúde Digital, conforme os valores constantes dos Anexos I, II e III a esta Portaria.
 
-Art. 4º Fica instituído incentivo financeiro para custeio da elaboração dos PA Saúde Digital,
-conforme os valores constantes dos Anexos I, II e III a esta Portaria.
+§ 1º Poderão fazer jus ao incentivo financeiro de que trata esta Portaria os estados, Distrito Federal e municípios que manifestarem interesse na elaboração dos PA Saúde Digital, conforme as fases listadas nos incisos I, II e III do art. 3º.
 
-§ 1º Poderão fazer jus ao incentivo financeiro de que trata esta Portaria os estados, Distrito
-Federal e municípios que manifestarem interesse na elaboração dos PA Saúde Digital, conforme as fases
-listadas nos incisos I, II e III do art. 3º.
+§ 2º As solicitações de adesão deverão ser encaminhadas por meio do termo de compromisso disponibilizado no módulo de adesão no InvestSUS - Sistema de Investimento do SUS (https://investsus.saude.gov.br) e serão analisadas pela Secretaria de Informação e Saúde Digital em conformidade com os requisitos previstos neste artigo.
 
-§ 2º As solicitações de adesão deverão ser encaminhadas por meio do termo de compromisso
-disponibilizado
-no
-módulo
-de
-adesão
-no
-InvestSUS
--
-Sistema
-de
-Investimento
-do
-SUS
-(https://investsus.saude.gov.br) e serão analisadas pela Secretaria de Informação e Saúde Digital em
-conformidade com os requisitos previstos neste artigo.
+§ 3º As solicitações de adesão deferidas serão objeto de homologação, mediante portaria da Ministra de Estado da Saúde, em que constarão os respectivos valores a serem transferidos a título de incentivo financeiro, em duas parcelas:
 
-§ 3º As solicitações de adesão deferidas serão objeto de homologação, mediante portaria da
-Ministra de Estado da Saúde, em que constarão os respectivos valores a serem transferidos a título de
-incentivo financeiro, em duas parcelas:
+I - primeira parcela: a ser repassada com a homologação da adesão dos entes ao Programa SUS Digital, conforme valores constantes dos Anexos I e II a esta Portaria; e
 
-I - primeira parcela: a ser repassada com a homologação da adesão dos entes ao Programa SUS
-Digital, conforme valores constantes dos Anexos I e II a esta Portaria; e
+II - segunda parcela: a ser repassada com o envio do diagnóstico situacional, conforme valores constantes do Anexo III a esta Portaria.
 
-II - segunda parcela: a ser repassada com o envio do diagnóstico situacional, conforme valores
-constantes do Anexo III a esta Portaria.
+§ 4º Os repasses dos recursos serão feitos mediante transferência do Fundo Nacional de Saúde para os respectivos Fundos de Saúde estaduais, municipais e distrital.
 
-§ 4º Os repasses dos recursos serão feitos mediante transferência do Fundo Nacional de Saúde
-para os respectivos Fundos de Saúde estaduais, municipais e distrital.
+§ 5º Os valores da segunda parcela de que trata o inciso II do § 3º, bem como a proporção dos valores entre os estados e os municípios deverão ser definidos a partir do diagnóstico elaborado durante a discussão dos PA Saúde Digital e pactuados nas respectivas Comissões Intergestores Bipartite - CIBs e, no caso do Distrito Federal, no Colegiado de Gestão da Secretaria Estadual de Saúde do Distrito Federal - CGSES/DF, considerando os tetos por macrorregião de saúde, estabelecidos no Anexo III a esta Portaria.
 
-§ 5º Os valores da segunda parcela de que trata o inciso II do § 3º, bem como a proporção dos
-valores entre os estados e os municípios deverão ser definidos a partir do diagnóstico elaborado durante a
-discussão dos PA Saúde Digital e pactuados nas respectivas Comissões Intergestores Bipartite - CIBs e, no
-caso do Distrito Federal, no Colegiado de Gestão da Secretaria Estadual de Saúde do Distrito Federal -
-CGSES/DF, considerando os tetos por macrorregião de saúde, estabelecidos no Anexo III a esta Portaria.
+Art. 5º O recebimento do incentivo financeiro de que trata o art. 4º ocorrerá sem prejuízo da percepção de outros incentivos que o ente aderente faça jus e será realizado de forma regular e automática pelo Fundo Nacional de Saúde para os respectivos Fundos de Saúde estaduais, municipais e distrital.
 
-Art. 5º O recebimento do incentivo financeiro de que trata o art. 4º ocorrerá sem prejuízo da
-percepção de outros incentivos que o ente aderente faça jus e será realizado de forma regular e
-automática pelo Fundo Nacional de Saúde para os respectivos Fundos de Saúde estaduais, municipais e
-distrital.
-
-Art. 6º O método de cálculo para estabelecimento dos valores previstos nos Anexos I, II e III a
-esta Portaria considerou:
+Art. 6º O método de cálculo para estabelecimento dos valores previstos nos Anexos I, II e III a esta Portaria considerou:
 
 I - piso per capita de R$ 1,00 (um real) por habitante; e
 
-II - aplicação do Índice de Critérios para a Distribuição de Recursos Financeiros para o Programa
-SUS Digital - ICSD, que agrega a base de tipologia rural-urbana para recorte municipal do Instituto
-Brasileiro de Geografia e Estatística - IBGE e o Índice de Vulnerabilidade Social - IVS do Instituto de
-Pesquisa Econômica Aplicada - IPEA visando à garantia da equidade por meio da ponderação dos
-atributos sociodemográficos.
+II - aplicação do Índice de Critérios para a Distribuição de Recursos Financeiros para o Programa SUS Digital - ICSD, que agrega a base de tipologia rural-urbana para recorte municipal do Instituto Brasileiro de Geografia e Estatística - IBGE e o Índice de Vulnerabilidade Social - IVS do Instituto de Pesquisa Econômica Aplicada - IPEA visando à garantia da equidade por meio da ponderação dos atributos sociodemográficos.
 
-Parágrafo único. A Secretaria de Informação e Saúde Digital publicará nota informativa com o
-detalhamento do uso do ICSD no método de cálculo de que trata o caput.
+Parágrafo único. A Secretaria de Informação e Saúde Digital publicará nota informativa com o detalhamento do uso do ICSD no método de cálculo de que trata o caput.
 
-Art. 7º Na execução das ações previstas no PA Saúde Digital, os entes aderentes não poderão
-utilizar os recursos repassados por meio do financiamento disposto nesta Portaria para contratar ou
-desenvolver sistemas de informação privados, caso existam sistemas de informação públicos disponíveis
-para a mesma finalidade.
+Art. 7º Na execução das ações previstas no PA Saúde Digital, os entes aderentes não poderão utilizar os recursos repassados por meio do financiamento disposto nesta Portaria para contratar ou desenvolver sistemas de informação privados, caso existam sistemas de informação públicos disponíveis para a mesma finalidade.
 
-Art. 8º Os PA Saúde Digital serão avaliados e monitorados considerando as entregas, as metas,
-os indicadores e o cronograma de execução nele previstos.
+Art. 8º Os PA Saúde Digital serão avaliados e monitorados considerando as entregas, as metas, os indicadores e o cronograma de execução nele previstos.
 
-Parágrafo único. As fichas de qualificação dos indicadores para o PA Saúde Digital, bem como os
-parâmetros e metas a serem monitorados, constarão do "Manual Instrutivo do Programa SUS Digital", a ser
-disponibilizado pela Secretaria de Informação e Saúde Digital.
+Parágrafo único. As fichas de qualificação dos indicadores para o PA Saúde Digital, bem como os parâmetros e metas a serem monitorados, constarão do "Manual Instrutivo do Programa SUS Digital", a ser disponibilizado pela Secretaria de Informação e Saúde Digital.
 
-Art. 9º Os recursos orçamentários de que trata esta Portaria são oriundos do orçamento do
-Ministério da Saúde, onerando o Programa de Trabalho 10.126.5121.21GM.0001 - Transformação Digital no
-SUS - Plano Orçamentário 0000, com impacto previsto de até R$ 464.402.780,00 (quatrocentos e
-sessenta e quatro milhões e quatrocentos e dois mil e setecentos e oitenta reais).
+Art. 9º Os recursos orçamentários de que trata esta Portaria são oriundos do orçamento do Ministério da Saúde, onerando o Programa de Trabalho 10.126.5121.21GM.0001 - Transformação Digital no SUS - Plano Orçamentário 0000, com impacto previsto de até R$ 464.402.780,00 (quatrocentos e sessenta e quatro milhões e quatrocentos e dois mil e setecentos e oitenta reais).
 
-PORTARIA GM/MS Nº 3.233, DE 1º DE MARÇO DE 2024 - PORTARIA GM/MS Nº 3.233, DE 1º DE MARÇO DE 2024 - DOU - Imprensa Nacional
+Art. 10. A prestação de contas sobre a aplicação dos recursos de que trata esta Portaria deverá ser realizada por meio do Relatório Anual de Gestão - RAG do ente federativo beneficiado, com observância das normas aplicáveis.
 
-Art. 10. A prestação de contas sobre a aplicação dos recursos de que trata esta Portaria deverá
-ser realizada por meio do Relatório Anual de Gestão - RAG do ente federativo beneficiado, com
-observância das normas aplicáveis.
-
-Art. 11. Somente farão jus às próximas etapas do Programa SUS Digital os entes aderentes que
-encaminharem o PA Saúde Digital nos termos desta Portaria.
+Art. 11. Somente farão jus às próximas etapas do Programa SUS Digital os entes aderentes que encaminharem o PA Saúde Digital nos termos desta Portaria.
 
 Art. 12. Esta Portaria entra em vigor na data de sua publicação.
 
 NÍSIA TRINDADE LIMA
-ANEXO I
 
-## ANEXO I
+### ANEXO I — VALORES 1ª PARCELA, POR ESTADO E DISTRITO FEDERAL
 
-| UF | Valor Financeiro (R$) |
-|---|---|
-| Código UF | 1ª parcela para estado e DF |
-| 12 | AC |
-| 27 | AL |
-| 13 | AM R$ 1.351.094,10 |
-| 16 | AP |
-| 29 | BA |
-| 23 | CE |
-| 53 | DF |
-| 32 | ES |
-| 52 | GO R$ 2.566.729,05 |
-| 21 | MA R$ 3.115.320,00 |
-| 31 | MG R$ 8.756.027,40 |
-| 50 | MS R$ 959.236,20 |
-| 51 | MT R$ 1.800.403,50 |
-| 15 | PA |
-| 25 | PB |
-| 26 | PE |
-| 22 | PI |
-| 41 | PR |
-| 33 | RJ |
-| 24 | RN R$ 1.794.134,25 |
-| 11 | RO R$ 642.940,50 |
-| 14 | RR |
-| 43 | RS |
-| 42 | SC |
-| 28 | SE |
-| 35 | SP |
-| 17 | TO |
-| Total | R$ 69.660.417,00 |
+| Código | UF | 1ª parcela para estado e DF |
+|---|---|---|
+| 12 | AC | R$ 359.328,30 |
+| 27 | AL | R$ 1.304.190,15 |
+| 13 | AM | R$ 1.351.094,10 |
+| 16 | AP | R$ 277.375,50 |
+| 29 | BA | R$ 5.580.432,00 |
+| 23 | CE | R$ 2.776.596,15 |
+| 53 | DF | R$ 426.176,25 |
+| 32 | ES | R$ 1.055.572,05 |
+| 52 | GO | R$ 2.566.729,05 |
+| 21 | MA | R$ 3.115.320,00 |
+| 31 | MG | R$ 8.756.027,40 |
+| 50 | MS | R$ 959.236,20 |
+| 51 | MT | R$ 1.800.403,50 |
+| 15 | PA | R$ 2.542.149,45 |
+| 25 | PB | R$ 2.380.068,45 |
+| 26 | PE | R$ 2.766.896,40 |
+| 22 | PI | R$ 2.662.720,80 |
+| 41 | PR | R$ 4.105.500,00 |
+| 33 | RJ | R$ 2.826.051,75 |
+| 24 | RN | R$ 1.794.134,25 |
+| 11 | RO | R$ 642.940,50 |
+| 14 | RR | R$ 258.490,05 |
+| 43 | RS | R$ 4.527.063,90 |
+| 42 | SC | R$ 2.755.722,00 |
+| 28 | SE | R$ 901.844,85 |
+| 35 | SP | R$ 9.663.455,40 |
+| 17 | TO | R$ 1.504.898,55 |
+| Total |  | R$ 69.660.417,00 |
 
-## ANEXO II
+### ANEXO II — VALORES 1ª PARCELA, POR MUNICÍPIOS
 
-| UF | Cód. Macro | Macrorregião | Cód. IBGE | Município | Valor (R$) |
+| UF | Código Macro | Macrorregião de Saúde | Código IBGE | Município | 1ª parcela por município |
 |---|---|---|---|---|---|
 | AC | 1201 | MACRO UNICA - AC | 120001 | Acrelândia | R$ 25.208,75 |
 | AC | 1201 | MACRO UNICA - AC | 120005 | Assis Brasil | R$ 34.957,65 |
@@ -258,7 +191,7 @@ ANEXO I
 | AC | 1201 | MACRO UNICA - AC | 120060 | Tarauacá | R$ 44.872,10 |
 | AC | 1201 | MACRO UNICA - AC | 120070 | Xapuri | R$ 27.585,95 |
 | AC | 1201 | MACRO UNICA - AC | 120080 | Porto Acre | R$ 27.086,15 |
-| **AC — SUBTOTAL** | 1201 | MACRO UNICA - AC |  |  | R$ 838.432,70 |
+| AC | 1201 | MACRO UNICA - AC Soma |  |  | R$ 838.432,70 |
 | AL | 2703 | 2ª MACRORREGIAO DE SAUDE | 270010 | Água Branca | R$ 29.523,90 |
 | AL | 2703 | 2ª MACRORREGIAO DE SAUDE | 270030 | Arapiraca | R$ 92.229,90 |
 | AL | 2703 | 2ª MACRORREGIAO DE SAUDE | 270070 | Batalha | R$ 24.901,80 |
@@ -305,7 +238,7 @@ ANEXO I
 | AL | 2703 | 2ª MACRORREGIAO DE SAUDE | 270900 | Tanque d'Arca | R$ 24.021,90 |
 | AL | 2703 | 2ª MACRORREGIAO DE SAUDE | 270910 | Taquarana | R$ 29.039,85 |
 | AL | 2703 | 2ª MACRORREGIAO DE SAUDE | 270920 | Traipu | R$ 32.061,05 |
-| **AL — SUBTOTAL** | 2703 | 2ª MACRORREGIAO DE SAUDE |  |  | R$ 1.333.320,45 |
+| AL | 2703 | 2ª MACRORREGIAO DE SAUDE Soma |  |  | R$ 1.333.320,45 |
 | AL | 2704 | 1ª MACRORREGIAO DE SAUDE | 270020 | Anadia | R$ 24.449,95 |
 | AL | 2704 | 1ª MACRORREGIAO DE SAUDE | 270040 | Atalaia | R$ 28.076,65 |
 | AL | 2704 | 1ª MACRORREGIAO DE SAUDE | 270050 | Barra de Santo Antônio | R$ 19.668,95 |
@@ -362,7 +295,7 @@ ANEXO I
 | AL | 2704 | 1ª MACRORREGIAO DE SAUDE | 270915 | Teotônio Vilela | R$ 26.510,05 |
 | AL | 2704 | 1ª MACRORREGIAO DE SAUDE | 270930 | União dos Palmares | R$ 32.568,90 |
 | AL | 2704 | 1ª MACRORREGIAO DE SAUDE | 270940 | Viçosa | R$ 21.109,90 |
-| **AL — SUBTOTAL** | 2704 | 1ª MACRORREGIAO DE SAUDE |  |  | R$ 1.709.789,90 |
+| AL | 2704 | 1ª MACRORREGIAO DE SAUDE Soma |  |  | R$ 1.709.789,90 |
 | AM | 1302 | OESTE | 130002 | Alvarães | R$ 39.988,55 |
 | AM | 1302 | OESTE | 130006 | Amaturá | R$ 39.378,50 |
 | AM | 1302 | OESTE | 130020 | Atalaia do Norte | R$ 42.257,95 |
@@ -384,7 +317,7 @@ ANEXO I
 | AM | 1302 | OESTE | 130420 | Tefé | R$ 38.290,35 |
 | AM | 1302 | OESTE | 130423 | Tonantins | R$ 41.942,60 |
 | AM | 1302 | OESTE | 130426 | Uarini | R$ 39.893,00 |
-| **AM — SUBTOTAL** | 1302 | OESTE |  |  | R$ 838.399,45 |
+| AM | 1302 | OESTE Soma |  |  | R$ 838.399,45 |
 | AM | 1303 | LESTE | 130014 | Apuí | R$ 34.637,75 |
 | AM | 1303 | LESTE | 130050 | Barreirinha | R$ 45.607,80 |
 | AM | 1303 | LESTE | 130068 | Boa Vista do Ramos | R$ 42.695,80 |
@@ -401,7 +334,7 @@ ANEXO I
 | AM | 1303 | LESTE | 130400 | Silves | R$ 27.559,35 |
 | AM | 1303 | LESTE | 130430 | Urucará | R$ 39.219,95 |
 | AM | 1303 | LESTE | 130440 | Urucurituba | R$ 42.280,70 |
-| **AM — SUBTOTAL** | 1303 | LESTE |  |  | R$ 653.328,90 |
+| AM | 1303 | LESTE Soma |  |  | R$ 653.328,90 |
 | AM | 1304 | CENTRAL | 130008 | Anamã | R$ 36.551,55 |
 | AM | 1304 | CENTRAL | 130010 | Anori | R$ 39.618,25 |
 | AM | 1304 | CENTRAL | 130030 | Autazes | R$ 47.725,65 |
@@ -411,7 +344,9 @@ ANEXO I
 | AM | 1304 | CENTRAL | 130083 | Caapiranga | R$ 39.279,45 |
 | AM | 1304 | CENTRAL | 130090 | Canutama | R$ 40.596,50 |
 | AM | 1304 | CENTRAL | 130110 | Careiro | R$ 33.113,15 |
+
 | AM | 1304 | CENTRAL | 130115 | Careiro da Várzea | R$ 30.494,10 |
+|---|---|---|---|---|---|
 | AM | 1304 | CENTRAL | 130120 | Coari | R$ 38.893,05 |
 | AM | 1304 | CENTRAL | 130130 | Codajás | R$ 37.302,30 |
 | AM | 1304 | CENTRAL | 130185 | Iranduba | R$ 40.213,95 |
@@ -427,7 +362,7 @@ ANEXO I
 | AM | 1304 | CENTRAL | 130360 | Santa Isabel do Rio Negro | R$ 39.564,00 |
 | AM | 1304 | CENTRAL | 130380 | São Gabriel da Cachoeira | R$ 45.796,45 |
 | AM | 1304 | CENTRAL | 130410 | Tapauá | R$ 39.132,10 |
-| **AM — SUBTOTAL** | 1304 | CENTRAL |  |  | R$ 1.660.824,55 |
+| AM | 1304 | CENTRAL Soma |  |  | R$ 1.660.824,55 |
 | AP | 1601 | MACRO UNICA - AP | 160005 | Serra do Navio | R$ 31.381,00 |
 | AP | 1601 | MACRO UNICA - AP | 160010 | Amapá | R$ 31.133,55 |
 | AP | 1601 | MACRO UNICA - AP | 160015 | Pedra Branca do Amapari | R$ 36.768,90 |
@@ -439,12 +374,14 @@ ANEXO I
 | AP | 1601 | MACRO UNICA - AP | 160030 | Macapá | R$ 164.427,55 |
 | AP | 1601 | MACRO UNICA - AP | 160040 | Mazagão | R$ 30.970,80 |
 | AP | 1601 | MACRO UNICA - AP | 160050 | Oiapoque | R$ 38.743,25 |
+
 | AP | 1601 | MACRO UNICA - AP | 160053 | Porto Grande | R$ 25.713,10 |
+|---|---|---|---|---|---|
 | AP | 1601 | MACRO UNICA - AP | 160055 | Pracuúba | R$ 35.081,20 |
 | AP | 1601 | MACRO UNICA - AP | 160060 | Santana | R$ 48.288,10 |
 | AP | 1601 | MACRO UNICA - AP | 160070 | Tartarugalzinho | R$ 38.901,80 |
 | AP | 1601 | MACRO UNICA - AP | 160080 | Vitória do Jari | R$ 35.838,95 |
-| **AP — SUBTOTAL** | 1601 | MACRO UNICA - AP |  |  | R$ 647.209,50 |
+| AP | 1601 | MACRO UNICA - AP Soma |  |  | R$ 647.209,50 |
 | BA | 2910 | SUL (NBS - ILHEUS) | 290060 | Aiquara | R$ 21.450,45 |
 | BA | 2910 | SUL (NBS - ILHEUS) | 290090 | Almadina | R$ 20.928,60 |
 | BA | 2910 | SUL (NBS - ILHEUS) | 290195 | Apuarema | R$ 24.070,20 |
@@ -494,7 +431,9 @@ ANEXO I
 | BA | 2910 | SUL (NBS - ILHEUS) | 292040 | Manoel Vitorino | R$ 26.737,20 |
 | BA | 2910 | SUL (NBS - ILHEUS) | 292050 | Maracás | R$ 29.047,55 |
 | BA | 2910 | SUL (NBS - ILHEUS) | 292070 | Maraú | R$ 29.953,70 |
+
 | BA | 2910 | SUL (NBS - ILHEUS) | 292090 | Mascote | R$ 27.632,85 |
+|---|---|---|---|---|---|
 | BA | 2910 | SUL (NBS - ILHEUS) | 292260 | Nilo Peçanha | R$ 25.033,40 |
 | BA | 2910 | SUL (NBS - ILHEUS) | 292275 | Nova Ibiá | R$ 22.041,25 |
 | BA | 2910 | SUL (NBS - ILHEUS) | 292280 | Nova Itarana | R$ 26.365,15 |
@@ -513,7 +452,7 @@ ANEXO I
 | BA | 2910 | SUL (NBS - ILHEUS) | 293270 | Uruçuca | R$ 26.106,50 |
 | BA | 2910 | SUL (NBS - ILHEUS) | 293290 | Valença | R$ 40.429,55 |
 | BA | 2910 | SUL (NBS - ILHEUS) | 293350 | Wenceslau Guimarães | R$ 30.259,25 |
-| **BA — SUBTOTAL** | 2910 | SUL (NBS - ILHEUS) |  |  | R$ 1.850.597,70 |
+| BA | 2910 | SUL (NBS - ILHEUS) Soma |  |  | R$ 1.850.597,70 |
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 290050 | Érico Cardoso | R$ 22.963,50 |
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 290120 | Anagé | R$ 30.810,85 |
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 290200 | Aracatu | R$ 24.836,35 |
@@ -572,7 +511,9 @@ ANEXO I
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 292340 | Palmas de Monte Alto | R$ 27.564,25 |
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 292360 | Paramirim | R$ 25.195,80 |
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 292450 | Pindaí | R$ 24.515,05 |
+
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 292470 | Piripá | R$ 23.119,25 |
+|---|---|---|---|---|---|
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 292500 | Planalto | R$ 28.934,15 |
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 292510 | Poções | R$ 29.622,95 |
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 292540 | Potiraguá | R$ 22.848,00 |
@@ -588,7 +529,7 @@ ANEXO I
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 293180 | Tremedal | R$ 27.097,00 |
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 293260 | Urandi | R$ 24.904,60 |
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | 293330 | Vitória da Conquista | R$ 138.969,25 |
-| **BA — SUBTOTAL** | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) |  |  | R$ 2.057.359,15 |
+| BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) Soma |  |  | R$ 2.057.359,15 |
 | BA | 2912 | OESTE (NBS - BARREIRAS) | 290140 | Angical | R$ 23.886,80 |
 | BA | 2912 | OESTE (NBS - BARREIRAS) | 290250 | Baianópolis | R$ 25.130,35 |
 | BA | 2912 | OESTE (NBS - BARREIRAS) | 290270 | Barra | R$ 49.597,80 |
@@ -625,7 +566,7 @@ ANEXO I
 | BA | 2912 | OESTE (NBS - BARREIRAS) | 293075 | Sítio do Mato | R$ 27.692,35 |
 | BA | 2912 | OESTE (NBS - BARREIRAS) | 293090 | Tabocas do Brejo Velho | R$ 25.200,70 |
 | BA | 2912 | OESTE (NBS - BARREIRAS) | 293345 | Wanderley | R$ 25.289,95 |
-| **BA — SUBTOTAL** | 2912 | OESTE (NBS - BARREIRAS) |  |  | R$ 1.124.711,00 |
+| BA | 2912 | OESTE (NBS - BARREIRAS) Soma |  |  | R$ 1.124.711,00 |
 | BA | 2913 | NORTE - (NRS - JUAZEIRO) | 290020 | Abaré | R$ 38.510,50 |
 | BA | 2913 | NORTE - (NRS - JUAZEIRO) | 290135 | Andorinha | R$ 25.876,90 |
 | BA | 2913 | NORTE - (NRS - JUAZEIRO) | 290180 | Antônio Gonçalves | R$ 22.882,30 |
@@ -654,7 +595,7 @@ ANEXO I
 | BA | 2913 | NORTE - (NRS - JUAZEIRO) | 293020 | Sento Sé | R$ 34.470,45 |
 | BA | 2913 | NORTE - (NRS - JUAZEIRO) | 293077 | Sobradinho | R$ 19.259,45 |
 | BA | 2913 | NORTE - (NRS - JUAZEIRO) | 293200 | Uauá | R$ 28.955,50 |
-| **BA — SUBTOTAL** | 2913 | NORTE - (NRS - JUAZEIRO) |  |  | R$ 953.576,05 |
+| BA | 2913 | NORTE - (NRS - JUAZEIRO) Soma |  |  | R$ 953.576,05 |
 | BA | 2914 | NORDESTE (NRS - ALAGOINHAS) | 290030 | Acajutiba | R$ 27.078,45 |
 | BA | 2914 | NORDESTE (NRS - ALAGOINHAS) | 290035 | Adustina | R$ 27.048,70 |
 | BA | 2914 | NORDESTE (NRS - ALAGOINHAS) | 290070 | Alagoinhas | R$ 62.038,20 |
@@ -688,7 +629,7 @@ ANEXO I
 | BA | 2914 | NORDESTE (NRS - ALAGOINHAS) | 292700 | Rio Real | R$ 31.435,95 |
 | BA | 2914 | NORDESTE (NRS - ALAGOINHAS) | 292970 | Sátiro Dias | R$ 27.146,35 |
 | BA | 2914 | NORDESTE (NRS - ALAGOINHAS) | 293076 | Sítio do Quinto | R$ 26.928,30 |
-| **BA — SUBTOTAL** | 2914 | NORDESTE (NRS - ALAGOINHAS) |  |  | R$ 935.558,05 |
+| BA | 2914 | NORDESTE (NRS - ALAGOINHAS) Soma |  |  | R$ 935.558,05 |
 | BA | 2915 | LESTE - (NRS - SALVADOR) | 290100 | Amargosa | R$ 29.593,55 |
 | BA | 2915 | LESTE - (NRS - SALVADOR) | 290230 | Aratuípe | R$ 23.723,70 |
 | BA | 2915 | LESTE - (NRS - SALVADOR) | 290485 | Cabaceiras do Paraguaçu | R$ 27.596,10 |
@@ -736,7 +677,7 @@ ANEXO I
 | BA | 2915 | LESTE - (NRS - SALVADOR) | 293210 | Ubaíra | R$ 27.077,40 |
 | BA | 2915 | LESTE - (NRS - SALVADOR) | 293317 | Varzedo | R$ 22.978,55 |
 | BA | 2915 | LESTE - (NRS - SALVADOR) | 293320 | Vera Cruz | R$ 25.673,55 |
-| **BA — SUBTOTAL** | 2915 | LESTE - (NRS - SALVADOR) |  |  | R$ 2.193.140,25 |
+| BA | 2915 | LESTE - (NRS - SALVADOR) Soma |  |  | R$ 2.193.140,25 |
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 290080 | Alcobaça | R$ 29.572,20 |
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 290340 | Belmonte | R$ 26.679,80 |
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 290690 | Caravelas | R$ 29.262,45 |
@@ -747,7 +688,9 @@ ANEXO I
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 291530 | Itagimirim | R$ 19.246,15 |
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 291560 | Itamaraju | R$ 33.045,95 |
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 291600 | Itanhém | R$ 22.895,25 |
+
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 291630 | Itapebi | R$ 24.433,15 |
+|---|---|---|---|---|---|
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 291845 | Jucuruçu | R$ 24.794,35 |
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 291890 | Lajedão | R$ 19.655,65 |
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 292110 | Medeiros Neto | R$ 26.248,95 |
@@ -758,7 +701,7 @@ ANEXO I
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 292770 | Santa Cruz Cabrália | R$ 27.817,65 |
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 293135 | Teixeira de Freitas | R$ 60.721,50 |
 | BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) | 293325 | Vereda | R$ 21.588,70 |
-| **BA — SUBTOTAL** | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) |  |  | R$ 648.316,20 |
+| BA | 2916 | EXTREMO SUL (NRS - TEIXEIRA FREITAS) Soma |  |  | R$ 648.316,20 |
 | BA | 2917 | CENTRO-LESTE (NRS - FEIRA SANTANA) | 290010 | Abaíra | R$ 32.729,20 |
 | BA | 2917 | CENTRO-LESTE (NRS - FEIRA SANTANA) | 290040 | Água Fria | R$ 28.116,55 |
 | BA | 2917 | CENTRO-LESTE (NRS - FEIRA SANTANA) | 290110 | Amélia Rodrigues | R$ 25.259,15 |
@@ -831,7 +774,9 @@ ANEXO I
 | BA | 2917 | CENTRO-LESTE (NRS - FEIRA SANTANA) | 293280 | Utinga | R$ 24.113,95 |
 | BA | 2917 | CENTRO-LESTE (NRS - FEIRA SANTANA) | 293300 | Valente | R$ 23.688,35 |
 | BA | 2917 | CENTRO-LESTE (NRS - FEIRA SANTANA) | 293340 | Wagner | R$ 24.355,45 |
-| **BA — SUBTOTAL** | 2917 | CENTRO-LESTE (NRS - FEIRA SANTANA) |  |  | R$ 2.246.575,10 |
+
+| BA | 2917 | CENTRO-LESTE (NRS - FEIRA SANTANA) Soma |  |  | R$ 2.246.575,10 |
+|---|---|---|---|---|---|
 | BA | 2918 | CENTRO - NORTE (NRS - JACOBINA) | 290115 | América Dourada | R$ 28.297,50 |
 | BA | 2918 | CENTRO - NORTE (NRS - JACOBINA) | 290300 | Barra do Mendes | R$ 24.672,90 |
 | BA | 2918 | CENTRO - NORTE (NRS - JACOBINA) | 290323 | Barro Alto | R$ 24.731,70 |
@@ -870,7 +815,9 @@ ANEXO I
 | BA | 2918 | CENTRO - NORTE (NRS - JACOBINA) | 293310 | Várzea do Poço | R$ 22.108,80 |
 | BA | 2918 | CENTRO - NORTE (NRS - JACOBINA) | 293315 | Várzea Nova | R$ 26.418,00 |
 | BA | 2918 | CENTRO - NORTE (NRS - JACOBINA) | 293360 | Xique-Xique | R$ 27.636,00 |
-| **BA — SUBTOTAL** | 2918 | CENTRO - NORTE (NRS - JACOBINA) |  |  | R$ 1.011.174,50 |
+
+| BA | 2918 | CENTRO - NORTE (NRS - JACOBINA) Soma |  |  | R$ 1.011.174,50 |
+|---|---|---|---|---|---|
 | CE | 2306 | 5ª MACRO - LITORAL LESTE/JAGUARIBE | 230070 | Alto Santo | R$ 24.870,30 |
 | CE | 2306 | 5ª MACRO - LITORAL LESTE/JAGUARIBE | 230110 | Aracati | R$ 37.596,30 |
 | CE | 2306 | 5ª MACRO - LITORAL LESTE/JAGUARIBE | 230427 | Ereré | R$ 21.667,80 |
@@ -891,7 +838,7 @@ ANEXO I
 | CE | 2306 | 5ª MACRO - LITORAL LESTE/JAGUARIBE | 231180 | Russas | R$ 34.561,80 |
 | CE | 2306 | 5ª MACRO - LITORAL LESTE/JAGUARIBE | 231250 | São João do Jaguaribe | R$ 18.602,85 |
 | CE | 2306 | 5ª MACRO - LITORAL LESTE/JAGUARIBE | 231310 | Tabuleiro do Norte | R$ 27.367,55 |
-| **CE — SUBTOTAL** | 2306 | 5ª MACRO - LITORAL LESTE/JAGUARIBE |  |  | R$ 538.771,10 |
+| CE | 2306 | 5ª MACRO - LITORAL LESTE/JAGUARIBE Soma |  |  | R$ 538.771,10 |
 | CE | 2307 | 4ª MACRO - SERTAO CENTRAL | 230040 | Aiuaba | R$ 25.506,25 |
 | CE | 2307 | 4ª MACRO - SERTAO CENTRAL | 230150 | Arneiroz | R$ 22.109,15 |
 | CE | 2307 | 4ª MACRO - SERTAO CENTRAL | 230185 | Banabuiú | R$ 26.769,40 |
@@ -912,7 +859,7 @@ ANEXO I
 | CE | 2307 | 4ª MACRO - SERTAO CENTRAL | 231270 | Senador Pompeu | R$ 28.494,55 |
 | CE | 2307 | 4ª MACRO - SERTAO CENTRAL | 231300 | Solonópole | R$ 25.100,60 |
 | CE | 2307 | 4ª MACRO - SERTAO CENTRAL | 231330 | Tauá | R$ 39.416,65 |
-| **CE — SUBTOTAL** | 2307 | 4ª MACRO - SERTAO CENTRAL |  |  | R$ 599.848,90 |
+| CE | 2307 | 4ª MACRO - SERTAO CENTRAL Soma |  |  | R$ 599.848,90 |
 | CE | 2308 | 3ª MACRO - CARIRI | 230010 | Abaiara | R$ 24.500,00 |
 | CE | 2308 | 3ª MACRO - CARIRI | 230030 | Acopiara | R$ 35.609,70 |
 | CE | 2308 | 3ª MACRO - CARIRI | 230060 | Altaneira | R$ 21.668,50 |
@@ -958,7 +905,7 @@ ANEXO I
 | CE | 2308 | 3ª MACRO - CARIRI | 231325 | Tarrafas | R$ 22.658,30 |
 | CE | 2308 | 3ª MACRO - CARIRI | 231370 | Umari | R$ 23.112,95 |
 | CE | 2308 | 3ª MACRO - CARIRI | 231400 | Várzea Alegre | R$ 30.605,05 |
-| **CE — SUBTOTAL** | 2308 | 3ª MACRO - CARIRI |  |  | R$ 1.340.231,55 |
+| CE | 2308 | 3ª MACRO - CARIRI Soma |  |  | R$ 1.340.231,55 |
 | CE | 2309 | 2ª MACRO - SOBRAL | 230020 | Acaraú | R$ 44.568,30 |
 | CE | 2309 | 2ª MACRO - SOBRAL | 230050 | Alcântaras | R$ 23.916,55 |
 | CE | 2309 | 2ª MACRO - SOBRAL | 230125 | Ararendá | R$ 24.784,55 |
@@ -1014,7 +961,9 @@ ANEXO I
 | CE | 2309 | 2ª MACRO - SOBRAL | 231390 | Uruoca | R$ 25.840,50 |
 | CE | 2309 | 2ª MACRO - SOBRAL | 231395 | Varjota | R$ 23.490,25 |
 | CE | 2309 | 2ª MACRO - SOBRAL | 231410 | Viçosa do Ceará | R$ 42.249,90 |
-| **CE — SUBTOTAL** | 2309 | 2ª MACRO - SOBRAL |  |  | R$ 1.636.171,60 |
+
+| CE | 2309 | 2ª MACRO - SOBRAL Soma |  |  | R$ 1.636.171,60 |
+|---|---|---|---|---|---|
 | CE | 2310 | 1ª MACRO - FORTALEZA | 230015 | Acarape | R$ 22.555,40 |
 | CE | 2310 | 1ª MACRO - FORTALEZA | 230075 | Amontada | R$ 38.311,00 |
 | CE | 2310 | 1ª MACRO - FORTALEZA | 230090 | Apuiarés | R$ 25.028,15 |
@@ -1059,9 +1008,9 @@ ANEXO I
 | CE | 2310 | 1ª MACRO - FORTALEZA | 231355 | Tururu | R$ 27.066,20 |
 | CE | 2310 | 1ª MACRO - FORTALEZA | 231375 | Umirim | R$ 27.443,85 |
 | CE | 2310 | 1ª MACRO - FORTALEZA | 231380 | Uruburetama | R$ 25.461,45 |
-| **CE — SUBTOTAL** | 2310 | 1ª MACRO - FORTALEZA |  |  | R$ 2.363.701,20 |
+| CE | 2310 | 1ª MACRO - FORTALEZA Soma |  |  | R$ 2.363.701,20 |
 | DF | 5300 | Macro Única | 530010 | Brasília | R$ 994.411,25 |
-| **DF — SUBTOTAL** | 5300 | Macro Única |  |  | R$ 994.411,25 |
+| DF | 5300 | Macro Única Soma |  |  | R$ 994.411,25 |
 | ES | 3205 | SUL | 320020 | Alegre | R$ 24.474,10 |
 | ES | 3205 | SUL | 320030 | Alfredo Chaves | R$ 20.025,60 |
 | ES | 3205 | SUL | 320040 | Anchieta | R$ 25.656,05 |
@@ -1088,7 +1037,7 @@ ANEXO I
 | ES | 3205 | SUL | 320440 | Rio Novo do Sul | R$ 19.549,95 |
 | ES | 3205 | SUL | 320480 | São José do Calçado | R$ 19.782,70 |
 | ES | 3205 | SUL | 320503 | Vargem Alta | R$ 22.694,00 |
-| **ES — SUBTOTAL** | 3205 | SUL |  |  | R$ 614.918,50 |
+| ES | 3205 | SUL Soma |  |  | R$ 614.918,50 |
 | ES | 3207 | METROPOLITANA | 320010 | Afonso Cláudio | R$ 28.235,55 |
 | ES | 3207 | METROPOLITANA | 320060 | Aracruz | R$ 39.999,05 |
 | ES | 3207 | METROPOLITANA | 320115 | Brejetuba | R$ 21.719,60 |
@@ -1112,7 +1061,7 @@ ANEXO I
 | ES | 3207 | METROPOLITANA | 320510 | Viana | R$ 35.784,35 |
 | ES | 3207 | METROPOLITANA | 320520 | Vila Velha | R$ 171.283,35 |
 | ES | 3207 | METROPOLITANA | 320530 | Vitória | R$ 118.957,30 |
-| **ES — SUBTOTAL** | 3207 | METROPOLITANA |  |  | R$ 1.095.322,20 |
+| ES | 3207 | METROPOLITANA Soma |  |  | R$ 1.095.322,20 |
 | ES | 3209 | CENTRAL NORTE | 320013 | Águia Branca | R$ 19.974,15 |
 | ES | 3209 | CENTRAL NORTE | 320016 | Água Doce do Norte | R$ 21.667,80 |
 | ES | 3209 | CENTRAL NORTE | 320035 | Alto Rio Novo | R$ 19.434,10 |
@@ -1142,11 +1091,13 @@ ANEXO I
 | ES | 3209 | CENTRAL NORTE | 320501 | Sooretama | R$ 24.501,75 |
 | ES | 3209 | CENTRAL NORTE | 320515 | Vila Pavão | R$ 19.565,35 |
 | ES | 3209 | CENTRAL NORTE | 320517 | Vila Valério | R$ 21.015,75 |
-| **ES — SUBTOTAL** | 3209 | CENTRAL NORTE |  |  | R$ 752.760,75 |
+| ES | 3209 | CENTRAL NORTE Soma |  |  | R$ 752.760,75 |
 | GO | 5206 | MACRORREGIAO SUDOESTE | 520013 | Acreúna | R$ 16.414,65 |
 | GO | 5206 | MACRORREGIAO SUDOESTE | 520145 | Aparecida do Rio Doce | R$ 17.935,40 |
 | GO | 5206 | MACRORREGIAO SUDOESTE | 520150 | Aporé | R$ 19.909,05 |
+
 | GO | 5206 | MACRORREGIAO SUDOESTE | 520410 | Cachoeira Alta | R$ 20.454,70 |
+|---|---|---|---|---|---|
 | GO | 5206 | MACRORREGIAO SUDOESTE | 520430 | Caçu | R$ 11.566,45 |
 | GO | 5206 | MACRORREGIAO SUDOESTE | 520440 | Caiapônia | R$ 20.532,40 |
 | GO | 5206 | MACRORREGIAO SUDOESTE | 520505 | Castelândia | R$ 19.911,15 |
@@ -1171,7 +1122,7 @@ ANEXO I
 | GO | 5206 | MACRORREGIAO SUDOESTE | 522040 | São Simão | R$ 13.216,70 |
 | GO | 5206 | MACRORREGIAO SUDOESTE | 522050 | Serranópolis | R$ 16.279,55 |
 | GO | 5206 | MACRORREGIAO SUDOESTE | 522155 | Turvelândia | R$ 20.504,40 |
-| **GO — SUBTOTAL** | 5206 | MACRORREGIAO SUDOESTE |  |  | R$ 609.080,15 |
+| GO | 5206 | MACRORREGIAO SUDOESTE Soma |  |  | R$ 609.080,15 |
 | GO | 5207 | MACRORREGIAO NORDESTE | 520017 | Água Fria de Goiás | R$ 20.364,75 |
 | GO | 5207 | MACRORREGIAO NORDESTE | 520025 | Águas Lindas de Goiás | R$ 89.156,90 |
 | GO | 5207 | MACRORREGIAO NORDESTE | 520060 | Alto Paraíso de Goiás | R$ 21.207,20 |
@@ -1203,7 +1154,7 @@ ANEXO I
 | GO | 5207 | MACRORREGIAO NORDESTE | 522108 | Teresina de Goiás | R$ 21.653,45 |
 | GO | 5207 | MACRORREGIAO NORDESTE | 522185 | Valparaíso de Goiás | R$ 78.724,10 |
 | GO | 5207 | MACRORREGIAO NORDESTE | 522220 | Vila Boa | R$ 20.406,05 |
-| **GO — SUBTOTAL** | 5207 | MACRORREGIAO NORDESTE |  |  | R$ 960.315,30 |
+| GO | 5207 | MACRORREGIAO NORDESTE Soma |  |  | R$ 960.315,30 |
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 520005 | Abadia de Goiás | R$ 15.089,20 |
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 520015 | Adelândia | R$ 18.171,30 |
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 520085 | Americano do Brasil | R$ 16.766,75 |
@@ -1223,7 +1174,9 @@ ANEXO I
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 520393 | Buriti de Goiás | R$ 17.038,70 |
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 520420 | Cachoeira de Goiás | R$ 16.552,90 |
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 520460 | Campestre de Goiás | R$ 18.553,15 |
+
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 520520 | Caturaí | R$ 21.045,15 |
+|---|---|---|---|---|---|
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 520570 | Córrego do Ouro | R$ 15.592,50 |
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 520680 | Damolândia | R$ 16.522,10 |
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 520710 | Diorama | R$ 16.911,30 |
@@ -1276,7 +1229,7 @@ ANEXO I
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 522100 | Taquaral de Goiás | R$ 15.971,20 |
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 522140 | Trindade | R$ 59.551,80 |
 | GO | 5208 | MACRORREGIAO CENTRO-OESTE | 522150 | Turvânia | R$ 18.806,90 |
-| **GO — SUBTOTAL** | 5208 | MACRORREGIAO CENTRO-OESTE |  |  | R$ 1.851.095,05 |
+| GO | 5208 | MACRORREGIAO CENTRO-OESTE Soma |  |  | R$ 1.851.095,05 |
 | GO | 5209 | MACRORREGIAO CENTRO-NORTE | 520010 | Abadiânia | R$ 22.112,30 |
 | GO | 5209 | MACRORREGIAO CENTRO-NORTE | 520030 | Alexânia | R$ 24.529,05 |
 | GO | 5209 | MACRORREGIAO CENTRO-NORTE | 520055 | Alto Horizonte | R$ 17.008,60 |
@@ -1337,7 +1290,9 @@ ANEXO I
 | GO | 5209 | MACRORREGIAO CENTRO-NORTE | 522160 | Uruaçu | R$ 22.664,60 |
 | GO | 5209 | MACRORREGIAO CENTRO-NORTE | 522170 | Uruana | R$ 21.894,25 |
 | GO | 5209 | MACRORREGIAO CENTRO-NORTE | 522230 | Vila Propício | R$ 18.760,35 |
-| **GO — SUBTOTAL** | 5209 | MACRORREGIAO CENTRO-NORTE |  |  | R$ 1.303.396,50 |
+
+| GO | 5209 | MACRORREGIAO CENTRO-NORTE Soma |  |  | R$ 1.303.396,50 |
+|---|---|---|---|---|---|
 | GO | 5210 | MACRORREGIAO CENTRO SUDESTE | 520020 | Água Limpa | R$ 16.045,05 |
 | GO | 5210 | MACRORREGIAO CENTRO SUDESTE | 520050 | Aloândia | R$ 17.158,75 |
 | GO | 5210 | MACRORREGIAO CENTRO SUDESTE | 520120 | Anhanguera | R$ 14.435,75 |
@@ -1393,7 +1348,7 @@ ANEXO I
 | GO | 5210 | MACRORREGIAO CENTRO SUDESTE | 522190 | Varjão | R$ 16.740,85 |
 | GO | 5210 | MACRORREGIAO CENTRO SUDESTE | 522200 | Vianópolis | R$ 21.745,50 |
 | GO | 5210 | MACRORREGIAO CENTRO SUDESTE | 522205 | Vicentinópolis | R$ 20.521,90 |
-| **GO — SUBTOTAL** | 5210 | MACRORREGIAO CENTRO SUDESTE |  |  | R$ 1.265.147,45 |
+| GO | 5210 | MACRORREGIAO CENTRO SUDESTE Soma |  |  | R$ 1.265.147,45 |
 | MA | 2109 | MACRORREGIAO SUL | 210005 | Açailândia | R$ 47.721,45 |
 | MA | 2109 | MACRORREGIAO SUL | 210050 | Alto Parnaíba | R$ 35.925,05 |
 | MA | 2109 | MACRORREGIAO SUL | 210060 | Amarante do Maranhão | R$ 36.902,25 |
@@ -1437,7 +1392,7 @@ ANEXO I
 | MA | 2109 | MACRORREGIAO SUL | 211180 | Sítio Novo | R$ 27.262,20 |
 | MA | 2109 | MACRORREGIAO SUL | 211200 | Tasso Fragoso | R$ 32.954,25 |
 | MA | 2109 | MACRORREGIAO SUL | 211285 | Vila Nova dos Martírios | R$ 27.397,30 |
-| **MA — SUBTOTAL** | 2109 | MACRORREGIAO SUL |  |  | R$ 1.400.755,30 |
+| MA | 2109 | MACRORREGIAO SUL Soma |  |  | R$ 1.400.755,30 |
 | MA | 2110 | MACRORREGIAO NORTE | 210015 | Água Doce do Maranhão | R$ 29.669,15 |
 | MA | 2110 | MACRORREGIAO NORTE | 210020 | Alcântara | R$ 29.377,25 |
 | MA | 2110 | MACRORREGIAO NORTE | 210040 | Altamira do Maranhão | R$ 25.641,70 |
@@ -1512,7 +1467,9 @@ ANEXO I
 | MA | 2110 | MACRORREGIAO NORTE | 210840 | Peri Mirim | R$ 27.486,55 |
 | MA | 2110 | MACRORREGIAO NORTE | 210850 | Pindaré-Mirim | R$ 30.996,35 |
 | MA | 2110 | MACRORREGIAO NORTE | 210860 | Pinheiro | R$ 41.928,60 |
+
 | MA | 2110 | MACRORREGIAO NORTE | 210870 | Pio XII | R$ 29.010,80 |
+|---|---|---|---|---|---|
 | MA | 2110 | MACRORREGIAO NORTE | 210880 | Pirapemas | R$ 29.092,35 |
 | MA | 2110 | MACRORREGIAO NORTE | 210905 | Porto Rico do Maranhão | R$ 22.192,45 |
 | MA | 2110 | MACRORREGIAO NORTE | 210920 | Presidente Juscelino | R$ 28.773,15 |
@@ -1545,1367 +1502,1154 @@ ANEXO I
 | MA | 2110 | MACRORREGIAO NORTE | 211240 | Turiaçu | R$ 38.883,95 |
 | MA | 2110 | MACRORREGIAO NORTE | 211245 | Turilândia | R$ 28.098,00 |
 | MA | 2110 | MACRORREGIAO NORTE | 211250 | Tutóia | R$ 42.702,10 |
-| MA | 2110 | MACRORREGIAO NORTE | 211260 | Urbano Santos | N/I |
-| MA | 2110 | MACRORREGIAO NORTE | 211270 | Vargem Grande | N/I |
-| MA | 2110 | MACRORREGIAO NORTE | 211280 | Viana | N/I |
-| MA | 2110 | MACRORREGIAO NORTE | 211290 | Vitória do Mearim | N/I |
-| MA | 2110 | MACRORREGIAO NORTE | 211300 | Vitorino Freire | N/I |
-| MA | 2110 | MACRORREGIAO NORTE | 211400 | Zé Doca | N/I |
-| **MA — SUBTOTAL** | 2110 | MACRORREGIAO NORTE |  |  | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210010 | Afonso Cunha | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210030 | Aldeias Altas | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210043 | Alto Alegre do Maranhão | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210150 | Barão de Grajaú | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210180 | Benedito Leite | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210193 | Bernardo do Mearim | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210220 | Buriti | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210230 | Buriti Bravo | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210275 | Capinzal do Norte | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210300 | Caxias | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210330 | Codó | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210340 | Coelho Neto | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210350 | Colinas | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210360 | Coroatá | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210380 | Dom Pedro | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210390 | Duque Bacelar | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210400 | Esperantinópolis | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210420 | Fortuna | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210440 | Gonçalves Dias | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210450 | Governador Archer | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210460 | Governador Eugênio Barros | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210462 | Governador Luiz Rocha | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210470 | Graça Aranha | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210520 | Igarapé Grande | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210545 | Jatobá | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210560 | Joselândia | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210570 | Lago da Pedra | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210580 | Lago do Junco | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210592 | Lagoa do Mato | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210594 | Lago dos Rodrigues | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210596 | Lagoa Grande do Maranhão | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210600 | Lima Campos | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210660 | Matões | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210670 | Mirador | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210730 | Nova Iorque | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210770 | Paraibano | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210780 | Parnarama | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210790 | Passagem Franca | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210800 | Pastos Bons | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210820 | Pedreiras | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210845 | Peritoró | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210890 | Poção de Pedras | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210910 | Presidente Dutra | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 210975 | Santa Filomena do Maranhão | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211030 | Santo Antônio dos Lopes | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211065 | São Domingos do Azeitão | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211070 | São Domingos do Maranhão | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211090 | São Francisco do Maranhão | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211107 | São João do Soter | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211110 | São João dos Patos | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211125 | São José dos Basílios | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211150 | São Mateus do Maranhão | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211163 | São Raimundo do Doca Bezerra | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211167 | São Roberto | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211174 | Senador Alexandre Costa | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211190 | Sucupira do Norte | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211195 | Sucupira do Riachão | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211210 | Timbiras | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211220 | Timon | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211223 | Trizidela do Vale | N/I |
-| MA | 2111 | MACRORREGIAO LESTE | 211230 | Tuntum | N/I |
-| **MA — SUBTOTAL** | 2111 | MACRORREGIAO LESTE |  |  | N/I |
-| MG | 3101 | SUL | 310120 | Aiuruoca | N/I |
-| MG | 3101 | SUL | 310130 | Alagoa | N/I |
-| MG | 3101 | SUL | 310140 | Albertina | N/I |
-| MG | 3101 | SUL | 310160 | Alfenas | N/I |
-| MG | 3101 | SUL | 310190 | Alpinópolis | N/I |
-| MG | 3101 | SUL | 310200 | Alterosa | N/I |
-| MG | 3101 | SUL | 310260 | Andradas | N/I |
-| MG | 3101 | SUL | 310410 | Arceburgo | N/I |
-| MG | 3101 | SUL | 310430 | Areado | N/I |
-| MG | 3101 | SUL | 310490 | Baependi | N/I |
-| MG | 3101 | SUL | 310530 | Bandeira do Sul | N/I |
-| MG | 3101 | SUL | 310710 | Boa Esperança | N/I |
-| MG | 3101 | SUL | 310760 | Bom Jesus da Penha | N/I |
-| MG | 3101 | SUL | 310790 | Bom Repouso | N/I |
-| MG | 3101 | SUL | 310830 | Borda da Mata | N/I |
-| MG | 3101 | SUL | 310840 | Botelhos | N/I |
-| MG | 3101 | SUL | 310890 | Brazópolis | N/I |
-| MG | 3101 | SUL | 310910 | Bueno Brandão | N/I |
-| MG | 3101 | SUL | 310950 | Cabo Verde | N/I |
-| MG | 3101 | SUL | 310970 | Cachoeira de Minas | N/I |
-| MG | 3101 | SUL | 311030 | Caldas | N/I |
-| MG | 3101 | SUL | 311050 | Camanducaia | N/I |
-| MG | 3101 | SUL | 311060 | Cambuí | N/I |
-| MG | 3101 | SUL | 311070 | Cambuquira | N/I |
-| MG | 3101 | SUL | 311090 | Campanha | N/I |
-| MG | 3101 | SUL | 311100 | Campestre | N/I |
-| MG | 3101 | SUL | 311130 | Campo do Meio | N/I |
-| MG | 3101 | SUL | 311160 | Campos Gerais | N/I |
-| MG | 3101 | SUL | 311240 | Capetinga | N/I |
-| MG | 3101 | SUL | 311280 | Capitólio | N/I |
-| MG | 3101 | SUL | 311360 | Careaçu | N/I |
-| MG | 3101 | SUL | 311390 | Carmo da Cachoeira | N/I |
-| MG | 3101 | SUL | 311410 | Carmo de Minas | N/I |
-| MG | 3101 | SUL | 311440 | Carmo do Rio Claro | N/I |
-| MG | 3101 | SUL | 311460 | Carrancas | N/I |
-| MG | 3101 | SUL | 311470 | Carvalhópolis | N/I |
-| MG | 3101 | SUL | 311480 | Carvalhos | N/I |
-| MG | 3101 | SUL | 311510 | Cássia | N/I |
-| MG | 3101 | SUL | 311550 | Caxambu | N/I |
-| MG | 3101 | SUL | 311640 | Claraval | N/I |
-| MG | 3101 | SUL | 311710 | Conceição da Aparecida | N/I |
-| MG | 3101 | SUL | 311720 | Conceição das Pedras | N/I |
-| MG | 3101 | SUL | 311770 | Conceição do Rio Verde | N/I |
-| MG | 3101 | SUL | 311780 | Conceição dos Ouros | N/I |
-| MG | 3101 | SUL | 311790 | Congonhal | N/I |
-| MG | 3101 | SUL | 311850 | Consolação | N/I |
-| MG | 3101 | SUL | 311870 | Coqueiral | N/I |
-| MG | 3101 | SUL | 311900 | Cordislândia | N/I |
-| MG | 3101 | SUL | 311990 | Córrego do Bom Jesus | N/I |
-| MG | 3101 | SUL | 312050 | Cristina | N/I |
-| MG | 3101 | SUL | 312080 | Cruzília | N/I |
-| MG | 3101 | SUL | 312110 | Delfim Moreira | N/I |
-| MG | 3101 | SUL | 312120 | Delfinópolis | N/I |
-| MG | 3101 | SUL | 312240 | Divisa Nova | N/I |
-| MG | 3101 | SUL | 312280 | Dom Viçoso | N/I |
-| MG | 3101 | SUL | 312340 | Doresópolis | N/I |
-| MG | 3101 | SUL | 312360 | Elói Mendes | N/I |
-| MG | 3101 | SUL | 312440 | Espírito Santo do Dourado | N/I |
-| MG | 3101 | SUL | 312450 | Estiva | N/I |
-| MG | 3101 | SUL | 312510 | Extrema | N/I |
-| MG | 3101 | SUL | 312520 | Fama | N/I |
-| MG | 3101 | SUL | 312630 | Fortaleza de Minas | N/I |
-| MG | 3101 | SUL | 312740 | Gonçalves | N/I |
-| MG | 3101 | SUL | 312810 | Guapé | N/I |
-| MG | 3101 | SUL | 312830 | Guaranésia | N/I |
-| MG | 3101 | SUL | 312870 | Guaxupé | N/I |
-| MG | 3101 | SUL | 312920 | Heliodora | N/I |
-| MG | 3101 | SUL | 312970 | Ibiraci | N/I |
-| MG | 3101 | SUL | 312990 | Ibitiúra de Minas | N/I |
-| MG | 3101 | SUL | 313040 | Ijaci | N/I |
-| MG | 3101 | SUL | 313050 | Ilicínea | N/I |
-| MG | 3101 | SUL | 313060 | Inconfidentes | N/I |
-| MG | 3101 | SUL | 313080 | Ingaí | N/I |
-| MG | 3101 | SUL | 313150 | Ipuiúna | N/I |
-| MG | 3101 | SUL | 313240 | Itajubá | N/I |
-| MG | 3101 | SUL | 313290 | Itamogi | N/I |
-| MG | 3101 | SUL | 313300 | Itamonte | N/I |
-| MG | 3101 | SUL | 313310 | Itanhandu | N/I |
-| MG | 3101 | SUL | 313360 | Itapeva | N/I |
-| MG | 3101 | SUL | 313375 | Itaú de Minas | N/I |
-| MG | 3101 | SUL | 313430 | Itumirim | N/I |
-| MG | 3101 | SUL | 313450 | Itutinga | N/I |
-| MG | 3101 | SUL | 313480 | Jacuí | N/I |
-| MG | 3101 | SUL | 313490 | Jacutinga | N/I |
-| MG | 3101 | SUL | 313590 | Jesuânia | N/I |
-| MG | 3101 | SUL | 313690 | Juruaia | N/I |
-| MG | 3101 | SUL | 313780 | Lambari | N/I |
-| MG | 3101 | SUL | 313820 | Lavras | N/I |
-| MG | 3101 | SUL | 313870 | Luminárias | N/I |
-| MG | 3101 | SUL | 313900 | Machado | N/I |
-| MG | 3101 | SUL | 313990 | Maria da Fé | N/I |
-| MG | 3101 | SUL | 314040 | Marmelópolis | N/I |
-| MG | 3101 | SUL | 314190 | Minduri | N/I |
-| MG | 3101 | SUL | 314260 | Monsenhor Paulo | N/I |
-| MG | 3101 | SUL | 314300 | Monte Belo | N/I |
-| MG | 3101 | SUL | 314320 | Monte Santo de Minas | N/I |
-| MG | 3101 | SUL | 314340 | Monte Sião | N/I |
-| MG | 3101 | SUL | 314380 | Munhoz | N/I |
-| MG | 3101 | SUL | 314410 | Muzambinho | N/I |
-| MG | 3101 | SUL | 314440 | Natércia | N/I |
-| MG | 3101 | SUL | 314460 | Nepomuceno | N/I |
-| MG | 3101 | SUL | 314510 | Nova Resende | N/I |
-| MG | 3101 | SUL | 314550 | Olímpio Noronha | N/I |
-| MG | 3101 | SUL | 314600 | Ouro Fino | N/I |
-| MG | 3101 | SUL | 314720 | Paraguaçu | N/I |
-| MG | 3101 | SUL | 314730 | Paraisópolis | N/I |
-| MG | 3101 | SUL | 314760 | Passa Quatro | N/I |
-| MG | 3101 | SUL | 314790 | Passos | N/I |
-| MG | 3101 | SUL | 314910 | Pedralva | N/I |
-| MG | 3101 | SUL | 314990 | Perdões | N/I |
-| MG | 3101 | SUL | 315050 | Pimenta | N/I |
-| MG | 3101 | SUL | 315090 | Piranguçu | N/I |
-| MG | 3101 | SUL | 315100 | Piranguinho | N/I |
-| MG | 3101 | SUL | 315150 | Piumhi | N/I |
-| MG | 3101 | SUL | 315170 | Poço Fundo | N/I |
-| MG | 3101 | SUL | 315180 | Poços de Caldas | N/I |
-| MG | 3101 | SUL | 315250 | Pouso Alegre | N/I |
-| MG | 3101 | SUL | 315260 | Pouso Alto | N/I |
-| MG | 3101 | SUL | 315290 | Pratápolis | N/I |
-| MG | 3101 | SUL | 315470 | Ribeirão Vermelho | N/I |
-| MG | 3101 | SUL | 315830 | Santana da Vargem | N/I |
-| MG | 3101 | SUL | 315920 | Santa Rita de Caldas | N/I |
-| MG | 3101 | SUL | 315960 | Santa Rita do Sapucaí | N/I |
-| MG | 3101 | SUL | 316080 | São Bento Abade | N/I |
-| MG | 3101 | SUL | 316200 | São Gonçalo do Sapucaí | N/I |
-| MG | 3101 | SUL | 316220 | São João Batista do Glória | N/I |
-| MG | 3101 | SUL | 316230 | São João da Mata | N/I |
-| MG | 3101 | SUL | 316294 | São José da Barra | N/I |
-| MG | 3101 | SUL | 316320 | São José do Alegre | N/I |
-| MG | 3101 | SUL | 316370 | São Lourenço | N/I |
-| MG | 3101 | SUL | 316390 | São Pedro da União | N/I |
-| MG | 3101 | SUL | 316430 | São Roque de Minas | N/I |
-| MG | 3101 | SUL | 316440 | São Sebastião da Bela Vista | N/I |
-| MG | 3101 | SUL | 316470 | São Sebastião do Paraíso | N/I |
-| MG | 3101 | SUL | 316490 | São Sebastião do Rio Verde | N/I |
-| MG | 3101 | SUL | 316510 | São Tomás de Aquino | N/I |
-| MG | 3101 | SUL | 316520 | São Tomé das Letras | N/I |
-| MG | 3101 | SUL | 316540 | Sapucaí-Mirim | N/I |
-| MG | 3101 | SUL | 316557 | Senador Amaral | N/I |
-| MG | 3101 | SUL | 316580 | Senador José Bento | N/I |
-| MG | 3101 | SUL | 316640 | Seritinga | N/I |
-| MG | 3101 | SUL | 316690 | Serrania | N/I |
-| MG | 3101 | SUL | 316700 | Serranos | N/I |
-| MG | 3101 | SUL | 316740 | Silvianópolis | N/I |
-| MG | 3101 | SUL | 316780 | Soledade de Minas | N/I |
-| MG | 3101 | SUL | 316905 | Tocos do Moji | N/I |
-| MG | 3101 | SUL | 316910 | Toledo | N/I |
-| MG | 3101 | SUL | 316930 | Três Corações | N/I |
-| MG | 3101 | SUL | 316940 | Três Pontas | N/I |
-| MG | 3101 | SUL | 316980 | Turvolândia | N/I |
-| MG | 3101 | SUL | 317060 | Vargem Bonita | N/I |
-| MG | 3101 | SUL | 317070 | Varginha | N/I |
-| MG | 3101 | SUL | 317170 | Virgínia | N/I |
-| MG | 3101 | SUL | 317220 | Wenceslau Braz | N/I |
-| **MG — SUBTOTAL** | 3101 | SUL |  |  | N/I |
-| MG | 3102 | CENTRO SUL | 310163 | Alfredo Vasconcelos | N/I |
-| MG | 3102 | CENTRO SUL | 310210 | Alto Rio Doce | N/I |
-| MG | 3102 | CENTRO SUL | 310290 | Antônio Carlos | N/I |
-| MG | 3102 | CENTRO SUL | 310560 | Barbacena | N/I |
-| MG | 3102 | CENTRO SUL | 310590 | Barroso | N/I |
-| MG | 3102 | CENTRO SUL | 310800 | Bom Sucesso | N/I |
-| MG | 3102 | CENTRO SUL | 311220 | Capela Nova | N/I |
-| MG | 3102 | CENTRO SUL | 311310 | Caranaíba | N/I |
-| MG | 3102 | CENTRO SUL | 311320 | Carandaí | N/I |
-| MG | 3102 | CENTRO SUL | 311490 | Casa Grande | N/I |
-| MG | 3102 | CENTRO SUL | 311520 | Conceição da Barra de Minas | N/I |
-| MG | 3102 | CENTRO SUL | 311540 | Catas Altas da Noruega | N/I |
-| MG | 3102 | CENTRO SUL | 311630 | Cipotânea | N/I |
-| MG | 3102 | CENTRO SUL | 311800 | Congonhas | N/I |
-| MG | 3102 | CENTRO SUL | 311830 | Conselheiro Lafaiete | N/I |
-| MG | 3102 | CENTRO SUL | 311970 | Coronel Xavier Chaves | N/I |
-| MG | 3102 | CENTRO SUL | 312040 | Cristiano Otoni | N/I |
-| MG | 3102 | CENTRO SUL | 312140 | Desterro de Entre Rios | N/I |
-| MG | 3102 | CENTRO SUL | 312150 | Desterro do Melo | N/I |
-| MG | 3102 | CENTRO SUL | 312300 | Dores de Campos | N/I |
-| MG | 3102 | CENTRO SUL | 312390 | Entre Rios de Minas | N/I |
-| MG | 3102 | CENTRO SUL | 312940 | Ibertioga | N/I |
-| MG | 3102 | CENTRO SUL | 313000 | Ibituruna | N/I |
-| MG | 3102 | CENTRO SUL | 313390 | Itaverava | N/I |
-| MG | 3102 | CENTRO SUL | 313540 | Jeceaba | N/I |
-| MG | 3102 | CENTRO SUL | 313740 | Lagoa Dourada | N/I |
-| MG | 3102 | CENTRO SUL | 313790 | Lamim | N/I |
-| MG | 3102 | CENTRO SUL | 313910 | Madre de Deus de Minas | N/I |
-| MG | 3102 | CENTRO SUL | 314450 | Nazareno | N/I |
-| MG | 3102 | CENTRO SUL | 314590 | Ouro Branco | N/I |
-| MG | 3102 | CENTRO SUL | 314660 | Paiva | N/I |
-| MG | 3102 | CENTRO SUL | 315030 | Piedade do Rio Grande | N/I |
-| MG | 3102 | CENTRO SUL | 315080 | Piranga | N/I |
-| MG | 3102 | CENTRO SUL | 315270 | Prados | N/I |
-| MG | 3102 | CENTRO SUL | 315380 | Queluzito | N/I |
-| MG | 3102 | CENTRO SUL | 315420 | Resende Costa | N/I |
-| MG | 3102 | CENTRO SUL | 315440 | Ressaquinha | N/I |
-| MG | 3102 | CENTRO SUL | 315520 | Rio Espera | N/I |
-| MG | 3102 | CENTRO SUL | 315610 | Ritápolis | N/I |
-| MG | 3102 | CENTRO SUL | 315730 | Santa Bárbara do Tugúrio | N/I |
-| MG | 3102 | CENTRO SUL | 315733 | Santa Cruz de Minas | N/I |
-| MG | 3102 | CENTRO SUL | 315870 | Santana do Garambéu | N/I |
-| MG | 3102 | CENTRO SUL | 315910 | Santana dos Montes | N/I |
-| MG | 3102 | CENTRO SUL | 315940 | Santa Rita de Ibitipoca | N/I |
-| MG | 3102 | CENTRO SUL | 316090 | São Brás do Suaçuí | N/I |
-| MG | 3102 | CENTRO SUL | 316250 | São João del Rei | N/I |
-| MG | 3102 | CENTRO SUL | 316500 | São Tiago | N/I |
-| MG | 3102 | CENTRO SUL | 316530 | São Vicente de Minas | N/I |
-| MG | 3102 | CENTRO SUL | 316600 | Senhora de Oliveira | N/I |
-| MG | 3102 | CENTRO SUL | 316620 | Senhora dos Remédios | N/I |
-| MG | 3102 | CENTRO SUL | 316880 | Tiradentes | N/I |
-| **MG — SUBTOTAL** | 3102 | CENTRO SUL |  |  | N/I |
-| MG | 3103 | CENTRO | 310020 | Abaeté | N/I |
-| MG | 3103 | CENTRO | 310320 | Araçaí | N/I |
-| MG | 3103 | CENTRO | 310480 | Augusto de Lima | N/I |
-| MG | 3103 | CENTRO | 310500 | Baldim | N/I |
-| MG | 3103 | CENTRO | 310540 | Barão de Cocais | N/I |
-| MG | 3103 | CENTRO | 310600 | Bela Vista de Minas | N/I |
-| MG | 3103 | CENTRO | 310620 | Belo Horizonte | N/I |
-| MG | 3103 | CENTRO | 310640 | Belo Vale | N/I |
-| MG | 3103 | CENTRO | 310670 | Betim | N/I |
-| MG | 3103 | CENTRO | 310700 | Biquinhas | N/I |
-| MG | 3103 | CENTRO | 310770 | Bom Jesus do Amparo | N/I |
-| MG | 3103 | CENTRO | 310810 | Bonfim | N/I |
-| MG | 3103 | CENTRO | 310900 | Brumadinho | N/I |
-| MG | 3103 | CENTRO | 310920 | Buenópolis | N/I |
-| MG | 3103 | CENTRO | 310960 | Cachoeira da Prata | N/I |
-| MG | 3103 | CENTRO | 310990 | Caetanópolis | N/I |
-| MG | 3103 | CENTRO | 311000 | Caeté | N/I |
-| MG | 3103 | CENTRO | 311250 | Capim Branco | N/I |
-| MG | 3103 | CENTRO | 311380 | Carmésia | N/I |
-| MG | 3103 | CENTRO | 311535 | Catas Altas | N/I |
-| MG | 3103 | CENTRO | 311560 | Cedro do Abaeté | N/I |
-| MG | 3103 | CENTRO | 311787 | Confins | N/I |
-| MG | 3103 | CENTRO | 311860 | Contagem | N/I |
-| MG | 3103 | CENTRO | 311890 | Cordisburgo | N/I |
-| MG | 3103 | CENTRO | 311910 | Corinto | N/I |
-| MG | 3103 | CENTRO | 312060 | Crucilândia | N/I |
-| MG | 3103 | CENTRO | 312090 | Curvelo | N/I |
-| MG | 3103 | CENTRO | 312260 | Dom Joaquim | N/I |
-| MG | 3103 | CENTRO | 312310 | Dores de Guanhães | N/I |
-| MG | 3103 | CENTRO | 312410 | Esmeraldas | N/I |
-| MG | 3103 | CENTRO | 312570 | Felixlândia | N/I |
-| MG | 3103 | CENTRO | 312590 | Ferros | N/I |
-| MG | 3103 | CENTRO | 312600 | Florestal | N/I |
-| MG | 3103 | CENTRO | 312640 | Fortuna de Minas | N/I |
-| MG | 3103 | CENTRO | 312720 | Funilândia | N/I |
-| MG | 3103 | CENTRO | 312800 | Guanhães | N/I |
-| MG | 3103 | CENTRO | 312980 | Ibirité | N/I |
-| MG | 3103 | CENTRO | 313010 | Igarapé | N/I |
-| MG | 3103 | CENTRO | 313100 | Inhaúma | N/I |
-| MG | 3103 | CENTRO | 313110 | Inimutaba | N/I |
-| MG | 3103 | CENTRO | 313170 | Itabira | N/I |
-| MG | 3103 | CENTRO | 313190 | Itabirito | N/I |
-| MG | 3103 | CENTRO | 313280 | Itambé do Mato Dentro | N/I |
-| MG | 3103 | CENTRO | 313460 | Jaboticatubas | N/I |
-| MG | 3103 | CENTRO | 313570 | Jequitibá | N/I |
-| MG | 3103 | CENTRO | 313620 | João Monlevade | N/I |
-| MG | 3103 | CENTRO | 313660 | Nova União | N/I |
-| MG | 3103 | CENTRO | 313665 | Juatuba | N/I |
-| MG | 3103 | CENTRO | 313760 | Lagoa Santa | N/I |
-| MG | 3103 | CENTRO | 313970 | Maravilhas | N/I |
-| MG | 3103 | CENTRO | 314000 | Mariana | N/I |
-| MG | 3103 | CENTRO | 314015 | Mário Campos | N/I |
-| MG | 3103 | CENTRO | 314060 | Materlândia | N/I |
-| MG | 3103 | CENTRO | 314070 | Mateus Leme | N/I |
-| MG | 3103 | CENTRO | 314110 | Matozinhos | N/I |
-| MG | 3103 | CENTRO | 314230 | Moeda | N/I |
-| MG | 3103 | CENTRO | 314250 | Monjolos | N/I |
-| MG | 3103 | CENTRO | 314350 | Morada Nova de Minas | N/I |
-| MG | 3103 | CENTRO | 314360 | Morro da Garça | N/I |
-| MG | 3103 | CENTRO | 314370 | Morro do Pilar | N/I |
-| MG | 3103 | CENTRO | 314470 | Nova Era | N/I |
-| MG | 3103 | CENTRO | 314480 | Nova Lima | N/I |
-| MG | 3103 | CENTRO | 314610 | Ouro Preto | N/I |
-| MG | 3103 | CENTRO | 314640 | Paineiras | N/I |
-| MG | 3103 | CENTRO | 314690 | Papagaios | N/I |
-| MG | 3103 | CENTRO | 314740 | Paraopeba | N/I |
-| MG | 3103 | CENTRO | 314750 | Passabém | N/I |
-| MG | 3103 | CENTRO | 314930 | Pedro Leopoldo | N/I |
-| MG | 3103 | CENTRO | 314960 | Pequi | N/I |
-| MG | 3103 | CENTRO | 315040 | Piedade dos Gerais | N/I |
-| MG | 3103 | CENTRO | 315200 | Pompéu | N/I |
-| MG | 3103 | CENTRO | 315320 | Presidente Juscelino | N/I |
-| MG | 3103 | CENTRO | 315360 | Prudente de Morais | N/I |
-| MG | 3103 | CENTRO | 315370 | Quartel Geral | N/I |
-| MG | 3103 | CENTRO | 315390 | Raposos | N/I |
-| MG | 3103 | CENTRO | 315460 | Ribeirão das Neves | N/I |
-| MG | 3103 | CENTRO | 315480 | Rio Acima | N/I |
-| MG | 3103 | CENTRO | 315530 | Rio Manso | N/I |
-| MG | 3103 | CENTRO | 315570 | Rio Piracicaba | N/I |
-| MG | 3103 | CENTRO | 315600 | Rio Vermelho | N/I |
-| MG | 3103 | CENTRO | 315670 | Sabará | N/I |
-| MG | 3103 | CENTRO | 315680 | Sabinópolis | N/I |
-| MG | 3103 | CENTRO | 315720 | Santa Bárbara | N/I |
-| MG | 3103 | CENTRO | 315780 | Santa Luzia | N/I |
-| MG | 3103 | CENTRO | 315800 | Santa Maria de Itabira | N/I |
-| MG | 3103 | CENTRO | 315850 | Santana de Pirapama | N/I |
-| MG | 3103 | CENTRO | 315900 | Santana do Riacho | N/I |
-| MG | 3103 | CENTRO | 316050 | Santo Antônio do Rio Abaixo | N/I |
-| MG | 3103 | CENTRO | 316060 | Santo Hipólito | N/I |
-| MG | 3103 | CENTRO | 316100 | São Domingos do Prata | N/I |
-| MG | 3103 | CENTRO | 316190 | São Gonçalo do Rio Abaixo | N/I |
-| MG | 3103 | CENTRO | 316292 | São Joaquim de Bicas | N/I |
-| MG | 3103 | CENTRO | 316295 | São José da Lapa | N/I |
-| MG | 3103 | CENTRO | 316480 | São Sebastião do Rio Preto | N/I |
-| MG | 3103 | CENTRO | 316553 | Sarzedo | N/I |
-| MG | 3103 | CENTRO | 316610 | Senhora do Porto | N/I |
-| MG | 3103 | CENTRO | 316720 | Sete Lagoas | N/I |
-| MG | 3103 | CENTRO | 316830 | Taquaraçu de Minas | N/I |
-| MG | 3103 | CENTRO | 316935 | Três Marias | N/I |
-| MG | 3103 | CENTRO | 317120 | Vespasiano | N/I |
-| MG | 3103 | CENTRO | 317180 | Virginópolis | N/I |
-| **MG — SUBTOTAL** | 3103 | CENTRO |  |  | N/I |
-| MG | 3104 | JEQUITINHONHA | 310240 | Alvorada de Minas | N/I |
-| MG | 3104 | JEQUITINHONHA | 310340 | Araçuaí | N/I |
-| MG | 3104 | JEQUITINHONHA | 310445 | Aricanduva | N/I |
-| MG | 3104 | JEQUITINHONHA | 310650 | Berilo | N/I |
-| MG | 3104 | JEQUITINHONHA | 311230 | Capelinha | N/I |
-| MG | 3104 | JEQUITINHONHA | 311350 | Carbonita | N/I |
-| MG | 3104 | JEQUITINHONHA | 311610 | Chapada do Norte | N/I |
-| MG | 3104 | JEQUITINHONHA | 311680 | Coluna | N/I |
-| MG | 3104 | JEQUITINHONHA | 311750 | Conceição do Mato Dentro | N/I |
-| MG | 3104 | JEQUITINHONHA | 311810 | Congonhas do Norte | N/I |
-| MG | 3104 | JEQUITINHONHA | 311950 | Coronel Murta | N/I |
-| MG | 3104 | JEQUITINHONHA | 312010 | Couto de Magalhães de Minas | N/I |
-| MG | 3104 | JEQUITINHONHA | 312100 | Datas | N/I |
-| MG | 3104 | JEQUITINHONHA | 312160 | Diamantina | N/I |
-| MG | 3104 | JEQUITINHONHA | 312540 | Felício dos Santos | N/I |
-| MG | 3104 | JEQUITINHONHA | 312550 | São Gonçalo do Rio Preto | N/I |
-| MG | 3104 | JEQUITINHONHA | 312650 | Francisco Badaró | N/I |
-| MG | 3104 | JEQUITINHONHA | 312760 | Gouveia | N/I |
-| MG | 3104 | JEQUITINHONHA | 313250 | Itamarandiba | N/I |
-| MG | 3104 | JEQUITINHONHA | 313545 | Jenipapo de Minas | N/I |
-| MG | 3104 | JEQUITINHONHA | 313652 | José Gonçalves de Minas | N/I |
-| MG | 3104 | JEQUITINHONHA | 313835 | Leme do Prado | N/I |
-| MG | 3104 | JEQUITINHONHA | 314180 | Minas Novas | N/I |
-| MG | 3104 | JEQUITINHONHA | 315330 | Presidente Kubitschek | N/I |
-| MG | 3104 | JEQUITINHONHA | 316020 | Santo Antônio do Itambé | N/I |
-| MG | 3104 | JEQUITINHONHA | 316590 | Senador Modestino Gonçalves | N/I |
-| MG | 3104 | JEQUITINHONHA | 316650 | Serra Azul de Minas | N/I |
-| MG | 3104 | JEQUITINHONHA | 316710 | Serro | N/I |
-| MG | 3104 | JEQUITINHONHA | 316970 | Turmalina | N/I |
-| MG | 3104 | JEQUITINHONHA | 317107 | Veredinha | N/I |
-| MG | 3104 | JEQUITINHONHA | 317160 | Virgem da Lapa | N/I |
-| **MG — SUBTOTAL** | 3104 | JEQUITINHONHA |  |  | N/I |
-| MG | 3105 | OESTE | 310080 | Aguanil | N/I |
-| MG | 3105 | OESTE | 310390 | Araújos | N/I |
-| MG | 3105 | OESTE | 310420 | Arcos | N/I |
-| MG | 3105 | OESTE | 310510 | Bambuí | N/I |
-| MG | 3105 | OESTE | 310740 | Bom Despacho | N/I |
-| MG | 3105 | OESTE | 311040 | Camacho | N/I |
-| MG | 3105 | OESTE | 311120 | Campo Belo | N/I |
-| MG | 3105 | OESTE | 311190 | Cana Verde | N/I |
-| MG | 3105 | OESTE | 311200 | Candeias | N/I |
-| MG | 3105 | OESTE | 311400 | Carmo da Mata | N/I |
-| MG | 3105 | OESTE | 311420 | Carmo do Cajuru | N/I |
-| MG | 3105 | OESTE | 311450 | Carmópolis de Minas | N/I |
-| MG | 3105 | OESTE | 311660 | Cláudio | N/I |
-| MG | 3105 | OESTE | 311760 | Conceição do Pará | N/I |
-| MG | 3105 | OESTE | 311980 | Córrego Danta | N/I |
-| MG | 3105 | OESTE | 311995 | Córrego Fundo | N/I |
-| MG | 3105 | OESTE | 312020 | Cristais | N/I |
-| MG | 3105 | OESTE | 312230 | Divinópolis | N/I |
-| MG | 3105 | OESTE | 312320 | Dores do Indaiá | N/I |
-| MG | 3105 | OESTE | 312470 | Estrela do Indaiá | N/I |
-| MG | 3105 | OESTE | 312610 | Formiga | N/I |
-| MG | 3105 | OESTE | 313020 | Igaratinga | N/I |
-| MG | 3105 | OESTE | 313030 | Iguatama | N/I |
-| MG | 3105 | OESTE | 313220 | Itaguara | N/I |
-| MG | 3105 | OESTE | 313350 | Itapecerica | N/I |
-| MG | 3105 | OESTE | 313370 | Itatiaiuçu | N/I |
-| MG | 3105 | OESTE | 313380 | Itaúna | N/I |
-| MG | 3105 | OESTE | 313530 | Japaraíba | N/I |
-| MG | 3105 | OESTE | 313720 | Lagoa da Prata | N/I |
-| MG | 3105 | OESTE | 313830 | Leandro Ferreira | N/I |
-| MG | 3105 | OESTE | 313880 | Luz | N/I |
-| MG | 3105 | OESTE | 314050 | Martinho Campos | N/I |
-| MG | 3105 | OESTE | 314130 | Medeiros | N/I |
-| MG | 3105 | OESTE | 314240 | Moema | N/I |
-| MG | 3105 | OESTE | 314520 | Nova Serrana | N/I |
-| MG | 3105 | OESTE | 314560 | Oliveira | N/I |
-| MG | 3105 | OESTE | 314580 | Onça de Pitangui | N/I |
-| MG | 3105 | OESTE | 314650 | Pains | N/I |
-| MG | 3105 | OESTE | 314710 | Pará de Minas | N/I |
-| MG | 3105 | OESTE | 314770 | Passa Tempo | N/I |
-| MG | 3105 | OESTE | 314890 | Pedra do Indaiá | N/I |
-| MG | 3105 | OESTE | 314970 | Perdigão | N/I |
-| MG | 3105 | OESTE | 315060 | Piracema | N/I |
-| MG | 3105 | OESTE | 315140 | Pitangui | N/I |
-| MG | 3105 | OESTE | 315880 | Santana do Jacaré | N/I |
-| MG | 3105 | OESTE | 315990 | Santo Antônio do Amparo | N/I |
-| MG | 3105 | OESTE | 316040 | Santo Antônio do Monte | N/I |
-| MG | 3105 | OESTE | 316120 | São Francisco de Paula | N/I |
-| MG | 3105 | OESTE | 316180 | São Gonçalo do Pará | N/I |
-| MG | 3105 | OESTE | 316310 | São José da Varginha | N/I |
-| MG | 3105 | OESTE | 316460 | São Sebastião do Oeste | N/I |
-| MG | 3105 | OESTE | 316660 | Serra da Saudade | N/I |
-| MG | 3105 | OESTE | 316820 | Tapiraí | N/I |
-| **MG — SUBTOTAL** | 3105 | OESTE |  |  | N/I |
-| MG | 3106 | LESTE | 310060 | Água Boa | N/I |
-| MG | 3106 | LESTE | 310110 | Aimorés | N/I |
-| MG | 3106 | LESTE | 310180 | Alpercata | N/I |
-| MG | 3106 | LESTE | 310220 | Alvarenga | N/I |
-| MG | 3106 | LESTE | 311205 | Cantagalo | N/I |
-| MG | 3106 | LESTE | 311265 | Capitão Andrade | N/I |
-| MG | 3106 | LESTE | 311570 | Central de Minas | N/I |
-| MG | 3106 | LESTE | 311840 | Conselheiro Pena | N/I |
-| MG | 3106 | LESTE | 311920 | Coroaci | N/I |
-| MG | 3106 | LESTE | 312083 | Cuparaque | N/I |
-| MG | 3106 | LESTE | 312210 | Divino das Laranjeiras | N/I |
-| MG | 3106 | LESTE | 312220 | Divinolândia de Minas | N/I |
-| MG | 3106 | LESTE | 312370 | Engenheiro Caldas | N/I |
-| MG | 3106 | LESTE | 312580 | Fernandes Tourinho | N/I |
-| MG | 3106 | LESTE | 312690 | Frei Inocêncio | N/I |
-| MG | 3106 | LESTE | 312695 | Frei Lagonegro | N/I |
-| MG | 3106 | LESTE | 312730 | Galiléia | N/I |
-| MG | 3106 | LESTE | 312737 | Goiabeira | N/I |
-| MG | 3106 | LESTE | 312750 | Gonzaga | N/I |
-| MG | 3106 | LESTE | 312770 | Governador Valadares | N/I |
-| MG | 3106 | LESTE | 313180 | Itabirinha | N/I |
-| MG | 3106 | LESTE | 313320 | Itanhomi | N/I |
-| MG | 3106 | LESTE | 313410 | Itueta | N/I |
-| MG | 3106 | LESTE | 313507 | Jampruca | N/I |
-| MG | 3106 | LESTE | 313655 | José Raydan | N/I |
-| MG | 3106 | LESTE | 313960 | Mantena | N/I |
-| MG | 3106 | LESTE | 314010 | Marilac | N/I |
-| MG | 3106 | LESTE | 314150 | Mendes Pimentel | N/I |
-| MG | 3106 | LESTE | 314420 | Nacip Raydan | N/I |
-| MG | 3106 | LESTE | 314467 | Nova Belém | N/I |
-| MG | 3106 | LESTE | 314840 | Paulistas | N/I |
-| MG | 3106 | LESTE | 314860 | Peçanha | N/I |
-| MG | 3106 | LESTE | 315430 | Resplendor | N/I |
-| MG | 3106 | LESTE | 315750 | Santa Efigênia de Minas | N/I |
-| MG | 3106 | LESTE | 315820 | Santa Maria do Suaçuí | N/I |
-| MG | 3106 | LESTE | 315950 | Santa Rita do Itueto | N/I |
-| MG | 3106 | LESTE | 316105 | São Félix de Minas | N/I |
-| MG | 3106 | LESTE | 316160 | São Geraldo da Piedade | N/I |
-| MG | 3106 | LESTE | 316165 | São Geraldo do Baixio | N/I |
-| MG | 3106 | LESTE | 316257 | São João do Manteninha | N/I |
-| MG | 3106 | LESTE | 316280 | São João Evangelista | N/I |
-| MG | 3106 | LESTE | 316300 | São José da Safira | N/I |
-| MG | 3106 | LESTE | 316350 | São José do Jacuri | N/I |
-| MG | 3106 | LESTE | 316410 | São Pedro do Suaçuí | N/I |
-| MG | 3106 | LESTE | 316450 | São Sebastião do Maranhão | N/I |
-| MG | 3106 | LESTE | 316550 | Sardoá | N/I |
-| MG | 3106 | LESTE | 316770 | Sobrália | N/I |
-| MG | 3106 | LESTE | 316840 | Tarumirim | N/I |
-| MG | 3106 | LESTE | 316950 | Tumiritinga | N/I |
-| MG | 3106 | LESTE | 317150 | Mathias Lobato | N/I |
-| MG | 3106 | LESTE | 317190 | Virgolândia | N/I |
-| **MG — SUBTOTAL** | 3106 | LESTE |  |  | N/I |
-| MG | 3107 | SUDESTE | 310150 | Além Paraíba | N/I |
-| MG | 3107 | SUDESTE | 310280 | Andrelândia | N/I |
-| MG | 3107 | SUDESTE | 310310 | Antônio Prado de Minas | N/I |
-| MG | 3107 | SUDESTE | 310330 | Aracitaba | N/I |
-| MG | 3107 | SUDESTE | 310360 | Arantina | N/I |
-| MG | 3107 | SUDESTE | 310440 | Argirita | N/I |
-| MG | 3107 | SUDESTE | 310460 | Astolfo Dutra | N/I |
-| MG | 3107 | SUDESTE | 310550 | Barão de Monte Alto | N/I |
-| MG | 3107 | SUDESTE | 310610 | Belmiro Braga | N/I |
-| MG | 3107 | SUDESTE | 310680 | Bias Fortes | N/I |
-| MG | 3107 | SUDESTE | 310690 | Bicas | N/I |
-| MG | 3107 | SUDESTE | 310720 | Bocaina de Minas | N/I |
-| MG | 3107 | SUDESTE | 310750 | Bom Jardim de Minas | N/I |
-| MG | 3107 | SUDESTE | 310870 | Brás Pires | N/I |
-| MG | 3107 | SUDESTE | 311010 | Caiana | N/I |
-| MG | 3107 | SUDESTE | 311210 | Caparaó | N/I |
-| MG | 3107 | SUDESTE | 311330 | Carangola | N/I |
-| MG | 3107 | SUDESTE | 311530 | Cataguases | N/I |
-| MG | 3107 | SUDESTE | 311590 | Chácara | N/I |
-| MG | 3107 | SUDESTE | 311620 | Chiador | N/I |
-| MG | 3107 | SUDESTE | 311670 | Coimbra | N/I |
-| MG | 3107 | SUDESTE | 311960 | Coronel Pacheco | N/I |
-| MG | 3107 | SUDESTE | 312130 | Descoberto | N/I |
-| MG | 3107 | SUDESTE | 312190 | Divinésia | N/I |
-| MG | 3107 | SUDESTE | 312200 | Divino | N/I |
-| MG | 3107 | SUDESTE | 312290 | Dona Euzébia | N/I |
-| MG | 3107 | SUDESTE | 312330 | Dores do Turvo | N/I |
-| MG | 3107 | SUDESTE | 312400 | Ervália | N/I |
-| MG | 3107 | SUDESTE | 312420 | Espera Feliz | N/I |
-| MG | 3107 | SUDESTE | 312460 | Estrela Dalva | N/I |
-| MG | 3107 | SUDESTE | 312490 | Eugenópolis | N/I |
-| MG | 3107 | SUDESTE | 312500 | Ewbank da Câmara | N/I |
-| MG | 3107 | SUDESTE | 312530 | Faria Lemos | N/I |
-| MG | 3107 | SUDESTE | 312595 | Fervedouro | N/I |
-| MG | 3107 | SUDESTE | 312738 | Goianá | N/I |
-| MG | 3107 | SUDESTE | 312840 | Guarani | N/I |
-| MG | 3107 | SUDESTE | 312850 | Guarará | N/I |
-| MG | 3107 | SUDESTE | 312880 | Guidoval | N/I |
-| MG | 3107 | SUDESTE | 312900 | Guiricema | N/I |
-| MG | 3107 | SUDESTE | 313260 | Itamarati de Minas | N/I |
-| MG | 3107 | SUDESTE | 313670 | Juiz de Fora | N/I |
-| MG | 3107 | SUDESTE | 313800 | Laranjal | N/I |
-| MG | 3107 | SUDESTE | 313840 | Leopoldina | N/I |
-| MG | 3107 | SUDESTE | 313850 | Liberdade | N/I |
-| MG | 3107 | SUDESTE | 313860 | Lima Duarte | N/I |
-| MG | 3107 | SUDESTE | 313980 | Mar de Espanha | N/I |
-| MG | 3107 | SUDESTE | 314020 | Maripá de Minas | N/I |
-| MG | 3107 | SUDESTE | 314080 | Matias Barbosa | N/I |
-| MG | 3107 | SUDESTE | 314160 | Mercês | N/I |
-| MG | 3107 | SUDESTE | 314210 | Miradouro | N/I |
-| MG | 3107 | SUDESTE | 314220 | Miraí | N/I |
-| MG | 3107 | SUDESTE | 314390 | Muriaé | N/I |
-| MG | 3107 | SUDESTE | 314540 | Olaria | N/I |
-| MG | 3107 | SUDESTE | 314570 | Oliveira Fortes | N/I |
-| MG | 3107 | SUDESTE | 314587 | Orizânia | N/I |
-| MG | 3107 | SUDESTE | 314670 | Palma | N/I |
-| MG | 3107 | SUDESTE | 314780 | Passa Vinte | N/I |
-| MG | 3107 | SUDESTE | 314820 | Patrocínio do Muriaé | N/I |
-| MG | 3107 | SUDESTE | 314875 | Pedra Bonita | N/I |
-| MG | 3107 | SUDESTE | 314900 | Pedra Dourada | N/I |
-| MG | 3107 | SUDESTE | 314940 | Pedro Teixeira | N/I |
-| MG | 3107 | SUDESTE | 314950 | Pequeri | N/I |
-| MG | 3107 | SUDESTE | 315010 | Piau | N/I |
-| MG | 3107 | SUDESTE | 315110 | Pirapetinga | N/I |
-| MG | 3107 | SUDESTE | 315130 | Piraúba | N/I |
-| MG | 3107 | SUDESTE | 315310 | Presidente Bernardes | N/I |
-| MG | 3107 | SUDESTE | 315410 | Recreio | N/I |
-| MG | 3107 | SUDESTE | 315540 | Rio Novo | N/I |
-| MG | 3107 | SUDESTE | 315580 | Rio Pomba | N/I |
-| MG | 3107 | SUDESTE | 315590 | Rio Preto | N/I |
-| MG | 3107 | SUDESTE | 315620 | Rochedo de Minas | N/I |
-| MG | 3107 | SUDESTE | 315630 | Rodeiro | N/I |
-| MG | 3107 | SUDESTE | 315645 | Rosário da Limeira | N/I |
-| MG | 3107 | SUDESTE | 315727 | Santa Bárbara do Monte Verde | N/I |
-| MG | 3107 | SUDESTE | 315840 | Santana de Cataguases | N/I |
-| MG | 3107 | SUDESTE | 315860 | Santana do Deserto | N/I |
-| MG | 3107 | SUDESTE | 315930 | Santa Rita de Jacutinga | N/I |
-| MG | 3107 | SUDESTE | 316000 | Santo Antônio do Aventureiro | N/I |
-| MG | 3107 | SUDESTE | 316070 | Santos Dumont | N/I |
-| MG | 3107 | SUDESTE | 316140 | São Francisco do Glória | N/I |
-| MG | 3107 | SUDESTE | 316150 | São Geraldo | N/I |
-| MG | 3107 | SUDESTE | 316290 | São João Nepomuceno | N/I |
-| MG | 3107 | SUDESTE | 316443 | São Sebastião da Vargem Alegre | N/I |
-| MG | 3107 | SUDESTE | 316560 | Senador Cortes | N/I |
-| MG | 3107 | SUDESTE | 316570 | Senador Firmino | N/I |
-| MG | 3107 | SUDESTE | 316730 | Silveirânia | N/I |
-| MG | 3107 | SUDESTE | 316750 | Simão Pereira | N/I |
-| MG | 3107 | SUDESTE | 316790 | Tabuleiro | N/I |
-| MG | 3107 | SUDESTE | 316900 | Tocantins | N/I |
-| MG | 3107 | SUDESTE | 316920 | Tombos | N/I |
-| MG | 3107 | SUDESTE | 316990 | Ubá | N/I |
-| MG | 3107 | SUDESTE | 317140 | Vieiras | N/I |
-| MG | 3107 | SUDESTE | 317200 | Visconde do Rio Branco | N/I |
-| MG | 3107 | SUDESTE | 317210 | Volta Grande | N/I |
-| **MG — SUBTOTAL** | 3107 | SUDESTE |  |  | N/I |
-| MG | 3108 | NORTE | 310665 | Berizal | N/I |
-| MG | 3108 | NORTE | 310730 | Bocaiúva | N/I |
-| MG | 3108 | NORTE | 310825 | Bonito de Minas | N/I |
-| MG | 3108 | NORTE | 310850 | Botumirim | N/I |
-| MG | 3108 | NORTE | 310860 | Brasília de Minas | N/I |
-| MG | 3108 | NORTE | 310940 | Buritizeiro | N/I |
-| MG | 3108 | NORTE | 311115 | Campo Azul | N/I |
-| MG | 3108 | NORTE | 311270 | Capitão Enéas | N/I |
-| MG | 3108 | NORTE | 311547 | Catuti | N/I |
-| MG | 3108 | NORTE | 311650 | Claro dos Poções | N/I |
-| MG | 3108 | NORTE | 311783 | Cônego Marinho | N/I |
-| MG | 3108 | NORTE | 311880 | Coração de Jesus | N/I |
-| MG | 3108 | NORTE | 312030 | Cristália | N/I |
-| MG | 3108 | NORTE | 312087 | Curral de Dentro | N/I |
-| MG | 3108 | NORTE | 312380 | Engenheiro Navarro | N/I |
-| MG | 3108 | NORTE | 312430 | Espinosa | N/I |
-| MG | 3108 | NORTE | 312660 | Francisco Dumont | N/I |
-| MG | 3108 | NORTE | 312670 | Francisco Sá | N/I |
-| MG | 3108 | NORTE | 312707 | Fruta de Leite | N/I |
-| MG | 3108 | NORTE | 312733 | Gameleiras | N/I |
-| MG | 3108 | NORTE | 312735 | Glaucilândia | N/I |
-| MG | 3108 | NORTE | 312780 | Grão Mogol | N/I |
-| MG | 3108 | NORTE | 312825 | Guaraciama | N/I |
-| MG | 3108 | NORTE | 312960 | Ibiaí | N/I |
-| MG | 3108 | NORTE | 312965 | Ibiracatu | N/I |
-| MG | 3108 | NORTE | 313005 | Icaraí de Minas | N/I |
-| MG | 3108 | NORTE | 313065 | Indaiabira | N/I |
-| MG | 3108 | NORTE | 313200 | Itacambira | N/I |
-| MG | 3108 | NORTE | 313210 | Itacarambi | N/I |
-| MG | 3108 | NORTE | 313505 | Jaíba | N/I |
-| MG | 3108 | NORTE | 313510 | Janaúba | N/I |
-| MG | 3108 | NORTE | 313520 | Januária | N/I |
-| MG | 3108 | NORTE | 313535 | Japonvar | N/I |
-| MG | 3108 | NORTE | 313560 | Jequitaí | N/I |
-| MG | 3108 | NORTE | 313640 | Joaquim Felício | N/I |
-| MG | 3108 | NORTE | 313657 | Josenópolis | N/I |
-| MG | 3108 | NORTE | 313680 | Juramento | N/I |
-| MG | 3108 | NORTE | 313695 | Juvenília | N/I |
-| MG | 3108 | NORTE | 313730 | Lagoa dos Patos | N/I |
-| MG | 3108 | NORTE | 313810 | Lassance | N/I |
-| MG | 3108 | NORTE | 313865 | Lontra | N/I |
-| MG | 3108 | NORTE | 313868 | Luislândia | N/I |
-| MG | 3108 | NORTE | 313925 | Mamonas | N/I |
-| MG | 3108 | NORTE | 313930 | Manga | N/I |
-| MG | 3108 | NORTE | 314085 | Matias Cardoso | N/I |
-| MG | 3108 | NORTE | 314100 | Mato Verde | N/I |
-| MG | 3108 | NORTE | 314200 | Mirabela | N/I |
-| MG | 3108 | NORTE | 314225 | Miravânia | N/I |
-| MG | 3108 | NORTE | 314270 | Montalvânia | N/I |
-| MG | 3108 | NORTE | 314290 | Monte Azul | N/I |
-| MG | 3108 | NORTE | 314330 | Montes Claros | N/I |
-| MG | 3108 | NORTE | 314345 | Montezuma | N/I |
-| MG | 3108 | NORTE | 314465 | Ninheira | N/I |
-| MG | 3108 | NORTE | 314505 | Nova Porteirinha | N/I |
-| MG | 3108 | NORTE | 314537 | Novorizonte | N/I |
-| MG | 3108 | NORTE | 314545 | Olhos-d'Água | N/I |
-| MG | 3108 | NORTE | 314625 | Padre Carvalho | N/I |
-| MG | 3108 | NORTE | 314655 | Pai Pedro | N/I |
-| MG | 3108 | NORTE | 314795 | Patis | N/I |
-| MG | 3108 | NORTE | 314915 | Pedras de Maria da Cruz | N/I |
-| MG | 3108 | NORTE | 315057 | Pintópolis | N/I |
-| MG | 3108 | NORTE | 315120 | Pirapora | N/I |
-| MG | 3108 | NORTE | 315213 | Ponto Chique | N/I |
-| MG | 3108 | NORTE | 315220 | Porteirinha | N/I |
-| MG | 3108 | NORTE | 315450 | Riacho dos Machados | N/I |
-| MG | 3108 | NORTE | 315560 | Rio Pardo de Minas | N/I |
-| MG | 3108 | NORTE | 315650 | Rubelita | N/I |
-| MG | 3108 | NORTE | 315700 | Salinas | N/I |
-| MG | 3108 | NORTE | 315737 | Santa Cruz de Salinas | N/I |
-| MG | 3108 | NORTE | 315760 | Santa Fé de Minas | N/I |
-| MG | 3108 | NORTE | 316045 | Santo Antônio do Retiro | N/I |
-| MG | 3108 | NORTE | 316110 | São Francisco | N/I |
-| MG | 3108 | NORTE | 316225 | São João da Lagoa | N/I |
-| MG | 3108 | NORTE | 316240 | São João da Ponte | N/I |
-| MG | 3108 | NORTE | 316245 | São João das Missões | N/I |
-| MG | 3108 | NORTE | 316265 | São João do Pacuí | N/I |
-| MG | 3108 | NORTE | 316270 | São João do Paraíso | N/I |
-| MG | 3108 | NORTE | 316420 | São Romão | N/I |
-| MG | 3108 | NORTE | 316695 | Serranópolis de Minas | N/I |
-| MG | 3108 | NORTE | 316800 | Taiobeiras | N/I |
-| MG | 3108 | NORTE | 317000 | Ubaí | N/I |
-| MG | 3108 | NORTE | 317052 | Urucuia | N/I |
-| MG | 3108 | NORTE | 317065 | Vargem Grande do Rio Pardo | N/I |
-| MG | 3108 | NORTE | 317080 | Várzea da Palma | N/I |
-| MG | 3108 | NORTE | 317090 | Varzelândia | N/I |
-| MG | 3108 | NORTE | 317103 | Verdelândia | N/I |
-| **MG — SUBTOTAL** | 3108 | NORTE |  |  | N/I |
-| MG | 3109 | NOROESTE | 310380 | Arapuá | N/I |
-| MG | 3109 | NOROESTE | 310450 | Arinos | N/I |
-| MG | 3109 | NOROESTE | 310820 | Bonfinópolis de Minas | N/I |
-| MG | 3109 | NOROESTE | 310855 | Brasilândia de Minas | N/I |
-| MG | 3109 | NOROESTE | 310930 | Buritis | N/I |
-| MG | 3109 | NOROESTE | 310945 | Cabeceira Grande | N/I |
-| MG | 3109 | NOROESTE | 311430 | Carmo do Paranaíba | N/I |
-| MG | 3109 | NOROESTE | 311615 | Chapada Gaúcha | N/I |
-| MG | 3109 | NOROESTE | 312070 | Cruzeiro da Fortaleza | N/I |
-| MG | 3109 | NOROESTE | 312247 | Dom Bosco | N/I |
-| MG | 3109 | NOROESTE | 312620 | Formoso | N/I |
-| MG | 3109 | NOROESTE | 312860 | Guarda-Mor | N/I |
-| MG | 3109 | NOROESTE | 312890 | Guimarânia | N/I |
-| MG | 3109 | NOROESTE | 313630 | João Pinheiro | N/I |
-| MG | 3109 | NOROESTE | 313710 | Lagamar | N/I |
-| MG | 3109 | NOROESTE | 313750 | Lagoa Formosa | N/I |
-| MG | 3109 | NOROESTE | 313753 | Lagoa Grande | N/I |
-| MG | 3109 | NOROESTE | 314120 | Matutina | N/I |
-| MG | 3109 | NOROESTE | 314437 | Natalândia | N/I |
-| MG | 3109 | NOROESTE | 314700 | Paracatu | N/I |
-| MG | 3109 | NOROESTE | 314800 | Patos de Minas | N/I |
-| MG | 3109 | NOROESTE | 315340 | Presidente Olegário | N/I |
-| MG | 3109 | NOROESTE | 315445 | Riachinho | N/I |
-| MG | 3109 | NOROESTE | 315550 | Rio Paranaíba | N/I |
-| MG | 3109 | NOROESTE | 315970 | Santa Rosa da Serra | N/I |
-| MG | 3109 | NOROESTE | 316170 | São Gonçalo do Abaeté | N/I |
-| MG | 3109 | NOROESTE | 316210 | São Gotardo | N/I |
-| MG | 3109 | NOROESTE | 316680 | Serra do Salitre | N/I |
-| MG | 3109 | NOROESTE | 316890 | Tiros | N/I |
-| MG | 3109 | NOROESTE | 317040 | Unaí | N/I |
-| MG | 3109 | NOROESTE | 317047 | Uruana de Minas | N/I |
-| MG | 3109 | NOROESTE | 317075 | Varjão de Minas | N/I |
-| MG | 3109 | NOROESTE | 317100 | Vazante | N/I |
-| **MG — SUBTOTAL** | 3109 | NOROESTE |  |  | N/I |
-| MG | 3110 | LESTE DO SUL | 310030 | Abre Campo | N/I |
-| MG | 3110 | LESTE DO SUL | 310040 | Acaiaca | N/I |
-| MG | 3110 | LESTE DO SUL | 310205 | Alto Caparaó | N/I |
-| MG | 3110 | LESTE DO SUL | 310230 | Alvinópolis | N/I |
-| MG | 3110 | LESTE DO SUL | 310250 | Amparo do Serra | N/I |
-| MG | 3110 | LESTE DO SUL | 310370 | Araponga | N/I |
-| MG | 3110 | LESTE DO SUL | 310570 | Barra Longa | N/I |
-| MG | 3110 | LESTE DO SUL | 311020 | Cajuri | N/I |
-| MG | 3110 | LESTE DO SUL | 311170 | Canaã | N/I |
-| MG | 3110 | LESTE DO SUL | 311290 | Caputira | N/I |
-| MG | 3110 | LESTE DO SUL | 311600 | Chalé | N/I |
-| MG | 3110 | LESTE DO SUL | 311740 | Conceição de Ipanema | N/I |
-| MG | 3110 | LESTE DO SUL | 312170 | Diogo de Vasconcelos | N/I |
-| MG | 3110 | LESTE DO SUL | 312270 | Dom Silvério | N/I |
-| MG | 3110 | LESTE DO SUL | 312352 | Durandé | N/I |
-| MG | 3110 | LESTE DO SUL | 312820 | Guaraciaba | N/I |
-| MG | 3110 | LESTE DO SUL | 313120 | Ipanema | N/I |
-| MG | 3110 | LESTE DO SUL | 313550 | Jequeri | N/I |
-| MG | 3110 | LESTE DO SUL | 313770 | Lajinha | N/I |
-| MG | 3110 | LESTE DO SUL | 313867 | Luisburgo | N/I |
-| MG | 3110 | LESTE DO SUL | 313940 | Manhuaçu | N/I |
-| MG | 3110 | LESTE DO SUL | 313950 | Manhumirim | N/I |
-| MG | 3110 | LESTE DO SUL | 314053 | Martins Soares | N/I |
-| MG | 3110 | LESTE DO SUL | 314090 | Matipó | N/I |
-| MG | 3110 | LESTE DO SUL | 314400 | Mutum | N/I |
-| MG | 3110 | LESTE DO SUL | 314585 | Oratórios | N/I |
-| MG | 3110 | LESTE DO SUL | 314830 | Paula Cândido | N/I |
-| MG | 3110 | LESTE DO SUL | 314880 | Pedra do Anta | N/I |
-| MG | 3110 | LESTE DO SUL | 315020 | Piedade de Ponte Nova | N/I |
-| MG | 3110 | LESTE DO SUL | 315190 | Pocrane | N/I |
-| MG | 3110 | LESTE DO SUL | 315210 | Ponte Nova | N/I |
-| MG | 3110 | LESTE DO SUL | 315230 | Porto Firme | N/I |
-| MG | 3110 | LESTE DO SUL | 315350 | Alto Jequitibá | N/I |
-| MG | 3110 | LESTE DO SUL | 315400 | Raul Soares | N/I |
-| MG | 3110 | LESTE DO SUL | 315415 | Reduto | N/I |
-| MG | 3110 | LESTE DO SUL | 315490 | Rio Casca | N/I |
-| MG | 3110 | LESTE DO SUL | 315500 | Rio Doce | N/I |
-| MG | 3110 | LESTE DO SUL | 315740 | Santa Cruz do Escalvado | N/I |
-| MG | 3110 | LESTE DO SUL | 315790 | Santa Margarida | N/I |
-| MG | 3110 | LESTE DO SUL | 315890 | Santana do Manhuaçu | N/I |
-| MG | 3110 | LESTE DO SUL | 316010 | Santo Antônio do Grama | N/I |
-| MG | 3110 | LESTE DO SUL | 316255 | São João do Manhuaçu | N/I |
-| MG | 3110 | LESTE DO SUL | 316340 | São José do Goiabal | N/I |
-| MG | 3110 | LESTE DO SUL | 316360 | São José do Mantimento | N/I |
-| MG | 3110 | LESTE DO SUL | 316380 | São Miguel do Anta | N/I |
-| MG | 3110 | LESTE DO SUL | 316400 | São Pedro dos Ferros | N/I |
-| MG | 3110 | LESTE DO SUL | 316556 | Sem-Peixe | N/I |
-| MG | 3110 | LESTE DO SUL | 316630 | Sericita | N/I |
-| MG | 3110 | LESTE DO SUL | 316760 | Simonésia | N/I |
-| MG | 3110 | LESTE DO SUL | 316805 | Taparuba | N/I |
-| MG | 3110 | LESTE DO SUL | 316850 | Teixeiras | N/I |
-| MG | 3110 | LESTE DO SUL | 317050 | Urucânia | N/I |
-| MG | 3110 | LESTE DO SUL | 317130 | Viçosa | N/I |
-| **MG — SUBTOTAL** | 3110 | LESTE DO SUL |  |  | N/I |
-| MG | 3111 | NORDESTE | 310090 | Águas Formosas | N/I |
-| MG | 3111 | NORDESTE | 310100 | Águas Vermelhas | N/I |
-| MG | 3111 | NORDESTE | 310170 | Almenara | N/I |
-| MG | 3111 | NORDESTE | 310270 | Cachoeira de Pajeú | N/I |
-| MG | 3111 | NORDESTE | 310285 | Angelândia | N/I |
-| MG | 3111 | NORDESTE | 310470 | Ataléia | N/I |
-| MG | 3111 | NORDESTE | 310520 | Bandeira | N/I |
-| MG | 3111 | NORDESTE | 310660 | Bertópolis | N/I |
-| MG | 3111 | NORDESTE | 311080 | Campanário | N/I |
-| MG | 3111 | NORDESTE | 311300 | Caraí | N/I |
-| MG | 3111 | NORDESTE | 311370 | Carlos Chagas | N/I |
-| MG | 3111 | NORDESTE | 311545 | Catuji | N/I |
-| MG | 3111 | NORDESTE | 311700 | Comercinho | N/I |
-| MG | 3111 | NORDESTE | 312015 | Crisólita | N/I |
-| MG | 3111 | NORDESTE | 312235 | Divisa Alegre | N/I |
-| MG | 3111 | NORDESTE | 312245 | Divisópolis | N/I |
-| MG | 3111 | NORDESTE | 312560 | Felisburgo | N/I |
-| MG | 3111 | NORDESTE | 312675 | Franciscópolis | N/I |
-| MG | 3111 | NORDESTE | 312680 | Frei Gaspar | N/I |
-| MG | 3111 | NORDESTE | 312705 | Fronteira dos Vales | N/I |
-| MG | 3111 | NORDESTE | 313230 | Itaipé | N/I |
-| MG | 3111 | NORDESTE | 313270 | Itambacuri | N/I |
-| MG | 3111 | NORDESTE | 313330 | Itaobim | N/I |
-| MG | 3111 | NORDESTE | 313400 | Itinga | N/I |
-| MG | 3111 | NORDESTE | 313470 | Jacinto | N/I |
-| MG | 3111 | NORDESTE | 313580 | Jequitinhonha | N/I |
-| MG | 3111 | NORDESTE | 313600 | Joaíma | N/I |
-| MG | 3111 | NORDESTE | 313650 | Jordânia | N/I |
-| MG | 3111 | NORDESTE | 313700 | Ladainha | N/I |
-| MG | 3111 | NORDESTE | 313890 | Machacalis | N/I |
-| MG | 3111 | NORDESTE | 313920 | Malacacheta | N/I |
-| MG | 3111 | NORDESTE | 314055 | Mata Verde | N/I |
-| MG | 3111 | NORDESTE | 314140 | Medina | N/I |
-| MG | 3111 | NORDESTE | 314315 | Monte Formoso | N/I |
-| MG | 3111 | NORDESTE | 314430 | Nanuque | N/I |
-| MG | 3111 | NORDESTE | 314490 | Nova Módica | N/I |
-| MG | 3111 | NORDESTE | 314530 | Novo Cruzeiro | N/I |
-| MG | 3111 | NORDESTE | 314535 | Novo Oriente de Minas | N/I |
-| MG | 3111 | NORDESTE | 314620 | Ouro Verde de Minas | N/I |
-| MG | 3111 | NORDESTE | 314630 | Padre Paraíso | N/I |
-| MG | 3111 | NORDESTE | 314675 | Palmópolis | N/I |
-| MG | 3111 | NORDESTE | 314850 | Pavão | N/I |
-| MG | 3111 | NORDESTE | 314870 | Pedra Azul | N/I |
-| MG | 3111 | NORDESTE | 315000 | Pescador | N/I |
-| MG | 3111 | NORDESTE | 315217 | Ponto dos Volantes | N/I |
-| MG | 3111 | NORDESTE | 315240 | Poté | N/I |
-| MG | 3111 | NORDESTE | 315510 | Rio do Prado | N/I |
-| MG | 3111 | NORDESTE | 315660 | Rubim | N/I |
-| MG | 3111 | NORDESTE | 315710 | Salto da Divisa | N/I |
-| MG | 3111 | NORDESTE | 315765 | Santa Helena de Minas | N/I |
-| MG | 3111 | NORDESTE | 315810 | Santa Maria do Salto | N/I |
-| MG | 3111 | NORDESTE | 316030 | Santo Antônio do Jacinto | N/I |
-| MG | 3111 | NORDESTE | 316330 | São José do Divino | N/I |
-| MG | 3111 | NORDESTE | 316555 | Setubinha | N/I |
-| MG | 3111 | NORDESTE | 316670 | Serra dos Aimorés | N/I |
-| MG | 3111 | NORDESTE | 316860 | Teófilo Otoni | N/I |
-| MG | 3111 | NORDESTE | 317030 | Umburatiba | N/I |
-| **MG — SUBTOTAL** | 3111 | NORDESTE |  |  | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 310070 | Água Comprida | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 310400 | Araxá | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 311140 | Campo Florido | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 311150 | Campos Altos | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 311455 | Carneirinho | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 311690 | Comendador Gomes | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 311730 | Conceição das Alagoas | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 311820 | Conquista | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 312125 | Delta | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 312700 | Fronteira | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 312710 | Frutal | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 312950 | Ibiá | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 313340 | Itapagipe | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 313440 | Iturama | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 313862 | Limeira do Oeste | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 314920 | Pedrinópolis | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 314980 | Perdizes | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 315070 | Pirajuba | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 315160 | Planura | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 315300 | Pratinha | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 315690 | Sacramento | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 315770 | Santa Juliana | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 316130 | São Francisco de Sales | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 316810 | Tapira | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 317010 | Uberaba | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 317043 | União de Minas | N/I |
-| MG | 3112 | TRIANGULO DO SUL | 317110 | Veríssimo | N/I |
-| **MG — SUBTOTAL** | 3112 | TRIANGULO DO SUL |  |  | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 310010 | Abadia dos Dourados | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 310350 | Araguari | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 310375 | Araporã | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 310980 | Cachoeira Dourada | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 311110 | Campina Verde | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 311180 | Canápolis | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 311260 | Capinópolis | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 311500 | Cascalho Rico | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 311580 | Centralina | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 311930 | Coromandel | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 312350 | Douradoquara | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 312480 | Estrela do Sul | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 312790 | Grupiara | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 312910 | Gurinhatã | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 313070 | Indianópolis | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 313140 | Ipiaçu | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 313160 | Iraí de Minas | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 313420 | Ituiutaba | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 314280 | Monte Alegre de Minas | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 314310 | Monte Carmelo | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 314500 | Nova Ponte | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 314810 | Patrocínio | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 315280 | Prata | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 315640 | Romaria | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 315980 | Santa Vitória | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 316960 | Tupaciguara | N/I |
-| MG | 3113 | TRIANGULO DO NORTE | 317020 | Uberlândia | N/I |
-| **MG — SUBTOTAL** | 3113 | TRIANGULO DO NORTE |  |  | N/I |
-| MG | 3114 | VALE DO ACO | 310050 | Açucena | N/I |
-| MG | 3114 | VALE DO ACO | 310300 | Antônio Dias | N/I |
-| MG | 3114 | VALE DO ACO | 310630 | Belo Oriente | N/I |
-| MG | 3114 | VALE DO ACO | 310780 | Bom Jesus do Galho | N/I |
-| MG | 3114 | VALE DO ACO | 310880 | Braúnas | N/I |
-| MG | 3114 | VALE DO ACO | 310925 | Bugre | N/I |
-| MG | 3114 | VALE DO ACO | 311340 | Caratinga | N/I |
-| MG | 3114 | VALE DO ACO | 311940 | Coronel Fabriciano | N/I |
-| MG | 3114 | VALE DO ACO | 312000 | Córrego Novo | N/I |
-| MG | 3114 | VALE DO ACO | 312180 | Dionísio | N/I |
-| MG | 3114 | VALE DO ACO | 312250 | Dom Cavati | N/I |
-| MG | 3114 | VALE DO ACO | 312385 | Entre Folhas | N/I |
-| MG | 3114 | VALE DO ACO | 312930 | Iapu | N/I |
-| MG | 3114 | VALE DO ACO | 313055 | Imbé de Minas | N/I |
-| MG | 3114 | VALE DO ACO | 313090 | Inhapim | N/I |
-| MG | 3114 | VALE DO ACO | 313115 | Ipaba | N/I |
-| MG | 3114 | VALE DO ACO | 313130 | Ipatinga | N/I |
-| MG | 3114 | VALE DO ACO | 313500 | Jaguaraçu | N/I |
-| MG | 3114 | VALE DO ACO | 313610 | Joanésia | N/I |
-| MG | 3114 | VALE DO ACO | 314030 | Marliéria | N/I |
-| MG | 3114 | VALE DO ACO | 314170 | Mesquita | N/I |
-| MG | 3114 | VALE DO ACO | 314435 | Naque | N/I |
-| MG | 3114 | VALE DO ACO | 314995 | Periquito | N/I |
-| MG | 3114 | VALE DO ACO | 315015 | Piedade de Caratinga | N/I |
-| MG | 3114 | VALE DO ACO | 315053 | Pingo-d'Água | N/I |
-| MG | 3114 | VALE DO ACO | 315725 | Santa Bárbara do Leste | N/I |
-| MG | 3114 | VALE DO ACO | 315895 | Santana do Paraíso | N/I |
-| MG | 3114 | VALE DO ACO | 315935 | Santa Rita de Minas | N/I |
-| MG | 3114 | VALE DO ACO | 316095 | São Domingos das Dores | N/I |
-| MG | 3114 | VALE DO ACO | 316260 | São João do Oriente | N/I |
-| MG | 3114 | VALE DO ACO | 316447 | São Sebastião do Anta | N/I |
-| MG | 3114 | VALE DO ACO | 316870 | Timóteo | N/I |
-| MG | 3114 | VALE DO ACO | 317005 | Ubaporanga | N/I |
-| MG | 3114 | VALE DO ACO | 317057 | Vargem Alegre | N/I |
-| MG | 3114 | VALE DO ACO | 317115 | Vermelho Novo | N/I |
-| **MG — SUBTOTAL** | 3114 | VALE DO ACO |  |  | N/I |
-| MS | 5005 | TRES LAGOAS | 500020 | Água Clara | N/I |
-| MS | 5005 | TRES LAGOAS | 500100 | Aparecida do Taboado | N/I |
-| MS | 5005 | TRES LAGOAS | 500190 | Bataguassu | N/I |
-| MS | 5005 | TRES LAGOAS | 500230 | Brasilândia | N/I |
-| MS | 5005 | TRES LAGOAS | 500290 | Cassilândia | N/I |
-| MS | 5005 | TRES LAGOAS | 500440 | Inocência | N/I |
-| MS | 5005 | TRES LAGOAS | 500630 | Paranaíba | N/I |
-| MS | 5005 | TRES LAGOAS | 500755 | Santa Rita do Pardo | N/I |
-| MS | 5005 | TRES LAGOAS | 500780 | Selvíria | N/I |
-| MS | 5005 | TRES LAGOAS | 500830 | Três Lagoas | N/I |
-| **MS — SUBTOTAL** | 5005 | TRES LAGOAS |  |  | N/I |
-| MS | 5006 | DOURADOS | 500060 | Amambai | N/I |
-| MS | 5006 | DOURADOS | 500080 | Anaurilândia | N/I |
-| MS | 5006 | DOURADOS | 500085 | Angélica | N/I |
-| MS | 5006 | DOURADOS | 500090 | Antônio João | N/I |
-| MS | 5006 | DOURADOS | 500124 | Aral Moreira | N/I |
-| MS | 5006 | DOURADOS | 500200 | Batayporã | N/I |
-| MS | 5006 | DOURADOS | 500240 | Caarapó | N/I |
-| MS | 5006 | DOURADOS | 500315 | Coronel Sapucaia | N/I |
-| MS | 5006 | DOURADOS | 500345 | Deodápolis | N/I |
-| MS | 5006 | DOURADOS | 500350 | Douradina | N/I |
-| MS | 5006 | DOURADOS | 500370 | Dourados | N/I |
-| MS | 5006 | DOURADOS | 500375 | Eldorado | N/I |
-| MS | 5006 | DOURADOS | 500380 | Fátima do Sul | N/I |
-| MS | 5006 | DOURADOS | 500400 | Glória de Dourados | N/I |
-| MS | 5006 | DOURADOS | 500430 | Iguatemi | N/I |
-| MS | 5006 | DOURADOS | 500450 | Itaporã | N/I |
-| MS | 5006 | DOURADOS | 500460 | Itaquiraí | N/I |
-| MS | 5006 | DOURADOS | 500470 | Ivinhema | N/I |
-| MS | 5006 | DOURADOS | 500480 | Japorã | N/I |
-| MS | 5006 | DOURADOS | 500510 | Jateí | N/I |
-| MS | 5006 | DOURADOS | 500515 | Juti | N/I |
-| MS | 5006 | DOURADOS | 500525 | Laguna Carapã | N/I |
-| MS | 5006 | DOURADOS | 500568 | Mundo Novo | N/I |
-| MS | 5006 | DOURADOS | 500570 | Naviraí | N/I |
-| MS | 5006 | DOURADOS | 500620 | Nova Andradina | N/I |
-| MS | 5006 | DOURADOS | 500625 | Novo Horizonte do Sul | N/I |
-| MS | 5006 | DOURADOS | 500635 | Paranhos | N/I |
-| MS | 5006 | DOURADOS | 500660 | Ponta Porã | N/I |
-| MS | 5006 | DOURADOS | 500720 | Rio Brilhante | N/I |
-| MS | 5006 | DOURADOS | 500770 | Sete Quedas | N/I |
-| MS | 5006 | DOURADOS | 500795 | Tacuru | N/I |
-| MS | 5006 | DOURADOS | 500797 | Taquarussu | N/I |
-| MS | 5006 | DOURADOS | 500840 | Vicentina | N/I |
-| **MS — SUBTOTAL** | 5006 | DOURADOS |  |  | N/I |
-| MS | 5007 | CORUMBA | 500320 | Corumbá | N/I |
-| MS | 5007 | CORUMBA | 500520 | Ladário | N/I |
-| **MS — SUBTOTAL** | 5007 | CORUMBA |  |  | N/I |
-| MS | 5008 | CAMPO GRANDE | 500025 | Alcinópolis | N/I |
-| MS | 5008 | CAMPO GRANDE | 500070 | Anastácio | N/I |
-| MS | 5008 | CAMPO GRANDE | 500110 | Aquidauana | N/I |
-| MS | 5008 | CAMPO GRANDE | 500150 | Bandeirantes | N/I |
-| MS | 5008 | CAMPO GRANDE | 500210 | Bela Vista | N/I |
-| MS | 5008 | CAMPO GRANDE | 500215 | Bodoquena | N/I |
-| MS | 5008 | CAMPO GRANDE | 500220 | Bonito | N/I |
-| MS | 5008 | CAMPO GRANDE | 500260 | Camapuã | N/I |
-| MS | 5008 | CAMPO GRANDE | 500270 | Campo Grande | N/I |
-| MS | 5008 | CAMPO GRANDE | 500280 | Caracol | N/I |
-| MS | 5008 | CAMPO GRANDE | 500295 | Chapadão do Sul | N/I |
-| MS | 5008 | CAMPO GRANDE | 500310 | Corguinho | N/I |
-| MS | 5008 | CAMPO GRANDE | 500325 | Costa Rica | N/I |
-| MS | 5008 | CAMPO GRANDE | 500330 | Coxim | N/I |
-| MS | 5008 | CAMPO GRANDE | 500348 | Dois Irmãos do Buriti | N/I |
-| MS | 5008 | CAMPO GRANDE | 500390 | Figueirão | N/I |
-| MS | 5008 | CAMPO GRANDE | 500410 | Guia Lopes da Laguna | N/I |
-| MS | 5008 | CAMPO GRANDE | 500490 | Jaraguari | N/I |
-| MS | 5008 | CAMPO GRANDE | 500500 | Jardim | N/I |
-| MS | 5008 | CAMPO GRANDE | 500540 | Maracaju | N/I |
-| MS | 5008 | CAMPO GRANDE | 500560 | Miranda | N/I |
-| MS | 5008 | CAMPO GRANDE | 500580 | Nioaque | N/I |
-| MS | 5008 | CAMPO GRANDE | 500600 | Nova Alvorada do Sul | N/I |
-| MS | 5008 | CAMPO GRANDE | 500627 | Paraíso das Águas | N/I |
-| MS | 5008 | CAMPO GRANDE | 500640 | Pedro Gomes | N/I |
-| MS | 5008 | CAMPO GRANDE | 500690 | Porto Murtinho | N/I |
-| MS | 5008 | CAMPO GRANDE | 500710 | Ribas do Rio Pardo | N/I |
-| MS | 5008 | CAMPO GRANDE | 500730 | Rio Negro | N/I |
-| MS | 5008 | CAMPO GRANDE | 500740 | Rio Verde de Mato Grosso | N/I |
-| MS | 5008 | CAMPO GRANDE | 500750 | Rochedo | N/I |
-| MS | 5008 | CAMPO GRANDE | 500769 | São Gabriel do Oeste | N/I |
-| MS | 5008 | CAMPO GRANDE | 500790 | Sidrolândia | N/I |
-| MS | 5008 | CAMPO GRANDE | 500793 | Sonora | N/I |
-| MS | 5008 | CAMPO GRANDE | 500800 | Terenos | N/I |
-| **MS — SUBTOTAL** | 5008 | CAMPO GRANDE |  |  | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510030 | Alto Araguaia | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510040 | Alto Garças | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510060 | Alto Taquari | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510120 | Araguainha | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510267 | Campo Verde | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510360 | Dom Aquino | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510420 | Guiratinga | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510460 | Itiquira | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510480 | Jaciara | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510520 | Juscimeira | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510630 | Paranatinga | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510637 | Pedra Preta | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510700 | Poxoréu | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510704 | Primavera do Leste | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510729 | São José do Povo | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510740 | São Pedro da Cipa | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510760 | Rondonópolis | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510779 | Santo Antônio do Leste | N/I |
-| MT | 5101 | MACRORREGIAO SUL | 510810 | Tesouro | N/I |
-| **MT — SUBTOTAL** | 5101 | MACRORREGIAO SUL |  |  | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510125 | Araputanga | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510250 | Cáceres | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510268 | Campos de Júlio | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510330 | Comodoro | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510336 | Conquista D'Oeste | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510343 | Curvelândia | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510380 | Figueirópolis D'Oeste | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510395 | Glória D'Oeste | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510450 | Indiavaí | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510500 | Jauru | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510523 | Lambari D'Oeste | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510550 | Vila Bela da Santíssima Trindade | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510562 | Mirassol d'Oeste | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510618 | Nova Lacerda | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510675 | Pontes e Lacerda | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510682 | Porto Esperidião | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510710 | São José dos Quatro Marcos | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510715 | Reserva do Cabaçal | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510720 | Rio Branco | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510757 | Rondolândia | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510775 | Salto do Céu | N/I |
-| MT | 5102 | MACRORREGIAO OESTE | 510835 | Vale de São Domingos | N/I |
-| **MT — SUBTOTAL** | 5102 | MACRORREGIAO OESTE |  |  | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510025 | Alta Floresta | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510080 | Apiacás | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510279 | Carlinda | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510305 | Cláudia | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510320 | Colíder | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510370 | Feliz Natal | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510410 | Guarantã do Norte | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510452 | Ipiranga do Norte | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510454 | Itanhangá | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510455 | Itaúba | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510510 | Juara | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510525 | Lucas do Rio Verde | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510558 | Marcelândia | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510560 | Matupá | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510615 | Nova Bandeirantes | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510619 | Nova Santa Helena | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510621 | Nova Canaã do Norte | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510622 | Nova Mutum | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510624 | Nova Ubiratã | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510626 | Novo Mundo | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510627 | Novo Horizonte do Norte | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510629 | Paranaíta | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510642 | Peixoto de Azevedo | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510680 | Porto dos Gaúchos | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510724 | Santa Carmem | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510776 | Santa Rita do Trivelato | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510790 | Sinop | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510792 | Sorriso | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510794 | Tabaporã | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510800 | Tapurah | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510805 | Terra Nova do Norte | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510830 | União do Sul | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510850 | Vera | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510880 | Nova Guarita | N/I |
-| MT | 5103 | MACRORREGIAO NORTE | 510895 | Nova Monte Verde | N/I |
-| **MT — SUBTOTAL** | 5103 | MACRORREGIAO NORTE |  |  | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510020 | Água Boa | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510035 | Alto Boa Vista | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510100 | Araguaiana | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510180 | Barra do Garças | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510185 | Bom Jesus do Araguaia | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510260 | Campinápolis | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510269 | Canabrava do Norte | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510270 | Canarana | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510310 | Cocalinho | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510335 | Confresa | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510385 | Gaúcha do Norte | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510390 | General Carneiro | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510530 | Luciara | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510617 | Nova Nazaré | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510625 | Nova Xavantina | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510628 | Novo São Joaquim | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510631 | Novo Santo Antônio | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510665 | Pontal do Araguaia | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510670 | Ponte Branca | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510677 | Porto Alegre do Norte | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510706 | Querência | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510718 | Ribeirão Cascalheira | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510719 | Ribeirãozinho | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510735 | São José do Xingu | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510774 | Santa Cruz do Xingu | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510777 | Santa Terezinha | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510785 | São Félix do Araguaia | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510788 | Serra Nova Dourada | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510820 | Torixoréu | N/I |
-| MT | 5104 | MACRORREGIAO LESTE | 510860 | Vila Rica | N/I |
-| **MT — SUBTOTAL** | 5104 | MACRORREGIAO LESTE |  |  | N/I |
-| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510010 | Acorizal | N/I |
-| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510160 | Barão de Melgaço | N/I |
-| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510300 | Chapada dos Guimarães | N/I |
-| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510340 | Cuiabá | N/I |
-| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510490 | Jangada | N/I |
-| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510610 | Nossa Senhora do Livramento | N/I |
-| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510620 | Nova Brasilândia | N/I |
-| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510645 | Planalto da Serra | N/I |
-| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510650 | Poconé | N/I |
-| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510780 | Santo Antônio de Leverger | N/I |
-| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510840 | Várzea Grande | N/I |
-| **MT — SUBTOTAL** | 5105 | MACRORREGIAO CENTRO-NORTE |  |  | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510050 | Alto Paraguai | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510130 | Arenápolis | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510140 | Aripuanã | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510170 | Barra do Bugres | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510190 | Brasnorte | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510263 | Campo Novo do Parecis | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510285 | Castanheira | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510325 | Colniza | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510337 | Cotriguaçu | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510345 | Denise | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510350 | Diamantino | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510515 | Juína | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510517 | Juruena | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510590 | Nobres | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510600 | Nortelândia | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510623 | Nova Olímpia | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510685 | Porto Estrela | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510726 | Santo Afonso | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510730 | São José do Rio Claro | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510770 | Rosário Oeste | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510787 | Sapezal | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510795 | Tangará da Serra | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510885 | Nova Marilândia | N/I |
-| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510890 | Nova Maringá | N/I |
-| **MT — SUBTOTAL** | 5106 | MACRORREGIÃO CENTRO-NOROESTE |  |  | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150013 | Abel Figueiredo | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150034 | Água Azul do Norte | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150125 | Bannach | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150157 | Bom Jesus do Tocantins | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150175 | Brejo Grande do Araguaia | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150178 | Breu Branco | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150215 | Canaã dos Carajás | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150270 | Conceição do Araguaia | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150276 | Cumaru do Norte | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150277 | Curionópolis | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150293 | Dom Eliseu | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150295 | Eldorado do Carajás | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150304 | Floresta do Araguaia | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150309 | Goianésia do Pará | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150370 | Itupiranga | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150380 | Jacundá | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150420 | Marabá | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150497 | Nova Ipixuna | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150506 | Novo Repartimento | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150543 | Ourilândia do Norte | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150549 | Palestina do Pará | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150553 | Parauapebas | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150555 | Pau D'Arco | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150563 | Piçarra | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150613 | Redenção | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150616 | Rio Maria | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150618 | Rondon do Pará | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150658 | Santa Maria das Barreiras | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150670 | Santana do Araguaia | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150715 | São Domingos do Araguaia | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150730 | São Félix do Xingu | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150745 | São Geraldo do Araguaia | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150750 | São João do Araguaia | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150775 | Sapucaia | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150795 | Tailândia | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150808 | Tucumã | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150810 | Tucuruí | N/I |
-| PA | 1509 | MACRORREGIONAL IV | 150840 | Xinguara | N/I |
-| **PA — SUBTOTAL** | 1509 | MACRORREGIONAL IV |  |  | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150040 | Alenquer | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150050 | Almeirim | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150060 | Altamira | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150085 | Anapu | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150100 | Aveiro | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150145 | Belterra | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150172 | Brasil Novo | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150285 | Curuá | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150300 | Faro | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150360 | Itaituba | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150375 | Jacareacanga | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150390 | Juruti | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150445 | Medicilândia | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150475 | Mojuí dos Campos | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150480 | Monte Alegre | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150503 | Novo Progresso | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150510 | Óbidos | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150530 | Oriximiná | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150548 | Pacajá | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150565 | Placas | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150590 | Porto de Moz | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150600 | Prainha | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150619 | Rurópolis | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150680 | Santarém | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150780 | Senador José Porfírio | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150797 | Terra Santa | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150805 | Trairão | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150815 | Uruará | N/I |
-| PA | 1510 | MACRORREGIONAL III | 150835 | Vitória do Xingu | N/I |
-| **PA — SUBTOTAL** | 1510 | MACRORREGIONAL III |  |  | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150020 | Acará | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150090 | Augusto Corrêa | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150095 | Aurora do Pará | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150160 | Bonito | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150170 | Bragança | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150190 | Bujaru | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150195 | Cachoeira do Piriá | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150220 | Capanema | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150230 | Capitão Poço | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150240 | Castanhal | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150260 | Colares | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150275 | Concórdia do Pará | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150290 | Curuçá | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150307 | Garrafão do Norte | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150320 | Igarapé-Açu | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150340 | Inhangapi | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150345 | Ipixuna do Pará | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150350 | Irituia | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150405 | Mãe do Rio | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150410 | Magalhães Barata | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150430 | Maracanã | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150440 | Marapanim | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150495 | Nova Esperança do Piriá | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150500 | Nova Timboteua | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150540 | Ourém | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150550 | Paragominas | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150560 | Peixe-Boi | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150610 | Primavera | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150611 | Quatipuru | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150620 | Salinópolis | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150650 | Santa Izabel do Pará | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150655 | Santa Luzia do Pará | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150660 | Santa Maria do Pará | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150690 | Santarém Novo | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150700 | Santo Antônio do Tauá | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150710 | São Caetano de Odivelas | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150720 | São Domingos do Capim | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150740 | São Francisco do Pará | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150746 | São João da Ponta | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150747 | São João de Pirabas | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150760 | São Miguel do Guamá | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150796 | Terra Alta | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150800 | Tomé-Açu | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150803 | Tracuateua | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150812 | Ulianópolis | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150820 | Vigia | N/I |
-| PA | 1511 | MACRORREGIONAL II | 150830 | Viseu | N/I |
-| **PA — SUBTOTAL** | 1511 | MACRORREGIONAL II |  |  | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150010 | Abaetetuba | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150030 | Afuá | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150070 | Anajás | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150080 | Ananindeua | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150110 | Bagre | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150120 | Baião | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150130 | Barcarena | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150140 | Belém | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150150 | Benevides | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150180 | Breves | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150200 | Cachoeira do Arari | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150210 | Cametá | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150250 | Chaves | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150280 | Curralinho | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150310 | Gurupá | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150330 | Igarapé-Miri | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150400 | Limoeiro do Ajuru | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150442 | Marituba | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150450 | Melgaço | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150460 | Mocajuba | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150470 | Moju | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150490 | Muaná | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150520 | Oeiras do Pará | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150570 | Ponta de Pedras | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150580 | Portel | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150630 | Salvaterra | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150635 | Santa Bárbara do Pará | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150640 | Santa Cruz do Arari | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150770 | São Sebastião da Boa Vista | N/I |
-| PA | 1512 | MACRORREGIONAL I | 150790 | Soure | N/I |
-| **PA — SUBTOTAL** | 1512 | MACRORREGIONAL I |  |  | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250010 | Água Branca | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250020 | Aguiar | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250070 | São João do Rio do Peixe | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250077 | Aparecida | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250115 | Areia de Baraúnas | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250200 | Belém do Brejo do Cruz | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250205 | Bernardino Batista | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250210 | Boa Ventura | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250220 | Bom Jesus | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250230 | Bom Sucesso | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250240 | Bonito de Santa Fé | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250260 | Igaracy | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250280 | Brejo do Cruz | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250290 | Brejo dos Santos | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250330 | Cachoeira dos Índios | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250340 | Cacimba de Areia | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250355 | Cacimbas | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250370 | Cajazeiras | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250375 | Cajazeirinhas | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250410 | Carrapateira | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250420 | Catingueira | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250430 | Catolé do Rocha | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250440 | Conceição | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250450 | Condado | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250480 | Coremas | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250530 | Curral Velho | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250540 | Desterro | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250550 | Vista Serrana | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250560 | Diamante | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250590 | Emas | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250660 | Ibiara | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250670 | Imaculada | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250700 | Itaporanga | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250740 | Jericó | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250780 | Junco do Seridó | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250800 | Juru | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250810 | Lagoa | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250840 | Lastro | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250870 | Mãe d'Água | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250880 | Malta | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250900 | Manaíra | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250915 | Marizópolis | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250937 | Mato Grosso | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250939 | Maturéia | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250960 | Monte Horebe | N/I |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251000 | Nazarezinho | N/I |
+
+| MA | 2110 | MACRORREGIAO NORTE | 211260 | Urbano Santos |
+|---|---|---|---|---|
+| MA | 2110 | MACRORREGIAO NORTE | 211270 | Vargem Grande |
+| MA | 2110 | MACRORREGIAO NORTE | 211280 | Viana |
+| MA | 2110 | MACRORREGIAO NORTE | 211290 | Vitória do Mearim |
+| MA | 2110 | MACRORREGIAO NORTE | 211300 | Vitorino Freire |
+| MA | 2110 | MACRORREGIAO NORTE | 211400 | Zé Doca |
+| MA | 2110 | MACRORREGIAO NORTE Soma |  |  |
+| MA | 2111 | MACRORREGIAO LESTE | 210010 | Afonso Cunha |
+| MA | 2111 | MACRORREGIAO LESTE | 210030 | Aldeias Altas |
+| MA | 2111 | MACRORREGIAO LESTE | 210043 | Alto Alegre do Maranhão |
+| MA | 2111 | MACRORREGIAO LESTE | 210150 | Barão de Grajaú |
+| MA | 2111 | MACRORREGIAO LESTE | 210180 | Benedito Leite |
+| MA | 2111 | MACRORREGIAO LESTE | 210193 | Bernardo do Mearim |
+| MA | 2111 | MACRORREGIAO LESTE | 210220 | Buriti |
+| MA | 2111 | MACRORREGIAO LESTE | 210230 | Buriti Bravo |
+| MA | 2111 | MACRORREGIAO LESTE | 210275 | Capinzal do Norte |
+| MA | 2111 | MACRORREGIAO LESTE | 210300 | Caxias |
+| MA | 2111 | MACRORREGIAO LESTE | 210330 | Codó |
+| MA | 2111 | MACRORREGIAO LESTE | 210340 | Coelho Neto |
+| MA | 2111 | MACRORREGIAO LESTE | 210350 | Colinas |
+| MA | 2111 | MACRORREGIAO LESTE | 210360 | Coroatá |
+| MA | 2111 | MACRORREGIAO LESTE | 210380 | Dom Pedro |
+| MA | 2111 | MACRORREGIAO LESTE | 210390 | Duque Bacelar |
+| MA | 2111 | MACRORREGIAO LESTE | 210400 | Esperantinópolis |
+| MA | 2111 | MACRORREGIAO LESTE | 210420 | Fortuna |
+| MA | 2111 | MACRORREGIAO LESTE | 210440 | Gonçalves Dias |
+| MA | 2111 | MACRORREGIAO LESTE | 210450 | Governador Archer |
+| MA | 2111 | MACRORREGIAO LESTE | 210460 | Governador Eugênio Barros |
+| MA | 2111 | MACRORREGIAO LESTE | 210462 | Governador Luiz Rocha |
+| MA | 2111 | MACRORREGIAO LESTE | 210470 | Graça Aranha |
+| MA | 2111 | MACRORREGIAO LESTE | 210520 | Igarapé Grande |
+| MA | 2111 | MACRORREGIAO LESTE | 210545 | Jatobá |
+| MA | 2111 | MACRORREGIAO LESTE | 210560 | Joselândia |
+| MA | 2111 | MACRORREGIAO LESTE | 210570 | Lago da Pedra |
+| MA | 2111 | MACRORREGIAO LESTE | 210580 | Lago do Junco |
+| MA | 2111 | MACRORREGIAO LESTE | 210592 | Lagoa do Mato |
+| MA | 2111 | MACRORREGIAO LESTE | 210594 | Lago dos Rodrigues |
+| MA | 2111 | MACRORREGIAO LESTE | 210596 | Lagoa Grande do Maranhão |
+| MA | 2111 | MACRORREGIAO LESTE | 210600 | Lima Campos |
+| MA | 2111 | MACRORREGIAO LESTE | 210660 | Matões |
+| MA | 2111 | MACRORREGIAO LESTE | 210670 | Mirador |
+| MA | 2111 | MACRORREGIAO LESTE | 210730 | Nova Iorque |
+| MA | 2111 | MACRORREGIAO LESTE | 210770 | Paraibano |
+| MA | 2111 | MACRORREGIAO LESTE | 210780 | Parnarama |
+| MA | 2111 | MACRORREGIAO LESTE | 210790 | Passagem Franca |
+| MA | 2111 | MACRORREGIAO LESTE | 210800 | Pastos Bons |
+| MA | 2111 | MACRORREGIAO LESTE | 210820 | Pedreiras |
+| MA | 2111 | MACRORREGIAO LESTE | 210845 | Peritoró |
+| MA | 2111 | MACRORREGIAO LESTE | 210890 | Poção de Pedras |
+| MA | 2111 | MACRORREGIAO LESTE | 210910 | Presidente Dutra |
+| MA | 2111 | MACRORREGIAO LESTE | 210975 | Santa Filomena do Maranhão |
+| MA | 2111 | MACRORREGIAO LESTE | 211030 | Santo Antônio dos Lopes |
+| MA | 2111 | MACRORREGIAO LESTE | 211065 | São Domingos do Azeitão |
+| MA | 2111 | MACRORREGIAO LESTE | 211070 | São Domingos do Maranhão |
+| MA | 2111 | MACRORREGIAO LESTE | 211090 | São Francisco do Maranhão |
+| MA | 2111 | MACRORREGIAO LESTE | 211107 | São João do Soter |
+| MA | 2111 | MACRORREGIAO LESTE | 211110 | São João dos Patos |
+| MA | 2111 | MACRORREGIAO LESTE | 211125 | São José dos Basílios |
+| MA | 2111 | MACRORREGIAO LESTE | 211150 | São Mateus do Maranhão |
+| MA | 2111 | MACRORREGIAO LESTE | 211163 | São Raimundo do Doca Bezerra |
+| MA | 2111 | MACRORREGIAO LESTE | 211167 | São Roberto |
+| MA | 2111 | MACRORREGIAO LESTE | 211174 | Senador Alexandre Costa |
+| MA | 2111 | MACRORREGIAO LESTE | 211190 | Sucupira do Norte |
+| MA | 2111 | MACRORREGIAO LESTE | 211195 | Sucupira do Riachão |
+| MA | 2111 | MACRORREGIAO LESTE | 211210 | Timbiras |
+| MA | 2111 | MACRORREGIAO LESTE | 211220 | Timon |
+| MA | 2111 | MACRORREGIAO LESTE | 211223 | Trizidela do Vale |
+| MA | 2111 | MACRORREGIAO LESTE | 211230 | Tuntum |
+| MA | 2111 | MACRORREGIAO LESTE Soma |  |  |
+| MG | 3101 | SUL | 310120 | Aiuruoca |
+| MG | 3101 | SUL | 310130 | Alagoa |
+| MG | 3101 | SUL | 310140 | Albertina |
+| MG | 3101 | SUL | 310160 | Alfenas |
+| MG | 3101 | SUL | 310190 | Alpinópolis |
+| MG | 3101 | SUL | 310200 | Alterosa |
+| MG | 3101 | SUL | 310260 | Andradas |
+| MG | 3101 | SUL | 310410 | Arceburgo |
+| MG | 3101 | SUL | 310430 | Areado |
+| MG | 3101 | SUL | 310490 | Baependi |
+| MG | 3101 | SUL | 310530 | Bandeira do Sul |
+| MG | 3101 | SUL | 310710 | Boa Esperança |
+| MG | 3101 | SUL | 310760 | Bom Jesus da Penha |
+| MG | 3101 | SUL | 310790 | Bom Repouso |
+| MG | 3101 | SUL | 310830 | Borda da Mata |
+| MG | 3101 | SUL | 310840 | Botelhos |
+| MG | 3101 | SUL | 310890 | Brazópolis |
+| MG | 3101 | SUL | 310910 | Bueno Brandão |
+| MG | 3101 | SUL | 310950 | Cabo Verde |
+| MG | 3101 | SUL | 310970 | Cachoeira de Minas |
+| MG | 3101 | SUL | 311030 | Caldas |
+| MG | 3101 | SUL | 311050 | Camanducaia |
+| MG | 3101 | SUL | 311060 | Cambuí |
+| MG | 3101 | SUL | 311070 | Cambuquira |
+| MG | 3101 | SUL | 311090 | Campanha |
+| MG | 3101 | SUL | 311100 | Campestre |
+| MG | 3101 | SUL | 311130 | Campo do Meio |
+| MG | 3101 | SUL | 311160 | Campos Gerais |
+| MG | 3101 | SUL | 311240 | Capetinga |
+| MG | 3101 | SUL | 311280 | Capitólio |
+| MG | 3101 | SUL | 311360 | Careaçu |
+| MG | 3101 | SUL | 311390 | Carmo da Cachoeira |
+| MG | 3101 | SUL | 311410 | Carmo de Minas |
+| MG | 3101 | SUL | 311440 | Carmo do Rio Claro |
+| MG | 3101 | SUL | 311460 | Carrancas |
+| MG | 3101 | SUL | 311470 | Carvalhópolis |
+| MG | 3101 | SUL | 311480 | Carvalhos |
+| MG | 3101 | SUL | 311510 | Cássia |
+| MG | 3101 | SUL | 311550 | Caxambu |
+| MG | 3101 | SUL | 311640 | Claraval |
+| MG | 3101 | SUL | 311710 | Conceição da Aparecida |
+| MG | 3101 | SUL | 311720 | Conceição das Pedras |
+| MG | 3101 | SUL | 311770 | Conceição do Rio Verde |
+| MG | 3101 | SUL | 311780 | Conceição dos Ouros |
+| MG | 3101 | SUL | 311790 | Congonhal |
+| MG | 3101 | SUL | 311850 | Consolação |
+| MG | 3101 | SUL | 311870 | Coqueiral |
+| MG | 3101 | SUL | 311900 | Cordislândia |
+| MG | 3101 | SUL | 311990 | Córrego do Bom Jesus |
+
+| MG | 3101 | SUL | 312050 | Cristina |
+|---|---|---|---|---|
+| MG | 3101 | SUL | 312080 | Cruzília |
+| MG | 3101 | SUL | 312110 | Delfim Moreira |
+| MG | 3101 | SUL | 312120 | Delfinópolis |
+| MG | 3101 | SUL | 312240 | Divisa Nova |
+| MG | 3101 | SUL | 312280 | Dom Viçoso |
+| MG | 3101 | SUL | 312340 | Doresópolis |
+| MG | 3101 | SUL | 312360 | Elói Mendes |
+| MG | 3101 | SUL | 312440 | Espírito Santo do Dourado |
+| MG | 3101 | SUL | 312450 | Estiva |
+| MG | 3101 | SUL | 312510 | Extrema |
+| MG | 3101 | SUL | 312520 | Fama |
+| MG | 3101 | SUL | 312630 | Fortaleza de Minas |
+| MG | 3101 | SUL | 312740 | Gonçalves |
+| MG | 3101 | SUL | 312810 | Guapé |
+| MG | 3101 | SUL | 312830 | Guaranésia |
+| MG | 3101 | SUL | 312870 | Guaxupé |
+| MG | 3101 | SUL | 312920 | Heliodora |
+| MG | 3101 | SUL | 312970 | Ibiraci |
+| MG | 3101 | SUL | 312990 | Ibitiúra de Minas |
+| MG | 3101 | SUL | 313040 | Ijaci |
+| MG | 3101 | SUL | 313050 | Ilicínea |
+| MG | 3101 | SUL | 313060 | Inconfidentes |
+| MG | 3101 | SUL | 313080 | Ingaí |
+| MG | 3101 | SUL | 313150 | Ipuiúna |
+| MG | 3101 | SUL | 313240 | Itajubá |
+| MG | 3101 | SUL | 313290 | Itamogi |
+| MG | 3101 | SUL | 313300 | Itamonte |
+| MG | 3101 | SUL | 313310 | Itanhandu |
+| MG | 3101 | SUL | 313360 | Itapeva |
+| MG | 3101 | SUL | 313375 | Itaú de Minas |
+| MG | 3101 | SUL | 313430 | Itumirim |
+| MG | 3101 | SUL | 313450 | Itutinga |
+| MG | 3101 | SUL | 313480 | Jacuí |
+| MG | 3101 | SUL | 313490 | Jacutinga |
+| MG | 3101 | SUL | 313590 | Jesuânia |
+| MG | 3101 | SUL | 313690 | Juruaia |
+| MG | 3101 | SUL | 313780 | Lambari |
+| MG | 3101 | SUL | 313820 | Lavras |
+| MG | 3101 | SUL | 313870 | Luminárias |
+| MG | 3101 | SUL | 313900 | Machado |
+| MG | 3101 | SUL | 313990 | Maria da Fé |
+| MG | 3101 | SUL | 314040 | Marmelópolis |
+| MG | 3101 | SUL | 314190 | Minduri |
+| MG | 3101 | SUL | 314260 | Monsenhor Paulo |
+| MG | 3101 | SUL | 314300 | Monte Belo |
+| MG | 3101 | SUL | 314320 | Monte Santo de Minas |
+| MG | 3101 | SUL | 314340 | Monte Sião |
+| MG | 3101 | SUL | 314380 | Munhoz |
+| MG | 3101 | SUL | 314410 | Muzambinho |
+| MG | 3101 | SUL | 314440 | Natércia |
+| MG | 3101 | SUL | 314460 | Nepomuceno |
+| MG | 3101 | SUL | 314510 | Nova Resende |
+| MG | 3101 | SUL | 314550 | Olímpio Noronha |
+| MG | 3101 | SUL | 314600 | Ouro Fino |
+| MG | 3101 | SUL | 314720 | Paraguaçu |
+| MG | 3101 | SUL | 314730 | Paraisópolis |
+| MG | 3101 | SUL | 314760 | Passa Quatro |
+| MG | 3101 | SUL | 314790 | Passos |
+| MG | 3101 | SUL | 314910 | Pedralva |
+| MG | 3101 | SUL | 314990 | Perdões |
+| MG | 3101 | SUL | 315050 | Pimenta |
+| MG | 3101 | SUL | 315090 | Piranguçu |
+| MG | 3101 | SUL | 315100 | Piranguinho |
+| MG | 3101 | SUL | 315150 | Piumhi |
+| MG | 3101 | SUL | 315170 | Poço Fundo |
+| MG | 3101 | SUL | 315180 | Poços de Caldas |
+| MG | 3101 | SUL | 315250 | Pouso Alegre |
+| MG | 3101 | SUL | 315260 | Pouso Alto |
+| MG | 3101 | SUL | 315290 | Pratápolis |
+| MG | 3101 | SUL | 315470 | Ribeirão Vermelho |
+| MG | 3101 | SUL | 315830 | Santana da Vargem |
+| MG | 3101 | SUL | 315920 | Santa Rita de Caldas |
+| MG | 3101 | SUL | 315960 | Santa Rita do Sapucaí |
+| MG | 3101 | SUL | 316080 | São Bento Abade |
+| MG | 3101 | SUL | 316200 | São Gonçalo do Sapucaí |
+| MG | 3101 | SUL | 316220 | São João Batista do Glória |
+| MG | 3101 | SUL | 316230 | São João da Mata |
+| MG | 3101 | SUL | 316294 | São José da Barra |
+| MG | 3101 | SUL | 316320 | São José do Alegre |
+| MG | 3101 | SUL | 316370 | São Lourenço |
+| MG | 3101 | SUL | 316390 | São Pedro da União |
+| MG | 3101 | SUL | 316430 | São Roque de Minas |
+| MG | 3101 | SUL | 316440 | São Sebastião da Bela Vista |
+| MG | 3101 | SUL | 316470 | São Sebastião do Paraíso |
+| MG | 3101 | SUL | 316490 | São Sebastião do Rio Verde |
+| MG | 3101 | SUL | 316510 | São Tomás de Aquino |
+| MG | 3101 | SUL | 316520 | São Tomé das Letras |
+| MG | 3101 | SUL | 316540 | Sapucaí-Mirim |
+| MG | 3101 | SUL | 316557 | Senador Amaral |
+| MG | 3101 | SUL | 316580 | Senador José Bento |
+| MG | 3101 | SUL | 316640 | Seritinga |
+| MG | 3101 | SUL | 316690 | Serrania |
+| MG | 3101 | SUL | 316700 | Serranos |
+| MG | 3101 | SUL | 316740 | Silvianópolis |
+| MG | 3101 | SUL | 316780 | Soledade de Minas |
+| MG | 3101 | SUL | 316905 | Tocos do Moji |
+| MG | 3101 | SUL | 316910 | Toledo |
+| MG | 3101 | SUL | 316930 | Três Corações |
+| MG | 3101 | SUL | 316940 | Três Pontas |
+| MG | 3101 | SUL | 316980 | Turvolândia |
+| MG | 3101 | SUL | 317060 | Vargem Bonita |
+| MG | 3101 | SUL | 317070 | Varginha |
+| MG | 3101 | SUL | 317170 | Virgínia |
+| MG | 3101 | SUL | 317220 | Wenceslau Braz |
+| MG | 3101 | SUL Soma |  |  |
+| MG | 3102 | CENTRO SUL | 310163 | Alfredo Vasconcelos |
+| MG | 3102 | CENTRO SUL | 310210 | Alto Rio Doce |
+| MG | 3102 | CENTRO SUL | 310290 | Antônio Carlos |
+| MG | 3102 | CENTRO SUL | 310560 | Barbacena |
+| MG | 3102 | CENTRO SUL | 310590 | Barroso |
+| MG | 3102 | CENTRO SUL | 310800 | Bom Sucesso |
+| MG | 3102 | CENTRO SUL | 311220 | Capela Nova |
+| MG | 3102 | CENTRO SUL | 311310 | Caranaíba |
+| MG | 3102 | CENTRO SUL | 311320 | Carandaí |
+| MG | 3102 | CENTRO SUL | 311490 | Casa Grande |
+| MG | 3102 | CENTRO SUL | 311520 | Conceição da Barra de Minas |
+| MG | 3102 | CENTRO SUL | 311540 | Catas Altas da Noruega |
+| MG | 3102 | CENTRO SUL | 311630 | Cipotânea |
+| MG | 3102 | CENTRO SUL | 311800 | Congonhas |
+| MG | 3102 | CENTRO SUL | 311830 | Conselheiro Lafaiete |
+| MG | 3102 | CENTRO SUL | 311970 | Coronel Xavier Chaves |
+| MG | 3102 | CENTRO SUL | 312040 | Cristiano Otoni |
+| MG | 3102 | CENTRO SUL | 312140 | Desterro de Entre Rios |
+| MG | 3102 | CENTRO SUL | 312150 | Desterro do Melo |
+| MG | 3102 | CENTRO SUL | 312300 | Dores de Campos |
+| MG | 3102 | CENTRO SUL | 312390 | Entre Rios de Minas |
+| MG | 3102 | CENTRO SUL | 312940 | Ibertioga |
+| MG | 3102 | CENTRO SUL | 313000 | Ibituruna |
+| MG | 3102 | CENTRO SUL | 313390 | Itaverava |
+| MG | 3102 | CENTRO SUL | 313540 | Jeceaba |
+| MG | 3102 | CENTRO SUL | 313740 | Lagoa Dourada |
+| MG | 3102 | CENTRO SUL | 313790 | Lamim |
+| MG | 3102 | CENTRO SUL | 313910 | Madre de Deus de Minas |
+| MG | 3102 | CENTRO SUL | 314450 | Nazareno |
+| MG | 3102 | CENTRO SUL | 314590 | Ouro Branco |
+| MG | 3102 | CENTRO SUL | 314660 | Paiva |
+| MG | 3102 | CENTRO SUL | 315030 | Piedade do Rio Grande |
+| MG | 3102 | CENTRO SUL | 315080 | Piranga |
+| MG | 3102 | CENTRO SUL | 315270 | Prados |
+| MG | 3102 | CENTRO SUL | 315380 | Queluzito |
+| MG | 3102 | CENTRO SUL | 315420 | Resende Costa |
+| MG | 3102 | CENTRO SUL | 315440 | Ressaquinha |
+| MG | 3102 | CENTRO SUL | 315520 | Rio Espera |
+| MG | 3102 | CENTRO SUL | 315610 | Ritápolis |
+| MG | 3102 | CENTRO SUL | 315730 | Santa Bárbara do Tugúrio |
+| MG | 3102 | CENTRO SUL | 315733 | Santa Cruz de Minas |
+| MG | 3102 | CENTRO SUL | 315870 | Santana do Garambéu |
+| MG | 3102 | CENTRO SUL | 315910 | Santana dos Montes |
+| MG | 3102 | CENTRO SUL | 315940 | Santa Rita de Ibitipoca |
+| MG | 3102 | CENTRO SUL | 316090 | São Brás do Suaçuí |
+| MG | 3102 | CENTRO SUL | 316250 | São João del Rei |
+| MG | 3102 | CENTRO SUL | 316500 | São Tiago |
+| MG | 3102 | CENTRO SUL | 316530 | São Vicente de Minas |
+| MG | 3102 | CENTRO SUL | 316600 | Senhora de Oliveira |
+| MG | 3102 | CENTRO SUL | 316620 | Senhora dos Remédios |
+| MG | 3102 | CENTRO SUL | 316880 | Tiradentes |
+| MG | 3102 | CENTRO SUL Soma |  |  |
+| MG | 3103 | CENTRO | 310020 | Abaeté |
+| MG | 3103 | CENTRO | 310320 | Araçaí |
+| MG | 3103 | CENTRO | 310480 | Augusto de Lima |
+| MG | 3103 | CENTRO | 310500 | Baldim |
+| MG | 3103 | CENTRO | 310540 | Barão de Cocais |
+| MG | 3103 | CENTRO | 310600 | Bela Vista de Minas |
+| MG | 3103 | CENTRO | 310620 | Belo Horizonte |
+| MG | 3103 | CENTRO | 310640 | Belo Vale |
+| MG | 3103 | CENTRO | 310670 | Betim |
+| MG | 3103 | CENTRO | 310700 | Biquinhas |
+| MG | 3103 | CENTRO | 310770 | Bom Jesus do Amparo |
+| MG | 3103 | CENTRO | 310810 | Bonfim |
+| MG | 3103 | CENTRO | 310900 | Brumadinho |
+| MG | 3103 | CENTRO | 310920 | Buenópolis |
+| MG | 3103 | CENTRO | 310960 | Cachoeira da Prata |
+| MG | 3103 | CENTRO | 310990 | Caetanópolis |
+| MG | 3103 | CENTRO | 311000 | Caeté |
+| MG | 3103 | CENTRO | 311250 | Capim Branco |
+| MG | 3103 | CENTRO | 311380 | Carmésia |
+| MG | 3103 | CENTRO | 311535 | Catas Altas |
+| MG | 3103 | CENTRO | 311560 | Cedro do Abaeté |
+| MG | 3103 | CENTRO | 311787 | Confins |
+| MG | 3103 | CENTRO | 311860 | Contagem |
+
+| MG | 3103 | CENTRO | 311890 | Cordisburgo |
+|---|---|---|---|---|
+| MG | 3103 | CENTRO | 311910 | Corinto |
+| MG | 3103 | CENTRO | 312060 | Crucilândia |
+| MG | 3103 | CENTRO | 312090 | Curvelo |
+| MG | 3103 | CENTRO | 312260 | Dom Joaquim |
+| MG | 3103 | CENTRO | 312310 | Dores de Guanhães |
+| MG | 3103 | CENTRO | 312410 | Esmeraldas |
+| MG | 3103 | CENTRO | 312570 | Felixlândia |
+| MG | 3103 | CENTRO | 312590 | Ferros |
+| MG | 3103 | CENTRO | 312600 | Florestal |
+| MG | 3103 | CENTRO | 312640 | Fortuna de Minas |
+| MG | 3103 | CENTRO | 312720 | Funilândia |
+| MG | 3103 | CENTRO | 312800 | Guanhães |
+| MG | 3103 | CENTRO | 312980 | Ibirité |
+| MG | 3103 | CENTRO | 313010 | Igarapé |
+| MG | 3103 | CENTRO | 313100 | Inhaúma |
+| MG | 3103 | CENTRO | 313110 | Inimutaba |
+| MG | 3103 | CENTRO | 313170 | Itabira |
+| MG | 3103 | CENTRO | 313190 | Itabirito |
+| MG | 3103 | CENTRO | 313280 | Itambé do Mato Dentro |
+| MG | 3103 | CENTRO | 313460 | Jaboticatubas |
+| MG | 3103 | CENTRO | 313570 | Jequitibá |
+| MG | 3103 | CENTRO | 313620 | João Monlevade |
+| MG | 3103 | CENTRO | 313660 | Nova União |
+| MG | 3103 | CENTRO | 313665 | Juatuba |
+| MG | 3103 | CENTRO | 313760 | Lagoa Santa |
+| MG | 3103 | CENTRO | 313970 | Maravilhas |
+| MG | 3103 | CENTRO | 314000 | Mariana |
+| MG | 3103 | CENTRO | 314015 | Mário Campos |
+| MG | 3103 | CENTRO | 314060 | Materlândia |
+| MG | 3103 | CENTRO | 314070 | Mateus Leme |
+| MG | 3103 | CENTRO | 314110 | Matozinhos |
+| MG | 3103 | CENTRO | 314230 | Moeda |
+| MG | 3103 | CENTRO | 314250 | Monjolos |
+| MG | 3103 | CENTRO | 314350 | Morada Nova de Minas |
+| MG | 3103 | CENTRO | 314360 | Morro da Garça |
+| MG | 3103 | CENTRO | 314370 | Morro do Pilar |
+| MG | 3103 | CENTRO | 314470 | Nova Era |
+| MG | 3103 | CENTRO | 314480 | Nova Lima |
+| MG | 3103 | CENTRO | 314610 | Ouro Preto |
+| MG | 3103 | CENTRO | 314640 | Paineiras |
+| MG | 3103 | CENTRO | 314690 | Papagaios |
+| MG | 3103 | CENTRO | 314740 | Paraopeba |
+| MG | 3103 | CENTRO | 314750 | Passabém |
+| MG | 3103 | CENTRO | 314930 | Pedro Leopoldo |
+| MG | 3103 | CENTRO | 314960 | Pequi |
+| MG | 3103 | CENTRO | 315040 | Piedade dos Gerais |
+| MG | 3103 | CENTRO | 315200 | Pompéu |
+| MG | 3103 | CENTRO | 315320 | Presidente Juscelino |
+| MG | 3103 | CENTRO | 315360 | Prudente de Morais |
+| MG | 3103 | CENTRO | 315370 | Quartel Geral |
+| MG | 3103 | CENTRO | 315390 | Raposos |
+| MG | 3103 | CENTRO | 315460 | Ribeirão das Neves |
+| MG | 3103 | CENTRO | 315480 | Rio Acima |
+| MG | 3103 | CENTRO | 315530 | Rio Manso |
+| MG | 3103 | CENTRO | 315570 | Rio Piracicaba |
+| MG | 3103 | CENTRO | 315600 | Rio Vermelho |
+| MG | 3103 | CENTRO | 315670 | Sabará |
+| MG | 3103 | CENTRO | 315680 | Sabinópolis |
+| MG | 3103 | CENTRO | 315720 | Santa Bárbara |
+| MG | 3103 | CENTRO | 315780 | Santa Luzia |
+| MG | 3103 | CENTRO | 315800 | Santa Maria de Itabira |
+| MG | 3103 | CENTRO | 315850 | Santana de Pirapama |
+| MG | 3103 | CENTRO | 315900 | Santana do Riacho |
+| MG | 3103 | CENTRO | 316050 | Santo Antônio do Rio Abaixo |
+| MG | 3103 | CENTRO | 316060 | Santo Hipólito |
+| MG | 3103 | CENTRO | 316100 | São Domingos do Prata |
+| MG | 3103 | CENTRO | 316190 | São Gonçalo do Rio Abaixo |
+| MG | 3103 | CENTRO | 316292 | São Joaquim de Bicas |
+| MG | 3103 | CENTRO | 316295 | São José da Lapa |
+| MG | 3103 | CENTRO | 316480 | São Sebastião do Rio Preto |
+| MG | 3103 | CENTRO | 316553 | Sarzedo |
+| MG | 3103 | CENTRO | 316610 | Senhora do Porto |
+| MG | 3103 | CENTRO | 316720 | Sete Lagoas |
+| MG | 3103 | CENTRO | 316830 | Taquaraçu de Minas |
+| MG | 3103 | CENTRO | 316935 | Três Marias |
+| MG | 3103 | CENTRO | 317120 | Vespasiano |
+| MG | 3103 | CENTRO | 317180 | Virginópolis |
+| MG | 3103 | CENTRO Soma |  |  |
+| MG | 3104 | JEQUITINHONHA | 310240 | Alvorada de Minas |
+| MG | 3104 | JEQUITINHONHA | 310340 | Araçuaí |
+| MG | 3104 | JEQUITINHONHA | 310445 | Aricanduva |
+| MG | 3104 | JEQUITINHONHA | 310650 | Berilo |
+| MG | 3104 | JEQUITINHONHA | 311230 | Capelinha |
+| MG | 3104 | JEQUITINHONHA | 311350 | Carbonita |
+| MG | 3104 | JEQUITINHONHA | 311610 | Chapada do Norte |
+| MG | 3104 | JEQUITINHONHA | 311680 | Coluna |
+| MG | 3104 | JEQUITINHONHA | 311750 | Conceição do Mato Dentro |
+| MG | 3104 | JEQUITINHONHA | 311810 | Congonhas do Norte |
+| MG | 3104 | JEQUITINHONHA | 311950 | Coronel Murta |
+| MG | 3104 | JEQUITINHONHA | 312010 | Couto de Magalhães de Minas |
+| MG | 3104 | JEQUITINHONHA | 312100 | Datas |
+| MG | 3104 | JEQUITINHONHA | 312160 | Diamantina |
+
+| MG | 3104 | JEQUITINHONHA | 312540 | Felício dos Santos |
+|---|---|---|---|---|
+| MG | 3104 | JEQUITINHONHA | 312550 | São Gonçalo do Rio Preto |
+| MG | 3104 | JEQUITINHONHA | 312650 | Francisco Badaró |
+| MG | 3104 | JEQUITINHONHA | 312760 | Gouveia |
+| MG | 3104 | JEQUITINHONHA | 313250 | Itamarandiba |
+| MG | 3104 | JEQUITINHONHA | 313545 | Jenipapo de Minas |
+
+| MG | 3104 | JEQUITINHONHA | 313652 | José Gonçalves de Minas |
+|---|---|---|---|---|
+| MG | 3104 | JEQUITINHONHA | 313835 | Leme do Prado |
+| MG | 3104 | JEQUITINHONHA | 314180 | Minas Novas |
+| MG | 3104 | JEQUITINHONHA | 315330 | Presidente Kubitschek |
+| MG | 3104 | JEQUITINHONHA | 316020 | Santo Antônio do Itambé |
+| MG | 3104 | JEQUITINHONHA | 316590 | Senador Modestino Gonçalves |
+| MG | 3104 | JEQUITINHONHA | 316650 | Serra Azul de Minas |
+| MG | 3104 | JEQUITINHONHA | 316710 | Serro |
+| MG | 3104 | JEQUITINHONHA | 316970 | Turmalina |
+| MG | 3104 | JEQUITINHONHA | 317107 | Veredinha |
+| MG | 3104 | JEQUITINHONHA | 317160 | Virgem da Lapa |
+| MG | 3104 | JEQUITINHONHA Soma |  |  |
+| MG | 3105 | OESTE | 310080 | Aguanil |
+| MG | 3105 | OESTE | 310390 | Araújos |
+| MG | 3105 | OESTE | 310420 | Arcos |
+| MG | 3105 | OESTE | 310510 | Bambuí |
+| MG | 3105 | OESTE | 310740 | Bom Despacho |
+| MG | 3105 | OESTE | 311040 | Camacho |
+| MG | 3105 | OESTE | 311120 | Campo Belo |
+| MG | 3105 | OESTE | 311190 | Cana Verde |
+| MG | 3105 | OESTE | 311200 | Candeias |
+| MG | 3105 | OESTE | 311400 | Carmo da Mata |
+| MG | 3105 | OESTE | 311420 | Carmo do Cajuru |
+| MG | 3105 | OESTE | 311450 | Carmópolis de Minas |
+| MG | 3105 | OESTE | 311660 | Cláudio |
+| MG | 3105 | OESTE | 311760 | Conceição do Pará |
+| MG | 3105 | OESTE | 311980 | Córrego Danta |
+| MG | 3105 | OESTE | 311995 | Córrego Fundo |
+| MG | 3105 | OESTE | 312020 | Cristais |
+| MG | 3105 | OESTE | 312230 | Divinópolis |
+| MG | 3105 | OESTE | 312320 | Dores do Indaiá |
+| MG | 3105 | OESTE | 312470 | Estrela do Indaiá |
+| MG | 3105 | OESTE | 312610 | Formiga |
+| MG | 3105 | OESTE | 313020 | Igaratinga |
+| MG | 3105 | OESTE | 313030 | Iguatama |
+| MG | 3105 | OESTE | 313220 | Itaguara |
+| MG | 3105 | OESTE | 313350 | Itapecerica |
+| MG | 3105 | OESTE | 313370 | Itatiaiuçu |
+| MG | 3105 | OESTE | 313380 | Itaúna |
+| MG | 3105 | OESTE | 313530 | Japaraíba |
+| MG | 3105 | OESTE | 313720 | Lagoa da Prata |
+| MG | 3105 | OESTE | 313830 | Leandro Ferreira |
+| MG | 3105 | OESTE | 313880 | Luz |
+| MG | 3105 | OESTE | 314050 | Martinho Campos |
+| MG | 3105 | OESTE | 314130 | Medeiros |
+| MG | 3105 | OESTE | 314240 | Moema |
+| MG | 3105 | OESTE | 314520 | Nova Serrana |
+| MG | 3105 | OESTE | 314560 | Oliveira |
+| MG | 3105 | OESTE | 314580 | Onça de Pitangui |
+| MG | 3105 | OESTE | 314650 | Pains |
+| MG | 3105 | OESTE | 314710 | Pará de Minas |
+| MG | 3105 | OESTE | 314770 | Passa Tempo |
+| MG | 3105 | OESTE | 314890 | Pedra do Indaiá |
+| MG | 3105 | OESTE | 314970 | Perdigão |
+| MG | 3105 | OESTE | 315060 | Piracema |
+| MG | 3105 | OESTE | 315140 | Pitangui |
+| MG | 3105 | OESTE | 315880 | Santana do Jacaré |
+| MG | 3105 | OESTE | 315990 | Santo Antônio do Amparo |
+| MG | 3105 | OESTE | 316040 | Santo Antônio do Monte |
+| MG | 3105 | OESTE | 316120 | São Francisco de Paula |
+| MG | 3105 | OESTE | 316180 | São Gonçalo do Pará |
+| MG | 3105 | OESTE | 316310 | São José da Varginha |
+| MG | 3105 | OESTE | 316460 | São Sebastião do Oeste |
+| MG | 3105 | OESTE | 316660 | Serra da Saudade |
+| MG | 3105 | OESTE | 316820 | Tapiraí |
+| MG | 3105 | OESTE Soma |  |  |
+| MG | 3106 | LESTE | 310060 | Água Boa |
+| MG | 3106 | LESTE | 310110 | Aimorés |
+| MG | 3106 | LESTE | 310180 | Alpercata |
+| MG | 3106 | LESTE | 310220 | Alvarenga |
+| MG | 3106 | LESTE | 311205 | Cantagalo |
+| MG | 3106 | LESTE | 311265 | Capitão Andrade |
+| MG | 3106 | LESTE | 311570 | Central de Minas |
+| MG | 3106 | LESTE | 311840 | Conselheiro Pena |
+| MG | 3106 | LESTE | 311920 | Coroaci |
+| MG | 3106 | LESTE | 312083 | Cuparaque |
+| MG | 3106 | LESTE | 312210 | Divino das Laranjeiras |
+| MG | 3106 | LESTE | 312220 | Divinolândia de Minas |
+| MG | 3106 | LESTE | 312370 | Engenheiro Caldas |
+| MG | 3106 | LESTE | 312580 | Fernandes Tourinho |
+| MG | 3106 | LESTE | 312690 | Frei Inocêncio |
+| MG | 3106 | LESTE | 312695 | Frei Lagonegro |
+| MG | 3106 | LESTE | 312730 | Galiléia |
+| MG | 3106 | LESTE | 312737 | Goiabeira |
+| MG | 3106 | LESTE | 312750 | Gonzaga |
+| MG | 3106 | LESTE | 312770 | Governador Valadares |
+| MG | 3106 | LESTE | 313180 | Itabirinha |
+| MG | 3106 | LESTE | 313320 | Itanhomi |
+| MG | 3106 | LESTE | 313410 | Itueta |
+| MG | 3106 | LESTE | 313507 | Jampruca |
+| MG | 3106 | LESTE | 313655 | José Raydan |
+| MG | 3106 | LESTE | 313960 | Mantena |
+| MG | 3106 | LESTE | 314010 | Marilac |
+| MG | 3106 | LESTE | 314150 | Mendes Pimentel |
+| MG | 3106 | LESTE | 314420 | Nacip Raydan |
+| MG | 3106 | LESTE | 314467 | Nova Belém |
+| MG | 3106 | LESTE | 314840 | Paulistas |
+| MG | 3106 | LESTE | 314860 | Peçanha |
+| MG | 3106 | LESTE | 315430 | Resplendor |
+| MG | 3106 | LESTE | 315750 | Santa Efigênia de Minas |
+| MG | 3106 | LESTE | 315820 | Santa Maria do Suaçuí |
+| MG | 3106 | LESTE | 315950 | Santa Rita do Itueto |
+| MG | 3106 | LESTE | 316105 | São Félix de Minas |
+| MG | 3106 | LESTE | 316160 | São Geraldo da Piedade |
+| MG | 3106 | LESTE | 316165 | São Geraldo do Baixio |
+| MG | 3106 | LESTE | 316257 | São João do Manteninha |
+| MG | 3106 | LESTE | 316280 | São João Evangelista |
+| MG | 3106 | LESTE | 316300 | São José da Safira |
+| MG | 3106 | LESTE | 316350 | São José do Jacuri |
+| MG | 3106 | LESTE | 316410 | São Pedro do Suaçuí |
+| MG | 3106 | LESTE | 316450 | São Sebastião do Maranhão |
+| MG | 3106 | LESTE | 316550 | Sardoá |
+| MG | 3106 | LESTE | 316770 | Sobrália |
+| MG | 3106 | LESTE | 316840 | Tarumirim |
+| MG | 3106 | LESTE | 316950 | Tumiritinga |
+| MG | 3106 | LESTE | 317150 | Mathias Lobato |
+| MG | 3106 | LESTE | 317190 | Virgolândia |
+| MG | 3106 | LESTE Soma |  |  |
+| MG | 3107 | SUDESTE | 310150 | Além Paraíba |
+| MG | 3107 | SUDESTE | 310280 | Andrelândia |
+| MG | 3107 | SUDESTE | 310310 | Antônio Prado de Minas |
+| MG | 3107 | SUDESTE | 310330 | Aracitaba |
+| MG | 3107 | SUDESTE | 310360 | Arantina |
+| MG | 3107 | SUDESTE | 310440 | Argirita |
+| MG | 3107 | SUDESTE | 310460 | Astolfo Dutra |
+| MG | 3107 | SUDESTE | 310550 | Barão de Monte Alto |
+| MG | 3107 | SUDESTE | 310610 | Belmiro Braga |
+| MG | 3107 | SUDESTE | 310680 | Bias Fortes |
+| MG | 3107 | SUDESTE | 310690 | Bicas |
+| MG | 3107 | SUDESTE | 310720 | Bocaina de Minas |
+| MG | 3107 | SUDESTE | 310750 | Bom Jardim de Minas |
+| MG | 3107 | SUDESTE | 310870 | Brás Pires |
+| MG | 3107 | SUDESTE | 311010 | Caiana |
+| MG | 3107 | SUDESTE | 311210 | Caparaó |
+| MG | 3107 | SUDESTE | 311330 | Carangola |
+| MG | 3107 | SUDESTE | 311530 | Cataguases |
+| MG | 3107 | SUDESTE | 311590 | Chácara |
+| MG | 3107 | SUDESTE | 311620 | Chiador |
+| MG | 3107 | SUDESTE | 311670 | Coimbra |
+| MG | 3107 | SUDESTE | 311960 | Coronel Pacheco |
+| MG | 3107 | SUDESTE | 312130 | Descoberto |
+| MG | 3107 | SUDESTE | 312190 | Divinésia |
+| MG | 3107 | SUDESTE | 312200 | Divino |
+
+| MG | 3107 | SUDESTE | 312290 | Dona Euzébia |
+|---|---|---|---|---|
+| MG | 3107 | SUDESTE | 312330 | Dores do Turvo |
+| MG | 3107 | SUDESTE | 312400 | Ervália |
+| MG | 3107 | SUDESTE | 312420 | Espera Feliz |
+| MG | 3107 | SUDESTE | 312460 | Estrela Dalva |
+| MG | 3107 | SUDESTE | 312490 | Eugenópolis |
+| MG | 3107 | SUDESTE | 312500 | Ewbank da Câmara |
+| MG | 3107 | SUDESTE | 312530 | Faria Lemos |
+| MG | 3107 | SUDESTE | 312595 | Fervedouro |
+| MG | 3107 | SUDESTE | 312738 | Goianá |
+| MG | 3107 | SUDESTE | 312840 | Guarani |
+| MG | 3107 | SUDESTE | 312850 | Guarará |
+| MG | 3107 | SUDESTE | 312880 | Guidoval |
+| MG | 3107 | SUDESTE | 312900 | Guiricema |
+| MG | 3107 | SUDESTE | 313260 | Itamarati de Minas |
+| MG | 3107 | SUDESTE | 313670 | Juiz de Fora |
+| MG | 3107 | SUDESTE | 313800 | Laranjal |
+| MG | 3107 | SUDESTE | 313840 | Leopoldina |
+| MG | 3107 | SUDESTE | 313850 | Liberdade |
+| MG | 3107 | SUDESTE | 313860 | Lima Duarte |
+| MG | 3107 | SUDESTE | 313980 | Mar de Espanha |
+| MG | 3107 | SUDESTE | 314020 | Maripá de Minas |
+| MG | 3107 | SUDESTE | 314080 | Matias Barbosa |
+| MG | 3107 | SUDESTE | 314160 | Mercês |
+| MG | 3107 | SUDESTE | 314210 | Miradouro |
+| MG | 3107 | SUDESTE | 314220 | Miraí |
+| MG | 3107 | SUDESTE | 314390 | Muriaé |
+| MG | 3107 | SUDESTE | 314540 | Olaria |
+| MG | 3107 | SUDESTE | 314570 | Oliveira Fortes |
+| MG | 3107 | SUDESTE | 314587 | Orizânia |
+| MG | 3107 | SUDESTE | 314670 | Palma |
+| MG | 3107 | SUDESTE | 314780 | Passa Vinte |
+| MG | 3107 | SUDESTE | 314820 | Patrocínio do Muriaé |
+| MG | 3107 | SUDESTE | 314875 | Pedra Bonita |
+| MG | 3107 | SUDESTE | 314900 | Pedra Dourada |
+| MG | 3107 | SUDESTE | 314940 | Pedro Teixeira |
+| MG | 3107 | SUDESTE | 314950 | Pequeri |
+| MG | 3107 | SUDESTE | 315010 | Piau |
+| MG | 3107 | SUDESTE | 315110 | Pirapetinga |
+| MG | 3107 | SUDESTE | 315130 | Piraúba |
+| MG | 3107 | SUDESTE | 315310 | Presidente Bernardes |
+| MG | 3107 | SUDESTE | 315410 | Recreio |
+| MG | 3107 | SUDESTE | 315540 | Rio Novo |
+| MG | 3107 | SUDESTE | 315580 | Rio Pomba |
+| MG | 3107 | SUDESTE | 315590 | Rio Preto |
+| MG | 3107 | SUDESTE | 315620 | Rochedo de Minas |
+| MG | 3107 | SUDESTE | 315630 | Rodeiro |
+| MG | 3107 | SUDESTE | 315645 | Rosário da Limeira |
+| MG | 3107 | SUDESTE | 315727 | Santa Bárbara do Monte Verde |
+| MG | 3107 | SUDESTE | 315840 | Santana de Cataguases |
+| MG | 3107 | SUDESTE | 315860 | Santana do Deserto |
+| MG | 3107 | SUDESTE | 315930 | Santa Rita de Jacutinga |
+| MG | 3107 | SUDESTE | 316000 | Santo Antônio do Aventureiro |
+| MG | 3107 | SUDESTE | 316070 | Santos Dumont |
+| MG | 3107 | SUDESTE | 316140 | São Francisco do Glória |
+| MG | 3107 | SUDESTE | 316150 | São Geraldo |
+| MG | 3107 | SUDESTE | 316290 | São João Nepomuceno |
+| MG | 3107 | SUDESTE | 316443 | São Sebastião da Vargem Alegre |
+| MG | 3107 | SUDESTE | 316560 | Senador Cortes |
+| MG | 3107 | SUDESTE | 316570 | Senador Firmino |
+| MG | 3107 | SUDESTE | 316730 | Silveirânia |
+| MG | 3107 | SUDESTE | 316750 | Simão Pereira |
+| MG | 3107 | SUDESTE | 316790 | Tabuleiro |
+| MG | 3107 | SUDESTE | 316900 | Tocantins |
+| MG | 3107 | SUDESTE | 316920 | Tombos |
+| MG | 3107 | SUDESTE | 316990 | Ubá |
+| MG | 3107 | SUDESTE | 317140 | Vieiras |
+| MG | 3107 | SUDESTE | 317200 | Visconde do Rio Branco |
+| MG | 3107 | SUDESTE | 317210 | Volta Grande |
+| MG | 3107 | SUDESTE Soma |  |  |
+| MG | 3108 | NORTE | 310665 | Berizal |
+| MG | 3108 | NORTE | 310730 | Bocaiúva |
+| MG | 3108 | NORTE | 310825 | Bonito de Minas |
+| MG | 3108 | NORTE | 310850 | Botumirim |
+| MG | 3108 | NORTE | 310860 | Brasília de Minas |
+| MG | 3108 | NORTE | 310940 | Buritizeiro |
+| MG | 3108 | NORTE | 311115 | Campo Azul |
+| MG | 3108 | NORTE | 311270 | Capitão Enéas |
+| MG | 3108 | NORTE | 311547 | Catuti |
+| MG | 3108 | NORTE | 311650 | Claro dos Poções |
+| MG | 3108 | NORTE | 311783 | Cônego Marinho |
+| MG | 3108 | NORTE | 311880 | Coração de Jesus |
+| MG | 3108 | NORTE | 312030 | Cristália |
+| MG | 3108 | NORTE | 312087 | Curral de Dentro |
+| MG | 3108 | NORTE | 312380 | Engenheiro Navarro |
+| MG | 3108 | NORTE | 312430 | Espinosa |
+| MG | 3108 | NORTE | 312660 | Francisco Dumont |
+| MG | 3108 | NORTE | 312670 | Francisco Sá |
+| MG | 3108 | NORTE | 312707 | Fruta de Leite |
+| MG | 3108 | NORTE | 312733 | Gameleiras |
+| MG | 3108 | NORTE | 312735 | Glaucilândia |
+| MG | 3108 | NORTE | 312780 | Grão Mogol |
+| MG | 3108 | NORTE | 312825 | Guaraciama |
+| MG | 3108 | NORTE | 312960 | Ibiaí |
+| MG | 3108 | NORTE | 312965 | Ibiracatu |
+| MG | 3108 | NORTE | 313005 | Icaraí de Minas |
+| MG | 3108 | NORTE | 313065 | Indaiabira |
+| MG | 3108 | NORTE | 313200 | Itacambira |
+| MG | 3108 | NORTE | 313210 | Itacarambi |
+| MG | 3108 | NORTE | 313505 | Jaíba |
+| MG | 3108 | NORTE | 313510 | Janaúba |
+| MG | 3108 | NORTE | 313520 | Januária |
+| MG | 3108 | NORTE | 313535 | Japonvar |
+| MG | 3108 | NORTE | 313560 | Jequitaí |
+| MG | 3108 | NORTE | 313640 | Joaquim Felício |
+| MG | 3108 | NORTE | 313657 | Josenópolis |
+| MG | 3108 | NORTE | 313680 | Juramento |
+| MG | 3108 | NORTE | 313695 | Juvenília |
+| MG | 3108 | NORTE | 313730 | Lagoa dos Patos |
+| MG | 3108 | NORTE | 313810 | Lassance |
+| MG | 3108 | NORTE | 313865 | Lontra |
+| MG | 3108 | NORTE | 313868 | Luislândia |
+| MG | 3108 | NORTE | 313925 | Mamonas |
+| MG | 3108 | NORTE | 313930 | Manga |
+| MG | 3108 | NORTE | 314085 | Matias Cardoso |
+| MG | 3108 | NORTE | 314100 | Mato Verde |
+| MG | 3108 | NORTE | 314200 | Mirabela |
+| MG | 3108 | NORTE | 314225 | Miravânia |
+| MG | 3108 | NORTE | 314270 | Montalvânia |
+| MG | 3108 | NORTE | 314290 | Monte Azul |
+| MG | 3108 | NORTE | 314330 | Montes Claros |
+| MG | 3108 | NORTE | 314345 | Montezuma |
+| MG | 3108 | NORTE | 314465 | Ninheira |
+| MG | 3108 | NORTE | 314505 | Nova Porteirinha |
+| MG | 3108 | NORTE | 314537 | Novorizonte |
+| MG | 3108 | NORTE | 314545 | Olhos-d'Água |
+| MG | 3108 | NORTE | 314625 | Padre Carvalho |
+| MG | 3108 | NORTE | 314655 | Pai Pedro |
+| MG | 3108 | NORTE | 314795 | Patis |
+| MG | 3108 | NORTE | 314915 | Pedras de Maria da Cruz |
+| MG | 3108 | NORTE | 315057 | Pintópolis |
+| MG | 3108 | NORTE | 315120 | Pirapora |
+| MG | 3108 | NORTE | 315213 | Ponto Chique |
+| MG | 3108 | NORTE | 315220 | Porteirinha |
+| MG | 3108 | NORTE | 315450 | Riacho dos Machados |
+
+| MG | 3108 | NORTE | 315560 | Rio Pardo de Minas |
+|---|---|---|---|---|
+| MG | 3108 | NORTE | 315650 | Rubelita |
+| MG | 3108 | NORTE | 315700 | Salinas |
+| MG | 3108 | NORTE | 315737 | Santa Cruz de Salinas |
+| MG | 3108 | NORTE | 315760 | Santa Fé de Minas |
+| MG | 3108 | NORTE | 316045 | Santo Antônio do Retiro |
+| MG | 3108 | NORTE | 316110 | São Francisco |
+| MG | 3108 | NORTE | 316225 | São João da Lagoa |
+| MG | 3108 | NORTE | 316240 | São João da Ponte |
+| MG | 3108 | NORTE | 316245 | São João das Missões |
+| MG | 3108 | NORTE | 316265 | São João do Pacuí |
+| MG | 3108 | NORTE | 316270 | São João do Paraíso |
+| MG | 3108 | NORTE | 316420 | São Romão |
+| MG | 3108 | NORTE | 316695 | Serranópolis de Minas |
+| MG | 3108 | NORTE | 316800 | Taiobeiras |
+| MG | 3108 | NORTE | 317000 | Ubaí |
+| MG | 3108 | NORTE | 317052 | Urucuia |
+| MG | 3108 | NORTE | 317065 | Vargem Grande do Rio Pardo |
+| MG | 3108 | NORTE | 317080 | Várzea da Palma |
+| MG | 3108 | NORTE | 317090 | Varzelândia |
+| MG | 3108 | NORTE | 317103 | Verdelândia |
+| MG | 3108 | NORTE Soma |  |  |
+| MG | 3109 | NOROESTE | 310380 | Arapuá |
+| MG | 3109 | NOROESTE | 310450 | Arinos |
+| MG | 3109 | NOROESTE | 310820 | Bonfinópolis de Minas |
+| MG | 3109 | NOROESTE | 310855 | Brasilândia de Minas |
+| MG | 3109 | NOROESTE | 310930 | Buritis |
+| MG | 3109 | NOROESTE | 310945 | Cabeceira Grande |
+| MG | 3109 | NOROESTE | 311430 | Carmo do Paranaíba |
+| MG | 3109 | NOROESTE | 311615 | Chapada Gaúcha |
+| MG | 3109 | NOROESTE | 312070 | Cruzeiro da Fortaleza |
+| MG | 3109 | NOROESTE | 312247 | Dom Bosco |
+| MG | 3109 | NOROESTE | 312620 | Formoso |
+| MG | 3109 | NOROESTE | 312860 | Guarda-Mor |
+| MG | 3109 | NOROESTE | 312890 | Guimarânia |
+| MG | 3109 | NOROESTE | 313630 | João Pinheiro |
+| MG | 3109 | NOROESTE | 313710 | Lagamar |
+| MG | 3109 | NOROESTE | 313750 | Lagoa Formosa |
+| MG | 3109 | NOROESTE | 313753 | Lagoa Grande |
+| MG | 3109 | NOROESTE | 314120 | Matutina |
+| MG | 3109 | NOROESTE | 314437 | Natalândia |
+| MG | 3109 | NOROESTE | 314700 | Paracatu |
+| MG | 3109 | NOROESTE | 314800 | Patos de Minas |
+| MG | 3109 | NOROESTE | 315340 | Presidente Olegário |
+| MG | 3109 | NOROESTE | 315445 | Riachinho |
+| MG | 3109 | NOROESTE | 315550 | Rio Paranaíba |
+| MG | 3109 | NOROESTE | 315970 | Santa Rosa da Serra |
+| MG | 3109 | NOROESTE | 316170 | São Gonçalo do Abaeté |
+| MG | 3109 | NOROESTE | 316210 | São Gotardo |
+| MG | 3109 | NOROESTE | 316680 | Serra do Salitre |
+| MG | 3109 | NOROESTE | 316890 | Tiros |
+| MG | 3109 | NOROESTE | 317040 | Unaí |
+| MG | 3109 | NOROESTE | 317047 | Uruana de Minas |
+| MG | 3109 | NOROESTE | 317075 | Varjão de Minas |
+| MG | 3109 | NOROESTE | 317100 | Vazante |
+| MG | 3109 | NOROESTE Soma |  |  |
+| MG | 3110 | LESTE DO SUL | 310030 | Abre Campo |
+| MG | 3110 | LESTE DO SUL | 310040 | Acaiaca |
+| MG | 3110 | LESTE DO SUL | 310205 | Alto Caparaó |
+| MG | 3110 | LESTE DO SUL | 310230 | Alvinópolis |
+| MG | 3110 | LESTE DO SUL | 310250 | Amparo do Serra |
+| MG | 3110 | LESTE DO SUL | 310370 | Araponga |
+| MG | 3110 | LESTE DO SUL | 310570 | Barra Longa |
+| MG | 3110 | LESTE DO SUL | 311020 | Cajuri |
+| MG | 3110 | LESTE DO SUL | 311170 | Canaã |
+| MG | 3110 | LESTE DO SUL | 311290 | Caputira |
+| MG | 3110 | LESTE DO SUL | 311600 | Chalé |
+| MG | 3110 | LESTE DO SUL | 311740 | Conceição de Ipanema |
+| MG | 3110 | LESTE DO SUL | 312170 | Diogo de Vasconcelos |
+| MG | 3110 | LESTE DO SUL | 312270 | Dom Silvério |
+| MG | 3110 | LESTE DO SUL | 312352 | Durandé |
+| MG | 3110 | LESTE DO SUL | 312820 | Guaraciaba |
+| MG | 3110 | LESTE DO SUL | 313120 | Ipanema |
+| MG | 3110 | LESTE DO SUL | 313550 | Jequeri |
+| MG | 3110 | LESTE DO SUL | 313770 | Lajinha |
+| MG | 3110 | LESTE DO SUL | 313867 | Luisburgo |
+| MG | 3110 | LESTE DO SUL | 313940 | Manhuaçu |
+| MG | 3110 | LESTE DO SUL | 313950 | Manhumirim |
+| MG | 3110 | LESTE DO SUL | 314053 | Martins Soares |
+| MG | 3110 | LESTE DO SUL | 314090 | Matipó |
+| MG | 3110 | LESTE DO SUL | 314400 | Mutum |
+| MG | 3110 | LESTE DO SUL | 314585 | Oratórios |
+| MG | 3110 | LESTE DO SUL | 314830 | Paula Cândido |
+| MG | 3110 | LESTE DO SUL | 314880 | Pedra do Anta |
+| MG | 3110 | LESTE DO SUL | 315020 | Piedade de Ponte Nova |
+| MG | 3110 | LESTE DO SUL | 315190 | Pocrane |
+| MG | 3110 | LESTE DO SUL | 315210 | Ponte Nova |
+| MG | 3110 | LESTE DO SUL | 315230 | Porto Firme |
+| MG | 3110 | LESTE DO SUL | 315350 | Alto Jequitibá |
+| MG | 3110 | LESTE DO SUL | 315400 | Raul Soares |
+| MG | 3110 | LESTE DO SUL | 315415 | Reduto |
+| MG | 3110 | LESTE DO SUL | 315490 | Rio Casca |
+| MG | 3110 | LESTE DO SUL | 315500 | Rio Doce |
+| MG | 3110 | LESTE DO SUL | 315740 | Santa Cruz do Escalvado |
+| MG | 3110 | LESTE DO SUL | 315790 | Santa Margarida |
+| MG | 3110 | LESTE DO SUL | 315890 | Santana do Manhuaçu |
+| MG | 3110 | LESTE DO SUL | 316010 | Santo Antônio do Grama |
+| MG | 3110 | LESTE DO SUL | 316255 | São João do Manhuaçu |
+| MG | 3110 | LESTE DO SUL | 316340 | São José do Goiabal |
+| MG | 3110 | LESTE DO SUL | 316360 | São José do Mantimento |
+| MG | 3110 | LESTE DO SUL | 316380 | São Miguel do Anta |
+| MG | 3110 | LESTE DO SUL | 316400 | São Pedro dos Ferros |
+| MG | 3110 | LESTE DO SUL | 316556 | Sem-Peixe |
+| MG | 3110 | LESTE DO SUL | 316630 | Sericita |
+| MG | 3110 | LESTE DO SUL | 316760 | Simonésia |
+| MG | 3110 | LESTE DO SUL | 316805 | Taparuba |
+| MG | 3110 | LESTE DO SUL | 316850 | Teixeiras |
+| MG | 3110 | LESTE DO SUL | 317050 | Urucânia |
+
+| MT | 5101 | MACRORREGIAO SUL | 510030 | Alto Araguaia |
+|---|---|---|---|---|
+| MT | 5101 | MACRORREGIAO SUL | 510040 | Alto Garças |
+| MT | 5101 | MACRORREGIAO SUL | 510060 | Alto Taquari |
+| MT | 5101 | MACRORREGIAO SUL | 510120 | Araguainha |
+| MT | 5101 | MACRORREGIAO SUL | 510267 | Campo Verde |
+| MT | 5101 | MACRORREGIAO SUL | 510360 | Dom Aquino |
+| MT | 5101 | MACRORREGIAO SUL | 510420 | Guiratinga |
+| MT | 5101 | MACRORREGIAO SUL | 510460 | Itiquira |
+| MT | 5101 | MACRORREGIAO SUL | 510480 | Jaciara |
+| MT | 5101 | MACRORREGIAO SUL | 510520 | Juscimeira |
+| MT | 5101 | MACRORREGIAO SUL | 510630 | Paranatinga |
+| MT | 5101 | MACRORREGIAO SUL | 510637 | Pedra Preta |
+| MT | 5101 | MACRORREGIAO SUL | 510700 | Poxoréu |
+| MT | 5101 | MACRORREGIAO SUL | 510704 | Primavera do Leste |
+| MT | 5101 | MACRORREGIAO SUL | 510729 | São José do Povo |
+| MT | 5101 | MACRORREGIAO SUL | 510740 | São Pedro da Cipa |
+| MT | 5101 | MACRORREGIAO SUL | 510760 | Rondonópolis |
+| MT | 5101 | MACRORREGIAO SUL | 510779 | Santo Antônio do Leste |
+| MT | 5101 | MACRORREGIAO SUL | 510810 | Tesouro |
+| MT | 5101 | MACRORREGIAO SUL Soma |  |  |
+| MT | 5102 | MACRORREGIAO OESTE | 510125 | Araputanga |
+| MT | 5102 | MACRORREGIAO OESTE | 510250 | Cáceres |
+| MT | 5102 | MACRORREGIAO OESTE | 510268 | Campos de Júlio |
+| MT | 5102 | MACRORREGIAO OESTE | 510330 | Comodoro |
+| MT | 5102 | MACRORREGIAO OESTE | 510336 | Conquista D'Oeste |
+| MT | 5102 | MACRORREGIAO OESTE | 510343 | Curvelândia |
+| MT | 5102 | MACRORREGIAO OESTE | 510380 | Figueirópolis D'Oeste |
+| MT | 5102 | MACRORREGIAO OESTE | 510395 | Glória D'Oeste |
+| MT | 5102 | MACRORREGIAO OESTE | 510450 | Indiavaí |
+| MT | 5102 | MACRORREGIAO OESTE | 510500 | Jauru |
+| MT | 5102 | MACRORREGIAO OESTE | 510523 | Lambari D'Oeste |
+| MT | 5102 | MACRORREGIAO OESTE | 510550 | Vila Bela da Santíssima Trindade |
+| MT | 5102 | MACRORREGIAO OESTE | 510562 | Mirassol d'Oeste |
+| MT | 5102 | MACRORREGIAO OESTE | 510618 | Nova Lacerda |
+| MT | 5102 | MACRORREGIAO OESTE | 510675 | Pontes e Lacerda |
+| MT | 5102 | MACRORREGIAO OESTE | 510682 | Porto Esperidião |
+| MT | 5102 | MACRORREGIAO OESTE | 510710 | São José dos Quatro Marcos |
+| MT | 5102 | MACRORREGIAO OESTE | 510715 | Reserva do Cabaçal |
+| MT | 5102 | MACRORREGIAO OESTE | 510720 | Rio Branco |
+| MT | 5102 | MACRORREGIAO OESTE | 510757 | Rondolândia |
+| MT | 5102 | MACRORREGIAO OESTE | 510775 | Salto do Céu |
+| MT | 5102 | MACRORREGIAO OESTE | 510835 | Vale de São Domingos |
+| MT | 5102 | MACRORREGIAO OESTE Soma |  |  |
+| MT | 5103 | MACRORREGIAO NORTE | 510025 | Alta Floresta |
+| MT | 5103 | MACRORREGIAO NORTE | 510080 | Apiacás |
+| MT | 5103 | MACRORREGIAO NORTE | 510279 | Carlinda |
+| MT | 5103 | MACRORREGIAO NORTE | 510305 | Cláudia |
+| MT | 5103 | MACRORREGIAO NORTE | 510320 | Colíder |
+| MT | 5103 | MACRORREGIAO NORTE | 510370 | Feliz Natal |
+| MT | 5103 | MACRORREGIAO NORTE | 510410 | Guarantã do Norte |
+| MT | 5103 | MACRORREGIAO NORTE | 510452 | Ipiranga do Norte |
+| MT | 5103 | MACRORREGIAO NORTE | 510454 | Itanhangá |
+| MT | 5103 | MACRORREGIAO NORTE | 510455 | Itaúba |
+| MT | 5103 | MACRORREGIAO NORTE | 510510 | Juara |
+| MT | 5103 | MACRORREGIAO NORTE | 510525 | Lucas do Rio Verde |
+| MT | 5103 | MACRORREGIAO NORTE | 510558 | Marcelândia |
+| MT | 5103 | MACRORREGIAO NORTE | 510560 | Matupá |
+| MT | 5103 | MACRORREGIAO NORTE | 510615 | Nova Bandeirantes |
+| MT | 5103 | MACRORREGIAO NORTE | 510619 | Nova Santa Helena |
+| MT | 5103 | MACRORREGIAO NORTE | 510621 | Nova Canaã do Norte |
+| MT | 5103 | MACRORREGIAO NORTE | 510622 | Nova Mutum |
+| MT | 5103 | MACRORREGIAO NORTE | 510624 | Nova Ubiratã |
+| MT | 5103 | MACRORREGIAO NORTE | 510626 | Novo Mundo |
+| MT | 5103 | MACRORREGIAO NORTE | 510627 | Novo Horizonte do Norte |
+| MT | 5103 | MACRORREGIAO NORTE | 510629 | Paranaíta |
+| MT | 5103 | MACRORREGIAO NORTE | 510642 | Peixoto de Azevedo |
+| MT | 5103 | MACRORREGIAO NORTE | 510680 | Porto dos Gaúchos |
+| MT | 5103 | MACRORREGIAO NORTE | 510724 | Santa Carmem |
+| MT | 5103 | MACRORREGIAO NORTE | 510776 | Santa Rita do Trivelato |
+| MT | 5103 | MACRORREGIAO NORTE | 510790 | Sinop |
+| MT | 5103 | MACRORREGIAO NORTE | 510792 | Sorriso |
+| MT | 5103 | MACRORREGIAO NORTE | 510794 | Tabaporã |
+| MT | 5103 | MACRORREGIAO NORTE | 510800 | Tapurah |
+| MT | 5103 | MACRORREGIAO NORTE | 510805 | Terra Nova do Norte |
+| MT | 5103 | MACRORREGIAO NORTE | 510830 | União do Sul |
+| MT | 5103 | MACRORREGIAO NORTE | 510850 | Vera |
+| MT | 5103 | MACRORREGIAO NORTE | 510880 | Nova Guarita |
+| MT | 5103 | MACRORREGIAO NORTE | 510895 | Nova Monte Verde |
+| MT | 5103 | MACRORREGIAO NORTE Soma |  |  |
+| MT | 5104 | MACRORREGIAO LESTE | 510020 | Água Boa |
+| MT | 5104 | MACRORREGIAO LESTE | 510035 | Alto Boa Vista |
+| MT | 5104 | MACRORREGIAO LESTE | 510100 | Araguaiana |
+| MT | 5104 | MACRORREGIAO LESTE | 510180 | Barra do Garças |
+| MT | 5104 | MACRORREGIAO LESTE | 510185 | Bom Jesus do Araguaia |
+| MT | 5104 | MACRORREGIAO LESTE | 510260 | Campinápolis |
+| MT | 5104 | MACRORREGIAO LESTE | 510269 | Canabrava do Norte |
+| MT | 5104 | MACRORREGIAO LESTE | 510270 | Canarana |
+| MT | 5104 | MACRORREGIAO LESTE | 510310 | Cocalinho |
+| MT | 5104 | MACRORREGIAO LESTE | 510335 | Confresa |
+| MT | 5104 | MACRORREGIAO LESTE | 510385 | Gaúcha do Norte |
+| MT | 5104 | MACRORREGIAO LESTE | 510390 | General Carneiro |
+| MT | 5104 | MACRORREGIAO LESTE | 510530 | Luciara |
+| MT | 5104 | MACRORREGIAO LESTE | 510617 | Nova Nazaré |
+| MT | 5104 | MACRORREGIAO LESTE | 510625 | Nova Xavantina |
+| MT | 5104 | MACRORREGIAO LESTE | 510628 | Novo São Joaquim |
+| MT | 5104 | MACRORREGIAO LESTE | 510631 | Novo Santo Antônio |
+| MT | 5104 | MACRORREGIAO LESTE | 510665 | Pontal do Araguaia |
+| MT | 5104 | MACRORREGIAO LESTE | 510670 | Ponte Branca |
+| MT | 5104 | MACRORREGIAO LESTE | 510677 | Porto Alegre do Norte |
+| MT | 5104 | MACRORREGIAO LESTE | 510706 | Querência |
+| MT | 5104 | MACRORREGIAO LESTE | 510718 | Ribeirão Cascalheira |
+| MT | 5104 | MACRORREGIAO LESTE | 510719 | Ribeirãozinho |
+| MT | 5104 | MACRORREGIAO LESTE | 510735 | São José do Xingu |
+| MT | 5104 | MACRORREGIAO LESTE | 510774 | Santa Cruz do Xingu |
+| MT | 5104 | MACRORREGIAO LESTE | 510777 | Santa Terezinha |
+| MT | 5104 | MACRORREGIAO LESTE | 510785 | São Félix do Araguaia |
+| MT | 5104 | MACRORREGIAO LESTE | 510788 | Serra Nova Dourada |
+| MT | 5104 | MACRORREGIAO LESTE | 510820 | Torixoréu |
+| MT | 5104 | MACRORREGIAO LESTE | 510860 | Vila Rica |
+| MT | 5104 | MACRORREGIAO LESTE Soma |  |  |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510010 | Acorizal |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510160 | Barão de Melgaço |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510300 | Chapada dos Guimarães |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510340 | Cuiabá |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510490 | Jangada |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510610 | Nossa Senhora do Livramento |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510620 | Nova Brasilândia |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510645 | Planalto da Serra |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510650 | Poconé |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510780 | Santo Antônio de Leverger |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE | 510840 | Várzea Grande |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE Soma |  |  |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510050 | Alto Paraguai |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510130 | Arenápolis |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510140 | Aripuanã |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510170 | Barra do Bugres |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510190 | Brasnorte |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510263 | Campo Novo do Parecis |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510285 | Castanheira |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510325 | Colniza |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510337 | Cotriguaçu |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510345 | Denise |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510350 | Diamantino |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510515 | Juína |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510517 | Juruena |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510590 | Nobres |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510600 | Nortelândia |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510623 | Nova Olímpia |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510685 | Porto Estrela |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510726 | Santo Afonso |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510730 | São José do Rio Claro |
+
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510770 | Rosário Oeste |
+|---|---|---|---|---|
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510787 | Sapezal |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510795 | Tangará da Serra |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510885 | Nova Marilândia |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | 510890 | Nova Maringá |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE Soma |  |  |
+| PA | 1509 | MACRORREGIONAL IV | 150013 | Abel Figueiredo |
+| PA | 1509 | MACRORREGIONAL IV | 150034 | Água Azul do Norte |
+| PA | 1509 | MACRORREGIONAL IV | 150125 | Bannach |
+| PA | 1509 | MACRORREGIONAL IV | 150157 | Bom Jesus do Tocantins |
+| PA | 1509 | MACRORREGIONAL IV | 150175 | Brejo Grande do Araguaia |
+| PA | 1509 | MACRORREGIONAL IV | 150178 | Breu Branco |
+| PA | 1509 | MACRORREGIONAL IV | 150215 | Canaã dos Carajás |
+| PA | 1509 | MACRORREGIONAL IV | 150270 | Conceição do Araguaia |
+| PA | 1509 | MACRORREGIONAL IV | 150276 | Cumaru do Norte |
+| PA | 1509 | MACRORREGIONAL IV | 150277 | Curionópolis |
+| PA | 1509 | MACRORREGIONAL IV | 150293 | Dom Eliseu |
+| PA | 1509 | MACRORREGIONAL IV | 150295 | Eldorado do Carajás |
+| PA | 1509 | MACRORREGIONAL IV | 150304 | Floresta do Araguaia |
+| PA | 1509 | MACRORREGIONAL IV | 150309 | Goianésia do Pará |
+| PA | 1509 | MACRORREGIONAL IV | 150370 | Itupiranga |
+| PA | 1509 | MACRORREGIONAL IV | 150380 | Jacundá |
+| PA | 1509 | MACRORREGIONAL IV | 150420 | Marabá |
+| PA | 1509 | MACRORREGIONAL IV | 150497 | Nova Ipixuna |
+| PA | 1509 | MACRORREGIONAL IV | 150506 | Novo Repartimento |
+| PA | 1509 | MACRORREGIONAL IV | 150543 | Ourilândia do Norte |
+| PA | 1509 | MACRORREGIONAL IV | 150549 | Palestina do Pará |
+| PA | 1509 | MACRORREGIONAL IV | 150553 | Parauapebas |
+| PA | 1509 | MACRORREGIONAL IV | 150555 | Pau D'Arco |
+| PA | 1509 | MACRORREGIONAL IV | 150563 | Piçarra |
+| PA | 1509 | MACRORREGIONAL IV | 150613 | Redenção |
+| PA | 1509 | MACRORREGIONAL IV | 150616 | Rio Maria |
+| PA | 1509 | MACRORREGIONAL IV | 150618 | Rondon do Pará |
+| PA | 1509 | MACRORREGIONAL IV | 150658 | Santa Maria das Barreiras |
+| PA | 1509 | MACRORREGIONAL IV | 150670 | Santana do Araguaia |
+| PA | 1509 | MACRORREGIONAL IV | 150715 | São Domingos do Araguaia |
+| PA | 1509 | MACRORREGIONAL IV | 150730 | São Félix do Xingu |
+| PA | 1509 | MACRORREGIONAL IV | 150745 | São Geraldo do Araguaia |
+| PA | 1509 | MACRORREGIONAL IV | 150750 | São João do Araguaia |
+| PA | 1509 | MACRORREGIONAL IV | 150775 | Sapucaia |
+| PA | 1509 | MACRORREGIONAL IV | 150795 | Tailândia |
+| PA | 1509 | MACRORREGIONAL IV | 150808 | Tucumã |
+| PA | 1509 | MACRORREGIONAL IV | 150810 | Tucuruí |
+| PA | 1509 | MACRORREGIONAL IV | 150840 | Xinguara |
+| PA | 1509 | MACRORREGIONAL IV Soma |  |  |
+| PA | 1510 | MACRORREGIONAL III | 150040 | Alenquer |
+| PA | 1510 | MACRORREGIONAL III | 150050 | Almeirim |
+| PA | 1510 | MACRORREGIONAL III | 150060 | Altamira |
+| PA | 1510 | MACRORREGIONAL III | 150085 | Anapu |
+| PA | 1510 | MACRORREGIONAL III | 150100 | Aveiro |
+| PA | 1510 | MACRORREGIONAL III | 150145 | Belterra |
+| PA | 1510 | MACRORREGIONAL III | 150172 | Brasil Novo |
+| PA | 1510 | MACRORREGIONAL III | 150285 | Curuá |
+| PA | 1510 | MACRORREGIONAL III | 150300 | Faro |
+| PA | 1510 | MACRORREGIONAL III | 150360 | Itaituba |
+| PA | 1510 | MACRORREGIONAL III | 150375 | Jacareacanga |
+| PA | 1510 | MACRORREGIONAL III | 150390 | Juruti |
+| PA | 1510 | MACRORREGIONAL III | 150445 | Medicilândia |
+| PA | 1510 | MACRORREGIONAL III | 150475 | Mojuí dos Campos |
+| PA | 1510 | MACRORREGIONAL III | 150480 | Monte Alegre |
+| PA | 1510 | MACRORREGIONAL III | 150503 | Novo Progresso |
+| PA | 1510 | MACRORREGIONAL III | 150510 | Óbidos |
+| PA | 1510 | MACRORREGIONAL III | 150530 | Oriximiná |
+| PA | 1510 | MACRORREGIONAL III | 150548 | Pacajá |
+| PA | 1510 | MACRORREGIONAL III | 150565 | Placas |
+| PA | 1510 | MACRORREGIONAL III | 150590 | Porto de Moz |
+| PA | 1510 | MACRORREGIONAL III | 150600 | Prainha |
+| PA | 1510 | MACRORREGIONAL III | 150619 | Rurópolis |
+| PA | 1510 | MACRORREGIONAL III | 150680 | Santarém |
+| PA | 1510 | MACRORREGIONAL III | 150780 | Senador José Porfírio |
+| PA | 1510 | MACRORREGIONAL III | 150797 | Terra Santa |
+| PA | 1510 | MACRORREGIONAL III | 150805 | Trairão |
+| PA | 1510 | MACRORREGIONAL III | 150815 | Uruará |
+| PA | 1510 | MACRORREGIONAL III | 150835 | Vitória do Xingu |
+| PA | 1510 | MACRORREGIONAL III Soma |  |  |
+| PA | 1511 | MACRORREGIONAL II | 150020 | Acará |
+| PA | 1511 | MACRORREGIONAL II | 150090 | Augusto Corrêa |
+| PA | 1511 | MACRORREGIONAL II | 150095 | Aurora do Pará |
+| PA | 1511 | MACRORREGIONAL II | 150160 | Bonito |
+| PA | 1511 | MACRORREGIONAL II | 150170 | Bragança |
+| PA | 1511 | MACRORREGIONAL II | 150190 | Bujaru |
+| PA | 1511 | MACRORREGIONAL II | 150195 | Cachoeira do Piriá |
+| PA | 1511 | MACRORREGIONAL II | 150220 | Capanema |
+| PA | 1511 | MACRORREGIONAL II | 150230 | Capitão Poço |
+| PA | 1511 | MACRORREGIONAL II | 150240 | Castanhal |
+| PA | 1511 | MACRORREGIONAL II | 150260 | Colares |
+| PA | 1511 | MACRORREGIONAL II | 150275 | Concórdia do Pará |
+| PA | 1511 | MACRORREGIONAL II | 150290 | Curuçá |
+| PA | 1511 | MACRORREGIONAL II | 150307 | Garrafão do Norte |
+| PA | 1511 | MACRORREGIONAL II | 150320 | Igarapé-Açu |
+| PA | 1511 | MACRORREGIONAL II | 150340 | Inhangapi |
+| PA | 1511 | MACRORREGIONAL II | 150345 | Ipixuna do Pará |
+| PA | 1511 | MACRORREGIONAL II | 150350 | Irituia |
+| PA | 1511 | MACRORREGIONAL II | 150405 | Mãe do Rio |
+| PA | 1511 | MACRORREGIONAL II | 150410 | Magalhães Barata |
+| PA | 1511 | MACRORREGIONAL II | 150430 | Maracanã |
+| PA | 1511 | MACRORREGIONAL II | 150440 | Marapanim |
+| PA | 1511 | MACRORREGIONAL II | 150495 | Nova Esperança do Piriá |
+| PA | 1511 | MACRORREGIONAL II | 150500 | Nova Timboteua |
+| PA | 1511 | MACRORREGIONAL II | 150540 | Ourém |
+| PA | 1511 | MACRORREGIONAL II | 150550 | Paragominas |
+| PA | 1511 | MACRORREGIONAL II | 150560 | Peixe-Boi |
+| PA | 1511 | MACRORREGIONAL II | 150610 | Primavera |
+| PA | 1511 | MACRORREGIONAL II | 150611 | Quatipuru |
+| PA | 1511 | MACRORREGIONAL II | 150620 | Salinópolis |
+| PA | 1511 | MACRORREGIONAL II | 150650 | Santa Izabel do Pará |
+| PA | 1511 | MACRORREGIONAL II | 150655 | Santa Luzia do Pará |
+| PA | 1511 | MACRORREGIONAL II | 150660 | Santa Maria do Pará |
+| PA | 1511 | MACRORREGIONAL II | 150690 | Santarém Novo |
+| PA | 1511 | MACRORREGIONAL II | 150700 | Santo Antônio do Tauá |
+| PA | 1511 | MACRORREGIONAL II | 150710 | São Caetano de Odivelas |
+| PA | 1511 | MACRORREGIONAL II | 150720 | São Domingos do Capim |
+| PA | 1511 | MACRORREGIONAL II | 150740 | São Francisco do Pará |
+| PA | 1511 | MACRORREGIONAL II | 150746 | São João da Ponta |
+| PA | 1511 | MACRORREGIONAL II | 150747 | São João de Pirabas |
+| PA | 1511 | MACRORREGIONAL II | 150760 | São Miguel do Guamá |
+| PA | 1511 | MACRORREGIONAL II | 150796 | Terra Alta |
+| PA | 1511 | MACRORREGIONAL II | 150800 | Tomé-Açu |
+| PA | 1511 | MACRORREGIONAL II | 150803 | Tracuateua |
+| PA | 1511 | MACRORREGIONAL II | 150812 | Ulianópolis |
+| PA | 1511 | MACRORREGIONAL II | 150820 | Vigia |
+| PA | 1511 | MACRORREGIONAL II | 150830 | Viseu |
+| PA | 1511 | MACRORREGIONAL II Soma |  |  |
+
+| PA | 1512 | MACRORREGIONAL I | 150010 | Abaetetuba |
+|---|---|---|---|---|
+| PA | 1512 | MACRORREGIONAL I | 150030 | Afuá |
+| PA | 1512 | MACRORREGIONAL I | 150070 | Anajás |
+| PA | 1512 | MACRORREGIONAL I | 150080 | Ananindeua |
+| PA | 1512 | MACRORREGIONAL I | 150110 | Bagre |
+| PA | 1512 | MACRORREGIONAL I | 150120 | Baião |
+| PA | 1512 | MACRORREGIONAL I | 150130 | Barcarena |
+| PA | 1512 | MACRORREGIONAL I | 150140 | Belém |
+| PA | 1512 | MACRORREGIONAL I | 150150 | Benevides |
+| PA | 1512 | MACRORREGIONAL I | 150180 | Breves |
+| PA | 1512 | MACRORREGIONAL I | 150200 | Cachoeira do Arari |
+| PA | 1512 | MACRORREGIONAL I | 150210 | Cametá |
+| PA | 1512 | MACRORREGIONAL I | 150250 | Chaves |
+| PA | 1512 | MACRORREGIONAL I | 150280 | Curralinho |
+| PA | 1512 | MACRORREGIONAL I | 150310 | Gurupá |
+| PA | 1512 | MACRORREGIONAL I | 150330 | Igarapé-Miri |
+| PA | 1512 | MACRORREGIONAL I | 150400 | Limoeiro do Ajuru |
+| PA | 1512 | MACRORREGIONAL I | 150442 | Marituba |
+| PA | 1512 | MACRORREGIONAL I | 150450 | Melgaço |
+| PA | 1512 | MACRORREGIONAL I | 150460 | Mocajuba |
+| PA | 1512 | MACRORREGIONAL I | 150470 | Moju |
+| PA | 1512 | MACRORREGIONAL I | 150490 | Muaná |
+| PA | 1512 | MACRORREGIONAL I | 150520 | Oeiras do Pará |
+| PA | 1512 | MACRORREGIONAL I | 150570 | Ponta de Pedras |
+| PA | 1512 | MACRORREGIONAL I | 150580 | Portel |
+| PA | 1512 | MACRORREGIONAL I | 150630 | Salvaterra |
+| PA | 1512 | MACRORREGIONAL I | 150635 | Santa Bárbara do Pará |
+| PA | 1512 | MACRORREGIONAL I | 150640 | Santa Cruz do Arari |
+| PA | 1512 | MACRORREGIONAL I | 150770 | São Sebastião da Boa Vista |
+| PA | 1512 | MACRORREGIONAL I | 150790 | Soure |
+| PA | 1512 | MACRORREGIONAL I Soma |  |  |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250010 | Água Branca |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250020 | Aguiar |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250070 | São João do Rio do Peixe |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250077 | Aparecida |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250115 | Areia de Baraúnas |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250200 | Belém do Brejo do Cruz |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250205 | Bernardino Batista |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250210 | Boa Ventura |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250220 | Bom Jesus |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250230 | Bom Sucesso |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250240 | Bonito de Santa Fé |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250260 | Igaracy |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250280 | Brejo do Cruz |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250290 | Brejo dos Santos |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250330 | Cachoeira dos Índios |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250340 | Cacimba de Areia |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250355 | Cacimbas |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250370 | Cajazeiras |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250375 | Cajazeirinhas |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250410 | Carrapateira |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250420 | Catingueira |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250430 | Catolé do Rocha |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250440 | Conceição |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250450 | Condado |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250480 | Coremas |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250530 | Curral Velho |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250540 | Desterro |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250550 | Vista Serrana |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250560 | Diamante |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250590 | Emas |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250660 | Ibiara |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250670 | Imaculada |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250700 | Itaporanga |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250740 | Jericó |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250780 | Junco do Seridó |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250800 | Juru |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250810 | Lagoa |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250840 | Lastro |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250870 | Mãe d'Água |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250880 | Malta |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250900 | Manaíra |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250915 | Marizópolis |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250937 | Mato Grosso |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250939 | Maturéia |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 250960 | Monte Horebe |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251000 | Nazarezinho |
+
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251020 | Nova Olinda | R$ 21.598,85 |
+|---|---|---|---|---|---|
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251040 | Olho d'Água | R$ 22.015,35 |
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251070 | Passagem | R$ 20.263,95 |
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251080 | Patos | R$ 44.480,80 |
@@ -2928,8 +2672,10 @@ ANEXO I
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251365 | Joca Claudino | R$ 19.412,40 |
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251380 | Santa Teresinha | R$ 19.315,10 |
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251390 | São Bento | R$ 21.068,95 |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251392 | São Bentinho | R$ 20.209,70 |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251392 | São Bentinho | R$ 20.209,7 |
+
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251396 | São Domingos | R$ 21.787,85 |
+|---|---|---|---|---|---|
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251398 | São Francisco | R$ 19.536,30 |
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251420 | São José da Lagoa Tapada | R$ 23.887,50 |
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251430 | São José de Caiana | R$ 20.842,50 |
@@ -2948,7 +2694,7 @@ ANEXO I
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251690 | Uiraúna | R$ 21.715,05 |
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251710 | Várzea | R$ 17.037,65 |
 | PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | 251720 | Vieirópolis | R$ 20.697,60 |
-| **PB — SUBTOTAL** | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO |  |  | R$ 1.962.599,10 |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO Soma |  |  | R$ 1.962.599,10 |
 | PB | 2502 | MACRORREGIAO II - CAMPINA GRANDE | 250030 | Alagoa Grande | R$ 28.887,60 |
 | PB | 2502 | MACRORREGIAO II - CAMPINA GRANDE | 250040 | Alagoa Nova | R$ 28.234,15 |
 | PB | 2502 | MACRORREGIAO II - CAMPINA GRANDE | 250053 | Alcantil | R$ 23.538,55 |
@@ -3019,7 +2765,7 @@ ANEXO I
 | PB | 2502 | MACRORREGIAO II - CAMPINA GRANDE | 251675 | Tenório | R$ 21.660,80 |
 | PB | 2502 | MACRORREGIAO II - CAMPINA GRANDE | 251700 | Umbuzeiro | R$ 26.236,00 |
 | PB | 2502 | MACRORREGIAO II - CAMPINA GRANDE | 251740 | Zabelê | R$ 18.811,10 |
-| **PB — SUBTOTAL** | 2502 | MACRORREGIAO II - CAMPINA GRANDE |  |  | R$ 1.729.245,00 |
+| PB | 2502 | MACRORREGIAO II - CAMPINA GRANDE Soma |  |  | R$ 1.729.245,00 |
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 250050 | Alagoinha | R$ 25.276,30 |
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 250060 | Alhandra | R$ 19.270,65 |
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 250080 | Araçagi | R$ 28.011,90 |
@@ -3074,7 +2820,9 @@ ANEXO I
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 251276 | Riachão do Poço | R$ 23.672,95 |
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 251290 | Rio Tinto | R$ 21.559,30 |
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 251310 | Salgado de São Félix | R$ 25.912,95 |
+
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 251370 | Santa Rita | R$ 64.118,25 |
+|---|---|---|---|---|---|
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 251445 | São José dos Ramos | R$ 24.419,15 |
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 251500 | São Miguel de Taipu | R$ 24.980,20 |
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 251530 | Sapé | R$ 31.084,55 |
@@ -3084,7 +2832,7 @@ ANEXO I
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 251597 | Sobrado | R$ 23.655,10 |
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 251600 | Solânea | R$ 21.577,50 |
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | 251640 | Tacima | R$ 24.561,25 |
-| **PB — SUBTOTAL** | 2503 | MACRORREGIAO I - JOAO PESSOA |  |  | R$ 1.861.648,95 |
+| PB | 2503 | MACRORREGIAO I - JOAO PESSOA Soma |  |  | R$ 1.861.648,95 |
 | PE | 2605 | VALE DO S.FRANCISCO E ARARIPE | 260020 | Afrânio | R$ 27.394,15 |
 | PE | 2605 | VALE DO S.FRANCISCO E ARARIPE | 260110 | Araripina | R$ 47.748,05 |
 | PE | 2605 | VALE DO S.FRANCISCO E ARARIPE | 260160 | Belém do São Francisco | R$ 22.680,70 |
@@ -3110,7 +2858,7 @@ ANEXO I
 | PE | 2605 | VALE DO S.FRANCISCO E ARARIPE | 261520 | Terra Nova | R$ 22.331,05 |
 | PE | 2605 | VALE DO S.FRANCISCO E ARARIPE | 261560 | Trindade | R$ 22.668,80 |
 | PE | 2605 | VALE DO S.FRANCISCO E ARARIPE | 261610 | Verdejante | R$ 23.424,80 |
-| **PE — SUBTOTAL** | 2605 | VALE DO S.FRANCISCO E ARARIPE |  |  | R$ 821.397,50 |
+| PE | 2605 | VALE DO S.FRANCISCO E ARARIPE Soma |  |  | R$ 821.397,50 |
 | PE | 2606 | SERTAO | 260010 | Afogados da Ingazeira | R$ 24.920,35 |
 | PE | 2606 | SERTAO | 260120 | Arcoverde | R$ 36.898,75 |
 | PE | 2606 | SERTAO | 260180 | Betânia | R$ 25.753,00 |
@@ -3146,7 +2894,7 @@ ANEXO I
 | PE | 2606 | SERTAO | 261580 | Tupanatinga | R$ 33.435,15 |
 | PE | 2606 | SERTAO | 261590 | Tuparetama | R$ 20.554,80 |
 | PE | 2606 | SERTAO | 261600 | Venturosa | R$ 27.474,30 |
-| **PE — SUBTOTAL** | 2606 | SERTAO |  |  | R$ 987.365,05 |
+| PE | 2606 | SERTAO Soma |  |  | R$ 987.365,05 |
 | PE | 2607 | METROPOLITANA | 260005 | Abreu e Lima | R$ 46.047,05 |
 | PE | 2607 | METROPOLITANA | 260040 | Água Preta | R$ 29.691,20 |
 | PE | 2607 | METROPOLITANA | 260070 | Aliança | R$ 32.939,20 |
@@ -3194,7 +2942,9 @@ ANEXO I
 | PE | 2607 | METROPOLITANA | 260940 | Moreno | R$ 32.364,15 |
 | PE | 2607 | METROPOLITANA | 260950 | Nazaré da Mata | R$ 21.691,25 |
 | PE | 2607 | METROPOLITANA | 260960 | Olinda | R$ 132.192,55 |
+
 | PE | 2607 | METROPOLITANA | 260970 | Orobó | R$ 28.405,30 |
+|---|---|---|---|---|---|
 | PE | 2607 | METROPOLITANA | 261000 | Palmares | R$ 30.561,30 |
 | PE | 2607 | METROPOLITANA | 261050 | Passira | R$ 31.012,80 |
 | PE | 2607 | METROPOLITANA | 261060 | Paudalho | R$ 33.600,35 |
@@ -3219,7 +2969,7 @@ ANEXO I
 | PE | 2607 | METROPOLITANA | 261630 | Vicência | R$ 27.107,15 |
 | PE | 2607 | METROPOLITANA | 261640 | Vitória de Santo Antão | R$ 57.667,40 |
 | PE | 2607 | METROPOLITANA | 261650 | Xexéu | R$ 27.427,75 |
-| **PE — SUBTOTAL** | 2607 | METROPOLITANA |  |  | R$ 3.030.418,65 |
+| PE | 2607 | METROPOLITANA Soma |  |  | R$ 3.030.418,65 |
 | PE | 2608 | AGRESTE | 260030 | Agrestina | R$ 26.204,15 |
 | PE | 2608 | AGRESTE | 260050 | Águas Belas | R$ 35.721,35 |
 | PE | 2608 | AGRESTE | 260060 | Alagoinha | R$ 25.854,85 |
@@ -3273,8 +3023,10 @@ ANEXO I
 | PE | 2608 | AGRESTE | 261510 | Terezinha | R$ 23.373,35 |
 | PE | 2608 | AGRESTE | 261540 | Toritama | R$ 24.291,40 |
 | PE | 2608 | AGRESTE | 261620 | Vertentes | R$ 28.436,80 |
-| **PE — SUBTOTAL** | 2608 | AGRESTE |  |  | R$ 1.616.910,40 |
+| PE | 2608 | AGRESTE Soma |  |  | R$ 1.616.910,40 |
+
 | PI | 2207 | SEMI-ARIDO | 220005 | Acauã | R$ 22.205,75 |
+|---|---|---|---|---|---|
 | PI | 2207 | SEMI-ARIDO | 220025 | Alagoinha do Piauí | R$ 22.259,65 |
 | PI | 2207 | SEMI-ARIDO | 220027 | Alegrete do Piauí | R$ 21.473,55 |
 | PI | 2207 | SEMI-ARIDO | 220090 | Aroazes | R$ 23.893,80 |
@@ -3297,7 +3049,9 @@ ANEXO I
 | PI | 2207 | SEMI-ARIDO | 220385 | Floresta do Piauí | R$ 20.710,90 |
 | PI | 2207 | SEMI-ARIDO | 220400 | Francinópolis | R$ 34.984,25 |
 | PI | 2207 | SEMI-ARIDO | 220415 | Francisco Macedo | R$ 21.455,00 |
+
 | PI | 2207 | SEMI-ARIDO | 220420 | Francisco Santos | R$ 21.256,90 |
+|---|---|---|---|---|---|
 | PI | 2207 | SEMI-ARIDO | 220430 | Fronteiras | R$ 23.784,95 |
 | PI | 2207 | SEMI-ARIDO | 220435 | Geminiano | R$ 22.121,40 |
 | PI | 2207 | SEMI-ARIDO | 220470 | Inhuma | R$ 23.844,80 |
@@ -3344,7 +3098,7 @@ ANEXO I
 | PI | 2207 | SEMI-ARIDO | 221150 | Vera Mendes | R$ 23.000,95 |
 | PI | 2207 | SEMI-ARIDO | 221160 | Vila Nova do Piauí | R$ 21.135,80 |
 | PI | 2207 | SEMI-ARIDO | 221170 | Wall Ferraz | R$ 20.115,90 |
-| **PI — SUBTOTAL** | 2207 | SEMI-ARIDO |  |  | R$ 1.644.471,50 |
+| PI | 2207 | SEMI-ARIDO Soma |  |  | R$ 1.644.471,50 |
 | PI | 2208 | MEIO NORTE | 220010 | Agricolândia | R$ 23.914,80 |
 | PI | 2208 | MEIO NORTE | 220020 | Água Branca | R$ 15.958,60 |
 | PI | 2208 | MEIO NORTE | 220030 | Alto Longá | R$ 24.269,35 |
@@ -3352,7 +3106,9 @@ ANEXO I
 | PI | 2208 | MEIO NORTE | 220050 | Amarante | R$ 27.018,95 |
 | PI | 2208 | MEIO NORTE | 220060 | Angical do Piauí | R$ 22.476,65 |
 | PI | 2208 | MEIO NORTE | 220105 | Assunção do Piauí | R$ 27.085,45 |
+
 | PI | 2208 | MEIO NORTE | 220140 | Barro Duro | R$ 22.389,85 |
+|---|---|---|---|---|---|
 | PI | 2208 | MEIO NORTE | 220160 | Beneditinos | R$ 22.750,35 |
 | PI | 2208 | MEIO NORTE | 220177 | Boa Hora | R$ 24.751,65 |
 | PI | 2208 | MEIO NORTE | 220194 | Boqueirão do Piauí | R$ 23.427,25 |
@@ -3391,7 +3147,7 @@ ANEXO I
 | PI | 2208 | MEIO NORTE | 221065 | Sigefredo Pacheco | R$ 23.141,30 |
 | PI | 2208 | MEIO NORTE | 221100 | Teresina | R$ 311.514,00 |
 | PI | 2208 | MEIO NORTE | 221110 | União | R$ 37.813,65 |
-| **PI — SUBTOTAL** | 2208 | MEIO NORTE |  |  | R$ 1.401.899,10 |
+| PI | 2208 | MEIO NORTE Soma |  |  | R$ 1.401.899,10 |
 | PI | 2209 | LITORAL | 220120 | Barras | R$ 36.822,80 |
 | PI | 2209 | LITORAL | 220150 | Batalha | R$ 31.026,80 |
 | PI | 2209 | LITORAL | 220191 | Bom Princípio do Piauí | R$ 21.931,35 |
@@ -3426,7 +3182,7 @@ ANEXO I
 | PI | 2209 | LITORAL | 220987 | São João da Fronteira | R$ 24.761,10 |
 | PI | 2209 | LITORAL | 220997 | São João do Arraial | R$ 24.794,00 |
 | PI | 2209 | LITORAL | 221005 | São José do Divino | R$ 22.788,15 |
-| **PI — SUBTOTAL** | 2209 | LITORAL |  |  | R$ 975.504,95 |
+| PI | 2209 | LITORAL Soma |  |  | R$ 975.504,95 |
 | PI | 2210 | CERRADOS | 220045 | Alvorada do Gurguéia | R$ 33.642,70 |
 | PI | 2210 | CERRADOS | 220070 | Anísio de Abreu | R$ 23.657,90 |
 | PI | 2210 | CERRADOS | 220080 | Antônio Almeida | R$ 30.655,80 |
@@ -3483,7 +3239,9 @@ ANEXO I
 | PI | 2210 | CERRADOS | 220870 | Redenção do Gurguéia | R$ 36.452,50 |
 | PI | 2210 | CERRADOS | 220885 | Riacho Frio | R$ 33.987,10 |
 | PI | 2210 | CERRADOS | 220887 | Ribeira do Piauí | R$ 33.520,20 |
+
 | PI | 2210 | CERRADOS | 220890 | Ribeiro Gonçalves | R$ 33.487,65 |
+|---|---|---|---|---|---|
 | PI | 2210 | CERRADOS | 220900 | Rio Grande do Piauí | R$ 32.139,80 |
 | PI | 2210 | CERRADOS | 220920 | Santa Filomena | R$ 35.216,65 |
 | PI | 2210 | CERRADOS | 220930 | Santa Luz | R$ 33.261,90 |
@@ -3501,7 +3259,7 @@ ANEXO I
 | PI | 2210 | CERRADOS | 221095 | Tamboril do Piauí | R$ 21.183,75 |
 | PI | 2210 | CERRADOS | 221120 | Uruçuí | R$ 34.412,00 |
 | PI | 2210 | CERRADOS | 221135 | Várzea Branca | R$ 22.220,45 |
-| **PI — SUBTOTAL** | 2210 | CERRADOS |  |  | R$ 2.191.139,65 |
+| PI | 2210 | CERRADOS Soma |  |  | R$ 2.191.139,65 |
 | PR | 4105 | MACRORREGIONAL NORTE | 410010 | Abatiá | R$ 19.345,20 |
 | PR | 4105 | MACRORREGIONAL NORTE | 410080 | Alvorada do Sul | R$ 21.602,70 |
 | PR | 4105 | MACRORREGIONAL NORTE | 410110 | Andirá | R$ 14.495,25 |
@@ -3585,7 +3343,9 @@ ANEXO I
 | PR | 4105 | MACRORREGIONAL NORTE | 412390 | Santa Mariana | R$ 19.848,50 |
 | PR | 4105 | MACRORREGIONAL NORTE | 412400 | Santana do Itararé | R$ 20.089,65 |
 | PR | 4105 | MACRORREGIONAL NORTE | 412410 | Santo Antônio da Platina | R$ 23.752,40 |
+
 | PR | 4105 | MACRORREGIONAL NORTE | 412430 | Santo Antônio do Paraíso | R$ 17.211,95 |
+|---|---|---|---|---|---|
 | PR | 4105 | MACRORREGIONAL NORTE | 412470 | São Jerônimo da Serra | R$ 23.449,30 |
 | PR | 4105 | MACRORREGIONAL NORTE | 412500 | São João do Ivaí | R$ 21.186,55 |
 | PR | 4105 | MACRORREGIONAL NORTE | 412540 | São José da Boa Vista | R$ 19.674,20 |
@@ -3599,7 +3359,7 @@ ANEXO I
 | PR | 4105 | MACRORREGIONAL NORTE | 412780 | Tomazina | R$ 19.524,40 |
 | PR | 4105 | MACRORREGIONAL NORTE | 412840 | Uraí | R$ 19.938,80 |
 | PR | 4105 | MACRORREGIONAL NORTE | 412850 | Wenceslau Braz | R$ 16.309,65 |
-| **PR — SUBTOTAL** | 4105 | MACRORREGIONAL NORTE |  |  | R$ 2.042.417,30 |
+| PR | 4105 | MACRORREGIONAL NORTE Soma |  |  | R$ 2.042.417,30 |
 | PR | 4106 | MACRORREGIONAL NOROESTE | 410045 | Altamira do Paraná | R$ 19.245,10 |
 | PR | 4106 | MACRORREGIONAL NOROESTE | 410050 | Altônia | R$ 19.150,25 |
 | PR | 4106 | MACRORREGIONAL NOROESTE | 410060 | Alto Paraná | R$ 21.507,50 |
@@ -3689,7 +3449,9 @@ ANEXO I
 | PR | 4106 | MACRORREGIONAL NOROESTE | 412135 | Rancho Alegre D'Oeste | R$ 19.204,50 |
 | PR | 4106 | MACRORREGIONAL NOROESTE | 412250 | Roncador | R$ 21.476,70 |
 | PR | 4106 | MACRORREGIONAL NOROESTE | 412260 | Rondon | R$ 15.925,70 |
+
 | PR | 4106 | MACRORREGIONAL NOROESTE | 412330 | Santa Cruz de Monte Castelo | R$ 21.474,25 |
+|---|---|---|---|---|---|
 | PR | 4106 | MACRORREGIONAL NOROESTE | 412340 | Santa Fé | R$ 16.188,90 |
 | PR | 4106 | MACRORREGIONAL NOROESTE | 412360 | Santa Inês | R$ 16.394,70 |
 | PR | 4106 | MACRORREGIONAL NOROESTE | 412370 | Santa Isabel do Ivaí | R$ 18.409,30 |
@@ -3715,7 +3477,7 @@ ANEXO I
 | PR | 4106 | MACRORREGIONAL NOROESTE | 412830 | Uniflor | R$ 16.766,05 |
 | PR | 4106 | MACRORREGIONAL NOROESTE | 412862 | Alto Paraíso | R$ 17.837,05 |
 | PR | 4106 | MACRORREGIONAL NOROESTE | 412880 | Xambrê | R$ 18.690,00 |
-| **PR — SUBTOTAL** | 4106 | MACRORREGIONAL NOROESTE |  |  | R$ 2.228.711,45 |
+| PR | 4106 | MACRORREGIONAL NOROESTE Soma |  |  | R$ 2.228.711,45 |
 | PR | 4107 | MACRORREGIONAL LESTE | 410020 | Adrianópolis | R$ 21.527,45 |
 | PR | 4107 | MACRORREGIONAL LESTE | 410030 | Agudos do Sul | R$ 20.713,35 |
 | PR | 4107 | MACRORREGIONAL LESTE | 410040 | Almirante Tamandaré | R$ 51.297,05 |
@@ -3809,7 +3571,7 @@ ANEXO I
 | PR | 4107 | MACRORREGIONAL LESTE | 412853 | Ventania | R$ 22.148,00 |
 | PR | 4107 | MACRORREGIONAL LESTE | 412863 | Doutor Ulysses | R$ 22.359,40 |
 | PR | 4107 | MACRORREGIONAL LESTE | 412865 | Virmond | R$ 20.114,85 |
-| **PR — SUBTOTAL** | 4107 | MACRORREGIONAL LESTE |  |  | R$ 3.233.279,70 |
+| PR | 4107 | MACRORREGIONAL LESTE Soma |  |  | R$ 3.233.279,70 |
 | PR | 4108 | MACRORREGIAO OESTE | 410100 | Ampére | R$ 13.676,95 |
 | PR | 4108 | MACRORREGIAO OESTE | 410105 | Anahy | R$ 16.290,05 |
 | PR | 4108 | MACRORREGIAO OESTE | 410200 | Assis Chateaubriand | R$ 26.931,10 |
@@ -3854,7 +3616,9 @@ ANEXO I
 | PR | 4108 | MACRORREGIAO OESTE | 411275 | Jesuítas | R$ 20.509,30 |
 | PR | 4108 | MACRORREGIAO OESTE | 411345 | Lindoeste | R$ 20.677,65 |
 | PR | 4108 | MACRORREGIAO OESTE | 411435 | Manfrinópolis | R$ 18.508,35 |
+
 | PR | 4108 | MACRORREGIAO OESTE | 411440 | Mangueirinha | R$ 22.343,30 |
+|---|---|---|---|---|---|
 | PR | 4108 | MACRORREGIAO OESTE | 411460 | Marechal Cândido Rondon | R$ 24.917,55 |
 | PR | 4108 | MACRORREGIAO OESTE | 411530 | Mariópolis | R$ 18.333,70 |
 | PR | 4108 | MACRORREGIAO OESTE | 411535 | Maripá | R$ 16.299,50 |
@@ -3904,7 +3668,7 @@ ANEXO I
 | PR | 4108 | MACRORREGIAO OESTE | 412855 | Vera Cruz do Oeste | R$ 20.092,80 |
 | PR | 4108 | MACRORREGIAO OESTE | 412860 | Verê | R$ 18.452,00 |
 | PR | 4108 | MACRORREGIAO OESTE | 412870 | Vitorino | R$ 19.479,60 |
-| **PR — SUBTOTAL** | 4108 | MACRORREGIAO OESTE |  |  | R$ 2.075.091,55 |
+| PR | 4108 | MACRORREGIAO OESTE Soma |  |  | R$ 2.075.091,55 |
 | RJ | 3312 | MACRORREGIAO I | 330010 | Angra dos Reis | R$ 66.284,05 |
 | RJ | 3312 | MACRORREGIAO I | 330015 | Aperibé | R$ 16.946,30 |
 | RJ | 3312 | MACRORREGIAO I | 330020 | Araruama | R$ 53.693,15 |
@@ -3973,7 +3737,9 @@ ANEXO I
 | RJ | 3312 | MACRORREGIAO I | 330450 | Rio das Flores | R$ 18.831,05 |
 | RJ | 3312 | MACRORREGIAO I | 330452 | Rio das Ostras | R$ 61.731,60 |
 | RJ | 3312 | MACRORREGIAO I | 330455 | Rio de Janeiro | R$ 2.182.349,75 |
+
 | RJ | 3312 | MACRORREGIAO I | 330460 | Santa Maria Madalena | R$ 20.499,15 |
+|---|---|---|---|---|---|
 | RJ | 3312 | MACRORREGIAO I | 330470 | Santo Antônio de Pádua | R$ 21.937,30 |
 | RJ | 3312 | MACRORREGIAO I | 330475 | São Francisco de Itabapoana | R$ 34.530,30 |
 | RJ | 3312 | MACRORREGIAO I | 330480 | São Fidélis | R$ 27.013,00 |
@@ -3997,7 +3763,7 @@ ANEXO I
 | RJ | 3312 | MACRORREGIAO I | 330615 | Varre-Sai | R$ 20.276,20 |
 | RJ | 3312 | MACRORREGIAO I | 330620 | Vassouras | R$ 24.933,30 |
 | RJ | 3312 | MACRORREGIAO I | 330630 | Volta Redonda | R$ 97.786,15 |
-| **RJ — SUBTOTAL** | 3312 | MACRORREGIAO I |  |  | R$ 6.594.120,75 |
+| RJ | 3312 | MACRORREGIAO I Soma |  |  | R$ 6.594.120,75 |
 | RN | 2401 | MACRORREGIAO II | 240020 | Açu | R$ 29.241,10 |
 | RN | 2401 | MACRORREGIAO II | 240040 | Água Nova | R$ 20.604,50 |
 | RN | 2401 | MACRORREGIAO II | 240050 | Alexandria | R$ 24.175,90 |
@@ -4061,7 +3827,7 @@ ANEXO I
 | RN | 2401 | MACRORREGIAO II | 241460 | Upanema | R$ 24.944,50 |
 | RN | 2401 | MACRORREGIAO II | 241475 | Venha-Ver | R$ 22.812,65 |
 | RN | 2401 | MACRORREGIAO II | 241490 | Viçosa | R$ 18.904,55 |
-| **RN — SUBTOTAL** | 2401 | MACRORREGIAO II |  |  | R$ 1.450.205,05 |
+| RN | 2401 | MACRORREGIAO II Soma |  |  | R$ 1.450.205,05 |
 | RN | 2402 | MACRORREGIAO I | 240010 | Acari | R$ 17.799,95 |
 | RN | 2402 | MACRORREGIAO I | 240030 | Afonso Bezerra | R$ 24.052,35 |
 | RN | 2402 | MACRORREGIAO I | 240120 | Arês | R$ 25.645,90 |
@@ -4081,7 +3847,9 @@ ANEXO I
 | RN | 2402 | MACRORREGIAO I | 240270 | Cerro Corá | R$ 24.494,05 |
 | RN | 2402 | MACRORREGIAO I | 240280 | Coronel Ezequiel | R$ 22.435,00 |
 | RN | 2402 | MACRORREGIAO I | 240300 | Cruzeta | R$ 18.049,15 |
+
 | RN | 2402 | MACRORREGIAO I | 240310 | Currais Novos | R$ 22.898,75 |
+|---|---|---|---|---|---|
 | RN | 2402 | MACRORREGIAO I | 240325 | Parnamirim | R$ 95.881,45 |
 | RN | 2402 | MACRORREGIAO I | 240340 | Equador | R$ 19.157,95 |
 | RN | 2402 | MACRORREGIAO I | 240350 | Espírito Santo | R$ 26.263,65 |
@@ -4166,7 +3934,7 @@ ANEXO I
 | RN | 2402 | MACRORREGIAO I | 241470 | Várzea | R$ 18.706,45 |
 | RN | 2402 | MACRORREGIAO I | 241480 | Vera Cruz | R$ 22.196,30 |
 | RN | 2402 | MACRORREGIAO I | 241500 | Vila Flor | R$ 21.862,05 |
-| **RN — SUBTOTAL** | 2402 | MACRORREGIAO I |  |  | R$ 2.736.108,20 |
+| RN | 2402 | MACRORREGIAO I Soma |  |  | R$ 2.736.108,20 |
 | RO | 1101 | MACRORREGIONAL II (CACOAL) | 110001 | Alta Floresta D'Oeste | R$ 24.141,25 |
 | RO | 1101 | MACRORREGIONAL II (CACOAL) | 110003 | Cabixi | R$ 19.008,85 |
 | RO | 1101 | MACRORREGIONAL II (CACOAL) | 110004 | Cacoal | R$ 38.015,60 |
@@ -4201,13 +3969,15 @@ ANEXO I
 | RO | 1101 | MACRORREGIONAL II (CACOAL) | 110155 | Teixeirópolis | R$ 18.600,05 |
 | RO | 1101 | MACRORREGIONAL II (CACOAL) | 110170 | Urupá | R$ 22.727,25 |
 | RO | 1101 | MACRORREGIONAL II (CACOAL) | 110180 | Vale do Paraíso | R$ 19.592,30 |
-| **RO — SUBTOTAL** | 1101 | MACRORREGIONAL II (CACOAL) |  |  | R$ 871.143,70 |
+| RO | 1101 | MACRORREGIONAL II (CACOAL) Soma |  |  | R$ 871.143,70 |
 | RO | 1102 | MACRORREGIAO I - PORTO VELHO | 110002 | Ariquemes | R$ 41.772,15 |
 | RO | 1102 | MACRORREGIAO I - PORTO VELHO | 110010 | Guajará-Mirim | R$ 24.192,70 |
 | RO | 1102 | MACRORREGIAO I - PORTO VELHO | 110011 | Jaru | R$ 26.358,50 |
 | RO | 1102 | MACRORREGIAO I - PORTO VELHO | 110013 | Machadinho D'Oeste | R$ 41.456,45 |
 | RO | 1102 | MACRORREGIAO I - PORTO VELHO | 110020 | Porto Velho | R$ 170.181,55 |
+
 | RO | 1102 | MACRORREGIAO I - PORTO VELHO | 110026 | Rio Crespo | R$ 19.374,60 |
+|---|---|---|---|---|---|
 | RO | 1102 | MACRORREGIAO I - PORTO VELHO | 110033 | Nova Mamoré | R$ 40.471,20 |
 | RO | 1102 | MACRORREGIAO I - PORTO VELHO | 110040 | Alto Paraíso | R$ 24.385,90 |
 | RO | 1102 | MACRORREGIAO I - PORTO VELHO | 110045 | Buritis | R$ 35.066,85 |
@@ -4220,7 +3990,7 @@ ANEXO I
 | RO | 1102 | MACRORREGIAO I - PORTO VELHO | 110140 | Monte Negro | R$ 22.822,80 |
 | RO | 1102 | MACRORREGIAO I - PORTO VELHO | 110160 | Theobroma | R$ 21.085,05 |
 | RO | 1102 | MACRORREGIAO I - PORTO VELHO | 110175 | Vale do Anari | R$ 32.749,50 |
-| **RO — SUBTOTAL** | 1102 | MACRORREGIAO I - PORTO VELHO |  |  | R$ 629.050,80 |
+| RO | 1102 | MACRORREGIAO I - PORTO VELHO Soma |  |  | R$ 629.050,80 |
 | RR | 1401 | MACRO-RORAIMA | 140002 | Amajari | R$ 29.030,40 |
 | RR | 1401 | MACRO-RORAIMA | 140005 | Alto Alegre | R$ 30.651,25 |
 | RR | 1401 | MACRO-RORAIMA | 140010 | Boa Vista | R$ 152.450,90 |
@@ -4236,7 +4006,7 @@ ANEXO I
 | RR | 1401 | MACRO-RORAIMA | 140050 | São João da Baliza | R$ 32.160,45 |
 | RR | 1401 | MACRO-RORAIMA | 140060 | São Luiz | R$ 32.327,05 |
 | RR | 1401 | MACRO-RORAIMA | 140070 | Uiramutã | R$ 41.090,00 |
-| **RR — SUBTOTAL** | 1401 | MACRO-RORAIMA |  |  | R$ 603.143,45 |
+| RR | 1401 | MACRO-RORAIMA Soma |  |  | R$ 603.143,45 |
 | RS | 4308 | VALES | 430070 | Anta Gorda | R$ 16.775,50 |
 | RS | 4308 | VALES | 430100 | Arroio do Meio | R$ 12.012,70 |
 | RS | 4308 | VALES | 430120 | Arroio do Tigre | R$ 20.067,25 |
@@ -4299,7 +4069,7 @@ ANEXO I
 | RS | 4308 | VALES | 432270 | Vera Cruz | R$ 15.301,65 |
 | RS | 4308 | VALES | 432285 | Vespasiano Corrêa | R$ 14.555,80 |
 | RS | 4308 | VALES | 432377 | Westfália | R$ 13.976,20 |
-| **RS — SUBTOTAL** | 4308 | VALES |  |  | R$ 1.120.053,20 |
+| RS | 4308 | VALES Soma |  |  | R$ 1.120.053,20 |
 | RS | 4309 | SUL | 430003 | Aceguá | R$ 10.496,50 |
 | RS | 4309 | SUL | 430063 | Amaral Ferrador | R$ 18.198,25 |
 | RS | 4309 | SUL | 430107 | Arroio do Padre | R$ 8.147,65 |
@@ -4327,7 +4097,7 @@ ANEXO I
 | RS | 4309 | SUL | 431850 | São José do Norte | R$ 25.308,85 |
 | RS | 4309 | SUL | 431880 | São Lourenço do Sul | R$ 29.022,70 |
 | RS | 4309 | SUL | 432232 | Turuçu | R$ 17.343,55 |
-| **RS — SUBTOTAL** | 4309 | SUL |  |  | R$ 701.181,60 |
+| RS | 4309 | SUL Soma |  |  | R$ 701.181,60 |
 | RS | 4310 | SERRA | 430057 | Alto Feliz | R$ 14.673,75 |
 | RS | 4310 | SERRA | 430080 | Antônio Prado | R$ 18.848,20 |
 | RS | 4310 | SERRA | 430210 | Bento Gonçalves | R$ 48.477,80 |
@@ -4377,7 +4147,7 @@ ANEXO I
 | RS | 4310 | SERRA | 432280 | Veranópolis | R$ 13.375,60 |
 | RS | 4310 | SERRA | 432330 | Vila Flores | R$ 14.660,45 |
 | RS | 4310 | SERRA | 432360 | Vista Alegre do Prata | R$ 18.202,45 |
-| **RS — SUBTOTAL** | 4310 | SERRA |  |  | R$ 1.006.264,35 |
+| RS | 4310 | SERRA Soma |  |  | R$ 1.006.264,35 |
 | RS | 4311 | NORTE | 430005 | Água Santa | R$ 15.588,65 |
 | RS | 4311 | NORTE | 430047 | Almirante Tamandaré do Sul | R$ 15.165,50 |
 | RS | 4311 | NORTE | 430050 | Alpestre | R$ 19.387,20 |
@@ -4403,7 +4173,9 @@ ANEXO I
 | RS | 4311 | NORTE | 430380 | Campinas do Sul | R$ 16.818,55 |
 | RS | 4311 | NORTE | 430410 | Campos Borges | R$ 18.246,55 |
 | RS | 4311 | NORTE | 430462 | Capão Bonito do Sul | R$ 16.389,45 |
+
 | RS | 4311 | NORTE | 430470 | Carazinho | R$ 27.884,50 |
+|---|---|---|---|---|---|
 | RS | 4311 | NORTE | 430485 | Carlos Gomes | R$ 16.647,05 |
 | RS | 4311 | NORTE | 430490 | Casca | R$ 17.425,10 |
 | RS | 4311 | NORTE | 430495 | Caseiros | R$ 16.490,25 |
@@ -4496,7 +4268,9 @@ ANEXO I
 | RS | 4311 | NORTE | 431805 | São Domingos do Sul | R$ 17.645,95 |
 | RS | 4311 | NORTE | 431842 | São João da Urtiga | R$ 17.815,35 |
 | RS | 4311 | NORTE | 431845 | São José das Missões | R$ 17.166,45 |
+
 | RS | 4311 | NORTE | 431860 | São José do Ouro | R$ 18.153,10 |
+|---|---|---|---|---|---|
 | RS | 4311 | NORTE | 431936 | São Pedro das Missões | R$ 17.040,10 |
 | RS | 4311 | NORTE | 431970 | São Valentim | R$ 17.653,30 |
 | RS | 4311 | NORTE | 432010 | Sarandi | R$ 14.186,55 |
@@ -4525,7 +4299,7 @@ ANEXO I
 | RS | 4311 | NORTE | 432340 | Vila Maria | R$ 16.213,75 |
 | RS | 4311 | NORTE | 432350 | Vista Alegre | R$ 16.713,90 |
 | RS | 4311 | NORTE | 432370 | Vista Gaúcha | R$ 16.542,75 |
-| **RS — SUBTOTAL** | 4311 | NORTE |  |  | R$ 2.704.956,80 |
+| RS | 4311 | NORTE Soma |  |  | R$ 2.704.956,80 |
 | RS | 4312 | MISSIONEIRA | 430020 | Ajuricaba | R$ 17.192,35 |
 | RS | 4312 | MISSIONEIRA | 430030 | Alecrim | R$ 18.718,35 |
 | RS | 4312 | MISSIONEIRA | 430045 | Alegria | R$ 17.381,70 |
@@ -4604,7 +4378,7 @@ ANEXO I
 | RS | 4312 | MISSIONEIRA | 432230 | Tuparendi | R$ 17.424,75 |
 | RS | 4312 | MISSIONEIRA | 432234 | Ubiretama | R$ 16.587,90 |
 | RS | 4312 | MISSIONEIRA | 432375 | Vitória das Missões | R$ 17.908,80 |
-| **RS — SUBTOTAL** | 4312 | MISSIONEIRA |  |  | R$ 1.422.421,00 |
+| RS | 4312 | MISSIONEIRA Soma |  |  | R$ 1.422.421,00 |
 | RS | 4313 | METROPOLITANA | 430060 | Alvorada | R$ 74.982,60 |
 | RS | 4313 | METROPOLITANA | 430085 | Arambaré | R$ 17.329,20 |
 | RS | 4313 | METROPOLITANA | 430087 | Araricá | R$ 9.964,85 |
@@ -4612,7 +4386,9 @@ ANEXO I
 | RS | 4313 | METROPOLITANA | 430110 | Arroio dos Ratos | R$ 13.419,35 |
 | RS | 4313 | METROPOLITANA | 430163 | Balneário Pinhal | R$ 19.367,95 |
 | RS | 4313 | METROPOLITANA | 430165 | Barão | R$ 16.352,35 |
+
 | RS | 4313 | METROPOLITANA | 430175 | Barão do Triunfo | R$ 19.236,00 |
+|---|---|---|---|---|---|
 | RS | 4313 | METROPOLITANA | 430190 | Barra do Ribeiro | R$ 20.682,55 |
 | RS | 4313 | METROPOLITANA | 430265 | Brochier | R$ 15.572,20 |
 | RS | 4313 | METROPOLITANA | 430270 | Butiá | R$ 16.937,20 |
@@ -4695,12 +4471,14 @@ ANEXO I
 | RS | 4313 | METROPOLITANA | 432225 | Tupandi | R$ 15.123,15 |
 | RS | 4313 | METROPOLITANA | 432300 | Viamão | R$ 87.713,15 |
 | RS | 4313 | METROPOLITANA | 432380 | Xangri-lá | R$ 11.693,85 |
-| **RS — SUBTOTAL** | 4313 | METROPOLITANA |  |  | R$ 2.650.753,35 |
+| RS | 4313 | METROPOLITANA Soma |  |  | R$ 2.650.753,35 |
 | RS | 4314 | CENTRO-OESTE | 430010 | Agudo | R$ 20.775,30 |
 | RS | 4314 | CENTRO-OESTE | 430040 | Alegrete | R$ 32.002,95 |
 | RS | 4314 | CENTRO-OESTE | 430187 | Barra do Quaraí | R$ 17.738,35 |
 | RS | 4314 | CENTRO-OESTE | 430290 | Cacequi | R$ 21.208,25 |
+
 | RS | 4314 | CENTRO-OESTE | 430465 | Capão do Cipó | R$ 18.801,65 |
+|---|---|---|---|---|---|
 | RS | 4314 | CENTRO-OESTE | 430637 | Dilermando de Aguiar | R$ 17.385,90 |
 | RS | 4314 | CENTRO-OESTE | 430670 | Dona Francisca | R$ 15.554,00 |
 | RS | 4314 | CENTRO-OESTE | 430800 | Faxinal do Soturno | R$ 17.614,45 |
@@ -4716,7 +4494,9 @@ ANEXO I
 | RS | 4314 | CENTRO-OESTE | 431175 | Manoel Viana | R$ 17.499,30 |
 | RS | 4314 | CENTRO-OESTE | 431210 | Mata | R$ 18.647,65 |
 | RS | 4314 | CENTRO-OESTE | 431303 | Nova Esperança do Sul | R$ 13.395,20 |
+
 | RS | 4314 | CENTRO-OESTE | 431310 | Nova Palma | R$ 16.752,75 |
+|---|---|---|---|---|---|
 | RS | 4314 | CENTRO-OESTE | 431402 | Paraíso do Sul | R$ 17.700,55 |
 | RS | 4314 | CENTRO-OESTE | 431447 | Pinhal Grande | R$ 17.799,95 |
 | RS | 4314 | CENTRO-OESTE | 431530 | Quaraí | R$ 16.298,45 |
@@ -4740,7 +4520,7 @@ ANEXO I
 | RS | 4314 | CENTRO-OESTE | 432237 | Unistalda | R$ 17.466,05 |
 | RS | 4314 | CENTRO-OESTE | 432240 | Uruguaiana | R$ 48.390,30 |
 | RS | 4314 | CENTRO-OESTE | 432345 | Vila Nova do Sul | R$ 18.248,30 |
-| **RS — SUBTOTAL** | 4314 | CENTRO-OESTE |  |  | R$ 957.518,80 |
+| RS | 4314 | CENTRO-OESTE Soma |  |  | R$ 957.518,80 |
 | SC | 4210 | SUL | 420140 | Araranguá | R$ 31.232,95 |
 | SC | 4210 | SUL | 420150 | Armazém | R$ 16.754,50 |
 | SC | 4210 | SUL | 420195 | Balneário Arroio do Silva | R$ 20.399,05 |
@@ -4786,7 +4566,7 @@ ANEXO I
 | SC | 4210 | SUL | 421880 | Turvo | R$ 18.827,20 |
 | SC | 4210 | SUL | 421900 | Urussanga | R$ 11.968,60 |
 | SC | 4210 | SUL | 422000 | Balneário Rincão | R$ 11.867,80 |
-| **SC — SUBTOTAL** | 4210 | SUL |  |  | R$ 846.238,75 |
+| SC | 4210 | SUL Soma |  |  | R$ 846.238,75 |
 | SC | 4211 | PLANALTO NORTE E NORDESTE | 420130 | Araquari | R$ 24.507,35 |
 | SC | 4211 | PLANALTO NORTE E NORDESTE | 420205 | Balneário Barra do Sul | R$ 20.338,15 |
 | SC | 4211 | PLANALTO NORTE E NORDESTE | 420210 | Barra Velha | R$ 22.347,15 |
@@ -4813,7 +4593,9 @@ ANEXO I
 | SC | 4211 | PLANALTO NORTE E NORDESTE | 421635 | São João do Itaperiú | R$ 15.353,10 |
 | SC | 4211 | PLANALTO NORTE E NORDESTE | 421740 | Schroeder | R$ 11.732,35 |
 | SC | 4211 | PLANALTO NORTE E NORDESTE | 421830 | Três Barras | R$ 21.901,60 |
-| **SC — SUBTOTAL** | 4211 | PLANALTO NORTE E NORDESTE |  |  | R$ 803.866,35 |
+
+| SC | 4211 | PLANALTO NORTE E NORDESTE Soma |  |  | R$ 803.866,35 |
+|---|---|---|---|---|---|
 | SC | 4212 | MEIO OESTE E SERRA CATARINENSE | 420005 | Abdon Batista | R$ 17.227,35 |
 | SC | 4212 | MEIO OESTE E SERRA CATARINENSE | 420040 | Água Doce | R$ 19.281,15 |
 | SC | 4212 | MEIO OESTE E SERRA CATARINENSE | 420075 | Alto Bela Vista | R$ 17.803,10 |
@@ -4885,7 +4667,9 @@ ANEXO I
 | SC | 4212 | MEIO OESTE E SERRA CATARINENSE | 421930 | Videira | R$ 25.387,60 |
 | SC | 4212 | MEIO OESTE E SERRA CATARINENSE | 421960 | Xavantina | R$ 18.560,50 |
 | SC | 4212 | MEIO OESTE E SERRA CATARINENSE | 421985 | Zortéa | R$ 13.453,30 |
-| **SC — SUBTOTAL** | 4212 | MEIO OESTE E SERRA CATARINENSE |  |  | R$ 1.335.972,05 |
+
+| SC | 4212 | MEIO OESTE E SERRA CATARINENSE Soma |  |  | R$ 1.335.972,05 |
+|---|---|---|---|---|---|
 | SC | 4213 | GRANDE OESTE | 420010 | Abelardo Luz | R$ 22.855,00 |
 | SC | 4213 | GRANDE OESTE | 420050 | Águas de Chapecó | R$ 18.216,45 |
 | SC | 4213 | GRANDE OESTE | 420055 | Águas Frias | R$ 15.427,30 |
@@ -4964,7 +4748,7 @@ ANEXO I
 | SC | 4213 | GRANDE OESTE | 421910 | Vargeão | R$ 16.990,40 |
 | SC | 4213 | GRANDE OESTE | 421950 | Xanxerê | R$ 24.058,65 |
 | SC | 4213 | GRANDE OESTE | 421970 | Xaxim | R$ 17.638,60 |
-| **SC — SUBTOTAL** | 4213 | GRANDE OESTE |  |  | R$ 1.462.441,75 |
+| SC | 4213 | GRANDE OESTE Soma |  |  | R$ 1.462.441,75 |
 | SC | 4214 | GRANDE FLORIANOPOLIS | 420060 | Águas Mornas | R$ 11.011,70 |
 | SC | 4214 | GRANDE FLORIANOPOLIS | 420070 | Alfredo Wagner | R$ 21.871,15 |
 | SC | 4214 | GRANDE FLORIANOPOLIS | 420090 | Angelina | R$ 18.386,20 |
@@ -4987,7 +4771,7 @@ ANEXO I
 | SC | 4214 | GRANDE FLORIANOPOLIS | 421660 | São José | R$ 100.599,45 |
 | SC | 4214 | GRANDE FLORIANOPOLIS | 421725 | São Pedro de Alcântara | R$ 9.195,55 |
 | SC | 4214 | GRANDE FLORIANOPOLIS | 421800 | Tijucas | R$ 24.353,00 |
-| **SC — SUBTOTAL** | 4214 | GRANDE FLORIANOPOLIS |  |  | R$ 702.712,85 |
+| SC | 4214 | GRANDE FLORIANOPOLIS Soma |  |  | R$ 702.712,85 |
 | SC | 4215 | FOZ DO RIO ITAJAI | 420200 | Balneário Camboriú | R$ 53.479,65 |
 | SC | 4215 | FOZ DO RIO ITAJAI | 420245 | Bombinhas | R$ 14.380,80 |
 | SC | 4215 | FOZ DO RIO ITAJAI | 420320 | Camboriú | R$ 41.665,05 |
@@ -4999,9 +4783,11 @@ ANEXO I
 | SC | 4215 | FOZ DO RIO ITAJAI | 421250 | Penha | R$ 17.928,05 |
 | SC | 4215 | FOZ DO RIO ITAJAI | 421280 | Balneário Piçarras | R$ 15.940,40 |
 | SC | 4215 | FOZ DO RIO ITAJAI | 421350 | Porto Belo | R$ 14.915,95 |
-| **SC — SUBTOTAL** | 4215 | FOZ DO RIO ITAJAI |  |  | R$ 357.670,95 |
+| SC | 4215 | FOZ DO RIO ITAJAI Soma |  |  | R$ 357.670,95 |
 | SC | 4216 | ALTO VALE DO ITAJAI | 420020 | Agrolândia | R$ 17.659,25 |
+
 | SC | 4216 | ALTO VALE DO ITAJAI | 420030 | Agronômica | R$ 9.036,30 |
+|---|---|---|---|---|---|
 | SC | 4216 | ALTO VALE DO ITAJAI | 420125 | Apiúna | R$ 18.616,85 |
 | SC | 4216 | ALTO VALE DO ITAJAI | 420170 | Ascurra | R$ 16.274,65 |
 | SC | 4216 | ALTO VALE DO ITAJAI | 420180 | Atalanta | R$ 16.826,60 |
@@ -5029,7 +4815,9 @@ ANEXO I
 | SC | 4216 | ALTO VALE DO ITAJAI | 421370 | Pouso Redondo | R$ 20.448,75 |
 | SC | 4216 | ALTO VALE DO ITAJAI | 421400 | Presidente Getúlio | R$ 21.565,60 |
 | SC | 4216 | ALTO VALE DO ITAJAI | 421410 | Presidente Nereu | R$ 15.388,80 |
+
 | SC | 4216 | ALTO VALE DO ITAJAI | 421450 | Rio do Campo | R$ 17.677,10 |
+|---|---|---|---|---|---|
 | SC | 4216 | ALTO VALE DO ITAJAI | 421460 | Rio do Oeste | R$ 17.830,40 |
 | SC | 4216 | ALTO VALE DO ITAJAI | 421470 | Rio dos Cedros | R$ 17.465,35 |
 | SC | 4216 | ALTO VALE DO ITAJAI | 421480 | Rio do Sul | R$ 30.609,25 |
@@ -5042,7 +4830,7 @@ ANEXO I
 | SC | 4216 | ALTO VALE DO ITAJAI | 421920 | Vidal Ramos | R$ 17.135,30 |
 | SC | 4216 | ALTO VALE DO ITAJAI | 421935 | Vitor Meireles | R$ 19.803,70 |
 | SC | 4216 | ALTO VALE DO ITAJAI | 421940 | Witmarsum | R$ 16.458,40 |
-| **SC — SUBTOTAL** | 4216 | ALTO VALE DO ITAJAI |  |  | R$ 921.115,30 |
+| SC | 4216 | ALTO VALE DO ITAJAI Soma |  |  | R$ 921.115,30 |
 | SE | 2801 | MACRO UNICA | 280010 | Amparo do São Francisco | R$ 21.168,00 |
 | SE | 2801 | MACRO UNICA | 280020 | Aquidabã | R$ 25.334,05 |
 | SE | 2801 | MACRO UNICA | 280030 | Aracaju | R$ 219.252,60 |
@@ -5060,7 +4848,9 @@ ANEXO I
 | SE | 2801 | MACRO UNICA | 280160 | Cedro de São João | R$ 18.783,10 |
 | SE | 2801 | MACRO UNICA | 280170 | Cristinápolis | R$ 28.513,45 |
 | SE | 2801 | MACRO UNICA | 280190 | Cumbe | R$ 20.055,00 |
+
 | SE | 2801 | MACRO UNICA | 280200 | Divina Pastora | R$ 13.297,20 |
+|---|---|---|---|---|---|
 | SE | 2801 | MACRO UNICA | 280210 | Estância | R$ 32.842,25 |
 | SE | 2801 | MACRO UNICA | 280220 | Feira Nova | R$ 22.092,70 |
 | SE | 2801 | MACRO UNICA | 280230 | Frei Paulo | R$ 23.909,20 |
@@ -5118,7 +4908,7 @@ ANEXO I
 | SE | 2801 | MACRO UNICA | 280740 | Tobias Barreto | R$ 30.044,70 |
 | SE | 2801 | MACRO UNICA | 280750 | Tomar do Geru | R$ 26.540,15 |
 | SE | 2801 | MACRO UNICA | 280760 | Umbaúba | R$ 26.573,75 |
-| **SE — SUBTOTAL** | 2801 | MACRO UNICA |  |  | R$ 2.104.304,65 |
+| SE | 2801 | MACRO UNICA Soma |  |  | R$ 2.104.304,65 |
 | SP | 3518 | RRAS9 | 350055 | Águas de Santa Bárbara | R$ 16.281,65 |
 | SP | 3518 | RRAS9 | 350070 | Agudos | R$ 20.854,40 |
 | SP | 3518 | RRAS9 | 350230 | Anhembi | R$ 17.211,95 |
@@ -5152,7 +4942,9 @@ ANEXO I
 | SP | 3518 | RRAS9 | 351925 | Iaras | R$ 21.370,30 |
 | SP | 3518 | RRAS9 | 352000 | Igaraçu do Tietê | R$ 17.124,10 |
 | SP | 3518 | RRAS9 | 352180 | Itaí | R$ 18.728,15 |
+
 | SP | 3518 | RRAS9 | 352200 | Itaju | R$ 16.727,90 |
+|---|---|---|---|---|---|
 | SP | 3518 | RRAS9 | 352280 | Itaporanga | R$ 23.217,95 |
 | SP | 3518 | RRAS9 | 352290 | Itapuí | R$ 12.511,45 |
 | SP | 3518 | RRAS9 | 352350 | Itatinga | R$ 15.304,80 |
@@ -5187,7 +4979,7 @@ ANEXO I
 | SP | 3518 | RRAS9 | 355465 | Torre de Pedra | R$ 16.991,45 |
 | SP | 3518 | RRAS9 | 355470 | Torrinha | R$ 16.287,60 |
 | SP | 3518 | RRAS9 | 355590 | Uru | R$ 14.897,75 |
-| **SP — SUBTOTAL** | 3518 | RRAS9 |  |  | R$ 1.399.225,45 |
+| SP | 3518 | RRAS9 Soma |  |  | R$ 1.399.225,45 |
 | SP | 3519 | RRAS8 | 350075 | Alambari | R$ 8.638,00 |
 | SP | 3519 | RRAS8 | 350115 | Alumínio | R$ 13.593,30 |
 | SP | 3519 | RRAS8 | 350220 | Angatuba | R$ 21.856,10 |
@@ -5236,7 +5028,7 @@ ANEXO I
 | SP | 3519 | RRAS8 | 355400 | Tatuí | R$ 49.547,05 |
 | SP | 3519 | RRAS8 | 355450 | Tietê | R$ 18.300,10 |
 | SP | 3519 | RRAS8 | 355700 | Votorantim | R$ 52.675,00 |
-| **SP — SUBTOTAL** | 3519 | RRAS8 |  |  | R$ 1.499.966,30 |
+| SP | 3519 | RRAS8 Soma |  |  | R$ 1.499.966,30 |
 | SP | 3520 | RRAS7 | 350540 | Barra do Turvo | R$ 20.994,40 |
 | SP | 3520 | RRAS7 | 350635 | Bertioga | R$ 29.404,20 |
 | SP | 3520 | RRAS7 | 350925 | Cajati | R$ 24.606,75 |
@@ -5260,10 +5052,12 @@ ANEXO I
 | SP | 3520 | RRAS7 | 354260 | Registro | R$ 28.240,80 |
 | SP | 3520 | RRAS7 | 354850 | Santos | R$ 152.294,80 |
 | SP | 3520 | RRAS7 | 355100 | São Vicente | R$ 124.246,85 |
+
 | SP | 3520 | RRAS7 | 355180 | Sete Barras | R$ 21.651,70 |
-| **SP — SUBTOTAL** | 3520 | RRAS7 |  |  | R$ 1.034.623,45 |
+|---|---|---|---|---|---|
+| SP | 3520 | RRAS7 Soma |  |  | R$ 1.034.623,45 |
 | SP | 3521 | RRAS6 | 355030 | São Paulo | R$ 4.016.308,80 |
-| **SP — SUBTOTAL** | 3521 | RRAS6 |  |  | R$ 4.016.308,80 |
+| SP | 3521 | RRAS6 Soma |  |  | R$ 4.016.308,80 |
 | SP | 3522 | RRAS5 | 350570 | Barueri | R$ 119.288,75 |
 | SP | 3522 | RRAS5 | 351060 | Carapicuíba | R$ 144.486,65 |
 | SP | 3522 | RRAS5 | 352250 | Itapevi | R$ 90.994,75 |
@@ -5271,7 +5065,7 @@ ANEXO I
 | SP | 3522 | RRAS5 | 353440 | Osasco | R$ 268.938,25 |
 | SP | 3522 | RRAS5 | 353910 | Pirapora do Bom Jesus | R$ 15.723,40 |
 | SP | 3522 | RRAS5 | 354730 | Santana de Parnaíba | R$ 62.545,35 |
-| **SP — SUBTOTAL** | 3522 | RRAS5 |  |  | R$ 751.944,55 |
+| SP | 3522 | RRAS5 Soma |  |  | R$ 751.944,55 |
 | SP | 3523 | RRAS4 | 351300 | Cotia | R$ 104.468,35 |
 | SP | 3523 | RRAS4 | 351500 | Embu das Artes | R$ 97.045,90 |
 | SP | 3523 | RRAS4 | 351510 | Embu-Guaçu | R$ 32.776,45 |
@@ -5280,13 +5074,13 @@ ANEXO I
 | SP | 3523 | RRAS4 | 354995 | São Lourenço da Serra | R$ 13.453,65 |
 | SP | 3523 | RRAS4 | 355280 | Taboão da Serra | R$ 104.177,15 |
 | SP | 3523 | RRAS4 | 355645 | Vargem Grande Paulista | R$ 25.004,70 |
-| **SP — SUBTOTAL** | 3523 | RRAS4 |  |  | R$ 469.989,45 |
+| SP | 3523 | RRAS4 Soma |  |  | R$ 469.989,45 |
 | SP | 3524 | RRAS3 | 350900 | Caieiras | R$ 41.890,80 |
 | SP | 3524 | RRAS3 | 350920 | Cajamar | R$ 40.107,55 |
 | SP | 3524 | RRAS3 | 351630 | Francisco Morato | R$ 67.777,85 |
 | SP | 3524 | RRAS3 | 351640 | Franco da Rocha | R$ 60.119,50 |
 | SP | 3524 | RRAS3 | 352850 | Mairiporã | R$ 39.725,70 |
-| **SP — SUBTOTAL** | 3524 | RRAS3 |  |  | R$ 249.621,40 |
+| SP | 3524 | RRAS3 Soma |  |  | R$ 249.621,40 |
 | SP | 3525 | RRAS2 | 350390 | Arujá | R$ 39.053,00 |
 | SP | 3525 | RRAS2 | 350660 | Biritiba Mirim | R$ 18.481,40 |
 | SP | 3525 | RRAS2 | 351570 | Ferraz de Vasconcelos | R$ 71.673,00 |
@@ -5298,7 +5092,7 @@ ANEXO I
 | SP | 3525 | RRAS2 | 354500 | Salesópolis | R$ 14.679,00 |
 | SP | 3525 | RRAS2 | 354680 | Santa Isabel | R$ 26.855,50 |
 | SP | 3525 | RRAS2 | 355250 | Suzano | R$ 116.849,95 |
-| **SP — SUBTOTAL** | 3525 | RRAS2 |  |  | R$ 1.125.863,20 |
+| SP | 3525 | RRAS2 Soma |  |  | R$ 1.125.863,20 |
 | SP | 3526 | RRAS17 | 350250 | Aparecida | R$ 17.566,50 |
 | SP | 3526 | RRAS17 | 350315 | Arapeí | R$ 16.726,85 |
 | SP | 3526 | RRAS17 | 350350 | Areias | R$ 18.084,15 |
@@ -5338,11 +5132,13 @@ ANEXO I
 | SP | 3526 | RRAS17 | 355410 | Taubaté | R$ 114.904,65 |
 | SP | 3526 | RRAS17 | 355480 | Tremembé | R$ 24.613,40 |
 | SP | 3526 | RRAS17 | 355540 | Ubatuba | R$ 39.738,30 |
-| **SP — SUBTOTAL** | 3526 | RRAS17 |  |  | R$ 1.286.098,10 |
+| SP | 3526 | RRAS17 Soma |  |  | R$ 1.286.098,10 |
 | SP | 3527 | RRAS16 | 350410 | Atibaia | R$ 62.034,00 |
 | SP | 3527 | RRAS16 | 350710 | Bom Jesus dos Perdões | R$ 14.254,10 |
 | SP | 3527 | RRAS16 | 350760 | Bragança Paulista | R$ 68.158,30 |
+
 | SP | 3527 | RRAS16 | 350840 | Cabreúva | R$ 24.206,00 |
+|---|---|---|---|---|---|
 | SP | 3527 | RRAS16 | 350960 | Campo Limpo Paulista | R$ 35.565,60 |
 | SP | 3527 | RRAS16 | 352400 | Itupeva | R$ 30.690,10 |
 | SP | 3527 | RRAS16 | 352520 | Jarinu | R$ 20.311,20 |
@@ -5357,7 +5153,7 @@ ANEXO I
 | SP | 3527 | RRAS16 | 355495 | Tuiuti | R$ 18.112,15 |
 | SP | 3527 | RRAS16 | 355635 | Vargem | R$ 18.733,75 |
 | SP | 3527 | RRAS16 | 355650 | Várzea Paulista | R$ 49.107,10 |
-| **SP — SUBTOTAL** | 3527 | RRAS16 |  |  | R$ 660.351,65 |
+| SP | 3527 | RRAS16 Soma |  |  | R$ 660.351,65 |
 | SP | 3528 | RRAS15 | 350030 | Aguaí | R$ 19.491,15 |
 | SP | 3528 | RRAS15 | 350040 | Águas da Prata | R$ 8.596,70 |
 | SP | 3528 | RRAS15 | 350050 | Águas de Lindóia | R$ 18.703,65 |
@@ -5402,7 +5198,7 @@ ANEXO I
 | SP | 3528 | RRAS15 | 355640 | Vargem Grande do Sul | R$ 22.548,05 |
 | SP | 3528 | RRAS15 | 355670 | Vinhedo | R$ 32.721,15 |
 | SP | 3528 | RRAS15 | 355730 | Estiva Gerbi | R$ 9.563,75 |
-| **SP — SUBTOTAL** | 3528 | RRAS15 |  |  | R$ 1.799.961,80 |
+| SP | 3528 | RRAS15 Soma |  |  | R$ 1.799.961,80 |
 | SP | 3529 | RRAS14 | 350060 | Águas de São Pedro | R$ 11.958,80 |
 | SP | 3529 | RRAS14 | 350200 | Analândia | R$ 16.468,20 |
 | SP | 3529 | RRAS14 | 350330 | Araras | R$ 51.906,40 |
@@ -5429,7 +5225,7 @@ ANEXO I
 | SP | 3529 | RRAS14 | 354670 | Santa Gertrudes | R$ 13.874,35 |
 | SP | 3529 | RRAS14 | 354700 | Santa Maria da Serra | R$ 15.711,85 |
 | SP | 3529 | RRAS14 | 355040 | São Pedro | R$ 26.302,85 |
-| **SP — SUBTOTAL** | 3529 | RRAS14 |  |  | R$ 773.913,35 |
+| SP | 3529 | RRAS14 Soma |  |  | R$ 773.913,35 |
 | SP | 3530 | RRAS13 | 350090 | Altair | R$ 16.883,65 |
 | SP | 3530 | RRAS13 | 350100 | Altinópolis | R$ 14.023,80 |
 | SP | 3530 | RRAS13 | 350170 | Américo Brasiliense | R$ 19.458,60 |
@@ -5443,7 +5239,9 @@ ANEXO I
 | SP | 3530 | RRAS13 | 350740 | Borborema | R$ 11.810,40 |
 | SP | 3530 | RRAS13 | 350780 | Brodowski | R$ 15.287,65 |
 | SP | 3530 | RRAS13 | 350820 | Buritizal | R$ 13.795,25 |
+
 | SP | 3530 | RRAS13 | 350930 | Cajobi | R$ 18.101,30 |
+|---|---|---|---|---|---|
 | SP | 3530 | RRAS13 | 350940 | Cajuru | R$ 16.606,45 |
 | SP | 3530 | RRAS13 | 351010 | Cândido Rodrigues | R$ 14.309,75 |
 | SP | 3530 | RRAS13 | 351090 | Cássia dos Coqueiros | R$ 16.805,25 |
@@ -5520,7 +5318,7 @@ ANEXO I
 | SP | 3530 | RRAS13 | 355475 | Trabiju | R$ 17.699,15 |
 | SP | 3530 | RRAS13 | 355680 | Viradouro | R$ 12.733,35 |
 | SP | 3530 | RRAS13 | 355690 | Vista Alegre do Alto | R$ 15.644,30 |
-| **SP — SUBTOTAL** | 3530 | RRAS13 |  |  | R$ 2.105.513,55 |
+| SP | 3530 | RRAS13 Soma |  |  | R$ 2.105.513,55 |
 | SP | 3531 | RRAS12 | 350020 | Adolfo | R$ 16.877,35 |
 | SP | 3531 | RRAS12 | 350110 | Alto Alegre | R$ 18.925,90 |
 | SP | 3531 | RRAS12 | 350120 | Álvares Florence | R$ 16.146,55 |
@@ -5571,7 +5369,9 @@ ANEXO I
 | SP | 3531 | RRAS12 | 352044 | Ilha Solteira | R$ 13.888,70 |
 | SP | 3531 | RRAS12 | 352070 | Indiaporã | R$ 16.445,45 |
 | SP | 3531 | RRAS12 | 352115 | Ipiguá | R$ 8.447,95 |
+
 | SP | 3531 | RRAS12 | 352150 | Irapuã | R$ 15.809,15 |
+|---|---|---|---|---|---|
 | SP | 3531 | RRAS12 | 352190 | Itajobi | R$ 12.691,70 |
 | SP | 3531 | RRAS12 | 352300 | Itapura | R$ 15.505,00 |
 | SP | 3531 | RRAS12 | 352450 | Jaci | R$ 8.467,90 |
@@ -5663,7 +5463,7 @@ ANEXO I
 | SP | 3531 | RRAS12 | 355695 | Vitória Brasil | R$ 14.569,10 |
 | SP | 3531 | RRAS12 | 355710 | Votuporanga | R$ 39.196,85 |
 | SP | 3531 | RRAS12 | 355715 | Zacarias | R$ 15.525,65 |
-| **SP — SUBTOTAL** | 3531 | RRAS12 |  |  | R$ 2.477.289,50 |
+| SP | 3531 | RRAS12 Soma |  |  | R$ 2.477.289,50 |
 | SP | 3532 | RRAS11 | 350080 | Alfredo Marcondes | R$ 8.729,70 |
 | SP | 3532 | RRAS11 | 350130 | Álvares Machado | R$ 16.623,95 |
 | SP | 3532 | RRAS11 | 350240 | Anhumas | R$ 8.003,80 |
@@ -5680,7 +5480,9 @@ ANEXO I
 | SP | 3532 | RRAS11 | 352560 | João Ramalho | R$ 19.432,70 |
 | SP | 3532 | RRAS11 | 352600 | Junqueirópolis | R$ 13.366,85 |
 | SP | 3532 | RRAS11 | 352870 | Marabá Paulista | R$ 18.796,75 |
+
 | SP | 3532 | RRAS11 | 352920 | Martinópolis | R$ 16.781,80 |
+|---|---|---|---|---|---|
 | SP | 3532 | RRAS11 | 353020 | Mirante do Paranapanema | R$ 23.902,20 |
 | SP | 3532 | RRAS11 | 353160 | Monte Castelo | R$ 15.118,95 |
 | SP | 3532 | RRAS11 | 353215 | Nantes | R$ 16.756,60 |
@@ -5709,7 +5511,7 @@ ANEXO I
 | SP | 3532 | RRAS11 | 355390 | Tarabai | R$ 11.538,80 |
 | SP | 3532 | RRAS11 | 355430 | Teodoro Sampaio | R$ 16.005,15 |
 | SP | 3532 | RRAS11 | 355510 | Tupi Paulista | R$ 11.138,05 |
-| **SP — SUBTOTAL** | 3532 | RRAS11 |  |  | R$ 767.403,70 |
+| SP | 3532 | RRAS11 Soma |  |  | R$ 767.403,70 |
 | SP | 3533 | RRAS10 | 350010 | Adamantina | R$ 18.007,85 |
 | SP | 3533 | RRAS10 | 350140 | Álvaro de Carvalho | R$ 18.343,50 |
 | SP | 3533 | RRAS10 | 350150 | Alvinlândia | R$ 15.357,65 |
@@ -5772,7 +5574,7 @@ ANEXO I
 | SP | 3533 | RRAS10 | 355550 | Ubirajara | R$ 16.486,75 |
 | SP | 3533 | RRAS10 | 355660 | Vera Cruz | R$ 9.536,10 |
 | SP | 3533 | RRAS10 | 355720 | Chavantes | R$ 17.808,00 |
-| **SP — SUBTOTAL** | 3533 | RRAS10 |  |  | R$ 1.129.068,15 |
+| SP | 3533 | RRAS10 Soma |  |  | R$ 1.129.068,15 |
 | SP | 3534 | RRAS1 | 351380 | Diadema | R$ 146.391,70 |
 | SP | 3534 | RRAS1 | 352940 | Mauá | R$ 155.278,55 |
 | SP | 3534 | RRAS1 | 354330 | Ribeirão Pires | R$ 48.904,45 |
@@ -5780,7 +5582,7 @@ ANEXO I
 | SP | 3534 | RRAS1 | 354780 | Santo André | R$ 270.002,25 |
 | SP | 3534 | RRAS1 | 354870 | São Bernardo do Campo | R$ 291.849,95 |
 | SP | 3534 | RRAS1 | 354880 | São Caetano do Sul | R$ 64.039,50 |
-| **SP — SUBTOTAL** | 3534 | RRAS1 |  |  | R$ 1.000.920,20 |
+| SP | 3534 | RRAS1 Soma |  |  | R$ 1.000.920,20 |
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | 170030 | Aguiarnópolis | R$ 12.238,45 |
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | 170100 | Ananás | R$ 20.317,50 |
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | 170105 | Angico | R$ 19.744,55 |
@@ -5839,13 +5641,15 @@ ANEXO I
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | 172010 | São Bento do Tocantins | R$ 23.779,35 |
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | 172020 | São Miguel do Tocantins | R$ 25.449,55 |
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | 172030 | São Sebastião do Tocantins | R$ 24.798,90 |
+
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | 172080 | Sítio Novo do Tocantins | R$ 26.640,25 |
+|---|---|---|---|---|---|
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | 172120 | Tocantinópolis | R$ 17.937,50 |
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | 172125 | Tupirama | R$ 23.646,35 |
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | 172130 | Tupiratins | R$ 21.021,35 |
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | 172208 | Wanderlândia | R$ 22.442,35 |
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | 172210 | Xambioá | R$ 21.305,55 |
-| **TO — SUBTOTAL** | 1701 | MACRORREGIAO DE SAUDE NORTE |  |  | R$ 1.571.340,75 |
+| TO | 1701 | MACRORREGIAO DE SAUDE NORTE Soma |  |  | R$ 1.571.340,75 |
 | TO | 1702 | MACRORREGIAO DE SAUDE SUL | 170025 | Abreulândia | R$ 19.811,05 |
 | TO | 1702 | MACRORREGIAO DE SAUDE SUL | 170035 | Aliança do Tocantins | R$ 18.247,95 |
 | TO | 1702 | MACRORREGIAO DE SAUDE SUL | 170040 | Almas | R$ 29.985,55 |
@@ -5921,20 +5725,19 @@ ANEXO I
 | TO | 1702 | MACRORREGIAO DE SAUDE SUL | 172097 | Talismã | R$ 18.355,75 |
 | TO | 1702 | MACRORREGIAO DE SAUDE SUL | 172100 | Palmas | R$ 113.137,50 |
 | TO | 1702 | MACRORREGIAO DE SAUDE SUL | 172110 | Tocantínia | R$ 21.327,25 |
-| **TO — SUBTOTAL** | 1702 | MACRORREGIAO DE SAUDE SUL |  |  | R$ 1.940.089,20 |
-| **TOTAL GERAL** |  |  |  |  | R$ 162.540.973,00 |
+| TO | 1702 | MACRORREGIAO DE SAUDE SUL Soma |  |  | R$ 1.940.089,20 |
+| TOTAL GERAL |  |  |  |  | R$ 162.540.973,00 |
 
-## ANEXO III
+### ANEXO III — VALORES 2ª PARCELA, POR MACRORREGIÃO
 
-| Col 1 | Col 2 | Col 3 | Col 4 |
+| UF | Código Macro | Macrorregião de Saúde | Valor da 2ª parcela |
 |---|---|---|---|
-| UF | Código Macro Macrorregião de Saúde | Valor da 2ª parcela |  |
 | AC | 1201 | MACRO UNICA - AC | R$ 1.197.761,00 |
 | AL | 2703 | 2ª MACRORREGIAO DE SAUDE | R$ 1.904.743,50 |
 | AL | 2704 | 1ª MACRORREGIAO DE SAUDE | R$ 2.442.557,00 |
-| AM 1302 | OESTE | R$ 1.197.713,50 |  |
-| AM 1303 | LESTE | R$ 933.327,00 |  |
-| AM 1304 | CENTRAL | R$ 2.372.606,50 |  |
+| AM | 1302 | OESTE | R$ 1.197.713,50 |
+| AM | 1303 | LESTE | R$ 933.327,00 |
+| AM | 1304 | CENTRAL | R$ 2.372.606,50 |
 | AP | 1601 | MACRO UNICA - AP | R$ 924.585,00 |
 | BA | 2910 | SUL (NBS - ILHEUS) | R$ 2.643.711,00 |
 | BA | 2911 | SUDOESTE (NBS - VITORIA CONQUISTA) | R$ 2.939.084,50 |
@@ -5954,43 +5757,43 @@ ANEXO I
 | ES | 3205 | SUL | R$ 878.455,00 |
 | ES | 3207 | METROPOLITANA | R$ 1.564.746,00 |
 | ES | 3209 | CENTRAL NORTE | R$ 1.075.372,50 |
-| GO 5206 | MACRORREGIAO SUDOESTE | R$ 870.114,50 |  |
-| GO 5207 | MACRORREGIAO NORDESTE | R$ 1.371.879,00 |  |
-| GO 5208 | MACRORREGIAO CENTRO-OESTE | R$ 2.644.421,50 |  |
-| GO 5209 | MACRORREGIAO CENTRO-NORTE | R$ 1.861.995,00 |  |
-| GO 5210 | MACRORREGIAO CENTRO SUDESTE | R$ 1.807.353,50 |  |
-| MA 2109 | MACRORREGIAO SUL | R$ 2.001.079,00 |  |
-| MA 2110 | MACRORREGIAO NORTE | R$ 5.748.691,00 |  |
-| MA 2111 | MACRORREGIAO LESTE | R$ 2.634.630,00 |  |
-| MG 3101 | SUL | R$ 4.304.500,50 |  |
-| MG 3102 | CENTRO SUL | R$ 1.444.081,00 |  |
-| MG 3103 | CENTRO | R$ 5.133.419,50 |  |
-| MG 3104 | JEQUITINHONHA | R$ 1.103.114,50 |  |
-| MG 3105 | OESTE | R$ 1.599.650,50 |  |
-| MG 3106 | LESTE | R$ 1.671.603,50 |  |
-| MG 3107 | SUDESTE | R$ 2.726.102,00 |  |
-| MG 3108 | NORTE | R$ 3.305.744,50 |  |
-| MG 3109 | NOROESTE | R$ 1.047.054,00 |  |
-| MG 3110 | LESTE DO SUL | R$ 1.605.736,50 |  |
-| MG 3111 | NORDESTE | R$ 2.019.385,50 |  |
-| MG 3112 | TRIANGULO DO SUL | R$ 925.620,00 |  |
-| MG 3113 | TRIANGULO DO NORTE | R$ 1.147.502,50 |  |
-| MG 3114 | VALE DO ACO | R$ 1.153.243,50 |  |
-| MS 5005 | TRES LAGOAS | R$ 344.569,00 |  |
-| MS 5006 | DOURADOS | R$ 1.258.689,00 |  |
-| MS 5007 | CORUMBA | R$ 86.030,50 |  |
-| MS 5008 | CAMPO GRANDE | R$ 1.508.165,50 |  |
-| MT 5101 | MACRORREGIAO SUL | R$ 765.791,00 |  |
-| MT 5102 | MACRORREGIAO OESTE | R$ 774.422,50 |  |
-| MT 5103 | MACRORREGIAO NORTE | R$ 1.525.628,50 |  |
-| MT 5104 | MACRORREGIAO LESTE | R$ 1.213.750,00 |  |
-| MT 5105 | MACRORREGIAO CENTRO-NORTE | R$ 822.393,00 |  |
-| MT 5106 | MACRORREGIÃO CENTRO-NOROESTE | R$ 899.360,00 |  |
+| GO | 5206 | MACRORREGIAO SUDOESTE | R$ 870.114,50 |
+| GO | 5207 | MACRORREGIAO NORDESTE | R$ 1.371.879,00 |
+| GO | 5208 | MACRORREGIAO CENTRO-OESTE | R$ 2.644.421,50 |
+| GO | 5209 | MACRORREGIAO CENTRO-NORTE | R$ 1.861.995,00 |
+| GO | 5210 | MACRORREGIAO CENTRO SUDESTE | R$ 1.807.353,50 |
+| MA | 2109 | MACRORREGIAO SUL | R$ 2.001.079,00 |
+| MA | 2110 | MACRORREGIAO NORTE | R$ 5.748.691,00 |
+| MA | 2111 | MACRORREGIAO LESTE | R$ 2.634.630,00 |
+| MG | 3101 | SUL | R$ 4.304.500,50 |
+| MG | 3102 | CENTRO SUL | R$ 1.444.081,00 |
+| MG | 3103 | CENTRO | R$ 5.133.419,50 |
+| MG | 3104 | JEQUITINHONHA | R$ 1.103.114,50 |
+| MG | 3105 | OESTE | R$ 1.599.650,50 |
+| MG | 3106 | LESTE | R$ 1.671.603,50 |
+| MG | 3107 | SUDESTE | R$ 2.726.102,00 |
+| MG | 3108 | NORTE | R$ 3.305.744,50 |
+| MG | 3109 | NOROESTE | R$ 1.047.054,00 |
+| MG | 3110 | LESTE DO SUL | R$ 1.605.736,50 |
+| MG | 3111 | NORDESTE | R$ 2.019.385,50 |
+| MG | 3112 | TRIANGULO DO SUL | R$ 925.620,00 |
+| MG | 3113 | TRIANGULO DO NORTE | R$ 1.147.502,50 |
+| MG | 3114 | VALE DO ACO | R$ 1.153.243,50 |
+| MS | 5005 | TRES LAGOAS | R$ 344.569,00 |
+| MS | 5006 | DOURADOS | R$ 1.258.689,00 |
+| MS | 5007 | CORUMBA | R$ 86.030,50 |
+| MS | 5008 | CAMPO GRANDE | R$ 1.508.165,50 |
+| MT | 5101 | MACRORREGIAO SUL | R$ 765.791,00 |
+| MT | 5102 | MACRORREGIAO OESTE | R$ 774.422,50 |
+| MT | 5103 | MACRORREGIAO NORTE | R$ 1.525.628,50 |
+| MT | 5104 | MACRORREGIAO LESTE | R$ 1.213.750,00 |
+| MT | 5105 | MACRORREGIAO CENTRO-NORTE | R$ 822.393,00 |
+| MT | 5106 | MACRORREGIÃO CENTRO-NOROESTE | R$ 899.360,00 |
 | PA | 1509 | MACRORREGIONAL IV | R$ 1.837.110,00 |
 | PA | 1510 | MACRORREGIONAL III | R$ 1.783.223,50 |
 | PA | 1511 | MACRORREGIONAL II | R$ 2.183.841,50 |
 | PA | 1512 | MACRORREGIONAL I | R$ 2.669.656,50 |
-| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO R$ 2.803.713,00 |  |
+| PB | 2501 | MACRORREGIAO III - SERTAO/ALTO SERTAO | R$ 2.803.713,00 |
 | PB | 2502 | MACRORREGIAO II - CAMPINA GRANDE | R$ 2.470.350,00 |
 | PB | 2503 | MACRORREGIAO I - JOAO PESSOA | R$ 2.659.498,50 |
 | PE | 2605 | VALE DO S.FRANCISCO E ARARIPE | R$ 1.173.425,00 |
@@ -6006,10 +5809,10 @@ ANEXO I
 | PR | 4107 | MACRORREGIONAL LESTE | R$ 4.618.971,00 |
 | PR | 4108 | MACRORREGIAO OESTE | R$ 2.964.416,50 |
 | RJ | 3312 | MACRORREGIAO I | R$ 9.420.172,50 |
-| RN 2401 | MACRORREGIAO II | R$ 2.071.721,50 |  |
-| RN 2402 | MACRORREGIAO I | R$ 3.908.726,00 |  |
-| RO 1101 | MACRORREGIONAL II (CACOAL) | R$ 1.244.491,00 |  |
-| RO 1102 | MACRORREGIAO I - PORTO VELHO | R$ 898.644,00 |  |
+| RN | 2401 | MACRORREGIAO II | R$ 2.071.721,50 |
+| RN | 2402 | MACRORREGIAO I | R$ 3.908.726,00 |
+| RO | 1101 | MACRORREGIONAL II (CACOAL) | R$ 1.244.491,00 |
+| RO | 1102 | MACRORREGIAO I - PORTO VELHO | R$ 898.644,00 |
 | RR | 1401 | MACRO-RORAIMA | R$ 861.633,50 |
 | RS | 4308 | VALES | R$ 1.600.076,00 |
 | RS | 4309 | SUL | R$ 1.001.688,00 |
@@ -6045,7 +5848,7 @@ ANEXO I
 | SP | 3534 | RRAS1 | R$ 1.429.886,00 |
 | TO | 1701 | MACRORREGIAO DE SAUDE NORTE | R$ 2.244.772,50 |
 | TO | 1702 | MACRORREGIAO DE SAUDE SUL | R$ 2.771.556,00 |
-| TORAL GERAL | R$ 232.201.390,00 |  |  |
+| TORAL GERAL |  |  | R$ 232.201.390,00 |
 
 ---
 
@@ -6053,12 +5856,12 @@ ANEXO I
 
 ## Resultado da Conversão
 
-- Total de páginas identificadas: 118
-- Total de páginas processadas: 118
+- Total de páginas identificadas: 130
+- Total de páginas processadas: 130
 - OCR utilizado: Não
-- Falhas de leitura: Sim
-- Conteúdo parcialmente recuperado: Sim
+- Falhas de leitura: Não
+- Conteúdo parcialmente recuperado: Não
 
 ## Status da Conversão
 
-**Conversão Completa com ressalva**
+**Conversão Completa**

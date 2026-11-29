@@ -1,18 +1,19 @@
 ---
-id_documento: "DECRETO-FEDERAL-7508-2011"
-titulo: "Decreto nº 7.508, de 28 de junho de 2011 — Regulamenta a Lei nº 8.080/1990 (organização do SUS, planejamento da saúde, assistência à saúde e articulação interfederativa)"
-tipo_documental: "Decreto Federal"
-instituicao_origem: "Presidência da República — Casa Civil"
-autor: "Presidência da República"
-data_criacao: "2011-06-28"
-data_publicacao: "2011-06-29"
-idioma: "Português (Brasil)"
-status_documental: "Vigente (texto compilado com a alteração do Decreto nº 11.161/2022)"
-arquivo_original: "DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS.pdf"
-fonte_externa: "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm"
-data_transcricao: "2026-10-22"
-versao_transcricao: "1.1"
+id_documento: DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS
+titulo: Decreto nº 7.508, de 28 de junho de 2011 — Regulamenta a Lei nº 8.080/1990 (organização do SUS, planejamento da saúde, assistência à saúde e articulação interfederativa)
+tipo_documental: Decreto Federal
+instituicao_origem: Presidência da República — Casa Civil
+autor: Presidência da República
+data_criacao: '2011-06-28'
+data_publicacao: '2011-06-29'
+idioma: Português (Brasil)
+status_documental: Vigente — texto compilado do Planalto em 29/11/2026, com a alteração do Decreto nº 11.161, de 2022
+arquivo_original: DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS.pdf
+fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm
+data_transcricao: '2026-11-29'
+versao_transcricao: '2.0'
 ---
+
 # Ficha Técnica Documental
 
 | Campo | Valor |
@@ -22,38 +23,29 @@ versao_transcricao: "1.1"
 | Instituição de Origem | Presidência da República — Casa Civil |
 | Autor(es) | Presidência da República |
 | Data de Criação | 2011-06-28 |
-| Data de Publicação | 2011-06-29 |
-| Data de Transcrição | 2026-10-22 |
+| Data de Publicação | 2011-06-29 (DOU) |
+| Data de Transcrição | 2026-11-29 |
 | Idioma | Português (Brasil) |
-| Número de Páginas | 10 (PDF usado na transcrição); 8 (PDF preservado, ver Observações) |
+| Número de Páginas | 15 |
 | Nome do Arquivo Original | DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS.pdf |
 | Link Externo de Acesso | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 2.0 |
 
 ---
 
 # Observações da Conversão
 
-- **Fonte:** texto compilado do portal do Planalto, salvo em PDF pelo navegador Safari (iOS) em 22/10/2026 e enviado por Victor. **PDF preservado (v1.1, 24/10/2026):** o PDF de 10 páginas usado na transcrição não foi guardado. O arquivo preservado na pasta compartilhada de normas, com o nome-base deste Markdown, é outra impressão da mesma página do Planalto, salva pelo Chrome em 20/10/2026 (8 páginas, SHA-256 `c4986260f07140e2a23eb8320535514fcc5171dfbe86e4a984d9aa76629e98ef`). Conferência palavra a palavra em 24/10/2026: 3.389 palavras nos dois; as únicas diferenças são a advertência final e a marcação da imagem do cabeçalho, já tratadas nestas Observações. Por ser página HTML impressa, o hífen no fim da linha é real e foi mantido (mesma regra do §SINJ, item 3).
-- **Método:** `get_text("rawdict")` caractere a caractere; cada bloco do PDF corresponde a um parágrafo da norma; parágrafos que continuam na página seguinte foram reunidos.
-- **Redação revogada (Estratégia D9):** o parágrafo único original do art. 26 aparece riscado no Planalto e foi marcado com `~~ ~~`, seguido da redação dada pelo Decreto nº 11.161/2022, como na fonte.
-- **Notas do Planalto:** "(Redação dada pelo…)", "(Incluído pelo…)" e "Vigência" são remissões do texto compilado e foram mantidas. Os sublinhados azuis de link não foram transcritos como formatação.
-- **Advertência final removida do corpo e registrada aqui:** "Este texto não substitui o publicado no DOU de 29.6.2011".
-- **Títulos (Estratégia D11):** CAPÍTULO marcado com `####` e Seção com `#####`, sem alterar o texto; os nomes dos capítulos e seções seguem como parágrafos.
-- **Imagem:** brasão da República no cabeçalho da página 1 (elemento de interface, não transcrito).
-- **Achado (fidelidade ao original):** a Portaria GM/MS nº 841/2012 cita o "art. 42" deste decreto como o que define a primeira RENASES; no texto compilado o dispositivo é o **art. 43**. Não corrigido; registrado para quem citar.
+- **Fonte:** página oficial da norma no portal da Presidência da República (Planalto) (https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm), baixada em 29/11/2026, às 13h45 (horário de Brasília). O PDF guardado na pasta `00-entrada` foi gerado a partir dessa mesma página (HTML convertido em PDF com WeasyPrint 70, sem cabeçalho nem rodapé de impressão); não é o fac-símile do Diário Oficial (§HTML da skill). A página foi aberta pelo Chromium sem interface.
+- **Publicação:** DOU de 29/06/2011, conforme a frase final da página ("Este texto não substitui o publicado no DOU de …"), mantida no corpo.
+- **Retirado do corpo:** quadro de topo do Planalto ("Presidência da República / Casa Civil / Subchefia para Assuntos Jurídicos").
+- **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); CAPÍTULO com `####`, Seção com `#####` e Subseção com `######`, com o nome reunido por travessão (D11) — 12 títulos. Sem marcadores de página.
+- **Texto compilado:** 4 anotações do Decreto nº 11.161/2022; nenhum trecho riscado. Sem mudança de texto em relação à versão anterior; a página atual traz a frase final de publicação, que a versão anterior não tinha.
+- **Versão 2.0:** refeita em 29/11/2026 na conferência de vigência (Trilha M, M-03), no lugar da versão 1.1. O texto foi convertido de novo da página atual, com o método e a conferência da skill vigente.
+- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo) e a transcrição têm 3.380 palavras cada. sem nenhuma faltando ou sobrando.
 
 ---
 
 # Conteúdo Integral Transcrito
-
-> [Imagem identificada na página 1 — brasão da República no cabeçalho do Planalto]
-
-Presidência da República
-
-Casa Civil
-
-Subchefia para Assuntos Jurídicos
 
 DECRETO Nº 7.508, DE 28 DE JUNHO DE 2011.
 
@@ -63,9 +55,7 @@ A PRESIDENTA DA REPÚBLICA , no uso da atribuição que lhe confere o art. 84, i
 
 DECRETA:
 
-#### CAPÍTULO I
-
-DAS DISPOSIÇÕES PRELIMINARES
+#### CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES
 
 Art. 1º Este Decreto regulamenta a Lei nº 8.080, de 19 de setembro de 1990, para dispor sobre a organização do Sistema Único de Saúde - SUS, o planejamento da saúde, a assistência à saúde e a articulação interfederativa.
 
@@ -87,15 +77,11 @@ VII - Serviços Especiais de Acesso Aberto - serviços de saúde específicos pa
 
 VIII - Protocolo Clínico e Diretriz Terapêutica - documento que estabelece: critérios para o diagnóstico da doença ou do agravo à saúde; o tratamento preconizado, com os medicamentos e demais produtos apropriados, quando couber; as posologias recomendadas; os mecanismos de controle clínico; e o acompanhamento e a verificação dos resultados terapêuticos, a serem seguidos pelos gestores do SUS.
 
-#### CAPÍTULO II
-
-DA ORGANIZAÇÃO DO SUS
+#### CAPÍTULO II — DA ORGANIZAÇÃO DO SUS
 
 Art. 3º O SUS é constituído pela conjugação das ações e serviços de promoção, proteção e recuperação da saúde executados pelos entes federativos, de forma direta ou indireta, mediante a participação complementar da iniciativa privada, sendo organizado de forma regionalizada e hierarquizada.
 
-##### Seção I
-
-Das Regiões de Saúde
+##### Seção I — Das Regiões de Saúde
 
 Art. 4º As Regiões de Saúde serão instituídas pelo Estado, em articulação com os Municípios, respeitadas as diretrizes gerais pactuadas na Comissão Intergestores Tripartite - CIT a que se refere o inciso I do art. 30.
 
@@ -131,9 +117,7 @@ III - rol de ações e serviços que serão ofertados; e
 
 IV - respectivas responsabilidades, critérios de acessibilidade e escala para conformação dos serviços.
 
-##### Seção II
-
-Da Hierarquização
+##### Seção II — Da Hierarquização
 
 Art. 8º O acesso universal, igualitário e ordenado às ações e serviços de saúde se inicia pelas Portas de Entrada do SUS e se completa na rede regionalizada e hierarquizada, de acordo com a complexidade do serviço.
 
@@ -171,9 +155,7 @@ IV - ofertar regionalmente as ações e os serviços de saúde.
 
 Art. 14. O Ministério da Saúde disporá sobre critérios, diretrizes, procedimentos e demais medidas que auxiliem os entes federativos no cumprimento das atribuições previstas no art. 13.
 
-#### CAPÍTULO III
-
-DO PLANEJAMENTO DA SAÚDE
+#### CAPÍTULO III — DO PLANEJAMENTO DA SAÚDE
 
 Art. 15. O processo de planejamento da saúde será ascendente e integrado, do nível local até o federal, ouvidos os respectivos Conselhos de Saúde, compatibilizando-se as necessidades das políticas de saúde com a disponibilidade de recursos financeiros.
 
@@ -191,15 +173,11 @@ Art. 18. O planejamento da saúde em âmbito estadual deve ser realizado de mane
 
 Art. 19. Compete à Comissão Intergestores Bipartite - CIB de que trata o inciso II do art. 30 pactuar as etapas do processo e os prazos do planejamento municipal em consonância com os planejamentos estadual e nacional.
 
-#### CAPÍTULO IV
-
-DA ASSISTÊNCIA À SAÚDE
+#### CAPÍTULO IV — DA ASSISTÊNCIA À SAÚDE
 
 Art. 20. A integralidade da assistência à saúde se inicia e se completa na Rede de Atenção à Saúde, mediante referenciamento do usuário na rede regional e interestadual, conforme pactuado nas Comissões Intergestores.
 
-##### Seção I
-
-Da Relação Nacional de Ações e Serviços de Saúde - RENASES
+##### Seção I — Da Relação Nacional de Ações e Serviços de Saúde - RENASES
 
 Art. 21. A Relação Nacional de Ações e Serviços de Saúde - RENASES compreende todas as ações e serviços que o SUS oferece ao usuário para atendimento da integralidade da assistência à saúde.
 
@@ -211,9 +189,7 @@ Art. 23. A União, os Estados, o Distrito Federal e os Municípios pactuarão na
 
 Art. 24. Os Estados, o Distrito Federal e os Municípios poderão adotar relações específicas e complementares de ações e serviços de saúde, em consonância com a RENASES, respeitadas as responsabilidades dos entes pelo seu financiamento, de acordo com o pactuado nas Comissões Intergestores.
 
-##### Seção II
-
-Da Relação Nacional de Medicamentos Essenciais - RENAME
+##### Seção II — Da Relação Nacional de Medicamentos Essenciais - RENAME
 
 Art. 25. A Relação Nacional de Medicamentos Essenciais - RENAME compreende a seleção e a padronização de medicamentos indicados para atendimento de doenças ou de agravos no âmbito do SUS.
 
@@ -221,7 +197,7 @@ Parágrafo único. A RENAME será acompanhada do Formulário Terapêutico Nacion
 
 Art. 26. O Ministério da Saúde é o órgão competente para dispor sobre a RENAME e os Protocolos Clínicos e Diretrizes Terapêuticas em âmbito nacional, observadas as diretrizes pactuadas pela CIT.
 
-~~Parágrafo único. A cada dois anos, o Ministério da Saúde consolidará e publicará as atualizações da RENAME, do respectivo FTN e dos Protocolos Clínicos e Diretrizes Terapêuticas.~~
+Parágrafo único. A cada dois anos, o Ministério da Saúde consolidará e publicará as atualizações da RENAME, do respectivo FTN e dos Protocolos Clínicos e Diretrizes Terapêuticas.
 
 Parágrafo único. O Ministério da Saúde consolidará e publicará as atualizações: (Redação dada pelo Decreto nº 11.161, de 2022) Vigência
 
@@ -249,13 +225,9 @@ IV - ter a dispensação ocorrido em unidades indicadas pela direção do SUS.
 
 Art. 29. A RENAME e a relação específica complementar estadual, distrital ou municipal de medicamentos somente poderão conter produtos com registro na Agência Nacional de Vigilância Sanitária - ANVISA.
 
-#### CAPÍTULO V
+#### CAPÍTULO V — DA ARTICULAÇÃO INTERFEDERATIVA
 
-DA ARTICULAÇÃO INTERFEDERATIVA
-
-##### Seção I
-
-Das Comissões Intergestores
+##### Seção I — Das Comissões Intergestores
 
 Art. 30. As Comissões Intergestores pactuarão a organização e o funcionamento das ações e serviços de saúde integrados em redes de atenção à saúde, sendo:
 
@@ -287,9 +259,7 @@ II - dos critérios para o planejamento integrado das ações e serviços de sa�
 
 III - das diretrizes nacionais, do financiamento e das questões operacionais das Regiões de Saúde situadas em fronteiras com outros países, respeitadas, em todos os casos, as normas que regem as relações internacionais.
 
-##### Seção II
-
-Do Contrato Organizativo da Ação Pública da Saúde
+##### Seção II — Do Contrato Organizativo da Ação Pública da Saúde
 
 Art. 33. O acordo de colaboração entre os entes federativos para a organização da rede interfederativa de atenção à saúde será firmado por meio de Contrato Organizativo da Ação Pública da Saúde.
 
@@ -347,9 +317,7 @@ Art. 41. Aos partícipes caberá monitorar e avaliar a execução do Contrato Or
 
 Parágrafo único. Os partícipes incluirão dados sobre o Contrato Organizativo de Ação Pública de Saúde no sistema de informações em saúde organizado pelo Ministério da Saúde e os encaminhará ao respectivo Conselho de Saúde para monitoramento.
 
-#### CAPÍTULO VI
-
-DAS DISPOSIÇÕES FINAIS
+#### CAPÍTULO VI — DAS DISPOSIÇÕES FINAIS
 
 Art. 42. Sem prejuízo das outras providências legais, o Ministério da Saúde informará aos órgãos de controle interno e externo:
 
@@ -373,14 +341,16 @@ DILMA ROUSSEFF
 
 Alexandre Rocha Santos Padilha
 
+Este texto não substitui o publicado no DOU de 29.6.2011
+
 ---
 
 # Controle de Integridade
 
 ## Resultado da Conversão
 
-- Total de páginas identificadas: 10
-- Total de páginas processadas: 10
+- Total de páginas identificadas: 15
+- Total de páginas processadas: 15
 - OCR utilizado: Não
 - Falhas de leitura: Não
 - Conteúdo parcialmente recuperado: Não

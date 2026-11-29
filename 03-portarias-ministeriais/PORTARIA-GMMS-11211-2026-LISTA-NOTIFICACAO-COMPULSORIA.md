@@ -7,11 +7,11 @@ autor: "Ministro de Estado da Saúde (Alexandre Rocha Santos Padilha)"
 data_criacao: "2026-05-13"
 data_publicacao: "2026-05-14"
 idioma: "Português (Brasil)"
-status_documental: "Vigente desde a publicação (art. 10); texto da página do DOU impressa em 08/11/2026, 16:59. Dá nova redação ao Anexo 1 do Anexo V da PRC GM/MS nº 4/2017 (lista nacional, 66 itens) e ao Anexo XLIII da PRC GM/MS nº 5/2017. Sem retificação localizada até 08/11/2026 (ver Observações sobre a caxumba)"
+status_documental: "Vigente desde a publicação (art. 10); sem alteração anotada no Saúde Legis em 29/11/2026; texto da página do DOU impressa em 08/11/2026, 16:59. Dá nova redação ao Anexo 1 do Anexo V da PRC GM/MS nº 4/2017 (lista nacional, 66 itens) e ao Anexo XLIII da PRC GM/MS nº 5/2017. Sem retificação localizada até 08/11/2026 (ver Observações sobre a caxumba)"
 arquivo_original: "PORTARIA-GMMS-11211-2026-LISTA-NOTIFICACAO-COMPULSORIA.pdf"
 fonte_externa: "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-11.211-de-13-de-maio-de-2026-705371404"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 ---
 # Ficha Técnica Documental
 
@@ -28,7 +28,7 @@ versao_transcricao: "1.0"
 | Número de Páginas | 5 |
 | Nome do Arquivo Original | PORTARIA-GMMS-11211-2026-LISTA-NOTIFICACAO-COMPULSORIA.pdf |
 | Link Externo de Acesso | https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-11.211-de-13-de-maio-de-2026-705371404 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -41,13 +41,14 @@ versao_transcricao: "1.0"
 - **Tabela do Anexo I (66 itens):** o cabeçalho de três níveis do original ("Periodicidade de notificação" › "Imediata (até 24 horas) para*" e "Semanal" › "MS, SES, SMS") foi reproduzido em três linhas, sem repetir palavras. Células com subitens em linhas (itens 17, 18, 47, 55, 56 e 59) usam `<br>`. A tabela continua nas páginas 4 e 5 sem repetir o cabeçalho; aqui ela está partida em três blocos, um por página, com as mesmas seis colunas (Nº, doença ou agravo, MS, SES, SMS, Semanal).
 - **Itálico:** "Haemophilus Influenzae" no item 16 do Anexo I e "Haemophilus influenzae" no Anexo II estão em itálico no original e foram marcados. No Anexo II, a falta de espaço em "porHaemophilus influenzae(DIH)" é do original.
 - **Ícone:** um botão azul de interface (acessibilidade) aparece ao lado do art. 1º na página 1; não faz parte do ato e não foi transcrito.
-- **Caracteres não exibíveis:** no art. 4º, I, a página mostra quatro caixas vazias (glifos ausentes) em volta de "Haemophilus Influenza" e "Haemophilus influenzae". Foram mantidas como "�" (U+FFFD), no lugar exato de cada uma.
+- **Caracteres não exibíveis:** no art. 4º, I, a página mostra quatro caixas vazias (glifos ausentes) em volta de "Haemophilus Influenza" e "Haemophilus influenzae". Na versão 1.0 ficaram como "�" (U+FFFD); na versão 1.1 foram trocadas por aspas simples curvas (‘ ’), porque o código da página no Saúde Legis traz nesses lugares os caracteres 0x91 e 0x92, que são as aspas simples curvas da codificação Windows-1252.
 - **Grafia do original preservada:** "Lei no 6.259" no preâmbulo; "Doenca Pneumocócica" (sem cedilha) no art. 1º, II; aspas de abertura ausentes no art. 4º, VI; "MERS- CoV" e "SARSCoV"; "Dermatose ocupacionais" (item 10); "Febre Tifóide" (item 29); "n°" nas notas da tabela.
 - **Achados de conteúdo (não corrigidos; registrados no projeto do guia):**
   - **Caxumba:** o art. 2º, I, fixa notificação imediata para SES, SMS e MS, mas o Anexo I (item 48, "Parotidite (Caxumba)") marca só a coluna "Semanal". Segundo notícia de portal de educação médica (fonte secundária, não conferida no original), o Ministério da Saúde reconheceu a inconsistência em resposta a pedido de informação e indicou notificação semanal. Não foi localizado ato de retificação no DOU até 08/11/2026.
   - **Art. 8º:** diz "Anexo 1 do Anexo X à Portaria de Consolidação GM/MS nº 4", enquanto a ementa, o art. 1º, I, e o título do Anexo I dizem "Anexo 1 do Anexo V". O texto compilado do Saúde Legis aplica a nova redação ao Anexo 1 do Anexo V.
   - **Art. 5º, II, b:** não nomeia a forma de tétano; pela tabela (item 61), a alínea corresponde ao tétano neonatal.
 - **Relação com outros atos:** a lista substituída tinha a redação da Portaria GM/MS nº 10.175/2026; as notas de rodapé da tabela mantêm a referência à Portaria GM/MS nº 2.010/2023. A Portaria de Consolidação GM/MS nº 4/2017 (texto compilado) está prevista na lista E2 do guia "Cuidar, Decidir, Conduzir" (item B5).
+- **Conferência de vigência (versão 1.1, 29/11/2026):** a página da norma no Saúde Legis (https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt11211_14_05_2026.html) não traz nota de alteração, inclusão ou revogação; no texto, só as quatro aspas do art. 4º, I, mudaram (ver acima).
 
 ---
 
@@ -89,7 +90,7 @@ Art. 3º Fica removida a "covid-19" da Lista Nacional de Notificação Compulsó
 
 Art. 4º Ficam alteradas as nomenclaturas das seguintes doenças na Lista Nacional de Notificação Compulsória de doenças, agravos e eventos de saúde pública, nos serviços de saúde públicos e privados em todo o território nacional:
 
-I - "Doença Invasiva por �Haemophilus Influenza�", passa a ser "Doença Invasiva por �Haemophilus influenzae�";
+I - "Doença Invasiva por ‘Haemophilus Influenza’", passa a ser "Doença Invasiva por ‘Haemophilus influenzae’";
 
 II - "Poliomielite por poliovírus selvagem", passa a ser "Poliomielite";
 
