@@ -2,6 +2,27 @@
 
 ---
 
+## v1.24.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 2, item E2-07)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor salvou no iPhone a página da Portaria SES-DF 1.321/2018 no SINJ-DF.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/PORTARIA-SESDF-1321-2018-VINCULACAO-PARTO-E-NASCIMENTO.md` (E2-07): vinculação do componente Parto e Nascimento; publicada no DODF nº 88 (extra) de 18/12/2018 e republicada no DODF nº 247 de 31/12/2018; Anexo VII acrescido pela Portaria 269/2024. Status "Conversão Revisada": as tabelas dos Anexos I, II, IV e V são imagens e foram transcritas por leitura visual. Texto conferido palavra a palavra sem diferença (4.286 palavras).
+
+### Arquivos atualizados
+- `README.md`: v1.23.0 → v1.24.0; pasta 02 com 46 documentos.
+- `INDICE.md`: linha nova; total de 131 para 132 arquivos.
+- `ROADMAP-ACERVO.md`: R2-01 com o E2-07.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-07 concluído.
+
+### Pendências
+- Portaria SES-DF 269/2024 (acrescenta o Anexo VII) e Portaria SES-DF 47/2014 (revogada pelo art. 15): avaliar se entram no acervo.
+
+---
+
 ## v1.23.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documento (Onda 2, item E2-06)

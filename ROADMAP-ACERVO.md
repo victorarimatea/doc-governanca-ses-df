@@ -87,7 +87,7 @@ Fecha a camada 3 (normas do DF) de A6, B3, C1, C3 e F3, os temas mais próximos 
 
 | ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
 |---|---|---|---|---|---|---|
-| R2-01 | Fila E2 do guia "Cuidar, Decidir, Conduzir" (E2-01 a E2-17) | 3 | vários | Fila já aberta; inclui IGES-DF (Leis 5.899/2017 e 6.270/2019, contrato de gestão), Decreto 37.515/2016 e Leis 7.417 e 7.552/2024 | ver `WORKFLOW-ESPECIFICACAO.md`, §9, Fase 9 | Em andamento (E2-05, E2-06, E2-08, E2-10, E2-12 leis, E2-13, E2-14 e E2-15 transcritos em 29/11/2026) |
+| R2-01 | Fila E2 do guia "Cuidar, Decidir, Conduzir" (E2-01 a E2-17) | 3 | vários | Fila já aberta; inclui IGES-DF (Leis 5.899/2017 e 6.270/2019, contrato de gestão), Decreto 37.515/2016 e Leis 7.417 e 7.552/2024 | ver `WORKFLOW-ESPECIFICACAO.md`, §9, Fase 9 | Em andamento (E2-05 a E2-08, E2-10, E2-12 leis, E2-13, E2-14 e E2-15 transcritos em 29/11/2026) |
 | R2-02 | Decreto distrital nº 39.674/2019 — Regulamenta o IGES-DF | 3 | A6 | A6 sem nenhuma obra | `02-legislacao-distrital/DECRETO-DISTRITAL-39674-2019-REGULAMENTA-IGESDF.md` | Transcrita |
 | R2-03 | Decreto distrital nº 46.833/2025 — Comitê Gestor de Saúde do DF | 3 | A2, A6 | Governança entre SES-DF, IGES-DF, HCB e ICT | `02-legislacao-distrital/DECRETO-DISTRITAL-46833-2025-COMITE-GESTOR-DE-SAUDE.md` | Transcrita (o Decreto 46.833/2025 foi revogado 5 dias depois pelo Decreto 46.855/2025, que criou o Comitê de Planejamento da Saúde; os dois estão no acervo) |
 | R2-04 | Lei nº 12.527/2011 — Lei de Acesso à Informação | 1 | F3 | Citada por 5 obras | `01-legislacao-federal/LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO.md` | Transcrita |
