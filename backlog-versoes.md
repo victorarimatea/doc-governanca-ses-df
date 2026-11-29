@@ -2,6 +2,33 @@
 
 ---
 
+## v1.35.0 — 2026-11-29
+
+**Tipo de alteração:** Revisão de documentos (texto compilado da AnvisaLegis)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou a página da RDC 50/2002 na AnvisaLegis impressa pelo iPhone e pediu o passo seguinte (refazer a RDC 36/2013 pela AnvisaLegis).
+
+### Achado técnico
+- O endereço-padrão da AnvisaLegis (`seqAto=000`) responde "Este ato está sendo processado" para a RDC 50/2002; o texto compilado está no registro `seqAto=002`, achado pela busca de normas do portal (navegador do app). Quando um ato aparecer "sendo processado", procurar pela busca antes de desistir.
+
+### Arquivos revistos
+- `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md`: v1.1 → v2.0, texto compilado da AnvisaLegis (81 anotações de alteração: RDC 307/2002, 918/2024, 51/2011 e 38/2008; notas da ANVISA sobre a RDC 920/2024 e a nulidade do prazo de 24 h no hospital-dia), 45 tabelas, áreas com "m²". Conferência: 54.792 palavras, 0 faltando ou sobrando; comparação com a impressão do iPhone sem diferença de texto.
+- `assets/RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS/`: `p016-figura-1.jpg` (Saúde Legis, cortada) substituída por `p020-figura-1.png` (AnvisaLegis, com as oito atribuições).
+- `RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE.md`: v1.1 → v2.0, texto compilado (art. 12 na redação da RDC 53/2013).
+- `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.md`: v1.0 → v2.0, da AnvisaLegis; revogada pela RDC 292/2019 (a alteração continua no texto da RDC 36/2013); data do DOU (20/11/2013) preenchida.
+- PDFs novos na `00-entrada` (os da versão anterior de 36 e 53 continuam na pasta onde estavam, intocados); impressão do iPhone guardada como `RDC-ANVISA-50-2002-ANVISALEGIS-IMPRESSO-IPHONE-2026-11-29.pdf`.
+- `INDICE.md`, `README.md` (v1.34.0 → v1.35.0), `ROADMAP-ACERVO.md` (v0.8 → v0.9).
+
+### Ajuste no conversor
+- `alclean.py`: retirar também os "Redações Anteriores" que vêm dentro de parágrafos e células, não só os parágrafos isolados.
+
+### Pendências
+- RDC 918/2024 (banco de leite humano) e RDC 38/2008, que alteram a RDC 50/2002, fora do acervo.
+- Trilha M: conferir na AnvisaLegis as demais RDCs do acervo (657/2022, 1.000/2025, 1.028/2026, 1.046/2026).
+
+---
+
 ## v1.34.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documentos (R4-11) e revisão

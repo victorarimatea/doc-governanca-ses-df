@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 161 (153 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF e 1 da RDC ANVISA nº 50/2002)
+**Total de arquivos:** 161 (153 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF e 1 da RDC ANVISA nº 50/2002, da AnvisaLegis)
 
 ---
 
@@ -167,10 +167,10 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RDC-ANVISA-1000-2025-RECEITUARIOS-ELETRONICOS-CONTROLE-ESPECIAL.md` | RDC ANVISA 1.000/2025 — Notificações de Receita, Receitas de Controle Especial e Receitas sujeitas à retenção em meio eletrônico (SNCR); altera as Portarias SVS/MS 344/1998 e 6/1999 e as RDC 58/2007 e 11/2011; texto compilado com as alterações das RDC 1.028/2026 e 1.046/2026 | ~474 |
 | `RDC-ANVISA-1028-2026-ALTERA-RDC-1000-2025-SNCR.md` | RDC ANVISA 1.028/2026 — altera os arts. 5º e 16 da RDC 1.000/2025 (SNCR disponível até 30/09/2026) | ~92 |
 | `RDC-ANVISA-1046-2026-ALTERA-RDC-1000-2025-PRAZO-SNCR.md` | RDC ANVISA 1.046/2026 — nova redação do art. 18 da RDC 1.000/2025 (receitas de controle especial e sujeitas à retenção sem numeração do SNCR até 03/03/2027; numeração obrigatória a partir de 04/03/2027) | ~86 |
-| `RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE.md` | RDC ANVISA 36/2013 — Ações para a segurança do paciente em serviços de saúde: Núcleo de Segurança do Paciente (NSP), Plano de Segurança do Paciente (PSP) e notificação de eventos adversos (óbito em até 72 horas); texto original do Saúde Legis, sem a alteração do art. 12 pela RDC 53/2013 | ~237 |
-| `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.md` | RDC ANVISA 53/2013 — Nova redação do art. 12 da RDC 36/2013 (180 dias para NSP e PSP; 210 dias para a notificação mensal de eventos adversos) | ~80 |
+| `RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE.md` | RDC ANVISA 36/2013 — Ações para a segurança do paciente em serviços de saúde: NSP, PSP e notificação de eventos adversos (v2.0: texto compilado da AnvisaLegis, art. 12 com a redação da RDC 53/2013) | ~241 |
+| `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.md` | RDC ANVISA 53/2013 — Nova redação do art. 12 da RDC 36/2013 (prazos do NSP e do PSP); revogada pela RDC 292/2019, com a alteração mantida no texto da RDC 36/2013 | ~91 |
 | `RDC-ANVISA-657-2022-SAMD.md` | RDC ANVISA 657/2022 — SaMD | ~315 |
-| `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` | RDC ANVISA 50/2002 — Regulamento técnico de projetos físicos de estabelecimentos assistenciais de saúde (52 tabelas de ambientes; redação original do Saúde Legis, sem as alterações das RDC 307/2002, 51/2011 e 920/2024, que estão nesta pasta) | ~6030 |
+| `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` | RDC ANVISA 50/2002 — Regulamento técnico de projetos físicos de estabelecimentos assistenciais de saúde (v2.0: texto compilado da AnvisaLegis, com as RDC 307/2002, 38/2008, 51/2011 e 918/2024 e as notas sobre a RDC 920/2024 e o hospital-dia; 45 tabelas e o diagrama das atribuições) | ~5866 |
 | `RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.md` | RDC ANVISA 63/2011 — Boas práticas de funcionamento dos serviços de saúde | ~439 |
 | `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md` | RDC ANVISA 7/2010 — Requisitos mínimos para funcionamento de UTI (v2.0: texto compilado da AnvisaLegis, com as RDC 26/2012 e 137/2017) | ~917 |
 | `RDC-ANVISA-26-2012-ALTERA-RDC-7-2010-UTI.md` | RDC ANVISA 26/2012 — Altera a RDC 7/2010 (equipe mínima da UTI, art. 14) | ~102 |
