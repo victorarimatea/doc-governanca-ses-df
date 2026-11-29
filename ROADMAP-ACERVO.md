@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v1.8 — 2026-11-29
+**Versão:** v1.10 — 2026-11-29
 **Mantenedor:** victorarimatea
 
 ---
@@ -134,6 +134,34 @@ Completa os temas com cobertura fraca e acrescenta normas transversais de gestã
 | R4-09 | Plano Plurianual 2024-2027 do DF — programa da saúde | 5 | A3 | Liga o PDS e a PAS ao orçamento | `07-instrumentos-planejamento/PPA-DF-2024-2027-SAUDE.md` | Transcrita em 29/11/2026, como recorte da "Lei do PPA atualizada" da SEEC (lei e Programa Temático 6202); a revisão do Decreto nº 47.723/2025 transcrita à parte (recorte do Programa 6202) |
 | R4-10 | Relatório Anual de Gestão da SES-DF mais recente | 5 | A3 | Fecha o ciclo PDS, PAS e RAG | `07-instrumentos-planejamento/RAG-SESDF-2025.md` | Adiada por decisão do Victor (29/11/2026): os RAGs vão compor uma série histórica (P-19), sem prioridade agora. O RAG 2024 (358 páginas) já está guardado na `00-entrada`; o RAG 2025 foi aprovado pelo CSDF (Resolução nº 678/2026) e aguarda publicação |
 | R4-11 | Atos que alteram normas da Onda 3 e não estão incorporados ao texto: RDC ANVISA nº 307/2002, 51/2011 e 920/2024 (RDC 50/2002); RDC nº 26/2012 e 137/2017 (RDC 7/2010); Resolução CFM nº 2.448/2025 e a decisão do Processo nº 1017752-74.2026.4.01.3400 (Res. CFM 2.147/2016); Resoluções CFM nº 2.132/2015 e 2.139/2016 (Res. CFM 2.110/2014) | 4 | B1, C3, D4 | As fontes usadas trazem a redação original (Saúde Legis) ou só anotam a alteração | uma transcrição por ato, nas pastas `04-resolucoes-anvisa/` e `03-resolucoes-cfm/` | Concluída em 29/11/2026: RDC 7/2010 refeita do texto compilado da AnvisaLegis (v2.0); transcritas as RDC 26/2012, 137/2017, 307/2002, 51/2011 e 920/2024 e as Resoluções CFM 2.448/2025, 2.132/2015 e 2.139/2016. RDC 50/2002 refeita do texto compilado da AnvisaLegis (v2.0) no mesmo dia, depois que o Victor enviou a página impressa pelo iPhone e a busca do portal revelou o registro `seqAto=002`. Sem acesso: o texto da decisão judicial (consulta restrita às partes do processo); as RDC nº 918/2024 e nº 38/2008, que também alteram a RDC 50/2002, transcritas da AnvisaLegis em 29/11/2026 (pendência P-04) |
+## Onda 5 — Busca temática de novembro de 2026
+
+Candidatos do 1º ciclo da busca temática (`revisoes/BUSCA-TEMATICA-2026-11-29.md`) aprovados em bloco pelo Victor em 29/11/2026, mais o N81 do IMDRF (P-14) e as portarias da SES-DF da P-13.
+
+| ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
+|---|---|---|---|---|---|---|
+| R5-01 | Portaria GM/MS nº 12.301/2026 — Política Nacional de Informação e Saúde Digital | 2 | F2, F5, F3 | Política nova; consolida RNDS e CPF | `03-portarias-ministeriais/PORTARIA-GMMS-12301-2026-POLITICA-NACIONAL-DE-INFORMACAO-E-SAUDE-DIGITAL.md` | Aprovada |
+| R5-02 | Portaria GM/MS nº 11.527/2026 — Política Nacional de Qualidade e Segurança do Paciente | 2 | E4 | E4 só tem RDCs | `03-portarias-ministeriais/PORTARIA-GMMS-11527-2026-POLITICA-NACIONAL-DE-QUALIDADE-E-SEGURANCA-DO-PACIENTE.md` | Aprovada |
+| R5-03 | Decreto federal nº 12.560/2025 — RNDS e Plataformas SUS Digital | 1 | F5, F2 | Base legal da RNDS | `01-legislacao-federal/DECRETO-FEDERAL-12560-2025-RNDS.md` | Aprovada |
+| R5-04 | Lei nº 15.233/2025 — Programa Agora Tem Especialistas | 1 | B1, C1, A4 | Base legal do programa | `01-legislacao-federal/LEI-FEDERAL-15233-2025-AGORA-TEM-ESPECIALISTAS.md` | Aprovada |
+| R5-05 | Portaria GM/MS nº 7.266/2025 — Programa Agora Tem Especialistas | 2 | B1, C1, A4 | Regulamento do programa | `03-portarias-ministeriais/PORTARIA-GMMS-7266-2025-AGORA-TEM-ESPECIALISTAS.md` | Aprovada |
+| R5-06 | Portaria GM/MS nº 11.952/2026 — Modelo de Informação do Conjunto Mínimo de Dados | 2 | F5 | Modelo de dados da RNDS | `03-portarias-ministeriais/PORTARIA-GMMS-11952-2026-CONJUNTO-MINIMO-DE-DADOS.md` | Aprovada; conferir antes se a PRC 1 compilada já traz |
+| R5-07 | Resolução CFM nº 2.471/2026 — sedação em regime ambulatorial | 3 | E5, E4 | Requisitos de infraestrutura e segurança | `03-resolucoes-cfm/RESOLUCAO-CFM-2471-2026-SEDACAO-AMBULATORIAL.md` | Aprovada |
+| R5-08 | Resolução CFM nº 2.473/2026 — Comissões de Ética Médica | 3 | D4, A2 | Funcionamento das comissões nos hospitais | `03-resolucoes-cfm/RESOLUCAO-CFM-2473-2026-COMISSOES-DE-ETICA-MEDICA.md` | Aprovada |
+| R5-09 | Lei nº 15.352/2026 — ANPD como agência reguladora | 1 | F3 | Arranjo institucional da LGPD | `01-legislacao-federal/LEI-FEDERAL-15352-2026-ANPD-AGENCIA-REGULADORA.md` | Aprovada |
+| R5-10 | Resolução CFM nº 2.472/2026 — especialidades e áreas de atuação | 3 | D3, D4 | Base para escalas e residência | `03-resolucoes-cfm/RESOLUCAO-CFM-2472-2026-ESPECIALIDADES-MEDICAS.md` | Aprovada |
+| R5-11 | IMDRF/SaMD WG/N90 FINAL:2026 — planos predeterminados de mudança (par EN/PT) | 4 | F4 | Complementa o N81 | `05-referencias-internacionais/IMDRF-SAMD-PCCP-2026-EN.md` e `-PT.md` | Aprovada; download depende do portal do IMDRF |
+| R5-12 | IMDRF/SaMD WG/N81 FINAL:2025 — caracterização de software médico e risco específico (par EN/PT) | 4 | F4 | Complementa o N12 | `05-referencias-internacionais/IMDRF-SAMD-SOFTWARE-SPECIFIC-RISK-2025-EN.md` e `-PT.md` | PDF recebido do Victor em 29/11/2026 (47 páginas, 16.161 palavras), guardado na `00-entrada` |
+| R5-13 | Portaria SES-DF nº 269/2024 — acrescenta o Anexo VII à Portaria 1.321/2018 | 3 | B6, C1 | Ato alterador de norma do acervo | `02-legislacao-distrital/PORTARIA-SESDF-269-2024-ALTERA-PORTARIA-1321-2018.md` | DODF nº 107/2024 baixado (p. 7) |
+| R5-14 | Portaria SES-DF nº 365/2024 — composição do Grupo Condutor Distrital da RUE | 3 | A2, B2 | Correlata ao Anexo II da Portaria 188/2026 | `02-legislacao-distrital/PORTARIA-SESDF-365-2024-GRUPO-CONDUTOR-RUE.md` | DODF nº 157/2024 baixado (p. 6) |
+| R5-15 | Portaria SES-DF nº 47/2014 — vinculação de gestantes (revogada pela 1.321/2018) | 3 | B6 | Histórico | `02-legislacao-distrital/PORTARIA-SESDF-47-2014-VINCULACAO-GESTANTES.md` | DODF nº 53/2014, Seção I, baixado |
+| R5-16 | Portaria SES-DF nº 773/2018 — atenção ambulatorial secundária (revogada pela 632/2025) | 3 | B1, C1 | Histórico | `02-legislacao-distrital/PORTARIA-SESDF-773-2018-ATENCAO-AMBULATORIAL-SECUNDARIA.md` | DODF nº 149/2018 baixado (p. 12) |
+| R5-17 | Portaria SES-DF nº 132/2020 — atenção ambulatorial (revogada pela 632/2025) | 3 | B1, C1 | Histórico | `02-legislacao-distrital/PORTARIA-SESDF-132-2020-ATENCAO-AMBULATORIAL.md` | DODF nº 40/2020 baixado (p. 3) |
+
+Achado para a revisão: o texto compilado da PRC 2 no acervo não traz os Anexos XLV e XLVI (R5-01 e R5-02); conferir de novo quando o Saúde Legis atualizar.
+
+---
+
 ## Trilhas permanentes
 
 As ondas trazem normas novas. As trilhas cuidam do que já está no acervo e do que muda fora dele; não terminam, rodam em ciclos.
@@ -176,9 +204,7 @@ Lista única do que ficou aberto, de qualquer onda ou trilha. Cada item sai daqu
 | P-06 | Normas que dependem do SINJ-DF (salvar pelo iPhone): Lei distrital 5.321/2014 (Código de Saúde, texto compilado); Instrução Normativa SES/DF 01/2023 e Portaria SES/DF 513/2022 (transcritas em maio de 2026, sem endereço exato nem conferência); vigência das portarias SES/DF transcritas do SINJ em outubro e novembro de 2026 (próximo ciclo M-03) | Victor | v1.38.0 |
 | P-11 | Fila E2: Deliberação CGSES 33/2014, fluxo, E2-03, E2-04, E2-16, E2-12 (contrato) e E2-17 (protocolo) | Fontes indicadas pelo Victor | v1.21.0; Fase 9 do WORKFLOW |
 | P-12 | Plano de Ação Regional da RUE 2023–2026, citado no PDS 2024-2027: não está publicado nos portais da SES-DF (busca de 29/11/2026). O endereço exato do PAR 2018 foi achado e registrado | Victor pedir o arquivo à área da RUE ou ao Grupo Condutor Distrital | v1.25.0 |
-| P-23 | Aprovar em bloco os candidatos do 1º ciclo da busca temática (`revisoes/BUSCA-TEMATICA-2026-11-29.md`), sobretudo os 8 de prioridade alta | Victor | v1.44.0 |
 | P-13 | Portarias SES-DF 269/2024, 365/2024, 47/2014, 773/2018 e 132/2020: edições do Diário Oficial do DF baixadas em 29/11/2026 (download aprovado pelo Victor; DODF nº 107/2024 p. 7, nº 157/2024 p. 6, nº 53/2014 Seção I, nº 149/2018 p. 12 e nº 40/2020 p. 3), guardadas na `00-entrada`. Transcrição na Onda 5 (§DODF da skill) | Claude | v1.22.0 |
-| P-14 | Documento IMDRF/SaMD WG/N81 FINAL:2025, aprovado para o acervo em 29/11/2026 (par EN/PT). O portal do IMDRF não respondeu ao download automatizado (nem do computador do Victor) | Victor salvar o PDF na `00-entrada`: https://www.imdrf.org/sites/default/files/2025-01/IMDRF_SaMD%20WG_Software-Specific%20Risk_N81%20Final_0.pdf | v1.38.0 |
 | P-15 | Abas do painel do guia (a linha desatualizada da Fase 3 do `WORKFLOW-ESPECIFICACAO.md` foi corrigida em 29/11/2026) | Victor dizer quais abas e de qual painel | sessões anteriores |
 | P-17 | SHA-256 dos PDFs-fonte guardados fora da `00-entrada` (72 documentos, a maioria na pasta da base normativa no Drive) e PDF-fonte dos que não têm | Conectar a pasta "PROJETO - BASE NORMATIVA E DOCUMENTAL" à sessão, ou mover os PDFs para a `00-entrada` | v1.39.0 |
 | P-19 | Série histórica dos Relatórios Anuais de Gestão da SES-DF (RAG 2024 em diante, depois os anteriores), para análise panorâmica ao longo dos anos | Sem prioridade agora (decisão do Victor, 29/11/2026) | v1.40.0 |
