@@ -26,7 +26,7 @@ fidelidade, rastreabilidade e reprodutibilidade.
 ```
 governanca-ses-df/
 ├── WORKFLOW-ESPECIFICACAO.md          Especificação técnica do pipeline de transcrição (v1.2)
-├── ROADMAP-ACERVO.md                  Objetivo do acervo, definição de completo, fila de normas por onda, trilhas permanentes e pendências abertas (v1.3)
+├── ROADMAP-ACERVO.md                  Objetivo do acervo, definição de completo, fila de normas por onda, trilhas permanentes e pendências abertas (v1.4)
 ├── REVISAO-CONTROLE.md                Controle de revisão: versão, PDF-fonte, SHA-256 e vigência de cada documento (Trilha M, M-01)
 ├── assets/                            Imagens recortadas dos documentos, uma pasta por id_documento (piloto da Trilha I)
 ├── 01-legislacao-federal/             Leis e decretos federais (25 documentos)
