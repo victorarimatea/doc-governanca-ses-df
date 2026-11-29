@@ -2,6 +2,29 @@
 
 ---
 
+## v1.18.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 1 do roadmap) e correção de fonte
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou o PDF da Lei distrital 5.321/2014 salvo do Jusbrasil, já que o SINJ-DF não abre, e informou que o PDF da Lei Orgânica do DF veio do portal do Senado.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.md` (R1-06): texto integral, 91 páginas, 29.147 palavras, conferência palavra a palavra sem diferença. Status "Conversão Completa com ressalva": fonte não oficial (Jusbrasil, cópia do texto compilado do SINJ-DF), conferida com a cópia oficial da SEJUS-DF (SINJ-DF, 12/10/2022), cujas palavras estão todas na transcrição.
+
+### Arquivos atualizados
+- `02-legislacao-distrital/LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.md`: fonte externa corrigida para o portal do Senado (www2.senado.leg.br).
+- `README.md`: v1.17.0 → v1.18.0; pasta 02 com 28 documentos.
+- `INDICE.md`: linha nova; total de 110 para 111 arquivos.
+- `ROADMAP-ACERVO.md`: R1-06 como "Transcrita"; fontes de R1-05 e R1-06 atualizadas.
+
+### Pendências
+- Trocar a fonte da Lei 5.321/2014 pelo texto do SINJ-DF quando o site abrir (no Jusbrasil, a redação revogada só aparece riscada em três títulos).
+- Endereços completos das páginas do Senado (Lei Orgânica) e do Jusbrasil (Lei 5.321/2014).
+- Itens do SINJ-DF ainda sem PDF: R1-14 e R1-15.
+
+---
+
 ## v1.17.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documento (Onda 1 do roadmap)

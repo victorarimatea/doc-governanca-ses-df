@@ -9,7 +9,7 @@ data_publicacao: '1993-06-09'
 idioma: Português (Brasil)
 status_documental: 'Vigente — texto atualizado pela CLDF com as Emendas à Lei Orgânica nºs 1 a 133 e decisões em ação direta de inconstitucionalidade até 08/01/2025; no Capítulo II, alteração mais recente anotada: Emenda à Lei Orgânica nº 130, de 25/04/2024; alterações posteriores a 08/01/2025 não verificadas'
 arquivo_original: LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.pdf
-fonte_externa: https://legislacao.cl.df.gov.br/Legislacao/buscarLei-1835!buscarLei.action
+fonte_externa: https://www2.senado.leg.br (cópia do PDF da CLDF; endereço completo não registrado no PDF)
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 ---
@@ -28,14 +28,14 @@ versao_transcricao: '1.0'
 | Idioma | Português (Brasil) |
 | Número de Páginas | 160 |
 | Nome do Arquivo Original | LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.pdf |
-| Link Externo de Acesso | https://legislacao.cl.df.gov.br/Legislacao/buscarLei-1835!buscarLei.action |
+| Link Externo de Acesso | https://www2.senado.leg.br (cópia do PDF da CLDF; endereço completo não registrado no PDF) |
 | Versão da Transcrição | 1.0 |
 
 ---
 
 # Observações da Conversão
 
-- **Fonte:** PDF da Lei Orgânica do Distrito Federal publicado pela Câmara Legislativa do Distrito Federal (texto atualizado com as Emendas à Lei Orgânica nºs 1 a 133 e as decisões em ação direta de inconstitucionalidade até 08/01/2025), gerado no Microsoft Word em 19/05/2025 (metadados do arquivo). Enviado pelo Victor em 29/11/2026, porque o SINJ-DF não abriu (erro de certificado do site). O mesmo texto está no sistema de legislação da CLDF (endereço do Link Externo). É texto de consulta, não o fac-símile do DODF.
+- **Fonte:** PDF da Lei Orgânica do Distrito Federal publicado pela Câmara Legislativa do Distrito Federal (texto atualizado com as Emendas à Lei Orgânica nºs 1 a 133 e as decisões em ação direta de inconstitucionalidade até 08/01/2025), gerado no Microsoft Word em 19/05/2025 (metadados do arquivo). Baixado pelo Victor do portal do Senado Federal (www2.senado.leg.br) e enviado em 29/11/2026, porque o SINJ-DF não abriu (erro de certificado do site). O mesmo texto está no sistema de legislação da CLDF (https://legislacao.cl.df.gov.br/Legislacao/buscarLei-1835!buscarLei.action). É texto de consulta, não o fac-símile do DODF.
 - **Publicação:** a frase final do documento informa a publicação no Diário Oficial do Distrito Federal de 9/6/1993, Suplemento especial; o preâmbulo traz a data de promulgação, 8 de junho de 1993.
 - **Recorte:** o PDF traz a Lei Orgânica inteira (160 páginas). Foram transcritos o título do documento, a nota de atualização da página 1, o título do Título VI e o Capítulo II (Da Saúde), arts. 204 a 216, nas páginas 98 a 104 do PDF. O Capítulo I do Título VI (arts. 200 a 203, disposições gerais e seguridade social) e o restante da Lei Orgânica não foram transcritos.
 - **Método:** extração por linhas com PyMuPDF (`get_text("dict")`). Parágrafo novo identificado pelo recuo da primeira linha; linhas de texto justificado partidas pelo extrator (inciso XXV do art. 207 e art. 214) reunidas pela altura na página. Hífen no fim da linha é hífen real ("infecto-contagiosa", "hospitais-dia"). Cabeçalho "CÂMARA LEGISLATIVA DO DISTRITO FEDERAL", logotipo e número de página retirados. Títulos pela estratégia D11; sem marcadores de página. Negrito de "Art. N." não reproduzido.

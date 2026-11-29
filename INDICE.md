@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 110 (102 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos)
+**Total de arquivos:** 111 (103 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos)
 
 ---
 
@@ -35,12 +35,13 @@
 
 ---
 
-## 02-legislacao-distrital/ (27 documentos)
+## 02-legislacao-distrital/ (28 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
+| `LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.md` | Lei distrital 5.321/2014 — Código de Saúde do DF (272 artigos: vigilância ambiental, epidemiológica, sanitária e de saúde do trabalhador, estabelecimentos, licença sanitária). Título III (infrações e processo administrativo) revogado pela Lei 5.547/2015; alteração mais recente anotada: Lei 6.345/2019. Fonte não oficial (Jusbrasil, cópia do texto compilado do SINJ-DF), conferida com a cópia da SEJUS-DF | ~2.933 |
 | `LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.md` | Lei Orgânica do DF (1993) — Capítulo II do Título VI (Da Saúde), arts. 204 a 216: SUS no DF, competências, saúde mental, saúde do trabalhador, Conferência, Conselho e Conselhos Regionais de Saúde (art. 215) e financiamento; texto da CLDF atualizado até a Emenda à Lei Orgânica nº 133 (08/01/2025) | ~253 |
 | `LEI-DISTRITAL-GDF-7215-2023-TELEMEDICINA-DF.md` | Lei GDF 7.215/2023 — Telemedicina DF | ~126 |
 | `PORTARIA-SESDF-513-2022-SERVICO-TELEMEDICINA-DF.md` | Portaria SESDF 513/2022 — Serviço de Telemedicina DF | ~132 |
