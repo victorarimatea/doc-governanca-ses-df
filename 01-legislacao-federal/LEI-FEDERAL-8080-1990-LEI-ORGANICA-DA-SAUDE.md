@@ -11,7 +11,7 @@ status_documental: Vigente — texto compilado do Planalto em 29/11/2026, com al
 arquivo_original: LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l8080.htm
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.0'
+versao_transcricao: '1.1'
 ---
 
 # Ficha Técnica Documental
@@ -29,7 +29,7 @@ versao_transcricao: '1.0'
 | Número de Páginas | 39 |
 | Nome do Arquivo Original | LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.pdf |
 | Link Externo de Acesso | https://www.planalto.gov.br/ccivil_03/leis/l8080.htm |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -41,6 +41,7 @@ versao_transcricao: '1.0'
 - **Texto compilado:** traz as redações anteriores riscadas, seguidas da redação vigente e da nota de alteração; 27 trechos riscados. Alteração mais recente anotada: Lei nº 15.471, de 2026.
 - **Conferência:** palavra a palavra, o PDF (sem o quadro de topo) e a transcrição têm 11.279 palavras cada, sem nenhuma faltando ou sobrando.
 - **Recorte anterior:** substitui o recorte do art. 19 previsto no item E2-14 da Fase 9 do `WORKFLOW-ESPECIFICACAO.md`.
+- **Correção na versão 1.1 (29/11/2026):** 5 caracteres da página (travessões e aspas curvas, gravados pelo Planalto em Windows-1252 numa página que se declara ISO-8859-1) tinham ficado como caracteres de controle invisíveis; foram trocados por – “ ” ‘ ’. Nenhuma palavra mudou.
 
 ---
 
@@ -142,7 +143,7 @@ X - o incremento, em sua área de atuação, do desenvolvimento científico e te
 
 XI - a formulação e execução da política de sangue e seus derivados.
 
-XII  a formulação e a execução da política de informação e assistência toxicológica e de logística de antídotos e medicamentos utilizados em intoxicações. (Incluído pela Lei nº 14.715, de 2023)
+XII – a formulação e a execução da política de informação e assistência toxicológica e de logística de antídotos e medicamentos utilizados em intoxicações. (Incluído pela Lei nº 14.715, de 2023)
 
 XIII - a formulação e a execução de instrumentos de políticas públicas para o Ceis, como o uso do poder de compra do SUS, o financiamento, a regulação, o desenvolvimento científico, tecnológico e industrial e outros incentivos. (Incluído pela Lei nº 15.471, de 2026)
 
@@ -216,11 +217,11 @@ XII - capacidade de resolução dos serviços em todos os níveis de assistênci
 
 XIII - organização dos serviços públicos de modo a evitar duplicidade de meios para fins idênticos.
 
-XIV  organização de atendimento público específico e especializado para mulheres e vítimas de violência doméstica em geral, que garanta, entre outros, atendimento, acompanhamento psicológico e cirurgias plásticas reparadoras, em conformidade com a Lei n~~º~~ 12.845, de 1~~º~~ de agosto de 2013. (Redação dada pela Lei nº 13.427, de 2017)
+XIV – organização de atendimento público específico e especializado para mulheres e vítimas de violência doméstica em geral, que garanta, entre outros, atendimento, acompanhamento psicológico e cirurgias plásticas reparadoras, em conformidade com a Lei n~~º~~ 12.845, de 1~~º~~ de agosto de 2013. (Redação dada pela Lei nº 13.427, de 2017)
 
-XV  proteção integral dos direitos humanos de todos os usuários e especial atenção à identificação de maus-tratos, de negligência e de violência sexual praticados contra crianças e adolescentes. (Incluído pela Lei nº 14.679, de 2023)
+XV – proteção integral dos direitos humanos de todos os usuários e especial atenção à identificação de maus-tratos, de negligência e de violência sexual praticados contra crianças e adolescentes. (Incluído pela Lei nº 14.679, de 2023)
 
-XVI  atenção humanizada. (Incluído pela Lei nº 15.126, de 2025)
+XVI – atenção humanizada. (Incluído pela Lei nº 15.126, de 2025)
 
 Parágrafo único. Para os efeitos do inciso XIV do caput deste artigo, as mulheres vítimas de qualquer tipo de violência têm o direito de serem acolhidas e atendidas nos serviços de saúde prestados no âmbito do SUS, na rede própria ou conveniada, em local e ambiente que garantam sua privacidade e restrição do acesso de terceiros não autorizados pela paciente, em especial o do agressor. (Incluído pela Lei nº 14.847, de 2024)
 
@@ -584,7 +585,7 @@ Art. 19-L. (VETADO) (Incluído pela Lei nº 11.108, de 2005)
 
 (Incluído pela Lei nº 12.401, de 2011)
 
-DA ASSISTÊNCIA TERAPÊUTICA E DA INCORPORAÇÃO DE TECNOLOGIA EM SAÚDE
+DA ASSISTÊNCIA TERAPÊUTICA E DA INCORPORAÇÃO DE TECNOLOGIA EM SAÚDE”
 
 Art. 19-M. A assistência terapêutica integral a que se refere a alínea d do inciso I do art. 6o consiste em: (Incluído pela Lei nº 12.401, de 2011)
 

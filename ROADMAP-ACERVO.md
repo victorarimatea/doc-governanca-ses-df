@@ -101,11 +101,11 @@ Fecha a camada 4 (regulação profissional e sanitária) de D3, D4, B1 e E4, hoj
 
 | ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
 |---|---|---|---|---|---|---|
-| R3-01 | Lei nº 3.268/1957 — Conselhos de Medicina | 1 | D4 | Citada por 12 obras | `01-legislacao-federal/LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA.md` | Identificada |
-| R3-02 | Decreto nº 44.045/1958 — Regulamenta a Lei nº 3.268/1957 | 2 | D4 | Citado por 12 obras | `01-legislacao-federal/DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957.md` | Identificada |
-| R3-03 | Lei nº 12.842/2013 — Ato Médico | 1 | D4 | Citada por 6 obras | `01-legislacao-federal/LEI-FEDERAL-12842-2013-ATO-MEDICO.md` | Identificada |
-| R3-04 | Lei nº 7.498/1986 — Exercício da enfermagem | 1 | D4 | Enfermagem sem nenhuma norma | `01-legislacao-federal/LEI-FEDERAL-7498-1986-EXERCICIO-DA-ENFERMAGEM.md` | Identificada |
-| R3-05 | Decreto nº 94.406/1987 — Regulamenta a Lei nº 7.498/1986 | 2 | D4 | Enfermagem sem nenhuma norma | `01-legislacao-federal/DECRETO-FEDERAL-94406-1987-REGULAMENTA-LEI-7498-1986.md` | Identificada |
+| R3-01 | Lei nº 3.268/1957 — Conselhos de Medicina | 1 | D4 | Citada por 12 obras | `01-legislacao-federal/LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA.md` | Transcrita (alterações até 2026, inclusive Lei nº 15.527/2026) |
+| R3-02 | Decreto nº 44.045/1958 — Regulamenta a Lei nº 3.268/1957 | 2 | D4 | Citado por 12 obras | `01-legislacao-federal/DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957.md` | Transcrita (Regulamento reescrito em boa parte pelo Decreto nº 10.911/2021) |
+| R3-03 | Lei nº 12.842/2013 — Ato Médico | 1 | D4 | Citada por 6 obras | `01-legislacao-federal/LEI-FEDERAL-12842-2013-ATO-MEDICO.md` | Transcrita |
+| R3-04 | Lei nº 7.498/1986 — Exercício da enfermagem | 1 | D4 | Enfermagem sem nenhuma norma | `01-legislacao-federal/LEI-FEDERAL-7498-1986-EXERCICIO-DA-ENFERMAGEM.md` | Transcrita |
+| R3-05 | Decreto nº 94.406/1987 — Regulamenta a Lei nº 7.498/1986 | 2 | D4 | Enfermagem sem nenhuma norma | `01-legislacao-federal/DECRETO-FEDERAL-94406-1987-REGULAMENTA-LEI-7498-1986.md` | Transcrita |
 | R3-06 | Resolução COFEN nº 564/2017 — Código de Ética dos Profissionais de Enfermagem | 4 | D4 | Enfermagem sem nenhuma norma | pasta nova de conselhos profissionais (a definir) | Identificada |
 | R3-07 | Resolução CFM nº 2.147/2016 — Diretores técnicos, diretores clínicos e chefias de serviço | 4 | D4, B1 | Base do guia dos diretores hospitalares | `03-resolucoes-cfm/RESOLUCAO-CFM-2147-2016-DIRETORES-TECNICOS-E-CLINICOS.md` | Identificada |
 | R3-08 | Resolução CFM nº 2.156/2016 — Critérios de admissão e alta em UTI | 4 | C3, B1 | Giro de leitos de UTI; liga-se à Portaria SES-DF nº 510/2025 | `03-resolucoes-cfm/RESOLUCAO-CFM-2156-2016-ADMISSAO-E-ALTA-EM-UTI.md` | Identificada |
@@ -114,8 +114,8 @@ Fecha a camada 4 (regulação profissional e sanitária) de D3, D4, B1 e E4, hoj
 | R3-11 | RDC ANVISA nº 50/2002 — Infraestrutura física de estabelecimentos de saúde | 4 | B1 | Camada 4 vazia em B1 | `04-resolucoes-anvisa/RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` | Identificada; conferir vigência |
 | R3-12 | RDC ANVISA nº 63/2011 — Boas práticas de funcionamento de serviços de saúde | 4 | E4 | E4 tem duas obras | `04-resolucoes-anvisa/RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.md` | Identificada |
 | R3-13 | RDC ANVISA nº 7/2010 — Unidades de terapia intensiva | 4 | B1, C3 | UTI sem norma sanitária no acervo | `04-resolucoes-anvisa/RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md` | Identificada; conferir alterações |
-| R3-14 | Lei nº 6.932/1981 — Residência médica | 1 | D3 | D3 tem uma obra | `01-legislacao-federal/LEI-FEDERAL-6932-1981-RESIDENCIA-MEDICA.md` | Identificada |
-| R3-15 | Lei nº 11.788/2008 — Estágios | 1 | D3 | Citada por 2 obras | `01-legislacao-federal/LEI-FEDERAL-11788-2008-ESTAGIOS.md` | Identificada |
+| R3-14 | Lei nº 6.932/1981 — Residência médica | 1 | D3 | D3 tem uma obra | `01-legislacao-federal/LEI-FEDERAL-6932-1981-RESIDENCIA-MEDICA.md` | Transcrita (alterações até 2026) |
+| R3-15 | Lei nº 11.788/2008 — Estágios | 1 | D3 | Citada por 2 obras | `01-legislacao-federal/LEI-FEDERAL-11788-2008-ESTAGIOS.md` | Transcrita |
 
 ## Onda 4 — Complementos
 

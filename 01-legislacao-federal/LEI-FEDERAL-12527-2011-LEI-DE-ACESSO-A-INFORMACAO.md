@@ -11,7 +11,7 @@ status_documental: Vigente — texto compilado do Planalto em 29/11/2026, com al
 arquivo_original: LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.0'
+versao_transcricao: '1.1'
 ---
 
 # Ficha Técnica Documental
@@ -29,7 +29,7 @@ versao_transcricao: '1.0'
 | Número de Páginas | 19 |
 | Nome do Arquivo Original | LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO.pdf |
 | Link Externo de Acesso | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -41,6 +41,7 @@ versao_transcricao: '1.0'
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); CAPÍTULO com `####` e Seção com `#####`, com o nome reunido por travessão (D11). Sem marcadores de página.
 - **Texto compilado:** 1 trecho riscado (redação anterior do art. 12, alterado pela Lei nº 14.129, de 2021); alterações anotadas pelas Leis nºs 14.129/2021, 14.345/2022 e 15.141/2025.
 - **Conferência:** palavra a palavra, o PDF (sem o quadro de topo) e a transcrição têm 6.442 palavras cada, sem nenhuma faltando ou sobrando.
+- **Correção na versão 1.1 (29/11/2026):** 9 caracteres da página (travessões e aspas curvas, gravados pelo Planalto em Windows-1252 numa página que se declara ISO-8859-1) tinham ficado como caracteres de controle invisíveis; foram trocados por – “ ” ‘ ’. Nenhuma palavra mudou.
 
 ---
 
@@ -136,7 +137,7 @@ a) à implementação, acompanhamento e resultados dos programas, projetos e aç
 
 b) ao resultado de inspeções, auditorias, prestações e tomadas de contas realizadas pelos órgãos de controle interno e externo, incluindo prestações de contas relativas a exercícios anteriores.
 
-VIII  (VETADO). (Incluído pela Lei nº 14.345, de 2022)
+VIII – (VETADO). (Incluído pela Lei nº 14.345, de 2022)
 
 § 1º O acesso à informação previsto no caput não compreende as informações referentes a projetos de pesquisa e desenvolvimento científicos ou tecnológicos cujo sigilo seja imprescindível à segurança da sociedade e do Estado.
 
@@ -386,7 +387,7 @@ III - no grau de reservado, das autoridades referidas nos incisos I e II e das q
 
 § 1º A competência prevista nos incisos I e II, no que se refere à classificação como ultrassecreta e secreta, poderá ser delegada pela autoridade responsável a agente público, inclusive em missão no exterior, vedada a subdelegação.
 
-§ 2º A classificação de informação no grau de sigilo ultrassecreto pelas autoridades previstas nas alíneas d e e do inciso I deverá ser ratificada pelos respectivos Ministros de Estado, no prazo previsto em regulamento.
+§ 2º A classificação de informação no grau de sigilo ultrassecreto pelas autoridades previstas nas alíneas “d” e “e” do inciso I deverá ser ratificada pelos respectivos Ministros de Estado, no prazo previsto em regulamento.
 
 § 3º A autoridade ou outro agente público que classificar informação como ultrassecreta deverá encaminhar a decisão de que trata o art. 28 à Comissão Mista de Reavaliação de Informações, a que se refere o art. 35, no prazo previsto em regulamento.
 
@@ -564,17 +565,17 @@ Art. 42. O Poder Executivo regulamentará o disposto nesta Lei no prazo de 180 (
 
 Art. 43. O inciso VI do art. 116 da Lei no 8.112, de 11 de dezembro de 1990, passa a vigorar com a seguinte redação:
 
-Art. 116. ...................................................................
+“Art. 116. ...................................................................
 
 ............................................................................................
 
 VI - levar as irregularidades de que tiver ciência em razão do cargo ao conhecimento da autoridade superior ou, quando houver suspeita de envolvimento desta, ao conhecimento de outra autoridade competente para apuração;
 
-................................................................................. (NR)
+.................................................................................” (NR)
 
 Art. 44. O Capítulo IV do Título IV da Lei nº 8.112, de 1990, passa a vigorar acrescido do seguinte art. 126-A:
 
-Art. 126-A. Nenhum servidor poderá ser responsabilizado civil, penal ou administrativamente por dar ciência à autoridade superior ou, quando houver suspeita de envolvimento desta, a outra autoridade competente para apuração de informação concernente à prática de crimes ou improbidade de que tenha conhecimento, ainda que em decorrência do exercício de cargo, emprego ou função pública.
+“Art. 126-A. Nenhum servidor poderá ser responsabilizado civil, penal ou administrativamente por dar ciência à autoridade superior ou, quando houver suspeita de envolvimento desta, a outra autoridade competente para apuração de informação concernente à prática de crimes ou improbidade de que tenha conhecimento, ainda que em decorrência do exercício de cargo, emprego ou função pública.”
 
 Art. 45. Cabe aos Estados, ao Distrito Federal e aos Municípios, em legislação própria, obedecidas as normas gerais estabelecidas nesta Lei, definir regras específicas, especialmente quanto ao disposto no art. 9º e na Seção II do Capítulo III.
 

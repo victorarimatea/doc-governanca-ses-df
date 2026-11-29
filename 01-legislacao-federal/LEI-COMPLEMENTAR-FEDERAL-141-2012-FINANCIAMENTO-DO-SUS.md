@@ -11,7 +11,7 @@ status_documental: Vigente — texto compilado do Planalto em 29/11/2026, com al
 arquivo_original: LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/LCP/Lcp141.htm
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.0'
+versao_transcricao: '1.1'
 ---
 
 # Ficha Técnica Documental
@@ -29,7 +29,7 @@ versao_transcricao: '1.0'
 | Número de Páginas | 21 |
 | Nome do Arquivo Original | LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.pdf |
 | Link Externo de Acesso | https://www.planalto.gov.br/ccivil_03/leis/LCP/Lcp141.htm |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -40,6 +40,7 @@ versao_transcricao: '1.0'
 - **Retirado do corpo:** quadro de topo do Planalto.
 - **Texto compilado:** 2 trechos riscados; alterações anotadas até a Lei Complementar nº 234, de 2026.
 - **Conferência:** palavra a palavra, o PDF (sem o quadro de topo) e a transcrição têm 6.412 palavras cada, sem nenhuma faltando ou sobrando.
+- **Correção na versão 1.1 (29/11/2026):** 12 caracteres da página (travessões e aspas curvas, gravados pelo Planalto em Windows-1252 numa página que se declara ISO-8859-1) tinham ficado como caracteres de controle invisíveis; foram trocados por – “ ” ‘ ’. Nenhuma palavra mudou.
 
 ---
 
@@ -105,9 +106,9 @@ XI - ações de apoio administrativo realizadas pelas instituições públicas d
 
 XII - gestão do sistema público de saúde e operação de unidades prestadoras de serviços públicos de saúde.
 
-XIII  custeio e investimento em hospitais universitários federais, inclusive por meio de entidade pública responsável por sua administração, desde que as despesas sejam aprovadas pelo Ministério da Saúde e estejam de acordo com as diretrizes das demais determinações previstas nesta Lei Complementar. (Incluído pela Lei Complementar nº 209, de 2024)
+XIII – custeio e investimento em hospitais universitários federais, inclusive por meio de entidade pública responsável por sua administração, desde que as despesas sejam aprovadas pelo Ministério da Saúde e estejam de acordo com as diretrizes das demais determinações previstas nesta Lei Complementar. (Incluído pela Lei Complementar nº 209, de 2024)
 
-XIV  custeio e investimento relacionados aos atendimentos pré-hospitalares realizados pelos corpos de bombeiros militares dos Estados e do Distrito Federal, para fins da destinação das emendas parlamentares relativas às ações e serviços públicos de saúde, desde que cumpridos os requisitos a serem definidos pelo Poder Executivo e que as despesas sejam aprovadas pelo Ministério da Saúde e estejam de acordo com as diretrizes das demais determinações previstas nesta Lei Complementar. (Incluído pela Lei Complementar nº 234, de 2026)
+XIV – custeio e investimento relacionados aos atendimentos pré-hospitalares realizados pelos corpos de bombeiros militares dos Estados e do Distrito Federal, para fins da destinação das emendas parlamentares relativas às ações e serviços públicos de saúde, desde que cumpridos os requisitos a serem definidos pelo Poder Executivo e que as despesas sejam aprovadas pelo Ministério da Saúde e estejam de acordo com as diretrizes das demais determinações previstas nesta Lei Complementar. (Incluído pela Lei Complementar nº 234, de 2026)
 
 Art. 4o Não constituirão despesas com ações e serviços públicos de saúde, para fins de apuração dos percentuais mínimos de que trata esta Lei Complementar, aquelas decorrentes de:
 
@@ -131,9 +132,9 @@ IX - obras de infraestrutura, ainda que realizadas para beneficiar direta ou ind
 
 X - ações e serviços públicos de saúde custeados com recursos distintos dos especificados na base de cálculo definida nesta Lei Complementar ou vinculados a fundos específicos distintos daqueles da saúde.
 
-XI  remuneração de pessoal ativo e inativo dos hospitais universitários federais ou de entidade pública responsável por sua administração. (Incluído pela Lei Complementar nº 209, de 2024)
+XI – remuneração de pessoal ativo e inativo dos hospitais universitários federais ou de entidade pública responsável por sua administração. (Incluído pela Lei Complementar nº 209, de 2024)
 
-XII  remuneração de pessoal ativo e inativo dos corpos de bombeiros militares dos Estados e do Distrito Federal, além das decorrentes de custeio e de investimento nessas instituições que não se enquadrem nas condições previstas no inciso XIV do caput do art. 3° desta Lei Complementar. (Incluído pela Lei Complementar nº 234, de 2026)
+XII – remuneração de pessoal ativo e inativo dos corpos de bombeiros militares dos Estados e do Distrito Federal, além das decorrentes de custeio e de investimento nessas instituições que não se enquadrem nas condições previstas no inciso XIV do caput do art. 3° desta Lei Complementar. (Incluído pela Lei Complementar nº 234, de 2026)
 
 #### CAPÍTULO III — DA APLICAÇÃO DE RECURSOS EM AÇÕES E SERVIÇOS PÚBLICOS DE SAÚDE
 
@@ -151,15 +152,15 @@ Art. 5o A União aplicará, anualmente, em ações e serviços públicos de saú
 
 § 5o (VETADO).
 
-~~Art. 6o Os Estados e o Distrito Federal aplicarão, anualmente, em ações e serviços públicos de saúde, no mínimo, 12% (doze por cento) da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam o art. 157, a alínea a do inciso I e o inciso II do caput do art. 159, todos da Constituição Federal, deduzidas as parcelas que forem transferidas aos respectivos Municípios.~~
+~~Art. 6o Os Estados e o Distrito Federal aplicarão, anualmente, em ações e serviços públicos de saúde, no mínimo, 12% (doze por cento) da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam o art. 157, a alínea “a” do inciso I e o inciso II do caput do art. 159, todos da Constituição Federal, deduzidas as parcelas que forem transferidas aos respectivos Municípios.~~
 
-Art. 6º Os Estados e o Distrito Federal aplicarão, anualmente, em ações e serviços públicos de saúde, no mínimo 12% (doze por cento) da arrecadação dos impostos a que se refere o art. 155, dos recursos de que tratam o art. 157 e a alínea a do inciso I e o inciso II do caput do art. 159 e da receita distribuída aos Estados e ao Distrito Federal, no exercício de sua competência estadual, referente ao imposto de que trata o art. 156-A, todos da Constituição Federal, deduzidas as parcelas que forem transferidas aos respectivos Municípios. (Redação dada pela Lei Complementar nº 227, de 2026)
+Art. 6º Os Estados e o Distrito Federal aplicarão, anualmente, em ações e serviços públicos de saúde, no mínimo 12% (doze por cento) da arrecadação dos impostos a que se refere o art. 155, dos recursos de que tratam o art. 157 e a alínea “a” do inciso I e o inciso II do caput do art. 159 e da receita distribuída aos Estados e ao Distrito Federal, no exercício de sua competência estadual, referente ao imposto de que trata o art. 156-A, todos da Constituição Federal, deduzidas as parcelas que forem transferidas aos respectivos Municípios. (Redação dada pela Lei Complementar nº 227, de 2026)
 
 Parágrafo único. (VETADO).
 
-~~Art. 7o Os Municípios e o Distrito Federal aplicarão anualmente em ações e serviços públicos de saúde, no mínimo, 15% (quinze por cento) da arrecadação dos impostos a que se refere o art. 156 e dos recursos de que tratam o art. 158 e a alínea b do inciso I do caput e o § 3º do art. 159, todos da Constituição Federal.~~
+~~Art. 7o Os Municípios e o Distrito Federal aplicarão anualmente em ações e serviços públicos de saúde, no mínimo, 15% (quinze por cento) da arrecadação dos impostos a que se refere o art. 156 e dos recursos de que tratam o art. 158 e a alínea “b” do inciso I do caput e o § 3º do art. 159, todos da Constituição Federal.~~
 
-Art. 7º Os Municípios e o Distrito Federal aplicarão, anualmente, em ações e serviços públicos de saúde, no mínimo 15% (quinze por cento) da arrecadação dos impostos a que se refere o art. 156, dos recursos de que tratam o art. 158 e a alínea b do inciso I do caput e o § 3º do art. 159 e da receita distribuída aos Municípios e ao Distrito Federal, no exercício de sua competência municipal, referente ao imposto de que trata o art. 156-A, todos da Constituição Federal. (Redação dada pela Lei Complementar nº 227, de 2026)
+Art. 7º Os Municípios e o Distrito Federal aplicarão, anualmente, em ações e serviços públicos de saúde, no mínimo 15% (quinze por cento) da arrecadação dos impostos a que se refere o art. 156, dos recursos de que tratam o art. 158 e a alínea “b” do inciso I do caput e o § 3º do art. 159 e da receita distribuída aos Municípios e ao Distrito Federal, no exercício de sua competência municipal, referente ao imposto de que trata o art. 156-A, todos da Constituição Federal. (Redação dada pela Lei Complementar nº 227, de 2026)
 
 Parágrafo único. (VETADO).
 
