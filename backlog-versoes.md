@@ -2,6 +2,23 @@
 
 ---
 
+## v1.28.0 — 2026-11-29
+
+**Tipo de alteração:** Planejamento (roadmap v0.6)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu incluir no roadmap a revisão periódica do acervo, a vigilância do panorama normativo por tarefa agendada e a guarda das imagens dos documentos.
+
+### Arquivos atualizados
+- `ROADMAP-ACERVO.md`: v0.5 → v0.6; trilhas permanentes M (revisão e vigilância, M-01 a M-05) e I (imagens dos documentos, I-01 a I-03).
+- `README.md`: v1.27.0 → v1.28.0.
+
+### Pendências
+- M-01: criar o controle de revisão antes de agendar qualquer tarefa.
+- I-02: piloto de imagens no Plano de Ação Regional da RUE e no Relatório de Gestão do IgesDF; M-02: piloto de revisão na PAS 2026 (v1.1).
+
+---
+
 ## v1.27.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documento (Onda 2, E2-11)
