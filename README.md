@@ -29,6 +29,7 @@ governanca-ses-df/
 ├── ROADMAP-ACERVO.md                  Objetivo do acervo, definição de completo, fila de normas por onda, trilhas permanentes e pendências abertas (v1.5)
 ├── TAXONOMIA.md                       Taxonomia de gestão em saúde: temas, regras de classificação e de evolução, propostas e histórico (v1.1, 30 temas)
 ├── taxonomia-temas.yml                Taxonomia em formato de dados (eixos, códigos, slugs e descrições)
+├── AUTONOMIA.md                       Política de autonomia do Claude e caixa de decisões (v1.0)
 ├── REVISAO-CONTROLE.md                Controle de revisão: versão, PDF-fonte, SHA-256 e vigência de cada documento (Trilha M, M-01)
 ├── assets/                            Imagens com informação dos documentos, uma pasta por id_documento (critério de guarda da Trilha I)
 ├── revisoes/                          Relatórios da Trilha M: busca temática mensal e revisão semanal
