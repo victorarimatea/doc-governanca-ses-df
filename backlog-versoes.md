@@ -2,6 +2,23 @@
 
 ---
 
+## v1.40.0 — 2026-11-29
+
+**Tipo de alteração:** Onda 4, pendência P-16 (R4-09 e R4-10)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu a P-16. Mesmo ramo do PR #2 (`pendencias-p03`).
+
+### R4-09 — PPA 2024–2027 do DF
+- `07-instrumentos-planejamento/PPA-DF-2024-2027-SAUDE.md`: recorte da "Lei do PPA 2024-2027 Atualizada" da Secretaria de Economia (566 páginas, atualizada até o Decreto nº 46.611/2024): capa e texto da Lei distrital nº 7.378/2023 e o Programa Temático 6202 – Saúde em Movimento do Anexo II (objetivos O254 a O260, com caracterização, metas, indicadores e ações). 12.826 palavras, 0 faltando ou sobrando.
+- `02-legislacao-distrital/DECRETO-DISTRITAL-47723-2025-REVISAO-PPA-SAUDE.md`: texto do Decreto nº 47.723/2025 e as alterações do Programa 6202 no Anexo Único (inclusões, exclusões e alterações de metas, indicadores e ações, com pares "DE:"/"PARA:"), que não estão na versão atualizada da SEEC.
+- Conversor novo para os relatórios do sistema de planejamento do GDF: o PDF desenha a grade de todas as páginas sobreposta, então as colunas vêm do cabeçalho e cada indicador é delimitado pelos quatro anos do "Índice desejado".
+
+### R4-10 — Relatório Anual de Gestão
+- O RAG 2025 da SES-DF foi aprovado pelo Conselho de Saúde do DF (Resolução nº 678, de 22/09/2026), mas não está publicado no portal InfoSaúde nem na página de RAG da SES-DF (busca de 29/11/2026). O mais recente publicado é o RAG 2024 (358 páginas, Word, 13,9 MB; aprovado pela Resolução CSDF nº 649/2025), guardado na `00-entrada` com a resolução. Decisão pendente (P-16): transcrever o RAG 2024 ou esperar o RAG 2025.
+
+---
+
 ## v1.39.0 — 2026-11-29
 
 **Tipo de alteração:** Pendências do roadmap, na ordem (P-03 em diante); controle de revisão (M-01); itens da Onda 4

@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v1.2 — 2026-11-29
+**Versão:** v1.3 — 2026-11-29
 **Mantenedor:** victorarimatea
 
 ---
@@ -131,8 +131,8 @@ Completa os temas com cobertura fraca e acrescenta normas transversais de gestã
 | R4-06 | Lei nº 14.063/2020 — Assinaturas eletrônicas | 1 | E2 | Citada por 3 obras | `01-legislacao-federal/LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS.md` | Transcrita em 29/11/2026 (Planalto) |
 | R4-07 | Lei nº 14.133/2021 — Licitações e contratos administrativos | 1 | A6 | Citada por 3 obras | `01-legislacao-federal/LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.md` | Transcrita em 29/11/2026 (Planalto; texto compilado até a Lei 15.471/2026) |
 | R4-08 | Lei nº 13.460/2017 — Direitos do usuário dos serviços públicos | 1 | F3 | Ouvidoria e participação do usuário | `01-legislacao-federal/LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS.md` | Transcrita em 29/11/2026 (Planalto) |
-| R4-09 | Plano Plurianual 2024-2027 do DF — programa da saúde | 5 | A3 | Liga o PDS e a PAS ao orçamento | `07-instrumentos-planejamento/PPA-DF-2024-2027-SAUDE.md` | Localizada: Lei distrital nº 7.378, de 29/12/2023 (PPA 2024–2027), PDF no portal da Secretaria de Economia (`economia.df.gov.br/documents/d/seec/ppa-2024-2027-gdf-1-pdf`) |
-| R4-10 | Relatório Anual de Gestão da SES-DF mais recente | 5 | A3 | Fecha o ciclo PDS, PAS e RAG | `07-instrumentos-planejamento/RAG-SESDF-2025.md` | Localizar |
+| R4-09 | Plano Plurianual 2024-2027 do DF — programa da saúde | 5 | A3 | Liga o PDS e a PAS ao orçamento | `07-instrumentos-planejamento/PPA-DF-2024-2027-SAUDE.md` | Transcrita em 29/11/2026, como recorte da "Lei do PPA atualizada" da SEEC (lei e Programa Temático 6202); a revisão do Decreto nº 47.723/2025 transcrita à parte (recorte do Programa 6202) |
+| R4-10 | Relatório Anual de Gestão da SES-DF mais recente | 5 | A3 | Fecha o ciclo PDS, PAS e RAG | `07-instrumentos-planejamento/RAG-SESDF-2025.md` | Em espera: o RAG 2025 foi aprovado pelo Conselho de Saúde do DF (Resolução nº 678, de 22/09/2026), mas ainda não está publicado; o mais recente publicado é o RAG 2024 (358 páginas), guardado na `00-entrada` |
 | R4-11 | Atos que alteram normas da Onda 3 e não estão incorporados ao texto: RDC ANVISA nº 307/2002, 51/2011 e 920/2024 (RDC 50/2002); RDC nº 26/2012 e 137/2017 (RDC 7/2010); Resolução CFM nº 2.448/2025 e a decisão do Processo nº 1017752-74.2026.4.01.3400 (Res. CFM 2.147/2016); Resoluções CFM nº 2.132/2015 e 2.139/2016 (Res. CFM 2.110/2014) | 4 | B1, C3, D4 | As fontes usadas trazem a redação original (Saúde Legis) ou só anotam a alteração | uma transcrição por ato, nas pastas `04-resolucoes-anvisa/` e `03-resolucoes-cfm/` | Concluída em 29/11/2026: RDC 7/2010 refeita do texto compilado da AnvisaLegis (v2.0); transcritas as RDC 26/2012, 137/2017, 307/2002, 51/2011 e 920/2024 e as Resoluções CFM 2.448/2025, 2.132/2015 e 2.139/2016. RDC 50/2002 refeita do texto compilado da AnvisaLegis (v2.0) no mesmo dia, depois que o Victor enviou a página impressa pelo iPhone e a busca do portal revelou o registro `seqAto=002`. Sem acesso: o texto da decisão judicial (consulta restrita às partes do processo); as RDC nº 918/2024 e nº 38/2008, que também alteram a RDC 50/2002, transcritas da AnvisaLegis em 29/11/2026 (pendência P-04) |
 ## Trilhas permanentes
 
@@ -183,7 +183,7 @@ Lista única do que ficou aberto, de qualquer onda ou trilha. Cada item sai daqu
 | P-13 | Portarias candidatas: GM/MS 269/2024, 47/2014, 773/2018, 132/2020 e 365/2024 | Decidir entrada na Onda 4 | v1.22.0 |
 | P-14 | Documento IMDRF/SaMD WG/N81 FINAL:2025 (caracterização de risco de software médico), que complementa o N12 | Decidir entrada na Onda 4 | v1.38.0 |
 | P-15 | Abas do painel do guia (a linha desatualizada da Fase 3 do `WORKFLOW-ESPECIFICACAO.md` foi corrigida em 29/11/2026) | Victor dizer quais abas e de qual painel | sessões anteriores |
-| P-16 | Itens restantes da Onda 4: R4-09 (PPA 2024–2027, Lei distrital 7.378/2023, já localizada) e R4-10 (Relatório Anual de Gestão mais recente da SES-DF) | Transcrição | v1.0 do roadmap |
+| P-16 | R4-10: transcrever o RAG 2024 (358 páginas, já publicado) ou esperar a publicação do RAG 2025 (aprovado pelo CSDF em 22/09/2026) | Victor decidir | v1.0 do roadmap |
 | P-17 | SHA-256 dos PDFs-fonte guardados fora da `00-entrada` (72 documentos, a maioria na pasta da base normativa no Drive) e PDF-fonte dos que não têm | Conectar a pasta "PROJETO - BASE NORMATIVA E DOCUMENTAL" à sessão, ou mover os PDFs para a `00-entrada` | v1.39.0 |
 
 ---

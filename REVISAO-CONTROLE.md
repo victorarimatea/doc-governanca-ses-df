@@ -6,7 +6,7 @@
 
 ---
 
-Uma linha por documento do acervo (166 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
+Uma linha por documento do acervo (168 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
 
 | Coluna | Conteúdo |
 |---|---|
@@ -50,6 +50,7 @@ Uma linha por documento do acervo (166 linhas, inclusive a nota comparativa do P
 ## 02-legislacao-distrital/
 
 | Documento | Versão | Transcrito em | Skill | PDF-fonte | Vigência conferida em | Próxima revisão |
+| `DECRETO-DISTRITAL-47723-2025-REVISAO-PPA-SAUDE` | 1.0 | 2026-11-29 | v1.7–v1.10 | `DECRETO-DISTRITAL-47723-2025-REVISAO-PPA-SAUDE.pdf` · 1.021 KB · `ad49163b148de670` | 2026-11-29 | 2027-05-29 |
 |---|---|---|---|---|---|---|
 | `DECRETO-DISTRITAL-34276-2013-REGULAMENTA-LAI-DF` | 1.0 | 2026-11-29 | v1.7–v1.10 | `DECRETO-DISTRITAL-34276-2013-REGULAMENTA-LAI-DF.pdf` · 361 KB · `ad60fa0be7859dfc` | 2026-11-29 | 2027-05-29 |
 | `DECRETO-DISTRITAL-37515-2016-GESTAO-REGIONAL-DA-SAUDE` | 1.0 | 2026-11-29 | v1.7–v1.10 | `DECRETO-DISTRITAL-37515-2016-GESTAO-REGIONAL-DA-SAUDE.pdf` · 295 KB · `68223aef497ffca7` | 2026-11-29 | 2027-05-29 |
@@ -206,6 +207,7 @@ Uma linha por documento do acervo (166 linhas, inclusive a nota comparativa do P
 ## 07-instrumentos-planejamento/
 
 | Documento | Versão | Transcrito em | Skill | PDF-fonte | Vigência conferida em | Próxima revisão |
+| `PPA-DF-2024-2027-SAUDE` | 1.0 | 2026-11-29 | v1.7–v1.10 | `PPA-DF-2024-2027-SAUDE.pdf` · 24.052 KB · `09629c651f5d9ef4` | 2026-11-29 | 2027-02-28 |
 |---|---|---|---|---|---|---|
 | `PAS-SESDF-2026` | 2.1 | 2026-11-29 | v1.7–v1.10 | `PAS-SESDF-2026.pdf` · 2.339 KB · `7d28527381f932db` | não se aplica | — |
 | `PDS-SESDF-2024-2027-COMPARATIVO-VERSOES` | None | None | v1.7–v1.10 | fora da `00-entrada` | não se aplica | — |

@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 174 (165 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + REVISAO-CONTROLE + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Total de arquivos:** 176 (167 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + REVISAO-CONTROLE + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -51,7 +51,7 @@
 
 ---
 
-## 02-legislacao-distrital/ (50 documentos)
+## 02-legislacao-distrital/ (51 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
@@ -107,6 +107,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PORTARIA-SESDF-55-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO.md` | Portaria SES-DF 55/2024 — Protocolos de Acolhimento e Classificação de Risco (revogada pela Portaria 434/2024; registro histórico, texto do SINJ-DF em HTML) | ~127 |
 | `PORTARIA-SESDF-570-2020-TRANSFERENCIAS-INTER-HOSPITALARES.md` | Portaria SES-DF 570/2020 — Transferências inter-hospitalares pelo CRDF (revogada pela Portaria 839/2020) | ~104 |
 | `PORTARIA-SESDF-839-2020-REVOGA-PORTARIA-570-2020.md` | Portaria SES-DF 839/2020 — Revoga a Portaria 570/2020 | ~75 |
+| `DECRETO-DISTRITAL-47723-2025-REVISAO-PPA-SAUDE.md` | Decreto distrital 47.723/2025 — revisão do PPA 2024–2027 (recorte: alterações do Programa Temático 6202 – Saúde em Movimento) | ~382 |
 
 ---
 
@@ -221,7 +222,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 07-instrumentos-planejamento/ (3 documentos + 1 nota comparativa)
+## 07-instrumentos-planejamento/ (4 documentos + 1 nota comparativa)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -229,6 +230,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PDS-SESDF-2024-2027-REVISAO-2-2025.md` | **Plano Distrital de Saúde 2024-2027 — Revisão 2/2025 (versão vigente publicada, v3.0 do controle de versões, 231 páginas)**: análise situacional, eixos, diretrizes, objetivos, metas e indicadores (capítulo V), gestão do plano; Anexos I (inclusões de 2024), II (revisão de 17 indicadores para 2025) e III (2 indicadores novos do "Agora Tem Especialistas"). Não inclui a revisão para 2026 (Deliberação nº 02/2026) | ~6900 |
 | `PDS-SESDF-2024-2027-REVISADO-2025.md` | PDS 2024-2027, rascunho de março de 2025 da versão 2.0 (230 páginas). **Substituído** pela Revisão 2/2025; guardado como registro histórico | ~6950 |
 | `PDS-SESDF-2024-2027-COMPARATIVO-VERSOES.md` | Nota comparativa (não é transcrição): versões e aprovações do PDS 2024-2027, composição da versão intermediária de maio de 2025 ("pós-aprovação do CG"), divergências entre o rascunho de março de 2025 e a Revisão 2/2025 e alterações propostas para 2026 no Catálogo de Indicadores PDS (dez/2025), com a transcrição do trecho do Catálogo | ~370 |
+| `PPA-DF-2024-2027-SAUDE.md` | PPA 2024–2027 do DF (Lei distrital 7.378/2023, texto atualizado pela SEEC até dez/2024): texto da lei e Programa Temático 6202 – Saúde em Movimento | ~1035 |
 
 > **Nota de numeração:** a categoria recebeu o número `07` (não `06`) para
 > reservar a posição correta na sequência resultante da futura correção da
