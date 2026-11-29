@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 153 (145 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF e 1 da RDC ANVISA nº 50/2002)
+**Total de arquivos:** 161 (153 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF e 1 da RDC ANVISA nº 50/2002)
 
 ---
 
@@ -133,7 +133,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 03-resolucoes-cfm/ (17 documentos)
+## 03-resolucoes-cfm/ (20 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -154,10 +154,13 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RESOLUCAO-CFM-2147-2016-DIRETORES-TECNICOS-E-CLINICOS.md` | Resolução CFM 2.147/2016 — Diretores técnicos, diretores clínicos e chefias de serviço (modificada pela Res. 2.448/2025, com dispositivos suspensos por decisão judicial de 2026, riscados como no PDF do CFM) | ~330 |
 | `RESOLUCAO-CFM-2156-2016-ADMISSAO-E-ALTA-EM-UTI.md` | Resolução CFM 2.156/2016 — Critérios de admissão e alta em UTI (prioridades 1 a 5) | ~196 |
 | `RESOLUCAO-CFM-2228-2019-REVOGA-RES-2227-2018.md` | Resolução CFM 2.228/2019 — Revoga a Res. 2.227/2018 (telemedicina) e restabelece a Res. 1.643/2002 | ~106 |
+| `RESOLUCAO-CFM-2132-2015-ALTERA-ART-23-RES-2110-2014.md` | Resolução CFM 2.132/2015 — Alterava o art. 23 da Res. 2.110/2014 (revogada pela Res. 2.139/2016) | ~110 |
+| `RESOLUCAO-CFM-2139-2016-ALTERA-ART-23-RES-2110-2014.md` | Resolução CFM 2.139/2016 — Nova redação do art. 23 da Res. 2.110/2014 (óbito no atendimento pré-hospitalar) e revogação da Res. 2.132/2015 | ~107 |
+| `RESOLUCAO-CFM-2448-2025-AUDITORIA-MEDICA.md` | Resolução CFM 2.448/2025 — Ato médico de auditoria; altera a Res. 2.147/2016 (19 dispositivos suspensos por liminar de 2026, riscados como no PDF do CFM) | ~250 |
 
 ---
 
-## 04-resolucoes-anvisa/ (9 documentos)
+## 04-resolucoes-anvisa/ (14 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -167,9 +170,14 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE.md` | RDC ANVISA 36/2013 — Ações para a segurança do paciente em serviços de saúde: Núcleo de Segurança do Paciente (NSP), Plano de Segurança do Paciente (PSP) e notificação de eventos adversos (óbito em até 72 horas); texto original do Saúde Legis, sem a alteração do art. 12 pela RDC 53/2013 | ~237 |
 | `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.md` | RDC ANVISA 53/2013 — Nova redação do art. 12 da RDC 36/2013 (180 dias para NSP e PSP; 210 dias para a notificação mensal de eventos adversos) | ~80 |
 | `RDC-ANVISA-657-2022-SAMD.md` | RDC ANVISA 657/2022 — SaMD | ~315 |
-| `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` | RDC ANVISA 50/2002 — Regulamento técnico de projetos físicos de estabelecimentos assistenciais de saúde (52 tabelas de ambientes; redação original do Saúde Legis, sem as alterações das RDC 307/2002, 51/2011 e 920/2024) | ~6030 |
+| `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` | RDC ANVISA 50/2002 — Regulamento técnico de projetos físicos de estabelecimentos assistenciais de saúde (52 tabelas de ambientes; redação original do Saúde Legis, sem as alterações das RDC 307/2002, 51/2011 e 920/2024, que estão nesta pasta) | ~6030 |
 | `RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.md` | RDC ANVISA 63/2011 — Boas práticas de funcionamento dos serviços de saúde | ~439 |
-| `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md` | RDC ANVISA 7/2010 — Requisitos mínimos para funcionamento de UTI (redação original do Saúde Legis, sem as alterações das RDC 26/2012 e 137/2017) | ~923 |
+| `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md` | RDC ANVISA 7/2010 — Requisitos mínimos para funcionamento de UTI (v2.0: texto compilado da AnvisaLegis, com as RDC 26/2012 e 137/2017) | ~917 |
+| `RDC-ANVISA-26-2012-ALTERA-RDC-7-2010-UTI.md` | RDC ANVISA 26/2012 — Altera a RDC 7/2010 (equipe mínima da UTI, art. 14) | ~102 |
+| `RDC-ANVISA-137-2017-ALTERA-ART-13-RDC-7-2010.md` | RDC ANVISA 137/2017 — Altera o art. 13 da RDC 7/2010 (títulos do RT e dos coordenadores) | ~90 |
+| `RDC-ANVISA-307-2002-ALTERA-RDC-50-2002.md` | RDC ANVISA 307/2002 — Altera o Regulamento Técnico da RDC 50/2002 (considerações e itens das Partes I a III, com tabelas) | ~749 |
+| `RDC-ANVISA-51-2011-ANALISE-DE-PROJETOS-FISICOS.md` | RDC ANVISA 51/2011 — Análise, avaliação e aprovação de projetos físicos de estabelecimentos de saúde no SNVS; revoga os itens 1.2.2.1, 1.3 e 1.6 da RDC 50/2002 e a RDC 189/2003 | ~324 |
+| `RDC-ANVISA-920-2024-ATENCAO-OBSTETRICA-E-NEONATAL.md` | RDC ANVISA 920/2024 — Funcionamento dos serviços de atenção obstétrica e neonatal (texto republicado); altera os itens obstétricos e neonatais da RDC 50/2002 e revoga a RDC 36/2008 | ~867 |
 
 ---
 
@@ -251,6 +259,6 @@ Artigos e literatura técnica, por tema. Formato conforme a licença: transcriç
 
 ---
 
-> **Nota:** 145 documentos transcritos e publicados, organizados por categoria. Os PDFs originais ficam na pasta compartilhada de normas do Google Drive, com o mesmo nome-base de cada Markdown.
+> **Nota:** 153 documentos transcritos e publicados, organizados por categoria. Os PDFs originais ficam na pasta compartilhada de normas do Google Drive, com o mesmo nome-base de cada Markdown.
 
 *Mantido por victorarimatea — DTD/SETIS/SES-DF*

@@ -2,6 +2,35 @@
 
 ---
 
+## v1.34.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documentos (R4-11) e revisão
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu o passo seguinte proposto ao fim da Onda 3: tratar os atos que alteram normas da onda e não estavam incorporados ao texto.
+
+### Fonte nova
+- **AnvisaLegis** (anvisalegis.datalegis.net), base oficial de normas da ANVISA: traz a situação do ato ("Vigente", "Vigente com Alterações", "Alterador"), a linha de publicação no DOU e, para atos alterados, o texto compilado com "(Redação dada pela …)". Passa a ser a fonte preferida para RDCs. Limite: atos ainda não processados (RDC 50/2002 e 307/2002) aparecem sem texto.
+
+### Arquivos incluídos (8)
+- `04-resolucoes-anvisa/`: RDC 26/2012 e 137/2017 (alteram a RDC 7/2010), RDC 51/2011 e 920/2024 (AnvisaLegis) e RDC 307/2002 (Saúde Legis, 22 tabelas).
+- `03-resolucoes-cfm/`: Resoluções CFM 2.448/2025 (auditoria médica, 19 trechos riscados por suspensão judicial), 2.132/2015 (revogada) e 2.139/2016.
+- Todos com conferência palavra a palavra: 0 palavra faltando ou sobrando. PDFs na `00-entrada` com o nome-base.
+
+### Arquivos revistos
+- `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md`: v1.0 → v2.0, refeita do texto compilado da AnvisaLegis (RDC 26/2012 e 137/2017 incorporadas; 5 links "Redações Anteriores" retirados).
+- `RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.md`: v1.0 → v1.1, DOU de 28/11/2011 e situação "Vigente" conferidos na AnvisaLegis.
+- `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md`: v1.0 → v1.1, observação ligada às RDC alteradoras.
+- `RESOLUCAO-CFM-2147-2016-…` e `RESOLUCAO-CFM-2110-2014-…`: nota de ligação às resoluções alteradoras (texto inalterado; versão mantida).
+- `INDICE.md` (153 documentos), `README.md` (v1.33.0 → v1.34.0), `ROADMAP-ACERVO.md` (v0.7 → v0.8; R4-11 concluído; M-03 cita a AnvisaLegis).
+
+### Pendências
+- RDC 50/2002: texto compilado oficial (tentar a AnvisaLegis de novo mais tarde, ou o Victor baixar o `RDC_50_2002_COMP.pdf` do portal da ANVISA pelo navegador).
+- Decisão liminar do Processo nº 1017752-74.2026.4.01.3400 (suspende dispositivos da Res. CFM 2.448/2025): texto não localizado em fonte pública.
+- Trilha M: a RDC 36/2013 do acervo também está na redação original do Saúde Legis (sem a RDC 53/2013); refazer da AnvisaLegis.
+
+---
+
 ## v1.33.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documentos (Onda 3 do roadmap) e correção de codificação

@@ -2,7 +2,7 @@
 
 **Tipo:** D — Documento
 **ID:** D01
-**Versão:** v1.33.0 — 2026-11-29
+**Versão:** v1.34.0 — 2026-11-29
 **Visibilidade:** Público
 **Mantenedor:** victorarimatea
 
@@ -26,13 +26,13 @@ fidelidade, rastreabilidade e reprodutibilidade.
 ```
 governanca-ses-df/
 ├── WORKFLOW-ESPECIFICACAO.md          Especificação técnica do pipeline de transcrição (v1.1)
-├── ROADMAP-ACERVO.md                  Objetivo do acervo, definição de completo, fila de normas por onda e trilhas permanentes (v0.7)
+├── ROADMAP-ACERVO.md                  Objetivo do acervo, definição de completo, fila de normas por onda e trilhas permanentes (v0.8)
 ├── assets/                            Imagens recortadas dos documentos, uma pasta por id_documento (piloto da Trilha I)
 ├── 01-legislacao-federal/             Leis e decretos federais (19 documentos)
 ├── 02-legislacao-distrital/           Legislação e portarias distritais (50 documentos)
 ├── 03-portarias-ministeriais/         Portarias GM/MS e SAES/MS, portarias de consolidação e resoluções da CIT (23 documentos)
-├── 03-resolucoes-cfm/                 Resoluções CFM (17 documentos)
-├── 04-resolucoes-anvisa/              Resoluções ANVISA/RDC (9 documentos)
+├── 03-resolucoes-cfm/                 Resoluções CFM (20 documentos)
+├── 04-resolucoes-anvisa/              Resoluções ANVISA/RDC (14 documentos)
 ├── 05-referencias-internacionais/     Referências internacionais bilíngues EN+PT (12 documentos)
 ├── 06-resolucoes-conselhos-profissionais/  Resoluções de conselhos profissionais além do CFM — Cofen e outros (1 documento)
 ├── 07-instrumentos-planejamento/      Instrumentos de planejamento estratégico-orçamentário (3 documentos + 1 nota comparativa)
@@ -48,7 +48,7 @@ governanca-ses-df/
 > A correção do `03` duplicado segue registrada como pendência SEV4 no
 > `backlog-versoes.md`, para sessão dedicada.
 
-**Total:** 145 documentos transcritos + 1 nota comparativa (contagem por pasta no `INDICE.md`) | Composição até a v1.14: Fase 1 (17 nacionais) + Fase 2 Tier 1 (10 internacionais) + Referências do projeto Huddle em Rede (10: marco OPEL 2026-2028 do NHS England e quatro artigos de acesso aberto sobre coordenação de transferências e balanceamento de carga, todos EN+PT) + Instrumentos de planejamento (3: PAS 2026; PDS 2024-2027 Revisão 2/2025, vigente; PDS 2024-2027 rascunho de mar/2025, substituído) + Base normativa da RENASES (5, com a Resolução de Consolidação CIT 1/2021) + Portaria de Consolidação nº 1/2017 (1) + Normas distritais do guia "Rotina que Gera Resultado" (18) + Normas do guia "Cuidar, Decidir, Conduzir" (20, em andamento) + Base normativa do CNES (6: Portaria SAS/MS 118/2014, redações original e republicada; Portaria de Consolidação SAES/MS 1/2022; Portarias de origem GM/MS 1.646/2015, GM/MS 2.022/2017 e SAS/MS 511/2000)
+**Total:** 153 documentos transcritos + 1 nota comparativa (contagem por pasta no `INDICE.md`) | Composição até a v1.14: Fase 1 (17 nacionais) + Fase 2 Tier 1 (10 internacionais) + Referências do projeto Huddle em Rede (10: marco OPEL 2026-2028 do NHS England e quatro artigos de acesso aberto sobre coordenação de transferências e balanceamento de carga, todos EN+PT) + Instrumentos de planejamento (3: PAS 2026; PDS 2024-2027 Revisão 2/2025, vigente; PDS 2024-2027 rascunho de mar/2025, substituído) + Base normativa da RENASES (5, com a Resolução de Consolidação CIT 1/2021) + Portaria de Consolidação nº 1/2017 (1) + Normas distritais do guia "Rotina que Gera Resultado" (18) + Normas do guia "Cuidar, Decidir, Conduzir" (20, em andamento) + Base normativa do CNES (6: Portaria SAS/MS 118/2014, redações original e republicada; Portaria de Consolidação SAES/MS 1/2022; Portarias de origem GM/MS 1.646/2015, GM/MS 2.022/2017 e SAS/MS 511/2000)
 
 **PDFs originais:** ficam na pasta compartilhada de normas do Google Drive (preservação para auditoria), com o mesmo nome-base de cada Markdown deste repositório. PDFs recém-baixados entram na subpasta `00-entrada` dessa pasta; ao serem transcritos, recebem o nome-base do Markdown e vão para a subpasta da categoria.
 
