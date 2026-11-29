@@ -2,6 +2,31 @@
 
 ---
 
+## v1.39.0 — 2026-11-29
+
+**Tipo de alteração:** Pendências do roadmap, na ordem (P-03 em diante); controle de revisão (M-01); itens da Onda 4
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor aprovou o PR #1 (mesclado no `main`) e pediu para seguir as pendências na ordem, começando pela P-03. Trabalho no ramo `pendencias-p03`.
+
+### Pendências resolvidas
+- **P-03 (R4-01):** `LEI-FEDERAL-14510-2022-TELESSAUDE.md` (Planalto), que acrescenta o Título III-A (telessaúde) à Lei 8.080/1990 e revoga a Lei 13.989/2020; Lei 13.989/2020 v2.1 com a observação atualizada.
+- **P-04:** `RDC-ANVISA-918-2024-BANCOS-DE-LEITE-HUMANO.md` e `RDC-ANVISA-38-2008-MEDICINA-NUCLEAR-IN-VIVO.md` (AnvisaLegis). As alterações delas já aparecem anotadas no texto compilado da RDC 50/2002, cuja observação foi atualizada.
+- **P-09, em parte (M-01):** `REVISAO-CONTROLE.md`, uma linha por documento (166): versão, data da transcrição, versão da skill, PDF-fonte com tamanho e SHA-256 (94 documentos com o PDF na `00-entrada`), vigência conferida e próxima revisão. M-04 e M-05 continuam na P-09.
+- **P-12, em parte:** endereço exato do PAR RUE 2018 no portal da SES-DF achado; o arquivo de lá tem o mesmo SHA-256 do PDF guardado (`PLANO-ACAO-REGIONAL-RUE-SESDF-2018.md` v1.2). O PAR 2023–2026 não está publicado.
+- **P-15, em parte:** linha da Fase 3 do `WORKFLOW-ESPECIFICACAO.md` atualizada (v1.2).
+- **P-16, em parte (Onda 4):** transcritas do Planalto as Leis 10.216/2001 (R4-02), 6.259/1975 (R4-03), 14.063/2020 (R4-06), 14.133/2021 (R4-07; 41.826 palavras, texto compilado até a Lei 15.471/2026, com a promulgação das partes vetadas) e 13.460/2017 (R4-08); do Saúde Legis, a Resolução CNS 338/2004 (R4-05). A Portaria GM/MS 529/2013 (R4-04) não foi transcrita: foi revogada por consolidação (PRC GM/MS 5/2017, art. 864, XIX) e o texto do PNSP está nos arts. 157 a 166 da PRC 5, já no acervo. R4-09 localizada: PPA 2024–2027 é a Lei distrital nº 7.378/2023.
+- **P-08:** proposta da skill v1.11 mostrada ao Victor para salvar (AnvisaLegis, Saúde Legis compilado ou não, PDFs do CFM, codificação, sinais de problema nas transcrições antigas).
+- Todas as transcrições novas com conferência palavra a palavra: 0 faltando ou sobrando.
+
+### Correções transversais
+- Linha "Conferência" de 38 transcrições: os scripts de montagem trocavam todas as vírgulas da frase por ponto ao formatar o número ("palavra a palavra. o PDF"); pontuação corrigida e scripts ajustados.
+
+### Pendências novas
+- P-17: SHA-256 dos PDFs guardados fora da `00-entrada`.
+
+---
+
 ## v1.38.0 — 2026-11-29
 
 **Tipo de alteração:** Revisão de conformidade (Trilha M, M-02) e conferência de vigência (M-03) das pastas 02 a 05 e das resoluções do CFM; lista única de pendências no roadmap

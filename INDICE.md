@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 168 (159 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + REVISAO-CONTROLE + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Total de arquivos:** 174 (165 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + REVISAO-CONTROLE + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -19,7 +19,7 @@
 
 ---
 
-## 01-legislacao-federal/ (20 documentos)
+## 01-legislacao-federal/ (25 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -43,6 +43,11 @@
 | `DECRETO-FEDERAL-94406-1987-REGULAMENTA-LEI-7498-1986.md` | Decreto 94.406/1987 — Regulamenta a Lei 7.498/1986 (sem alterações) | ~279 |
 | `LEI-FEDERAL-6932-1981-RESIDENCIA-MEDICA.md` | Lei 6.932/1981 — Atividades do médico residente (texto compilado, alterações até 2026) | ~256 |
 | `LEI-FEDERAL-11788-2008-ESTAGIOS.md` | Lei 11.788/2008 — Estágio de estudantes (texto compilado, alterações até a Lei 14.913/2024) | ~274 |
+| `LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA.md` | Lei 10.216/2001 — proteção e direitos das pessoas com transtornos mentais; redireciona o modelo assistencial em saúde mental | ~150 |
+| `LEI-FEDERAL-6259-1975-VIGILANCIA-EPIDEMIOLOGICA.md` | Lei 6.259/1975 — vigilância epidemiológica, Programa Nacional de Imunizações e notificação compulsória | ~164 |
+| `LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS.md` | Lei 14.063/2020 — assinaturas eletrônicas em interações com entes públicos e em questões de saúde | ~301 |
+| `LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.md` | Lei 14.133/2021 — Lei de Licitações e Contratos Administrativos (texto compilado até a Lei 15.471/2026) | ~3297 |
+| `LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS.md` | Lei 13.460/2017 — participação, proteção e defesa dos direitos do usuário dos serviços públicos | ~382 |
 
 ---
 
@@ -105,7 +110,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 03-portarias-ministeriais/ (26 documentos — portarias do Ministério da Saúde, inclusive portarias de consolidação, e resoluções da Comissão Intergestores Tripartite)
+## 03-portarias-ministeriais/ (27 documentos — portarias do Ministério da Saúde, inclusive portarias de consolidação, e resoluções da Comissão Intergestores Tripartite)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -135,6 +140,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PORTARIA-GMMS-1646-2015-INSTITUI-O-CNES.md` | Portaria GM/MS 1.646/2015 — institui o CNES na forma atual, com os considerandos (revogada por consolidação; texto nos arts. 358 a 373 e 384 a 390 da Portaria de Consolidação GM/MS 1/2017) | ~301 |
 | `PORTARIA-GMMS-2022-2017-TIPO-DE-ESTABELECIMENTO-CNES.md` | Portaria GM/MS 2.022/2017, redação republicada — tipo de estabelecimento classificado pelas atividades; anexo com a justificativa, a terminologia de atividades e a tabela de tipos (revogada por consolidação; texto nos arts. 374 a 378 e no Anexo XV da Portaria de Consolidação GM/MS 1/2017) | ~221 |
 | `PORTARIA-GMMS-11211-2026-LISTA-NOTIFICACAO-COMPULSORIA.md` | Portaria GM/MS 11.211/2026 — Lista Nacional de Notificação Compulsória (nova redação do Anexo 1 do Anexo V da PRC GM/MS 4/2017, 66 itens: inclui caxumba e febre do Oropouche, retira a covid-19) e vigilância sentinela (Anexo XLIII da PRC GM/MS 5/2017). Art. 2º, I (caxumba imediata) diverge do Anexo I (semanal) | ~275 |
+| `RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA.md` | Resolução CNS 338/2004 — Política Nacional de Assistência Farmacêutica | ~132 |
 
 ---
 

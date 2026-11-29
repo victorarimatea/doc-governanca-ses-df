@@ -6,7 +6,7 @@
 
 ---
 
-Uma linha por documento do acervo (160 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
+Uma linha por documento do acervo (166 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
 
 | Coluna | Conteúdo |
 |---|---|
@@ -20,6 +20,11 @@ Uma linha por documento do acervo (160 linhas, inclusive a nota comparativa do P
 ## 01-legislacao-federal/
 
 | Documento | Versão | Transcrito em | Skill | PDF-fonte | Vigência conferida em | Próxima revisão |
+| `LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA.pdf` · 22 KB · `318c085762e9c40b` | 2026-11-29 | 2027-05-29 |
+| `LEI-FEDERAL-6259-1975-VIGILANCIA-EPIDEMIOLOGICA` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-FEDERAL-6259-1975-VIGILANCIA-EPIDEMIOLOGICA.pdf` · 30 KB · `0abc018d5b02b561` | 2026-11-29 | 2027-05-29 |
+| `LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS.pdf` · 38 KB · `69a92a185c9e5d74` | 2026-11-29 | 2027-05-29 |
+| `LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.pdf` · 383 KB · `361f23ded04b9071` | 2026-11-29 | 2027-02-28 |
+| `LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS.pdf` · 45 KB · `cbff5d5f8693f1e6` | 2026-11-29 | 2027-05-29 |
 |---|---|---|---|---|---|---|
 | `CONSTITUICAO-FEDERAL-1988-ART-32-DISTRITO-FEDERAL` | 1.0 | 2026-11-29 | v1.7–v1.10 | `CONSTITUICAO-FEDERAL-1988-ART-32-DISTRITO-FEDERAL.pdf` · 1.112 KB · `b46f22e5de3d4115` | 2026-11-29 | 2027-05-29 |
 | `CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE` | 1.0 | 2026-11-29 | v1.7–v1.10 | `CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE.pdf` · 1.112 KB · `b46f22e5de3d4115` | 2026-11-29 | 2027-05-29 |
@@ -100,6 +105,7 @@ Uma linha por documento do acervo (160 linhas, inclusive a nota comparativa do P
 ## 03-portarias-ministeriais/
 
 | Documento | Versão | Transcrito em | Skill | PDF-fonte | Vigência conferida em | Próxima revisão |
+| `RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA` | 1.0 | 2026-11-29 | v1.7–v1.10 | `RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA.pdf` · 26 KB · `075e4e3572aa2de5` | 2026-11-29 | 2027-05-29 |
 |---|---|---|---|---|---|---|
 | `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS` | 2.0 | 2026-11-29 | v1.7–v1.10 | `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS.pdf` · 1.978 KB · `2486c9579b812347` | 2026-11-29 | 2027-02-28 |
 | `PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS` | 1.0 | 2026-11-29 | v1.7–v1.10 | `PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.pdf` · 3.933 KB · `3ef995d976a4b1f2` | 2026-11-29 | 2027-02-28 |
