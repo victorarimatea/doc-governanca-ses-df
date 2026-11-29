@@ -211,7 +211,7 @@ Uma linha por documento do acervo (160 linhas, inclusive a nota comparativa do P
 | Documento | Versão | Transcrito em | Skill | PDF-fonte | Vigência conferida em | Próxima revisão |
 |---|---|---|---|---|---|---|
 | `INFORME-CIT-RENASES-2012-OFICINA-TRIPARTITE` | 1.1 | 2026-10-22 | v1.4 | fora da `00-entrada` | não se aplica | — |
-| `PLANO-ACAO-REGIONAL-RUE-SESDF-2018` | 1.1 | 2026-11-29 | v1.7–v1.10 | `PLANO-ACAO-REGIONAL-RUE-SESDF-2018.pdf` · 1.859 KB · `7a1d6887a67d1ed9` | não se aplica | — |
+| `PLANO-ACAO-REGIONAL-RUE-SESDF-2018` | 1.2 | 2026-11-29 | v1.7–v1.10 | `PLANO-ACAO-REGIONAL-RUE-SESDF-2018.pdf` · 1.859 KB · `7a1d6887a67d1ed9` | não se aplica | — |
 | `RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE` | 1.1 | 2026-11-29 | v1.7–v1.10 | `RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.pdf` · 11.310 KB · `b643353e3973796f` | não se aplica | — |
 
 ## 09-artigos/metodologias-de-gestao/
