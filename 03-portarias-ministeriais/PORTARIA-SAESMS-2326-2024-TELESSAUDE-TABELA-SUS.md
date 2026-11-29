@@ -7,11 +7,11 @@ autor: "Adriano Massuda"
 data_criacao: "2024-12-06"
 data_publicacao: "2024-12-16"
 idioma: "pt-BR"
-status_documental: "Vigente"
+status_documental: "Vigente — sem alteração anotada no Saúde Legis em 29/11/2026"
 arquivo_original: "Portaria SAES MS Nº 2.326, DE 6 DE dezembro DE 2024.pdf"
 fonte_externa: "https://www.in.gov.br/en/web/dou/-/portaria-saes/ms-n-2.326-de-6-de-dezembro-de-2024-601712939"
 data_transcricao: "2026-05-31"
-versao_transcricao: "1.2"
+versao_transcricao: "1.3"
 ---
 
 # Ficha Técnica Documental
@@ -29,13 +29,14 @@ versao_transcricao: "1.2"
 | Número de Páginas | 8 |
 | Nome do Arquivo Original | Portaria SAES MS Nº 2.326, DE 6 DE dezembro DE 2024.pdf |
 | Link Externo de Acesso | https://www.in.gov.br/en/web/dou/-/portaria-saes/ms-n-2.326-de-6-de-dezembro-de-2024-601712939 |
-| Versão da Transcrição | 1.2 |
+| Versão da Transcrição | 1.3 |
 
 ---
 
 # Observações da Conversão
 
 PDF oficial gerado a partir do DOU/Imprensa Nacional, processado localmente. O arquivo contém o texto integral da publicação conforme indicado em seu cabeçalho e rodapé. As 8 páginas referem-se ao PDF processado. Extração por blocos com detecção de estrutura jurídica e reflow intra-bloco. Artefatos de cabeçalho/rodapé DOU filtrados, incluindo linha repetida do título da Portaria. O ANEXO apresenta layout de formulário em duas colunas, convertido para tabelas Markdown por procedimento. Itens dos campos CBO e Família CBO/Categoria foram separados por código identificador via regex. Parágrafos de continuação de Família CBO (fragmentação de página) foram mesclados antes da separação. Identificados 12 procedimentos de Telessaúde (08.04.01.001-3 a 08.04.03.001-4).
+- **Conferência de vigência (versão 1.3, 29/11/2026):** a página da norma no Saúde Legis (https://bvsms.saude.gov.br/bvs/saudelegis/saes/2024/prt2326_16_12_2024.html) não traz nota de alteração, inclusão ou revogação; o texto transcrito não mudou.
 
 ---
 

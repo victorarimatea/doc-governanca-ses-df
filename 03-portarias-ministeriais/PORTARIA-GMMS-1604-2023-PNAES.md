@@ -7,11 +7,11 @@ autor: Ministra de Estado da Saúde
 data_criacao: '2023-10-18'
 data_publicacao: '2023-10-20'
 idioma: Português (Brasil)
-status_documental: Vigente — texto da página do DOU impressa em 20/10/2023 (data do texto); alterações posteriores não verificadas
+status_documental: "Vigente — sem alteração anotada no Saúde Legis em 29/11/2026 (texto da página do DOU impressa em 20/10/2023)"
 arquivo_original: PORTARIA-GMMS-1604-2023-PNAES.pdf
 fonte_externa: https://www.gov.br/saude/pt-br/composicao/saes/legislacao/portaria-gm-ms-no-1-604-de-18-de-outubro-de-2023/view
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.0'
+versao_transcricao: '1.1'
 ---
 
 # Ficha Técnica Documental
@@ -29,7 +29,7 @@ versao_transcricao: '1.0'
 | Número de Páginas | 13 |
 | Nome do Arquivo Original | PORTARIA-GMMS-1604-2023-PNAES.pdf |
 | Link Externo de Acesso | https://www.gov.br/saude/pt-br/composicao/saes/legislacao/portaria-gm-ms-no-1-604-de-18-de-outubro-de-2023/view |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -41,6 +41,7 @@ versao_transcricao: '1.0'
 - **Imagem:** elemento gráfico do portal no rodapé de cada página (13 ocorrências), não transcrito.
 - **Data do texto:** redação do dia da impressão (20/10/2023); alterações posteriores não verificadas.
 - **Conferência:** palavra a palavra, o PDF (sem cabeçalho, rodapé e metadados do DOU) e a transcrição têm o mesmo número de palavras, sem nenhuma faltando ou sobrando. 48 artigos.
+- **Conferência de vigência (versão 1.1, 29/11/2026):** a página da norma no Saúde Legis (https://bvsms.saude.gov.br/bvs/saudelegis/gm/2023/prt1604_20_10_2023.html) não traz nota de alteração, inclusão ou revogação; o texto transcrito não mudou.
 
 ---
 
