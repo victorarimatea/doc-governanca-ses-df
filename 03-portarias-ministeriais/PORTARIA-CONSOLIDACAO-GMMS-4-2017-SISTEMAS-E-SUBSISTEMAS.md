@@ -11,7 +11,7 @@ status_documental: Vigente — texto compilado do Saúde Legis em 29/11/2026, co
 arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0004_03_10_2017.html
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.0'
+versao_transcricao: '1.1'
 temas: [vigilancia-em-saude, cadastros-e-sistemas-de-informacao]
 ---
 
@@ -30,7 +30,7 @@ temas: [vigilancia-em-saude, cadastros-e-sistemas-de-informacao]
 | Número de Páginas | 510 |
 | Nome do Arquivo Original | PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.pdf |
 | Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0004_03_10_2017.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -41,7 +41,7 @@ temas: [vigilancia-em-saude, cadastros-e-sistemas-de-informacao]
 - **Retirado do corpo:** advertência do topo, linha final do Saúde Legis e sumário retrátil "+ SUMÁRIO".
 - **Texto compilado:** 9.708 trechos riscados; alterações anotadas até 24/07/2026.
 - **Tabelas:** 74 tabelas em Markdown.
-- **Imagens:** 2 imagens de conteúdo (prc0004_03_10_2017_37636-2.jpg e 37698-2_0000.png) não foram transcritas nesta versão (pendência de leitura visual). Brasão no topo (não transcrito).
+- **Imagens (v1.1, Trilha I, 29/11/2026):** 2 imagem(ns) de conteúdo baixada(s) do Saúde Legis no formato original e guardada(s) em `assets/PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS/` (648 KB), ligada(s) ao marcador. Texto da figura transcrito por leitura visual em 1; nas demais (1), formulários e quadros extensos, a leitura visual fica pendente na Trilha I. Trechos lidos de imagem ficam fora da conferência palavra a palavra. Brasão no topo (não guardado).
 - **Conferência:** palavra a palavra, PDF e transcrição têm 332.428 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
@@ -6701,7 +6701,13 @@ RICARDO BARROS
 
 ~~ETIQUETA PARA TRANSPORTE~~
 
-> [Imagem identificada — arquivo prc0004_03_10_2017_37636-2.jpg; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0004_03_10_2017_37636-2.jpg; texto da figura transcrito por leitura visual abaixo]
+
+![Formulário VII — Etiqueta para transporte (revogado)](../assets/PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS/figura-1.jpg)
+
+_Texto da figura:_
+
+MINISTÉRIO DA SAÚDE<br>SISTEMA NACIONAL DE TRANSPLANTES<br>ÓRGÃOS PARA<br>TRANSPLANTES<br>CONTÉM:<br>ORIGEM: · DESTINO:<br>RGCT DOADOR:<br>RESPONSÁVEL PELO RECEBIMENTO NO DESTINO:<br>ATENÇÃO – HORÁRIO DA RETIRADA:<br>TEMPO MÁXIMO DE ISQUEMIA FRIA:
 
 (Revogado pela PRT GM/MS n° 8.041 de 25.09.2025)
 
@@ -16302,7 +16308,9 @@ LISTA NACIONAL DE NOTIFICAÇÃO COMPULSÓRIA DE DOENÇAS, AGRAVOS E EVENTOS DE S
 
 FICHA DE NOTIFICAÇÃO COMPULSÓRIA DE VIOLÊNCIA CONTRA A MULHER (E OUTRAS VIOLÊNCIAS INTERPESSOAIS) (Origem: PRT MS/GM 2406/2004, Anexo 1)
 
-> [Imagem identificada — arquivo prc0004_03_10_2017_37698-2_0000.png; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0004_03_10_2017_37698-2_0000.png; texto da figura pendente de leitura visual (Trilha I)]
+
+![Ficha de notificação compulsória de violência contra a mulher (e outras violências interpessoais)](../assets/PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS/figura-2.png)
 
 ### ANEXO 3 DO ANEXO V
 

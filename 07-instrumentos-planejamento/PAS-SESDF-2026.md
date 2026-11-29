@@ -11,7 +11,7 @@ status_documental: "Versão 1.0, aprovada pelo Colegiado de Gestão da SES-DF; a
 arquivo_original: PAS-SESDF-2026.pdf
 fonte_externa: "https://info.saude.df.gov.br/wp-content/uploads/2026/04/PAS_2026_Aprovada_pelo_Colegiado_de_Gestao_SESDF_18.03.2026_Revisado.pdf"
 data_transcricao: "2026-11-29"
-versao_transcricao: "2.1"
+versao_transcricao: "2.2"
 temas: [planejamento-em-saude]
 ---
 
@@ -30,7 +30,7 @@ temas: [planejamento-em-saude]
 | Número de Páginas | 88 |
 | Nome do Arquivo Original | PAS-SESDF-2026.pdf |
 | Link Externo de Acesso | https://info.saude.df.gov.br/wp-content/uploads/2026/04/PAS_2026_Aprovada_pelo_Colegiado_de_Gestao_SESDF_18.03.2026_Revisado.pdf |
-| Versão da Transcrição | 2.1 |
+| Versão da Transcrição | 2.2 |
 
 ---
 
@@ -41,7 +41,7 @@ temas: [planejamento-em-saude]
 - **Método (páginas 12 a 86):** as grades das tabelas foram lidas dos traços desenhados no PDF (colunas e linhas de cada célula, inclusive células mescladas), e cada palavra foi atribuída à célula que a contém. Indicador, ação e atividades que continuam na página seguinte foram reunidos. Palavras que a coluna estreita partiu sem hífen foram reunidas quando a junção forma palavra do próprio documento ou do dicionário ("vinculad" + "a", "Multiprofission" + "ais"); siglas de área partidas no meio também ("GASFUR" + "E", "DGSS" + "AM/GEQSAM"). Hífen no fim da linha é real ("auxílio-moradia"). Páginas 1 a 11, 87 e 88: texto por linhas visuais e tabelas pela mesma leitura de grade; números de nota sobrescritos (¹ ² ³) junto da palavra, e as notas de rodapé logo depois do trecho da página.
 - **Formato (mantidas as adaptações aprovadas em junho):** cada Objetivo Estratégico tem um bloco por indicador, com o contador "(X de N)" no título (D1, D2), e os quatro campos do indicador com os rótulos das colunas do PDF. Os 16 grupos de "Ação vinculada ao OE", rótulo que o documento usa para ações ligadas ao objetivo e não a um indicador, ficam com esse texto como título, sem contador; na v1.0 esse rótulo era tratado como texto de modelo não substituído (AT-001), leitura que não se confirmou. Cada ação vem em negrito com seu número, as atividades em lista e, por ação, as duas áreas responsáveis, com as unidades separadas por ponto e vírgula. Programas de Trabalho pelo §LOA (D4, D7, D8): o programa fica entre crases como está no PDF (a v1.0 trocava hífens por travessões); cada valor da LOA vem com sua fonte (quando há valor regular e valor do FCDF, um por linha); os parágrafos da vinculação ficam separados por quebra de linha; SUBTOTAL em negrito e notas em itálico. Títulos: Eixo `###`, Diretriz `####`, Programas de Trabalho e Objetivo Estratégico `#####`, indicador `######`. Sumário em tabela com âncoras (D3).
 - **Como na fonte:** não existem as Ações 89, 112 e 113; a ação que seria 182 está numerada "540." (página 82); a Ação 26 e as atividades 78 a 80 aparecem duas vezes, nos Objetivos 01 e 02; atividades sem número no Objetivo 19 ("As atividades encontram-se em processo de pactuação…"); "curs" na atividade 339; "a cobertura a cobertura" na meta do indicador 01.1; "Ação vinculad a" na coluna Meta 2026, cortado pela largura da coluna.
-- **Imagens guardadas (Trilha I):** as Figuras 1, 2 e 3 (páginas 7 a 9) estão em `assets/PAS-SESDF-2026/`, extraídas no formato e na resolução originais e ligadas ao corpo depois do marcador. Ficaram de fora a capa (página 1, imagem de página inteira, sem texto extraível), o logotipo do rodapé e as faixas decorativas laterais.
+- **Imagens guardadas (Trilha I):** as Figuras 1, 2 e 3 (páginas 7 a 9) estão em `assets/PAS-SESDF-2026/`, extraídas no formato e na resolução originais e ligadas ao corpo depois do marcador. Ficaram de fora a capa (página 1, imagem de página inteira, sem texto extraível), o logotipo do rodapé e as faixas decorativas laterais. Na v2.2 (29/11/2026), o texto das nove etapas da Figura 1 foi transcrito por leitura visual numa tabela logo abaixo da imagem, pelo critério de guarda de imagens aprovado pelo Victor; fica fora da conferência palavra a palavra.
 - **Conferência:** palavra a palavra (NFC, minúsculas), o PDF tem 32.437 palavras sem números de página; tiradas as 1.124 dos cabeçalhos das tabelas, repetidos em cada página e aqui convertidos em rótulos dos campos, restam 31.313. A transcrição, sem marcadores, imagens, títulos editoriais e rótulos, tem 31.139. A diferença vem toda das palavras e siglas partidas pela coluna e reunidas (82 junções, cada uma troca duas ou três partes por uma palavra) e dos números de nota sobrescritos; não há palavra do PDF faltando.
 
 ---
@@ -266,6 +266,20 @@ d) levantamento das especialidades com maior demanda de regulação para consult
 > [Imagem identificada na página 7 — Figura 1]
 
 ![Figura 1: Trilha Metodológica de Elaboração da Programação Anual de Saúde (PAS) 2026.](../assets/PAS-SESDF-2026/p007-figura-1.png)
+
+_Texto da figura (etapas na ordem numerada):_
+
+| Etapa | Período | Título | Descrição |
+|---|---|---|---|
+| 1 | Junho/25 | Reunião interna de Planejamento | Realizada reunião interna para a estruturação da metodologia de elaboração da PAS 2026. |
+| 2 | Julho/25 | Revisão dos Indicadores | Realizada a revisão dos indicadores do PDS para a vigência 2026. |
+| 3 | Agosto/25 | Recomendações do CSDF | Realizada análise das recomendações do Conselho de Saúde do Distrito Federal acerca do RAG 2024 e da PAS 2025. |
+| 4 | Setembro/25 | Oficinas da PAS | Realização das Oficinas de Elaboração da PAS 2026 |
+| 5 | Outubro/25 | Oficinas da PAS | Realização das Oficinas de Elaboração da PAS 2026 |
+| 6 | Novembro/25 | Consolidação e Validação | Realizada a consolidação das propostas de ações estratégicas e atividades vinculadas e validação junto às áreas técnicas. |
+| 7 | Dezembro/25 | Confecção da Minuta da PAS 2026 | Confecção da minuta da PAS 2026 e encaminhamento para as instâncias deliberativas. |
+| 8 | 2026 | Apreciação da PAS no Colegiado de Gestão da SES-DF | Apreciação da proposta da PAS 2026 no Colegiado de Gestão da SES-DF. |
+| 9 | 2026 | Apreciação da PAS pelo Conselho de Saúde do DF | Deliberação da proposta da PAS 2026 no Conselho de Saúde do Distrito Federal. |
 
 _Fonte: ilustração elaborada pela equipe da SES/SEGEAS/SUPLANS/CPLAN/DIPLAN/GPLAN, 2025_
 

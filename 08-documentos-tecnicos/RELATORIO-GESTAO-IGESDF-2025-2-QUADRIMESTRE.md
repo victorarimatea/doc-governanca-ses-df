@@ -11,7 +11,7 @@ status_documental: "Relatório do 2º quadrimestre de 2025 (maio a agosto), 2ª 
 arquivo_original: RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.pdf
 fonte_externa: "https://igesdf.org.br/wp-content/uploads/2025/12/12-Relatorio_de_Gestao_do_IgesDF__2o_Quadrimestre_2025-2o-Edicao-com-ISBN_compressed.pdf"
 data_transcricao: "2026-11-29"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [contratualizacao-e-parcerias, atencao-hospitalar]
 ---
 
@@ -30,7 +30,7 @@ temas: [contratualizacao-e-parcerias, atencao-hospitalar]
 | Número de Páginas | 232 |
 | Nome do Arquivo Original | RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.pdf |
 | Link Externo de Acesso | https://igesdf.org.br/wp-content/uploads/2025/12/12-Relatorio_de_Gestao_do_IgesDF__2o_Quadrimestre_2025-2o-Edicao-com-ISBN_compressed.pdf |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -41,7 +41,7 @@ temas: [contratualizacao-e-parcerias, atencao-hospitalar]
 - **Método:** texto por linhas (PyMuPDF, `get_text("dict")`), com os pedaços de uma mesma linha reunidos pela posição e as linhas desenhadas duas vezes (efeito gráfico) contadas uma vez; parágrafos pela fonte, pelo alinhamento à esquerda e pelo espaço entre linhas. Ordem de leitura por cortes sucessivos da página em colunas e faixas (primeiro colunas, depois faixas), o que resolve as páginas de duas colunas e os textos ao lado de gráficos. Tabelas pelo detector de tabelas, aceitas quando pelo menos metade das células tem texto (145 tabelas); tabela que continua na página seguinte fica como uma tabela por página. Títulos: abertura de seção `###` (título tirado do Sumário, porque na página o título vem desenhado duas vezes em pedaços); título de página `####`; texto em fonte grande ou em negrito, em negrito. Nas páginas das unidades, a aba lateral com o nome da unidade vira título `###` quando muda. Cada página começa com o comentário `<!-- página N do PDF -->` (D10).
 - **Gráficos (205):** cada gráfico foi recortado da página em 110 dpi e guardado como imagem, ligado ao marcador. Nos 108 gráficos de série mensal (Jan a Dez), os rótulos de dados foram associados ao mês pela posição e postos numa tabela; os demais textos do gráfico (eixos, legendas, linha de meta) ficam na linha "Texto do gráfico". Nos outros 97 gráficos (barras horizontais, setores, rosca, medidores), todo o texto do gráfico fica nessa linha, na ordem de leitura, sem associar valor a categoria; a associação deve ser lida na imagem. Por isso o status é "com ressalva".
 - **Imagens (151):** fotografias e ilustrações extraídas no formato e na resolução originais e ligadas ao marcador. Ficaram de fora a faixa decorativa do rodapé, os fios de cabeçalho e os ícones pequenos. Algumas fotografias mostram pessoas em ações de humanização e eventos, como no relatório publicado.
-- **Imagens guardadas (Trilha I do roadmap):** `assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/`, 356 arquivos, 9,2 MB (205 recortes de gráfico, 4,4 MB; 151 imagens, 4,7 MB). Teste de carga do piloto I-02.
+- **Imagens guardadas (Trilha I do roadmap):** `assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/`, 236 arquivos, 5.3 MB (205 recortes de gráfico, 4.2 MB; 31 imagens com informação — telas de sistemas e painéis, mapas, quadros, documentos, notícias e peças com texto —, 1.1 MB). Na v1.2 (29/11/2026), pelo critério de guarda aprovado pelo Victor, saíram 120 fotos e elementos ilustrativos (3.4 MB): fachadas, equipes, eventos, pacientes e logotipos; o marcador da página continua no corpo. Teste de carga do piloto I-02.
 - **Retirado do corpo:** cabeçalho de página ("IgesDF • Relatório de Gestão • 2º Quadrimestre de 2025") e número de página.
 - **Sumário (páginas 7 e 8):** diagramado em grade de número e título; virou tabela Item | Página (PDF) com âncoras (D3).
 - **Conferência:** palavra a palavra (NFC, minúsculas), o PDF tem 76.585 palavras sem cabeçalho e número de página. A transcrição, sem marcadores, imagens e comentários, tem todas elas, com estas diferenças explicadas: faltam as repetições do nome da unidade na aba lateral (o nome entra uma vez, quando muda) e a segunda cópia dos títulos das páginas de abertura, desenhados duas vezes; sobram os cabeçalhos "Item", "Página" e "PDF" da tabela do Sumário. A conferência de palavras não verifica a ordem de leitura nem a associação de valores nos gráficos que não são de série mensal.
@@ -54,21 +54,13 @@ temas: [contratualizacao-e-parcerias, atencao-hospitalar]
 
 #### 2º Quadrimestre
 
-> [Imagem identificada na página 1]
+> [Imagem identificada na página 1 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 1](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p001-imagem-3.jpg)
+> [Imagem identificada na página 1 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 1]
+> [Imagem identificada na página 1 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 1](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p001-imagem-4.jpg)
-
-> [Imagem identificada na página 1]
-
-![Imagem da página 1](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p001-imagem-1.jpg)
-
-> [Imagem identificada na página 1]
-
-![Imagem da página 1](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p001-imagem-2.jpg)
+> [Imagem identificada na página 1 — foto ou elemento ilustrativo, não guardado]
 
 **Relatório**
 
@@ -244,9 +236,7 @@ CDD-362.109
 
 Eliete Marques da Silva - Bibliotecária - CRB-8/9380
 
-> [Imagem identificada na página 6]
-
-![Imagem da página 6](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p006-imagem-1.png)
+> [Imagem identificada na página 6 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 7 do PDF -->
 
@@ -298,21 +288,13 @@ Eliete Marques da Silva - Bibliotecária - CRB-8/9380
 
 #### Apresentação
 
-> [Imagem identificada na página 9]
+> [Imagem identificada na página 9 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 9](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p009-imagem-1.jpg)
+> [Imagem identificada na página 9 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 9]
+> [Imagem identificada na página 9 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 9](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p009-imagem-2.jpg)
-
-> [Imagem identificada na página 9]
-
-![Imagem da página 9](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p009-imagem-3.jpg)
-
-> [Imagem identificada na página 9]
-
-![Imagem da página 9](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p009-imagem-4.jpg)
+> [Imagem identificada na página 9 — foto ou elemento ilustrativo, não guardado]
 
 O Instituto de Gestão Estratégica de Saúde do Distrito Federal (IgesDF), Serviço Social Autônomo (SSA), foi criado pela Lei nº 6.270/19 para ampliar o modelo do Instituto Hospital de Base (IHBDF). Pessoa jurídica de direito privado sem fins lucrativos, de interesse coletivo e de utilidade pública, possui relação de natureza convenial com a Secretaria de Saúde do Distrito Federal (SES/DF), gestora do Sistema Único de Saúde (SUS) local, para fomento e execução de atividades e projetos.
 
@@ -350,9 +332,7 @@ Otimização da gestão de recursos e ativos: atuar pela administração eficaz 
 
 Conciliação e desjudicialização: priorizar a conciliação e desjudicialização das demandas de saúde, por meio de diálogo institucional com o Tribunal de Justiça do Distrito Federal e Territórios (TJDFT), o Tribunal Regional Federal da 1ª Região (TRF1), o Tribunal de Contas do Distrito Federal (TCDF), o Ministério Público do Distrito Federal e Territórios (MPDFT), o Ministério Público de Contas do Distrito Federal (MPCDF), a Defensoria Pública do Distrito Federal (DPDF), a Defensoria Pública da União (DPU), a Procuradoria-Geral do Distrito Federal (PGDF) e o Núcleo de Conciliação e Desjudicialização da SES/DF, visando soluções mais ágeis e consensuais através de ajustes e pactuações, bem como levantamento da série estatística da judicialização das demandas de saúde.
 
-> [Imagem identificada na página 10]
-
-![Imagem da página 10](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p010-imagem-1.jpg)
+> [Imagem identificada na página 10 — foto ou elemento ilustrativo, não guardado]
 
 **Missão**
 
@@ -372,9 +352,7 @@ Respeito à Dignidade da Pessoa Humana; Excelência no Cuidado ao Paciente; Sens
 
 #### Contrato de Gestão
 
-> [Imagem identificada na página 11]
-
-![Imagem da página 11](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p011-imagem-1.jpg)
+> [Imagem identificada na página 11 — foto ou elemento ilustrativo, não guardado]
 
 O Quinquagésimo Primeiro Termo Aditivo ao Contrato de Gestão nº 001/2018 - SES/DF, celebrado entre a Secretaria de Estado de Saúde do Distrito Federal (SES/DF) e o Instituto de Gestão Estratégica de Saúde do Distrito Federal (IgesDF), por meio do qual os entes aperfeiçoam e dão continuidade ao vínculo, com vistas à prestação de assistência à saúde integral, qualificada e gratuita à população do Distrito Federal, e ao desenvolvimento de atividades de ensino, pesquisa e gestão eficiente, transparente, ética e inovadora, representa um marco importante na evolução da parceria entre as instituições e promove uma reformulação estratégica do modelo de contrato de gestão.
 
@@ -402,17 +380,13 @@ Qualificação do corpo clínico médico; Reinternação hospitalar em menos de 
 
 Dos indicadores supracitados, alguns estão sobrestados na prestação de contas do Instituto, uma vez que aguardam deliberação da contratante quanto à metodologia de cálculo e demais justificativas técnicas pertinentes à permanência deles no instrumento contratual.
 
-> [Imagem identificada na página 12]
-
-![Imagem da página 12](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p012-imagem-1.jpg)
+> [Imagem identificada na página 12 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 13 do PDF -->
 
 #### Nota Metodológica
 
-> [Imagem identificada na página 13]
-
-![Imagem da página 13](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p013-imagem-1.jpg)
+> [Imagem identificada na página 13 — foto ou elemento ilustrativo, não guardado]
 
 O documento contempla informações relativas à produção e ao desempenho das unidades:
 
@@ -440,9 +414,7 @@ A coleta, validação e consolidação dos dados foram realizadas pelas equipes 
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 14]
-
-![Imagem da página 14](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p014-imagem-1.jpg)
+> [Imagem identificada na página 14 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 15 do PDF -->
 
@@ -594,9 +566,7 @@ Lançamento da primeira campanha
 
 **Métricas da Campanha**
 
-> [Imagem identificada na página 17]
-
-![Imagem da página 17](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p017-imagem-2.jpg)
+> [Imagem identificada na página 17 — foto ou elemento ilustrativo, não guardado]
 
 > [Imagem identificada na página 17]
 
@@ -720,17 +690,13 @@ orçamento gira em torno de 91%
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 20]
-
-![Imagem da página 20](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p020-imagem-1.jpg)
+> [Imagem identificada na página 20 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 21 do PDF -->
 
 #### Planejamento Orçamentário e Gestão Financeira
 
-> [Imagem identificada na página 21]
-
-![Imagem da página 21](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p021-imagem-1.jpg)
+> [Imagem identificada na página 21 — foto ou elemento ilustrativo, não guardado]
 
 A gestão financeira do IgesDF segue um ciclo de atividades específicas pautadas pelos princípios da transparência, eficiência e economicidade, com o objetivo de assegurar a qualidade, a eficácia e o aperfeiçoamento das informações relacionadas às finanças da instituição.
 
@@ -943,13 +909,9 @@ Em relação aos pagamentos, o montante pago no período foi de R$ 629.287.614,6
 | Serviços Laboratoriais | R$ 149.382,72 | R$ 189.961,40 | R$ 186.834,94 | R$ 15.882,28 | R$ 542.061,34 |
 | TOTAL | R$ 147.229.612,77 | R$ 139.024.561,93 | R$ 187.080.150,10 | R$ 155.953.289,88 | R$ 629.287.614,68 |
 
-> [Imagem identificada na página 26]
+> [Imagem identificada na página 26 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 26](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p026-imagem-1.jpg)
-
-> [Imagem identificada na página 26]
-
-![Imagem da página 26](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p026-imagem-2.jpg)
+> [Imagem identificada na página 26 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 27 do PDF -->
 
@@ -1332,9 +1294,7 @@ Após a análise e a realização de todos os rateios pertinentes à produção 
 
 <!-- página 37 do PDF -->
 
-> [Imagem identificada na página 37]
-
-![Imagem da página 37](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p037-imagem-1.jpg)
+> [Imagem identificada na página 37 — foto ou elemento ilustrativo, não guardado]
 
 **Composição da Dívida**
 
@@ -1453,9 +1413,7 @@ O balanço financeiro das pesquisas patrocinadas no 2º quadrimestre de 2025 rep
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 41]
-
-![Imagem da página 41](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p041-imagem-1.jpg)
+> [Imagem identificada na página 41 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 42 do PDF -->
 
@@ -1715,9 +1673,7 @@ Contratos nº 470/2025, nº 471/2025, nº 472/2025, nº 473/2025, nº 474/2025 -
 
 ![Imagem da página 47](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p047-imagem-2.jpg)
 
-> [Imagem identificada na página 47]
-
-![Imagem da página 47](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p047-imagem-1.jpg)
+> [Imagem identificada na página 47 — foto ou elemento ilustrativo, não guardado]
 
 > [Gráfico identificado na página 47 — texto do gráfico abaixo, na ordem de leitura]
 
@@ -2067,9 +2023,7 @@ O ambiente agora apresenta uma navegação mais intuitiva, com informações org
 | Contrato | 255/2025 | Paulo Camargo Ultra-Som, Suprimentos e e Equipamentos Médicos LTDA | Equipamentos Médicos e Cirúrgicos | R$ 671.900,00 |
 | Contrato | 939/2024 | Biomédica Equipamentos e Suprimentos Hospitalares LTDA | Serviço de Locação de Equipamentos | R$ 216.960,00 |
 
-> [Imagem identificada na página 58]
-
-![Imagem da página 58](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p058-imagem-1.jpg)
+> [Imagem identificada na página 58 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 59 do PDF -->
 
@@ -2081,9 +2035,7 @@ O ambiente agora apresenta uma navegação mais intuitiva, com informações org
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 59]
-
-![Imagem da página 59](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p059-imagem-1.jpg)
+> [Imagem identificada na página 59 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 60 do PDF -->
 
@@ -2262,9 +2214,7 @@ A tabela a seguir justifica as solicitações de empréstimo realizadas durante 
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 64]
-
-![Imagem da página 64](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p064-imagem-1.jpg)
+> [Imagem identificada na página 64 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 65 do PDF -->
 
@@ -2449,17 +2399,11 @@ Assim, a consolidação do BIM no âmbito da instituição não se encerra nesta
 
 **Aquisições realizadas**
 
-> [Imagem identificada na página 69]
+> [Imagem identificada na página 69 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 69](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p069-imagem-1.jpg)
+> [Imagem identificada na página 69 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 69]
-
-![Imagem da página 69](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p069-imagem-3.jpg)
-
-> [Imagem identificada na página 69]
-
-![Imagem da página 69](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p069-imagem-2.jpg)
+> [Imagem identificada na página 69 — foto ou elemento ilustrativo, não guardado]
 
 | HBDF | Qtd | Valor |
 |---|---|---|
@@ -2570,15 +2514,11 @@ tipos de equipamentos distintos para o HRSM totalizando 534 equipamentos em vias
 
 tipos de equipamentos distintos para HSol/UPAs totalizando 357 equipamentos em vias de aquisição.
 
-> [Imagem identificada na página 71]
-
-![Imagem da página 71](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p071-imagem-1.jpg)
+> [Imagem identificada na página 71 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 72 do PDF -->
 
-> [Imagem identificada na página 72]
-
-![Imagem da página 72](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p072-imagem-1.jpg)
+> [Imagem identificada na página 72 — foto ou elemento ilustrativo, não guardado]
 
 | HBDF |  |  |  |  |  |
 |---|---|---|---|---|---|
@@ -2661,9 +2601,7 @@ tipos de equipamentos distintos para HSol/UPAs totalizando 357 equipamentos em v
 | Centrífuga de Tubos (3600 RPM - 8 Tubos) | 1 | Microscópio binocular | 2 | Videolaringoscópio Adulto e Pediátrico | 1 |
 | Centrífuga de Tubos (500 a 4000 RPM - 28 Tubos) | 1 |  |  |  |  |
 
-> [Imagem identificada na página 74]
-
-![Imagem da página 74](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p074-imagem-1.jpg)
+> [Imagem identificada na página 74 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 75 do PDF -->
 
@@ -2675,9 +2613,7 @@ tipos de equipamentos distintos para HSol/UPAs totalizando 357 equipamentos em v
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 75]
-
-![Imagem da página 75](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p075-imagem-1.jpg)
+> [Imagem identificada na página 75 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 76 do PDF -->
 
@@ -2866,9 +2802,7 @@ Ativos: para fins de cálculo do limite de 8%, o número de ativos considera ape
 
 Total de contratados: abrange tanto os colaboradores admitidos quanto aqueles que passaram a exercer funções de livre nomeação.
 
-> [Imagem identificada na página 81]
-
-![Imagem da página 81](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p081-imagem-1.jpg)
+> [Imagem identificada na página 81 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 82 do PDF -->
 
@@ -3087,9 +3021,7 @@ _Texto do gráfico:_ 100% · 80% · 60% · 40% · 20% · 0%
 
 _Texto do gráfico:_ 100% · 80% · 60% · 40% · 20% · 0%
 
-> [Imagem identificada na página 87]
-
-![Imagem da página 87](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p087-imagem-1.jpg)
+> [Imagem identificada na página 87 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 88 do PDF -->
 
@@ -3377,9 +3309,7 @@ processoseletivo.igesdf.org.br
 
 **Compartilhamento das vagas em jornais e outros veículos externos**
 
-> [Imagem identificada na página 94]
-
-![Imagem da página 94](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p094-imagem-2.jpg)
+> [Imagem identificada na página 94 — foto ou elemento ilustrativo, não guardado]
 
 Todos os documentos oficiais relativos aos processos seletivos realizados pelo Instituto são publicados no site oficial: http://processoseletivo.igesdf.org.br, que centraliza todas as informações de forma clara, acessível e segura, garantindo a transparência e a igualdade de acesso a todos os candidatos.
 
@@ -3479,9 +3409,7 @@ psicologia,
 
 Entre maio e agosto de 2025, foram realizados 5.276 atendimentos e ações, sendo 4.594 em especialidades (1.335 em psicologia, 584 em psiquiatria, 197 em nutrição, 185 em acupuntura e 2.293 ginástica laboral). Os atendimentos são realizados em todas as unidades administradas pelo IgesDF.
 
-> [Imagem identificada na página 97]
-
-![Imagem da página 97](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p097-imagem-1.jpg)
+> [Imagem identificada na página 97 — foto ou elemento ilustrativo, não guardado]
 
 | Atendimentos por especialidade no Projeto Acolher |  |  |  |  |  |
 |---|---|---|---|---|---|
@@ -3539,9 +3467,7 @@ e apoia a formação integral deles, com foco em postura, comportamento, relaç�
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 99]
-
-![Imagem da página 99](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p099-imagem-1.jpg)
+> [Imagem identificada na página 99 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 100 do PDF -->
 
@@ -3689,9 +3615,7 @@ Os Relatórios de Gestão, apresentados nas audiências públicas da Câmara Leg
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 105]
-
-![Imagem da página 105](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p105-imagem-1.jpg)
+> [Imagem identificada na página 105 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 106 do PDF -->
 
@@ -3897,9 +3821,7 @@ O principal canal de entrada das manifestações foi a internet ou mídias digit
 
 As principais queixas identificadas nas manifestações concentram-se no atendimento médico prestado, incluindo casos de demora no atendimento, não atendimento e condutas inadequadas de profissionais de saúde. Além do corpo clínico, também são citadas falhas em serviços assistenciais de apoio, apontando para a necessidade de ações integradas de capacitação, revisão de fluxos e fortalecimento do compromisso ético e humanizado no cuidado ao paciente nas 13 UPAs sob gestão do Instituto.
 
-> [Imagem identificada na página 111]
-
-![Imagem da página 111](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p111-imagem-1.jpg)
+> [Imagem identificada na página 111 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 112 do PDF -->
 
@@ -3911,9 +3833,7 @@ As principais queixas identificadas nas manifestações concentram-se no atendim
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 112]
-
-![Imagem da página 112](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p112-imagem-1.jpg)
+> [Imagem identificada na página 112 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 113 do PDF -->
 
@@ -3941,9 +3861,7 @@ A partir de uma série de ações, por meio da Assessoria de Relações Instituc
 
 Ademais, foi elaborado o Gráfico de Contratualização dos termos, conforme apresentado a seguir, bem como planilhas demonstrativas dos itens dos Termos Aditivos:
 
-> [Imagem identificada na página 113]
-
-![Imagem da página 113](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p113-imagem-1.jpg)
+> [Imagem identificada na página 113 — foto ou elemento ilustrativo, não guardado]
 
 **Aquisições Emendas Distritais no 2º Quadrimestre de 2025**
 
@@ -3964,9 +3882,7 @@ _Texto do gráfico:_ Itens Pactuados · Itens Adquiridos · Cumprimento (%) · 1
 
 **Aquisições Emendas Federais no 2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 114]
-
-![Imagem da página 114](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p114-imagem-1.jpg)
+> [Imagem identificada na página 114 — foto ou elemento ilustrativo, não guardado]
 
 > [Gráfico identificado na página 114 — texto do gráfico abaixo, na ordem de leitura]
 
@@ -3992,9 +3908,7 @@ _Texto do gráfico:_ Itens Pactuados · Itens Adquiridos · Cumprimento (%) · 6
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 115]
-
-![Imagem da página 115](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p115-imagem-1.jpg)
+> [Imagem identificada na página 115 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 116 do PDF -->
 
@@ -4904,17 +4818,11 @@ No segundo quadrimestre, a categoria OPME concentrou o maior número de processo
 
 Este panorama evidencia uma maior demanda por processos de avaliação tecnológica voltados à categoria OPME, seguido por equipamentos e medicamentos, o que pode indicar prioridades e tendências para o setor nos próximos períodos.
 
-> [Imagem identificada na página 135]
+> [Imagem identificada na página 135 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 135](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p135-imagem-1.jpg)
+> [Imagem identificada na página 135 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 135]
-
-![Imagem da página 135](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p135-imagem-3.jpg)
-
-> [Imagem identificada na página 135]
-
-![Imagem da página 135](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p135-imagem-2.jpg)
+> [Imagem identificada na página 135 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 136 do PDF -->
 
@@ -4926,9 +4834,7 @@ Este panorama evidencia uma maior demanda por processos de avaliação tecnológ
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 136]
-
-![Imagem da página 136](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p136-imagem-1.jpg)
+> [Imagem identificada na página 136 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 137 do PDF -->
 
@@ -5104,9 +5010,7 @@ Monitoramento da contratação da empresa de auditoria externa, uma vez da apres
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 141]
-
-![Imagem da página 141](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p141-imagem-1.jpg)
+> [Imagem identificada na página 141 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 142 do PDF -->
 
@@ -5170,9 +5074,7 @@ Em 24 de junho, o Humanizar aderiu à Campanha do Agasalho Solidário, idealizad
 
 No dia 27 de junho foi realizado o Arraiá na UPA Brazlândia. Foi um momento de leveza, acolhimento e celebração em que os pacientes puderam aproveitar uma manhã repleta de alegria e diversão, com bingo, pescaria e muita animação.
 
-> [Imagem identificada na página 143]
-
-![Imagem da página 143](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p143-imagem-1.jpg)
+> [Imagem identificada na página 143 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Vicente Pires realizou um Arraiá com os pacientes da unidade, em 17 de julho, promovendo um momento de descontração e integração dentro do ambiente de saúde. A programação contou com bingo, pescaria e outras atividades recreativas, que contribuíram para fortalecer o acolhimento e proporcionar bem- estar aos participantes.
 
@@ -5188,9 +5090,7 @@ No dia 5 de agosto foi realizada a ação “Mãos limpas salvam vidas”, em co
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 144]
-
-![Imagem da página 144](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p144-imagem-1.jpg)
+> [Imagem identificada na página 144 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 145 do PDF -->
 
@@ -5392,9 +5292,7 @@ O IgesDF iniciou o processo de mapeamento de risco em todas as suas unidades, se
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 151]
-
-![Imagem da página 151](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p151-imagem-1.jpg)
+> [Imagem identificada na página 151 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 152 do PDF -->
 
@@ -5454,9 +5352,7 @@ Resultado trimestral
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 153]
-
-![Imagem da página 153](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p153-imagem-1.jpg)
+> [Imagem identificada na página 153 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 154 do PDF -->
 
@@ -5464,9 +5360,7 @@ Resultado trimestral
 
 **Indicadores Assistenciais**
 
-> [Imagem identificada na página 154]
-
-![Imagem da página 154](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p154-imagem-1.jpg)
+> [Imagem identificada na página 154 — foto ou elemento ilustrativo, não guardado]
 
 A produção, análise e interpretação de indicadores em saúde representam instrumentos estratégicos para o monitoramento e a avaliação da gestão em saúde. No contexto do Instituto de Gestão Estratégica de Saúde do Distrito Federal (IgesDF), os indicadores de desempenho assistencial e operacional são utilizados como ferramentas de monitoramento e avaliação - por parte da contratante, bem como é uma importante ferramenta de apoio à tomada de decisão, contribuindo para o aprimoramento contínuo da qualidade dos serviços prestados à população do Distrito Federal.
 
@@ -5490,9 +5384,7 @@ O uso qualificado dos indicadores fortalece a cultura da gestão orientada por e
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 155]
-
-![Imagem da página 155](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p155-imagem-1.jpg)
+> [Imagem identificada na página 155 — foto ou elemento ilustrativo, não guardado]
 
 O Hospital de Base do Distrito Federal (HBDF) tem a missão de prestar assistência integral e humanizada em serviços de saúde de alta complexidade aliada à produção de conhecimento. Com 54 mil m² de área construída e mais de 4 mil colaboradores, é o hospital de referência para atendimento terciário na região.
 
@@ -5594,13 +5486,9 @@ O Hospital de Base dispõe de ambulatório com atendimento de segunda a sexta-fe
 
 **Monitoramento: 20 indicadores Total HBDF: 50 indicadores**
 
-> [Imagem identificada na página 158]
+> [Imagem identificada na página 158 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 158](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p158-imagem-1.jpg)
-
-> [Imagem identificada na página 158]
-
-![Imagem da página 158](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p158-imagem-2.jpg)
+> [Imagem identificada na página 158 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 159 do PDF -->
 
@@ -6324,9 +6212,7 @@ Dessa forma, o monitoramento sistemático dos painéis de gestão se consolida c
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 170]
-
-![Imagem da página 170](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p170-imagem-1.jpg)
+> [Imagem identificada na página 170 — foto ou elemento ilustrativo, não guardado]
 
 O Hospital Regional de Santa Maria (HRSM) é o segundo maior hospital público do DF. Tem como missão prestar assistência integral e humanizada em serviços de saúde de média e alta complexidade, aliada à produção de conhecimento. Tem 43 mil metros quadrados de área construída e mais de 2 mil colaboradores.
 
@@ -6408,9 +6294,7 @@ A Unidade Ambulatorial do HRSM oferece um atendimento especializado amplo, com m
 
 **Monitoramento: 20 indicadores Total HRSM: 38 indicadores**
 
-> [Imagem identificada na página 172]
-
-![Imagem da página 172](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p172-imagem-1.jpg)
+> [Imagem identificada na página 172 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 173 do PDF -->
 
@@ -6822,13 +6706,9 @@ Este indicador representa a proporção de cirurgias eletivas previamente agenda
 
 *Indicadores de monitoramento: os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 179]
+> [Imagem identificada na página 179 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 179](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p179-imagem-1.jpg)
-
-> [Imagem identificada na página 179]
-
-![Imagem da página 179](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p179-imagem-2.jpg)
+> [Imagem identificada na página 179 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 180 do PDF -->
 
@@ -6840,9 +6720,7 @@ Este indicador representa a proporção de cirurgias eletivas previamente agenda
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 180]
-
-![Imagem da página 180](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p180-imagem-1.jpg)
+> [Imagem identificada na página 180 — foto ou elemento ilustrativo, não guardado]
 
 Por meio da Lei nº 7.552, de 9 de setembro de 2024, os limites de atuação assistencial do IgesDF passam a abranger o Equipamento em Saúde Unidade Cidade do Sol.
 
@@ -6864,21 +6742,13 @@ O equipamento em saúde Unidade Cidade do Sol é exclusivo para pacientes que ne
 
 **Total HSol: 4 indicadores**
 
-> [Imagem identificada na página 181]
+> [Imagem identificada na página 181 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 181](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p181-imagem-1.jpg)
+> [Imagem identificada na página 181 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 181]
+> [Imagem identificada na página 181 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 181](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p181-imagem-2.jpg)
-
-> [Imagem identificada na página 181]
-
-![Imagem da página 181](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p181-imagem-3.jpg)
-
-> [Imagem identificada na página 181]
-
-![Imagem da página 181](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p181-imagem-4.jpg)
+> [Imagem identificada na página 181 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 182 do PDF -->
 
@@ -6946,9 +6816,7 @@ Ainda que a taxa de ocupação elevada possa inicialmente parecer indicativo de 
 
 Dessa forma, os dados atuais não apenas retratam uma nova realidade assistencial, mas também reforçam a importância da adequação contínua da estrutura hospitalar às necessidades reais da população atendida, especialmente no que se refere à política de cuidados paliativos, que deve ser fortalecida com suporte institucional e capacitação permanente das equipes.
 
-> [Imagem identificada na página 183]
-
-![Imagem da página 183](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p183-imagem-1.jpg)
+> [Imagem identificada na página 183 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 184 do PDF -->
 
@@ -7016,9 +6884,7 @@ Além disso, observa-se uma mudança importante no perfil dos pacientes internad
 
 **2º Quadrimestre de 2025**
 
-> [Imagem identificada na página 185]
-
-![Imagem da página 185](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p185-imagem-1.jpg)
+> [Imagem identificada na página 185 — foto ou elemento ilustrativo, não guardado]
 
 As UPAs são estabelecimentos de saúde de nível secundário, dedicados ao atendimento de emergências e urgências, em parceria com o Serviço de Atendimento Móvel de Urgência (Samu) 192. Funcionam 24 horas por dia, todos os dias da semana. Cada uma das 13 UPAs do DF conta com salas verde, amarela e vermelha, que atendem conforme o quadro clínico dos pacientes, além de sala de classificação de risco e consultórios.
 
@@ -7085,17 +6951,13 @@ Tempo Médio entre a Abertura da GAE e a Classificação de Risco: afere o tempo
 
 Taxa de Mortalidade Inferior a 24h: afere os óbitos que ocorreram na unidade de pronto atendimento antes das primeiras (<) 24 horas após a admissão do paciente em relação às saídas da unidade (por alta, evasão, desistência do tratamento, transferência externa, óbito) no mesmo período. A Taxa de Mortalidade é um indicador suscetível a características individuais como idade do paciente e condição clínica. Além disso, o resultado de mortalidade nas primeiras 24h não necessariamente reflete problemas na qualidade da assistência hospitalar, pois depende da complexidade dos serviços disponibilizados pela instituição e da complexidade dos pacientes atendidos.
 
-> [Imagem identificada na página 187]
-
-![Imagem da página 187](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p187-imagem-1.jpg)
+> [Imagem identificada na página 187 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 188 do PDF -->
 
 ### UPA Ceilândia
 
-> [Imagem identificada na página 188]
-
-![Imagem da página 188](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p188-imagem-1.jpg)
+> [Imagem identificada na página 188 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Ceilândia foi inaugurada no dia 3 de abril de 2014 e compõe a Política Nacional de Urgência caracterizando-se estabelecimento de saúde de complexidade articulado com a Atenção Básica, com o Serviço de Atendimento Móvel de Urgência (Samu 192), com a Atenção Domiciliar e com a Atenção Hospitalar, a fim de possibilitar funcionamento da Rede de Atenção às Urgências e Emergências.
 
@@ -7245,21 +7107,15 @@ Cumprimento de Meta no Trimestre
 
 ![Imagem da página 190](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p190-imagem-1.jpg)
 
-> [Imagem identificada na página 190]
+> [Imagem identificada na página 190 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 190](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p190-imagem-2.jpg)
-
-> [Imagem identificada na página 190]
-
-![Imagem da página 190](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p190-imagem-3.jpg)
+> [Imagem identificada na página 190 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 191 do PDF -->
 
 ### UPA Núcleo Bandeirante
 
-> [Imagem identificada na página 191]
-
-![Imagem da página 191](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p191-imagem-1.jpg)
+> [Imagem identificada na página 191 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Núcleo Bandeirante foi inaugurada no dia 28 de setembro de 2012 e compõe a Política Nacional de Urgência e Emergência. Caracteriza-se como um estabelecimento de saúde de complexidade articulado com a Atenção Básica, com o Serviço de Atendimento Móvel de Urgência (Samu) 192, com a Atenção Domiciliar e com a Atenção Hospitalar. O objetivo é contribuir para o melhor funcionamento da Rede de Atenção às Urgências e Emergências.
 
@@ -7395,25 +7251,17 @@ Cumprimento de Meta no Trimestre
 
 * Os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 193]
+> [Imagem identificada na página 193 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 193](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p193-imagem-1.jpg)
+> [Imagem identificada na página 193 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 193]
-
-![Imagem da página 193](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p193-imagem-2.jpg)
-
-> [Imagem identificada na página 193]
-
-![Imagem da página 193](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p193-imagem-3.jpg)
+> [Imagem identificada na página 193 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 194 do PDF -->
 
 ### UPA Recanto das Emas
 
-> [Imagem identificada na página 194]
-
-![Imagem da página 194](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p194-imagem-1.jpg)
+> [Imagem identificada na página 194 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Recanto das Emas foi inaugurada no dia 5 de julho de 2012 e compõe a Política Nacional de Urgência e Emergência, caracterizando-se como estabelecimento de saúde de complexidade intermediária, articulado com a Atenção Básica, com o Serviço de Atendimento Móvel de Urgência (Samu 192), com a Atenção Domiciliar e com a Atenção Hospitalar. O objetivo é contribuir para o melhor funcionamento da Rede de Atenção às Urgências e Emergências.
 
@@ -7555,25 +7403,17 @@ Cumprimento de Meta no Trimestre
 
 * Os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 196]
+> [Imagem identificada na página 196 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 196](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p196-imagem-1.jpg)
+> [Imagem identificada na página 196 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 196]
-
-![Imagem da página 196](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p196-imagem-2.jpg)
-
-> [Imagem identificada na página 196]
-
-![Imagem da página 196](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p196-imagem-3.jpg)
+> [Imagem identificada na página 196 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 197 do PDF -->
 
 ### UPA Samambaia
 
-> [Imagem identificada na página 197]
-
-![Imagem da página 197](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p197-imagem-1.jpg)
+> [Imagem identificada na página 197 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Samambaia foi inaugurada no dia 15 de fevereiro de 2011 e compõe a Política Nacional de Urgência e Emergência, caracterizando-se como estabelecimento de saúde de complexidade intermediária, articulado com a Atenção Básica, com o Serviço de Atendimento Móvel de Urgência (Samu), com a Atenção Domiciliar e com a Atenção Hospitalar. O objetivo é contribuir para o melhor funcionamento da Rede de Atenção às Urgências e Emergências.
 
@@ -7717,25 +7557,17 @@ Cumprimento de Meta no Trimestre
 
 * Os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 199]
+> [Imagem identificada na página 199 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 199](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p199-imagem-1.jpg)
+> [Imagem identificada na página 199 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 199]
-
-![Imagem da página 199](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p199-imagem-2.jpg)
-
-> [Imagem identificada na página 199]
-
-![Imagem da página 199](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p199-imagem-3.jpg)
+> [Imagem identificada na página 199 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 200 do PDF -->
 
 ### UPA São Sebastião
 
-> [Imagem identificada na página 200]
-
-![Imagem da página 200](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p200-imagem-1.jpg)
+> [Imagem identificada na página 200 — foto ou elemento ilustrativo, não guardado]
 
 Inaugurada em 31 de agosto de 2012, a UPA São Sebastião integra a Política Nacional de Atenção às Urgências e Emergências. A unidade atua como serviço de saúde de complexidade intermediária, em articulação com a Atenção Básica, Atendimento Móvel de Urgência (Samu 192), a Atenção Domiciliar e a Atenção Hospitalar. O objetivo é fortalecer a Rede de Atenção às Urgências e Emergências, garantindo atendimento mais ágil e resolutivo à população.
 
@@ -7875,25 +7707,17 @@ Cumprimento de Meta no Trimestre
 
 * Os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 202]
+> [Imagem identificada na página 202 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 202](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p202-imagem-1.jpg)
+> [Imagem identificada na página 202 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 202]
-
-![Imagem da página 202](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p202-imagem-2.jpg)
-
-> [Imagem identificada na página 202]
-
-![Imagem da página 202](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p202-imagem-3.jpg)
+> [Imagem identificada na página 202 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 203 do PDF -->
 
 ### UPA Sobradinho
 
-> [Imagem identificada na página 203]
-
-![Imagem da página 203](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p203-imagem-1.jpg)
+> [Imagem identificada na página 203 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Sobradinho foi inaugurada no dia 11 de setembro de 2014. Compõe a Política Nacional de Urgência e Emergência, caracterizando-se como estabelecimento de saúde de complexidade intermediária, articulado com a Atenção Básica, com o Serviço de Atendimento Móvel de Urgência (Samu 192), com a Atenção Domiciliar e com a Atenção Hospitalar, a fim de possibilitar o melhor funcionamento da Rede de Atenção às Urgências e Emergências.
 
@@ -8033,25 +7857,17 @@ Cumprimento de Meta no Trimestre
 
 * Os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 205]
+> [Imagem identificada na página 205 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 205](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p205-imagem-1.jpg)
+> [Imagem identificada na página 205 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 205]
-
-![Imagem da página 205](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p205-imagem-2.jpg)
-
-> [Imagem identificada na página 205]
-
-![Imagem da página 205](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p205-imagem-3.jpg)
+> [Imagem identificada na página 205 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 206 do PDF -->
 
 ### UPA Ceilândia II
 
-> [Imagem identificada na página 206]
-
-![Imagem da página 206](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p206-imagem-1.jpg)
+> [Imagem identificada na página 206 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Ceilândia II foi inaugurada pelo governador Ibaneis Rocha no dia 24 de setembro de 2021. É a primeira das sete UPAs que o IgesDF construiu a partir de maio de 2020, atendendo a decisão do governador que determinou à Secretaria de Saúde (SES/DF) ampliar o atendimento com a construção de UPA para desafogar os prontos-socorros e os ambulatórios dos hospitais da rede pública do DF.
 
@@ -8191,25 +8007,17 @@ Cumprimento de Meta no Trimestre
 
 * Os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 208]
+> [Imagem identificada na página 208 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 208](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p208-imagem-1.jpg)
+> [Imagem identificada na página 208 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 208]
-
-![Imagem da página 208](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p208-imagem-2.jpg)
-
-> [Imagem identificada na página 208]
-
-![Imagem da página 208](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p208-imagem-3.jpg)
+> [Imagem identificada na página 208 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 209 do PDF -->
 
 ### UPA Paranoá
 
-> [Imagem identificada na página 209]
-
-![Imagem da página 209](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p209-imagem-1.jpg)
+> [Imagem identificada na página 209 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Paranoá foi inaugurada no dia 18 de outubro de 2021 pelo governador Ibaneis Rocha. Das sete UPAs recentes que o IgesDF construiu desde maio de 2020, a do Paranoá foi a segunda inaugurada. As UPAs Porte I melhoram e ampliam o atendimento, contribuindo para desafogar prontos-socorros e ambulatórios dos hospitais da rede determinação do governador.
 
@@ -8351,25 +8159,17 @@ Cumprimento de Meta no Trimestre
 
 * Os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 211]
+> [Imagem identificada na página 211 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 211](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p211-imagem-1.jpg)
+> [Imagem identificada na página 211 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 211]
-
-![Imagem da página 211](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p211-imagem-2.jpg)
-
-> [Imagem identificada na página 211]
-
-![Imagem da página 211](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p211-imagem-3.jpg)
+> [Imagem identificada na página 211 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 212 do PDF -->
 
 ### UPA Gama
 
-> [Imagem identificada na página 212]
-
-![Imagem da página 212](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p212-imagem-1.jpg)
+> [Imagem identificada na página 212 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Gama foi inaugurada pelo governador Ibaneis Rocha no dia 28 de outubro de 2021. É a terceira das sete UPAs que o IgesDF construiu a partir de maio de 2020, atendendo a decisão do governador que determinou à SES/DF ampliar o atendimento com a construção de UPAs para desafogar os prontos-socorros ambulatórios dos hospitais da rede pública do DF.
 
@@ -8511,25 +8311,17 @@ Cumprimento de Meta no Trimestre
 
 * Os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 214]
+> [Imagem identificada na página 214 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 214](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p214-imagem-1.jpg)
+> [Imagem identificada na página 214 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 214]
-
-![Imagem da página 214](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p214-imagem-2.jpg)
-
-> [Imagem identificada na página 214]
-
-![Imagem da página 214](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p214-imagem-3.jpg)
+> [Imagem identificada na página 214 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 215 do PDF -->
 
 ### UPA Planaltina
 
-> [Imagem identificada na página 215]
-
-![Imagem da página 215](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p215-imagem-1.jpg)
+> [Imagem identificada na página 215 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Planaltina foi inaugurada pelo governador Ibaneis Rocha no dia 8 de dezembro de 2021. É a quinta das sete UPAs que o IgesDF construiu a partir de maio de 2020, atendendo decisão do governador que determinou à SES/DF ampliar o atendimento com a construção de UPAs para desafogar os prontos-socorros e os ambulatórios dos hospitais da rede pública do DF.
 
@@ -8665,25 +8457,17 @@ Cumprimento de Meta no Trimestre
 
 * Os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 217]
+> [Imagem identificada na página 217 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 217](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p217-imagem-1.jpg)
+> [Imagem identificada na página 217 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 217]
-
-![Imagem da página 217](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p217-imagem-2.jpg)
-
-> [Imagem identificada na página 217]
-
-![Imagem da página 217](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p217-imagem-3.jpg)
+> [Imagem identificada na página 217 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 218 do PDF -->
 
 ### UPA Riacho Fundo II
 
-> [Imagem identificada na página 218]
-
-![Imagem da página 218](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p218-imagem-1.jpg)
+> [Imagem identificada na página 218 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Riacho Fundo II foi inaugurada pelo governador Ibaneis Rocha no dia 18 de novembro de 2021. É a quarta das sete UPAs que o IgesDF construiu a partir de maio de 2020 para atender decisão do governador, que assumiu o compromisso de ampliar e melhorar o atendimento na rede pública de saúde. O principal papel dessas unidades é desafogar os prontos-socorros e os ambulatórios dos hospitais mantidos pela Secretaria de Saúde (SES/DF) e pelo IgesDF.
 
@@ -8823,25 +8607,17 @@ Cumprimento de Meta no Trimestre
 
 * Os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 220]
+> [Imagem identificada na página 220 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 220](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p220-imagem-1.jpg)
+> [Imagem identificada na página 220 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 220]
-
-![Imagem da página 220](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p220-imagem-2.jpg)
-
-> [Imagem identificada na página 220]
-
-![Imagem da página 220](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p220-imagem-3.jpg)
+> [Imagem identificada na página 220 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 221 do PDF -->
 
 ### UPA Vicente Pires
 
-> [Imagem identificada na página 221]
-
-![Imagem da página 221](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p221-imagem-1.jpg)
+> [Imagem identificada na página 221 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Vicente Pires foi inaugurada pelo governador Ibaneis Rocha no dia 25 de janeiro de 2022. É a sexta das sete UPAs que o IgesDF construiu a partir de maio de 2020, atendendo a decisão do governador que determinou à SES/DF ampliar o atendimento com a construção de UPAs para desafogar os prontos-socorros e os ambulatórios dos hospitais da rede pública do DF.
 
@@ -8981,25 +8757,17 @@ Cumprimento de Meta no Trimestre
 
 * Os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 223]
+> [Imagem identificada na página 223 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 223](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p223-imagem-1.jpg)
+> [Imagem identificada na página 223 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 223]
-
-![Imagem da página 223](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p223-imagem-2.jpg)
-
-> [Imagem identificada na página 223]
-
-![Imagem da página 223](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p223-imagem-3.jpg)
+> [Imagem identificada na página 223 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 224 do PDF -->
 
 ### UPA Brazlândia
 
-> [Imagem identificada na página 224]
-
-![Imagem da página 224](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p224-imagem-1.jpg)
+> [Imagem identificada na página 224 — foto ou elemento ilustrativo, não guardado]
 
 A UPA Brazlândia foi inaugurada no dia 22 de dezembro de 2021. É a sétima das UPAs recentes que o IgesDF construiu a partir de maio de 2020, atendendo a decisão do governador Ibaneis Rocha que determinou à SES/DF a ampliação do atendimento com a construção de UPAs, para desafogar os prontos-socorros e os ambulatórios dos hospitais da rede pública do DF.
 
@@ -9137,17 +8905,11 @@ Cumprimento de Meta no Trimestre
 
 * Os indicadores de monitoramento não possuem meta, conforme 51º Termo Aditivo ao Contrato de Gestão.
 
-> [Imagem identificada na página 226]
+> [Imagem identificada na página 226 — foto ou elemento ilustrativo, não guardado]
 
-![Imagem da página 226](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p226-imagem-1.jpg)
+> [Imagem identificada na página 226 — foto ou elemento ilustrativo, não guardado]
 
-> [Imagem identificada na página 226]
-
-![Imagem da página 226](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p226-imagem-2.jpg)
-
-> [Imagem identificada na página 226]
-
-![Imagem da página 226](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p226-imagem-3.jpg)
+> [Imagem identificada na página 226 — foto ou elemento ilustrativo, não guardado]
 
 <!-- página 227 do PDF -->
 
@@ -9251,9 +9013,7 @@ Aplicação de protocolo de estabilização imediata e encaminhamento para hospi
 
 <!-- página 232 do PDF -->
 
-> [Imagem identificada na página 232]
-
-![Imagem da página 232](../assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/p232-imagem-1.png)
+> [Imagem identificada na página 232 — foto ou elemento ilustrativo, não guardado]
 
 ---
 

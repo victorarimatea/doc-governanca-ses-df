@@ -11,7 +11,7 @@ status_documental: Vigente — texto compilado do Saúde Legis em 29/11/2026; o 
 arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.0'
+versao_transcricao: '1.1'
 temas: [organizacao-do-sus, saude-mental, assistencia-farmaceutica, direitos-dos-usuarios-e-equidade]
 ---
 
@@ -30,7 +30,7 @@ temas: [organizacao-do-sus, saude-mental, assistencia-farmaceutica, direitos-dos
 | Número de Páginas | 703 |
 | Nome do Arquivo Original | PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.pdf |
 | Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -43,6 +43,7 @@ temas: [organizacao-do-sus, saude-mental, assistencia-farmaceutica, direitos-dos
 - **Data como no original:** uma nota de alteração diz "(Redação dada pela PRG GM/MS n° 9.727 de 26.12.2026)", data posterior à da consulta; foi mantida como está na página.
 - **Tabelas:** 58 tabelas em Markdown; células com vários parágrafos separados por `<br>`. Tabelas com 7 colunas ou mais saíram em páginas na horizontal no PDF.
 - **Imagem:** o anexo ilustrado identificado como "anexo2anexoxxviii" é imagem e não foi transcrito nesta versão (pendência de leitura visual). Brasão da República no topo (não transcrito).
+- **Imagens (v1.1, Trilha I, 29/11/2026):** 1 imagem(ns) de conteúdo baixada(s) do Saúde Legis no formato original e guardada(s) em `assets/PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS/` (341 KB), ligada(s) ao marcador. Texto da figura transcrito por leitura visual em 0; nas demais (1), formulários e quadros extensos, a leitura visual fica pendente na Trilha I. Trechos lidos de imagem ficam fora da conferência palavra a palavra. Brasão no topo (não guardado).
 - **Conferência:** palavra a palavra, PDF e transcrição têm 489.518 palavras. A única diferença são 49 itens de listas numeradas que o HTML numera a partir de 2, 3, 4… (atributo `start`) e que o gerador de PDF numerou todos como 1; a transcrição segue o HTML.
 
 ---
@@ -20807,7 +20808,9 @@ Campo 8 - Assinatura e carimbo do autorizador: assinatura e carimbo do autorizad
 
 Anexo 2 do Anexo XXVIII
 
-> [Imagem identificada — anexo2anexoxxviii; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0002_anexoiianexoxxviii.jpg; texto da figura pendente de leitura visual (Trilha I)]
+
+![Anexo 2 do Anexo XXVIII — Laudo de solicitação, avaliação e autorização de medicamento(s) do Componente Especializado da Assistência Farmacêutica](../assets/PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS/figura-1.jpg)
 
 ### ANEXO XXIX
 
