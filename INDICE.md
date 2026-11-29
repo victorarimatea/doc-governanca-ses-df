@@ -146,10 +146,10 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RESOLUCAO-CFM-2218-2018-REVOGA-ART-10-RES-1821-2007.md` | Resolução CFM 2.218/2018 — Revoga o art. 10 da Res. 1.821/2007 (selo SBIS-CFM) | ~107 |
 | `RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS.md` | Resolução CFM 2.381/2024 — Emissão de documentos médicos (conteúdo mínimo, art. 3º com a redação da Res. 2.418/2024) | ~215 |
 | `RESOLUCAO-CFM-2382-2024-ATESTADOS-MEDICOS-ATESTA-CFM.md` | Resolução CFM 2.382/2024 — Atestados médicos e plataforma Atesta CFM (suspensa por decisão judicial) | ~341 |
-| `RESOLUCAO-CFM-2227-2018-TELEMEDICINA.md` | Resolução CFM 2.227/2018 — Telemedicina | ~336 |
-| `RESOLUCAO-CFM-2314-2022-TELEMEDICINA.md` | Resolução CFM 2.314/2022 — Telemedicina | ~306 |
+| `RESOLUCAO-CFM-2227-2018-TELEMEDICINA.md` | Resolução CFM 2.227/2018 — Telemedicina (revogada pela Res. 2.228/2019; v2.0) | ~337 |
+| `RESOLUCAO-CFM-2314-2022-TELEMEDICINA.md` | Resolução CFM 2.314/2022 — Telemedicina (vigente; revoga a Res. 1.643/2002; v2.0) | ~316 |
 | `RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024.md` | Resolução CFM 2.418/2024 — Nova redação do art. 3º da Res. 2.381/2024 (identificação do examinado; certidão de nascimento para menores de 16 anos no BPC) | ~116 |
-| `RESOLUCAO-CFM-2454-2026-INTELIGENCIA-ARTIFICIAL.md` | Resolução CFM 2.454/2026 — Normatiza IA | ~353 |
+| `RESOLUCAO-CFM-2454-2026-INTELIGENCIA-ARTIFICIAL.md` | Resolução CFM 2.454/2026 — Uso de IA na medicina (vigente desde 26/08/2026; art. 16 retificado; v2.0) | ~339 |
 | `RESOLUCAO-CFM-2110-2014-ATENDIMENTO-PRE-HOSPITALAR-MOVEL.md` | Resolução CFM 2.110/2014 — Serviços pré-hospitalares móveis de urgência e emergência (regulação médica, vaga zero, anexo e exposição de motivos; modificada pelas Res. 2.132/2015 e 2.139/2016) | ~265 |
 | `RESOLUCAO-CFM-2147-2016-DIRETORES-TECNICOS-E-CLINICOS.md` | Resolução CFM 2.147/2016 — Diretores técnicos, diretores clínicos e chefias de serviço (modificada pela Res. 2.448/2025, com dispositivos suspensos por decisão judicial de 2026, riscados como no PDF do CFM) | ~330 |
 | `RESOLUCAO-CFM-2156-2016-ADMISSAO-E-ALTA-EM-UTI.md` | Resolução CFM 2.156/2016 — Critérios de admissão e alta em UTI (prioridades 1 a 5) | ~196 |

@@ -1,49 +1,59 @@
 ---
-id_documento: RESOLUCAO-CFM-2314-2022
-titulo: "Resolução CFM nº 2.314/2022 — Define e regulamenta a telemedicina como forma de serviços médicos mediados por tecnologias de comunicação"
-tipo_documental: Resolução
-instituicao_origem: "Conselho Federal de Medicina (CFM)"
-autor: "José Hiran da Silva Gallo (Presidente); Dilza Teresinha Ambrós Ribeiro (Secretária-geral); Donizetti Dimer Giamberdino Filho (Conselheiro Relator); Rosylane Nascimento das Mercês Rocha (Conselheira relatora)"
-data_criacao: "2022-04-20"
-data_publicacao: "2022-05-05"
-idioma: "pt-BR"
-status_documental: "Vigente"
-arquivo_original: "RESOLUÇÃO CFM 2314_2022.pdf"
-fonte_externa: "https://www.cfm.org.br/index.php?option=com_resolucoes&task=busca&tipo=R&numero=2314&ano=2022"
-data_transcricao: "2026-05-31"
-versao_transcricao: "1.0"
+id_documento: RESOLUCAO-CFM-2314-2022-TELEMEDICINA
+titulo: Resolução CFM nº 2.314, de 20 de abril de 2022 — Define e regulamenta a telemedicina, como forma de serviços médicos mediados por tecnologias de comunicação
+tipo_documental: Resolução CFM
+instituicao_origem: Conselho Federal de Medicina
+autor: Conselho Federal de Medicina
+data_criacao: '2022-04-20'
+data_publicacao: '2022-05-05'
+idioma: Português (Brasil)
+status_documental: Vigente — sem nota de alteração ou revogação no PDF do CFM em 29/11/2026
+arquivo_original: RESOLUCAO-CFM-2314-2022-TELEMEDICINA.pdf
+fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2022/2314_2022.pdf
+data_transcricao: '2026-11-29'
+versao_transcricao: '2.0'
 ---
 
 # Ficha Técnica Documental
 
 | Campo | Valor |
 |---|---|
-| Título do Documento | Resolução CFM nº 2.314/2022 |
-| Tipo Documental | Resolução |
-| Instituição de Origem | Conselho Federal de Medicina (CFM) |
-| Autor(es) | José Hiran da Silva Gallo (Presidente); Dilza Teresinha Ambrós Ribeiro (Secretária-geral); Donizetti Dimer Giamberdino Filho (Conselheiro Relator); Rosylane Nascimento das Mercês Rocha (Conselheira relatora) |
-| Data de Criação | 20 de abril de 2022 |
-| Data de Publicação | 5 de maio de 2022 (D.O.U., Seção I, p. 227) |
-| Data de Transcrição | 31 de maio de 2026 |
+| Título do Documento | Resolução CFM nº 2.314, de 20 de abril de 2022 — Define e regulamenta a telemedicina, como forma de serviços médicos mediados por tecnologias de comunicação |
+| Tipo Documental | Resolução CFM |
+| Instituição de Origem | Conselho Federal de Medicina |
+| Autor(es) | Conselho Federal de Medicina |
+| Data de Criação | 2022-04-20 |
+| Data de Publicação | 2022-05-05 (DOU, Seção I, p. 227) |
+| Data de Transcrição | 2026-11-29 |
 | Idioma | Português (Brasil) |
 | Número de Páginas | 9 |
-| Nome do Arquivo Original | RESOLUÇÃO CFM 2314_2022.pdf |
-| Link Externo de Acesso | https://www.cfm.org.br/index.php?option=com_resolucoes&task=busca&tipo=R&numero=2314&ano=2022 |
-| Versão da Transcrição | 1.0 |
+| Nome do Arquivo Original | RESOLUCAO-CFM-2314-2022-TELEMEDICINA.pdf |
+| Link Externo de Acesso | https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2022/2314_2022.pdf |
+| Versão da Transcrição | 2.0 |
 
 ---
 
 # Observações da Conversão
 
-PDF extraído do portal do Conselho Federal de Medicina (portalmedico.org.br), processado localmente. As 9 páginas referem-se ao PDF processado. Extração por blocos com detecção de estrutura jurídica e reflow intra-bloco. Cabeçalho CFM (SGAS 915 Lote 72...) filtrado quando presente. O marcador CONSIDERANDO foi adicionado ao LEGAL_STRUCT para separação correta dos fundamentos do preâmbulo. Incisos com notação I), II), III)... (parêntese em vez de hífen) adicionados ao LEGAL_STRUCT. Aplicado merge de continuação de parágrafo por quebra de página: um trecho da Exposição de Motivos (página 8→9) foi fundido, com perda de palavras intermediárias não recuperáveis pelo extrator — limitação da camada de texto do PDF. A data de assinatura está no formato "Brasília-DF, 20 de abril de 2022." — o verificador automático de assinatura emitirá ALERTA esperado por não corresponder ao padrão "Brasília, DD de Mês de AAAA".
+- **Fonte:** PDF publicado pelo Conselho Federal de Medicina no sistema de normas (https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2022/2314_2022.pdf), baixado em 29/11/2026, às 14h05 (horário de Brasília); gerado no Microsoft Word em 10/02/2025 (metadados do arquivo). Não é o fac-símile do DOU.
+- **Publicação:** DOU de 05/05/2022, Seção I, p. 227, conforme a linha abaixo do título.
+- **Retirado do corpo:** o logotipo do topo de cada página (o PDF não tem rodapé de endereço).
+- **Hífen no fim da linha:** mantido como no PDF ("médico-paciente"); a versão anterior o apagava. Revoga a Resolução CFM nº 1.643/2002 (art. 21).
+- **Versão 2.0:** refeita em 29/11/2026 na revisão de conformidade (Trilha M), no lugar da versão 1.0, de 31/05/2026, feita antes da conferência palavra a palavra da skill.
+- **Método:** extração por linhas com PyMuPDF (`get_text("rawdict")`, caractere a caractere); parágrafo novo pelo início em negrito (CONSIDERANDO, Art., Parágrafo, §), por marcador de inciso ou alínea, pela linha anterior curta ou pelo recuo depois de linha curta; pedaços de linha justificada reunidos; texto riscado detectado pelo traço desenhado sobre as letras e marcado com `~~ ~~` (D9). "EXPOSIÇÃO DE MOTIVOS" com `###` (D11). As assinaturas em duas colunas foram transcritas por coluna (nome e cargo).
+- **Conferência:** palavra a palavra, o PDF (sem o rodapé) e a transcrição têm 3.746 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 
 # Conteúdo Integral Transcrito
 
-RESOLUÇÃO CFM nº 2.314/2022 (Publicada no D.O.U. de 05 de maio de 2022, Seção I, p. 227)
+RESOLUÇÃO CFM nº 2.314/2022
 
-Define e regulamenta a telemedicina, como forma de serviços médicos mediados por tecnologias de comunicação. O CONSELHO FEDERAL DE MEDICINA (CFM), no uso das atribuições que lhe confere a Lei nº 3.268, de 30 de setembro de 1957, regulamentada pelo Decreto nº 44.045, de 19 de julho de 1958, alterado pelo Decreto nº 10.911, de 22 de dezembro de 2021, Lei nº 12.842, de 10 de julho de 2013, e Decreto nº 8.516, de 10 de setembro de 2015, e
+(Publicada no D.O.U. de 05 de maio de 2022, Seção I, p. 227)
+
+Define e regulamenta a telemedicina, como forma de serviços médicos mediados por tecnologias de comunicação.
+
+O CONSELHO FEDERAL DE MEDICINA (CFM), no uso das atribuições que lhe confere a Lei nº 3.268, de 30 de setembro de 1957, regulamentada pelo Decreto nº 44.045, de 19 de julho de 1958, alterado pelo Decreto nº 10.911, de 22 de dezembro de 2021, Lei nº 12.842, de 10 de julho de 2013, e Decreto nº 8.516, de 10 de setembro de 2015, e
 
 CONSIDERANDO que cabe ao Conselho Federal de Medicina (CFM) disciplinar o exercício profissional médico e zelar pela boa prática médica no país;
 
@@ -53,7 +63,7 @@ CONSIDERANDO que, a despeito das consequências positivas da telemedicina, exist
 
 CONSIDERANDO o Código de Ética Médica vigente;
 
-CONSIDERANDO que a telemedicina deve contribuir para favorecer a relação médicopaciente;
+CONSIDERANDO que a telemedicina deve contribuir para favorecer a relação médico-paciente;
 
 CONSIDERANDO que a medicina, ao ser exercida com a utilização dos meios tecnológicos e digitais seguros, deve visar o benefício e os melhores resultados ao paciente, o médico deve avaliar se a telemedicina é o método mais adequado às necessidades do paciente, naquela situação;
 
@@ -245,13 +255,13 @@ Brasília-DF, 20 de abril de 2022.
 
 JOSÉ HIRAN DA SILVA GALLO
 
-DILZA TERESINHA AMBRÓS RIBEIRO
-
 Presidente
+
+DILZA TERESINHA AMBRÓS RIBEIRO
 
 Secretária-geral
 
-EXPOSIÇÃO DE MOTIVOS DA RESOLUÇÃO CFM Nº 2.314/2022
+### EXPOSIÇÃO DE MOTIVOS DA RESOLUÇÃO CFM Nº 2.314/2022
 
 A telemedicina foi originalmente concebida como uma forma de atender pacientes localizados em regiões remotas, distantes de instituições de cuidados de saúde ou em áreas com escassez de profissionais médicos, ou seja, criada para facilitar o acesso do cidadão aos cuidados em saúde, respeitando critérios de segurança assistencial e sigilo dos dados sensíveis dos pacientes. Essa modalidade assistencial para o exercício da medicina mediada por tecnologias interativas, vem ampliando seu escopo como mais um método a ser utilizado para cuidados médicos.
 
@@ -297,9 +307,9 @@ Conselheira relatora
 
 - Total de páginas identificadas: 9
 - Total de páginas processadas: 9
-- Uso de OCR: Não — PDF com camada de texto nativa
-- Falhas de leitura: Fragmentação de texto por quebra de página na Exposição de Motivos (página 8→9), palavras intermediárias não recuperáveis
-- Conteúdo parcialmente recuperado: Sim — Exposição de Motivos, um trecho (impacto mínimo)
+- OCR utilizado: Não
+- Falhas de leitura: Não
+- Conteúdo parcialmente recuperado: Não
 
 ## Status da Conversão
 

@@ -1,50 +1,58 @@
 ---
-id_documento: RESOLUCAO-CFM-2454-2026
-titulo: Resolução CFM nº 2.454/2026 — Normatiza o uso de Inteligência Artificial na Medicina
-tipo_documental: Resolução do Conselho Federal de Medicina
-instituicao_origem: Conselho Federal de Medicina (CFM)
+id_documento: RESOLUCAO-CFM-2454-2026-INTELIGENCIA-ARTIFICIAL
+titulo: Resolução CFM nº 2.454, de 11 de fevereiro de 2026 — Normatiza o uso da inteligência artificial na medicina
+tipo_documental: Resolução CFM
+instituicao_origem: Conselho Federal de Medicina
 autor: Conselho Federal de Medicina
-data_criacao: 2026-02-27
-data_publicacao: 2026-02-27
-data_retificacao: 2026-03-05
+data_criacao: '2026-02-11'
+data_publicacao: '2026-02-27'
 idioma: Português (Brasil)
-status_documental: Publicada — vigência prevista para 26/08/2026
-arquivo_original: RESOLUCAO CFM N 2454 - NORMATIZA IA - 2026.pdf
+status_documental: Vigente desde 26/08/2026 (180 dias após a publicação, art. 23); art. 16 retificado no DOU de 05/03/2026
+arquivo_original: RESOLUCAO-CFM-2454-2026-INTELIGENCIA-ARTIFICIAL.pdf
 fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf
-data_transcricao: 2026-05-31
-versao_transcricao: 1.1
+data_transcricao: '2026-11-29'
+versao_transcricao: '2.0'
 ---
 
 # Ficha Técnica Documental
 
 | Campo | Valor |
 |---|---|
-| Título do Documento | Resolução CFM nº 2.454/2026 — Normatiza o uso de Inteligência Artificial na Medicina |
-| Tipo Documental | Resolução do Conselho Federal de Medicina |
-| Instituição de Origem | Conselho Federal de Medicina (CFM) |
+| Título do Documento | Resolução CFM nº 2.454, de 11 de fevereiro de 2026 — Normatiza o uso da inteligência artificial na medicina |
+| Tipo Documental | Resolução CFM |
+| Instituição de Origem | Conselho Federal de Medicina |
 | Autor(es) | Conselho Federal de Medicina |
-| Data de Criação | 2026-02-27 |
-| Data de Publicação | 2026-02-27 |
-| Data de Transcrição | 2026-05-31 |
+| Data de Criação | 2026-02-11 |
+| Data de Publicação | 2026-02-27 (DOU, Edição 39, Seção 1, p. 158); retificação no DOU de 05/03/2026, Edição 43, Seção 1, p. 91 |
+| Data de Transcrição | 2026-11-29 |
 | Idioma | Português (Brasil) |
 | Número de Páginas | 15 |
-| Nome do Arquivo Original | RESOLUCAO CFM N 2454 - NORMATIZA IA - 2026.pdf |
+| Nome do Arquivo Original | RESOLUCAO-CFM-2454-2026-INTELIGENCIA-ARTIFICIAL.pdf |
 | Link Externo de Acesso | https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 2.0 |
 
 ---
 
 # Observações da Conversão
 
-PDF extraído diretamente do portal do CFM, processado localmente. As 15 páginas referem-se ao PDF processado. Extração por blocos com detecção de estrutura jurídica e reflow intra-bloco. Artefatos de cabeçalho/rodapé CFM filtrados (endereço SGAS e numeração de página). O documento contém retificação incorporada (publicada em 05/03/2026): o Art. 16 aparece duas vezes, primeiro com a redação original ("Onde se lê:") e depois com a redação corrigida ("Leia-se:"), conforme constante no PDF oficial. Marcadores jurídicos embutidos mid-parágrafo (ex: "Parágrafo único" após ponto final sem quebra de linha no PDF) detectados e separados por regex não-ancorado (Fix pipeline v1.1). Continuações por travessão (–) em quebra de página detectadas e mescladas (Fix pipeline v1.1).
+- **Fonte:** PDF publicado pelo Conselho Federal de Medicina no sistema de normas (https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf), baixado em 29/11/2026, às 14h05 (horário de Brasília); gerado no Microsoft Word em 18/05/2026 (metadados do arquivo). Não é o fac-símile do DOU.
+- **Publicação:** DOU de 27/02/2026, Edição 39, Seção 1, p. 158, e retificação no DOU de 05/03/2026, Edição 43, Seção 1, p. 91, conforme as linhas abaixo do título.
+- **Retirado do corpo:** cabeçalho ("CONSELHO FEDERAL DE MEDICINA") e rodapé de endereço ("SGAS, Qd. 616, Conjunto D, lote 115, L2 Sul - Bairro Asa Sul | (61) 3445-5900" / "CEP 70.200-760 | Brasília/DF - https://portal.cfm.org.br") em todas as páginas e o logotipo do topo de cada página.
+- **Retificação:** o PDF atual do CFM traz a redação original do art. 16 riscada, seguida de "(Retificação conforme DOU de 05.03.2026)", e logo depois a redação retificada; o risco foi mantido com `~~ ~~`. A versão anterior, feita de outra edição do PDF, trazia a retificação como quadro "Onde se lê / Leia-se".
+- **Vigência:** o art. 23 fixa a vigência 180 dias após a publicação (26/08/2026); a norma está em vigor desde então.
+- **Versão 2.0:** refeita em 29/11/2026 na revisão de conformidade (Trilha M), no lugar da versão 1.1, de 31/05/2026, feita antes da conferência palavra a palavra da skill.
+- **Método:** extração por linhas com PyMuPDF (`get_text("rawdict")`, caractere a caractere); parágrafo novo pelo início em negrito (CONSIDERANDO, Art., Parágrafo, §), por marcador de inciso ou alínea, pela linha anterior curta ou pelo recuo depois de linha curta; pedaços de linha justificada reunidos; texto riscado detectado pelo traço desenhado sobre as letras e marcado com `~~ ~~` (D9). CAPÍTULO com `####`, com o nome reunido por travessão; ANEXO I a III e "EXPOSIÇÃO DE MOTIVOS" com `###` (D11). As assinaturas em duas colunas foram transcritas por coluna (nome e cargo).
+- **Conferência:** palavra a palavra, o PDF (sem o rodapé e o cabeçalho) e a transcrição têm 5.592 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 
 # Conteúdo Integral Transcrito
 
+RESOLUÇÃO CFM N° 2.454, DE 11 DE FEVEREIRO DE 2026
+
 Publicado em: 27/02/2026 | Edição: 39 | Seção: 1 | Página: 158
 
-Retificação publicada em: 05/03/2026 | Edição: 43 | Seção: 1 | Página: 91
+Publicado em: 05/03/2026 | Edição: 43 | Seção: 1 | Página: 91 - Retificação
 
 Normatiza o uso da inteligência artificial na medicina.
 
@@ -52,25 +60,23 @@ O CONSELHO FEDERAL DE MEDICINA, no uso das atribuições conferidas pela Lei n°
 
 RESOLVE:
 
-### CAPÍTULO I
+#### CAPÍTULO I — DAS DEFINIÇÕES, FUNDAMENTOS E PRINCÍPIOS GERAIS
 
-DAS DEFINIÇÕES, FUNDAMENTOS E PRINCÍPIOS GERAIS
+Art. 1° Esta resolução estabelece normas para a pesquisa, o desenvolvimento, a governança, a auditoria, o monitoramento, a capacitação e o uso responsável de soluções que adotem modelos, sistemas e aplicações de Inteligência Artificial (IA) na área da medicina, com o objetivo de promover o desenvolvimento tecnológico e a eficiência dos serviços médicos de modo seguro, transparente, isonômico e ético, em benefício dos pacientes e com estrita observância de seus direitos fundamentais.
 
-Art. 1°  Esta resolução estabelece normas para a pesquisa, o desenvolvimento, a governança, a auditoria, o monitoramento, a capacitação e o uso responsável de soluções que adotem modelos, sistemas e aplicações de Inteligência Artificial (IA) na área da medicina, com o objetivo de promover o desenvolvimento tecnológico e a eficiência dos serviços médicos de modo seguro, transparente, isonômico e ético, em benefício dos pacientes e com estrita observância de seus direitos fundamentais.
+§ 1° A governança dos modelos, sistemas e aplicações de IA na medicina deverá respeitar a autonomia dos médicos e das instituições médicas, permitindo o desenvolvimento e a implementação de soluções inovadoras localmente ajustadas aos contextos específicos de cada serviço médico, desde que observados os padrões de auditoria, monitoramento e transparência definidos nesta resolução.
 
-§ 1°  A governança dos modelos, sistemas e aplicações de IA na medicina deverá respeitar a autonomia dos médicos e das instituições médicas, permitindo o desenvolvimento e a implementação de soluções inovadoras localmente ajustadas aos contextos específicos de cada serviço médico, desde que observados os padrões de auditoria, monitoramento e transparência definidos nesta resolução.
+§ 2° A auditoria e o monitoramento dos modelos, sistemas e aplicações de IA serão realizados com base em critérios proporcionais ao impacto, garantindo que os modelos, sistemas e aplicações sejam auditáveis ou monitoráveis de forma prática e acessível, respeitando o segredo industrial e comercial.
 
-§ 2°  A auditoria e o monitoramento dos modelos, sistemas e aplicações de IA serão realizados com base em critérios proporcionais ao impacto, garantindo que os modelos, sistemas e aplicações sejam auditáveis ou monitoráveis de forma prática e acessível, respeitando o segredo industrial e comercial.
+§ 3° A transparência no uso de IA será promovida por indicadores científicos comprobatórios da acurácia, eficácia e segurança, e relatórios acessíveis que informem o uso desses modelos, sistemas e aplicações de maneira compreensível e em linguagem simples, garantindo que os pacientes, médicos e gestores interajam com a IA de forma responsável.
 
-§ 3°  A transparência no uso de IA será promovida por indicadores científicos comprobatórios da acurácia, eficácia e segurança, e relatórios acessíveis que informem o uso desses modelos, sistemas e aplicações de maneira compreensível e em linguagem simples, garantindo que os pacientes, médicos e gestores interajam com a IA de forma responsável.
+§ 4° As instituições médicas deverão priorizar o desenvolvimento cooperativo de modelos, sistemas e aplicações de IA promovendo a interoperabilidade e a disseminação de tecnologias, códigos, bases de dados e boas práticas com outros órgãos e entidades do setor médico sem prejuízo do sigilo.
 
-§ 4°  As instituições médicas deverão priorizar o desenvolvimento cooperativo de modelos, sistemas e aplicações de IA promovendo a interoperabilidade e a disseminação de tecnologias, códigos, bases de dados e boas práticas com outros órgãos e entidades do setor médico sem prejuízo do sigilo.
+Art. 2° Para os fins desta resolução, consideram-se as seguintes definições de acordo com o anexo I.
 
-Art. 2°  Para os fins desta resolução, consideram-se as seguintes definições de acordo com o anexo I.
+#### CAPÍTULO II — DOS DIREITOS E DEVERES DOS MÉDICOS NA UTILIZAÇÃO DE IA NA MEDICINA
 
-### CAPÍTULO II DOS DIREITOS E DEVERES DOS MÉDICOS NA UTILIZAÇÃO DE IA NA MEDICINA
-
-Art. 3°  São direitos do médico, na utilização de sistemas de Inteligência Artificial (IA) aplicados à medicina:
+Art. 3° São direitos do médico, na utilização de sistemas de Inteligência Artificial (IA) aplicados à medicina:
 
 I – utilizar ferramentas de IA como instrumento de apoio à prática médica, à decisão clínica, à gestão em saúde, à pesquisa científica e à educação médica continuada, respeitados os limites éticos e legais da profissão;
 
@@ -82,7 +88,7 @@ IV – preservar sua autonomia profissional, não podendo ser obrigado a seguir,
 
 V – ser protegido contra responsabilização indevida por falhas atribuíveis exclusivamente a sistemas de IA, desde que comprovado o uso diligente, crítico e ético dessas ferramentas.
 
-Art. 4°  Constituem deveres do médico na utilização de sistemas de Inteligência Artificial na medicina:
+Art. 4° Constituem deveres do médico na utilização de sistemas de Inteligência Artificial na medicina:
 
 I – empregar a IA exclusivamente como ferramenta de apoio, mantendo-se como responsável final pelas decisões clínicas, diagnósticas, terapêuticas e prognósticas;
 
@@ -94,45 +100,43 @@ IV – utilizar apenas sistemas de IA que atendam às normas éticas, técnicas,
 
 V – registrar no prontuário do paciente o uso de sistemas de IA como apoio à decisão médica.
 
-Art. 5°  O médico deverá assegurar que o uso de modelos, sistemas e aplicações de inteligência artificial não comprometam a relação médico-paciente, a escuta qualificada, a empatia, a confidencialidade e o respeito à dignidade da pessoa humana.
+Art. 5° O médico deverá assegurar que o uso de modelos, sistemas e aplicações de inteligência artificial não comprometam a relação médico-paciente, a escuta qualificada, a empatia, a confidencialidade e o respeito à dignidade da pessoa humana.
 
-§ 1°  O paciente tem o direito de ser informado, de forma clara e acessível, quando modelos, sistemas e aplicações de IA forem utilizados como apoio relevante em seu cuidado, diagnóstico ou tratamento.
+§ 1° O paciente tem o direito de ser informado, de forma clara e acessível, quando modelos, sistemas e aplicações de IA forem utilizados como apoio relevante em seu cuidado, diagnóstico ou tratamento.
 
-§ 2°  É vedado ao médico delegar à IA a comunicação de diagnósticos, prognósticos ou decisões terapêuticas, sem a devida mediação humana.
+§ 2° É vedado ao médico delegar à IA a comunicação de diagnósticos, prognósticos ou decisões terapêuticas, sem a devida mediação humana.
 
-§ 3°  O médico deverá respeitar a autonomia do paciente, inclusive quanto à recusa informada do uso de modelos, sistemas e aplicações de IA.
+§ 3° O médico deverá respeitar a autonomia do paciente, inclusive quanto à recusa informada do uso de modelos, sistemas e aplicações de IA.
 
-Art. 6°  O médico deverá zelar pela confidencialidade, integridade e segurança dos dados de saúde utilizados por modelos, sistemas e aplicações de IA, em conformidade com a legislação vigente.
+Art. 6° O médico deverá zelar pela confidencialidade, integridade e segurança dos dados de saúde utilizados por modelos, sistemas e aplicações de IA, em conformidade com a legislação vigente.
 
-§ 1°  É dever do médico assegurar que o compartilhamento de dados pessoais dos pacientes, sobretudo os sensíveis, com modelos, sistemas e aplicações de IA ocorra de forma adequada às finalidades informadas aos titulares ou a seus representantes legais ou convencionais, e apenas quando estritamente necessário, observando-se as bases legais idôneas.
+§ 1° É dever do médico assegurar que o compartilhamento de dados pessoais dos pacientes, sobretudo os sensíveis, com modelos, sistemas e aplicações de IA ocorra de forma adequada às finalidades informadas aos titulares ou a seus representantes legais ou convencionais, e apenas quando estritamente necessário, observando-se as bases legais idôneas.
 
-§ 2°  O uso de dados pessoais para treinamento, validação ou aprimoramento de modelos, sistemas e aplicações de IA deve observar princípios éticos, científicos e proteção geral de dados pessoais.
+§ 2° O uso de dados pessoais para treinamento, validação ou aprimoramento de modelos, sistemas e aplicações de IA deve observar princípios éticos, científicos e proteção geral de dados pessoais.
 
-§ 3°  É vedado ao médico utilizar modelos, sistemas e aplicações de IA que não garantam padrões mínimos de segurança da informação compatíveis com os dados pessoais sensíveis.
+§ 3° É vedado ao médico utilizar modelos, sistemas e aplicações de IA que não garantam padrões mínimos de segurança da informação compatíveis com os dados pessoais sensíveis.
 
-Art. 7°  No campo da responsabilidade ético-profissional, o médico permanece integralmente responsável pelos atos médicos por ele praticados mediante a utilização de modelos, sistemas e aplicações de IA.
+Art. 7° No campo da responsabilidade ético-profissional, o médico permanece integralmente responsável pelos atos médicos por ele praticados mediante a utilização de modelos, sistemas e aplicações de IA.
 
-§ 1°  A utilização da IA não exime o médico do cumprimento do Código de Ética Médica e demais normas emanadas do Conselho Federal de Medicina.
+§ 1° A utilização da IA não exime o médico do cumprimento do Código de Ética Médica e demais normas emanadas do Conselho Federal de Medicina.
 
-§ 2°  É dever do médico comunicar às instâncias competentes eventuais falhas, riscos relevantes ou usos inadequados de modelos, sistemas e aplicações de IA que possam comprometer a segurança do paciente ou a qualidade da assistência.
+§ 2° É dever do médico comunicar às instâncias competentes eventuais falhas, riscos relevantes ou usos inadequados de modelos, sistemas e aplicações de IA que possam comprometer a segurança do paciente ou a qualidade da assistência.
 
-§ 3°  O uso de modelos, sistemas e aplicações de IA aplicados à medicina com finalidade mercantil, publicitária ou promocional deve observar rigorosamente as normas éticas relativas à publicidade médica.
+§ 3° O uso de modelos, sistemas e aplicações de IA aplicados à medicina com finalidade mercantil, publicitária ou promocional deve observar rigorosamente as normas éticas relativas à publicidade médica.
 
-Art. 8°  O descumprimento dos deveres previstos nesta resolução sujeita o médico às sanções éticas cabíveis, sem prejuízo das responsabilidades civil e penal aplicáveis.
+Art. 8° O descumprimento dos deveres previstos nesta resolução sujeita o médico às sanções éticas cabíveis, sem prejuízo das responsabilidades civil e penal aplicáveis.
 
-Parágrafo único.  A adoção e uso de modelos, sistemas e aplicações de Inteligência Artificial na medicina devem sempre se orientar pelos princípios da beneficência, da não maleficência, da autonomia, da justiça e da centralidade do cuidado humano.
+Parágrafo único. A adoção e uso de modelos, sistemas e aplicações de Inteligência Artificial na medicina devem sempre se orientar pelos princípios da beneficência, da não maleficência, da autonomia, da justiça e da centralidade do cuidado humano.
 
-### CAPÍTULO III
+#### CAPÍTULO III — DO RESPEITO AOS DIREITOS FUNDAMENTAIS, À ÉTICA MÉDICA E À BIOÉTICA
 
-DO RESPEITO AOS DIREITOS FUNDAMENTAIS, À ÉTICA MÉDICA E À BIOÉTICA
+Art. 9° No desenvolvimento, na validação, na implantação e no uso de modelos, sistemas e aplicações de inteligência artificial na medicina, deverá ser observada a compatibilidade desses modelos, sistemas e aplicações com os direitos fundamentais e com os princípios éticos e bioéticos aplicáveis.
 
-Art. 9°  No desenvolvimento, na validação, na implantação e no uso de modelos, sistemas e aplicações de inteligência artificial na medicina, deverá ser observada a compatibilidade desses modelos, sistemas e aplicações com os direitos fundamentais e com os princípios éticos e bioéticos aplicáveis.
+§ 1° A verificação de compatibilidade com os direitos fundamentais, com a ética médica e com a bioética deverá ocorrer em todas as fases do ciclo de vida dos modelos, sistemas e aplicações de IA – incluindo o design, o desenvolvimento, a fase de testes, a implantação, as atualizações e eventuais retreinamentos dos modelos, sistemas e aplicações.
 
-§ 1°  A verificação de compatibilidade com os direitos fundamentais, com a ética médica e com a bioética deverá ocorrer em todas as fases do ciclo de vida dos modelos, sistemas e aplicações de IA – incluindo o design, o desenvolvimento, a fase de testes, a implantação, as atualizações e eventuais retreinamentos dos modelos, sistemas e aplicações.
+§ 2° As instituições médicas deverão implementar mecanismos de auditoria especializada e monitoramento contínuos.
 
-§ 2°  As instituições médicas deverão implementar mecanismos de auditoria especializada e monitoramento contínuos.
-
-Art. 10.  A introdução de sistemas de modelos, sistemas e aplicações de IA da medicina não afasta a aplicação dos direitos dos pacientes previstos na legislação e nas normas éticas, incluindo, mas não se limitando aos seguintes direitos:
+Art. 10. A introdução de sistemas de modelos, sistemas e aplicações de IA da medicina não afasta a aplicação dos direitos dos pacientes previstos na legislação e nas normas éticas, incluindo, mas não se limitando aos seguintes direitos:
 
 I - direito à informação clara sobre seu estado de saúde e opções de tratamento;
 
@@ -142,89 +146,71 @@ III - direito de não ser submetido a intervenções experimentais sem consentim
 
 IV - direito à privacidade e confidencialidade de seus dados pessoais.
 
-Art. 11.  Qualquer utilização de IA deverá ser comunicada e explicada aos pacientes, reforçando-se que tais sistemas servem de apoio ao médico, mas não substituem a autoridade e a decisão final humana sobre o cuidado.
+Art. 11. Qualquer utilização de IA deverá ser comunicada e explicada aos pacientes, reforçando-se que tais sistemas servem de apoio ao médico, mas não substituem a autoridade e a decisão final humana sobre o cuidado.
 
-### CAPÍTULO IV
+#### CAPÍTULO IV — DA CLASSIFICAÇÃO E CATEGORIZAÇÃO DOS RISCOS
 
-DA CLASSIFICAÇÃO E CATEGORIZAÇÃO DOS RISCOS
+Art. 12. As instituições médicas, públicas ou privadas, que desenvolverem ou utilizarem modelos, sistemas e aplicações de IA deverão realizar uma avaliação preliminar com a finalidade de definir seu grau de risco. Parágrafo único. A avaliação preliminar basear-se-á na categorização e nos critérios previstos neste capítulo e em eventuais diretrizes complementares, levando em conta fatores como o potencial impacto nos direitos fundamentais e na saúde dos pacientes, a criticidade do contexto de uso, a complexidade e grau de autonomia do modelo, a finalidade pretendida e as finalidades potenciais, o nível de intervenção humana no resultado, e a quantidade e sensibilidade dos dados utilizados.
 
-Art. 12.  As instituições médicas, públicas ou privadas, que desenvolverem ou utilizarem modelos, sistemas e aplicações de IA deverão realizar uma avaliação preliminar com a finalidade de definir seu grau de risco.
+Art. 13. Para os fins desta resolução, os modelos, sistemas e aplicações de IA na medicina serão categorizados, quanto ao risco, nos níveis baixo, médio, alto ou inaceitável, conforme definido no anexo II, e deverão ser informados ao usuário.
 
-Parágrafo único. A avaliação preliminar basear-se-á na categorização e nos critérios previstos neste capítulo e em eventuais diretrizes complementares, levando em conta fatores como o potencial impacto nos direitos fundamentais e na saúde dos pacientes, a criticidade do contexto de uso, a complexidade e grau de autonomia do modelo, a finalidade pretendida e as finalidades potenciais, o nível de intervenção humana no resultado, e a quantidade e sensibilidade dos dados utilizados.
+#### CAPÍTULO V — DA GOVERNANÇA DAS SOLUÇÕES DE IA NA MEDICINA
 
-Art. 13.  Para os fins desta resolução, os modelos, sistemas e aplicações de IA na medicina serão categorizados, quanto ao risco, nos níveis baixo, médio, alto ou inaceitável, conforme definido no anexo II, e deverão ser informados ao usuário.
+Art. 14. A instituição médica ou o médico que desenvolver ou contratar um modelo, sistema e/ou aplicações de IA deverá estabelecer processos internos de governança aptos a garantir a segurança, a qualidade e a ética, incluindo as seguintes medidas contidas no Anexo III.
 
-### CAPÍTULO V
+Parágrafo único. Em instituições de saúde que adotarem sistemas próprios de IA é necessária a criação de uma Comissão de IA e Telemedicina sob a coordenação médica e subordinada a diretoria técnica cuja função é assegurar o cumprimento do anexo III e garantir o uso ético do sistema e dos usuários.
 
-DA GOVERNANÇA DAS SOLUÇÕES DE IA NA MEDICINA
+Art. 15. As atividades de supervisão e fiscalização do cumprimento desta resolução serão exercidas, no âmbito de suas competências, pelo Conselho Regional de Medicina da jurisdição, na forma de suas atribuições.
 
-Art. 14.  A instituição médica ou o médico que desenvolver ou contratar um modelo, sistema e/ou aplicações de IA deverá estabelecer processos internos de governança aptos a garantir a segurança, a qualidade e a ética, incluindo as seguintes medidas contidas no Anexo III.
+Parágrafo único. As soluções apresentadas pelos modelos, sistemas e aplicações de IA não são soberanas, sendo obrigatória a supervisão humana.
 
-Parágrafo único.  Em instituições de saúde que adotarem sistemas próprios de IA é necessária a criação de uma Comissão de IA e Telemedicina sob a coordenação médica e subordinada a diretoria técnica cuja função é assegurar o cumprimento do anexo III e garantir o uso ético do sistema e dos usuários.
+#### CAPÍTULO VI — DA PROTEÇÃO E DA QUALIDADE DOS DADOS MÉDICOS
 
-Art. 15.  As atividades de supervisão e fiscalização do cumprimento desta resolução serão exercidas, no âmbito de suas competências, pelo Conselho Regional de Medicina da jurisdição, na forma de suas atribuições.
+~~Art. 16. Os dados utilizados no desenvolvimento, treinamento, validação e implementação de modelos, sistemas e aplicações de IA na medicina devem ser tratados observando rigorosamente a Lei Geral de Proteção de Dados Pessoais (LGPD), bem como as normativas específicas de segurança da informação em saúde.~~ (Retificação conforme DOU de 05.03.2026)
 
-Parágrafo único.  As soluções apresentadas pelos modelos, sistemas e aplicações de IA não são soberanas, sendo obrigatória a supervisão humana.
+Art. 16. Os dados utilizados no desenvolvimento, treinamento, validação e implementação de modelos, sistemas e aplicações de IA na medicina devem ser tratados observando rigorosamente a proteção geral de dados pessoais, bem como as normativas específicas de segurança da informação em saúde.
 
-### CAPÍTULO VI
+Art. 17. Os dados, modelos, sistemas e aplicações de IA e ambientes computacionais envolvidos no processo de desenvolvimento e implementação na medicina devem ser protegidos de forma eficaz contra riscos de destruição acidental ou intencional, perda, alteração, acessos não autorizados ou vazamentos. Parágrafo único. Devem ser implementadas medidas técnicas e administrativas de segurança compatíveis com o estado da arte e com a criticidade dos dados e sistemas, o previsto no anexo III.
 
-DA PROTEÇÃO E DA QUALIDADE DOS DADOS MÉDICOS
+#### CAPÍTULO VII — DO CONTROLE E DA AUTONOMIA DOS MÉDICOS
 
-Onde se lê:
+Art. 18. Os modelos, sistemas e aplicações de IA na medicina deverão ser concebidos e implantados de modo a assegurar a autonomia dos médicos.
 
-Art. 16.  Os dados utilizados no desenvolvimento, treinamento, validação e implementação de modelos, sistemas e aplicações de IA na medicina devem ser tratados observando rigorosamente a Lei Geral de Proteção de Dados Pessoais (LGPD), bem como as normativas específicas de segurança da informação em saúde.
+§ 1° Em nenhum momento os modelos, sistemas e aplicações de IA na medicina poderão restringir ou substituir a autoridade final do médico.
 
-Leia-se:
+§ 2° A decisão sobre diagnóstico, prognóstico, prescrição, ou qualquer ato médico, caberá sempre ao médico, que pode acolher ou rejeitar as sugestões da IA conforme seu julgamento.
 
-Art. 16.  Os dados utilizados no desenvolvimento, treinamento, validação e implementação de modelos, sistemas e aplicações de IA na medicina devem ser tratados observando rigorosamente a proteção geral de dados pessoais, bem como as normativas específicas de segurança da informação em saúde.
+Art. 19. A autonomia do médico também consiste no implica seu direito de não utilizar ou de desligar modelos, sistemas e aplicações de IA aplicados à medicina que julgar inadequados em dada situação, assumindo a responsabilidade por essa tal decisão.
 
-Art. 17.  Os dados, modelos, sistemas e aplicações de IA e ambientes computacionais envolvidos no processo de desenvolvimento e implementação na medicina devem ser protegidos de forma eficaz contra riscos de destruição acidental ou intencional, perda, alteração, acessos não autorizados ou vazamentos.
+§ 1° Nenhum médico será penalizado por optar em não seguir a orientação de uma solução de IA, desde que atue de acordo com os preceitos técnicos e éticos.
 
-Parágrafo único. Devem ser implementadas medidas técnicas e administrativas de segurança compatíveis com o estado da arte e com a criticidade dos dados e sistemas, o previsto no anexo III.
+§ 2° As instituições não devem impor metas ou políticas que subordinem as condutas dos médicos.
 
-### CAPÍTULO VII
+#### CAPÍTULO VIII — DO DESENVOLVIMENTO, DA PESQUISA E DA VALIDAÇÃO CIENTÍFICA EM IA APLICADA À MEDICINA
 
-DO CONTROLE E DA AUTONOMIA DOS MÉDICOS
+Art. 20. A realização de pesquisas, estudos ou projetos-piloto envolvendo IA na medicina deve ser alinhada aos princípios éticos da pesquisa e do cuidado.
 
-Art. 18.  Os modelos, sistemas e aplicações de IA na medicina deverão ser concebidos e implantados de modo a assegurar a autonomia dos médicos.
+Art. 21. As disposições desta resolução aplicam-se também aos modelos, sistemas e aplicações de IA em desenvolvimento ou em uso nas instituições médicas na data da vigência.
 
-§ 1°  Em nenhum momento os modelos, sistemas e aplicações de IA na medicina poderão restringir ou substituir a autoridade final do médico.
+Art. 22. As dúvidas de interpretação referentes a esta resolução, que venham a ser suscitadas pelos Conselhos Regionais de Medicina, serão dirimidos pelo Conselho Federal de Medicina.
 
-§ 2°  A decisão sobre diagnóstico, prognóstico, prescrição, ou qualquer ato médico, caberá sempre ao médico, que pode acolher ou rejeitar as sugestões da IA conforme seu julgamento.
+Parágrafo único. A decisão do CFM que dirimir dúvida suscitada por CRM, estabelecendo interpretação ou orientação nova sobre norma desta resolução, impondo novo dever ou novo condicionamento de direito, deverá prever regime de transição quando indispensável para que o novo dever ou condicionamento de direito seja cumprido de modo proporcional, equânime e eficiente e sem prejuízo aos interesses gerais.
 
-Art. 19.  A autonomia do médico também consiste no implica seu direito de não utilizar ou de desligar modelos, sistemas e aplicações de IA aplicados à medicina que julgar inadequados em dada situação, assumindo a responsabilidade por essa tal decisão.
-
-§ 1°  Nenhum médico será penalizado por optar em não seguir a orientação de uma solução de IA, desde que atue de acordo com os preceitos técnicos e éticos.
-
-§ 2°  As instituições não devem impor metas ou políticas que subordinem as condutas dos médicos.
-
-### CAPÍTULO VIII
-
-DO DESENVOLVIMENTO, DA PESQUISA E DA VALIDAÇÃO CIENTÍFICA EM IA APLICADA À MEDICINA
-
-Art. 20.  A realização de pesquisas, estudos ou projetos-piloto envolvendo IA na medicina deve ser alinhada aos princípios éticos da pesquisa e do cuidado.
-
-Art. 21.  As disposições desta resolução aplicam-se também aos modelos, sistemas e aplicações de IA em desenvolvimento ou em uso nas instituições médicas na data da vigência.
-
-Art. 22.  As dúvidas de interpretação referentes a esta resolução, que venham a ser suscitadas pelos Conselhos Regionais de Medicina, serão dirimidos pelo Conselho Federal de Medicina.
-
-Parágrafo único.  A decisão do CFM que dirimir dúvida suscitada por CRM, estabelecendo interpretação ou orientação nova sobre norma desta resolução, impondo novo dever ou novo condicionamento de direito, deverá prever regime de transição quando indispensável para que o novo dever ou condicionamento de direito seja cumprido de modo proporcional, equânime e eficiente e sem prejuízo aos interesses gerais.
-
-Art. 23.  Esta resolução entra em vigor após decorridos 180 (cento e oitenta) dias da data de sua publicação.
+Art. 23. Esta resolução entra em vigor após decorridos 180 (cento e oitenta) dias da data de sua publicação.
 
 JOSÉ HIRAN DA SILVA GALLO
 
-ALEXANDRE DE MENEZES RODRIGUES
-
 Presidente do CFM
+
+ALEXANDRE DE MENEZES RODRIGUES
 
 Secretário-Geral do CFM
 
-## ANEXO I
+### ANEXO I
 
 I. Modelos de Inteligência Artificial (IA): componente computacional de um sistema de inteligência artificial, constituído por arquiteturas algorítmicas, parâmetros (incluídos pesos e demais variáveis treinadas) e procedimentos de inferência, concebido a partir de modelos matemáticos, métodos estatísticos ou técnicas de aprendizagem de máquina, que, a partir de dados de entrada, é capaz de representar relações ou padrões e produzir saídas (como classificações, segmentações, predições, recomendações ou conteúdos gerados), servindo de núcleo lógico-computacional do sistema de IA em saúde;
 
-Parágrafo único.  Os modelos de inteligência artificial podem ser de finalidade geral ou específica, ser pré-treinados, ajustados (fine-tuning) ou combinados entre si, podendo ser reutilizados em diferentes sistemas e aplicações em saúde, desde que observados os requisitos éticos, técnicos e regulatórios aplicáveis.
+Parágrafo único. Os modelos de inteligência artificial podem ser de finalidade geral ou específica, ser pré-treinados, ajustados (fine-tuning) ou combinados entre si, podendo ser reutilizados em diferentes sistemas e aplicações em saúde, desde que observados os requisitos éticos, técnicos e regulatórios aplicáveis.
 
 II. Sistema de Inteligência Artificial (IA): o sistema baseado em máquina que, com diferentes níveis de autonomia e para objetivos explícitos ou implícitos, processa dados ou informações fornecidas, gerando resultados (decisões, recomendações, predições ou conteúdos) que possam influenciar ambientes ou processos físicos, virtuais ou sociais relacionados à saúde. Incluem-se nessa definição tanto os algoritmos de apoio à decisão clínica, quanto os sistemas embarcados em dispositivos médicos e as plataformas de IA utilizadas na gestão em saúde;
 
@@ -264,7 +250,7 @@ XIX. Explicabilidade: a possibilidade de se compreender de modo claro – sempre
 
 XX. Contestabilidade: a possibilidade de questionamento e revisão dos resultados gerados pela IA, seja por intervenção humana direta (revisão pelo profissional responsável) ou por mecanismos formais de recurso, de modo que nenhuma decisão derivada de IA seja absolutamente definitiva sem possibilidade de correção.
 
-## ANEXO II
+### ANEXO II
 
 I. Soluções de baixo risco: aplicações de IA cujo potencial de causar consequências negativas à saúde, aos direitos fundamentais ou à segurança de pacientes e profissionais é mínimo ou inexistente. Caracterizam-se por não exercer influência decisória direta em diagnósticos ou tratamentos individuais, atuando tipicamente em funções administrativas, operacionais ou de apoio de baixo impacto. Exemplos: sistemas de IA para agendamento de consultas, gestão logística de insumos hospitalares, chatbots fornecendo informações gerais de saúde (sem personalizar aconselhamento clínico), ferramentas de tradução de prontuários ou de sumarização de literatura médica para uso interno. As soluções de baixo risco, se mal calibradas, tendem a causar no máximo atrasos ou inconvenientes administrativos, sem prejudicar a integridade física ou direitos dos pacientes.
 
@@ -272,11 +258,11 @@ II. Soluções de médio risco: aplicações de IA cujo uso envolve algum potenc
 
 III. Soluções de alto risco: aplicações de IA em saúde que podem acarretar alto potencial de danos físicos, psíquicos ou morais a indivíduos, ou impactos significativos à saúde pública, caso funcionem de modo indevido ou sem controle. Incluem-se nesta categoria sistemas que influenciam diretamente decisões médicas críticas ou executam ações automatizadas com consequências clínicas relevantes, especialmente quando envolvem pacientes em estado vulnerável ou questões de vida ou morte. As soluções de alto risco demandam os mais rigorosos processos de validação, auditorias regulares e monitoramento contínuo, dada a gravidade das consequências potenciais aos direitos fundamentais, à saúde e à vida.
 
-§ 1°  As soluções classificadas como de baixo risco deverão ser monitoradas e revisadas periodicamente, para assegurar que continuem dentro dos parâmetros dessa categoria e que eventuais mudanças tecnológicas ou contextuais não alterem sua classificação de risco. Caso uma solução inicialmente de baixo risco passe, com o tempo ou mudanças, a apresentar potenciais impactos mais graves, sua reclassificação para médio ou alto risco deverá ser avaliada e procedida conforme o caso.
+§ 1° As soluções classificadas como de baixo risco deverão ser monitoradas e revisadas periodicamente, para assegurar que continuem dentro dos parâmetros dessa categoria e que eventuais mudanças tecnológicas ou contextuais não alterem sua classificação de risco. Caso uma solução inicialmente de baixo risco passe, com o tempo ou mudanças, a apresentar potenciais impactos mais graves, sua reclassificação para médio ou alto risco deverá ser avaliada e procedida conforme o caso.
 
-§ 2°  As soluções de médio risco, por sua natureza intermediária, ficarão sujeitas a procedimentos de controle proporcionais: exigirão monitoramento regular (embora não necessariamente contínuo como nos casos de alto risco) e avaliação de desempenho/bias em intervalos apropriados, devendo ser reavaliadas se houver indícios de aumento ou redução significativa de risco. Se uma solução de médio risco evoluir no sentido de maior criticidade (por exemplo, aumentando seu grau de autonomia ou sendo aplicada em contexto mais sensível), poderá ser reclassificada como de alto risco, seguindo os protocolos desta Resolução. Da mesma forma, uma solução de médio risco que demonstre alta robustez e passe a ser utilizada apenas em contexto de baixo impacto poderá ter sua classificação revista para baixo risco.
+§ 2° As soluções de médio risco, por sua natureza intermediária, ficarão sujeitas a procedimentos de controle proporcionais: exigirão monitoramento regular (embora não necessariamente contínuo como nos casos de alto risco) e avaliação de desempenho/bias em intervalos apropriados, devendo ser reavaliadas se houver indícios de aumento ou redução significativa de risco. Se uma solução de médio risco evoluir no sentido de maior criticidade (por exemplo, aumentando seu grau de autonomia ou sendo aplicada em contexto mais sensível), poderá ser reclassificada como de alto risco, seguindo os protocolos desta Resolução. Da mesma forma, uma solução de médio risco que demonstre alta robustez e passe a ser utilizada apenas em contexto de baixo impacto poderá ter sua classificação revista para baixo risco.
 
-## ANEXO III
+### ANEXO III
 
 I. Transparência do emprego e da governança da IA: divulgação de informações básicas sobre o funcionamento das soluções de IA, suas finalidades, os tipos de dados utilizados e os mecanismos de supervisão adotados. Essa transparência pode se dar por meio da publicação de relatórios regulares que descrevam, em nível gerencial e em linguagem clara, o desempenho do sistema, suas limitações conhecidas, eventuais vieses identificados e as medidas de mitigação implementadas. Sempre que possível, as instituições devem tornar públicas essas informações, resguardados os segredos comerciais e dados confidenciais, para prestar contas à sociedade sobre o uso de IA em serviços de saúde;
 
@@ -284,9 +270,7 @@ II. Prevenção e mitigação de vieses discriminatórios ilegais ou antiéticos
 
 III. Mecanismos de governança interna: O Diretor Técnico da instituição será o responsável pela fiscalização, pelas diretrizes de segurança, ética e transparência no uso da IA.
 
-IV. Interoperabilidade e colaboração: priorização do desenvolvimento ou contratação de soluções de
-
-IA interoperáveis, que possam ser integradas a diferentes sistemas de informação em saúde e eventualmente compartilhadas com outras instituições, evitando a duplicação de esforços e aumentando a eficiência coletiva. Deve-se buscar o uso de padrões abertos de integração (como APIs abertas e protocolos reconhecidos no setor saúde) sempre que possível;
+IV. Interoperabilidade e colaboração: priorização do desenvolvimento ou contratação de soluções de IA interoperáveis, que possam ser integradas a diferentes sistemas de informação em saúde e eventualmente compartilhadas com outras instituições, evitando a duplicação de esforços e aumentando a eficiência coletiva. Deve-se buscar o uso de padrões abertos de integração (como APIs abertas e protocolos reconhecidos no setor saúde) sempre que possível;
 
 V. Flexibilidade e adaptabilidade das soluções: adoção preferencial de soluções de IA de código aberto ou comerciais que permitam customização e adaptação ao contexto local, desde que atendidas as diretrizes de segurança, transparência e proteção de dados pessoais. Ao contratar produtos de IA, as instituições devem dar preferência àqueles que ofereçam acesso a parametrizações, possibilidade de treinamento adicional com dados locais e interfaces auditáveis, em detrimento de sistemas totalmente fechados que não possibilitem ajustes necessários às peculiaridades do ambiente clínico;
 
@@ -296,7 +280,7 @@ VII. Desenvolvimento de interfaces de interoperabilidade: incentivo à criação
 
 VIII. Acesso de órgãos de controle e entidades externas: garantia de acesso apropriado a relatórios de auditoria, de monitoramento e a informações de configuração dos sistemas de IA, por parte de órgãos legitimamente interessados, como Conselhos de Medicina, Comissão Nacional de Ética em Pesquisa (quando envolver pesquisa), Ministério Público e outros órgãos de fiscalização, bem como entidades de defesa dos direitos dos pacientes, conforme o caso. Deve-se prover, sempre que solicitado por autoridade competente, transparência sobre parâmetros e métricas de desempenho do sistema, de forma a viabilizar a supervisão independente. (Exemplo: se um órgão regulador solicitar auditoria de um sistema de IA de alto risco usado num hospital, a instituição deverá colaborar plenamente, fornecendo acesso aos documentos e evidências necessários, dentro dos limites legais).
 
-EXPOSIÇÃO DE MOTIVOS DA RESOLUÇÃO CFM N° 2.454/2026
+### EXPOSIÇÃO DE MOTIVOS DA RESOLUÇÃO CFM N° 2.454/2026
 
 Considerando o uso responsável da inteligência artificial, com ênfase na centralidade da pessoa humana, na proteção dos direitos fundamentais e na promoção de sistemas seguros e confiáveis.
 
@@ -312,7 +296,9 @@ A concepção, o desenvolvimento, a implantação e o uso de soluções de IA na
 
 I. Justiça, equidade, inclusão e não discriminação abusiva ou ilícita: a IA deve ser empregada de forma a promover justiça no acesso e na qualidade do cuidado de saúde, evitando-se que algoritmos criem ou reforcem preconceitos contra indivíduos ou grupos em razão de origem, raça, cor, sexo, orientação sexual, idade, religião, condição socioeconômica, condição de saúde ou qualquer outra característica pessoal protegida. Qualquer forma de discriminação indevida ou contrária às legislações vigentes e à ética médica será coibida;
 
-II. Transparência, explicabilidade, inteligibilidade, contestabilidade, auditabilidade e confiabilidade das soluções de IA: os modelos de IA devem ser tão transparentes quanto possível, fornecendo explicações compreensíveis sobre seu funcionamento e decisões, de modo que possam ser escrutinados, questionados e auditados por pessoas autorizadas. Deve-se buscar a confiabilidade e robustez nos sistemas, através de testes exaustivos e validação científica, de forma que os profissionais possam confiar em seus resultados dentro de limites de segurança conhecidos;
+II. Transparência, explicabilidade, inteligibilidade, contestabilidade, auditabilidade e
+
+confiabilidade das soluções de IA: os modelos de IA devem ser tão transparentes quanto possível, fornecendo explicações compreensíveis sobre seu funcionamento e decisões, de modo que possam ser escrutinados, questionados e auditados por pessoas autorizadas. Deve-se buscar a confiabilidade e robustez nos sistemas, através de testes exaustivos e validação científica, de forma que os profissionais possam confiar em seus resultados dentro de limites de segurança conhecidos;
 
 III. Segurança do paciente e segurança da informação: a aplicação de IA em medicina não deve comprometer a segurança do paciente, devendo ao contrário prevenir erros, eventos adversos e melhorar a qualidade do atendimento. Os sistemas devem incorporar proteções técnicas para garantir integridade, disponibilidade e confidencialidade das informações de saúde (incluindo dados sensíveis, como definidos na proteção geral de dados pessoais), prevenindo acessos não autorizados e vazamentos de dados;
 
