@@ -2,6 +2,34 @@
 
 ---
 
+## v1.37.0 — 2026-11-29
+
+**Tipo de alteração:** Conferência de vigência (Trilha M, M-03) e revisão de conformidade (M-02) da legislação federal
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu o passo seguinte: conferir no Planalto as leis e decretos federais do acervo.
+
+### Resultado
+- 13 das 19 normas de `01-legislacao-federal/` foram transcritas em 29/11/2026 com a página atual do Planalto e não precisaram de nova conferência.
+- As 6 transcritas antes (maio e outubro de 2026) foram baixadas de novo, comparadas palavra a palavra com o acervo e refeitas pelo §HTML:
+  - `LEI-FEDERAL-13709-2018-LGPD.md` v2.3 → v3.0: a versão anterior trazia o texto riscado da página como texto comum (61 trechos, entre eles redações revogadas pela Lei 13.853/2019 e textos de medidas provisórias); alterações até as Leis 15.352/2026 (ANPD vira Agência Nacional de Proteção de Dados) e 15.452/2026.
+  - `LEI-FEDERAL-12965-2014-MARCO-CIVIL-DA-INTERNET.md` v2.3 → v3.0: 74 trechos da MP 1.068/2021, marcada "(Rejeitada)", estavam como texto comum; data do DOU corrigida para 24/04/2014.
+  - `LEI-FEDERAL-13989-2020-TELEMEDICINA.md` v1.2 → v2.0: revogada pela Lei 14.510/2022 (o acervo a dava como vigente); a versão anterior tinha 253 das 488 palavras, com letras soltas, por erro de codificação (página em UTF-8 declarada ISO-8859-1).
+  - `LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD.md` v1.3 → v2.0 (5 trechos riscados não marcados antes).
+  - `DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS.md` v1.1 → v2.0 e `LEI-FEDERAL-13787-2018-DIGITALIZACAO-DOCUMENTOS.md` v1.3 → v2.0: sem mudança de texto; refeitos no padrão atual (frase de publicação, conferência).
+- Todas com conferência palavra a palavra: 0 faltando ou sobrando (na LGPD, 3 palavras grudadas pela extração do PDF, registradas).
+
+### Ajustes no conversor
+- Leitura da página: tentar UTF-8 antes do conjunto de caracteres declarado.
+- Quadro de topo do Planalto também com "Secretaria-Geral" (páginas de 2014 a 2022), não só "Casa Civil"; controles de página ("Não remover", "Down", "Up", "Texto para impressão") retirados.
+- Título com anotação entre o rótulo e o nome ("CAPÍTULO IX" / "(Redação dada pela …)" / nome): reunido como "CAPÍTULO IX (Redação dada pela …) — NOME".
+
+### Pendências
+- Lei 14.510/2022 (telessaúde), que revogou a Lei 13.989/2020: R4-01 da Onda 4.
+- Trilha M: o mesmo problema de texto riscado não marcado pode existir em outras transcrições de maio de 2026; conferir as pastas 02 a 05 pelo mesmo método.
+
+---
+
 ## v1.36.0 — 2026-11-29
 
 **Tipo de alteração:** Conferência de vigência (Trilha M, M-03) e registro de pendência

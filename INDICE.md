@@ -28,12 +28,12 @@
 | `LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.md` | Lei 8.080/1990 — Lei Orgânica da Saúde, integral (texto compilado do Planalto, alterações até a Lei 15.471/2026) | ~997 |
 | `LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS.md` | Lei 8.142/1990 — participação da comunidade na gestão do SUS (conferências e conselhos) e transferências intergovernamentais | ~137 |
 | `LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.md` | LC 141/2012 — aplicação mínima em ações e serviços públicos de saúde, rateio e fiscalização (texto compilado, alterações até a LC 234/2026) | ~450 |
-| `DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS.md` | Decreto 7.508/2011 — Regulamenta a Lei 8.080/1990: Regiões de Saúde, RENASES, RENAME, COAP (texto compilado, com alteração do Decreto 11.161/2022) | ~390 |
-| `LEI-FEDERAL-12965-2014-MARCO-CIVIL-DA-INTERNET.md` | Lei 12.965/2014 — Marco Civil da Internet | ~526 |
-| `LEI-FEDERAL-13709-2018-LGPD.md` | Lei 13.709/2018 — LGPD | ~1304 |
-| `LEI-FEDERAL-13787-2018-DIGITALIZACAO-DOCUMENTOS.md` | Lei 13.787/2018 — Digitalização de Documentos | ~100 |
-| `LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD.md` | Lei 13.853/2019 — Altera LGPD e cria ANPD | ~328 |
-| `LEI-FEDERAL-13989-2020-TELEMEDICINA.md` | Lei 13.989/2020 — Telemedicina | ~88 |
+| `DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS.md` | Decreto 7.508/2011 — Regulamenta a Lei 8.080/1990: Regiões de Saúde, RENASES, RENAME, COAP (v2.0: texto compilado do Planalto em 29/11/2026, com o Decreto 11.161/2022) | ~360 |
+| `LEI-FEDERAL-12965-2014-MARCO-CIVIL-DA-INTERNET.md` | Lei 12.965/2014 — Marco Civil da Internet (v3.0: texto compilado; trechos da MP 1.068/2021, rejeitada, riscados) | ~562 |
+| `LEI-FEDERAL-13709-2018-LGPD.md` | Lei 13.709/2018 — LGPD (v3.0: texto compilado com alterações até 2026; a ANPD passa a Agência Nacional de Proteção de Dados pela Lei 15.352/2026) | ~1370 |
+| `LEI-FEDERAL-13787-2018-DIGITALIZACAO-DOCUMENTOS.md` | Lei 13.787/2018 — Digitalização e guarda de prontuário de paciente (v2.0) | ~122 |
+| `LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD.md` | Lei 13.853/2019 — Altera a LGPD e cria a ANPD (v2.0) | ~490 |
+| `LEI-FEDERAL-13989-2020-TELEMEDICINA.md` | Lei 13.989/2020 — Telemedicina durante a pandemia de covid-19 (revogada pela Lei 14.510/2022; v2.0) | ~131 |
 | `LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA.md` | Lei 3.268/1957 — Conselhos de Medicina (texto compilado, alterações até a Lei 15.527/2026 e a MP 1.370/2026, inclusive o Enamed como requisito de inscrição) | ~360 |
 | `DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957.md` | Decreto 44.045/1958 — Regulamento do CFM e dos CRMs (texto compilado, reescrito em boa parte pelo Decreto 10.911/2021) | ~537 |
 | `LEI-FEDERAL-12842-2013-ATO-MEDICO.md` | Lei 12.842/2013 — Lei do Ato Médico (texto compilado, alteração da Lei 13.270/2016) | ~202 |

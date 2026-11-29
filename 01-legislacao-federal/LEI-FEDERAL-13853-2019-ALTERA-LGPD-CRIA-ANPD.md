@@ -1,107 +1,193 @@
 ---
-id_documento: LEI-FEDERAL-13853-2019
-titulo: Lei nº 13.853, de 8 de julho de 2019 — Altera a LGPD e cria a Autoridade Nacional de Proteção de Dados (ANPD)
+id_documento: LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD
+titulo: Lei nº 13.853, de 8 de julho de 2019 — Altera a Lei nº 13.709/2018 (LGPD) e cria a Autoridade Nacional de Proteção de Dados (ANPD)
 tipo_documental: Lei Federal
 instituicao_origem: Presidência da República — Casa Civil
 autor: Congresso Nacional
-data_criacao: 2019-07-08
-data_publicacao: 2019-07-09
+data_criacao: '2019-07-08'
+data_publicacao: '2019-07-09'
 idioma: Português (Brasil)
-status_documental: Vigente
-arquivo_original: LEI FEDERAL Nº 13.853 2019 - ALTERA A LGPD E CRIA A ANPD.pdf
+status_documental: Vigente (ato alterador) — texto do Planalto em 29/11/2026, com anotações da Lei nº 14.460/2022 e da Medida Provisória nº 1.124/2022
+arquivo_original: LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13853.htm
-data_transcricao: 2026-05-31
-versao_transcricao: 1.3
+data_transcricao: '2026-11-29'
+versao_transcricao: '2.0'
 ---
 
 # Ficha Técnica Documental
 
 | Campo | Valor |
 |---|---|
-| Título do Documento | Lei nº 13.853, de 8 de julho de 2019 — Altera a LGPD e cria a Autoridade Nacional de Proteção de Dados (ANPD) |
+| Título do Documento | Lei nº 13.853, de 8 de julho de 2019 — Altera a Lei nº 13.709/2018 (LGPD) e cria a Autoridade Nacional de Proteção de Dados (ANPD) |
 | Tipo Documental | Lei Federal |
 | Instituição de Origem | Presidência da República — Casa Civil |
 | Autor(es) | Congresso Nacional |
 | Data de Criação | 2019-07-08 |
-| Data de Publicação | 2019-07-09 |
-| Data de Transcrição | 2026-05-31 |
+| Data de Publicação | 2019-07-09 (DOU) |
+| Data de Transcrição | 2026-11-29 |
 | Idioma | Português (Brasil) |
-| Número de Páginas | 10 |
-| Nome do Arquivo Original | LEI FEDERAL Nº 13.853 2019 - ALTERA A LGPD E CRIA A ANPD.pdf |
+| Número de Páginas | 13 |
+| Nome do Arquivo Original | LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD.pdf |
 | Link Externo de Acesso | https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13853.htm |
-| Versão da Transcrição | 1.3 |
+| Versão da Transcrição | 2.0 |
 
 ---
 
 # Observações da Conversão
 
-PDF extraído do portal Planalto.gov.br, processado localmente. As 10 páginas referem-se ao PDF processado. Extração por modo dict com detecção de estrutura jurídica.
+- **Fonte:** página oficial da norma no portal da Presidência da República (Planalto) (https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13853.htm), baixada em 29/11/2026, às 13h45 (horário de Brasília). O PDF guardado na pasta `00-entrada` foi gerado a partir dessa mesma página (HTML convertido em PDF com WeasyPrint 70, sem cabeçalho nem rodapé de impressão); não é o fac-símile do Diário Oficial (§HTML da skill). A página foi aberta pelo Chromium sem interface.
+- **Publicação:** DOU de 09/07/2019 (partes vetadas promulgadas no DOU de 20/12/2019), conforme a frase final da página ("Este texto não substitui o publicado no DOU de …"), mantida no corpo.
+- **Retirado do corpo:** quadro de topo do Planalto ("Presidência da República / Secretaria-Geral / Subchefia para Assuntos Jurídicos") e o brasão do topo (texto alternativo "Brasão das Armas Nacionais da República Federativa do Brasil").
+- **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); a norma não tem divisão em capítulos. Sem marcadores de página.
+- **Texto:** 5 trechos riscados; anotações da Lei nº 14.460/2022 e da Medida Provisória nº 1.124/2022. A página traz duas frases de publicação (DOU de 09/07/2019 e de 20/12/2019, das partes vetadas promulgadas).
+- **Versão 2.0:** refeita em 29/11/2026 na conferência de vigência (Trilha M, M-03), no lugar da versão 1.3. A versão anterior não marcava o texto riscado da página; esta marca 5 trechos. O texto foi convertido de novo da página atual, com o método e a conferência da skill vigente.
+- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo e o texto alternativo do brasão) e a transcrição têm 3.915 palavras cada. sem nenhuma faltando ou sobrando.
 
 ---
 
 # Conteúdo Integral Transcrito
 
-LEI Nº 13.853, DE 8 DE JULHO DE 2019 Conversão da Medida Provisória nº 869, de 2018 Mensagem de veto Promulgação partes vetadas Altera a Lei nº 13.709, de 14 de agosto de 2018, para dispor sobre a proteção de dados pessoais e para criar a Autoridade Nacional de Proteção de Dados; e dá outras providências. O PRESIDENTE DA REPÚBLICA  Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
+LEI Nº 13.853, DE 8 DE JULHO DE 2019
 
-Art. 1º  A ementa da  Lei nº 13.709, de 14 de agosto de 2018 , passa a vigorar com a seguinte redação: “ Lei Geral  de Proteção de Dados Pessoais (LGPD).”
+Conversão da Medida Provisória nº 869, de 2018
 
-Art. 2º A  Lei nº 13.709, de 14 de agosto de 2018 , passa a vigorar com as seguintes alterações: “Art. 1º  .........................................................................................................
+Mensagem de veto
 
-Parágrafo único.  As normas gerais contidas nesta Lei são de interesse nacional e devem ser observadas pela União, Estados, Distrito Federal e Municípios.” (NR) “Art. 3º  ......................................................................................................... ...........................................................................................................................
+Promulgação partes vetadas
 
-II -  a atividade de tratamento tenha por objetivo a oferta ou o fornecimento de bens ou serviços ou o tratamento de dados de indivíduos localizados no território nacional; ou ..........................................................................................................................” (NR) “Art. 4º  ...................................................................................................... .........................................................................................................................
+Altera a Lei nº 13.709, de 14 de agosto de 2018, para dispor sobre a proteção de dados pessoais e para criar a Autoridade Nacional de Proteção de Dados; e dá outras providências.
 
-§ 4º  Em nenhum caso a totalidade dos dados pessoais de banco de dados de que trata o inciso III do caput deste artigo poderá ser tratada por pessoa de direito privado, salvo por aquela que possua capital integralmente constituído pelo poder público.” (NR) “Art. 5º  ........................................................................................................ ..........................................................................................................................
+O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 
-VIII -  encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD); ...........................................................................................................................
+Art. 1º A ementa da Lei nº 13.709, de 14 de agosto de 2018, passa a vigorar com a seguinte redação:
 
-XVIII -  órgão de pesquisa: órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter histórico, científico, tecnológico ou estatístico; e
+Lei Geral de Proteção de Dados Pessoais (LGPD).
 
-XIX -  autoridade nacional: órgão da administração pública responsável por zelar, implementar e fiscalizar o cumprimento desta Lei em todo o território nacional.” (NR) “Art. 7º  ........................................................................................................ ........................................................................................................................... L13853
+Art. 2º A Lei nº 13.709, de 14 de agosto de 2018, passa a vigorar com as seguintes alterações:
 
-VIII -  para a tutela da saúde, exclusivamente, em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária; ...........................................................................................................................
+Art. 1º .........................................................................................................
 
-§ 1º  (Revogado).
+Parágrafo único. As normas gerais contidas nesta Lei são de interesse nacional e devem ser observadas pela União, Estados, Distrito Federal e Municípios. (NR)
 
-§ 2º (Revogado). ..........................................................................................................................
+Art. 3º .........................................................................................................
 
-§ 7º  O tratamento posterior dos dados pessoais a que se referem os §§ 3º e 4º deste artigo poderá ser realizado para novas finalidades, desde que observados os propósitos legítimos e específicos para o novo tratamento e a preservação dos direitos do titular, assim como os fundamentos e os princípios previstos nesta Lei.” (NR) “Art. 11.  ....................................................................................................... ...........................................................................................................................
+...........................................................................................................................
 
-II - ................................................................................................................. ...........................................................................................................................
+II - a atividade de tratamento tenha por objetivo a oferta ou o fornecimento de bens ou serviços ou o tratamento de dados de indivíduos localizados no território nacional; ou
 
-f)  tutela da saúde, exclusivamente, em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária; ou ..........................................................................................................................
+.......................................................................................................................... (NR)
 
-§ 4º  É vedada a comunicação ou o uso compartilhado entre controladores de dados pessoais sensíveis referentes à saúde com objetivo de obter vantagem econômica, exceto nas hipóteses relativas a prestação de serviços de saúde, de assistência farmacêutica e de assistência à saúde, desde que observado o § 5º deste artigo, incluídos os serviços auxiliares de diagnose e terapia, em benefício dos interesses dos titulares de dados, e para permitir:
+Art. 4º ......................................................................................................
+
+.........................................................................................................................
+
+§ 4º Em nenhum caso a totalidade dos dados pessoais de banco de dados de que trata o inciso III do caput deste artigo poderá ser tratada por pessoa de direito privado, salvo por aquela que possua capital integralmente constituído pelo poder público. (NR)
+
+Art. 5º ........................................................................................................
+
+..........................................................................................................................
+
+VIII - encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD);
+
+...........................................................................................................................
+
+XVIII - órgão de pesquisa: órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter histórico, científico, tecnológico ou estatístico; e
+
+XIX - autoridade nacional: órgão da administração pública responsável por zelar, implementar e fiscalizar o cumprimento desta Lei em todo o território nacional. (NR)
+
+Art. 7º ........................................................................................................
+
+...........................................................................................................................
+
+VIII - para a tutela da saúde, exclusivamente, em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária;
+
+...........................................................................................................................
+
+§ 1º (Revogado).
+
+§ 2º (Revogado).
+
+..........................................................................................................................
+
+§ 7º O tratamento posterior dos dados pessoais a que se referem os §§ 3º e 4º deste artigo poderá ser realizado para novas finalidades, desde que observados os propósitos legítimos e específicos para o novo tratamento e a preservação dos direitos do titular, assim como os fundamentos e os princípios previstos nesta Lei. (NR)
+
+Art. 11. .......................................................................................................
+
+...........................................................................................................................
+
+II - .................................................................................................................
+
+...........................................................................................................................
+
+f) tutela da saúde, exclusivamente, em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária; ou
+
+..........................................................................................................................
+
+§ 4º É vedada a comunicação ou o uso compartilhado entre controladores de dados pessoais sensíveis referentes à saúde com objetivo de obter vantagem econômica, exceto nas hipóteses relativas a prestação de serviços de saúde, de assistência farmacêutica e de assistência à saúde, desde que observado o § 5º deste artigo, incluídos os serviços auxiliares de diagnose e terapia, em benefício dos interesses dos titulares de dados, e para permitir:
 
 I - a portabilidade de dados quando solicitada pelo titular; ou
 
 II - as transações financeiras e administrativas resultantes do uso e da prestação dos serviços de que trata este parágrafo.
 
-§ 5º  É vedado às operadoras de planos privados de assistência à saúde o tratamento de dados de saúde para a prática de seleção de riscos na contratação de qualquer modalidade, assim como na contratação e exclusão de beneficiários.” (NR) “Art. 18.  ....................................................................................................... ..........................................................................................................................
+§ 5º É vedado às operadoras de planos privados de assistência à saúde o tratamento de dados de saúde para a prática de seleção de riscos na contratação de qualquer modalidade, assim como na contratação e exclusão de beneficiários. (NR)
 
-V -  portabilidade dos dados a outro fornecedor de serviço ou produto, mediante requisição expressa, de acordo com a regulamentação da autoridade nacional, observados os segredos comercial e industrial; ..........................................................................................................................
+Art. 18. .......................................................................................................
 
-§ 6º  O responsável deverá informar, de maneira imediata, aos agentes de tratamento com os quais tenha realizado uso compartilhado de dados a correção, a eliminação, a anonimização ou o bloqueio dos dados, para que repitam idêntico procedimento, exceto nos casos em que esta comunicação seja comprovadamente impossível ou implique esforço desproporcional. ..................................................................................................................” (NR) “ Art. 20.  O titular dos dados tem direito a solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais que afetem seus interesses, incluídas as decisões destinadas a definir o seu perfil pessoal, profissional, de consumo e de crédito ou os aspectos de sua personalidade. L13853 ..........................................................................................................................
+..........................................................................................................................
 
-§ 3º  (VETADO).” (NR) “Art. 23.  ...................................................................................................... .........................................................................................................................
+V - portabilidade dos dados a outro fornecedor de serviço ou produto, mediante requisição expressa, de acordo com a regulamentação da autoridade nacional, observados os segredos comercial e industrial;
 
-III -  seja indicado um encarregado quando realizarem operações de tratamento de dados pessoais, nos termos do art. 39 desta Lei; e
+..........................................................................................................................
 
-IV -  (VETADO). ................................................................................................................” (NR) “Art. 26.  ....................................................................................................
+§ 6º O responsável deverá informar, de maneira imediata, aos agentes de tratamento com os quais tenha realizado uso compartilhado de dados a correção, a eliminação, a anonimização ou o bloqueio dos dados, para que repitam idêntico procedimento, exceto nos casos em que esta comunicação seja comprovadamente impossível ou implique esforço desproporcional.
 
-§ 1º  ............................................................................................................ .........................................................................................................................
+.................................................................................................................. (NR)
 
-IV -  quando houver previsão legal ou a transferência for respaldada em contratos, convênios ou instrumentos congêneres; ou
+Art. 20. O titular dos dados tem direito a solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais que afetem seus interesses, incluídas as decisões destinadas a definir o seu perfil pessoal, profissional, de consumo e de crédito ou os aspectos de sua personalidade.
 
-V - na hipótese de a transferência dos dados objetivar exclusivamente a prevenção de fraudes e irregularidades, ou proteger e resguardar a segurança e a integridade do titular dos dados, desde que vedado o tratamento para outras finalidades.” (NR) “Art. 27.  ....................................................................................................
+..........................................................................................................................
 
-Parágrafo único.  A informação à autoridade nacional de que trata o caput deste artigo será objeto de regulamentação.” (NR) “ Art. 29.  A autoridade nacional poderá solicitar, a qualquer momento, aos órgãos e às entidades do poder público a realização de operações de tratamento de dados pessoais, informações específicas sobre o âmbito e a natureza dos dados e outros detalhes do tratamento realizado e poderá emitir parecer técnico complementar para garantir o cumprimento desta Lei.” (NR) “Art. 41.  .................................................................................................... ........................................................................................................................
+§ 3º (VETADO). (NR)
 
-§ 4º  (VETADO).” (NR) “Art. 52.  ..................................................................................................... ........................................................................................................................
+Art. 23. ......................................................................................................
 
-X -  (VETADO);
+.........................................................................................................................
 
-X -  suspensão parcial do funcionamento do banco de dados a que se refere a infração pelo período máximo de 6 (seis) meses, prorrogável por igual período, até a regularização da atividade de tratamento pelo controlador;            (Promulgação partes vetadas)
+III - seja indicado um encarregado quando realizarem operações de tratamento de dados pessoais, nos termos do art. 39 desta Lei; e
+
+IV - (VETADO).
+
+................................................................................................................ (NR)
+
+Art. 26. ....................................................................................................
+
+§ 1º ............................................................................................................
+
+.........................................................................................................................
+
+IV - quando houver previsão legal ou a transferência for respaldada em contratos, convênios ou instrumentos congêneres; ou
+
+V - na hipótese de a transferência dos dados objetivar exclusivamente a prevenção de fraudes e irregularidades, ou proteger e resguardar a segurança e a integridade do titular dos dados, desde que vedado o tratamento para outras finalidades. (NR)
+
+Art. 27. ....................................................................................................
+
+Parágrafo único. A informação à autoridade nacional de que trata o caput deste artigo será objeto de regulamentação. (NR)
+
+Art. 29. A autoridade nacional poderá solicitar, a qualquer momento, aos órgãos e às entidades do poder público a realização de operações de tratamento de dados pessoais, informações específicas sobre o âmbito e a natureza dos dados e outros detalhes do tratamento realizado e poderá emitir parecer técnico complementar para garantir o cumprimento desta Lei. (NR)
+
+Art. 41. ....................................................................................................
+
+........................................................................................................................
+
+§ 4º (VETADO). (NR)
+
+Art. 52. .....................................................................................................
+
+........................................................................................................................
+
+X - (VETADO);
+
+X - suspensão parcial do funcionamento do banco de dados a que se refere a infração pelo período máximo de 6 (seis) meses, prorrogável por igual período, até a regularização da atividade de tratamento pelo controlador; (Promulgação partes vetadas)
 
 XI - (VETADO);
 
@@ -109,31 +195,41 @@ XI - suspensão do exercício da atividade de tratamento dos dados pessoais a qu
 
 XII - (VETADO).
 
-XII - proibição parcial ou total do exercício de atividades relacionadas a tratamento de dados.          (Promulgação partes vetadas) ......................................................................................................................... L13853
+XII - proibição parcial ou total do exercício de atividades relacionadas a tratamento de dados. (Promulgação partes vetadas)
 
-§ 2º  O disposto neste artigo não substitui a aplicação de sanções administrativas, civis ou penais definidas na Lei nº 8.078, de 11 de setembro de 1990, e em legislação específica.
+.........................................................................................................................
+
+§ 2º O disposto neste artigo não substitui a aplicação de sanções administrativas, civis ou penais definidas na Lei nº 8.078, de 11 de setembro de 1990, e em legislação específica.
 
 § 3º (VETADO).
 
-§ 3º  O disposto nos incisos I, IV, V, VI, X, XI e XII do  caput  deste artigo poderá ser aplicado às entidades e aos órgãos públicos, sem prejuízo do disposto na Lei nº 8.112, de 11 de dezembro de 1990, na Lei nº 8.429, de 2 de junho de 1992, e na Lei nº 12.527, de 18 de novembro de 2011.           (Promulgação partes vetadas) .........................................................................................................................
+§ 3º O disposto nos incisos I, IV, V, VI, X, XI e XII do caput deste artigo poderá ser aplicado às entidades e aos órgãos públicos, sem prejuízo do disposto na Lei nº 8.112, de 11 de dezembro de 1990, na Lei nº 8.429, de 2 de junho de 1992, e na Lei nº 12.527, de 18 de novembro de 2011. (Promulgação partes vetadas)
 
-§ 5º  O produto da arrecadação das multas aplicadas pela ANPD, inscritas ou não em dívida ativa, será destinado ao Fundo de Defesa de Direitos Difusos de que tratam o art. 13 da Lei nº 7.347, de 24 de julho de 1985, e a Lei nº 9.008, de 21 de março de 1995.
+.........................................................................................................................
+
+§ 5º O produto da arrecadação das multas aplicadas pela ANPD, inscritas ou não em dívida ativa, será destinado ao Fundo de Defesa de Direitos Difusos de que tratam o art. 13 da Lei nº 7.347, de 24 de julho de 1985, e a Lei nº 9.008, de 21 de março de 1995.
 
 § 6º (VETADO).
 
-§ 6º  As sanções previstas nos incisos X, XI e XII do  caput  deste artigo serão aplicadas: (Promulgação partes vetadas)
+§ 6º As sanções previstas nos incisos X, XI e XII do caput deste artigo serão aplicadas: (Promulgação partes vetadas)
 
-I - somente após já ter sido imposta ao menos 1 (uma) das sanções de que tratam os incisos II, III, IV, V e VI do  caput  deste artigo para o mesmo caso concreto; e (Promulgação partes vetadas)
+I - somente após já ter sido imposta ao menos 1 (uma) das sanções de que tratam os incisos II, III, IV, V e VI do caput deste artigo para o mesmo caso concreto; e (Promulgação partes vetadas)
 
-II - em caso de controladores submetidos a outros órgãos e entidades com competências sancionatórias, ouvidos esses órgãos.          (Promulgação partes vetadas)
+II - em caso de controladores submetidos a outros órgãos e entidades com competências sancionatórias, ouvidos esses órgãos. (Promulgação partes vetadas)
 
-§ 7º Os vazamentos individuais ou os acessos não autorizados de que trata o caput do art. 46 desta Lei poderão ser objeto de conciliação direta entre controlador e titular e, caso não haja acordo, o controlador estará sujeito à aplicação das penalidades de que trata este artigo.” (NR) “ Art. 55-A.  Fica criada, sem aumento de despesa, a Autoridade Nacional de Proteção de Dados (ANPD), órgão da administração pública federal, integrante da Presidência da República.      (Revogado pela Medida Provisória nº 1.124, de 2022)             (Revogado pela Lei nº 14.460, de 2022)
+§ 7º Os vazamentos individuais ou os acessos não autorizados de que trata o caput do art. 46 desta Lei poderão ser objeto de conciliação direta entre controlador e titular e, caso não haja acordo, o controlador estará sujeito à aplicação das penalidades de que trata este artigo. (NR)
 
-§ 1º A natureza jurídica da ANPD é transitória e poderá ser transformada pelo Poder Executivo em entidade da administração pública federal indireta, submetida a regime autárquico especial e vinculada à Presidência da República.         (Revogado pela Medida Provisória nº 1.124, de 2022)           (Revogado pela Lei nº 14.460, de 2022)
+~~Art. 55-A. Fica criada, sem aumento de despesa, a Autoridade Nacional de Proteção de Dados (ANPD), órgão da administração pública federal, integrante da Presidência da República. (Revogado pela Medida Provisória nº 1.124, de 2022)~~ (Revogado pela Lei nº 14.460, de 2022)
 
-§ 2º A avaliação quanto à transformação de que dispõe o § 1º deste artigo deverá ocorrer em até 2 (dois) anos da data da entrada em vigor da estrutura regimental da ANPD. (Revogado pela Medida Provisória nº 1.124, de 2022)           (Revogado pela Lei nº 14.460, de 2022)
+~~§ 1º A natureza jurídica da ANPD é transitória e poderá ser transformada pelo Poder Executivo em entidade da administração pública federal indireta, submetida a regime autárquico especial e vinculada à Presidência da República. (Revogado pela Medida Provisória nº 1.124, de 2022)~~ (Revogado pela Lei nº 14.460, de 2022)
 
-§ 3º O provimento dos cargos e das funções necessários à criação e à atuação da ANPD está condicionado à expressa autorização física e financeira na lei orçamentária anual e à permissão na lei de diretrizes orçamentárias.”             (Revogado pela Medida Provisória nº 1.124, de 2022)          (Revogado pela Lei nº 14.460, de 2022) “Art. 55-B.  É assegurada autonomia técnica e decisória à ANPD.” “Art. 55-C.  A ANPD é composta de:
+~~§ 2º A avaliação quanto à transformação de que dispõe o § 1º deste artigo deverá ocorrer em até 2 (dois) anos da data da entrada em vigor da estrutura regimental da ANPD. (Revogado pela Medida Provisória nº 1.124, de 2022)~~ (Revogado pela Lei nº 14.460, de 2022)
+
+~~§ 3º O provimento dos cargos e das funções necessários à criação e à atuação da ANPD está condicionado à expressa autorização física e financeira na lei orçamentária anual e à permissão na lei de diretrizes orçamentárias. (Revogado pela Medida Provisória nº 1.124, de 2022)~~ (Revogado pela Lei nº 14.460, de 2022)
+
+Art. 55-B. É assegurada autonomia técnica e decisória à ANPD.
+
+Art. 55-C. A ANPD é composta de:
 
 I - Conselho Diretor, órgão máximo de direção;
 
@@ -143,11 +239,13 @@ III - Corregedoria;
 
 IV - Ouvidoria;
 
-V - órgão de assessoramento jurídico próprio; e            (Revogado pela Medida Provisória nº 1.124, de 2022)
+~~V - órgão de assessoramento jurídico próprio; e~~ (Revogado pela Medida Provisória nº 1.124, de 2022)
 
-VI - unidades administrativas e unidades especializadas necessárias à aplicação do disposto nesta Lei.” L13853 “Art. 55-D.  O Conselho Diretor da ANPD será composto de 5 (cinco) diretores, incluído o Diretor-Presidente.
+VI - unidades administrativas e unidades especializadas necessárias à aplicação do disposto nesta Lei.
 
-§ 1º Os membros do Conselho Diretor da ANPD serão escolhidos pelo Presidente da República e por ele nomeados, após aprovação pelo Senado Federal, nos termos da alínea ‘f’ do inciso III do art. 52 da Constituição Federal, e ocuparão cargo em comissão do Grupo Direção e Assessoramento Superiores - DAS, no mínimo, de nível 5.
+Art. 55-D. O Conselho Diretor da ANPD será composto de 5 (cinco) diretores, incluído o Diretor-Presidente.
+
+§ 1º Os membros do Conselho Diretor da ANPD serão escolhidos pelo Presidente da República e por ele nomeados, após aprovação pelo Senado Federal, nos termos da alínea f do inciso III do art. 52 da Constituição Federal, e ocuparão cargo em comissão do Grupo-Direção e Assessoramento Superiores - DAS, no mínimo, de nível 5.
 
 § 2º Os membros do Conselho Diretor serão escolhidos dentre brasileiros que tenham reputação ilibada, nível superior de educação e elevado conceito no campo de especialidade dos cargos para os quais serão nomeados.
 
@@ -155,17 +253,29 @@ VI - unidades administrativas e unidades especializadas necessárias à aplicaç
 
 § 4º Os mandatos dos primeiros membros do Conselho Diretor nomeados serão de 2 (dois), de 3 (três), de 4 (quatro), de 5 (cinco) e de 6 (seis) anos, conforme estabelecido no ato de nomeação.
 
-§ 5º Na hipótese de vacância do cargo no curso do mandato de membro do Conselho Diretor, o prazo remanescente será completado pelo sucessor.” “Art. 55-E.  Os membros do Conselho Diretor somente perderão seus cargos em virtude de renúncia, condenação judicial transitada em julgado ou pena de demissão decorrente de processo administrativo disciplinar.
+§ 5º Na hipótese de vacância do cargo no curso do mandato de membro do Conselho Diretor, o prazo remanescente será completado pelo sucessor.
+
+Art. 55-E. Os membros do Conselho Diretor somente perderão seus cargos em virtude de renúncia, condenação judicial transitada em julgado ou pena de demissão decorrente de processo administrativo disciplinar.
 
 § 1º Nos termos do caput deste artigo, cabe ao Ministro de Estado Chefe da Casa Civil da Presidência da República instaurar o processo administrativo disciplinar, que será conduzido por comissão especial constituída por servidores públicos federais estáveis.
 
-§ 2º Compete ao Presidente da República determinar o afastamento preventivo, somente quando assim recomendado pela comissão especial de que trata o § 1º deste artigo, e proferir o julgamento.” “Art. 55-F . Aplica-se aos membros do Conselho Diretor, após o exercício do cargo, o disposto no art. 6º da Lei nº 12.813, de 16 de maio de 2013.
+§ 2º Compete ao Presidente da República determinar o afastamento preventivo, somente quando assim recomendado pela comissão especial de que trata o § 1º deste artigo, e proferir o julgamento.
 
-Parágrafo único. A infração ao disposto no caput deste artigo caracteriza ato de improbidade administrativa.” “Art. 55-G . Ato do Presidente da República disporá sobre a estrutura regimental da ANPD.
+Art. 55-F. Aplica-se aos membros do Conselho Diretor, após o exercício do cargo, o disposto no art. 6º da Lei nº 12.813, de 16 de maio de 2013.
+
+Parágrafo único. A infração ao disposto no caput deste artigo caracteriza ato de improbidade administrativa.
+
+Art. 55-G. Ato do Presidente da República disporá sobre a estrutura regimental da ANPD.
 
 § 1º Até a data de entrada em vigor de sua estrutura regimental, a ANPD receberá o apoio técnico e administrativo da Casa Civil da Presidência da República para o exercício de suas atividades.
 
-§ 2º O Conselho Diretor disporá sobre o regimento interno da ANPD.” “Art. 55-H.  Os cargos em comissão e as funções de confiança da ANPD serão remanejados de outros órgãos e entidades do Poder Executivo federal.” “Art. 55-I.  Os ocupantes dos cargos em comissão e das funções de confiança da ANPD serão indicados pelo Conselho Diretor e nomeados ou designados pelo Diretor-Presidente.” “Art. 55-J.  Compete à ANPD:
+§ 2º O Conselho Diretor disporá sobre o regimento interno da ANPD.
+
+Art. 55-H. Os cargos em comissão e as funções de confiança da ANPD serão remanejados de outros órgãos e entidades do Poder Executivo federal.
+
+Art. 55-I. Os ocupantes dos cargos em comissão e das funções de confiança da ANPD serão indicados pelo Conselho Diretor e nomeados ou designados pelo Diretor-Presidente.
+
+Art. 55-J. Compete à ANPD:
 
 I - zelar pela proteção dos dados pessoais, nos termos da legislação;
 
@@ -173,7 +283,7 @@ II - zelar pela observância dos segredos comercial e industrial, observada a pr
 
 III - elaborar diretrizes para a Política Nacional de Proteção de Dados Pessoais e da Privacidade;
 
-IV - fiscalizar e aplicar sanções em caso de tratamento de dados realizado em descumprimento à legislação, mediante processo administrativo que assegure o contraditório, a ampla defesa e o direito de recurso; L13853
+IV - fiscalizar e aplicar sanções em caso de tratamento de dados realizado em descumprimento à legislação, mediante processo administrativo que assegure o contraditório, a ampla defesa e o direito de recurso;
 
 V - apreciar petições de titular contra controlador após comprovada pelo titular a apresentação de reclamação ao controlador não solucionada no prazo estabelecido em regulamentação;
 
@@ -211,7 +321,7 @@ XXI - comunicar às autoridades competentes as infrações penais das quais tive
 
 XXII - comunicar aos órgãos de controle interno o descumprimento do disposto nesta Lei por órgãos e entidades da administração pública federal;
 
-XXIII - articular-se com as autoridades reguladoras públicas para exercer suas competências em setores específicos de atividades econômicas e governamentais sujeitas L13853 à regulação; e
+XXIII - articular-se com as autoridades reguladoras públicas para exercer suas competências em setores específicos de atividades econômicas e governamentais sujeitas à regulação; e
 
 XXIV - implementar mecanismos simplificados, inclusive por meio eletrônico, para o registro de reclamações sobre o tratamento de dados pessoais em desconformidade com esta Lei.
 
@@ -225,9 +335,13 @@ XXIV - implementar mecanismos simplificados, inclusive por meio eletrônico, par
 
 § 5º No exercício das competências de que trata o caput deste artigo, a autoridade competente deverá zelar pela preservação do segredo empresarial e do sigilo das informações, nos termos da lei.
 
-§ 6º As reclamações colhidas conforme o disposto no inciso V do caput deste artigo poderão ser analisadas de forma agregada, e as eventuais providências delas decorrentes poderão ser adotadas de forma padronizada.” “Art. 55-K.  A aplicação das sanções previstas nesta Lei compete exclusivamente à ANPD, e suas competências prevalecerão, no que se refere à proteção de dados pessoais, sobre as competências correlatas de outras entidades ou órgãos da administração pública.
+§ 6º As reclamações colhidas conforme o disposto no inciso V do caput deste artigo poderão ser analisadas de forma agregada, e as eventuais providências delas decorrentes poderão ser adotadas de forma padronizada.
 
-Parágrafo único. A ANPD articulará sua atuação com outros órgãos e entidades com competências sancionatórias e normativas afetas ao tema de proteção de dados pessoais e será o órgão central de interpretação desta Lei e do estabelecimento de normas e diretrizes para a sua implementação.” “Art. 55-L.  Constituem receitas da ANPD:
+Art. 55-K. A aplicação das sanções previstas nesta Lei compete exclusivamente à ANPD, e suas competências prevalecerão, no que se refere à proteção de dados pessoais, sobre as competências correlatas de outras entidades ou órgãos da administração pública.
+
+Parágrafo único. A ANPD articulará sua atuação com outros órgãos e entidades com competências sancionatórias e normativas afetas ao tema de proteção de dados pessoais e será o órgão central de interpretação desta Lei e do estabelecimento de normas e diretrizes para a sua implementação.
+
+Art. 55-L. Constituem receitas da ANPD:
 
 I - as dotações, consignadas no orçamento geral da União, os créditos especiais, os créditos adicionais, as transferências e os repasses que lhe forem conferidos;
 
@@ -241,9 +355,11 @@ V - (VETADO);
 
 VI - os recursos provenientes de acordos, convênios ou contratos celebrados com entidades, organismos ou empresas, públicos ou privados, nacionais ou internacionais;
 
-VII - o produto da venda de publicações, material técnico, dados e informações, inclusive para fins de licitação pública.” “Art. 58-A.  O Conselho Nacional de Proteção de Dados Pessoais e da Privacidade será composto de 23 (vinte e três) representantes, titulares e suplentes, dos seguintes órgãos:
+VII - o produto da venda de publicações, material técnico, dados e informações, inclusive para fins de licitação pública.
 
-I - 5 (cinco) do Poder Executivo federal; L13853
+Art. 58-A. O Conselho Nacional de Proteção de Dados Pessoais e da Privacidade será composto de 23 (vinte e três) representantes, titulares e suplentes, dos seguintes órgãos:
+
+I - 5 (cinco) do Poder Executivo federal;
 
 II - 1 (um) do Senado Federal;
 
@@ -277,7 +393,9 @@ II - não poderão ser membros do Comitê Gestor da Internet no Brasil;
 
 III - terão mandato de 2 (dois) anos, permitida 1 (uma) recondução.
 
-§ 4º A participação no Conselho Nacional de Proteção de Dados Pessoais e da Privacidade será considerada prestação de serviço público relevante, não remunerada.” “Art. 58-B . Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:
+§ 4º A participação no Conselho Nacional de Proteção de Dados Pessoais e da Privacidade será considerada prestação de serviço público relevante, não remunerada.
+
+Art. 58-B. Compete ao Conselho Nacional de Proteção de Dados Pessoais e da Privacidade:
 
 I - propor diretrizes estratégicas e fornecer subsídios para a elaboração da Política Nacional de Proteção de Dados Pessoais e da Privacidade e para a atuação da ANPD;
 
@@ -287,29 +405,73 @@ III - sugerir ações a serem realizadas pela ANPD;
 
 IV - elaborar estudos e realizar debates e audiências públicas sobre a proteção de dados pessoais e da privacidade; e
 
-V - disseminar o conhecimento sobre a proteção de dados pessoais e da privacidade à população.” “Art. 65.  Esta Lei entra em vigor:
+V - disseminar o conhecimento sobre a proteção de dados pessoais e da privacidade à população.
+
+Art. 65. Esta Lei entra em vigor:
 
 I - dia 28 de dezembro de 2018, quanto aos arts. 55-A, 55-B, 55-C, 55-D, 55-E, 55-F, 55-G, 55-H, 55-I, 55-J, 55-K, 55-L, 58-A e 58-B; e
 
-II - 24 (vinte e quatro) meses após a data de sua publicação, quanto aos demais artigos.” (NR)
+II - 24 (vinte e quatro) meses após a data de sua publicação, quanto aos demais artigos. (NR)
 
-Art. 3º Ficam revogados os  §§ 1º  e  2º do art. 7º da Lei nº 13.709, de 14 de agosto de 2018. L13853
+Art. 3º Ficam revogados os §§ 1º e 2º do art. 7º da Lei nº 13.709, de 14 de agosto de 2018.
 
-Art. 4º Esta Lei entra em vigor na data de sua publicação Brasília, 8 de julho de 2019; 198 o  da Independência e 131 o  da República. JAIR MESSIAS BOLSONARO Sérgio Moro Paulo Guedes Marcos César Pontes Wagner de Campos Rosário Roberto de Oliveira Campos Neto LEI Nº 13.853, DE 8 DE JULHO DE 2019 Altera a Lei nº 13.709, de 14 de agosto de 2018, para dispor sobre a proteção de dados pessoais e para criar a Autoridade Nacional de Proteção de Dados; e dá outras providências. O PRESIDENTE DA REPÚBLICA  Faço saber que o Congresso Nacional decreta e eu promulgo, nos termos do parágrafo 5º do art. 66 da Constituição Federal, as seguintes partes vetadas da Lei nº 13.853, de 8 de julho de 2019: “Art. 2º A Lei nº 13.709, de 14 de agosto de 2018, passa a vigorar com as seguintes alterações: ‘Art. 52.  ...................................................................................................... .........................................................................................................................
+Art. 4º Esta Lei entra em vigor na data de sua publicação
+
+Brasília, 8 de julho de 2019; 198o da Independência e 131o da República.
+
+JAIR MESSIAS BOLSONARO
+
+Sérgio Moro
+
+Paulo Guedes
+
+Marcos César Pontes
+
+Wagner de Campos Rosário
+
+Roberto de Oliveira Campos Neto
+
+Este texto não substitui o publicado no DOU de 9.7.2019
+
+LEI Nº 13.853, DE 8 DE JULHO DE 2019
+
+Altera a Lei nº 13.709, de 14 de agosto de 2018, para dispor sobre a proteção de dados pessoais e para criar a Autoridade Nacional de Proteção de Dados; e dá outras providências.
+
+O PRESIDENTE DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu promulgo, nos termos do parágrafo 5º do art. 66 da Constituição Federal, as seguintes partes vetadas da Lei nº 13.853, de 8 de julho de 2019:
+
+Art. 2º A Lei nº 13.709, de 14 de agosto de 2018, passa a vigorar com as seguintes alterações:
+
+Art. 52. ......................................................................................................
+
+.........................................................................................................................
 
 X - suspensão parcial do funcionamento do banco de dados a que se refere a infração pelo período máximo de 6 (seis) meses, prorrogável por igual período, até a regularização da atividade de tratamento pelo controlador;
 
 XI - suspensão do exercício da atividade de tratamento dos dados pessoais a que se refere a infração pelo período máximo de 6 (seis) meses, prorrogável por igual período;
 
-XII - proibição parcial ou total do exercício de atividades relacionadas a tratamento de dados. ..........................................................................................................................
+XII - proibição parcial ou total do exercício de atividades relacionadas a tratamento de dados.
 
-§ 3º O disposto nos incisos I, IV, V, VI, X, XI e XII do  caput  deste artigo poderá ser aplicado às entidades e aos órgãos públicos, sem prejuízo do disposto na Lei nº 8.112, de 11 de dezembro de 1990, na Lei nº 8.429, de 2 de junho de 1992, e na Lei nº 12.527, de 18 de novembro de 2011. ..........................................................................................................................
+..........................................................................................................................
 
-§ 6º As sanções previstas nos incisos X, XI e XII do  caput  deste artigo serão aplicadas:
+§ 3º O disposto nos incisos I, IV, V, VI, X, XI e XII do caput deste artigo poderá ser aplicado às entidades e aos órgãos públicos, sem prejuízo do disposto na Lei nº 8.112, de 11 de dezembro de 1990, na Lei nº 8.429, de 2 de junho de 1992, e na Lei nº 12.527, de 18 de novembro de 2011.
 
-I - somente após já ter sido imposta ao menos 1 (uma) das sanções de que tratam os incisos II, III, IV, V e VI do caput  deste artigo para o mesmo caso concreto; e
+..........................................................................................................................
 
-II - em caso de controladores submetidos a outros órgãos e entidades com competências sancionatórias, ouvidos esses órgãos. .................................................................................................................’” (NR) Brasília, 19 de dezembro de 2019; 198º  da Independência e 131º  da República. JAIR MESSIAS BOLSONARO L13853 * L13853
+§ 6º As sanções previstas nos incisos X, XI e XII do caput deste artigo serão aplicadas:
+
+I - somente após já ter sido imposta ao menos 1 (uma) das sanções de que tratam os incisos II, III, IV, V e VI do caput deste artigo para o mesmo caso concreto; e
+
+II - em caso de controladores submetidos a outros órgãos e entidades com competências sancionatórias, ouvidos esses órgãos.
+
+................................................................................................................. (NR)
+
+Brasília, 19 de dezembro de 2019; 198º da Independência e 131º da República.
+
+JAIR MESSIAS BOLSONARO
+
+Este texto não substitui o publicado no DOU de 20.12.2019
+
+*
 
 ---
 
@@ -317,8 +479,8 @@ II - em caso de controladores submetidos a outros órgãos e entidades com compe
 
 ## Resultado da Conversão
 
-- Total de páginas identificadas: 10
-- Total de páginas processadas: 10
+- Total de páginas identificadas: 13
+- Total de páginas processadas: 13
 - OCR utilizado: Não
 - Falhas de leitura: Não
 - Conteúdo parcialmente recuperado: Não
