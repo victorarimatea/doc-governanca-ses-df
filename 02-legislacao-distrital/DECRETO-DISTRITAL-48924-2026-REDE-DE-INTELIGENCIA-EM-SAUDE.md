@@ -12,6 +12,7 @@ arquivo_original: "DECRETO-DISTRITAL-48924-2026-REDE-DE-INTELIGENCIA-EM-SAUDE.pd
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/cef3a3acef5f49628e599c47a3603a02/Decreto_48924_08_07_2026.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [estrutura-da-ses-df, transferencias-e-capacidade]
 ---
 # Ficha Técnica Documental
 

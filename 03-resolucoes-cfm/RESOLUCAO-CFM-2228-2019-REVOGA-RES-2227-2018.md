@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CFM-2228-2019-REVOGA-RES-2227-2018.pdf
 fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2019/2228_2019.pdf
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [telessaude]
 ---
 
 # Ficha Técnica Documental

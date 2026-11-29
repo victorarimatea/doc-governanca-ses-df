@@ -12,6 +12,7 @@ arquivo_original: Instrução Normativa 1 de 28_12_2023.pdf
 fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/3712c7db7354410c8eaac7a45297e6b6/Instru_o_Normativa_1_28_12_2023.html
 data_transcricao: 2026-05-31
 versao_transcricao: 1.0
+temas: [telessaude]
 ---
 
 # Ficha Técnica Documental

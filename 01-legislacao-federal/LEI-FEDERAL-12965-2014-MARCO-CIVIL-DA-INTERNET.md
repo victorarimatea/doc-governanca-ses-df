@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-12965-2014-MARCO-CIVIL-DA-INTERNET.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '3.0'
+temas: [protecao-de-dados-e-acesso-a-informacao]
 ---
 
 # Ficha Técnica Documental

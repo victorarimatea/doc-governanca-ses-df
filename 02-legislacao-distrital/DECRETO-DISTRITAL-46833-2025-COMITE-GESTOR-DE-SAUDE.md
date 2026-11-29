@@ -12,6 +12,7 @@ arquivo_original: DECRETO-DISTRITAL-46833-2025-COMITE-GESTOR-DE-SAUDE.pdf
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=decreto-46833-de-07-de-fevereiro-de-2025
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [estrutura-da-ses-df, planejamento-em-saude]
 ---
 
 # Ficha Técnica Documental

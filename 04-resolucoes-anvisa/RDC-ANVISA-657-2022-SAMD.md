@@ -12,6 +12,7 @@ arquivo_original: RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 657, DE 24 DE MAR
 fonte_externa: https://www.in.gov.br/web/dou/-/resolucao-de-diretoria-colegiada-rdc-n-657-de-24-de-marco-de-2022-390612633
 data_transcricao: 2026-05-31
 versao_transcricao: "1.3"
+temas: [ia-e-software-medico]
 ---
 
 # Ficha Técnica Documental

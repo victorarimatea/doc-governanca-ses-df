@@ -12,6 +12,7 @@ arquivo_original: CONSTITUICAO-FEDERAL-1988-ART-32-DISTRITO-FEDERAL.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [organizacao-do-sus]
 ---
 
 # Ficha Técnica Documental

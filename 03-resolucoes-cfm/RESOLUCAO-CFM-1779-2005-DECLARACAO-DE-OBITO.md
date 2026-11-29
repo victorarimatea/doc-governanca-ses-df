@@ -12,6 +12,7 @@ arquivo_original: "RESOLUCAO-CFM-1779-2005-DECLARACAO-DE-OBITO.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2005/1779_2005.pdf"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
+temas: [documentos-medicos]
 ---
 # Ficha Técnica Documental
 

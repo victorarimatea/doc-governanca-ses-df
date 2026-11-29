@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA.pd
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/cns/2004/res0338_06_05_2004.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [assistencia-farmaceutica]
 ---
 
 # Ficha Técnica Documental

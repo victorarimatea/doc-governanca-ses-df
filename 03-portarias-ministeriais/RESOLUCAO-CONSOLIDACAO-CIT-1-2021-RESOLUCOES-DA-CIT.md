@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/rsc0001_02_06_2021.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [organizacao-do-sus, planejamento-em-saude]
 ---
 
 # Ficha Técnica Documental

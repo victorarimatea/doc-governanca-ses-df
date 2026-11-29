@@ -12,6 +12,7 @@ arquivo_original: "RESOLUCAO-CFM-2077-2014-SERVICOS-HOSPITALARES-DE-URGENCIA-E-E
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2014/2077_2014.pdf"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
+temas: [urgencia-e-emergencia, jornada-e-escalas]
 ---
 # Ficha Técnica Documental
 

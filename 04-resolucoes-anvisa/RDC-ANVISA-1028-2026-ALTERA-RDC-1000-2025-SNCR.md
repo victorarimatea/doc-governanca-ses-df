@@ -12,6 +12,7 @@ arquivo_original: "RDC-ANVISA-1028-2026-ALTERA-RDC-1000-2025-SNCR.pdf"
 fonte_externa: "Campo não encontrado no documento"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.2"
+temas: [prescricao-e-receituario]
 ---
 # Ficha Técnica Documental
 

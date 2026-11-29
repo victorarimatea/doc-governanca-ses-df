@@ -12,6 +12,7 @@ arquivo_original: "RESOLUCAO-CFM-2217-2018-CODIGO-DE-ETICA-MEDICA.pdf"
 fonte_externa: "https://portal.cfm.org.br/images/PDF/cem2019.pdf"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
+temas: [etica-e-exercicio-profissional]
 ---
 # Ficha Técnica Documental
 

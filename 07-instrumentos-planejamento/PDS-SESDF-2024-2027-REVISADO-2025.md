@@ -12,6 +12,7 @@ arquivo_original: "PDS-SESDF-2024-2027-REVISADO-2025.pdf (recebido como 'PDS SES
 fonte_externa: "Campo não encontrado no documento — o PDF não traz endereço de publicação. PDF preservado na pasta compartilhada de normas do Google Drive: 07-instrumentos-planejamento/PDS-SESDF-2024-2027-REVISADO-2025.pdf (https://drive.google.com/file/d/1nFzXQPx4axP6XdVIuBA6VKfIFUY9ft6V/view)"
 data_transcricao: "2026-11-06"
 versao_transcricao: "1.1"
+temas: [planejamento-em-saude]
 ---
 
 # Plano Distrital de Saúde – PDS 2024-2027 (versão atualizada 2025)

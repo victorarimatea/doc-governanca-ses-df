@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SASMS-118-2014-DESATIVACAO-CNES-REPUBLICADA.pdf"
 fonte_externa: "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/materialegislativa/2019/4222/171_-_2019_-_celino_-_repasse_upa_joao_samek_ass.pdf"
 data_transcricao: "2026-10-25"
 versao_transcricao: "1.1"
+temas: [cadastros-e-sistemas-de-informacao]
 ---
 # Ficha Técnica Documental
 

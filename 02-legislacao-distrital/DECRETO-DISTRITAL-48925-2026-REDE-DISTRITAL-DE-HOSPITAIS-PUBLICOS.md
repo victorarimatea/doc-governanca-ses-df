@@ -12,6 +12,7 @@ arquivo_original: "diarios-oficiais/DODF-GDF-124-2026-INTEGRA-2026-07-09.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file=e081d0d8-fd25-3058-bac8-f0d164021162"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
+temas: [atencao-hospitalar, estrutura-da-ses-df]
 ---
 # Ficha Técnica Documental
 

@@ -15,6 +15,7 @@ arquivo_original: "NHSE-INTEGRATED-OPEL-FRAMEWORK-2026-2028.pdf"
 fonte_externa: "https://www.england.nhs.uk/long-read/integrated-opel-framework/"
 data_transcricao: "2026-11-12"
 versao_transcricao: "1.0"
+temas: [transferencias-e-capacidade]
 ---
 # Ficha Técnica Documental
 

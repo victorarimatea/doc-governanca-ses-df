@@ -12,6 +12,7 @@ arquivo_original: LEI-DISTRITAL-7923-2026-POPULACAO-EM-SITUACAO-DE-RUA.pdf
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-7923-de-17-de-julho-de-2026
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [direitos-dos-usuarios-e-equidade, saude-mental, regulacao-do-acesso]
 ---
 
 # Ficha Técnica Documental

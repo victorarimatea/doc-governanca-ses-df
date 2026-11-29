@@ -12,6 +12,7 @@ arquivo_original: "diarios-oficiais/DODF-GDF-180-2024-INTEGRA-2024-09-19.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/596fdf37b2f14d78b103f5bc7216d993/Portaria_434_17_09_2024.html"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
+temas: [classificacao-de-risco, urgencia-e-emergencia]
 ---
 # Ficha Técnica Documental
 

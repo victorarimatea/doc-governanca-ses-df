@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-GMMS-1646-2015-INSTITUI-O-CNES.pdf"
 fonte_externa: "https://www.gov.br/ans/pt-br/centrais-de-conteudo/portaria-n-1646-de-02-de-outubro-de-2015-cnes-pdf"
 data_transcricao: "2026-10-26"
 versao_transcricao: "1.0"
+temas: [cadastros-e-sistemas-de-informacao]
 ---
 # Ficha Técnica Documental
 

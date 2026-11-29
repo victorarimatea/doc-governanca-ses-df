@@ -12,6 +12,7 @@ arquivo_original: "RDC-ANVISA-1000-2025-RECEITUARIOS-ELETRONICOS-CONTROLE-ESPECI
 fonte_externa: "Campo não encontrado no documento"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.1"
+temas: [prescricao-e-receituario, assistencia-farmaceutica]
 ---
 # Ficha Técnica Documental
 

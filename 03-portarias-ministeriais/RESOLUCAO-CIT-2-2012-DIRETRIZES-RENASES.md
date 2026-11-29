@@ -12,6 +12,7 @@ arquivo_original: "RESOLUCAO-CIT-2-2012-DIRETRIZES-RENASES.pdf"
 fonte_externa: "https://www.conass.org.br/wp-content/uploads/2017/02/CIT2-2012.pdf"
 data_transcricao: "2026-10-22"
 versao_transcricao: "1.3"
+temas: [carteira-de-servicos]
 ---
 # Ficha Técnica Documental
 

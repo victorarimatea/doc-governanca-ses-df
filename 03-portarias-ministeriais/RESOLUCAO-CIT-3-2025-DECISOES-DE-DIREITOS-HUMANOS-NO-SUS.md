@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CIT-3-2025-DECISOES-DE-DIREITOS-HUMANOS-NO-SUS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/res0003_14_10_2025.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [direitos-dos-usuarios-e-equidade, organizacao-do-sus]
 ---
 
 # Ficha Técnica Documental

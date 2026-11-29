@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v1.3 — 2026-11-29
+**Versão:** v1.6 — 2026-11-29
 **Mantenedor:** victorarimatea
 
 ---
@@ -12,7 +12,7 @@ Formar um domínio de normas amplo, completo e detalhado que sustente pesquisa, 
 
 ## Definição de completo
 
-Um tema está completo quando tem pelo menos uma norma vigente em cada camada que se aplica a ele. Os temas são os 27 da taxonomia de gestão em saúde (esboço v0.1, eixos A a F).
+Um tema está completo quando tem pelo menos uma norma vigente em cada camada que se aplica a ele. Os temas são os da taxonomia de gestão em saúde (`TAXONOMIA.md` e `taxonomia-temas.yml`; v1.0, 6 eixos e 27 temas), que evolui com o acervo.
 
 | Camada | Conteúdo |
 |---|---|
@@ -132,7 +132,7 @@ Completa os temas com cobertura fraca e acrescenta normas transversais de gestã
 | R4-07 | Lei nº 14.133/2021 — Licitações e contratos administrativos | 1 | A6 | Citada por 3 obras | `01-legislacao-federal/LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.md` | Transcrita em 29/11/2026 (Planalto; texto compilado até a Lei 15.471/2026) |
 | R4-08 | Lei nº 13.460/2017 — Direitos do usuário dos serviços públicos | 1 | F3 | Ouvidoria e participação do usuário | `01-legislacao-federal/LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS.md` | Transcrita em 29/11/2026 (Planalto) |
 | R4-09 | Plano Plurianual 2024-2027 do DF — programa da saúde | 5 | A3 | Liga o PDS e a PAS ao orçamento | `07-instrumentos-planejamento/PPA-DF-2024-2027-SAUDE.md` | Transcrita em 29/11/2026, como recorte da "Lei do PPA atualizada" da SEEC (lei e Programa Temático 6202); a revisão do Decreto nº 47.723/2025 transcrita à parte (recorte do Programa 6202) |
-| R4-10 | Relatório Anual de Gestão da SES-DF mais recente | 5 | A3 | Fecha o ciclo PDS, PAS e RAG | `07-instrumentos-planejamento/RAG-SESDF-2025.md` | Em espera: o RAG 2025 foi aprovado pelo Conselho de Saúde do DF (Resolução nº 678, de 22/09/2026), mas ainda não está publicado; o mais recente publicado é o RAG 2024 (358 páginas), guardado na `00-entrada` |
+| R4-10 | Relatório Anual de Gestão da SES-DF mais recente | 5 | A3 | Fecha o ciclo PDS, PAS e RAG | `07-instrumentos-planejamento/RAG-SESDF-2025.md` | Adiada por decisão do Victor (29/11/2026): os RAGs vão compor uma série histórica (P-19), sem prioridade agora. O RAG 2024 (358 páginas) já está guardado na `00-entrada`; o RAG 2025 foi aprovado pelo CSDF (Resolução nº 678/2026) e aguarda publicação |
 | R4-11 | Atos que alteram normas da Onda 3 e não estão incorporados ao texto: RDC ANVISA nº 307/2002, 51/2011 e 920/2024 (RDC 50/2002); RDC nº 26/2012 e 137/2017 (RDC 7/2010); Resolução CFM nº 2.448/2025 e a decisão do Processo nº 1017752-74.2026.4.01.3400 (Res. CFM 2.147/2016); Resoluções CFM nº 2.132/2015 e 2.139/2016 (Res. CFM 2.110/2014) | 4 | B1, C3, D4 | As fontes usadas trazem a redação original (Saúde Legis) ou só anotam a alteração | uma transcrição por ato, nas pastas `04-resolucoes-anvisa/` e `03-resolucoes-cfm/` | Concluída em 29/11/2026: RDC 7/2010 refeita do texto compilado da AnvisaLegis (v2.0); transcritas as RDC 26/2012, 137/2017, 307/2002, 51/2011 e 920/2024 e as Resoluções CFM 2.448/2025, 2.132/2015 e 2.139/2016. RDC 50/2002 refeita do texto compilado da AnvisaLegis (v2.0) no mesmo dia, depois que o Victor enviou a página impressa pelo iPhone e a busca do portal revelou o registro `seqAto=002`. Sem acesso: o texto da decisão judicial (consulta restrita às partes do processo); as RDC nº 918/2024 e nº 38/2008, que também alteram a RDC 50/2002, transcritas da AnvisaLegis em 29/11/2026 (pendência P-04) |
 ## Trilhas permanentes
 
@@ -146,9 +146,10 @@ Garante que cada documento continue fiel à fonte, transcrito pelo padrão atual
 |---|---|---|
 | M-01 | Controle de revisão: `REVISAO-CONTROLE.md` com uma linha por documento (versão da skill usada, data da última revisão, PDF-fonte guardado e seu SHA-256, data da última conferência de vigência, próxima revisão) e os campos `skill_versao` e `vigencia_conferida_em` no front matter | Concluído em 29/11/2026: `REVISAO-CONTROLE.md`; SHA-256 calculado para os PDFs de 94 documentos guardados na `00-entrada` (166 linhas ao fim do dia) (72 documentos têm o PDF em outra pasta do Drive ou sem PDF guardado, pendência P-17). Os campos de front matter ficaram para quando a revisão for agendada (M-05) |
 | M-02 | Revisão de conformidade: refazer a conferência palavra a palavra e os pontos da skill atual, começando pelos documentos transcritos antes da v1.4 (sem conferência) e pelos sem PDF-fonte guardado (ex.: PAS 2026). Saída: relatório do lote e correções em versão nova de cada arquivo | Piloto na PAS 2026 concluído em 29/11/2026 (v2.0). Primeiro ciclo completo nas pastas 01 a 05 em 29/11/2026: 6 leis federais, 3 resoluções CFM, 6 portarias ministeriais, a Resolução de Consolidação CIT 1/2021 e a Lei distrital 7.215/2023 refeitas; front matter dos 4 documentos IMDRF corrigido (ver backlog v1.37.0 e v1.38.0) |
-| M-03 | Vigilância de vigência: conferir na fonte compilada (Planalto, AnvisaLegis para atos da ANVISA, Saúde Legis, ficha do DFLegis) se cada norma foi alterada ou revogada desde a última conferência; as consolidações do Ministério da Saúde com mais frequência | Primeiro ciclo nas RDCs em 29/11/2026: todas as 14 RDCs do acervo conferidas na AnvisaLegis (situação e publicação); RDC 7/2010, 50/2002 e 36/2013 refeitas do texto compilado; RDC 657/2022 com retificação do art. 22 registrada. Leis e decretos federais conferidos no Planalto no mesmo dia: os 13 do acervo transcritos em 29/11 já estavam em dia; os 6 mais antigos foram refeitos (LGPD e Marco Civil não marcavam o texto riscado; Lei 13.989/2020 está revogada e a versão antiga tinha metade das palavras). Segundo lote no mesmo dia: portarias ministeriais e resoluções CIT no Saúde Legis (Portarias de Consolidação GM/MS 1/2017 e SAES/MS 1/2022 trocadas pelo texto compilado; Resolução de Consolidação CIT 1/2021 com quatro atos alteradores, três transcritos); leis e decretos distritais na ficha do DFLegis (as alterações anotadas coincidem com as transcrições do SINJ-DF); IMDRF N10 e N12 seguem publicados |
-| M-04 | Vigilância temática: buscar atos novos por tema da taxonomia (DOU, DODF, portais da SES-DF, CFM e ANVISA) e propor entradas nas ondas | Proposta; depende da taxonomia validada |
+| M-03 | Vigilância de vigência: conferir na fonte compilada (Planalto, AnvisaLegis para atos da ANVISA, Saúde Legis, ficha do DFLegis) se cada norma foi alterada ou revogada desde a última conferência; as consolidações do Ministério da Saúde com mais frequência | Primeiro ciclo nas RDCs em 29/11/2026: todas as 14 RDCs do acervo conferidas na AnvisaLegis (situação e publicação); RDC 7/2010, 50/2002 e 36/2013 refeitas do texto compilado; RDC 657/2022 com retificação do art. 22 registrada. Leis e decretos federais conferidos no Planalto no mesmo dia: os 13 do acervo transcritos em 29/11 já estavam em dia; os 6 mais antigos foram refeitos (LGPD e Marco Civil não marcavam o texto riscado; Lei 13.989/2020 está revogada e a versão antiga tinha metade das palavras). Segundo lote no mesmo dia: portarias ministeriais e resoluções CIT no Saúde Legis (Portarias de Consolidação GM/MS 1/2017 e SAES/MS 1/2022 trocadas pelo texto compilado; Resolução de Consolidação CIT 1/2021 com quatro atos alteradores, todos transcritos; a CIT 5/2026 em 29/11/2026, pelo texto do Conass Informa); leis e decretos distritais na ficha do DFLegis (as alterações anotadas coincidem com as transcrições do SINJ-DF); IMDRF N10 e N12 seguem publicados |
+| M-04 | Vigilância temática: buscar atos novos por tema da taxonomia (DOU, DODF, portais da SES-DF, CFM e ANVISA) e propor entradas nas ondas | Desbloqueada: taxonomia v1.0 aprovada em 29/11/2026; v1.1 (30 temas) aprovada no mesmo dia. Primeiro ciclo é a próxima entrega da fila |
 | M-05 | Agendamento: tarefa recorrente com lote pequeno por execução (5 a 10 documentos ou uma pasta), em horário noturno; relatório em `revisoes/REVISAO-AAAA-MM-DD.md` e PR para aprovação | Proposta; criar depois do M-01 e do piloto |
+| M-06 | Revisão de classificação: a cada nova versão da taxonomia, revisar os temas dos documentos afetados (regra 9 de `TAXONOMIA.md`) e registrar o resultado no histórico da taxonomia, mesmo sem mudança | Regra criada em 29/11/2026 a pedido do Victor. Primeira execução em 29/11/2026, com a v1.1: 18 documentos reclassificados, registro no histórico de `TAXONOMIA.md` |
 
 Limites técnicos conhecidos: o SINJ-DF não abre por automação (certificado), e as normas que dependem dele geram aviso para o Victor salvar pelo iPhone; a tarefa que lê os PDFs da `00-entrada` precisa do computador ligado, e a que só consulta portais públicos roda na nuvem; o horário da tarefa evita o período de maior uso.
 
@@ -170,21 +171,20 @@ Lista única do que ficou aberto, de qualquer onda ou trilha. Cada item sai daqu
 
 | ID | Pendência | Depende de | Origem |
 |---|---|---|---|
-| P-18 | Revisar e aprovar o PR #2 (ramo `pendencias-p03`, v1.39.0) | Victor | v1.39.0 |
-| P-02 | Resolução CIT nº 5/2026 (Rede Vera Coelho, Anexo I-B da Resolução de Consolidação CIT 1/2021), publicada em edição extra do DOU de 21/10/2026: não está no Saúde Legis e o portal do DOU recusou a conexão automatizada | Victor salvar a página do DOU, ou nova tentativa no Saúde Legis | v1.38.0 |
+| P-22 | Revisar e aprovar o PR #3 (ramo `pendencias-p19`, v1.41.0 e v1.42.0) | Victor | v1.41.0 |
 | P-05 | Texto da decisão do Processo nº 1017752-74.2026.4.01.3400 (suspensão de itens da Res. CFM 2.448/2025); possível transcrição do despacho do CFM | Consulta restrita às partes; sem ação possível por ora | v1.36.0 |
 | P-06 | Normas que dependem do SINJ-DF (salvar pelo iPhone): Lei distrital 5.321/2014 (Código de Saúde, texto compilado); Instrução Normativa SES/DF 01/2023 e Portaria SES/DF 513/2022 (transcritas em maio de 2026, sem endereço exato nem conferência); vigência das portarias SES/DF transcritas do SINJ em outubro e novembro de 2026 (próximo ciclo M-03) | Victor | v1.38.0 |
 | P-07 | Avaliação do piloto de imagens (I-03), incluindo as 18 imagens não transcritas das Portarias de Consolidação 2 a 5 | Victor | v1.31.0 |
 | P-08 | Skill de transcrição v1.11 (AnvisaLegis, Saúde Legis compilado ou não, PDFs do CFM, codificação das páginas, sinais de problema nas transcrições antigas, número da linha de conferência): proposta mostrada em 29/11/2026 | Victor salvar o cartão da proposta | v1.33.0 a v1.39.0 |
-| P-09 | Vigilância temática (M-04) e agendamento da revisão (M-05) | M-04 depende da taxonomia validada; M-05, da aprovação do Victor para a tarefa agendada | v1.0 do roadmap |
-| P-10 | Validação da taxonomia de temas | Victor | v1.0 do roadmap |
+| P-09 | Vigilância temática (M-04, já desbloqueada) e agendamento da revisão (M-05) | M-05: aprovação do Victor para a tarefa agendada | v1.0 do roadmap |
 | P-11 | Fila E2: Deliberação CGSES 33/2014, fluxo, E2-03, E2-04, E2-16, E2-12 (contrato) e E2-17 (protocolo) | Fontes indicadas pelo Victor | v1.21.0; Fase 9 do WORKFLOW |
 | P-12 | Plano de Ação Regional da RUE 2023–2026, citado no PDS 2024-2027: não está publicado nos portais da SES-DF (busca de 29/11/2026). O endereço exato do PAR 2018 foi achado e registrado | Victor pedir o arquivo à área da RUE ou ao Grupo Condutor Distrital | v1.25.0 |
 | P-13 | Portarias candidatas: GM/MS 269/2024, 47/2014, 773/2018, 132/2020 e 365/2024 | Decidir entrada na Onda 4 | v1.22.0 |
 | P-14 | Documento IMDRF/SaMD WG/N81 FINAL:2025 (caracterização de risco de software médico), que complementa o N12 | Decidir entrada na Onda 4 | v1.38.0 |
 | P-15 | Abas do painel do guia (a linha desatualizada da Fase 3 do `WORKFLOW-ESPECIFICACAO.md` foi corrigida em 29/11/2026) | Victor dizer quais abas e de qual painel | sessões anteriores |
-| P-16 | R4-10: transcrever o RAG 2024 (358 páginas, já publicado) ou esperar a publicação do RAG 2025 (aprovado pelo CSDF em 22/09/2026) | Victor decidir | v1.0 do roadmap |
 | P-17 | SHA-256 dos PDFs-fonte guardados fora da `00-entrada` (72 documentos, a maioria na pasta da base normativa no Drive) e PDF-fonte dos que não têm | Conectar a pasta "PROJETO - BASE NORMATIVA E DOCUMENTAL" à sessão, ou mover os PDFs para a `00-entrada` | v1.39.0 |
+| P-19 | Série histórica dos Relatórios Anuais de Gestão da SES-DF (RAG 2024 em diante, depois os anteriores), para análise panorâmica ao longo dos anos | Sem prioridade agora (decisão do Victor, 29/11/2026) | v1.40.0 |
+| P-20 | Ferramenta de consulta e análise da biblioteca técnica e normativa (repositório `victorarimatea/biblioteca`): leitura, destaques e anotações, navegação por temas e normas correlatas, planejamento da complementação do acervo | Plano da primeira versão. Decidido em 29/11/2026: taxonomia v1.1 como eixo de navegação; anotações feitas no celular e no computador, o que exige sincronização entre os dois | v1.0 do roadmap |
 
 ---
 

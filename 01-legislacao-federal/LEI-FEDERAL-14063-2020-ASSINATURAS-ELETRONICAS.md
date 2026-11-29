@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [documentos-medicos, protecao-de-dados-e-acesso-a-informacao]
 ---
 
 # Ficha Técnica Documental

@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SESDF-337-2023-TPD.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/044316ff848841f5ae5c0c2ad5a3bd22/Portaria_337_08_09_2023.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [remuneracao-e-incentivos, jornada-e-escalas]
 ---
 # Ficha Técnica Documental
 

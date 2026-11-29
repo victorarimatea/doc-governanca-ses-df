@@ -12,6 +12,7 @@ arquivo_original: RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2011/rdc0063_25_11_2011.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.1'
+temas: [funcionamento-e-infraestrutura-de-servicos, seguranca-do-paciente, atencao-hospitalar]
 ---
 
 # Ficha Técnica Documental

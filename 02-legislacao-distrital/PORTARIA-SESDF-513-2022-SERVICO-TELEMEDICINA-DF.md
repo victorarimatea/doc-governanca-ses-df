@@ -12,6 +12,7 @@ arquivo_original: Portaria 513 de 02_08_2022.pdf
 fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/09f45d95dea240b9a13a25d57b8a05c1/Portaria_513_02_08_2022.html
 data_transcricao: 2026-05-31
 versao_transcricao: 1.0
+temas: [telessaude]
 ---
 
 # Ficha Técnica Documental

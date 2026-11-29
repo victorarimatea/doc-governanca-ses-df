@@ -12,6 +12,7 @@ arquivo_original: DELIBERACAO-CGSESDF-33-2021-QUALIFICACAO-DA-REGULACAO-AMBULATO
 fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/b084b23835b742528b1d1174059b90cb/Delibera_o_33_16_07_2021.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [regulacao-do-acesso]
 ---
 
 # Ficha Técnica Documental

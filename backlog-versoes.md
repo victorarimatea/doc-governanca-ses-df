@@ -2,6 +2,43 @@
 
 ---
 
+## v1.42.0 — 2026-11-29
+
+**Tipo de alteração:** Taxonomia v1.1 aprovada, revisão de classificação (M-06) e Resolução CIT nº 5/2026 (P-02)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor aprovou os três temas novos e os ajustes de descrição da v1.1, enviou o PDF da Resolução CIT nº 5/2026 (página do Conass Informa salva no iPhone) e decidiu que vai anotar na ferramenta da biblioteca tanto pelo celular quanto pelo computador.
+
+### Taxonomia v1.1
+- `taxonomia-temas.yml`: v1.1, 30 temas; A7 Direitos dos usuários e equidade, B6 Atenção materna e infantil e E5 Funcionamento e infraestrutura de serviços; descrições de A1, A3, A6, B2, D1, D4 e E2 ampliadas. O ajuste de E4 era alternativa caso E5 não fosse aprovado e não entrou.
+- `TAXONOMIA.md`: tabela com 30 temas e a nova contagem (169 arquivos); propostas resolvidas; histórico com a v1.1 e a revisão.
+- Revisão de classificação (M-06, primeira execução): 18 documentos reclassificados (15 que sustentam os temas novos e 3 Portarias de Consolidação achadas na busca por termos: PRC 2 ganha A7; PRC 3 e 5 ganham B6). Os documentos dos temas com descrição ampliada já estavam com o tema certo; sem mudança. Todos os 30 temas têm ao menos um documento como tema principal.
+
+### Documento incluído
+- `03-portarias-ministeriais/RESOLUCAO-CIT-5-2026-REDE-VERA-COELHO.md`: Resolução CIT nº 5/2026 (Rede de Comissões Intergestores – Rede Vera Coelho, Anexo I-B da Resolução de Consolidação CIT 1/2021), a partir do Conass Informa nº 211/2026. 658 palavras, nenhuma faltando ou sobrando. Data de publicação (DOU extra de 21/10/2026) pelo Atlas Público; texto não conferido com o DOU. Com ela, os quatro atos alteradores da Resolução de Consolidação CIT 1/2021 estão no acervo.
+- PDF guardado na `00-entrada` como `RESOLUCAO-CIT-5-2026-REDE-VERA-COELHO.pdf`.
+
+### Planejamento
+- Roadmap v1.6: P-02 e P-21 resolvidas; M-04 com a v1.1; M-06 com a primeira execução; P-20 com a decisão de anotar no celular e no computador (exige sincronização).
+
+---
+
+## v1.41.0 — 2026-11-29
+
+**Tipo de alteração:** Taxonomia de gestão em saúde aprovada (P-10) e classificação de todo o acervo
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor aprovou o esboço v0.1 sem correções, porque a taxonomia nasceu do próprio conteúdo do acervo, e pediu que ela continue aberta a revisões: cada entrada nova pode propor temas, e cada nova versão deve gerar uma revisão planejada dos documentos classificados.
+
+### Alterações
+- `taxonomia-temas.yml` (novo): v1.0, 6 eixos e 27 temas, com código, slug, nome e descrição, igual ao esboço v0.1.
+- `TAXONOMIA.md` (novo): temas com a distribuição do acervo, regras de classificação (1 a 5), regras de evolução (6 a 10, da observação do Victor), propostas para a v1.1 e histórico.
+- Campo `temas` gravado no front matter dos 168 arquivos (sem mudança de versão das transcrições: é metadado, não texto). Todos os 27 temas têm ao menos um documento como tema principal.
+- Proposta v1.1, surgida na classificação dos documentos que entraram depois do esboço: A7 Direitos dos usuários e equidade (4 documentos), B6 Atenção materna e infantil (3) e E5 Funcionamento e infraestrutura de serviços (10, as RDC de requisitos de funcionamento e infraestrutura), mais oito ajustes de descrição. Enquanto não aprovada, esses documentos ficam no tema mais próximo da v1.0. Atenção primária registrada como lacuna sem tema, por falta de documento próprio.
+- Roadmap v1.5: P-10 resolvida; M-04 desbloqueada; nova trilha M-06 (revisão de classificação a cada versão da taxonomia); nova pendência P-21 (aprovar a v1.1).
+
+---
+
 ## v1.40.0 — 2026-11-29
 
 **Tipo de alteração:** Onda 4, pendência P-16 (R4-09 e R4-10)

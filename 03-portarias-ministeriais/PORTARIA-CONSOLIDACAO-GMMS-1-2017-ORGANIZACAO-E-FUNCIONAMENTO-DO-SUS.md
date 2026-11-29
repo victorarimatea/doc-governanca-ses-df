@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0001_03_10_2017.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [organizacao-do-sus]
 ---
 
 # Ficha Técnica Documental

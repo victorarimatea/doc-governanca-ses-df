@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-SESDF-632-2025-ATENCAO-AMBULATORIAL-ESPECIALIZADA.pdf
 fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/b7211d3fbde043308032717260456eb6/Portaria_632_16_12_2025.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [atencao-hospitalar, regulacao-do-acesso]
 ---
 
 # Ficha Técnica Documental

@@ -15,6 +15,7 @@ arquivo_original: OECD - RECOMENDATION 2025.pdf
 fonte_externa: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0433
 data_transcricao: 2026-06-01
 versao_transcricao: 1.0
+temas: [protecao-de-dados-e-acesso-a-informacao]
 ---
 
 # Ficha Técnica Documental

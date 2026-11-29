@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0004_03_10_2017.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [vigilancia-em-saude, cadastros-e-sistemas-de-informacao]
 ---
 
 # Ficha Técnica Documental

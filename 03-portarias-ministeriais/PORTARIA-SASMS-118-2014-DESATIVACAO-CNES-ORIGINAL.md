@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SASMS-118-2014-DESATIVACAO-CNES-ORIGINAL.pdf"
 fonte_externa: "https://www.saude.mt.gov.br/storage/old/files/118-%5B9554-070314-SES-MT%5D.pdf"
 data_transcricao: "2026-10-25"
 versao_transcricao: "1.1"
+temas: [cadastros-e-sistemas-de-informacao]
 ---
 # Ficha Técnica Documental
 

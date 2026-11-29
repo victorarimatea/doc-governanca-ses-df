@@ -12,6 +12,7 @@ arquivo_original: LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF.pdf
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-4990-de-12-de-dezembro-de-2012
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [protecao-de-dados-e-acesso-a-informacao]
 ---
 
 # Ficha Técnica Documental

@@ -12,6 +12,7 @@ arquivo_original: RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE.pdf
 fonte_externa: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&seqAto=000&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_menu=8542&numeroAto=00000036&valorAno=2013
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [seguranca-do-paciente]
 ---
 
 # Ficha Técnica Documental

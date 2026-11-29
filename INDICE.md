@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 176 (167 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + REVISAO-CONTROLE + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Total de arquivos:** 179 (168 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -14,6 +14,8 @@
 | [`INDICE.md`](./INDICE.md) | Este arquivo | Navegação rápida |
 | [`WORKFLOW-ESPECIFICACAO.md`](./WORKFLOW-ESPECIFICACAO.md) | Especificação técnica completa do pipeline de transcrição — 10 problemas documentados, protocolo de exceção, critérios de auto-verificação | Para entender ou reproduzir o processo de transcrição |
 | [`ROADMAP-ACERVO.md`](./ROADMAP-ACERVO.md) | Objetivo do acervo, camadas que definem um tema completo e fila de 47 normas em quatro ondas | Para planejar o que pesquisar, baixar e transcrever |
+| [`TAXONOMIA.md`](./TAXONOMIA.md) | Temas da taxonomia de gestão em saúde, com a distribuição do acervo, regras de classificação e de evolução, propostas e histórico | Para classificar documentos e propor temas |
+| [`taxonomia-temas.yml`](./taxonomia-temas.yml) | A mesma taxonomia em formato de dados, lida pela ferramenta da biblioteca | Para scripts e para a ferramenta |
 | [`REVISAO-CONTROLE.md`](./REVISAO-CONTROLE.md) | Uma linha por documento: versão, data da transcrição, versão da skill, PDF-fonte com SHA-256, data da última conferência de vigência e próxima revisão | Para saber o que está em dia e o que revisar |
 | [`backlog-versoes.md`](./backlog-versoes.md) | Histórico de versões do repositório | Rastreabilidade |
 
@@ -126,6 +128,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RESOLUCAO-CIT-2-2024-MACRORREGIOES-INTERESTADUAIS-DE-SAUDE.md` | Resolução CIT 2/2024 — Macrorregiões Interestaduais de Saúde (acrescenta o Capítulo III-A à Resolução de Consolidação CIT 1/2021) | ~143 |
 | `RESOLUCAO-CIT-3-2025-DECISOES-DE-DIREITOS-HUMANOS-NO-SUS.md` | Resolução CIT 3/2025 — cumprimento de decisões internacionais de direitos humanos no SUS (acrescenta o Capítulo IV à Resolução de Consolidação CIT 1/2021) | ~198 |
 | `RESOLUCAO-CIT-4-2026-REGIMENTO-INTERNO-DA-CIT.md` | Resolução CIT 4/2026 — novo Regimento Interno da CIT (Anexo I-A; revoga o Anexo I da Resolução de Consolidação CIT 1/2021) | ~317 |
+| `RESOLUCAO-CIT-5-2026-REDE-VERA-COELHO.md` | Resolução CIT 5/2026 — Rede de Comissões Intergestores – Rede Vera Coelho (Anexo I-B da Resolução de Consolidação CIT 1/2021; texto do Conass Informa nº 211/2026, não conferido com o DOU) | ~140 |
 | `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS.md` | Portaria de Consolidação GM/MS 1/2017 — direitos e deveres dos usuários, organização e funcionamento do SUS (v2.0: texto compilado do Saúde Legis em 29/11/2026, alterações até a PRT GM/MS 12.263/2026; 2.530 trechos riscados) | ~15253 |
 | `PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` | Portaria de Consolidação GM/MS 2/2017 — políticas nacionais de saúde (texto compilado do Saúde Legis em 29/11/2026; Anexo XXVI, antiga Política Nacional de Regulação, tachado e revogado pela Portaria GM/MS 9.262/2025) | ~29.915 |
 | `PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.md` | Portaria de Consolidação GM/MS 3/2017 — redes do SUS (RAS, RUE no Anexo III, Rede Alyne, RAPS, Rede de Cuidados à Pessoa com Deficiência e outras; alterações até 14/09/2026) | ~26.547 |

@@ -12,6 +12,7 @@ arquivo_original: LEI-DISTRITAL-7552-2024-ALTERA-LEI-7417-2024.pdf
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-7552-de-09-de-setembro-de-2024
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [contratualizacao-e-parcerias]
 ---
 
 # Ficha Técnica Documental

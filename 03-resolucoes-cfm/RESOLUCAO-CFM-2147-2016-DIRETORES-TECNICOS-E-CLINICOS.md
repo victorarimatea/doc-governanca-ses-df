@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CFM-2147-2016-DIRETORES-TECNICOS-E-CLINICOS.pdf
 fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2016/2147_2016.pdf
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [etica-e-exercicio-profissional, atencao-hospitalar]
 ---
 
 # Ficha Técnica Documental

@@ -12,6 +12,7 @@ arquivo_original: RDC-ANVISA-918-2024-BANCOS-DE-LEITE-HUMANO.pdf
 fonte_externa: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00000918&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_menu=9434&cod_modulo=310&pesquisa=true
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [funcionamento-e-infraestrutura-de-servicos, atencao-materna-e-infantil, atencao-hospitalar]
 ---
 
 # Ficha Técnica Documental

@@ -12,6 +12,7 @@ arquivo_original: DECRETO-DISTRITAL-39674-2019-REGULAMENTA-IGESDF.pdf
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=decreto-39674-de-19-de-fevereiro-de-2019
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [contratualizacao-e-parcerias, estrutura-da-ses-df]
 ---
 
 # Ficha Técnica Documental

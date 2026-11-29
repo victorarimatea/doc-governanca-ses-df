@@ -12,6 +12,7 @@ arquivo_original: DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [organizacao-do-sus, planejamento-em-saude, carteira-de-servicos, regulacao-do-acesso]
 ---
 
 # Ficha Técnica Documental

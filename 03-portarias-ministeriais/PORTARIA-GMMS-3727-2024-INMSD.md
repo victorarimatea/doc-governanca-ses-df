@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-GMMS-3727-2024-INMSD.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3727_22_05_2024.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [estrategia-de-saude-digital]
 ---
 
 # Ficha Técnica Documental

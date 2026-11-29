@@ -12,6 +12,7 @@ arquivo_original: DECRETO-DISTRITAL-34276-2013-REGULAMENTA-LAI-DF.pdf
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=decreto-34276-de-11-de-abril-de-2013
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [protecao-de-dados-e-acesso-a-informacao]
 ---
 
 # Ficha Técnica Documental

@@ -12,6 +12,7 @@ arquivo_original: RDC-ANVISA-137-2017-ALTERA-ART-13-RDC-7-2010.pdf
 fonte_externa: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&seqAto=000&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_menu=8542&numeroAto=00000137&valorAno=2017
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [funcionamento-e-infraestrutura-de-servicos, atencao-hospitalar]
 ---
 
 # Ficha Técnica Documental

@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/saes/2022/prc0001_31_03_2022.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [atencao-hospitalar, cadastros-e-sistemas-de-informacao]
 ---
 
 # Ficha Técnica Documental

@@ -12,6 +12,7 @@ arquivo_original: "ORDEM-SERVICO-CONJUNTA-SESDF-1-2021-CADASTRO-SCNES-E-TRAKCARE
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/13ac4265e589423695455b8c2c3940dc/Ordem_de_Servi_o_Conjunta_1_15_06_2021.html"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
+temas: [cadastros-e-sistemas-de-informacao]
 ---
 # Ficha Técnica Documental
 

@@ -12,6 +12,7 @@ arquivo_original: "DECRETO-DISTRITAL-44322-2023-PDPAS.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/69cc9a1e6f824e2b8aaad7a8e39de577/exec_dec_44322_2023.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [financiamento-e-descentralizacao]
 ---
 # Ficha Técnica Documental
 

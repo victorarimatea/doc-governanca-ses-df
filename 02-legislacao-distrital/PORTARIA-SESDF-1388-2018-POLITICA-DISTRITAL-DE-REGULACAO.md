@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SESDF-1388-2018-POLITICA-DISTRITAL-DE-REGULACAO.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/61d302d0c57548879a1302b814e804d5/Portaria_1388_12_12_2018.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [regulacao-do-acesso]
 ---
 # Ficha Técnica Documental
 

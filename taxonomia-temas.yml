@@ -1,0 +1,142 @@
+versao: '1.1'
+data: '2026-11-29'
+aprovada_por: victorarimatea
+eixos:
+  - codigo: A
+    nome: Governança e organização do SUS
+    temas:
+      - codigo: A1
+        slug: organizacao-do-sus
+        nome: Organização do SUS
+        descricao: Regras gerais do SUS, articulação interfederativa, participação social e normas consolidadas
+      - codigo: A2
+        slug: estrutura-da-ses-df
+        nome: Estrutura da SES-DF
+        descricao: Regimento, colegiados, redes e órgãos instituídos na SES-DF
+      - codigo: A3
+        slug: planejamento-em-saude
+        nome: Planejamento em saúde
+        descricao: PDS, PAS, PPA e demais instrumentos de planejamento e seus colegiados
+      - codigo: A4
+        slug: financiamento-e-descentralizacao
+        nome: Financiamento e descentralização
+        descricao: Repasse e execução descentralizada de recursos, incentivos financeiros e tabela SUS
+      - codigo: A5
+        slug: carteira-de-servicos
+        nome: Carteira de serviços
+        descricao: RENASES e definição das ações e serviços ofertados
+      - codigo: A6
+        slug: contratualizacao-e-parcerias
+        nome: Contratualização e parcerias
+        descricao: Licitações, contratos de gestão, convênios e parceiros que executam serviços
+      - codigo: A7
+        slug: direitos-dos-usuarios-e-equidade
+        nome: Direitos dos usuários e equidade
+        descricao: Direitos e deveres dos usuários, ouvidoria, populações em situação de vulnerabilidade e decisões de direitos humanos aplicadas ao SUS
+  - codigo: B
+    nome: Redes de atenção
+    temas:
+      - codigo: B1
+        slug: atencao-hospitalar
+        nome: Atenção hospitalar
+        descricao: Organização dos hospitais, da atenção especializada e da alta
+      - codigo: B2
+        slug: urgencia-e-emergencia
+        nome: Urgência e emergência
+        descricao: Portas de urgência, componente hospitalar da RUE, atendimento pré-hospitalar, unidades de pronto atendimento e funcionamento dos prontos-socorros
+      - codigo: B3
+        slug: saude-mental
+        nome: Saúde mental
+        descricao: Fluxos e serviços da atenção psicossocial
+      - codigo: B4
+        slug: assistencia-farmaceutica
+        nome: Assistência farmacêutica
+        descricao: Fornecimento, dispensação e controle de medicamentos
+      - codigo: B5
+        slug: vigilancia-em-saude
+        nome: Vigilância em saúde
+        descricao: Notificação compulsória e vigilância epidemiológica e sanitária
+      - codigo: B6
+        slug: atencao-materna-e-infantil
+        nome: Atenção materna e infantil
+        descricao: Parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano
+  - codigo: C
+    nome: Acesso e fluxo de pacientes
+    temas:
+      - codigo: C1
+        slug: regulacao-do-acesso
+        nome: Regulação do acesso
+        descricao: Política e operação da regulação de consultas, exames e leitos
+      - codigo: C2
+        slug: classificacao-de-risco
+        nome: Classificação de risco
+        descricao: Acolhimento e classificação de risco nas portas de entrada
+      - codigo: C3
+        slug: transferencias-e-capacidade
+        nome: Transferências e capacidade
+        descricao: Transferências inter-hospitalares, giro de leitos, escalonamento operacional e centros de comando
+  - codigo: D
+    nome: Força de trabalho
+    temas:
+      - codigo: D1
+        slug: jornada-e-escalas
+        nome: Jornada e escalas
+        descricao: Regime jurídico dos servidores, horários, escalas de serviço, frequência e dimensionamento de equipes
+      - codigo: D2
+        slug: remuneracao-e-incentivos
+        nome: Remuneração e incentivos
+        descricao: TPD e demais formas de remuneração vinculadas à assistência
+      - codigo: D3
+        slug: ensino-em-servico
+        nome: Ensino em serviço
+        descricao: Estágios, práticas curriculares e residências na rede
+      - codigo: D4
+        slug: etica-e-exercicio-profissional
+        nome: Ética e exercício profissional
+        descricao: Deveres profissionais, códigos de ética, conselhos profissionais e limites da atuação das profissões de saúde
+  - codigo: E
+    nome: Prática clínica e qualidade
+    temas:
+      - codigo: E1
+        slug: prontuario
+        nome: Prontuário
+        descricao: Conteúdo, guarda, digitalização e revisão do prontuário
+      - codigo: E2
+        slug: documentos-medicos
+        nome: Documentos médicos
+        descricao: Atestados, declarações de óbito, assinaturas eletrônicas e demais documentos emitidos pelo médico
+      - codigo: E3
+        slug: prescricao-e-receituario
+        nome: Prescrição e receituário
+        descricao: Regras de prescrição, receitas de controle especial e receituário eletrônico
+      - codigo: E4
+        slug: seguranca-do-paciente
+        nome: Segurança do paciente
+        descricao: Núcleos de segurança do paciente, notificação de eventos e qualidade
+      - codigo: E5
+        slug: funcionamento-e-infraestrutura-de-servicos
+        nome: Funcionamento e infraestrutura de serviços
+        descricao: Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde
+  - codigo: F
+    nome: Saúde digital e dados
+    temas:
+      - codigo: F1
+        slug: telessaude
+        nome: Telessaúde
+        descricao: Telemedicina, teleconsulta e procedimentos de telessaúde
+      - codigo: F2
+        slug: estrategia-de-saude-digital
+        nome: Estratégia de saúde digital
+        descricao: Estratégias, programas e índices de maturidade em saúde digital
+      - codigo: F3
+        slug: protecao-de-dados-e-acesso-a-informacao
+        nome: Proteção de dados e acesso à informação
+        descricao: LGPD, ANPD, governança de dados de saúde e transparência
+      - codigo: F4
+        slug: ia-e-software-medico
+        nome: IA e software médico
+        descricao: Inteligência artificial e software como dispositivo médico
+      - codigo: F5
+        slug: cadastros-e-sistemas-de-informacao
+        nome: Cadastros e sistemas de informação
+        descricao: CNES, cadastros nacionais e sistemas de informação da rede

@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.1'
+temas: [protecao-de-dados-e-acesso-a-informacao]
 ---
 
 # Ficha Técnica Documental

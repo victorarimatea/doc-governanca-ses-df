@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13853.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [protecao-de-dados-e-acesso-a-informacao]
 ---
 
 # Ficha Técnica Documental

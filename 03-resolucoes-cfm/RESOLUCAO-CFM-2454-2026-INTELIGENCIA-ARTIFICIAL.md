@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CFM-2454-2026-INTELIGENCIA-ARTIFICIAL.pdf
 fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [ia-e-software-medico, etica-e-exercicio-profissional]
 ---
 
 # Ficha Técnica Documental

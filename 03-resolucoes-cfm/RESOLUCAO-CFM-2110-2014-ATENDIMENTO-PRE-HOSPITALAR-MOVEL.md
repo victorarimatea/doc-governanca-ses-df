@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CFM-2110-2014-ATENDIMENTO-PRE-HOSPITALAR-MOVEL.pdf
 fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2014/2110_2014.pdf
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [urgencia-e-emergencia, transferencias-e-capacidade]
 ---
 
 # Ficha Técnica Documental

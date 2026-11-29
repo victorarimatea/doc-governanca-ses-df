@@ -8,6 +8,7 @@ data_criacao: "2026-11-06"
 idioma: "pt-BR"
 status_documental: "Versão 1.0"
 versao: "1.0"
+temas: [planejamento-em-saude]
 ---
 
 # PDS 2024-2027 — versões, aprovações e divergências

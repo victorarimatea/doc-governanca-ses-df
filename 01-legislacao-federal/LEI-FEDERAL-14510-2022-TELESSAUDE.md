@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-14510-2022-TELESSAUDE.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14510.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [telessaude, organizacao-do-sus]
 ---
 
 # Ficha Técnica Documental

@@ -12,6 +12,7 @@ arquivo_original: PPA-DF-2024-2027-SAUDE.pdf
 fonte_externa: "https://economia.df.gov.br/documents/d/seec/lei-ppa-atualizada-pdf"
 data_transcricao: 2026-11-29
 versao_transcricao: 1.0
+temas: [planejamento-em-saude, financiamento-e-descentralizacao]
 ---
 
 # Ficha Técnica Documental

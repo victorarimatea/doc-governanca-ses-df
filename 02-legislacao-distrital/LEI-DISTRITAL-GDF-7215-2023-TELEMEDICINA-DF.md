@@ -12,6 +12,7 @@ arquivo_original: LEI-DISTRITAL-GDF-7215-2023-TELEMEDICINA-DF.pdf
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-7215-de-02-de-janeiro-de-2023
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [telessaude]
 ---
 
 # Ficha Técnica Documental

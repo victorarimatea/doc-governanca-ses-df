@@ -12,6 +12,7 @@ arquivo_original: LEI-DISTRITAL-6270-2019-IGESDF.pdf
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-6270-de-30-de-janeiro-de-2019
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [contratualizacao-e-parcerias]
 ---
 
 # Ficha Técnica Documental

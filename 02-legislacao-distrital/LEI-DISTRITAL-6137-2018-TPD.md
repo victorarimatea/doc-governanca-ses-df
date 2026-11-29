@@ -12,6 +12,7 @@ arquivo_original: "diarios-oficiais/DODF-GDF-025-2018-EDICAO-EXTRA-2018-04-20.pd
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/894641dcd4ae45c091e2544689e1d120/Lei_6137.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [remuneracao-e-incentivos]
 ---
 # Ficha Técnica Documental
 

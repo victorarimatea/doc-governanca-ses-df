@@ -12,6 +12,7 @@ arquivo_original: DECRETO-FEDERAL-94406-1987-REGULAMENTA-LEI-7498-1986.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/decreto/1980-1989/d94406.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [etica-e-exercicio-profissional]
 ---
 
 # Ficha Técnica Documental

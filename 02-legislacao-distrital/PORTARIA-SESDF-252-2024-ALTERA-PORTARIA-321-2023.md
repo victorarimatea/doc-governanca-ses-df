@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SESDF-252-2024-ALTERA-PORTARIA-321-2023.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/a53a036acd8c453598b52a2f1f83413d/Portaria_252_24_05_2024.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [jornada-e-escalas]
 ---
 # Ficha Técnica Documental
 

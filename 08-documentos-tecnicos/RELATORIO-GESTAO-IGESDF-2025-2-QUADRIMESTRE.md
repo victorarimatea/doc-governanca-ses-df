@@ -12,6 +12,7 @@ arquivo_original: RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.pdf
 fonte_externa: "https://igesdf.org.br/wp-content/uploads/2025/12/12-Relatorio_de_Gestao_do_IgesDF__2o_Quadrimestre_2025-2o-Edicao-com-ISBN_compressed.pdf"
 data_transcricao: "2026-11-29"
 versao_transcricao: "1.1"
+temas: [contratualizacao-e-parcerias, atencao-hospitalar]
 ---
 
 # Ficha Técnica Documental

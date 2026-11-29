@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SESDF-536-2018-URGENCIAS-EM-SAUDE-MENTAL.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/d1a268b0b8054cf1821cda2ce6ca58fa/Portaria_536_08_06_2018.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [saude-mental, urgencia-e-emergencia]
 ---
 # Ficha Técnica Documental
 

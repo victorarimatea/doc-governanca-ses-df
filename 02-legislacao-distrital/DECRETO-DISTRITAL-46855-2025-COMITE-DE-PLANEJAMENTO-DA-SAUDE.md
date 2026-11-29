@@ -12,6 +12,7 @@ arquivo_original: DECRETO-DISTRITAL-46855-2025-COMITE-DE-PLANEJAMENTO-DA-SAUDE.p
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=decreto-46855-de-12-de-fevereiro-de-2025
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [planejamento-em-saude, estrutura-da-ses-df]
 ---
 
 # Ficha Técnica Documental

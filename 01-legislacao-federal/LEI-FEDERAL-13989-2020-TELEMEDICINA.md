@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-13989-2020-TELEMEDICINA.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/L13989.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.1'
+temas: [telessaude]
 ---
 
 # Ficha Técnica Documental
