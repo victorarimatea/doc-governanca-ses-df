@@ -40,7 +40,7 @@ versao_transcricao: '1.0'
 - **Publicação:** linha "PUB D.O.U., 26/09/2024 - Seção 1" ao fim do texto, mantida no corpo.
 - **Retirado do corpo:** aviso "Este texto não substitui a Publicação Oficial." ao fim do texto. As remissões a outros atos são links internos do portal e ficaram como texto.
 - **Republicação:** o título traz "(*)" e o fim do texto explica que a resolução foi republicada por ter saído com incorreção no DOU de 26/09/2024; a AnvisaLegis registra "REP., 04/10/2024 - Seção 1". O texto transcrito é o republicado.
-- **Relação com a RDC nº 50/2002:** o art. 14 manda a infraestrutura do serviço atender ao Anexo desta resolução, que altera os itens de atenção obstétrica e neonatal da RDC nº 50/2002 (em `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md`, redação original). O art. 62 revoga a RDC nº 36/2008, regulamento anterior dos serviços de atenção obstétrica e neonatal.
+- **Relação com a RDC nº 50/2002:** o art. 14 manda a infraestrutura do serviço atender ao Anexo desta resolução, que altera os itens de atenção obstétrica e neonatal da RDC nº 50/2002 (em `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md`, versão 2.0, que traz a nota da ANVISA sobre esta substituição). O art. 62 revoga a RDC nº 36/2008, regulamento anterior dos serviços de atenção obstétrica e neonatal.
 - **Método:** transcrição do código HTML; CAPÍTULO com `####` e Seção com `#####`, com o nome reunido por travessão; ANEXO com `###` (D11) — 18 títulos. Sem marcadores de página.
 - **Conferência:** palavra a palavra. o PDF e a transcrição têm 6.477 palavras cada. sem nenhuma faltando ou sobrando.
 

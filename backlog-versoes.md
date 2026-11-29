@@ -2,6 +2,29 @@
 
 ---
 
+## v1.36.0 — 2026-11-29
+
+**Tipo de alteração:** Conferência de vigência (Trilha M, M-03) e registro de pendência
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor tentou obter a decisão do Processo nº 1017752-74.2026.4.01.3400 e o sistema informou que o acesso é restrito às partes; pediu o passo seguinte (conferir as demais RDCs na AnvisaLegis).
+
+### Conferência na AnvisaLegis (todas as 14 RDCs do acervo)
+- RDC 657/2022: "Vigente"; retificação no DOU de 08/06/2022 corrige o art. 22 ("RDC nº 546, de 2021", e não "de 2001"). Texto mantido como publicado, com a leitura vigente registrada; v1.2 → v1.3. O quadro do art. 11 é imagem na AnvisaLegis e tabela aqui.
+- RDC 1.000/2025: "Vigente com Alterações"; texto compilado idêntico ao do acervo; v1.0 → v1.1.
+- RDC 1.028/2026 e 1.046/2026: "Alterador"; textos idênticos; v1.1 → v1.2.
+- RDC 307/2002: "Alterador", DOU de 18/11/2002 confirmado (registro `seqAto=002`); v1.0 → v1.1.
+- RDC 307/2002, 51/2011 e 920/2024: observações que diziam que a RDC 50/2002 estava na redação original atualizadas para a versão 2.0.
+- As demais (7/2010, 26/2012, 137/2017, 51/2011, 920/2024, 50/2002, 36/2013, 53/2013, 63/2011) já tinham sido conferidas nas v1.34.0 e v1.35.0.
+
+### Pendência registrada
+- `RESOLUCAO-CFM-2448-2025-AUDITORIA-MEDICA.md`: a decisão que suspende dispositivos tem acesso restrito às partes; fica fora do acervo por ora (observação atualizada, versão mantida).
+
+### Arquivos atualizados
+- `INDICE.md`, `README.md` (v1.35.0 → v1.36.0), `ROADMAP-ACERVO.md` (v0.9 → v1.0; M-03 com o primeiro ciclo nas RDCs).
+
+---
+
 ## v1.35.0 — 2026-11-29
 
 **Tipo de alteração:** Revisão de documentos (texto compilado da AnvisaLegis)

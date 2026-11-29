@@ -169,7 +169,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RDC-ANVISA-1046-2026-ALTERA-RDC-1000-2025-PRAZO-SNCR.md` | RDC ANVISA 1.046/2026 — nova redação do art. 18 da RDC 1.000/2025 (receitas de controle especial e sujeitas à retenção sem numeração do SNCR até 03/03/2027; numeração obrigatória a partir de 04/03/2027) | ~86 |
 | `RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE.md` | RDC ANVISA 36/2013 — Ações para a segurança do paciente em serviços de saúde: NSP, PSP e notificação de eventos adversos (v2.0: texto compilado da AnvisaLegis, art. 12 com a redação da RDC 53/2013) | ~241 |
 | `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.md` | RDC ANVISA 53/2013 — Nova redação do art. 12 da RDC 36/2013 (prazos do NSP e do PSP); revogada pela RDC 292/2019, com a alteração mantida no texto da RDC 36/2013 | ~91 |
-| `RDC-ANVISA-657-2022-SAMD.md` | RDC ANVISA 657/2022 — SaMD | ~315 |
+| `RDC-ANVISA-657-2022-SAMD.md` | RDC ANVISA 657/2022 — SaMD (art. 22 retificado no DOU de 08/06/2022: "RDC nº 546, de 2021") | ~315 |
 | `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` | RDC ANVISA 50/2002 — Regulamento técnico de projetos físicos de estabelecimentos assistenciais de saúde (v2.0: texto compilado da AnvisaLegis, com as RDC 307/2002, 38/2008, 51/2011 e 918/2024 e as notas sobre a RDC 920/2024 e o hospital-dia; 45 tabelas e o diagrama das atribuições) | ~5866 |
 | `RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.md` | RDC ANVISA 63/2011 — Boas práticas de funcionamento dos serviços de saúde | ~439 |
 | `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md` | RDC ANVISA 7/2010 — Requisitos mínimos para funcionamento de UTI (v2.0: texto compilado da AnvisaLegis, com as RDC 26/2012 e 137/2017) | ~917 |

@@ -7,11 +7,11 @@ autor: Diretor-Presidente Substituto da ANVISA (ad referendum da Diretoria Coleg
 data_criacao: '2002-11-14'
 data_publicacao: '2002-11-18'
 idioma: Português (Brasil)
-status_documental: Vigente (ato alterador) — alterações não incorporadas à transcrição da RDC nº 50/2002, que está na redação original
+status_documental: Vigente (ato alterador) — situação "Alterador" na AnvisaLegis em 29/11/2026; alterações incorporadas ao texto compilado da RDC nº 50/2002 (versão 2.0)
 arquivo_original: RDC-ANVISA-307-2002-ALTERA-RDC-50-2002.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0307_14_11_2002.html
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.0'
+versao_transcricao: '1.1'
 ---
 
 # Ficha Técnica Documental
@@ -23,25 +23,26 @@ versao_transcricao: '1.0'
 | Instituição de Origem | Agência Nacional de Vigilância Sanitária (ANVISA) |
 | Autor(es) | Diretor-Presidente Substituto da ANVISA (ad referendum da Diretoria Colegiada) |
 | Data de Criação | 2002-11-14 |
-| Data de Publicação | 2002-11-18 (DOU; data de cópia secundária, não conferida) |
+| Data de Publicação | 2002-11-18 (DOU, Seção 1, conforme a AnvisaLegis) |
 | Data de Transcrição | 2026-11-29 |
 | Idioma | Português (Brasil) |
 | Número de Páginas | 14 |
 | Nome do Arquivo Original | RDC-ANVISA-307-2002-ALTERA-RDC-50-2002.pdf |
 | Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0307_14_11_2002.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
 # Observações da Conversão
 
-- **Fonte:** página oficial da norma no Saúde Legis (Ministério da Saúde) (https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0307_14_11_2002.html), baixada em 29/11/2026, às 13h20 (horário de Brasília). O PDF guardado na pasta `00-entrada` foi gerado a partir dessa mesma página (HTML convertido em PDF com WeasyPrint 70, com a largura limitada à página A4); não é o fac-símile do DOU (§HTML da skill). Na AnvisaLegis o ato ainda aparece como "Este ato está sendo processado", sem texto.
-- **Publicação:** DOU de 18/11/2002, conforme cópia do ato no acervo de legislação do IBAMA ("D.O.U. DE 18/11/02"); a página do Saúde Legis não informa a data e ela não foi conferida no DOU.
+- **Fonte:** página oficial da norma no Saúde Legis (Ministério da Saúde) (https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0307_14_11_2002.html), baixada em 29/11/2026, às 13h20 (horário de Brasília). O PDF guardado na pasta `00-entrada` foi gerado a partir dessa mesma página (HTML convertido em PDF com WeasyPrint 70, com a largura limitada à página A4); não é o fac-símile do DOU (§HTML da skill).
+- **Publicação:** DOU de 18/11/2002, Seção 1, conforme a AnvisaLegis ("PUB D.O.U., 18/11/2002 - Seção 1", registro `seqAto=002` do ato); a página do Saúde Legis não informa a data.
 - **Retirado do corpo:** advertência do topo ("ADVERTÊNCIA" / "Este texto não substitui o publicado no Diário Oficial da União") e linha final do Saúde Legis. Brasão no topo registrado por marcador.
-- **Relação com a RDC nº 50/2002:** esta resolução dá nova redação às considerações e a vários itens do Regulamento Técnico da RDC nº 50/2002 (Partes I, II e III, inclusive tabelas de ambientes); as linhas pontilhadas ("..........") indicam trechos mantidos. A RDC nº 50/2002 está em `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md`, na redação original, sem estas alterações.
+- **Relação com a RDC nº 50/2002:** esta resolução dá nova redação às considerações e a vários itens do Regulamento Técnico da RDC nº 50/2002 (Partes I, II e III, inclusive tabelas de ambientes); as linhas pontilhadas ("..........") indicam trechos mantidos. A RDC nº 50/2002 está em `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` (versão 2.0, texto compilado da AnvisaLegis, que já incorpora estas alterações).
 - **Método:** transcrição do código HTML; PARTE com `####`, itens numerados de primeiro nível com `#####` e de segundo nível que são títulos com `######`, como na transcrição da RDC nº 50/2002 (D11) — 21 títulos. 22 tabelas em Markdown, com as células mescladas distribuídas na grade. Sem marcadores de página.
 - **Unidades:** como na RDC nº 50/2002, o Saúde Legis grafa as áreas sem o expoente ("m" por "m²"); mantido como na página.
 - **Conferência:** palavra a palavra. o PDF (sem a advertência e a linha final) e a transcrição têm 5.120 palavras cada. sem nenhuma faltando ou sobrando.
+- **Versão 1.1 (29/11/2026):** situação e data de publicação conferidas na AnvisaLegis, onde o ato está no registro `seqAto=002`; as alterações já estão no texto compilado da RDC nº 50/2002 (versão 2.0). Texto mantido do Saúde Legis.
 
 ---
 

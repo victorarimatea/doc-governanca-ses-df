@@ -11,7 +11,7 @@ status_documental: "Vigente (texto compilado da página de legislação da Anvis
 arquivo_original: "RDC-ANVISA-1000-2025-RECEITUARIOS-ELETRONICOS-CONTROLE-ESPECIAL.pdf"
 fonte_externa: "Campo não encontrado no documento"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 ---
 # Ficha Técnica Documental
 
@@ -28,7 +28,7 @@ versao_transcricao: "1.0"
 | Número de Páginas | 6 |
 | Nome do Arquivo Original | RDC-ANVISA-1000-2025-RECEITUARIOS-ELETRONICOS-CONTROLE-ESPECIAL.pdf |
 | Link Externo de Acesso | Campo não encontrado no documento |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -43,6 +43,7 @@ versao_transcricao: "1.0"
 - **Marcadores de página (Estratégia D10):** `<!-- página N do PDF -->`; quando um parágrafo continua na página seguinte (páginas 5 e 6), o marcador fica dentro dele.
 - **Hifenização:** nenhuma palavra dividida em fim de linha (conferido na lista de palavras com posição do `pdftotext`). O traço em "Resolução da Diretoria Colegiada - RDC" é do texto.
 - **Grafia do original preservada:** espaço antes de vírgula e ponto depois das datas e dispositivos com link ("1998 ,", "art. 36 ;", "Art. 35 ."); aspas abertas com espaço (" Art. 34-B ."); "identificação do eminente" (art. 81, a, da Portaria nº 6/1999); "do paciente do paciente" (art. 81, c); "§ 2º - A." no art. 72 da Portaria nº 344/1998; a data "24 de março de 1998" para o DOU da RDC nº 11/2011 (art. 25, III); as marcas "(NR)".
+- **Conferência na AnvisaLegis (29/11/2026, versão 1.1):** situação "Vigente com Alterações"; publicação no DOU de 15/12/2025, Seção 1 (https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00001000&seqAto=000&valorAno=2025&orgao=RDC/DC/ANVISA/MS&cod_menu=9434&cod_modulo=310&pesquisa=true). O texto compilado da AnvisaLegis coincide palavra a palavra com esta transcrição (as únicas diferenças são os marcadores de página desta e a linha de publicação daquela); nenhuma alteração além das RDC nº 1.028/2026 e nº 1.046/2026.
 
 ---
 

@@ -7,11 +7,11 @@ autor: "Diretoria Colegiada da ANVISA (Diretor-Presidente Leandro Pinheiro Safat
 data_criacao: "2026-06-01"
 data_publicacao: "2026-06-02"
 idioma: "Português (Brasil)"
-status_documental: "Texto da página impressa em 08/11/2026, 08:49; o art. 2º fixa a vigência na data da publicação; as redações dadas aos arts. 5º, I, e 16 da RDC nº 1.000/2025 constam do texto compilado dessa RDC impresso em 08/11/2026; a RDC nº 1.046/2026 (DOU de 03/11/2026) não alterou o art. 16, mas deu nova redação ao art. 18 (emissão sem numeração do SNCR até 03/03/2027)"
+status_documental: "Vigente (ato alterador) — situação \"Alterador\" na AnvisaLegis em 29/11/2026; alterações incorporadas ao texto compilado da RDC nº 1.000/2025"
 arquivo_original: "RDC-ANVISA-1028-2026-ALTERA-RDC-1000-2025-SNCR.pdf"
 fonte_externa: "Campo não encontrado no documento"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 ---
 # Ficha Técnica Documental
 
@@ -28,7 +28,7 @@ versao_transcricao: "1.1"
 | Número de Páginas | 1 |
 | Nome do Arquivo Original | RDC-ANVISA-1028-2026-ALTERA-RDC-1000-2025-SNCR.pdf |
 | Link Externo de Acesso | Campo não encontrado no documento |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -40,6 +40,7 @@ versao_transcricao: "1.1"
 - **Cabeçalho de impressão removido:** "08/11/2026 08:49:12".
 - **Versão 1.1 (08/11/2026):** só o campo `status_documental` mudou, depois da leitura do texto compilado da RDC nº 1.000/2025 e da RDC nº 1.046/2026 (mesma pasta). O corpo não mudou.
 - **Grafia do original preservada:** espaço antes da vírgula depois das datas com link ("2025 ,", "1999 ,", "2021 ,") e em "III e IV ,"; "1°" com sinal de grau na epígrafe; "Art. 2 º" com espaço; as linhas pontilhadas e as aspas da alteração do art. 5º; a marca "(NR)" no art. 16.
+- **Conferência na AnvisaLegis (29/11/2026, versão 1.2):** situação "Alterador"; publicação no DOU de 02/06/2026, Seção 1 (https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00001028&seqAto=000&valorAno=2026&orgao=RDC/DC/ANVISA/MS&cod_menu=9434&cod_modulo=310&pesquisa=true). O texto coincide palavra a palavra com esta transcrição.
 
 ---
 

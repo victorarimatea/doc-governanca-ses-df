@@ -7,11 +7,11 @@ autor: Diretoria Colegiada da ANVISA
 data_criacao: 2022-03-24
 data_publicacao: 2022-03-30
 idioma: Português (Brasil)
-status_documental: Vigente
+status_documental: "Vigente — situação na AnvisaLegis em 29/11/2026; art. 22 retificado no DOU de 08/06/2022 (ver Observações)"
 arquivo_original: RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 657, DE 24 DE MARÇO DE 2022 - DOU - Imprensa Nacional.pdf
 fonte_externa: https://www.in.gov.br/web/dou/-/resolucao-de-diretoria-colegiada-rdc-n-657-de-24-de-marco-de-2022-390612633
 data_transcricao: 2026-05-31
-versao_transcricao: 1.2
+versao_transcricao: "1.3"
 ---
 
 # Ficha Técnica Documental
@@ -29,13 +29,15 @@ versao_transcricao: 1.2
 | Número de Páginas | 7 |
 | Nome do Arquivo Original | RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 657, DE 24 DE MARÇO DE 2022 - DOU - Imprensa Nacional.pdf |
 | Link Externo de Acesso | https://www.in.gov.br/web/dou/-/resolucao-de-diretoria-colegiada-rdc-n-657-de-24-de-marco-de-2022-390612633 |
-| Versão da Transcrição | 1.2 |
+| Versão da Transcrição | 1.3 |
 
 ---
 
 # Observações da Conversão
 
 PDF oficial gerado a partir do DOU/Imprensa Nacional, processado localmente. O arquivo contém o texto integral da publicação conforme indicado em seu cabeçalho e rodapé. As 7 páginas referem-se ao PDF processado. Extração por blocos com detecção de estrutura jurídica e reflow intra-bloco. Artefatos de cabeçalho/rodapé DOU filtrados. Existe também versão PDF extraída do portal ANVISA (5 páginas); foi utilizado o PDF do DOU/Imprensa Nacional (7 páginas) como fonte primária. Running headers repetidos filtrados; título limpo preservado como primeiro parágrafo. O documento não possui CAPÍTULO V — a numeração salta de CAPÍTULO IV para CAPÍTULO VI, conforme publicado no DOU. Ausência confirmada por inspeção direta do PDF original. A tabela referenciada no Art. 11 ("Dossiê Técnico de Dispositivo Médico* — SaMD") está embutida no PDF como imagem JPEG (1024×1147px, DCTDecode/XObject) — não extraível por fluxo de texto. Conteúdo recuperado via OCR (Tesseract 4.1.1) e convertido para tabela Markdown. Encoding corrigido manualmente (tesseract sem pacote de língua portuguesa). Ambas as versões do PDF (DOU e portal ANVISA) apresentam o mesmo problema de imagem embutida.
+
+- **Conferência na AnvisaLegis (29/11/2026, versão 1.3):** situação "Vigente"; publicação no DOU de 30/03/2022 e retificação no DOU de 08/06/2022, ambas na Seção 1 (https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00000657&seqAto=000&valorAno=2022&orgao=RDC/DC/ANVISA/MS&cod_menu=9434&cod_modulo=310&pesquisa=true). O texto da AnvisaLegis coincide com esta transcrição, salvo em dois pontos. (1) O art. 22 retificado diz "Resolução de Diretoria Colegiada - RDC nº 546, de 2021", e não "de 2001", como na publicação original aqui transcrita; o texto foi mantido como publicado em 30/03/2022, e a leitura vigente é "de 2021". (2) A AnvisaLegis traz o quadro do dossiê técnico do art. 11 como imagem; aqui ele está como tabela, transcrita do DOU.
 
 ---
 

@@ -11,7 +11,7 @@ status_documental: "Vigente desde a publicação (art. 2º); texto da página do
 arquivo_original: "RDC-ANVISA-1046-2026-ALTERA-RDC-1000-2025-PRAZO-SNCR.pdf"
 fonte_externa: "https://www.in.gov.br/en/web/dou/-/resolucao-da-diretoria-colegiada-anvisa-n-1.046-de-29-de-outubro-de-2026-741186261"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 ---
 # Ficha Técnica Documental
 
@@ -28,7 +28,7 @@ versao_transcricao: "1.1"
 | Número de Páginas | 1 |
 | Nome do Arquivo Original | RDC-ANVISA-1046-2026-ALTERA-RDC-1000-2025-PRAZO-SNCR.pdf |
 | Link Externo de Acesso | https://www.in.gov.br/en/web/dou/-/resolucao-da-diretoria-colegiada-anvisa-n-1.046-de-29-de-outubro-de-2026-741186261 |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -43,6 +43,7 @@ versao_transcricao: "1.1"
 - **Segunda impressão da página web:** o Victor salvou de novo a página do ato às 11:49 (SHA-256 `07eacf24b61459f0a53c8f3a60da3f0b17d9eb118a7a25b01f39d5b57c227450`); o texto é igual ao da primeira impressão, só muda a hora no rodapé, e o ícone sobreposto continua lá. Não foi guardada.
 - **Grafia do original preservada:** espaço antes da vírgula em "pág. 174 ,"; "Resolução de Diretoria Colegiada" e "Resolução da Diretoria Colegiada" conforme cada ocorrência; a marca "(NR)" no fim do novo art. 18.
 - **Relação com outros atos:** a RDC nº 1.028/2026 (mesma pasta) deu nova redação ao art. 5º, I, e ao art. 16 da RDC nº 1.000/2025 (SNCR disponível até 30/09/2026). Esta resolução altera o art. 18 da mesma RDC.
+- **Conferência na AnvisaLegis (29/11/2026, versão 1.2):** situação "Alterador"; publicação no DOU de 03/11/2026, Seção 1 (https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00001046&seqAto=000&valorAno=2026&orgao=RDC/DC/ANVISA/MS&cod_menu=9434&cod_modulo=310&pesquisa=true). O texto coincide palavra a palavra com esta transcrição (a AnvisaLegis acrescenta o cabeçalho "Ministério da Saúde / Agência Nacional de Vigilância Sanitária / Diretoria Colegiada" e a linha de publicação).
 
 ---
 

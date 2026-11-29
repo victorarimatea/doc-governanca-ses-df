@@ -2,7 +2,7 @@
 
 **Tipo:** D — Documento
 **ID:** D01
-**Versão:** v1.35.0 — 2026-11-29
+**Versão:** v1.36.0 — 2026-11-29
 **Visibilidade:** Público
 **Mantenedor:** victorarimatea
 
@@ -26,7 +26,7 @@ fidelidade, rastreabilidade e reprodutibilidade.
 ```
 governanca-ses-df/
 ├── WORKFLOW-ESPECIFICACAO.md          Especificação técnica do pipeline de transcrição (v1.1)
-├── ROADMAP-ACERVO.md                  Objetivo do acervo, definição de completo, fila de normas por onda e trilhas permanentes (v0.9)
+├── ROADMAP-ACERVO.md                  Objetivo do acervo, definição de completo, fila de normas por onda e trilhas permanentes (v1.0)
 ├── assets/                            Imagens recortadas dos documentos, uma pasta por id_documento (piloto da Trilha I)
 ├── 01-legislacao-federal/             Leis e decretos federais (19 documentos)
 ├── 02-legislacao-distrital/           Legislação e portarias distritais (50 documentos)
