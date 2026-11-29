@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v1.0 — 2026-11-29
+**Versão:** v1.1 — 2026-11-29
 **Mantenedor:** victorarimatea
 
 ---
@@ -145,8 +145,8 @@ Garante que cada documento continue fiel à fonte, transcrito pelo padrão atual
 | ID | Entrega | Situação |
 |---|---|---|
 | M-01 | Controle de revisão: `REVISAO-CONTROLE.md` com uma linha por documento (versão da skill usada, data da última revisão, PDF-fonte guardado e seu SHA-256, data da última conferência de vigência, próxima revisão) e os campos `skill_versao` e `vigencia_conferida_em` no front matter | Proposta |
-| M-02 | Revisão de conformidade: refazer a conferência palavra a palavra e os pontos da skill atual, começando pelos documentos transcritos antes da v1.4 (sem conferência) e pelos sem PDF-fonte guardado (ex.: PAS 2026). Saída: relatório do lote e correções em versão nova de cada arquivo | Piloto na PAS 2026 concluído em 29/11/2026: a conferência achou perdas na v1.0 (27 de 194 ações, vinculações deslocadas, siglas cortadas) e o documento foi refeito (v2.0) |
-| M-03 | Vigilância de vigência: conferir na fonte compilada (Planalto, AnvisaLegis para atos da ANVISA, Saúde Legis, ficha do DFLegis) se cada norma foi alterada ou revogada desde a última conferência; as consolidações do Ministério da Saúde com mais frequência | Primeiro ciclo nas RDCs em 29/11/2026: todas as 14 RDCs do acervo conferidas na AnvisaLegis (situação e publicação); RDC 7/2010, 50/2002 e 36/2013 refeitas do texto compilado; RDC 657/2022 com retificação do art. 22 registrada. Leis e decretos federais conferidos no Planalto no mesmo dia: os 13 do acervo transcritos em 29/11 já estavam em dia; os 6 mais antigos foram refeitos (LGPD e Marco Civil não marcavam o texto riscado; Lei 13.989/2020 está revogada e a versão antiga tinha metade das palavras) |
+| M-02 | Revisão de conformidade: refazer a conferência palavra a palavra e os pontos da skill atual, começando pelos documentos transcritos antes da v1.4 (sem conferência) e pelos sem PDF-fonte guardado (ex.: PAS 2026). Saída: relatório do lote e correções em versão nova de cada arquivo | Piloto na PAS 2026 concluído em 29/11/2026 (v2.0). Primeiro ciclo completo nas pastas 01 a 05 em 29/11/2026: 6 leis federais, 3 resoluções CFM, 6 portarias ministeriais, a Resolução de Consolidação CIT 1/2021 e a Lei distrital 7.215/2023 refeitas; front matter dos 4 documentos IMDRF corrigido (ver backlog v1.37.0 e v1.38.0) |
+| M-03 | Vigilância de vigência: conferir na fonte compilada (Planalto, AnvisaLegis para atos da ANVISA, Saúde Legis, ficha do DFLegis) se cada norma foi alterada ou revogada desde a última conferência; as consolidações do Ministério da Saúde com mais frequência | Primeiro ciclo nas RDCs em 29/11/2026: todas as 14 RDCs do acervo conferidas na AnvisaLegis (situação e publicação); RDC 7/2010, 50/2002 e 36/2013 refeitas do texto compilado; RDC 657/2022 com retificação do art. 22 registrada. Leis e decretos federais conferidos no Planalto no mesmo dia: os 13 do acervo transcritos em 29/11 já estavam em dia; os 6 mais antigos foram refeitos (LGPD e Marco Civil não marcavam o texto riscado; Lei 13.989/2020 está revogada e a versão antiga tinha metade das palavras). Segundo lote no mesmo dia: portarias ministeriais e resoluções CIT no Saúde Legis (Portarias de Consolidação GM/MS 1/2017 e SAES/MS 1/2022 trocadas pelo texto compilado; Resolução de Consolidação CIT 1/2021 com quatro atos alteradores, três transcritos); leis e decretos distritais na ficha do DFLegis (as alterações anotadas coincidem com as transcrições do SINJ-DF); IMDRF N10 e N12 seguem publicados |
 | M-04 | Vigilância temática: buscar atos novos por tema da taxonomia (DOU, DODF, portais da SES-DF, CFM e ANVISA) e propor entradas nas ondas | Proposta; depende da taxonomia validada |
 | M-05 | Agendamento: tarefa recorrente com lote pequeno por execução (5 a 10 documentos ou uma pasta), em horário noturno; relatório em `revisoes/REVISAO-AAAA-MM-DD.md` e PR para aprovação | Proposta; criar depois do M-01 e do piloto |
 
@@ -164,9 +164,35 @@ Mapas, gráficos, fluxogramas e tabelas em imagem estão em quase todos os docum
 
 ---
 
+## Pendências abertas
+
+Lista única do que ficou aberto, de qualquer onda ou trilha. Cada item sai daqui quando for resolvido, com registro no `backlog-versoes.md`.
+
+| ID | Pendência | Depende de | Origem |
+|---|---|---|---|
+| P-01 | Revisar e aprovar o PR #1 (`roadmap-acervo` → `main`) | Victor | v1.15.0 a v1.38.0 |
+| P-02 | Resolução CIT nº 5/2026 (Rede Vera Coelho, Anexo I-B da Resolução de Consolidação CIT 1/2021), publicada em edição extra do DOU de 21/10/2026: não está no Saúde Legis e o portal do DOU recusou a conexão automatizada | Victor salvar a página do DOU, ou nova tentativa no Saúde Legis | v1.38.0 |
+| P-03 | Lei nº 14.510/2022 (telessaúde), que revogou a Lei 13.989/2020 | Transcrição (R4-01) | v1.37.0 |
+| P-04 | RDC ANVISA nº 918/2024 e nº 38/2008, que também alteram a RDC 50/2002 | Transcrição (AnvisaLegis) | v1.35.0 |
+| P-05 | Texto da decisão do Processo nº 1017752-74.2026.4.01.3400 (suspensão de itens da Res. CFM 2.448/2025); possível transcrição do despacho do CFM | Consulta restrita às partes; sem ação possível por ora | v1.36.0 |
+| P-06 | Normas que dependem do SINJ-DF (salvar pelo iPhone): Lei distrital 5.321/2014 (Código de Saúde, texto compilado); Instrução Normativa SES/DF 01/2023 e Portaria SES/DF 513/2022 (transcritas em maio de 2026, sem endereço exato nem conferência); vigência das portarias SES/DF transcritas do SINJ em outubro e novembro de 2026 (próximo ciclo M-03) | Victor | v1.38.0 |
+| P-07 | Avaliação do piloto de imagens (I-03), incluindo as 18 imagens não transcritas das Portarias de Consolidação 2 a 5 | Victor | v1.31.0 |
+| P-08 | Skill de transcrição: salvar os cartões v1.9 e v1.10 e incorporar os ajustes de conversor desta revisão (UTF-8 antes do conjunto declarado; quadro do Planalto; conversor de PDF do CFM; notas do DFLegis; aspas 0x91/0x92 do Saúde Legis; texto compilado do Saúde Legis e da AnvisaLegis) | Victor aprovar a proposta da skill | v1.9 e v1.10; v1.33.0 a v1.38.0 |
+| P-09 | Controle de revisão (M-01), vigilância temática (M-04) e agendamento (M-05) | M-01 primeiro; M-04 depende da taxonomia validada | v1.0 do roadmap |
+| P-10 | Validação da taxonomia de temas | Victor | v1.0 do roadmap |
+| P-11 | Fila E2: Deliberação CGSES 33/2014, fluxo, E2-03, E2-04, E2-16, E2-12 (contrato) e E2-17 (protocolo) | Fontes indicadas pelo Victor | v1.21.0; Fase 9 do WORKFLOW |
+| P-12 | Plano de Ação Regional da RUE 2023–2026 e endereço exato do PAR 2018 | Localizar | v1.25.0 |
+| P-13 | Portarias candidatas: GM/MS 269/2024, 47/2014, 773/2018, 132/2020 e 365/2024 | Decidir entrada na Onda 4 | v1.22.0 |
+| P-14 | Documento IMDRF/SaMD WG/N81 FINAL:2025 (caracterização de risco de software médico), que complementa o N12 | Decidir entrada na Onda 4 | v1.38.0 |
+| P-15 | Abas do painel do guia e linha desatualizada da Fase 3 do `WORKFLOW-ESPECIFICACAO.md` | Revisão documental | sessões anteriores |
+| P-16 | Itens identificados da Onda 4 (R4-01 a R4-10) | Ordem da Onda 4 | v1.0 do roadmap |
+
+---
+
 ## Manutenção
 
 - Ao transcrever um item, atualizar a situação aqui, o `INDICE.md` e o `backlog-versoes.md`.
+- Toda pendência nova entra em "Pendências abertas" com o próximo ID P-NN; IDs não são reaproveitados.
 - Item novo recebe o próximo ID da onda em que entra; IDs não são reaproveitados.
 - As trilhas M e I não têm fim; cada ciclo registra o que fez no `backlog-versoes.md`.
 - A fila E2 continua controlada na Fase 9 do `WORKFLOW-ESPECIFICACAO.md`; este roadmap só a referencia.

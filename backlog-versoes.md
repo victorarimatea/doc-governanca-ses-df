@@ -2,6 +2,44 @@
 
 ---
 
+## v1.38.0 — 2026-11-29
+
+**Tipo de alteração:** Revisão de conformidade (Trilha M, M-02) e conferência de vigência (M-03) das pastas 02 a 05 e das resoluções do CFM; lista única de pendências no roadmap
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu a mesma checagem da v1.37.0 nas transcrições antigas das demais pastas, em ordem, e que nenhuma pendência fosse esquecida.
+
+### Resoluções do CFM (`03-resolucoes-cfm/`)
+- Refeitas em v2.0: Resoluções CFM nº 2.227/2018, 2.314/2022 e 2.454/2026 (na 2.454, vigência desde 26/08/2026 e a retificação do art. 16 marcada como riscada).
+- Conferidas sem mudança de texto: 1.638, 1.779, 1.821, 2.077, 2.217, 2.218, 2.381, 2.382 e 2.418.
+
+### Portarias ministeriais e resoluções CIT (`03-portarias-ministeriais/`)
+- Refeitas do HTML do Saúde Legis, com conferência palavra a palavra (0 faltando ou sobrando):
+  - `PORTARIA-CONSOLIDACAO-GMMS-1-2017-…` v1.0 → v2.0: a versão anterior era o texto compilado de 2018; a nova tem as alterações até a Portaria GM/MS nº 12.263/2026 (245.862 palavras, 2.530 trechos riscados).
+  - `PORTARIA-CONSOLIDACAO-SAESMS-1-2022-…` v1.0 → v2.0: a versão anterior era o texto original do DOU; a nova é o compilado, com alterações até dezembro de 2024 (1.666 trechos riscados) e a ficha FPO em `assets/`.
+  - Portarias GM/MS nº 3.233/2024 (v2.0; os ~1.330 valores "N/I" do Anexo II agora completos, em 56 tabelas), 3.632/2020 e 7.495/2025 (v2.0; erro de codificação em "Ministério da Saúde") e 3.727/2024 (v2.0; título de impressão repetido no corpo).
+  - `RESOLUCAO-CONSOLIDACAO-CIT-1-2021-…` v1.0 → v2.0: tabelas dos anexos completas e registro dos quatro atos que a alteraram desde 2024, entre eles a revogação do Anexo I (Regimento Interno de 2021).
+- Novos: Resoluções CIT nº 2/2024 (Macrorregiões Interestaduais de Saúde), 3/2025 (decisões internacionais de direitos humanos) e 4/2026 (novo Regimento Interno da CIT).
+- Vigência conferida no Saúde Legis, sem alteração anotada: Portarias GM/MS nº 1.604/2023 (v1.1), 841/2012 (v1.2), 11.211/2026 (v1.1, com as aspas do art. 4º, I, restauradas) e SAES/MS nº 2.326/2024 (v1.3).
+- Sem nova conferência: atos revogados por consolidação (Portarias 1.646/2015, 2.022/2017, SAS 118/2014 ×2 e Resolução CIT 2/2012) e a Portaria SAS 511/2000, fora do Saúde Legis.
+
+### Legislação distrital (`02-legislacao-distrital/`)
+- Ficha e texto do DFLegis conferidos para 8 leis e decretos transcritos do SINJ-DF ou em maio: as alterações anotadas no acervo coincidem com as do DFLegis (Regimento Interno da SES-DF até o Decreto 47.780/2025; PDPAS até o Decreto 48.796/2026).
+- `LEI-DISTRITAL-GDF-7215-2023-TELEMEDICINA-DF.md` v1.2 → v2.0, do DFLegis: a versão anterior não trazia a frase de promulgação e usava "°" no lugar de "º".
+- Portarias, instruções e ordens de serviço da SES-DF dependem do SINJ-DF: ficam na pendência P-06.
+
+### Referências internacionais (`05-referencias-internacionais/`)
+- Os 4 documentos IMDRF (v1.1) tinham front matter YAML inválido (títulos com dois-pontos sem aspas); corrigido. N10 e N12 seguem publicados; o N12 foi complementado, sem substituição, pelo N81 (janeiro de 2025).
+- Todo o acervo passa agora na leitura do front matter (só os dois README de `09-artigos/` não têm, como previsto).
+
+### Roadmap
+- `ROADMAP-ACERVO.md` v1.1: nova seção "Pendências abertas" (P-01 a P-16), lista única das pendências de todas as ondas e trilhas; situação de M-02 e M-03 atualizada.
+
+### Pendências novas
+- P-02 (Resolução CIT nº 5/2026), P-06 (normas do SINJ-DF) e P-14 (IMDRF N81).
+
+---
+
 ## v1.37.0 — 2026-11-29
 
 **Tipo de alteração:** Conferência de vigência (Trilha M, M-03) e revisão de conformidade (M-02) da legislação federal
