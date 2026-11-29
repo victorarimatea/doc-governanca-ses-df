@@ -2,6 +2,31 @@
 
 ---
 
+## v1.31.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (teste de carga do piloto I-02)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou o Relatório de Gestão do IgesDF do 2º quadrimestre de 2025 e pediu a transcrição com guarda das imagens.
+
+### Arquivos incluídos
+- `08-documentos-tecnicos/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.md`: 232 páginas, 76.585 palavras, 145 tabelas, 205 gráficos (108 de série mensal com os valores por mês em tabela) e 151 imagens. Conferência palavra a palavra sem palavra faltando além das repetições de aba e título de abertura. Status "com ressalva": nos 97 gráficos que não são de série mensal, os valores ficam em texto corrido.
+- `assets/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE/`: 356 arquivos, 9,2 MB.
+- PDF guardado na `00-entrada` com o nome-base.
+
+### Arquivos atualizados
+- `INDICE.md` (130 documentos), `README.md` (v1.30.0 → v1.31.0), `ROADMAP-ACERVO.md` (I-02 concluído; I-03 aguarda avaliação).
+
+### Dados para a avaliação do piloto (I-03)
+- Plano de Ação da RUE: 13 imagens, 0,7 MB. PAS 2026: 3 imagens, 0,4 MB. Relatório do IgesDF: 356 arquivos, 9,2 MB. Total em `assets/`: cerca de 10 MB.
+- Em documentos diagramados com muitos gráficos, a imagem do gráfico é o registro fiel; a tabela por mês cobre só os gráficos de série mensal.
+
+### Pendências
+- Gráficos que não são de série mensal (barras horizontais, setores, rosca, medidores): associar valor a categoria, se o Victor quiser.
+- `fonte_externa`: localizar o endereço público do relatório no portal do IgesDF.
+
+---
+
 ## v1.30.0 — 2026-11-29
 
 **Tipo de alteração:** Revisão de transcrição (piloto M-02 da Trilha M, com imagens da Trilha I)

@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 137 (129 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE e 3 da PAS 2026)
+**Total de arquivos:** 138 (130 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF)
 
 ---
 
@@ -194,7 +194,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 08-documentos-tecnicos/ (2 documentos)
+## 08-documentos-tecnicos/ (3 documentos)
 
 Documentos técnicos e de pauta, sem força normativa, guardados pelo valor histórico ou interpretativo.
 
@@ -202,6 +202,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 |---|---|---|
 | `INFORME-CIT-RENASES-2012-OFICINA-TRIPARTITE.md` | Informe RENASES (pauta da CIT, fev/2012) — recomendações da oficina tripartite para a 1ª versão | ~90 |
 | `PLANO-ACAO-REGIONAL-RUE-SESDF-2018.md` | Plano de Ação Regional da Rede de Atenção às Urgências e Emergências do DF (SES-DF, 2018; ações 2018-2022) — diagnóstico, componentes da RUE, linhas de cuidado e Quadros 1 a 19 de ações | ~2022 |
+| `RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.md` | Relatório de Gestão do IgesDF, 2º quadrimestre de 2025 (2ª ed., ISBN 978-65-80768-15-8) — contrato de gestão, orçamento, contratos, pessoas, indicadores por unidade (HBDF, HRSM, HSol, 13 UPAs) | ~9270 |
 
 ---
 
