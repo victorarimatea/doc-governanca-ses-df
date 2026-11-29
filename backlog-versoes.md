@@ -2,6 +2,32 @@
 
 ---
 
+## v1.26.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documentos (Onda 2, item R2-07) e situação de E2-11 e E2-17
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu a busca dos itens da Onda 2 que não dependem de outras áreas.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/ORDEM-SERVICO-SRSSU-956-2020-NIR-HOSPITAL-REGIONAL-DO-GAMA.md` (DODF nº 133, de 16/07/2020)
+- `02-legislacao-distrital/ORDEM-SERVICO-SRSNO-147-2020-NIR-HOSPITAL-REGIONAL-DE-SOBRADINHO.md` e `ORDEM-SERVICO-SRSNO-148-2020-NIR-HOSPITAL-REGIONAL-DE-PLANALTINA.md` (DODF nº 140, de 27/07/2020)
+
+Transcritas do fac-símile do DODF, baixado na íntegra do portal do DODF e guardado na `00-entrada`; conferência palavra a palavra sem diferença.
+
+### Arquivos atualizados
+- `README.md`: v1.25.0 → v1.26.0; pasta 02 com 50 documentos.
+- `INDICE.md`: 3 linhas novas; total de 133 para 136 arquivos.
+- `ROADMAP-ACERVO.md`: R2-07 transcrito.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-11 (PDF localizado, transcrição pendente) e E2-17 (versão aprovada não localizada).
+
+### Pendências
+- E2-11: transcrever o Plano de Ação Regional da RUE do DF (2018), 119 páginas com 46 tabelas.
+- E2-17: pedir à CPPAS a versão aprovada do protocolo de cirurgia vascular em urgência na terapia renal substitutiva.
+- NIR dos demais hospitais da SES-DF: não procurados.
+
+---
+
 ## v1.25.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documento e revisão de transcrição (Onda 2)

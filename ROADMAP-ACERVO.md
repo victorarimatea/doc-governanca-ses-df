@@ -93,7 +93,7 @@ Fecha a camada 3 (normas do DF) de A6, B3, C1, C3 e F3, os temas mais próximos 
 | R2-04 | Lei nº 12.527/2011 — Lei de Acesso à Informação | 1 | F3 | Citada por 5 obras | `01-legislacao-federal/LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO.md` | Transcrita |
 | R2-05 | Lei distrital nº 4.990/2012 e Decreto distrital nº 34.276/2013 — Acesso à informação no DF | 3 | F3 | Camada 3 vazia em F3 | `02-legislacao-distrital/LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF.md` e `DECRETO-DISTRITAL-34276-2013-REGULAMENTA-LAI-DF.md` | Transcrita |
 | R2-06 | Lei distrital nº 975/1995 — Diretrizes para a atenção à saúde mental no DF | 3 | B3 | B3 tem uma obra | `02-legislacao-distrital/LEI-DISTRITAL-975-1995-SAUDE-MENTAL.md` | Transcrita (vigente, sem revogação expressa) |
-| R2-07 | Atos de instituição dos Núcleos Internos de Regulação (NIR) dos hospitais da SES-DF | 3 | C3, C1 | Gestão de leitos sem norma do DF no acervo; há atos publicados no DODF em 2020 (HRG, HRS, HRPL) | `02-legislacao-distrital/(nome a definir)` | Localizar no DODF |
+| R2-07 | Atos de instituição dos Núcleos Internos de Regulação (NIR) dos hospitais da SES-DF | 3 | C3, C1 | Gestão de leitos sem norma do DF no acervo; há atos publicados no DODF em 2020 (HRG, HRS, HRPL) | `02-legislacao-distrital/ORDEM-SERVICO-SRSSU-956-2020-NIR-HOSPITAL-REGIONAL-DO-GAMA.md`, `ORDEM-SERVICO-SRSNO-147-2020-…-SOBRADINHO.md` e `ORDEM-SERVICO-SRSNO-148-2020-…-PLANALTINA.md` | Transcrita (HRG, HRS e HRPL, do fac-símile do DODF; NIR dos demais hospitais não procurados) |
 
 ## Onda 3 — Exercício profissional e regulação sanitária
 
