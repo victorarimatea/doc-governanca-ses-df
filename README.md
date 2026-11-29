@@ -2,7 +2,7 @@
 
 **Tipo:** D — Documento
 **ID:** D01
-**Versão:** v1.21.0 — 2026-11-29
+**Versão:** v1.22.0 — 2026-11-29
 **Visibilidade:** Público
 **Mantenedor:** victorarimatea
 
@@ -28,7 +28,7 @@ governanca-ses-df/
 ├── WORKFLOW-ESPECIFICACAO.md          Especificação técnica do pipeline de transcrição (v1.1)
 ├── ROADMAP-ACERVO.md                  Objetivo do acervo, definição de completo e fila de normas por onda (v0.1)
 ├── 01-legislacao-federal/             Leis e decretos federais (12 documentos)
-├── 02-legislacao-distrital/           Legislação e portarias distritais (43 documentos)
+├── 02-legislacao-distrital/           Legislação e portarias distritais (44 documentos)
 ├── 03-portarias-ministeriais/         Portarias GM/MS e SAES/MS, portarias de consolidação e resoluções da CIT (23 documentos)
 ├── 03-resolucoes-cfm/                 Resoluções CFM (13 documentos)
 ├── 04-resolucoes-anvisa/              Resoluções ANVISA/RDC (6 documentos)

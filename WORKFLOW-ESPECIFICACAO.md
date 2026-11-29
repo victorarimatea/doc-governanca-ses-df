@@ -394,7 +394,7 @@ Fila aberta em 18/11/2026. Fonte da lista: documento "CUIDAR, DECIDIR, CONDUZIR 
 | E2-02 | Portaria SES-DF nº 386/2017, Anexo III.A (fluxo do trauma), do fac-símile do DODF nº 148, de 03/08/2017, p. 185 | `02-legislacao-distrital/PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE.md` (v1.0 → v1.1) e `diarios-oficiais/DODF-GDF-148-2017-INTEGRA-2017-08-03.pdf` | 🔄 Aguardando PDF |
 | E2-03 | Ato que institui o "AVC no Quadrado" (lançado em 29/05/2025) | a definir | 🔍 Ato não localizado em fonte pública; pedir à SAIS |
 | E2-04 | Ato sobre paciente psiquiátrico trazido pelo SAMU (passagem prévia por pronto-socorro clínico) | a definir | 🔍 Número a pedir ao HSVP |
-| E2-05 | Portaria SES-DF nº 632/2025 (Política Distrital de Atenção Ambulatorial Especializada) | `02-legislacao-distrital/PORTARIA-SESDF-632-2025-ATENCAO-AMBULATORIAL-ESPECIALIZADA.md` | 🔄 Aguardando PDF |
+| E2-05 | Portaria SES-DF nº 632/2025 (Política Distrital de Atenção Ambulatorial Especializada) | `02-legislacao-distrital/PORTARIA-SESDF-632-2025-ATENCAO-AMBULATORIAL-ESPECIALIZADA.md` | ✅ Transcrito em 29/11/2026 (SINJ-DF, PDF salvo pelo Victor no iPhone) |
 | E2-06 | Portaria SES-DF nº 188/2026 (Grupos Condutores das Redes de Atenção) | `02-legislacao-distrital/PORTARIA-SESDF-188-2026-GRUPOS-CONDUTORES-DAS-REDES.md` | 🔄 Aguardando PDF |
 | E2-07 | Portaria SES-DF nº 1.321/2018 (vinculação do componente Parto e Nascimento) | `02-legislacao-distrital/PORTARIA-SESDF-1321-2018-VINCULACAO-PARTO-E-NASCIMENTO.md` | 🔄 Aguardando PDF |
 | E2-08 | Resolução CFM nº 2.079/2014 (UPAs) | `03-resolucoes-cfm/RESOLUCAO-CFM-2079-2014-UNIDADES-DE-PRONTO-ATENDIMENTO.md` | ✅ Transcrito em 29/11/2026 (PDF do CFM) |

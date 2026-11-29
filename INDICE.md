@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 129 (121 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos)
+**Total de arquivos:** 130 (122 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos)
 
 ---
 
@@ -37,12 +37,13 @@
 
 ---
 
-## 02-legislacao-distrital/ (43 documentos)
+## 02-legislacao-distrital/ (44 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
+| `PORTARIA-SESDF-632-2025-ATENCAO-AMBULATORIAL-ESPECIALIZADA.md` | Portaria SES-DF 632/2025 — Política Distrital de Atenção Ambulatorial Especializada (83 artigos, 9 capítulos; responsabilidades, organização da AAE, saúde digital, monitoramento, criação e extinção de serviços); revoga as Portarias 773/2018 e 132/2020 | ~579 |
 | `LEI-DISTRITAL-975-1995-SAUDE-MENTAL.md` | Lei distrital 975/1995 — diretrizes para a atenção à saúde mental no DF | ~140 |
 | `LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF.md` | Lei distrital 4.990/2012 — acesso a informações no DF (LAI distrital) | ~619 |
 | `DECRETO-DISTRITAL-34276-2013-REGULAMENTA-LAI-DF.md` | Decreto distrital 34.276/2013 — regulamenta a Lei 4.990/2012 | ~711 |

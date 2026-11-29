@@ -2,6 +2,27 @@
 
 ---
 
+## v1.22.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 2, item E2-05)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor salvou no iPhone a página da Portaria SES-DF 632/2025 no SINJ-DF.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/PORTARIA-SESDF-632-2025-ATENCAO-AMBULATORIAL-ESPECIALIZADA.md` (E2-05): Política Distrital de Atenção Ambulatorial Especializada, publicada no DODF nº 9 de 15/01/2026; 19 páginas, conferência palavra a palavra sem diferença (8.765 palavras).
+
+### Arquivos atualizados
+- `README.md`: v1.21.0 → v1.22.0; pasta 02 com 44 documentos.
+- `INDICE.md`: linha nova; total de 129 para 130 arquivos.
+- `ROADMAP-ACERVO.md`: R2-01 com o E2-05.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-05 concluído.
+
+### Pendências
+- A portaria revoga as Portarias SES-DF 773/2018 e 132/2020; avaliar se entram no acervo como histórico.
+
+---
+
 ## v1.21.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documentos (Onda 2 do roadmap, primeiro lote)
