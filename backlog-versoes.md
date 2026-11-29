@@ -2,6 +2,20 @@
 
 ---
 
+## v1.44.0 — 2026-11-29
+
+**Tipo de alteração:** Trilha M — decisão da P-09 (opção C, híbrida), 1º ciclo da busca temática e tarefas agendadas; decisão da P-20 sobre as anotações
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor aprovou a opção C (revisão semanal em lote pequeno e busca temática mensal só com candidatos) e pediu o primeiro ciclo manual da busca agora; aprovou também guardar as anotações da ferramenta no banco de dados da página, com cópia agendada para o GitHub.
+
+### Alterações
+- `revisoes/BUSCA-TEMATICA-2026-11-29.md` (novo): 1º ciclo da busca temática, com 8 candidatos de prioridade alta (entre eles as Políticas Nacionais de Informação e Saúde Digital e de Qualidade e Segurança do Paciente, de 2026, e o Decreto da RNDS), 6 de média, 4 itens a monitorar (entre eles a nova PNAB), achados para a revisão (texto compilado da PRC 2 sem os Anexos XLV e XLVI) e calibração das fontes.
+- Tarefas agendadas criadas: revisão semanal do acervo (domingos, 22h47, com o computador do Victor) e busca temática mensal (dia 1, 21h37, na nuvem). As duas abrem PR e nunca mesclam.
+- Roadmap v1.8: M-04 e M-05 atualizados; P-09 resolvida; P-23 nova (aprovar os candidatos); P-20 com a decisão sobre as anotações.
+
+---
+
 ## v1.43.0 — 2026-11-29
 
 **Tipo de alteração:** Trilha I — critério de guarda de imagens (opção 2) aplicado; pendências P-07, P-08 e P-22 resolvidas

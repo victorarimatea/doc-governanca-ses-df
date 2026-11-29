@@ -2,7 +2,7 @@
 
 **Tipo:** D — Documento
 **ID:** D01
-**Versão:** v1.43.0 — 2026-11-29
+**Versão:** v1.44.0 — 2026-11-29
 **Visibilidade:** Público
 **Mantenedor:** victorarimatea
 
@@ -31,6 +31,7 @@ governanca-ses-df/
 ├── taxonomia-temas.yml                Taxonomia em formato de dados (eixos, códigos, slugs e descrições)
 ├── REVISAO-CONTROLE.md                Controle de revisão: versão, PDF-fonte, SHA-256 e vigência de cada documento (Trilha M, M-01)
 ├── assets/                            Imagens com informação dos documentos, uma pasta por id_documento (critério de guarda da Trilha I)
+├── revisoes/                          Relatórios da Trilha M: busca temática mensal e revisão semanal
 ├── 01-legislacao-federal/             Leis e decretos federais (25 documentos)
 ├── 02-legislacao-distrital/           Legislação e portarias distritais (51 documentos)
 ├── 03-portarias-ministeriais/         Portarias GM/MS e SAES/MS, portarias de consolidação e resoluções da CIT e do CNS (28 documentos)
