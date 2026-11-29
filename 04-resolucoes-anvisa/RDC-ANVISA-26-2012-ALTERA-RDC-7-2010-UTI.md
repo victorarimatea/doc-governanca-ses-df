@@ -41,7 +41,7 @@ versao_transcricao: '1.0'
 - **Retirado do corpo:** aviso "Este texto não substitui a Publicação Oficial." ao fim do texto. As remissões a outros atos são links internos do portal e ficaram como texto.
 - **Norma alterada:** RDC nº 7/2010, em `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md` (versão 2.0, texto compilado).
 - **Método:** transcrição do código HTML; o ato não tem divisão em capítulos. Sem marcadores de página.
-- **Conferência:** palavra a palavra. o PDF e a transcrição têm 321 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF e a transcrição têm 321 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

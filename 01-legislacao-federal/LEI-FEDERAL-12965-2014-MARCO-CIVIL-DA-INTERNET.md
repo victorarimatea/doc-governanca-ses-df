@@ -41,7 +41,7 @@ versao_transcricao: '3.0'
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); CAPÍTULO com `####`, Seção com `#####` e Subseção com `######`, com o nome reunido por travessão (D11) — 15 títulos. Sem marcadores de página.
 - **Texto compilado:** 74 trechos riscados, quase todos com a redação dada ou incluída pela Medida Provisória nº 1.068/2021, seguida de "(Rejeitada)" na página; o texto vigente é o original da lei, ao lado. A Lei nº 13.709/2018 (LGPD) aparece em 2 anotações. Data de publicação corrigida para 24/04/2014, a do DOU (a versão anterior repetia a data da lei).
 - **Versão 3.0:** refeita em 29/11/2026 na conferência de vigência (Trilha M, M-03), no lugar da versão 2.3. A versão anterior não marcava o texto riscado da página; esta marca 74 trechos. O texto foi convertido de novo da página atual, com o método e a conferência da skill vigente.
-- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo e o texto alternativo do brasão) e a transcrição têm 6.681 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o quadro de topo e o texto alternativo do brasão) e a transcrição têm 6.681 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

@@ -41,7 +41,7 @@ versao_transcricao: '1.0'
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); a norma não tem divisão em capítulos. Sem marcadores de página.
 - **Texto compilado:** 1 trecho riscado (redação anterior do art. 6º, alterada pela Lei nº 13.270/2016).
 - **Codificação:** a página se declara ISO-8859-1, mas grava travessões e aspas curvas em Windows-1252; 6 desses caracteres foram lidos como Windows-1252 (– “ ” ‘ ’).
-- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo. 9 palavras) e a transcrição têm 906 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o quadro de topo. 9 palavras) e a transcrição têm 906 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

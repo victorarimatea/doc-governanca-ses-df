@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 164 (156 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Total de arquivos:** 165 (157 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -18,7 +18,7 @@
 
 ---
 
-## 01-legislacao-federal/ (19 documentos)
+## 01-legislacao-federal/ (20 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -34,6 +34,7 @@
 | `LEI-FEDERAL-13787-2018-DIGITALIZACAO-DOCUMENTOS.md` | Lei 13.787/2018 — Digitalização e guarda de prontuário de paciente (v2.0) | ~122 |
 | `LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD.md` | Lei 13.853/2019 — Altera a LGPD e cria a ANPD (v2.0) | ~490 |
 | `LEI-FEDERAL-13989-2020-TELEMEDICINA.md` | Lei 13.989/2020 — Telemedicina durante a pandemia de covid-19 (revogada pela Lei 14.510/2022; v2.0) | ~131 |
+| `LEI-FEDERAL-14510-2022-TELESSAUDE.md` | Lei 14.510/2022 — telessaúde: acrescenta o Título III-A à Lei 8.080/1990 e revoga a Lei 13.989/2020 | ~145 |
 | `LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA.md` | Lei 3.268/1957 — Conselhos de Medicina (texto compilado, alterações até a Lei 15.527/2026 e a MP 1.370/2026, inclusive o Enamed como requisito de inscrição) | ~360 |
 | `DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957.md` | Decreto 44.045/1958 — Regulamento do CFM e dos CRMs (texto compilado, reescrito em boa parte pelo Decreto 10.911/2021) | ~537 |
 | `LEI-FEDERAL-12842-2013-ATO-MEDICO.md` | Lei 12.842/2013 — Lei do Ato Médico (texto compilado, alteração da Lei 13.270/2016) | ~202 |

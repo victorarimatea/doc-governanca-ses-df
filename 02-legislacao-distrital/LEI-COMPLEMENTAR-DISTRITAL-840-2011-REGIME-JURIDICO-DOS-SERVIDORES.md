@@ -44,7 +44,7 @@ versao_transcricao: '1.0'
 - **Texto riscado:** 57 trechos com a redação revogada ou declarada inconstitucional riscada na página, marcados com `~~ ~~` (D9), inclusive os nomes das Seções VI (Da Licença-Prêmio por Assiduidade) e IX (Da Licença-Paternidade) do capítulo das licenças, seguidos da nova descrição. As notas de inconstitucionalidade (ADI 10584-9, de 07/05/2013; ADI 20130020273213, de 13/11/2013; ADI 34956-7, de 16/08/2016; ADI 20180020075790, de 21/09/2018) ficam junto dos dispositivos, como na fonte.
 - **Alterações anotadas:** Leis Complementares nºs 862/2013, 922/2016, 927/2017, 928/2017, 945/2018, 949/2019, 952/2019, 953/2019, 954/2019, 956/2019, 964/2020, 974/2020, 999/2022, 1.005/2022, 1.008/2022, 1.013/2022, 1.015/2022, 1.018/2022, 1.031/2024, 1.032/2024, 1.033/2024, 1.034/2024 e 1.039/2024. O sinal "(*)" que acompanha as notas das LCs 1.013/2022 e 1.018/2022 foi mantido como na fonte.
 - **Método:** extração caractere a caractere com PyMuPDF (`get_text("rawdict")`); parágrafo novo pelo recuo da primeira linha e pelo início de dispositivo acrescido sem recuo; TÍTULO com `###`, CAPÍTULO com `####`, Seção com `#####` e Subseção com `######`, com o nome reunido por travessão (D11). A data de assinatura vem depois da linha "124º da República e 52º de Brasília", como na fonte. Sem marcadores de página.
-- **Conferência:** palavra a palavra. as linhas do PDF (sem rodapé. cabeçalho do portal e frase final) e a transcrição têm 29.979 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, as linhas do PDF (sem rodapé, cabeçalho do portal e frase final) e a transcrição têm 29.979 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

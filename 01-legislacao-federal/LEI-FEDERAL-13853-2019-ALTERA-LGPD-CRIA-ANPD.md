@@ -41,7 +41,7 @@ versao_transcricao: '2.0'
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); a norma não tem divisão em capítulos. Sem marcadores de página.
 - **Texto:** 5 trechos riscados; anotações da Lei nº 14.460/2022 e da Medida Provisória nº 1.124/2022. A página traz duas frases de publicação (DOU de 09/07/2019 e de 20/12/2019, das partes vetadas promulgadas).
 - **Versão 2.0:** refeita em 29/11/2026 na conferência de vigência (Trilha M, M-03), no lugar da versão 1.3. A versão anterior não marcava o texto riscado da página; esta marca 5 trechos. O texto foi convertido de novo da página atual, com o método e a conferência da skill vigente.
-- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo e o texto alternativo do brasão) e a transcrição têm 3.915 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o quadro de topo e o texto alternativo do brasão) e a transcrição têm 3.915 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

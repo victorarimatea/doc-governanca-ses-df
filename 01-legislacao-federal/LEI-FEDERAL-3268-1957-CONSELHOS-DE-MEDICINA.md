@@ -41,7 +41,7 @@ versao_transcricao: '1.0'
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); a norma não tem divisão em capítulos. Grafia da época mantida ("sôbre", "dêles"). Sem marcadores de página.
 - **Texto compilado:** 4 trechos riscados (redação anterior do art. 4º e de seu parágrafo único, art. 10, revogado, e primeira redação do art. 17-A); alterações anotadas pela Lei nº 11.000/2004, pela Lei nº 14.724/2023, pela Lei nº 15.527/2026 e pelas Medidas Provisórias nºs 621/2013 e 1.370/2026.
 - **Codificação:** a página se declara ISO-8859-1, mas grava travessões e aspas curvas em Windows-1252; 1 desses caracteres foram lidos como Windows-1252 (– “ ” ‘ ’).
-- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo. 13 palavras) e a transcrição têm 3.568 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o quadro de topo. 13 palavras) e a transcrição têm 3.568 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

@@ -41,7 +41,7 @@ versao_transcricao: '1.0'
 - **Retirado do corpo:** aviso "Este texto não substitui a Publicação Oficial." ao fim do texto. As remissões a outros atos são links internos do portal e ficaram como texto.
 - **Relação com a RDC nº 50/2002:** esta resolução revogou os itens 1.2.2.1 (Projeto Básico de Arquitetura), 1.3 (Responsabilidades) e 1.6 (Avaliação de Projetos) do Regulamento Técnico da RDC nº 50/2002 (art. 33) e a RDC nº 189/2003 (art. 32). A RDC nº 50/2002 está em `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` (versão 2.0, texto compilado da AnvisaLegis, com os itens revogados anotados).
 - **Método:** transcrição do código HTML; CAPÍTULO com `####` e Seção com `#####`, com o nome reunido por travessão; ANEXO com `###` (D11) — 9 títulos. Sem marcadores de página.
-- **Conferência:** palavra a palavra. o PDF e a transcrição têm 3.374 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF e a transcrição têm 3.374 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

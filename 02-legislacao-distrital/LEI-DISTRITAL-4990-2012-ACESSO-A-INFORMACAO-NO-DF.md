@@ -42,7 +42,7 @@ versao_transcricao: '1.0'
 - **Texto riscado:** 1 trecho(s) riscado(s) na página.
 - **Notas de alteração no texto:** LEI Nº 6.432 DE 20 DE DEZEMBRO DE 2019.
 - **Alterações registradas na ficha do DFLegis:** LEI Nº 5.802, DE 10 DE JANEIRO DE 2017; LEI Nº 6.432 DE 20 DE DEZEMBRO DE 2019.
-- **Conferência:** palavra a palavra. o PDF (sem o cabeçalho e a frase final do portal) e a transcrição têm o mesmo número de palavras (5.785). sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o cabeçalho e a frase final do portal) e a transcrição têm o mesmo número de palavras (5.785), sem nenhuma faltando ou sobrando.
 
 ---
 

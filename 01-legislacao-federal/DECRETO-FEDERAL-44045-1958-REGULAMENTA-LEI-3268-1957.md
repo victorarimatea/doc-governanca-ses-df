@@ -40,7 +40,7 @@ versao_transcricao: '1.0'
 - **Retirado do corpo:** quadro de topo do Planalto ("Presidência da República / Casa Civil / Subchefia para Assuntos Jurídicos"). Os links do topo ("Mensagem de veto", "Vigência", "Regulamento", "Vide …") ficam como na página.
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); CAPÍTULO com `####` e Seção com `#####`, com o nome reunido por travessão (D11) — 7 títulos. Grafia da época mantida ("sôbre", "dêles"). Sem marcadores de página.
 - **Texto compilado:** 67 trechos riscados, quase todos da redação anterior do Regulamento alterada pelo Decreto nº 10.911/2021; alterações anotadas pelos Decretos nºs 6.821/2009 e 10.911/2021.
-- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo. 13 palavras) e a transcrição têm 6.424 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o quadro de topo. 13 palavras) e a transcrição têm 6.424 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

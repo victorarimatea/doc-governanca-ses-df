@@ -40,7 +40,7 @@ versao_transcricao: '1.1'
 - **Método:** transcrição do código HTML; CAPÍTULO com `####` e Seção com `#####`, com o nome reunido por travessão (D11) — 15 títulos. Sem marcadores de página.
 - **Publicação:** DOU de 28/11/2011, Seção 1, conforme a ficha do ato na AnvisaLegis ("PUB D.O.U., 28/11/2011 - Seção 1"), consultada em 29/11/2026; a página do Saúde Legis não informa a data.
 - **Grafia da página:** o preâmbulo traz "Decreto no- . 3.029", "§ § 1o- e 3o-" e "Diretora- Presidente", resíduos da diagramação do DOU copiados pelo Saúde Legis; mantidos como na página.
-- **Conferência:** palavra a palavra. o PDF (sem a advertência e a linha final) e a transcrição têm 3.327 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem a advertência e a linha final) e a transcrição têm 3.327 palavras cada, sem nenhuma faltando ou sobrando.
 - **Versão 1.1 (29/11/2026):** data de publicação e situação conferidas na AnvisaLegis, que mostra o ato como "Vigente", sem alterações; o texto não mudou.
 
 ---

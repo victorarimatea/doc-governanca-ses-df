@@ -40,7 +40,7 @@ versao_transcricao: '2.0'
 - **Retirado do corpo:** "Versão Digital", o cabeçalho "GOVERNO DO DISTRITO FEDERAL / CASA CIVIL", os botões e a frase final "Este texto não substitui o publicado no Diário Oficial do Distrito Federal.", inseridos pelo portal.
 - **Método:** cada parágrafo da página (classes do DFLegis para artigo, parágrafo, inciso, alínea, ementa, preâmbulo, assinatura) virou um parágrafo; texto riscado com `~~ ~~` (D9); Capítulo com `####`, Seção com `#####` e Subseção com `######`, com a descrição reunida por travessão (D11). Sem marcadores de página.
 - **Versão 2.0:** refeita em 29/11/2026 na revisão da Trilha M, no lugar da versão 1.2 (de 31/05/2026), feita de um PDF do SINJ-DF (extração por modo dict, sem endereço exato da norma). A versão anterior não trazia a frase de promulgação ("O GOVERNADOR DO DISTRITO FEDERAL, FAÇO SABER QUE A CÂMARA LEGISLATIVA DO DISTRITO FEDERAL DECRETA E EU SANCIONO A SEGUINTE LEI:"), usava o sinal de grau (°) no lugar do ordinal (º) e juntava "clínico-cirúrgicas" sem o hífen; o texto da norma é o mesmo.
-- **Conferência:** palavra a palavra. o PDF (sem o cabeçalho e a frase final do portal) e a transcrição têm o mesmo número de palavras (884). sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o cabeçalho e a frase final do portal) e a transcrição têm o mesmo número de palavras (884), sem nenhuma faltando ou sobrando.
 
 ---
 

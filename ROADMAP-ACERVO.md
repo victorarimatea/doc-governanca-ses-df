@@ -123,7 +123,7 @@ Completa os temas com cobertura fraca e acrescenta normas transversais de gestã
 
 | ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
 |---|---|---|---|---|---|---|
-| R4-01 | Lei nº 14.510/2022 — Telessaúde na Lei nº 8.080/1990 | 1 | F1 | Base legal atual da telessaúde | `01-legislacao-federal/LEI-FEDERAL-14510-2022-TELESSAUDE.md` | Identificada |
+| R4-01 | Lei nº 14.510/2022 — Telessaúde na Lei nº 8.080/1990 | 1 | F1 | Base legal atual da telessaúde | `01-legislacao-federal/LEI-FEDERAL-14510-2022-TELESSAUDE.md` | Transcrita em 29/11/2026 (Planalto) |
 | R4-02 | Lei nº 10.216/2001 — Proteção e direitos das pessoas com transtornos mentais | 1 | B3 | B3 tem uma obra | `01-legislacao-federal/LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA.md` | Identificada |
 | R4-03 | Lei nº 6.259/1975 — Vigilância epidemiológica e notificação compulsória | 1 | B5 | B5 tem uma obra | `01-legislacao-federal/LEI-FEDERAL-6259-1975-VIGILANCIA-EPIDEMIOLOGICA.md` | Identificada |
 | R4-04 | Portaria GM/MS nº 529/2013 — Programa Nacional de Segurança do Paciente | 2 | E4 | E4 tem duas obras | `03-portarias-ministeriais/PORTARIA-GMMS-529-2013-SEGURANCA-DO-PACIENTE.md` | Identificada; conferir consolidação |
@@ -172,7 +172,6 @@ Lista única do que ficou aberto, de qualquer onda ou trilha. Cada item sai daqu
 |---|---|---|---|
 | P-01 | Revisar e aprovar o PR #1 (`roadmap-acervo` → `main`) | Victor | v1.15.0 a v1.38.0 |
 | P-02 | Resolução CIT nº 5/2026 (Rede Vera Coelho, Anexo I-B da Resolução de Consolidação CIT 1/2021), publicada em edição extra do DOU de 21/10/2026: não está no Saúde Legis e o portal do DOU recusou a conexão automatizada | Victor salvar a página do DOU, ou nova tentativa no Saúde Legis | v1.38.0 |
-| P-03 | Lei nº 14.510/2022 (telessaúde), que revogou a Lei 13.989/2020 | Transcrição (R4-01) | v1.37.0 |
 | P-04 | RDC ANVISA nº 918/2024 e nº 38/2008, que também alteram a RDC 50/2002 | Transcrição (AnvisaLegis) | v1.35.0 |
 | P-05 | Texto da decisão do Processo nº 1017752-74.2026.4.01.3400 (suspensão de itens da Res. CFM 2.448/2025); possível transcrição do despacho do CFM | Consulta restrita às partes; sem ação possível por ora | v1.36.0 |
 | P-06 | Normas que dependem do SINJ-DF (salvar pelo iPhone): Lei distrital 5.321/2014 (Código de Saúde, texto compilado); Instrução Normativa SES/DF 01/2023 e Portaria SES/DF 513/2022 (transcritas em maio de 2026, sem endereço exato nem conferência); vigência das portarias SES/DF transcritas do SINJ em outubro e novembro de 2026 (próximo ciclo M-03) | Victor | v1.38.0 |

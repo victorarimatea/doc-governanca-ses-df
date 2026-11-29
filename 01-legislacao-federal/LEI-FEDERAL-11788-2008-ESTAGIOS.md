@@ -41,7 +41,7 @@ versao_transcricao: '1.0'
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); CAPÍTULO com `####` e Seção com `#####`, com o nome reunido por travessão (D11) — 6 títulos. Sem marcadores de página.
 - **Texto compilado:** 1 trecho riscado (parágrafo único do art. 9º, sobre o seguro no estágio obrigatório); alterações anotadas pela Medida Provisória nº 1.116/2022 e pela Lei nº 14.913/2024.
 - **Codificação:** a página se declara ISO-8859-1, mas grava travessões e aspas curvas em Windows-1252; 36 desses caracteres foram lidos como Windows-1252 (– “ ” ‘ ’).
-- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo. 9 palavras) e a transcrição têm 2.594 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o quadro de topo. 9 palavras) e a transcrição têm 2.594 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 
