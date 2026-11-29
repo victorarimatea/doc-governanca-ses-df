@@ -2,6 +2,45 @@
 
 ---
 
+## v1.16.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documentos (Onda 1 do roadmap)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu para baixar e transcrever os 11 itens da Onda 1 com fonte em portal federal. Os downloads foram feitos de forma automática a partir das páginas oficiais (Planalto, Saúde Legis e gov.br), em 29/11/2026; os PDFs ficaram na pasta `00-entrada` do Drive.
+
+### Arquivos incluídos
+- `01-legislacao-federal/CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE.md` (R1-01)
+- `01-legislacao-federal/LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.md` (R1-02)
+- `01-legislacao-federal/LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS.md` (R1-03)
+- `01-legislacao-federal/LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.md` (R1-04)
+- `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` (R1-07)
+- `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.md` (R1-08)
+- `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.md` (R1-09)
+- `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.md` (R1-10)
+- `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO.md` (R1-11)
+- `03-portarias-ministeriais/PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO.md` (R1-12)
+- `03-portarias-ministeriais/PORTARIA-GMMS-1604-2023-PNAES.md` (R1-13)
+
+### Arquivos atualizados
+- `README.md`: v1.15.0 → v1.16.0; contagem das pastas 01 (6 → 10) e 03-portarias-ministeriais (16 → 23).
+- `INDICE.md`: 11 linhas novas; total de 98 para 109 arquivos.
+- `ROADMAP-ACERVO.md`: v0.2 → v0.3; R1-01 a R1-04 e R1-07 a R1-13 como "Transcrita"; fontes de R1-12 (Saúde Legis, porque o endereço do DOU deixou de responder) e R1-13 (PDF da página do DOU) corrigidas.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-09 atendido pela PRC 3/2017 integral; E2-14 parcial (falta a CF, art. 32).
+
+### Método
+- Dez normas vieram de páginas HTML oficiais. O PDF de cada uma foi gerado da mesma página (WeasyPrint, tabelas largas em páginas na horizontal) e a transcrição foi feita do HTML, com texto riscado marcado como `~~ ~~` e títulos pela estratégia D11. A conferência palavra a palavra entre PDF e transcrição deu diferença zero em seis normas; nas quatro consolidações restantes, as diferenças residuais (de 3 a 55 palavras em até 940 mil) vêm do gerador de PDF e estão explicadas nas Observações de cada arquivo.
+- A PNAES veio do PDF publicado pelo Ministério da Saúde (página do DOU impressa pelo navegador), extraída pelo §WEB da skill, sem diferença na conferência.
+
+### Pendências
+- Leitura visual das imagens de anexos não transcritas: PRC 2 (1), PRC 3 (3), PRC 4 (2) e PRC 5 (12). Os quatro arquivos estão com status "Conversão Completa com ressalva".
+- PRC 2/2017: nota de alteração com data "26.12.2026", posterior à consulta; mantida como está na página e a conferir numa próxima atualização.
+- Itens do SINJ-DF da Onda 1 (R1-05, R1-06, R1-14 e R1-15): o download automático falhou por erro de certificado do site.
+- CF, art. 32 (E2-14).
+- Classificar os 11 documentos na taxonomia (campo `temas:`), depois da validação da taxonomia.
+
+---
+
 ## v1.15.0 — 2026-11-28
 
 **Tipo de alteração:** Planejamento do acervo (sem documentos novos)

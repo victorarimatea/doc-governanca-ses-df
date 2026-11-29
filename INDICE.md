@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-11-28
-**Total de arquivos:** 98 (90 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos)
+**Última atualização:** 2026-11-29
+**Total de arquivos:** 109 (101 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos)
 
 ---
 
@@ -18,10 +18,14 @@
 
 ---
 
-## 01-legislacao-federal/ (6 documentos)
+## 01-legislacao-federal/ (10 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
+| `CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE.md` | Constituição Federal de 1988 — Seção II (Da Saúde), arts. 196 a 200, do texto compilado do Planalto (29/11/2026) | ~178 |
+| `LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.md` | Lei 8.080/1990 — Lei Orgânica da Saúde, integral (texto compilado do Planalto, alterações até a Lei 15.471/2026) | ~997 |
+| `LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS.md` | Lei 8.142/1990 — participação da comunidade na gestão do SUS (conferências e conselhos) e transferências intergovernamentais | ~137 |
+| `LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.md` | LC 141/2012 — aplicação mínima em ações e serviços públicos de saúde, rateio e fiscalização (texto compilado, alterações até a LC 234/2026) | ~450 |
 | `DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS.md` | Decreto 7.508/2011 — Regulamenta a Lei 8.080/1990: Regiões de Saúde, RENASES, RENAME, COAP (texto compilado, com alteração do Decreto 11.161/2022) | ~390 |
 | `LEI-FEDERAL-12965-2014-MARCO-CIVIL-DA-INTERNET.md` | Lei 12.965/2014 — Marco Civil da Internet | ~526 |
 | `LEI-FEDERAL-13709-2018-LGPD.md` | Lei 13.709/2018 — LGPD | ~1304 |
@@ -66,7 +70,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 03-portarias-ministeriais/ (16 documentos — portarias do Ministério da Saúde, inclusive portarias de consolidação, e resoluções da Comissão Intergestores Tripartite)
+## 03-portarias-ministeriais/ (23 documentos — portarias do Ministério da Saúde, inclusive portarias de consolidação, e resoluções da Comissão Intergestores Tripartite)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -79,6 +83,13 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RESOLUCAO-CIT-2-2012-DIRETRIZES-RENASES.md` | Resolução CIT 2/2012 — Diretrizes nacionais para a elaboração da RENASES (revogada por consolidação; texto nos arts. 26 a 46 da Resolução de Consolidação CIT nº 1/2021) | ~169 |
 | `RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT.md` | Resolução de Consolidação CIT 1/2021 — consolida as resoluções da CIT (3 títulos, 123 artigos e 11 anexos): regionalização e planejamento regional integrado, comissões intergestores, RENASES (arts. 26 a 46), RENAME, RAPS, cuidados paliativos, transporte sanitário, saúde digital; Anexo I é o Regimento Interno da CIT; o art. 122 revoga 58 resoluções | ~3.132 |
 | `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS.md` | Portaria de Consolidação GM/MS 1/2017 — direitos e deveres dos usuários. organização e funcionamento do SUS (561 artigos e 37 anexos; texto compilado do Saúde Legis com alterações até 24/10/2018). Inclui a RENASES (arts. 14 a 21) e o CNES (arts. 358 a 390) | ~9.388 |
+| `PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` | Portaria de Consolidação GM/MS 2/2017 — políticas nacionais de saúde (texto compilado do Saúde Legis em 29/11/2026; Anexo XXVI, antiga Política Nacional de Regulação, tachado e revogado pela Portaria GM/MS 9.262/2025) | ~29.915 |
+| `PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.md` | Portaria de Consolidação GM/MS 3/2017 — redes do SUS (RAS, RUE no Anexo III, Rede Alyne, RAPS, Rede de Cuidados à Pessoa com Deficiência e outras; alterações até 14/09/2026) | ~26.547 |
+| `PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.md` | Portaria de Consolidação GM/MS 4/2017 — sistemas e subsistemas do SUS (vigilância, notificação compulsória, transplantes, sangue, laboratórios e outros; alterações até 24/07/2026) | ~20.958 |
+| `PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.md` | Portaria de Consolidação GM/MS 5/2017 — ações e serviços de saúde do SUS (alterações até 21/09/2026); 12 imagens de anexos pendentes de leitura visual | ~59.446 |
+| `PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO.md` | Portaria de Consolidação GM/MS 6/2017 — financiamento e transferência dos recursos federais (blocos de custeio e investimento, incentivos e valores; alterações até 28/11/2026) | ~31.922 |
+| `PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO.md` | Portaria GM/MS 9.262/2025 — Política Nacional de Regulação em Saúde do SUS (PNR-SUS); revoga o Anexo XXVI da PRC GM/MS 2/2017 | ~655 |
+| `PORTARIA-GMMS-1604-2023-PNAES.md` | Portaria GM/MS 1.604/2023 — Política Nacional de Atenção Especializada em Saúde (PNAES); base da Portaria SES-DF 632/2025 | ~583 |
 | `PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA.md` | Portaria de Consolidação SAES/MS 1/2022 — normas sobre atenção especializada (4 títulos, 433 artigos e 61 anexos; redação do DOU de 31/03/2022). Inclui habilitações e critérios de alta complexidade, TFD, centrais de regulação, sistemas de informação (SCNES, SIA, SIH, CIHA, BPA, AIH) e o CNES (arts. 217 a 290); o art. 432 lista as normas revogadas por consolidação | ~13.528 |
 | `PORTARIA-SASMS-118-2014-DESATIVACAO-CNES-REPUBLICADA.md` | Portaria SAS/MS 118/2014, redação republicada (DOU de 16/06/2014) — desativa no CNES o estabelecimento sem atualização por mais de seis meses e lista os impedimentos (revogada por consolidação; texto nos arts. 227 a 230 da Portaria de Consolidação SAES/MS nº 1/2022). Fonte em imagem, transcrita por leitura visual | ~124 |
 | `PORTARIA-SASMS-118-2014-DESATIVACAO-CNES-ORIGINAL.md` | Portaria SAS/MS 118/2014, redação original (DOU de 19/02/2014), substituída pela republicação; guardada como registro histórico | ~102 |
