@@ -2,6 +2,32 @@
 
 ---
 
+## v1.15.0 — 2026-11-28
+
+**Tipo de alteração:** Planejamento do acervo (sem documentos novos)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor definiu o objetivo do acervo: um domínio de normas amplo, completo e detalhado para pesquisa, documentos, respostas técnicas e projetos de gestão em saúde, com cobertura especial do DF. A fila de normas a pesquisar, baixar e transcrever passa a ficar neste repositório, ligada à taxonomia de gestão em saúde (esboço v0.1, 27 temas em 6 eixos) e à ferramenta Biblioteca Normativa (repositório `biblioteca`).
+
+### Arquivos incluídos
+- `ROADMAP-ACERVO.md` (v0.1): objetivo; definição de tema completo por cinco camadas normativas; critérios de entrada e de ordem; 47 itens em quatro ondas (Alicerce, DF operacional, Exercício profissional e regulação sanitária, Complementos), com arquivo previsto e situação.
+
+### Arquivos atualizados
+- `README.md`: v1.14.1 → v1.15.0; linha do `ROADMAP-ACERVO.md` na estrutura.
+- `INDICE.md`: linha do `ROADMAP-ACERVO.md` nos arquivos da raiz; total de 97 para 98 arquivos.
+
+### Conferência feita na montagem da fila (28/11/2026)
+- Citações nas pastas 01 a 04: as normas mais citadas e ainda ausentes são a Lei 8.080/1990 (12 obras), a Lei 3.268/1957 e o Decreto 44.045/1958 (12 cada), a Lei 12.842/2013 (6), a Lei 12.527/2011 (5) e a LC distrital 840/2011 (4).
+- A Política Nacional de Regulação do Anexo XXVI da Portaria de Consolidação GM/MS nº 2/2017 foi revogada pela Portaria GM/MS nº 9.262/2025 (PNR-SUS), que entra como R1-12.
+- A fila E2 (Fase 9 do `WORKFLOW-ESPECIFICACAO.md`) continua controlada lá; o roadmap a referencia como R2-01. O item E2-14 passa a pedir a Lei 8.080/1990 integral (R1-02), não só o art. 19.
+
+### Pendências
+- Validar a taxonomia (esboço v0.1) e criar `taxonomia-temas.yml`.
+- Localizar a fonte oficial dos itens da Onda 1.
+- Definir a pasta das resoluções de conselhos não médicos (R3-06), junto com a correção da numeração das pastas (SEV4).
+
+---
+
 ## v1.14.1 — 2026-11-18
 
 **Tipo de alteração:** Planejamento de lote (sem documentos novos)

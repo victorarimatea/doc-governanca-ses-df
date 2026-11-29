@@ -1,0 +1,120 @@
+# Roadmap do Acervo — governanca-ses-df
+
+**Tipo:** Planejamento do acervo
+**Versão:** v0.1 — 2026-11-28
+**Mantenedor:** victorarimatea
+
+---
+
+## Objetivo
+
+Formar um domínio de normas amplo, completo e detalhado que sustente pesquisa, construção de documentos, respostas técnicas e estruturação de projetos de gestão em saúde, com cobertura especial da saúde pública do Distrito Federal.
+
+## Definição de completo
+
+Um tema está completo quando tem pelo menos uma norma vigente em cada camada que se aplica a ele. Os temas são os 27 da taxonomia de gestão em saúde (esboço v0.1, eixos A a F).
+
+| Camada | Conteúdo |
+|---|---|
+| 1 | Base legal: Constituição, leis federais e Lei Orgânica do DF |
+| 2 | Regulamentação nacional do SUS: decretos, portarias do Ministério da Saúde, resoluções da CIT e do CNS |
+| 3 | Normas do DF: leis distritais, decretos e portarias da SES-DF |
+| 4 | Regulação profissional e sanitária: CFM, COFEN, ANVISA e demais conselhos |
+| 5 | Referências de apoio: instrumentos de planejamento, documentos técnicos, artigos e marcos internacionais |
+
+## Critérios de entrada e de ordem
+
+1. Norma citada por obras do acervo, em ordem decrescente de citações.
+2. Norma que preenche uma camada vazia de um tema.
+3. Norma pedida por um projeto ativo (guias, CICS, Huddle em Rede).
+4. Norma vigente antes da revogada; a revogada entra quando explica a evolução de um tema.
+
+## Situações de cada norma
+
+Identificada → Fonte localizada → Baixada (pasta `00-entrada` do Drive) → Transcrita → Classificada → Vigência conferida
+
+A fonte oficial é a primeira que existir nesta ordem: Planalto ou DOU (federais), Saúde Legis (Ministério da Saúde), SINJ-DF ou DODF (DF), site do conselho ou da ANVISA (camada 4).
+
+---
+
+## Onda 1 — Alicerce
+
+Fecha a camada 1 (base legal) de A1, A3 e A4 e traz para o acervo as seis Portarias de Consolidação de 2017, que reúnem quase todas as portarias vigentes do Ministério da Saúde.
+
+| ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
+|---|---|---|---|---|---|---|
+| R1-01 | Constituição Federal de 1988, arts. 196 a 200 (Seção da Saúde) | 1 | A1 | Alicerce do SUS | `01-legislacao-federal/CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE.md` | Identificada |
+| R1-02 | Lei nº 8.080/1990 — Lei Orgânica da Saúde, texto compilado integral | 1 | A1 | Citada por 12 obras; substitui o recorte do art. 19 previsto no item E2-14 | `01-legislacao-federal/LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.md` | Fase 9 (E2-14), ampliar para integral |
+| R1-03 | Lei nº 8.142/1990 — Participação da comunidade e transferências | 1 | A1, A4 | Alicerce do SUS | `01-legislacao-federal/LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS.md` | Identificada |
+| R1-04 | Lei Complementar nº 141/2012 — Financiamento do SUS | 1 | A4, A3 | Citada por 2 obras; base da PAS, do RAG e do PDS | `01-legislacao-federal/LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.md` | Identificada |
+| R1-05 | Lei Orgânica do Distrito Federal (1993), capítulo da Saúde | 1 | A2 | Camada 1 do DF vazia | `02-legislacao-distrital/LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.md` | Identificada |
+| R1-06 | Lei distrital nº 5.321/2014 — Código de Saúde do DF | 3 | A1, A2 | Camada 3 vazia em A1 | `02-legislacao-distrital/LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.md` | Identificada; conferir vigência |
+| R1-07 | Portaria de Consolidação GM/MS nº 2/2017 — Políticas nacionais de saúde | 2 | B1, B4, C1 | Consolidação; o Anexo XXVI foi revogado pela Portaria GM/MS nº 9.262/2025 | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` | Identificada |
+| R1-08 | Portaria de Consolidação GM/MS nº 3/2017 — Redes do SUS | 2 | B2, B3 | Consolidação; o Anexo III (RUE) já está no item E2-09 | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.md` | Identificada |
+| R1-09 | Portaria de Consolidação GM/MS nº 4/2017 — Sistemas e subsistemas | 2 | B5, F5 | Consolidação; alterada pela Portaria GM/MS nº 11.211/2026, já no acervo | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.md` | Identificada |
+| R1-10 | Portaria de Consolidação GM/MS nº 5/2017 — Ações e serviços de saúde | 2 | B5, E4 | Consolidação; citada pela Portaria GM/MS nº 11.211/2026 | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.md` | Identificada |
+| R1-11 | Portaria de Consolidação GM/MS nº 6/2017 — Financiamento e transferência de recursos | 2 | A4 | Consolidação | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO.md` | Identificada |
+| R1-12 | Portaria GM/MS nº 9.262/2025 — Política Nacional de Regulação em Saúde (PNR-SUS) | 2 | C1 | C1 tem uma obra principal; norma nova | `03-portarias-ministeriais/PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO.md` | Identificada |
+| R1-13 | Portaria GM/MS nº 1.604/2023 — Política Nacional de Atenção Especializada (PNAES) | 2 | B1 | Base da Portaria SES-DF nº 632/2025 (E2-05) | `03-portarias-ministeriais/PORTARIA-GMMS-1604-2023-PNAES.md` | Identificada |
+| R1-14 | Lei distrital nº 4.604/2011 — Conselho de Saúde do DF | 3 | A2 | Controle social no DF sem nenhuma norma | `02-legislacao-distrital/LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.md` | Identificada |
+| R1-15 | Lei Complementar distrital nº 840/2011 — Regime jurídico dos servidores do DF | 3 | D1 | Citada por 4 obras | `02-legislacao-distrital/LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES.md` | Identificada |
+
+## Onda 2 — DF operacional
+
+Fecha a camada 3 (normas do DF) de A6, B3, C1, C3 e F3, os temas mais próximos do dia a dia da CICS e da RDHP.
+
+| ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
+|---|---|---|---|---|---|---|
+| R2-01 | Fila E2 do guia "Cuidar, Decidir, Conduzir" (E2-01 a E2-17) | 3 | vários | Fila já aberta; inclui IGES-DF (Leis 5.899/2017 e 6.270/2019, contrato de gestão), Decreto 37.515/2016 e Leis 7.417 e 7.552/2024 | ver `WORKFLOW-ESPECIFICACAO.md`, §9, Fase 9 | Em andamento |
+| R2-02 | Decreto distrital nº 39.674/2019 — Regulamenta o IGES-DF | 3 | A6 | A6 sem nenhuma obra | `02-legislacao-distrital/DECRETO-DISTRITAL-39674-2019-REGULAMENTA-IGESDF.md` | Identificada |
+| R2-03 | Decreto distrital nº 46.833/2025 — Comitê Gestor de Saúde do DF | 3 | A2, A6 | Governança entre SES-DF, IGES-DF, HCB e ICT | `02-legislacao-distrital/DECRETO-DISTRITAL-46833-2025-COMITE-GESTOR-DE-SAUDE.md` | Identificada |
+| R2-04 | Lei nº 12.527/2011 — Lei de Acesso à Informação | 1 | F3 | Citada por 5 obras | `01-legislacao-federal/LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO.md` | Identificada |
+| R2-05 | Lei distrital nº 4.990/2012 e Decreto distrital nº 34.276/2013 — Acesso à informação no DF | 3 | F3 | Camada 3 vazia em F3 | `02-legislacao-distrital/LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF.md` e `DECRETO-DISTRITAL-34276-2013-REGULAMENTA-LAI-DF.md` | Identificada |
+| R2-06 | Lei distrital nº 975/1995 — Diretrizes para a atenção à saúde mental no DF | 3 | B3 | B3 tem uma obra | `02-legislacao-distrital/LEI-DISTRITAL-975-1995-SAUDE-MENTAL.md` | Identificada; conferir vigência |
+| R2-07 | Atos de instituição dos Núcleos Internos de Regulação (NIR) dos hospitais da SES-DF | 3 | C3, C1 | Gestão de leitos sem norma do DF no acervo; há atos publicados no DODF em 2020 (HRG, HRS, HRPL) | `02-legislacao-distrital/(nome a definir)` | Localizar no DODF |
+
+## Onda 3 — Exercício profissional e regulação sanitária
+
+Fecha a camada 4 (regulação profissional e sanitária) de D3, D4, B1 e E4, hoje restrita a resoluções do CFM e da ANVISA sobre prontuário, documentos e receitas.
+
+| ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
+|---|---|---|---|---|---|---|
+| R3-01 | Lei nº 3.268/1957 — Conselhos de Medicina | 1 | D4 | Citada por 12 obras | `01-legislacao-federal/LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA.md` | Identificada |
+| R3-02 | Decreto nº 44.045/1958 — Regulamenta a Lei nº 3.268/1957 | 2 | D4 | Citado por 12 obras | `01-legislacao-federal/DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957.md` | Identificada |
+| R3-03 | Lei nº 12.842/2013 — Ato Médico | 1 | D4 | Citada por 6 obras | `01-legislacao-federal/LEI-FEDERAL-12842-2013-ATO-MEDICO.md` | Identificada |
+| R3-04 | Lei nº 7.498/1986 — Exercício da enfermagem | 1 | D4 | Enfermagem sem nenhuma norma | `01-legislacao-federal/LEI-FEDERAL-7498-1986-EXERCICIO-DA-ENFERMAGEM.md` | Identificada |
+| R3-05 | Decreto nº 94.406/1987 — Regulamenta a Lei nº 7.498/1986 | 2 | D4 | Enfermagem sem nenhuma norma | `01-legislacao-federal/DECRETO-FEDERAL-94406-1987-REGULAMENTA-LEI-7498-1986.md` | Identificada |
+| R3-06 | Resolução COFEN nº 564/2017 — Código de Ética dos Profissionais de Enfermagem | 4 | D4 | Enfermagem sem nenhuma norma | pasta nova de conselhos profissionais (a definir) | Identificada |
+| R3-07 | Resolução CFM nº 2.147/2016 — Diretores técnicos, diretores clínicos e chefias de serviço | 4 | D4, B1 | Base do guia dos diretores hospitalares | `03-resolucoes-cfm/RESOLUCAO-CFM-2147-2016-DIRETORES-TECNICOS-E-CLINICOS.md` | Identificada |
+| R3-08 | Resolução CFM nº 2.156/2016 — Critérios de admissão e alta em UTI | 4 | C3, B1 | Giro de leitos de UTI; liga-se à Portaria SES-DF nº 510/2025 | `03-resolucoes-cfm/RESOLUCAO-CFM-2156-2016-ADMISSAO-E-ALTA-EM-UTI.md` | Identificada |
+| R3-09 | Resolução CFM nº 2.110/2014 — Serviços pré-hospitalares móveis de urgência | 4 | B2 | Componente móvel da RUE | `03-resolucoes-cfm/RESOLUCAO-CFM-2110-2014-ATENDIMENTO-PRE-HOSPITALAR-MOVEL.md` | Identificada |
+| R3-10 | Resolução CFM nº 2.228/2019 — Revoga a Resolução CFM nº 2.227/2018 | 4 | F1 | Fecha a história da telemedicina no acervo | `03-resolucoes-cfm/RESOLUCAO-CFM-2228-2019-REVOGA-RES-2227-2018.md` | Identificada |
+| R3-11 | RDC ANVISA nº 50/2002 — Infraestrutura física de estabelecimentos de saúde | 4 | B1 | Camada 4 vazia em B1 | `04-resolucoes-anvisa/RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` | Identificada; conferir vigência |
+| R3-12 | RDC ANVISA nº 63/2011 — Boas práticas de funcionamento de serviços de saúde | 4 | E4 | E4 tem duas obras | `04-resolucoes-anvisa/RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.md` | Identificada |
+| R3-13 | RDC ANVISA nº 7/2010 — Unidades de terapia intensiva | 4 | B1, C3 | UTI sem norma sanitária no acervo | `04-resolucoes-anvisa/RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md` | Identificada; conferir alterações |
+| R3-14 | Lei nº 6.932/1981 — Residência médica | 1 | D3 | D3 tem uma obra | `01-legislacao-federal/LEI-FEDERAL-6932-1981-RESIDENCIA-MEDICA.md` | Identificada |
+| R3-15 | Lei nº 11.788/2008 — Estágios | 1 | D3 | Citada por 2 obras | `01-legislacao-federal/LEI-FEDERAL-11788-2008-ESTAGIOS.md` | Identificada |
+
+## Onda 4 — Complementos
+
+Completa os temas com cobertura fraca e acrescenta normas transversais de gestão pública e os instrumentos de planejamento que faltam.
+
+| ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
+|---|---|---|---|---|---|---|
+| R4-01 | Lei nº 14.510/2022 — Telessaúde na Lei nº 8.080/1990 | 1 | F1 | Base legal atual da telessaúde | `01-legislacao-federal/LEI-FEDERAL-14510-2022-TELESSAUDE.md` | Identificada |
+| R4-02 | Lei nº 10.216/2001 — Proteção e direitos das pessoas com transtornos mentais | 1 | B3 | B3 tem uma obra | `01-legislacao-federal/LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA.md` | Identificada |
+| R4-03 | Lei nº 6.259/1975 — Vigilância epidemiológica e notificação compulsória | 1 | B5 | B5 tem uma obra | `01-legislacao-federal/LEI-FEDERAL-6259-1975-VIGILANCIA-EPIDEMIOLOGICA.md` | Identificada |
+| R4-04 | Portaria GM/MS nº 529/2013 — Programa Nacional de Segurança do Paciente | 2 | E4 | E4 tem duas obras | `03-portarias-ministeriais/PORTARIA-GMMS-529-2013-SEGURANCA-DO-PACIENTE.md` | Identificada; conferir consolidação |
+| R4-05 | Resolução CNS nº 338/2004 — Política Nacional de Assistência Farmacêutica | 2 | B4 | B4 tem uma obra | `03-portarias-ministeriais/RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA.md` | Identificada |
+| R4-06 | Lei nº 14.063/2020 — Assinaturas eletrônicas | 1 | E2 | Citada por 3 obras | `01-legislacao-federal/LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS.md` | Identificada |
+| R4-07 | Lei nº 14.133/2021 — Licitações e contratos administrativos | 1 | A6 | Citada por 3 obras | `01-legislacao-federal/LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.md` | Identificada |
+| R4-08 | Lei nº 13.460/2017 — Direitos do usuário dos serviços públicos | 1 | F3 | Ouvidoria e participação do usuário | `01-legislacao-federal/LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS.md` | Identificada |
+| R4-09 | Plano Plurianual 2024-2027 do DF — programa da saúde | 5 | A3 | Liga o PDS e a PAS ao orçamento | `07-instrumentos-planejamento/PPA-DF-2024-2027-SAUDE.md` | Localizar; número da lei a confirmar |
+| R4-10 | Relatório Anual de Gestão da SES-DF mais recente | 5 | A3 | Fecha o ciclo PDS, PAS e RAG | `07-instrumentos-planejamento/RAG-SESDF-2025.md` | Localizar |
+---
+
+## Manutenção
+
+- Ao transcrever um item, atualizar a situação aqui, o `INDICE.md` e o `backlog-versoes.md`.
+- Item novo recebe o próximo ID da onda em que entra; IDs não são reaproveitados.
+- A fila E2 continua controlada na Fase 9 do `WORKFLOW-ESPECIFICACAO.md`; este roadmap só a referencia.
