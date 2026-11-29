@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v1.6 — 2026-11-29
+**Versão:** v1.7 — 2026-11-29
 **Mantenedor:** victorarimatea
 
 ---
@@ -159,9 +159,10 @@ Mapas, gráficos, fluxogramas e tabelas em imagem estão em quase todos os docum
 
 | ID | Entrega | Situação |
 |---|---|---|
-| I-01 | Padrão de guarda (em uso no piloto): recorte de cada figura (imagem embutida extraída na resolução original; gráfico vetorial renderizado em 200 dpi) em `assets/<id_documento>/pNNN-<tipo>-N.png`, ligado ao marcador no Markdown, com texto alternativo; logotipos e brasões de capa ficam de fora; limite de tamanho por arquivo | Proposta |
+| I-01 | Padrão de guarda: imagem embutida extraída na resolução original, gráfico vetorial recortado em 200 dpi, imagem de fonte HTML baixada do mesmo endereço, em `assets/<id_documento>/`, ligada ao marcador. Critério (opção 2, aprovado pelo Victor em 29/11/2026): guardar gráficos, mapas, fluxogramas, diagramas, quadros, formulários, telas e figuras com texto; deixar de fora fotos e ilustrações sem dado; texto da figura transcrito abaixo da imagem | Aprovado em 29/11/2026; regra proposta para a skill v1.12 |
 | I-02 | Piloto: Plano de Ação Regional da RUE (2018, 9 figuras e 4 gráficos), depois o Relatório de Gestão do IgesDF (2º quadrimestre de 2025, 232 páginas, novo no acervo) | RUE concluído em 29/11/2026 (13 imagens, 0,7 MB, transcrição v1.1); PAS 2026 com as Figuras 1 a 3 (0,4 MB); Relatório de Gestão do IgesDF transcrito em 29/11/2026 com 205 recortes de gráfico e 151 imagens (9,2 MB) |
-| I-03 | Avaliação do piloto (aguarda o Victor; dados do piloto no backlog v1.31.0) (tamanho do repositório, utilidade na ferramenta, custo por documento) e, se aprovado, regra nova na skill e aplicação retroativa pela Trilha M (ex.: 18 imagens não transcritas das Portarias de Consolidação 2 a 5) | Depende do I-02 |
+| I-03 | Avaliação do piloto e aplicação retroativa | Concluída em 29/11/2026: opção 2 aprovada; 120 fotos retiradas do Relatório do IgesDF (3,4 MB); 18 imagens das Portarias de Consolidação 2 a 5 guardadas, 8 com texto transcrito; texto da Figura 1 da PAS 2026 transcrito |
+| I-04 | Leitura visual pendente do texto de figuras guardadas: 10 formulários e quadros extensos das Portarias de Consolidação 2 a 5 (entre eles os Calendários Nacionais de Vacinação do Anexo LVIII e LIX da PRC 5) e o texto das demais figuras do piloto (RUE, PAS, IgesDF) | Lote da Trilha I, sem prazo |
 
 ---
 
@@ -171,20 +172,17 @@ Lista única do que ficou aberto, de qualquer onda ou trilha. Cada item sai daqu
 
 | ID | Pendência | Depende de | Origem |
 |---|---|---|---|
-| P-22 | Revisar e aprovar o PR #3 (ramo `pendencias-p19`, v1.41.0 e v1.42.0) | Victor | v1.41.0 |
 | P-05 | Texto da decisão do Processo nº 1017752-74.2026.4.01.3400 (suspensão de itens da Res. CFM 2.448/2025); possível transcrição do despacho do CFM | Consulta restrita às partes; sem ação possível por ora | v1.36.0 |
 | P-06 | Normas que dependem do SINJ-DF (salvar pelo iPhone): Lei distrital 5.321/2014 (Código de Saúde, texto compilado); Instrução Normativa SES/DF 01/2023 e Portaria SES/DF 513/2022 (transcritas em maio de 2026, sem endereço exato nem conferência); vigência das portarias SES/DF transcritas do SINJ em outubro e novembro de 2026 (próximo ciclo M-03) | Victor | v1.38.0 |
-| P-07 | Avaliação do piloto de imagens (I-03), incluindo as 18 imagens não transcritas das Portarias de Consolidação 2 a 5 | Victor | v1.31.0 |
-| P-08 | Skill de transcrição v1.11 (AnvisaLegis, Saúde Legis compilado ou não, PDFs do CFM, codificação das páginas, sinais de problema nas transcrições antigas, número da linha de conferência): proposta mostrada em 29/11/2026 | Victor salvar o cartão da proposta | v1.33.0 a v1.39.0 |
 | P-09 | Vigilância temática (M-04, já desbloqueada) e agendamento da revisão (M-05) | M-05: aprovação do Victor para a tarefa agendada | v1.0 do roadmap |
 | P-11 | Fila E2: Deliberação CGSES 33/2014, fluxo, E2-03, E2-04, E2-16, E2-12 (contrato) e E2-17 (protocolo) | Fontes indicadas pelo Victor | v1.21.0; Fase 9 do WORKFLOW |
 | P-12 | Plano de Ação Regional da RUE 2023–2026, citado no PDS 2024-2027: não está publicado nos portais da SES-DF (busca de 29/11/2026). O endereço exato do PAR 2018 foi achado e registrado | Victor pedir o arquivo à área da RUE ou ao Grupo Condutor Distrital | v1.25.0 |
-| P-13 | Portarias candidatas: GM/MS 269/2024, 47/2014, 773/2018, 132/2020 e 365/2024 | Decidir entrada na Onda 4 | v1.22.0 |
-| P-14 | Documento IMDRF/SaMD WG/N81 FINAL:2025 (caracterização de risco de software médico), que complementa o N12 | Decidir entrada na Onda 4 | v1.38.0 |
+| P-13 | Portarias SES-DF (não GM/MS, como estava registrado) aprovadas para o acervo em 29/11/2026: nº 269/2024 (06/06/2024, acrescenta o Anexo VII à Portaria 1.321/2018), nº 47/2014 (revogada pela Portaria 1.321/2018), nº 773/2018 (19/07/2018, atenção ambulatorial secundária) e nº 132/2020 (as duas revogadas pela Portaria 632/2025) e nº 365/2024 (15/08/2024, Grupos Condutores). Não estão no DFLegis, e o SINJ-DF não abre por automação | Victor: aprovar o download das edições do DODF (§DODF da skill) ou salvar as páginas do SINJ-DF pelo iPhone | v1.22.0 |
+| P-14 | Documento IMDRF/SaMD WG/N81 FINAL:2025, aprovado para o acervo em 29/11/2026 (par EN/PT). O portal do IMDRF não respondeu ao download automatizado (nem do computador do Victor) | Victor salvar o PDF na `00-entrada`: https://www.imdrf.org/sites/default/files/2025-01/IMDRF_SaMD%20WG_Software-Specific%20Risk_N81%20Final_0.pdf | v1.38.0 |
 | P-15 | Abas do painel do guia (a linha desatualizada da Fase 3 do `WORKFLOW-ESPECIFICACAO.md` foi corrigida em 29/11/2026) | Victor dizer quais abas e de qual painel | sessões anteriores |
 | P-17 | SHA-256 dos PDFs-fonte guardados fora da `00-entrada` (72 documentos, a maioria na pasta da base normativa no Drive) e PDF-fonte dos que não têm | Conectar a pasta "PROJETO - BASE NORMATIVA E DOCUMENTAL" à sessão, ou mover os PDFs para a `00-entrada` | v1.39.0 |
 | P-19 | Série histórica dos Relatórios Anuais de Gestão da SES-DF (RAG 2024 em diante, depois os anteriores), para análise panorâmica ao longo dos anos | Sem prioridade agora (decisão do Victor, 29/11/2026) | v1.40.0 |
-| P-20 | Ferramenta de consulta e análise da biblioteca técnica e normativa (repositório `victorarimatea/biblioteca`): leitura, destaques e anotações, navegação por temas e normas correlatas, planejamento da complementação do acervo | Plano da primeira versão. Decidido em 29/11/2026: taxonomia v1.1 como eixo de navegação; anotações feitas no celular e no computador, o que exige sincronização entre os dois | v1.0 do roadmap |
+| P-20 | Ferramenta de consulta e análise da biblioteca técnica e normativa (repositório `victorarimatea/biblioteca`): leitura, destaques e anotações, navegação por temas e normas correlatas, planejamento da complementação do acervo | Plano da primeira versão. Decidido em 29/11/2026: taxonomia v1.1 como eixo de navegação; anotações feitas no celular e no computador, o que exige sincronização entre os dois. Em decisão: onde guardar as anotações (recomendação: banco de dados da própria página no Claude, com cópia periódica no repositório `biblioteca`) | v1.0 do roadmap |
 
 ---
 
