@@ -2,6 +2,28 @@
 
 ---
 
+## v1.29.0 — 2026-11-29
+
+**Tipo de alteração:** Revisão de transcrição (piloto I-02 da Trilha I)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor autorizou o piloto de guarda das imagens dos documentos, começando pelo Plano de Ação Regional da RUE.
+
+### Arquivos incluídos
+- `assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/`: 13 imagens (8 figuras, 4 gráficos e a Tabela 1), 0,7 MB. Imagens embutidas extraídas no formato e na resolução originais; gráficos vetoriais e a tabela de células coloridas recortados da página em 200 dpi.
+
+### Arquivos atualizados
+- `08-documentos-tecnicos/PLANO-ACAO-REGIONAL-RUE-SESDF-2018.md`: v1.0 → v1.1; link de cada imagem depois do marcador, com a legenda como texto alternativo; observação nova. Conferência palavra a palavra refeita, sem mudança.
+- `ROADMAP-ACERVO.md`: I-02 com o piloto da RUE concluído.
+- `README.md`: v1.28.0 → v1.29.0; pasta `assets/` na árvore.
+- `INDICE.md`: menção às imagens em `assets/`.
+
+### Pendências
+- I-02: Relatório de Gestão do IgesDF; I-03: avaliação do piloto.
+- M-02: PAS 2026 v1.1 com conferência completa e imagens.
+
+---
+
 ## v1.28.0 — 2026-11-29
 
 **Tipo de alteração:** Planejamento (roadmap v0.6)

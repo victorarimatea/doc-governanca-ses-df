@@ -11,7 +11,7 @@ status_documental: Documento técnico de planejamento, versão de 2018 (ações 
 arquivo_original: PLANO-ACAO-REGIONAL-RUE-SESDF-2018.pdf
 fonte_externa: Portal da SES-DF (www.saude.df.gov.br) — arquivo baixado em 29/11/2026; endereço exato do arquivo não registrado
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.0'
+versao_transcricao: '1.1'
 ---
 
 # Ficha Técnica Documental
@@ -29,7 +29,7 @@ versao_transcricao: '1.0'
 | Número de Páginas | 119 |
 | Nome do Arquivo Original | PLANO-ACAO-REGIONAL-RUE-SESDF-2018.pdf |
 | Link Externo de Acesso | Portal da SES-DF (www.saude.df.gov.br) — arquivo baixado em 29/11/2026; endereço exato do arquivo não registrado |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -46,6 +46,7 @@ versao_transcricao: '1.0'
 - **Tabela 1 (página 49):** a oferta de cada especialidade é indicada no PDF por células preenchidas em cor, sem texto. Foi transcrita com "■" nas células coloridas, a partir das coordenadas dos retângulos coloridos, e conferida visualmente.
 - **Tabelas 2, 3 e 4 (páginas 53 e 54):** montadas à mão a partir da página, porque o detector de tabelas juntava colunas; os rótulos "Rede Própria" e "Rede Contratada", centralizados verticalmente no grupo, foram postos na primeira linha de cada grupo. As Tabelas 5 a 16 vieram do detector de tabelas, com os cabeçalhos de várias linhas reunidos numa só.
 - **Quadros 1 a 19 (páginas 99 a 119, paisagem):** uma tabela por quadro, com o "Objetivo" em negrito antes dela; quadros que continuam na página seguinte (Quadros 5 e 17) foram unidos numa só tabela, sem repetir o cabeçalho. Nas colunas Responsável e Co-responsável, as linhas da célula ficaram separadas por `<br>`; nas demais, unidas por espaço. Ficou como na fonte a ação "A8" repetida no Quadro 5.
+- **Imagens guardadas (v1.1, piloto da Trilha I do roadmap):** as 13 figuras, gráficos e a Tabela 1 estão em `assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/`, ligadas ao corpo logo depois de cada marcador, com a legenda do documento como texto alternativo. As 9 imagens embutidas no PDF foram extraídas no formato e na resolução originais (JPEG ou PNG; o Gráfico 3 com a transparência aplicada sobre fundo branco); os Gráficos 1, 2 e 4, desenhados no PDF, e a Tabela 1, de células coloridas, foram recortados da página em 200 dpi, sem a legenda. A marca da capa ficou de fora. Total de 0,7 MB. As linhas de imagem ficam fora da conferência palavra a palavra, como os marcadores.
 - **Método:** PyMuPDF (`get_text("dict")`), com as palavras de cada linha visual reunidas pela posição (o texto justificado vem palavra a palavra); parágrafo novo pelo recuo da primeira linha, por linha que começa com marcador ("•", "- ", "a)", algarismo romano) ou pelo espaço entre linhas; título pelo negrito e pela numeração. Na quebra de página, a primeira linha continua o parágrafo anterior quando está na margem.
 - **Conferência:** palavra a palavra (NFC, minúsculas), o texto do PDF sem número de página tem 29.185 palavras. A transcrição, sem marcadores e sem as duas tabelas lidas de imagem (368 palavras), tem todas elas, com estas diferenças explicadas: faltam os 27 valores das escalas dos eixos dos Gráficos 1 e 2 e a palavra colada "UPAsErro" da Lista de Tabelas, que virou "UPAs" + "Erro" ao separar a coluna de página; sobram "Item", "Página" e "PDF" dos cabeçalhos das quatro tabelas de listas e sumário.
 
@@ -294,6 +295,8 @@ A característica multifacetada e ímpar do Distrito Federal, tem no desenho urb
 
 > [Imagem identificada na página 10 — mapa das regiões administrativas do Distrito Federal, com o nome de cada região]
 
+![Figura 1: Mapa geográfico do Distrito Federal](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p010-figura-1.jpg)
+
 **Figura 1: Mapa geográfico do Distrito Federal**
 
 Em 2015, o Distrito Federal tinha 2.906.574 habitantes, tendo na região administrativa de Ceilândia, o maior conglomerado populacional com 479.713 habitantes, seguido por Samambaia e Taguatinga com 258.457 e 207.045 habitantes, respectivamente.
@@ -303,6 +306,8 @@ Dentre as regiões administrativas com menor concentração populacional, destac
 Na figura 2, apresenta-se todas as regiões administrativas do Distrito Federal, com sua área em hectares, população urbana e densidade demográfica.
 
 > [Tabela em imagem na página 11 do PDF — transcrita por leitura visual]
+
+![Figura 2: Densidade Demográfica das Regiões Administrativas do Distrito Federal](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p011-figura-2.png)
 
 | Nº | Regiões Administrativas | Área (em ha) | População urbana - 2015 | Densidade demográfica |
 |---|---|---|---|---|
@@ -347,6 +352,8 @@ A pirâmide populacional do Distrito Federal revela transição demográfica em 
 
 > [Imagem identificada na página 12 — gráfico de barras horizontais (pirâmide etária) por faixas de idade de 0-4 a 90+, com as séries Mulheres e Homens e eixo de 15% a 15%]
 
+![Figura 3. Pirâmide Demográfica do Distrito Federal](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p012-figura-3.png)
+
 **Figura 3. Pirâmide Demográfica do Distrito Federal**
 
 A economia do Distrito Federal está baseada e sustentada pelo Setor de Serviços, sendo responsável por 92,9% do Produto Interno Bruto (PIB) da região, no ano de 2014.
@@ -364,6 +371,8 @@ No Distrito Federal a taxa de analfabetismo, em pessoas de 15 anos ou mais foi d
 A Infraestrutura Física do Sistema Educacional do DF, em 2014, conforme dados da Secretaria de Educação, contava com 1.161 escolas, sendo 662 escolas da rede pública, localizadas nas zonas urbana e rural. Isto significa que 56,07% das escolas são da rede pública. Na rede particular, as escolas estão distribuídas em conveniadas e não conveniadas com a SEE e representaram 42,81%. As restantes são da rede Pública Federal, vinculada a outra Secretaria e as não vinculadas à SEE que juntas representam 1,12%.
 
 > [Imagem identificada na página 13 — mapa das regiões administrativas (RA I a RA XXXI) coloridas pela taxa de analfabetismo; legenda: 0,0 – 1,0%; 1,1 – 2,0%; 2,1 – 3,0%; 3,1 – 4,0%; 4,1 – 5,2%; Fonte: PDAD/2015]
+
+![Figura 4: Mapa do Analfabetismo no Distrito Federal](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p013-figura-4.jpg)
 
 **Figura 4: Mapa do Analfabetismo no Distrito Federal**
 
@@ -598,6 +607,8 @@ Esta mesma portaria em seu artigo 3º define quais são as Redes Temáticas de A
 As redes temáticas da SES-DF estão estruturadas em regiões de saúde, conforme detalhado abaixo:
 
 > [Imagem identificada na página 30 — mapa das Regiões de Saúde (Oeste, Norte, Centro Norte, Centro Sul, Sudoeste, Sul e Leste) com as regiões administrativas, e brasão do Distrito Federal]
+
+![Figura 5 – Regiões de Saúde do Distrito Federal](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p030-figura-5.jpg)
 
 **Figura 5 – Regiões de Saúde do Distrito Federal**
 
@@ -908,6 +919,8 @@ Os fluxos de referência e contra referência no componente hospitalar do DF enc
 Os serviços hospitalares ofertam atendimentos nas seguintes especialidades:
 
 **Tabela 1 - Ofertas Atendimentos**
+
+![Tabela 1 - Ofertas Atendimentos](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p049-tabela-1.png)
 
 |  | Clínica Médica | Cirurgia Geral | Ortopedia | Pediatria | Ginecologia Obstetrícia | Psiquiatria | Cardio | Neuro | Tauma |
 |---|---|---|---|---|---|---|---|---|---|
@@ -1280,6 +1293,8 @@ Responsável por promover o acesso às Unidades de Urgência e Emergência, alé
 
 > [Diagrama identificado na página 68 — o médico "SOLICITA VAGA EM UTI" e o hospital "INFORMA SOBRE VAGAS DISPONÍVEIS" à "CENTRAL DE REGULAÇÃO DE LEITOS DE UTI", que "CRUZA DADOS / CLASSIFICA RISCO" e chega à "VAGA"]
 
+![Figura 6: Central de Regulação de Internação Hospitalar (CERIH)](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p068-figura-6.jpg)
+
 **Figura 6: Central de Regulação de Internação Hospitalar (CERIH)**
 
 **Regulação de Leitos Gerais – Panoramas 1,2 e 3**
@@ -1291,6 +1306,8 @@ Responsável por promover o acesso às Unidades de Urgência e Emergência, alé
 > Ou "Não há vaga na unidade solicitante que atenda ao suporte requerido" → "GIR da unidade solicitante solicita vaga dentro da região de saúde ou de região pactuada";
 > daí, "Panorama 2: Há vaga em outro hospital dentro da região ou de região pactuada, que atende ao suporte requerido" → "GIR Sinaliza a internação…";
 > ou "Panorama 3: Não há vaga na região de origem ou região pactuada, que atende ao suporte requerido" → "CERIH realiza a busca de vaga" → ("Há vaga em qualquer região, que atende ao suporte requerido") → "GIR Sinaliza a internação…". Brasão do Distrito Federal no canto superior esquerdo.]
+
+![FIGURA 7: Central de Regulação de Internação Hospitalar (CERIH)](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p069-figura-7.jpg)
 
 **FIGURA 7: Central de Regulação de Internação Hospitalar (CERIH)**
 
@@ -1361,6 +1378,8 @@ Nas Regiões de Saúde, as Superintendências contam com os Diretores Hospitalar
 Estas estruturas estão sempre representadas nos Grupos Condutores Central e Regionais e no Colegiado de Gestão, para dar maior governabilidade a estas instâncias.
 
 > [Diagrama identificado na página 73 — "COLEGIADO DA REDE DE URGÊNCIA E EMERGÊNCIA": "GRUPO CONDUTOR CENTRAL DA RUE" ao centro, cercado por GCR SUL, GCR CENTRAL, GCR NORTE, GCR OESTE, GCR SUDOESTE, GCR LESTE e GCR CENTRO SUL]
+
+![Figura 8 – Colegiado da Rede de Urgência e Emergência](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p073-figura-8.jpg)
 
 **Figura 8 – Colegiado da Rede de Urgência e Emergência**
 
@@ -1526,6 +1545,8 @@ No gráfico abaixo, apresenta-se a distribuição de horas disponíveis entre os
 
 > [Gráfico identificado na página 87 — gráfico de colunas agrupadas, com eixo de 0 a 1200; rótulos de dados transcritos abaixo]
 
+![Gráfico 1 – Número de horas de médicos na cínica e na GEMERG](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p087-grafico-1.png)
+
 |  | Nº em Horas de Médicos de Clínica Médica- SIGRH | Nº Total de CH de Clínica Médica e Emergencista na GEMERG |
 |---|---|---|
 | HRAN | 1040 | 460 |
@@ -1558,6 +1579,8 @@ A realidade de limitado recursos médicos também é observada nas UPAs, com des
 Frente ao déficit expostos anteriormente, o gráfico 2 e a tabela 3 trazem o quantitativo de horas necessário para suprir as necessidades de médicos emergencistas nos serviços hospitalares de emergência e UPAs.
 
 > [Gráfico identificado na página 89 — colunas (eixo à esquerda, de 0 a 500) e linha (eixo à direita, de 0 a -800), sem legenda; rótulos de dados transcritos abaixo, na ordem colunas e linha]
+
+![Gráfico 2 – Número de horas necessárias para cobrir serviços hospitalares de urgência e emergência.](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p089-grafico-2.png)
 
 |  |  |  |
 |---|---|---|
@@ -1610,6 +1633,8 @@ Contudo, ao analisar esses dados é importante considerar a realidade da categor
 Tanto os serviços hospitalares, quanto as UPA apresentam uma alta produção de atendimento, conforme pode ser visto no levantamento do último semestre.
 
 > [Gráfico em imagem na página 91 do PDF — gráfico de setores; legenda e rótulos transcritos por leitura visual]
+
+![Gráfico 3 – Produção de Atendimento](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p091-grafico-3.png)
 
 |  |  |  |
 |---|---|---|
@@ -1760,6 +1785,8 @@ O IAM apresentou efeito diferente com oscilações entre a ocorrência entre os 
 Quanto ao trauma, a violência por disparo por arma de fogo representou mais de 50% de toda demanda de atendimento de trauma nos serviços de emergência, durante os anos de 2016 e 2017.
 
 > [Gráfico identificado na página 97 — gráfico de rosca; rótulos de dados e legenda transcritos abaixo, na ordem da legenda]
+
+![Gráfico 4 - Atendimento por Traumas 2016/2017](../assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/p097-grafico-4.png)
 
 | TRAUMAS 2016/2017 |  |
 |---|---|

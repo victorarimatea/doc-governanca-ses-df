@@ -157,8 +157,8 @@ Mapas, gráficos, fluxogramas e tabelas em imagem estão em quase todos os docum
 
 | ID | Entrega | Situação |
 |---|---|---|
-| I-01 | Padrão de guarda: recorte de cada figura (imagem embutida extraída na resolução original; gráfico vetorial renderizado em 200 dpi) em `assets/<id_documento>/pNNN-<tipo>-N.png`, ligado ao marcador no Markdown, com texto alternativo; logotipos e brasões de capa ficam de fora; limite de tamanho por arquivo | Proposta |
-| I-02 | Piloto: Plano de Ação Regional da RUE (2018, 9 figuras e 4 gráficos), depois o Relatório de Gestão do IgesDF (2º quadrimestre de 2025, 232 páginas, novo no acervo) | Proposta |
+| I-01 | Padrão de guarda (em uso no piloto): recorte de cada figura (imagem embutida extraída na resolução original; gráfico vetorial renderizado em 200 dpi) em `assets/<id_documento>/pNNN-<tipo>-N.png`, ligado ao marcador no Markdown, com texto alternativo; logotipos e brasões de capa ficam de fora; limite de tamanho por arquivo | Proposta |
+| I-02 | Piloto: Plano de Ação Regional da RUE (2018, 9 figuras e 4 gráficos), depois o Relatório de Gestão do IgesDF (2º quadrimestre de 2025, 232 páginas, novo no acervo) | RUE concluído em 29/11/2026 (13 imagens, 0,7 MB, transcrição v1.1); IgesDF pendente |
 | I-03 | Avaliação do piloto (tamanho do repositório, utilidade na ferramenta, custo por documento) e, se aprovado, regra nova na skill e aplicação retroativa pela Trilha M (ex.: 18 imagens não transcritas das Portarias de Consolidação 2 a 5) | Depende do I-02 |
 
 ---
