@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 165 (157 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Total de arquivos:** 167 (159 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -164,7 +164,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 04-resolucoes-anvisa/ (14 documentos)
+## 04-resolucoes-anvisa/ (16 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -175,6 +175,8 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.md` | RDC ANVISA 53/2013 — Nova redação do art. 12 da RDC 36/2013 (prazos do NSP e do PSP); revogada pela RDC 292/2019, com a alteração mantida no texto da RDC 36/2013 | ~91 |
 | `RDC-ANVISA-657-2022-SAMD.md` | RDC ANVISA 657/2022 — SaMD (art. 22 retificado no DOU de 08/06/2022: "RDC nº 546, de 2021") | ~315 |
 | `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` | RDC ANVISA 50/2002 — Regulamento técnico de projetos físicos de estabelecimentos assistenciais de saúde (v2.0: texto compilado da AnvisaLegis, com as RDC 307/2002, 38/2008, 51/2011 e 918/2024 e as notas sobre a RDC 920/2024 e o hospital-dia; 45 tabelas e o diagrama das atribuições) | ~5866 |
+| `RDC-ANVISA-38-2008-MEDICINA-NUCLEAR-IN-VIVO.md` | RDC 38/2008 — serviços de medicina nuclear "in vivo" (altera a RDC 50/2002) | ~803 |
+| `RDC-ANVISA-918-2024-BANCOS-DE-LEITE-HUMANO.md` | RDC 918/2024 — funcionamento de bancos de leite humano (altera a RDC 50/2002) | ~705 |
 | `RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.md` | RDC ANVISA 63/2011 — Boas práticas de funcionamento dos serviços de saúde | ~439 |
 | `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md` | RDC ANVISA 7/2010 — Requisitos mínimos para funcionamento de UTI (v2.0: texto compilado da AnvisaLegis, com as RDC 26/2012 e 137/2017) | ~917 |
 | `RDC-ANVISA-26-2012-ALTERA-RDC-7-2010-UTI.md` | RDC ANVISA 26/2012 — Altera a RDC 7/2010 (equipe mínima da UTI, art. 14) | ~102 |
