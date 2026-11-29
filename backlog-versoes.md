@@ -2,6 +2,27 @@
 
 ---
 
+## v1.30.0 — 2026-11-29
+
+**Tipo de alteração:** Revisão de transcrição (piloto M-02 da Trilha M, com imagens da Trilha I)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou o PDF da PAS 2026 aprovado pelo Colegiado e autorizou a revisão com conferência completa e imagens.
+
+### Arquivos atualizados
+- `07-instrumentos-planejamento/PAS-SESDF-2026.md`: v1.0 → v2.0, transcrição refeita por inteiro. A conferência da v1.0 achou 27 das 194 ações ausentes (com suas atividades), vinculações dos Programas de Trabalho deslocadas para a linha anterior, siglas cortadas nas atividades e áreas responsáveis agrupadas por indicador em vez de por ação. Mantidos os formatos aprovados em junho (D1 a D5, D7, D8); conferência palavra a palavra sem palavra faltando.
+- `INDICE.md`, `ROADMAP-ACERVO.md` (M-02 e I-02), `README.md` (v1.29.0 → v1.30.0).
+
+### Arquivos incluídos
+- `assets/PAS-SESDF-2026/`: Figuras 1 a 3 (0,4 MB).
+- PDF-fonte guardado na `00-entrada` como `PAS-SESDF-2026.pdf`.
+
+### Pendências
+- `fonte_externa` da PAS 2026: localizar o endereço público do PDF.
+- Lição para a Trilha M: transcrições anteriores à v1.4 da skill (sem conferência palavra a palavra) podem ter perdas reais; priorizá-las na revisão.
+
+---
+
 ## v1.29.0 — 2026-11-29
 
 **Tipo de alteração:** Revisão de transcrição (piloto I-02 da Trilha I)

@@ -144,7 +144,7 @@ Garante que cada documento continue fiel à fonte, transcrito pelo padrão atual
 | ID | Entrega | Situação |
 |---|---|---|
 | M-01 | Controle de revisão: `REVISAO-CONTROLE.md` com uma linha por documento (versão da skill usada, data da última revisão, PDF-fonte guardado e seu SHA-256, data da última conferência de vigência, próxima revisão) e os campos `skill_versao` e `vigencia_conferida_em` no front matter | Proposta |
-| M-02 | Revisão de conformidade: refazer a conferência palavra a palavra e os pontos da skill atual, começando pelos documentos transcritos antes da v1.4 (sem conferência) e pelos sem PDF-fonte guardado (ex.: PAS 2026). Saída: relatório do lote e correções em versão nova de cada arquivo | Proposta; piloto na PAS 2026 (v1.1) |
+| M-02 | Revisão de conformidade: refazer a conferência palavra a palavra e os pontos da skill atual, começando pelos documentos transcritos antes da v1.4 (sem conferência) e pelos sem PDF-fonte guardado (ex.: PAS 2026). Saída: relatório do lote e correções em versão nova de cada arquivo | Piloto na PAS 2026 concluído em 29/11/2026: a conferência achou perdas na v1.0 (27 de 194 ações, vinculações deslocadas, siglas cortadas) e o documento foi refeito (v2.0) |
 | M-03 | Vigilância de vigência: conferir na fonte compilada (Planalto, Saúde Legis, ficha do DFLegis) se cada norma foi alterada ou revogada desde a última conferência; as consolidações do Ministério da Saúde com mais frequência | Proposta |
 | M-04 | Vigilância temática: buscar atos novos por tema da taxonomia (DOU, DODF, portais da SES-DF, CFM e ANVISA) e propor entradas nas ondas | Proposta; depende da taxonomia validada |
 | M-05 | Agendamento: tarefa recorrente com lote pequeno por execução (5 a 10 documentos ou uma pasta), em horário noturno; relatório em `revisoes/REVISAO-AAAA-MM-DD.md` e PR para aprovação | Proposta; criar depois do M-01 e do piloto |
@@ -158,7 +158,7 @@ Mapas, gráficos, fluxogramas e tabelas em imagem estão em quase todos os docum
 | ID | Entrega | Situação |
 |---|---|---|
 | I-01 | Padrão de guarda (em uso no piloto): recorte de cada figura (imagem embutida extraída na resolução original; gráfico vetorial renderizado em 200 dpi) em `assets/<id_documento>/pNNN-<tipo>-N.png`, ligado ao marcador no Markdown, com texto alternativo; logotipos e brasões de capa ficam de fora; limite de tamanho por arquivo | Proposta |
-| I-02 | Piloto: Plano de Ação Regional da RUE (2018, 9 figuras e 4 gráficos), depois o Relatório de Gestão do IgesDF (2º quadrimestre de 2025, 232 páginas, novo no acervo) | RUE concluído em 29/11/2026 (13 imagens, 0,7 MB, transcrição v1.1); IgesDF pendente |
+| I-02 | Piloto: Plano de Ação Regional da RUE (2018, 9 figuras e 4 gráficos), depois o Relatório de Gestão do IgesDF (2º quadrimestre de 2025, 232 páginas, novo no acervo) | RUE concluído em 29/11/2026 (13 imagens, 0,7 MB, transcrição v1.1); PAS 2026 com as Figuras 1 a 3 (0,4 MB); IgesDF pendente |
 | I-03 | Avaliação do piloto (tamanho do repositório, utilidade na ferramenta, custo por documento) e, se aprovado, regra nova na skill e aplicação retroativa pela Trilha M (ex.: 18 imagens não transcritas das Portarias de Consolidação 2 a 5) | Depende do I-02 |
 
 ---

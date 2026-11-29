@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 137 (129 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE)
+**Total de arquivos:** 137 (129 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE e 3 da PAS 2026)
 
 ---
 
@@ -182,7 +182,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
-| `PAS-SESDF-2026.md` | Programação Anual de Saúde 2026 — PAS SES-DF (instrumento de planejamento estratégico-orçamentário; 22 OE, 82 indicadores PDS, 8 diretrizes LOA) | ~3739 |
+| `PAS-SESDF-2026.md` | Programação Anual de Saúde 2026 — PAS SES-DF (v2.0; 22 OE, 82 indicadores, 194 ações, 588 atividades, Programas de Trabalho da LOA por diretriz) | ~3700 |
 | `PDS-SESDF-2024-2027-REVISAO-2-2025.md` | **Plano Distrital de Saúde 2024-2027 — Revisão 2/2025 (versão vigente publicada, v3.0 do controle de versões, 231 páginas)**: análise situacional, eixos, diretrizes, objetivos, metas e indicadores (capítulo V), gestão do plano; Anexos I (inclusões de 2024), II (revisão de 17 indicadores para 2025) e III (2 indicadores novos do "Agora Tem Especialistas"). Não inclui a revisão para 2026 (Deliberação nº 02/2026) | ~6900 |
 | `PDS-SESDF-2024-2027-REVISADO-2025.md` | PDS 2024-2027, rascunho de março de 2025 da versão 2.0 (230 páginas). **Substituído** pela Revisão 2/2025; guardado como registro histórico | ~6950 |
 | `PDS-SESDF-2024-2027-COMPARATIVO-VERSOES.md` | Nota comparativa (não é transcrição): versões e aprovações do PDS 2024-2027, composição da versão intermediária de maio de 2025 ("pós-aprovação do CG"), divergências entre o rascunho de março de 2025 e a Revisão 2/2025 e alterações propostas para 2026 no Catálogo de Indicadores PDS (dez/2025), com a transcrição do trecho do Catálogo | ~370 |
