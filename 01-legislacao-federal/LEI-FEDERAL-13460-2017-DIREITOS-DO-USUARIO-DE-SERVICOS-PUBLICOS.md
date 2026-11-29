@@ -12,7 +12,7 @@ arquivo_original: LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICO
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
-temas: [organizacao-do-sus, protecao-de-dados-e-acesso-a-informacao]
+temas: [direitos-dos-usuarios-e-equidade, protecao-de-dados-e-acesso-a-informacao]
 ---
 
 # Ficha Técnica Documental

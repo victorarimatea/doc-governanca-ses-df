@@ -12,7 +12,7 @@ arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
-temas: [organizacao-do-sus, saude-mental, assistencia-farmaceutica]
+temas: [organizacao-do-sus, saude-mental, assistencia-farmaceutica, direitos-dos-usuarios-e-equidade]
 ---
 
 # Ficha Técnica Documental

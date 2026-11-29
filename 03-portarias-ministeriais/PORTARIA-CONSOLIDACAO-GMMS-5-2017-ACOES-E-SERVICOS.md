@@ -12,7 +12,7 @@ arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0005_03_10_2017.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
-temas: [vigilancia-em-saude, seguranca-do-paciente]
+temas: [vigilancia-em-saude, seguranca-do-paciente, atencao-materna-e-infantil]
 ---
 
 # Ficha Técnica Documental

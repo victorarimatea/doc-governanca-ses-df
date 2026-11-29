@@ -12,7 +12,7 @@ arquivo_original: RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.pdf
 fonte_externa: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00000050&seqAto=002&valorAno=2002&orgao=RDC/DC/ANVISA/MS&cod_menu=9434&cod_modulo=310&pesquisa=true
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
-temas: [atencao-hospitalar]
+temas: [funcionamento-e-infraestrutura-de-servicos, atencao-hospitalar]
 ---
 
 # Ficha Técnica Documental

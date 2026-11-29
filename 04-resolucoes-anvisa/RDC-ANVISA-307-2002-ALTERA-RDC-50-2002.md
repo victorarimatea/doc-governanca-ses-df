@@ -12,7 +12,7 @@ arquivo_original: RDC-ANVISA-307-2002-ALTERA-RDC-50-2002.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0307_14_11_2002.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.1'
-temas: [atencao-hospitalar]
+temas: [funcionamento-e-infraestrutura-de-servicos, atencao-hospitalar]
 ---
 
 # Ficha Técnica Documental

@@ -6,7 +6,7 @@
 
 ---
 
-Uma linha por documento do acervo (168 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
+Uma linha por documento do acervo (169 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
 
 | Coluna | Conteúdo |
 |---|---|
@@ -133,6 +133,7 @@ Uma linha por documento do acervo (168 linhas, inclusive a nota comparativa do P
 | `RESOLUCAO-CIT-2-2024-MACRORREGIOES-INTERESTADUAIS-DE-SAUDE` | 1.0 | 2026-11-29 | v1.7–v1.10 | `RESOLUCAO-CIT-2-2024-MACRORREGIOES-INTERESTADUAIS-DE-SAUDE.pdf` · 30 KB · `755c51639f100b55` | 2026-11-29 | 2027-05-29 |
 | `RESOLUCAO-CIT-3-2025-DECISOES-DE-DIREITOS-HUMANOS-NO-SUS` | 1.0 | 2026-11-29 | v1.7–v1.10 | `RESOLUCAO-CIT-3-2025-DECISOES-DE-DIREITOS-HUMANOS-NO-SUS.pdf` · 36 KB · `7a0d963248a4751f` | 2026-11-29 | 2027-05-29 |
 | `RESOLUCAO-CIT-4-2026-REGIMENTO-INTERNO-DA-CIT` | 1.0 | 2026-11-29 | v1.7–v1.10 | `RESOLUCAO-CIT-4-2026-REGIMENTO-INTERNO-DA-CIT.pdf` · 41 KB · `3db3a902edfc127a` | 2026-11-29 | 2027-05-29 |
+| `RESOLUCAO-CIT-5-2026-REDE-VERA-COELHO` | 1.0 | 2026-11-29 | v1.7–v1.10 | `RESOLUCAO-CIT-5-2026-REDE-VERA-COELHO.pdf` · 148 KB · `7607330776d766e6` | 2026-11-29 | 2027-05-29 |
 | `RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT` | 2.0 | 2026-11-29 | v1.7–v1.10 | `RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT.pdf` · 306 KB · `47250817e16c54cd` | 2026-11-29 | 2027-02-28 |
 
 ## 03-resolucoes-cfm/

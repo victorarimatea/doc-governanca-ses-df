@@ -2,6 +2,27 @@
 
 ---
 
+## v1.42.0 — 2026-11-29
+
+**Tipo de alteração:** Taxonomia v1.1 aprovada, revisão de classificação (M-06) e Resolução CIT nº 5/2026 (P-02)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor aprovou os três temas novos e os ajustes de descrição da v1.1, enviou o PDF da Resolução CIT nº 5/2026 (página do Conass Informa salva no iPhone) e decidiu que vai anotar na ferramenta da biblioteca tanto pelo celular quanto pelo computador.
+
+### Taxonomia v1.1
+- `taxonomia-temas.yml`: v1.1, 30 temas; A7 Direitos dos usuários e equidade, B6 Atenção materna e infantil e E5 Funcionamento e infraestrutura de serviços; descrições de A1, A3, A6, B2, D1, D4 e E2 ampliadas. O ajuste de E4 era alternativa caso E5 não fosse aprovado e não entrou.
+- `TAXONOMIA.md`: tabela com 30 temas e a nova contagem (169 arquivos); propostas resolvidas; histórico com a v1.1 e a revisão.
+- Revisão de classificação (M-06, primeira execução): 18 documentos reclassificados (15 que sustentam os temas novos e 3 Portarias de Consolidação achadas na busca por termos: PRC 2 ganha A7; PRC 3 e 5 ganham B6). Os documentos dos temas com descrição ampliada já estavam com o tema certo; sem mudança. Todos os 30 temas têm ao menos um documento como tema principal.
+
+### Documento incluído
+- `03-portarias-ministeriais/RESOLUCAO-CIT-5-2026-REDE-VERA-COELHO.md`: Resolução CIT nº 5/2026 (Rede de Comissões Intergestores – Rede Vera Coelho, Anexo I-B da Resolução de Consolidação CIT 1/2021), a partir do Conass Informa nº 211/2026. 658 palavras, nenhuma faltando ou sobrando. Data de publicação (DOU extra de 21/10/2026) pelo Atlas Público; texto não conferido com o DOU. Com ela, os quatro atos alteradores da Resolução de Consolidação CIT 1/2021 estão no acervo.
+- PDF guardado na `00-entrada` como `RESOLUCAO-CIT-5-2026-REDE-VERA-COELHO.pdf`.
+
+### Planejamento
+- Roadmap v1.6: P-02 e P-21 resolvidas; M-04 com a v1.1; M-06 com a primeira execução; P-20 com a decisão de anotar no celular e no computador (exige sincronização).
+
+---
+
 ## v1.41.0 — 2026-11-29
 
 **Tipo de alteração:** Taxonomia de gestão em saúde aprovada (P-10) e classificação de todo o acervo

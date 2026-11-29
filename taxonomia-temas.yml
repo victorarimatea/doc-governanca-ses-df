@@ -1,4 +1,4 @@
-versao: '1.0'
+versao: '1.1'
 data: '2026-11-29'
 aprovada_por: victorarimatea
 eixos:
@@ -8,7 +8,7 @@ eixos:
       - codigo: A1
         slug: organizacao-do-sus
         nome: Organização do SUS
-        descricao: Regras gerais do SUS, articulação interfederativa e normas consolidadas
+        descricao: Regras gerais do SUS, articulação interfederativa, participação social e normas consolidadas
       - codigo: A2
         slug: estrutura-da-ses-df
         nome: Estrutura da SES-DF
@@ -16,7 +16,7 @@ eixos:
       - codigo: A3
         slug: planejamento-em-saude
         nome: Planejamento em saúde
-        descricao: PDS, PAS e demais instrumentos de planejamento e seus colegiados
+        descricao: PDS, PAS, PPA e demais instrumentos de planejamento e seus colegiados
       - codigo: A4
         slug: financiamento-e-descentralizacao
         nome: Financiamento e descentralização
@@ -28,7 +28,11 @@ eixos:
       - codigo: A6
         slug: contratualizacao-e-parcerias
         nome: Contratualização e parcerias
-        descricao: Contratos de gestão, convênios e parceiros que executam serviços
+        descricao: Licitações, contratos de gestão, convênios e parceiros que executam serviços
+      - codigo: A7
+        slug: direitos-dos-usuarios-e-equidade
+        nome: Direitos dos usuários e equidade
+        descricao: Direitos e deveres dos usuários, ouvidoria, populações em situação de vulnerabilidade e decisões de direitos humanos aplicadas ao SUS
   - codigo: B
     nome: Redes de atenção
     temas:
@@ -39,7 +43,7 @@ eixos:
       - codigo: B2
         slug: urgencia-e-emergencia
         nome: Urgência e emergência
-        descricao: Portas de urgência, componente hospitalar da RUE e funcionamento dos prontos-socorros
+        descricao: Portas de urgência, componente hospitalar da RUE, atendimento pré-hospitalar, unidades de pronto atendimento e funcionamento dos prontos-socorros
       - codigo: B3
         slug: saude-mental
         nome: Saúde mental
@@ -52,6 +56,10 @@ eixos:
         slug: vigilancia-em-saude
         nome: Vigilância em saúde
         descricao: Notificação compulsória e vigilância epidemiológica e sanitária
+      - codigo: B6
+        slug: atencao-materna-e-infantil
+        nome: Atenção materna e infantil
+        descricao: Parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano
   - codigo: C
     nome: Acesso e fluxo de pacientes
     temas:
@@ -73,7 +81,7 @@ eixos:
       - codigo: D1
         slug: jornada-e-escalas
         nome: Jornada e escalas
-        descricao: Horários, escalas de serviço, frequência e dimensionamento de equipes
+        descricao: Regime jurídico dos servidores, horários, escalas de serviço, frequência e dimensionamento de equipes
       - codigo: D2
         slug: remuneracao-e-incentivos
         nome: Remuneração e incentivos
@@ -85,7 +93,7 @@ eixos:
       - codigo: D4
         slug: etica-e-exercicio-profissional
         nome: Ética e exercício profissional
-        descricao: Deveres profissionais, código de ética e limites da atuação
+        descricao: Deveres profissionais, códigos de ética, conselhos profissionais e limites da atuação das profissões de saúde
   - codigo: E
     nome: Prática clínica e qualidade
     temas:
@@ -96,7 +104,7 @@ eixos:
       - codigo: E2
         slug: documentos-medicos
         nome: Documentos médicos
-        descricao: Atestados, declarações de óbito e demais documentos emitidos pelo médico
+        descricao: Atestados, declarações de óbito, assinaturas eletrônicas e demais documentos emitidos pelo médico
       - codigo: E3
         slug: prescricao-e-receituario
         nome: Prescrição e receituário
@@ -105,6 +113,10 @@ eixos:
         slug: seguranca-do-paciente
         nome: Segurança do paciente
         descricao: Núcleos de segurança do paciente, notificação de eventos e qualidade
+      - codigo: E5
+        slug: funcionamento-e-infraestrutura-de-servicos
+        nome: Funcionamento e infraestrutura de serviços
+        descricao: Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde
   - codigo: F
     nome: Saúde digital e dados
     temas:
