@@ -2,6 +2,28 @@
 
 ---
 
+## v1.19.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 1 do roadmap)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor salvou no iPhone a página da Lei distrital 4.604/2011 no SINJ-DF, que abre pelo Safari do celular, e informou o endereço do Jusbrasil usado para a Lei 5.321/2014.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.md` (R1-14): texto compilado do SINJ-DF, 7 páginas, 14 dispositivos com redação anterior riscada (Lei 7.121/2022), conferência palavra a palavra sem diferença (2.762 palavras).
+
+### Arquivos atualizados
+- `02-legislacao-distrital/LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.md`: endereço completo da página do Jusbrasil.
+- `README.md`: v1.18.0 → v1.19.0; pasta 02 com 29 documentos.
+- `INDICE.md`: linha nova; total de 111 para 112 arquivos.
+- `ROADMAP-ACERVO.md`: R1-14 como "Transcrita"; fontes de R1-06 e R1-14 atualizadas.
+
+### Pendências
+- R1-15 (LC distrital 840/2011) ainda sem PDF.
+- Lei 5.321/2014: trocar a fonte pelo SINJ-DF, que abre no Safari do iPhone.
+
+---
+
 ## v1.18.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documento (Onda 1 do roadmap) e correção de fonte

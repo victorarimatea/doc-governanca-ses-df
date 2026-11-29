@@ -56,7 +56,7 @@ Fecha a camada 1 (base legal) de A1, A3 e A4 e traz para o acervo as seis Portar
 | R1-11 | Portaria de Consolidação GM/MS nº 6/2017 — Financiamento e transferência de recursos | 2 | A4 | Consolidação | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO.md` | Transcrita |
 | R1-12 | Portaria GM/MS nº 9.262/2025 — Política Nacional de Regulação em Saúde (PNR-SUS) | 2 | C1 | C1 tem uma obra principal; norma nova | `03-portarias-ministeriais/PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO.md` | Transcrita |
 | R1-13 | Portaria GM/MS nº 1.604/2023 — Política Nacional de Atenção Especializada (PNAES) | 2 | B1 | Base da Portaria SES-DF nº 632/2025 (E2-05) | `03-portarias-ministeriais/PORTARIA-GMMS-1604-2023-PNAES.md` | Transcrita |
-| R1-14 | Lei distrital nº 4.604/2011 — Conselho de Saúde do DF | 3 | A2 | Controle social no DF sem nenhuma norma | `02-legislacao-distrital/LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.md` | Localizar no SINJ-DF |
+| R1-14 | Lei distrital nº 4.604/2011 — Conselho de Saúde do DF | 3 | A2 | Controle social no DF sem nenhuma norma | `02-legislacao-distrital/LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.md` | Transcrita |
 | R1-15 | Lei Complementar distrital nº 840/2011 — Regime jurídico dos servidores do DF | 3 | D1 | Citada por 4 obras | `02-legislacao-distrital/LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES.md` | Fonte localizada |
 
 ## Fontes da Onda 1
@@ -70,7 +70,7 @@ Conferidas em 28/11/2026. Páginas da web são salvas em PDF pelo navegador (WOR
 | R1-03 | [Planalto — Lei 8.142/1990](https://www.planalto.gov.br/ccivil_03/leis/l8142.htm) | Sem revogação expressa |
 | R1-04 | [Planalto — LC 141/2012](https://www.planalto.gov.br/ccivil_03/leis/LCP/Lcp141.htm) | Alterada pelas LC 209/2024 e 227/2026 |
 | R1-05 | [CLDF — Lei Orgânica do DF](https://legislacao.cl.df.gov.br/Legislacao/buscarLei-1835!buscarLei.action) | Texto da CLDF atualizado até a ELO nº 133 (08/01/2025), em PDF baixado pelo Victor do portal do Senado; o SINJ-DF não abriu por erro de certificado. Transcrito o Capítulo II do Título VI (arts. 204 a 216, inclui o art. 215) |
-| R1-06 | Jusbrasil (reprodução do texto compilado do SINJ-DF), PDF enviado pelo Victor; conferido com a [cópia oficial da SEJUS-DF](https://sejus.df.gov.br/documents/8999020/10944255/Lei-5321-de-06_03_2014.pdf) (SINJ-DF, 2022) | Fonte não oficial: trocar pelo SINJ-DF quando o site abrir. Alterada pelas Leis distritais 5.547/2015 e 6.345/2019 |
+| R1-06 | [Jusbrasil](https://www.jusbrasil.com.br/legislacao/2822277418/lei-5321-14-df) (reprodução do texto compilado do SINJ-DF), PDF enviado pelo Victor; conferido com a [cópia oficial da SEJUS-DF](https://sejus.df.gov.br/documents/8999020/10944255/Lei-5321-de-06_03_2014.pdf) (SINJ-DF, 2022) | Fonte não oficial: trocar pelo SINJ-DF quando o site abrir. Alterada pelas Leis distritais 5.547/2015 e 6.345/2019 |
 | R1-07 | [Saúde Legis — PRC 2/2017](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html) | Texto compilado e muito extenso; a página não traz nota de revogação do Anexo XXVI, revogado pela Portaria GM/MS 9.262/2025 |
 | R1-08 | [Saúde Legis — PRC 3/2017](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0003_03_10_2017.html) | Texto compilado; o Anexo III (RUE) atende também o E2-09 |
 | R1-09 | [Saúde Legis — PRC 4/2017](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0004_03_10_2017.html) | Texto compilado |
@@ -78,7 +78,7 @@ Conferidas em 28/11/2026. Páginas da web são salvas em PDF pelo navegador (WOR
 | R1-11 | [Saúde Legis — PRC 6/2017](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0006_03_10_2017.html) | Texto compilado |
 | R1-12 | [Saúde Legis — Portaria GM/MS 9.262/2025](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt9262_31_12_2025.html) | DOU de 31/12/2025, Seção 1. O endereço do DOU (in.gov.br) respondeu "página não encontrada" em 29/11/2026 |
 | R1-13 | [Ministério da Saúde (SAES) — Portaria GM/MS 1.604/2023](https://www.gov.br/saude/pt-br/composicao/saes/legislacao/portaria-gm-ms-no-1-604-de-18-de-outubro-de-2023/view) | DOU de 20/10/2023, Seção 1, p. 87. O arquivo é a página do DOU impressa em PDF em 20/10/2023 (link "@@download/file" da mesma página) |
-| R1-14 | SINJ-DF, busca por "Lei 4.604/2011" | Página da norma não localizada na pesquisa; há lei posterior que a altera |
+| R1-14 | [SINJ-DF — Lei 4.604/2011](https://www.sinj.df.gov.br/sinj/Norma/68849/Lei_4604_2011.html) | Texto compilado, alterado pela Lei distrital 7.121/2022; PDF salvo pelo Victor no iPhone |
 | R1-15 | [SINJ-DF — LC 840/2011](https://www.sinj.df.gov.br/sinj/DetalhesDeNorma.aspx?id_norma=70196) | DODF nº 246, de 26/12/2011; muitas alterações posteriores |
 
 ## Onda 2 — DF operacional

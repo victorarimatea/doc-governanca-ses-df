@@ -9,7 +9,7 @@ data_publicacao: '2014-03-07'
 idioma: Português (Brasil)
 status_documental: 'Vigente, com o Título III (infrações, penalidades e processo administrativo) e outros dispositivos revogados ou alterados pela Lei distrital nº 5.547, de 06/10/2015; texto compilado do SINJ-DF reproduzido pelo Jusbrasil, impresso em 29/11/2026; alteração mais recente anotada: Lei distrital nº 6.345, de 01/08/2019 (art. 93)'
 arquivo_original: LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.pdf
-fonte_externa: https://www.jusbrasil.com.br (página "LEI Nº 5.321, DE 06 DE MARÇO DE 2014, DO DISTRITO FEDERAL"; endereço completo não registrado no PDF)
+fonte_externa: https://www.jusbrasil.com.br/legislacao/2822277418/lei-5321-14-df
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 ---
@@ -28,7 +28,7 @@ versao_transcricao: '1.0'
 | Idioma | Português (Brasil) |
 | Número de Páginas | 91 |
 | Nome do Arquivo Original | LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.pdf |
-| Link Externo de Acesso | https://www.jusbrasil.com.br (página "LEI Nº 5.321, DE 06 DE MARÇO DE 2014, DO DISTRITO FEDERAL"; endereço completo não registrado no PDF) |
+| Link Externo de Acesso | https://www.jusbrasil.com.br/legislacao/2822277418/lei-5321-14-df |
 | Versão da Transcrição | 1.0 |
 
 ---
