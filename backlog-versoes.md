@@ -2,6 +2,23 @@
 
 ---
 
+## v1.32.0 — 2026-11-29
+
+**Tipo de alteração:** Correção de metadados
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor informou os endereços públicos dos dois PDFs.
+
+### Arquivos atualizados
+- `07-instrumentos-planejamento/PAS-SESDF-2026.md`: v2.0 → v2.1; `fonte_externa` e link no portal info.saude.df.gov.br.
+- `08-documentos-tecnicos/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.md`: v1.0 → v1.1; `fonte_externa` e link no site do IgesDF.
+- `README.md`: v1.31.0 → v1.32.0.
+
+### Pendências resolvidas
+- `fonte_externa` da PAS 2026 e do Relatório de Gestão do IgesDF (v1.30.0 e v1.31.0).
+
+---
+
 ## v1.31.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documento (teste de carga do piloto I-02)

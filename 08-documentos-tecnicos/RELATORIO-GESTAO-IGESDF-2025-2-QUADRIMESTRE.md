@@ -9,9 +9,9 @@ data_publicacao: "Não identificado (PDF gerado em 17/12/2025; ISBN 978-65-80768
 idioma: Português (Brasil)
 status_documental: "Relatório do 2º quadrimestre de 2025 (maio a agosto), 2ª edição com ISBN; versão comprimida do PDF"
 arquivo_original: RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.pdf
-fonte_externa: "Não identificado (PDF enviado pelo Victor em 29/11/2026)"
+fonte_externa: "https://igesdf.org.br/wp-content/uploads/2025/12/12-Relatorio_de_Gestao_do_IgesDF__2o_Quadrimestre_2025-2o-Edicao-com-ISBN_compressed.pdf"
 data_transcricao: "2026-11-29"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 ---
 
 # Ficha Técnica Documental
@@ -28,14 +28,14 @@ versao_transcricao: "1.0"
 | Idioma | Português (Brasil) |
 | Número de Páginas | 232 |
 | Nome do Arquivo Original | RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.pdf |
-| Link Externo de Acesso | Não identificado (PDF enviado pelo Victor em 29/11/2026) |
-| Versão da Transcrição | 1.0 |
+| Link Externo de Acesso | https://igesdf.org.br/wp-content/uploads/2025/12/12-Relatorio_de_Gestao_do_IgesDF__2o_Quadrimestre_2025-2o-Edicao-com-ISBN_compressed.pdf |
+| Versão da Transcrição | 1.1 |
 
 ---
 
 # Observações da Conversão
 
-- **Fonte:** PDF de 232 páginas enviado pelo Victor em 29/11/2026 com o nome "12-Relatorio_de_Gestao_do_IgesDF__2o_Quadrimestre_2025-2o-Edicao-com-ISBN_compressed.pdf". É uma versão comprimida (metadados: PDF24 e iLovePDF, 17/12/2025), sem autor nos metadados. Guardado na pasta `00-entrada` como `RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.pdf` (11.581.439 bytes; SHA-256 `b643353e3973796f3aecdee873abd5d76b42c20cd28774717139bf4f69468dad`). A ficha catalográfica (página 6) traz ISBN 978-65-80768-15-8 e "2. ed.".
+- **Fonte:** PDF de 232 páginas publicado no site do IgesDF (igesdf.org.br) (https://igesdf.org.br/wp-content/uploads/2025/12/12-Relatorio_de_Gestao_do_IgesDF__2o_Quadrimestre_2025-2o-Edicao-com-ISBN_compressed.pdf) e enviado pelo Victor em 29/11/2026 com o nome "12-Relatorio_de_Gestao_do_IgesDF__2o_Quadrimestre_2025-2o-Edicao-com-ISBN_compressed.pdf". É uma versão comprimida (metadados: PDF24 e iLovePDF, 17/12/2025), sem autor nos metadados. Guardado na pasta `00-entrada` como `RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.pdf` (11.581.439 bytes; SHA-256 `b643353e3973796f3aecdee873abd5d76b42c20cd28774717139bf4f69468dad`). A ficha catalográfica (página 6) traz ISBN 978-65-80768-15-8 e "2. ed.".
 - **Natureza:** relatório diagramado, com páginas de abertura por seção, colunas, caixas de destaque, painéis de indicadores e cerca de 200 gráficos desenhados no PDF. Não é norma; vai para `08-documentos-tecnicos/` como referência sobre a gestão do IgesDF e o Contrato de Gestão (E2-12).
 - **Método:** texto por linhas (PyMuPDF, `get_text("dict")`), com os pedaços de uma mesma linha reunidos pela posição e as linhas desenhadas duas vezes (efeito gráfico) contadas uma vez; parágrafos pela fonte, pelo alinhamento à esquerda e pelo espaço entre linhas. Ordem de leitura por cortes sucessivos da página em colunas e faixas (primeiro colunas, depois faixas), o que resolve as páginas de duas colunas e os textos ao lado de gráficos. Tabelas pelo detector de tabelas, aceitas quando pelo menos metade das células tem texto (145 tabelas); tabela que continua na página seguinte fica como uma tabela por página. Títulos: abertura de seção `###` (título tirado do Sumário, porque na página o título vem desenhado duas vezes em pedaços); título de página `####`; texto em fonte grande ou em negrito, em negrito. Nas páginas das unidades, a aba lateral com o nome da unidade vira título `###` quando muda. Cada página começa com o comentário `<!-- página N do PDF -->` (D10).
 - **Gráficos (205):** cada gráfico foi recortado da página em 110 dpi e guardado como imagem, ligado ao marcador. Nos 108 gráficos de série mensal (Jan a Dez), os rótulos de dados foram associados ao mês pela posição e postos numa tabela; os demais textos do gráfico (eixos, legendas, linha de meta) ficam na linha "Texto do gráfico". Nos outros 97 gráficos (barras horizontais, setores, rosca, medidores), todo o texto do gráfico fica nessa linha, na ordem de leitura, sem associar valor a categoria; a associação deve ser lida na imagem. Por isso o status é "com ressalva".

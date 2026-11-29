@@ -9,9 +9,9 @@ data_publicacao: "2026-02-13 (Deliberação do Colegiado de Gestão da SES-DF n�
 idioma: Português (Brasil)
 status_documental: "Versão 1.0, aprovada pelo Colegiado de Gestão da SES-DF; aguarda deliberação do CSDF (Anexo II). PDF gerado em 18/03/2026"
 arquivo_original: PAS-SESDF-2026.pdf
-fonte_externa: "Não identificado (PDF enviado pelo Victor em 29/11/2026)"
+fonte_externa: "https://info.saude.df.gov.br/wp-content/uploads/2026/04/PAS_2026_Aprovada_pelo_Colegiado_de_Gestao_SESDF_18.03.2026_Revisado.pdf"
 data_transcricao: "2026-11-29"
-versao_transcricao: "2.0"
+versao_transcricao: "2.1"
 ---
 
 # Ficha Técnica Documental
@@ -28,14 +28,14 @@ versao_transcricao: "2.0"
 | Idioma | Português (Brasil) |
 | Número de Páginas | 88 |
 | Nome do Arquivo Original | PAS-SESDF-2026.pdf |
-| Link Externo de Acesso | Não identificado (PDF enviado pelo Victor em 29/11/2026) |
-| Versão da Transcrição | 2.0 |
+| Link Externo de Acesso | https://info.saude.df.gov.br/wp-content/uploads/2026/04/PAS_2026_Aprovada_pelo_Colegiado_de_Gestao_SESDF_18.03.2026_Revisado.pdf |
+| Versão da Transcrição | 2.1 |
 
 ---
 
 # Observações da Conversão
 
-- **Fonte:** PDF de 88 páginas gerado pelo Microsoft Word 2016 em 18/03/2026, às 16h49 (autor nos metadados: Juliano de Morais Ferreira Silva), enviado pelo Victor em 29/11/2026 com o nome "PAS_2026_Aprovada_pelo_Colegiado_de_Gestao_SESDF_18.03.2026_Revisado.pdf". É a mesma edição usada na v1.0 ("PAS SES-DF - 2026 03 MAR 18.03.pdf": mesma data, 88 páginas, versão 1.0 e mesmo Anexo II). Guardado na pasta `00-entrada` como `PAS-SESDF-2026.pdf` (2.395.385 bytes; SHA-256 `7d28527381f932db84ce5152431750e8a1ae5ab749a01e5e9bfbf47c6366e19d`).
+- **Fonte:** PDF de 88 páginas gerado pelo Microsoft Word 2016 em 18/03/2026, às 16h49 (autor nos metadados: Juliano de Morais Ferreira Silva), publicado no portal de informações da SES-DF (info.saude.df.gov.br) (https://info.saude.df.gov.br/wp-content/uploads/2026/04/PAS_2026_Aprovada_pelo_Colegiado_de_Gestao_SESDF_18.03.2026_Revisado.pdf) e enviado pelo Victor em 29/11/2026 com o nome "PAS_2026_Aprovada_pelo_Colegiado_de_Gestao_SESDF_18.03.2026_Revisado.pdf". É a mesma edição usada na v1.0 ("PAS SES-DF - 2026 03 MAR 18.03.pdf": mesma data, 88 páginas, versão 1.0 e mesmo Anexo II). Guardado na pasta `00-entrada` como `PAS-SESDF-2026.pdf` (2.395.385 bytes; SHA-256 `7d28527381f932db84ce5152431750e8a1ae5ab749a01e5e9bfbf47c6366e19d`).
 - **Por que v2.0:** a conferência da v1.0 (19/06/2026) contra este PDF mostrou perdas de conteúdo, e o documento foi transcrito de novo por inteiro. Na v1.0 faltavam 27 das 194 ações estratégicas, com as atividades delas (ex.: Ações 1 a 3 do Objetivo 01, 40 e 41 do Objetivo 03 e 178 e 179 do Objetivo 20); nas tabelas de Programas de Trabalho, a vinculação de cada linha trazia o texto da linha seguinte; siglas no meio das atividades tinham sido cortadas ("Encaminhar proposta à com estimativa", em vez de "à SUGEP com estimativa"); as áreas responsáveis, que no PDF são de cada ação, estavam reunidas por indicador; e o prefixo "SES/" das áreas tinha sido retirado.
 - **Método (páginas 12 a 86):** as grades das tabelas foram lidas dos traços desenhados no PDF (colunas e linhas de cada célula, inclusive células mescladas), e cada palavra foi atribuída à célula que a contém. Indicador, ação e atividades que continuam na página seguinte foram reunidos. Palavras que a coluna estreita partiu sem hífen foram reunidas quando a junção forma palavra do próprio documento ou do dicionário ("vinculad" + "a", "Multiprofission" + "ais"); siglas de área partidas no meio também ("GASFUR" + "E", "DGSS" + "AM/GEQSAM"). Hífen no fim da linha é real ("auxílio-moradia"). Páginas 1 a 11, 87 e 88: texto por linhas visuais e tabelas pela mesma leitura de grade; números de nota sobrescritos (¹ ² ³) junto da palavra, e as notas de rodapé logo depois do trecho da página.
 - **Formato (mantidas as adaptações aprovadas em junho):** cada Objetivo Estratégico tem um bloco por indicador, com o contador "(X de N)" no título (D1, D2), e os quatro campos do indicador com os rótulos das colunas do PDF. Os 16 grupos de "Ação vinculada ao OE", rótulo que o documento usa para ações ligadas ao objetivo e não a um indicador, ficam com esse texto como título, sem contador; na v1.0 esse rótulo era tratado como texto de modelo não substituído (AT-001), leitura que não se confirmou. Cada ação vem em negrito com seu número, as atividades em lista e, por ação, as duas áreas responsáveis, com as unidades separadas por ponto e vírgula. Programas de Trabalho pelo §LOA (D4, D7, D8): o programa fica entre crases como está no PDF (a v1.0 trocava hífens por travessões); cada valor da LOA vem com sua fonte (quando há valor regular e valor do FCDF, um por linha); os parágrafos da vinculação ficam separados por quebra de linha; SUBTOTAL em negrito e notas em itálico. Títulos: Eixo `###`, Diretriz `####`, Programas de Trabalho e Objetivo Estratégico `#####`, indicador `######`. Sumário em tabela com âncoras (D3).
