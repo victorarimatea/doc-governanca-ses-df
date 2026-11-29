@@ -170,7 +170,7 @@ Lista única do que ficou aberto, de qualquer onda ou trilha. Cada item sai daqu
 
 | ID | Pendência | Depende de | Origem |
 |---|---|---|---|
-| P-18 | Revisar e aprovar o PR do ramo `pendencias-p03` (v1.39.0) | Victor | v1.39.0 |
+| P-18 | Revisar e aprovar o PR #2 (ramo `pendencias-p03`, v1.39.0) | Victor | v1.39.0 |
 | P-02 | Resolução CIT nº 5/2026 (Rede Vera Coelho, Anexo I-B da Resolução de Consolidação CIT 1/2021), publicada em edição extra do DOU de 21/10/2026: não está no Saúde Legis e o portal do DOU recusou a conexão automatizada | Victor salvar a página do DOU, ou nova tentativa no Saúde Legis | v1.38.0 |
 | P-05 | Texto da decisão do Processo nº 1017752-74.2026.4.01.3400 (suspensão de itens da Res. CFM 2.448/2025); possível transcrição do despacho do CFM | Consulta restrita às partes; sem ação possível por ora | v1.36.0 |
 | P-06 | Normas que dependem do SINJ-DF (salvar pelo iPhone): Lei distrital 5.321/2014 (Código de Saúde, texto compilado); Instrução Normativa SES/DF 01/2023 e Portaria SES/DF 513/2022 (transcritas em maio de 2026, sem endereço exato nem conferência); vigência das portarias SES/DF transcritas do SINJ em outubro e novembro de 2026 (próximo ciclo M-03) | Victor | v1.38.0 |
