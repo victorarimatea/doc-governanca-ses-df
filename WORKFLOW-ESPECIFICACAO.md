@@ -390,8 +390,8 @@ Fila aberta em 18/11/2026. Fonte da lista: documento "CUIDAR, DECIDIR, CONDUZIR 
 
 | # | Documento | Arquivo previsto | Status |
 |---|---|---|---|
-| E2-01 | Deliberação do Colegiado de Gestão SES-DF nº 33/2014 e referendo (Linha de Cuidado do Trauma na RUE) | `02-legislacao-distrital/DELIBERACAO-CGSESDF-33-2014-LINHA-DE-CUIDADO-DO-TRAUMA.md` | 🔄 Aguardando PDF |
-| E2-02 | Portaria SES-DF nº 386/2017, Anexo III.A (fluxo do trauma), do fac-símile do DODF nº 148, de 03/08/2017, p. 185 | `02-legislacao-distrital/PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE.md` (v1.0 → v1.1) e `diarios-oficiais/DODF-GDF-148-2017-INTEGRA-2017-08-03.pdf` | 🔄 Aguardando PDF |
+| E2-01 | Deliberação do Colegiado de Gestão SES-DF nº 33/2014 e referendo (Linha de Cuidado do Trauma na RUE) | `02-legislacao-distrital/DELIBERACAO-CGSESDF-33-2014-LINHA-DE-CUIDADO-DO-TRAUMA.md` | 🔄 Aguardando PDF (em 29/11/2026 veio a Deliberação nº 33/2021, de outro assunto, transcrita à parte; a de 2014 não foi localizada em fonte pública) |
+| E2-02 | Portaria SES-DF nº 386/2017, Anexo III.A (fluxo do trauma), do fac-símile do DODF nº 148, de 03/08/2017, p. 185 | `02-legislacao-distrital/PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE.md` (v1.0 → v1.1) e `diarios-oficiais/DODF-GDF-148-2017-INTEGRA-2017-08-03.pdf` | ⚠️ Conferido em 29/11/2026: o DODF nº 148/2017 (baixado na íntegra para a `00-entrada`) traz no Anexo III.A só o endereço `www.saude.df.gov.br/images/ANEXO_III.portaria_SHE.pdf`, hoje fora do ar e sem cópia no Internet Archive. Transcrição v1.1 registra a conferência; o fluxo precisa ser pedido à SES-DF |
 | E2-03 | Ato que institui o "AVC no Quadrado" (lançado em 29/05/2025) | a definir | 🔍 Ato não localizado em fonte pública; pedir à SAIS |
 | E2-04 | Ato sobre paciente psiquiátrico trazido pelo SAMU (passagem prévia por pronto-socorro clínico) | a definir | 🔍 Número a pedir ao HSVP |
 | E2-05 | Portaria SES-DF nº 632/2025 (Política Distrital de Atenção Ambulatorial Especializada) | `02-legislacao-distrital/PORTARIA-SESDF-632-2025-ATENCAO-AMBULATORIAL-ESPECIALIZADA.md` | ✅ Transcrito em 29/11/2026 (SINJ-DF, PDF salvo pelo Victor no iPhone) |

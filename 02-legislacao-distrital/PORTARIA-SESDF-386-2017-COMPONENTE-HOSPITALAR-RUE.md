@@ -11,7 +11,7 @@ status_documental: "Vigente com alterações (texto compilado do SINJ-DF, págin
 arquivo_original: "PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/e65da923a385422db118f7f891747e3e/Portaria_386_27_07_2017.html"
 data_transcricao: "2026-10-24"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 ---
 # Ficha Técnica Documental
 
@@ -28,7 +28,7 @@ versao_transcricao: "1.0"
 | Número de Páginas | 17 |
 | Nome do Arquivo Original | PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE.pdf |
 | Link Externo de Acesso | https://www.sinj.df.gov.br/sinj/Norma/e65da923a385422db118f7f891747e3e/Portaria_386_27_07_2017.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -42,6 +42,7 @@ versao_transcricao: "1.0"
 - **Legislação correlata (topo da página do SINJ, regra 8):** removida do corpo e listada aqui: Ordem de Serviço 28 de 27/12/2017; Portaria 1388 de 12/12/2018.
 - **Títulos (Estratégia D11):** TÍTULO e ANEXO marcados com `###`, CAPÍTULO com `####` e SEÇÃO com `#####`, sem alterar o texto.
 - **Marcadores de página (Estratégia D10):** `<!-- página N do PDF -->` no início de cada página; quando um parágrafo continua na página seguinte, o marcador fica dentro dele.
+- **Anexo III.A (conferência de 29/11/2026, versão 1.1):** o fluxo de atendimento aos pacientes vítimas de trauma nunca foi publicado no corpo da portaria. No fac-símile do DODF nº 148, de 03/08/2017 (página 188 do caderno integral, baixado do portal do DODF e guardado na pasta `00-entrada` como `DODF-GDF-148-2017-INTEGRA-2017-08-03.pdf`), o Anexo III.A traz só o título e o endereço `www.saude.df.gov.br/images/ANEXO_III.portaria_SHE.pdf`, como no SINJ-DF. Em 29/11/2026 esse endereço respondeu "página não encontrada" e não havia cópia no Internet Archive. Uma cópia do SINJ-DF impressa em 11/04/2018, enviada pelo Victor, mostra o mesmo. O texto transcrito não muda; o fluxo precisa ser pedido à SES-DF.
 - **Imagem:** logotipo do SINJ-DF no cabeçalho da página 1 (elemento de interface, não transcrito).
 - **Transcrição anterior:** o guia "Rotina que Gera Resultado" tinha uma transcrição deste mesmo PDF (13/10/2026), guardada no Project do guia, que esta sessão não alcança. Esta transcrição foi refeita do mesmo PDF e passa a ser a versão de referência.
 

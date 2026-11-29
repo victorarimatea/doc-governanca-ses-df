@@ -2,6 +2,28 @@
 
 ---
 
+## v1.25.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento e revisão de transcrição (Onda 2)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou a Deliberação nº 33/2021 do Colegiado de Gestão da SES-DF (SINJ-DF) e uma cópia de 2018 da Portaria SES-DF 386/2017, buscando os itens E2-01 e E2-02.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/DELIBERACAO-CGSESDF-33-2021-QUALIFICACAO-DA-REGULACAO-AMBULATORIAL.md`: qualificação do processo regulatório ambulatorial (SISREG III); DODF nº 135 de 20/07/2021; conferência sem diferença (801 palavras). Não é a Deliberação nº 33/2014 do E2-01.
+
+### Arquivos atualizados
+- `02-legislacao-distrital/PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE.md`: v1.0 → v1.1; observação sobre o Anexo III.A, conferido no fac-símile do DODF nº 148/2017 (só traz um endereço, hoje fora do ar).
+- `README.md`: v1.24.0 → v1.25.0; pasta 02 com 47 documentos.
+- `INDICE.md`: linha nova; total de 132 para 133 arquivos.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-01 e E2-02 com a situação atual.
+
+### Pendências
+- E2-01: Deliberação nº 33/2014 do Colegiado de Gestão (linha de cuidado do trauma) não localizada; procurar no SINJ-DF filtrando o ano de 2014.
+- E2-02: pedir à SES-DF (SAIS/CATES) o fluxo do Anexo III.A.
+
+---
+
 ## v1.24.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documento (Onda 2, item E2-07)
