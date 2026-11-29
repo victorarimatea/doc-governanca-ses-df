@@ -2,6 +2,27 @@
 
 ---
 
+## v1.20.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 1 do roadmap concluída)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor salvou no iPhone a página da LC distrital 840/2011 no DFLegis, portal de legislação da Casa Civil do GDF. Com ela, os 15 itens da Onda 1 estão transcritos.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES.md` (R1-15): texto compilado, 96 páginas, 57 trechos riscados, alterações até a LC 1.039/2024; conferência palavra a palavra sem diferença (29.979 palavras) e linha a linha (3.011 linhas).
+
+### Arquivos atualizados
+- `README.md`: v1.19.0 → v1.20.0; pasta 02 com 30 documentos.
+- `INDICE.md`: linha nova; total de 112 para 113 arquivos.
+- `ROADMAP-ACERVO.md`: v0.3 → v0.4; R1-15 como "Transcrita"; fonte trocada para o DFLegis.
+
+### Pendências
+- Lei 5.321/2014: trocar a fonte do Jusbrasil pelo SINJ-DF ou pelo DFLegis.
+- Classificar os documentos da Onda 1 na taxonomia, depois da validação.
+
+---
+
 ## v1.19.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documento (Onda 1 do roadmap)

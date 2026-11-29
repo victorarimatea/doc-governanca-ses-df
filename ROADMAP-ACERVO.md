@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v0.3 — 2026-11-29
+**Versão:** v0.4 — 2026-11-29
 **Mantenedor:** victorarimatea
 
 ---
@@ -57,7 +57,7 @@ Fecha a camada 1 (base legal) de A1, A3 e A4 e traz para o acervo as seis Portar
 | R1-12 | Portaria GM/MS nº 9.262/2025 — Política Nacional de Regulação em Saúde (PNR-SUS) | 2 | C1 | C1 tem uma obra principal; norma nova | `03-portarias-ministeriais/PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO.md` | Transcrita |
 | R1-13 | Portaria GM/MS nº 1.604/2023 — Política Nacional de Atenção Especializada (PNAES) | 2 | B1 | Base da Portaria SES-DF nº 632/2025 (E2-05) | `03-portarias-ministeriais/PORTARIA-GMMS-1604-2023-PNAES.md` | Transcrita |
 | R1-14 | Lei distrital nº 4.604/2011 — Conselho de Saúde do DF | 3 | A2 | Controle social no DF sem nenhuma norma | `02-legislacao-distrital/LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.md` | Transcrita |
-| R1-15 | Lei Complementar distrital nº 840/2011 — Regime jurídico dos servidores do DF | 3 | D1 | Citada por 4 obras | `02-legislacao-distrital/LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES.md` | Fonte localizada |
+| R1-15 | Lei Complementar distrital nº 840/2011 — Regime jurídico dos servidores do DF | 3 | D1 | Citada por 4 obras | `02-legislacao-distrital/LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES.md` | Transcrita |
 
 ## Fontes da Onda 1
 
@@ -79,7 +79,7 @@ Conferidas em 28/11/2026. Páginas da web são salvas em PDF pelo navegador (WOR
 | R1-12 | [Saúde Legis — Portaria GM/MS 9.262/2025](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt9262_31_12_2025.html) | DOU de 31/12/2025, Seção 1. O endereço do DOU (in.gov.br) respondeu "página não encontrada" em 29/11/2026 |
 | R1-13 | [Ministério da Saúde (SAES) — Portaria GM/MS 1.604/2023](https://www.gov.br/saude/pt-br/composicao/saes/legislacao/portaria-gm-ms-no-1-604-de-18-de-outubro-de-2023/view) | DOU de 20/10/2023, Seção 1, p. 87. O arquivo é a página do DOU impressa em PDF em 20/10/2023 (link "@@download/file" da mesma página) |
 | R1-14 | [SINJ-DF — Lei 4.604/2011](https://www.sinj.df.gov.br/sinj/Norma/68849/Lei_4604_2011.html) | Texto compilado, alterado pela Lei distrital 7.121/2022; PDF salvo pelo Victor no iPhone |
-| R1-15 | [SINJ-DF — LC 840/2011](https://www.sinj.df.gov.br/sinj/DetalhesDeNorma.aspx?id_norma=70196) | DODF nº 246, de 26/12/2011; muitas alterações posteriores |
+| R1-15 | [DFLegis (Casa Civil do GDF) — LC 840/2011](https://dflegis.df.gov.br/ato.php?p=lei-complementar-840-de-23-de-dezembro-de-2011) | DODF nº 246, de 26/12/2011; texto compilado com alterações até a LC 1.039/2024; PDF salvo pelo Victor no iPhone |
 
 ## Onda 2 — DF operacional
 

@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 112 (104 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos)
+**Total de arquivos:** 113 (105 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos)
 
 ---
 
@@ -35,12 +35,13 @@
 
 ---
 
-## 02-legislacao-distrital/ (29 documentos)
+## 02-legislacao-distrital/ (30 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
+| `LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES.md` | LC distrital 840/2011 — regime jurídico dos servidores públicos civis do DF (provimento, estágio probatório, remuneração, vantagens, licenças, afastamentos, regime disciplinar e processo disciplinar); texto compilado do DFLegis com alterações até a LC 1.039/2024 | ~3.341 |
 | `LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.md` | Lei distrital 4.604/2011 — organização, composição (32 titulares, paritário) e atribuições do Conselho de Saúde do DF; texto compilado do SINJ-DF com as alterações da Lei 7.121/2022 | ~314 |
 | `LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.md` | Lei distrital 5.321/2014 — Código de Saúde do DF (272 artigos: vigilância ambiental, epidemiológica, sanitária e de saúde do trabalhador, estabelecimentos, licença sanitária). Título III (infrações e processo administrativo) revogado pela Lei 5.547/2015; alteração mais recente anotada: Lei 6.345/2019. Fonte não oficial (Jusbrasil, cópia do texto compilado do SINJ-DF), conferida com a cópia da SEJUS-DF | ~2.933 |
 | `LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.md` | Lei Orgânica do DF (1993) — Capítulo II do Título VI (Da Saúde), arts. 204 a 216: SUS no DF, competências, saúde mental, saúde do trabalhador, Conferência, Conselho e Conselhos Regionais de Saúde (art. 215) e financiamento; texto da CLDF atualizado até a Emenda à Lei Orgânica nº 133 (08/01/2025) | ~253 |
