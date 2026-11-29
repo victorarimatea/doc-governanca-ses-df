@@ -2,7 +2,7 @@
 
 **Tipo:** D — Documento
 **ID:** D01
-**Versão:** v1.42.0 — 2026-11-29
+**Versão:** v1.43.0 — 2026-11-29
 **Visibilidade:** Público
 **Mantenedor:** victorarimatea
 
@@ -30,7 +30,7 @@ governanca-ses-df/
 ├── TAXONOMIA.md                       Taxonomia de gestão em saúde: temas, regras de classificação e de evolução, propostas e histórico (v1.1, 30 temas)
 ├── taxonomia-temas.yml                Taxonomia em formato de dados (eixos, códigos, slugs e descrições)
 ├── REVISAO-CONTROLE.md                Controle de revisão: versão, PDF-fonte, SHA-256 e vigência de cada documento (Trilha M, M-01)
-├── assets/                            Imagens recortadas dos documentos, uma pasta por id_documento (piloto da Trilha I)
+├── assets/                            Imagens com informação dos documentos, uma pasta por id_documento (critério de guarda da Trilha I)
 ├── 01-legislacao-federal/             Leis e decretos federais (25 documentos)
 ├── 02-legislacao-distrital/           Legislação e portarias distritais (51 documentos)
 ├── 03-portarias-ministeriais/         Portarias GM/MS e SAES/MS, portarias de consolidação e resoluções da CIT e do CNS (28 documentos)

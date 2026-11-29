@@ -11,7 +11,7 @@ status_documental: Vigente — texto compilado do Saúde Legis em 29/11/2026, co
 arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0005_03_10_2017.html
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.0'
+versao_transcricao: '1.1'
 temas: [vigilancia-em-saude, seguranca-do-paciente, atencao-materna-e-infantil]
 ---
 
@@ -30,7 +30,7 @@ temas: [vigilancia-em-saude, seguranca-do-paciente, atencao-materna-e-infantil]
 | Número de Páginas | 1612 |
 | Nome do Arquivo Original | PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.pdf |
 | Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0005_03_10_2017.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -43,7 +43,7 @@ temas: [vigilancia-em-saude, seguranca-do-paciente, atencao-materna-e-infantil]
 - **HTML malformado:** a página abre uma tabela que não fecha e contém o restante do documento. Os parágrafos, tabelas e quadros dentro dela foram transcritos na ordem em que aparecem, como o navegador os exibe.
 - **Texto compilado:** 31.997 trechos riscados; alterações anotadas até 21/09/2026.
 - **Tabelas:** 393 tabelas em Markdown.
-- **Imagens:** 12 imagens de conteúdo (entre elas prt11685_03_07_2026_img1 a img4, da Portaria GM/MS nº 11.685/2026, e figuras de anexos) não foram transcritas nesta versão (pendência de leitura visual). Brasão no topo (não transcrito).
+- **Imagens (v1.1, Trilha I, 29/11/2026):** 12 imagem(ns) de conteúdo baixada(s) do Saúde Legis no formato original e guardada(s) em `assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/` (3052 KB), ligada(s) ao marcador. Texto da figura transcrito por leitura visual em 7; nas demais (5), formulários e quadros extensos, a leitura visual fica pendente na Trilha I. Trechos lidos de imagem ficam fora da conferência palavra a palavra. Brasão no topo (não guardado).
 - **Conferência:** palavra a palavra, 940.607 palavras na transcrição; diferenças residuais de 8 palavras no PDF e 3 na transcrição (linhas de sublinhado quebradas e um cabeçalho de tabela repetido na quebra de página).
 
 ---
@@ -23778,19 +23778,59 @@ III - para testagem e liberação de bolsas de sangue (malária, NAT). Entende-s
 
 FIGURA I. Algoritmo para testagem e liberação de bolsas de sangue (anti-HTLVI/II, sífilis e doença de Chagas). (Redação dada pela PRT GM/MS n° 11.685 de 02.07.2026)
 
-> [Imagem identificada — arquivo pRT11685_03_07_2026_img1.jpg; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo pRT11685_03_07_2026_img1.jpg; texto da figura transcrito por leitura visual abaixo]
+
+![Figura I — Algoritmo para testagem e liberação de bolsas de sangue (anti-HTLV I/II, sífilis e doença de Chagas)](../assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/figura-1.jpg)
+
+_Texto da figura (fluxograma, na ordem do fluxo):_
+
+- Teste inicial para cada uma das infecções transmissíveis pelo sangue — Art. 134
+  - REAGENTE → Repita em duplicata o teste inicial
+    - REAGENTE em uma ou ambas as duplicatas → Descarte a bolsa → Convoque o doador para nova amostra → Desencadeie se necessário, a investigação de soroconversão do doador (retrovigilância) — Art. 138 → FIM
+    - NÃO REAGENTE em ambas as duplicatas → Libere a bolsa → Avalie a necessidade de investigar as causas de falso positivo na triagem inicial → FIM
+  - NÃO REAGENTE → Libere a bolsa → FIM
 
 FIGURA II. Algoritmo para testagem e liberação de bolsas de sangue (HIV, HCV e HBV - testes sorológicos e NAT). (Página 1) (Redação dada pela PRT GM/MS n° 11.685 de 02.07.2026)
 
-> [Imagem identificada — arquivo prt11685_03_07_2026_img2.jpg; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prt11685_03_07_2026_img2.jpg; texto da figura transcrito por leitura visual abaixo]
+
+![Figura II — Algoritmo para testagem e liberação de bolsas de sangue (HIV, HCV e HBV), página 1](../assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/figura-2.jpg)
+
+_Texto da figura (fluxograma, na ordem do fluxo; textos cortados como estão na imagem):_
+
+- Teste inicial para HIV, HCV e HBV — Art. 134
+  - Testes sorológicos REAGENTES (positivo → Repita em duplicata o teste inicial
+    - REAGENTE em uma ou → Descarte a bolsa → Convoque o doador para nova amostra → Desencadeie se necessário, a investigação de soroconversão do — Art. 138 → FIM
+    - NÃO REAGENTE em → Libere a bolsa → Avalie a necessidade de investigar as causas de falso → FIM
+  - Testes sorológicos REAGENTES (positivo → 1
+  - Testes sorológicos NÃO REAGENTES (negativo) e NAT → 2
+  - Ambos os testes NÃO REAGENTES (negativo) → Libere a bolsa → FIM
 
 FIGURA II. Algoritmo para testagem e liberação de bolsas de sangue (HIV, HCV e HBV - testes sorológicos e NAT). (Página 2) (Redação dada pela PRT GM/MS n° 11.685 de 02.07.2026)
 
-> [Imagem identificada — arquivo prt11685_03_07_2026_img3.jpg; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prt11685_03_07_2026_img3.jpg; texto da figura transcrito por leitura visual abaixo]
+
+![Figura II — Algoritmo para testagem e liberação de bolsas de sangue (HIV, HCV e HBV), página 2](../assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/figura-3.jpg)
+
+_Texto da figura (fluxograma, na ordem do fluxo):_
+
+- 1 → Descarte a bolsa → Convoque o doador para nova amostra e/ou orientação
+- 2 → Descarte a bolsa → Repita em duplicata o teste sorológico inicial
+  - NÃO REAGENTE em ambas as duplicatas → Convoque o doador para nova amostra e/ou orientação
+  - REAGENTE em uma ou ambas as duplicatas → Convoque o doador para nova amostra e/ou orientação
+- Convoque o doador para nova amostra e/ou orientação → Desencadeie , se necessário, a investigação de soroconversão do doador (retrovigilância) — Art. 139 → FIM
 
 FIGURA III. Algoritmo para testagem e liberação de bolsas de sangue (malária - NAT) (Redação dada pela PRT GM/MS n° 11.685 de 02.07.2026)
 
-> [Imagem identificada — arquivo prt11685_03_07_2026_img4.jpg; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prt11685_03_07_2026_img4.jpg; texto da figura transcrito por leitura visual abaixo]
+
+![Figura III — Algoritmo para testagem e liberação de bolsas de sangue (malária - NAT)](../assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/figura-4.jpg)
+
+_Texto da figura (fluxograma, na ordem do fluxo):_
+
+- Teste inicial para malária (NAT) — Art. 134
+  - POSITIVO → Descartar a bolsa → Convocar o doador para nova amostra e/ou orientar → Desencadear, se necessário, a investigação de soroconversão do doador (retrovigilância) — Art. 138 → FIM
+  - NEGATIVO → Liberar a bolsa → FIM
 
 ### ANEXO 6 DO ANEXO IV-B
 
@@ -25441,7 +25481,39 @@ Quadro - Áreas metropolitanas priorizadas
 
 ### ANEXO XVII — GRÁFICO: ÍNDICE* PARA ACIDENTES DE TRÂNSITO - CIDADES E AGLOMERADOS URBANOS PRIORIZADOS - BRASIL, 1998. (Origem: PRT MS/GM 344/2002, Anexo 3)
 
-> [Imagem identificada — arquivo prc0005_03_10_2017_37492-2.jpg; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0005_03_10_2017_37492-2.jpg; texto da figura transcrito por leitura visual abaixo]
+
+![Índice para acidentes de trânsito - cidades e aglomerados urbanos priorizados - Brasil, 1998](../assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/grafico-1.jpg)
+
+_Texto do gráfico (título e rótulos de dados; eixo de 0 a 25):_ Índice* para Acidentes de Trânsito - Cidades e Aglomerados Urbanos Priorizados - Brasil, 1998.
+
+| Cidade | Índice* |
+|---|---|
+| Macapá** | 12,67 |
+| Florianópolis*** | 12,77 |
+| Vitória*** | 13,06 |
+| Cabo Frio*** | 13,45 |
+| Recife*** | 13,48 |
+| Ribeirão Preto*** | 13,54 |
+| Blumenau*** | 13,57 |
+| Criciúma*** | 13,87 |
+| Joinville*** | 13,98 |
+| Maringá*** | 13,98 |
+| Brasília*** | 14,23 |
+| Goiânia*** | 14,81 |
+| Curitiba*** | 14,85 |
+| Belo Horizonte*** | 15,16 |
+| Caruaru*** | 15,64 |
+| Porto Velho** | 15,68 |
+| S.J.dos Campos*** | 16,28 |
+| Londrina*** | 16,88 |
+| Limeira*** | 17,1 |
+| Itajaí*** | 17,4 |
+| Maceió*** | 18,06 |
+| Rio de Janeiro*** | 18,29 |
+| Cascavel *** | 19,54 |
+| São Paulo*** | 20,71 |
+| Boa Vista** | 21,74 |
 
 *Índice – composto pelos indicadores; freqüência de óbitos, coeficiente de mortalidade proporcional para acidentes de transporte.
 
@@ -28453,7 +28525,11 @@ De acordo com o composto químico a utilizar e em função da vazão do sistema,
 
 FÓRMULA DA CONCENTRAÇÃO RECOMENDADA DE ÍON FLUORETO NAS ÁGUAS DE ABASTECIMENTO PÚBLICO (Origem: PRT MS/GM 635/1975, Anexo 2)
 
-> [Imagem identificada — arquivo prc0005_03_10_2017_249594-2.png; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0005_03_10_2017_249594-2.png; texto da figura transcrito por leitura visual abaixo]
+
+![Fórmula da concentração recomendada de íon fluoreto](../assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/figura-5.png)
+
+_Texto da figura:_ C = 22,2 / E
 
 onde
 
@@ -28465,7 +28541,11 @@ T = média de Temperaturas máximas diárias observadas durante um período mín
 
 FIGURA (Origem: PRT MS/GM 635/1975, Anexo 3)
 
-> [Imagem identificada — arquivo prc0005_03_10_2017_251440-2.png; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0005_03_10_2017_251440-2.png; texto da figura transcrito por leitura visual abaixo]
+
+![Aparelho de destilação direta](../assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/figura-6.png)
+
+_Texto da figura (rótulos):_ TUBO DE CONEXÃO DE 12 mm · JUNTAS [símbolo de junta esmerilhada] 24/40 · TERMOMETRO · ADAPTADOR · JUNTA [símbolo de junta esmerilhada] 24/40 · CONDENSADOR · FRASCO DE DESTILAÇÃO DE 1 LITRO · BUNSEN · FRASCO VOLUMÉTRICO DE 300 mm · APARELHO DE DESTILAÇÃO DIRETA
 
 ~~ANEXO XXII~~
 
@@ -32539,11 +32619,15 @@ Competência: UF:
 
 ### ANEXO LVIII — CALENDÁRIO NACIONAL DE VACINAÇÃO (Origem: PRT MS/GM 1533/2016, Anexo 1)
 
-> [Imagem identificada — arquivo prc0005_03_10_2017_240127-2.png; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0005_03_10_2017_240127-2.png; texto da figura pendente de leitura visual (Trilha I)]
+
+![Calendário Nacional de Vacinação](../assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/tabela-1.png)
 
 ### ANEXO LIX — CALENDÁRIO NACIONAL DE VACINAÇÃO DOS POVOS INDÍGENAS (Origem: PRT MS/GM 1533/2016, Anexo 2)
 
-> [Imagem identificada — arquivo prc0005_03_10_2017_240128-2.png; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0005_03_10_2017_240128-2.png; texto da figura pendente de leitura visual (Trilha I)]
+
+![Calendário Nacional de Vacinação dos Povos Indígenas](../assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/tabela-2.png)
 
 ### ANEXO LX — CAMPANHAS NACIONAIS DE VACINAÇÃO (Origem: PRT MS/GM 1533/2016, Anexo 3)
 
@@ -36443,7 +36527,9 @@ Obs: Os gestores deverão descontar do número de hospitais elegíveis os já ha
 
 ~~MODELO DE CUPOM VINCULADO DO AQUI TEM FARMÁCIA POPULAR~~ (Revogado pela PRT GM/MS n° 12.091 de 11.08.2026)
 
-> [Imagem identificada — arquivo prc0005_03_10_2017_37580-2.jpg; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0005_03_10_2017_37580-2.jpg; texto da figura pendente de leitura visual (Trilha I)]
+
+![Modelo de cupom vinculado do Aqui Tem Farmácia Popular (revogado)](../assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/figura-7.jpg)
 
 ~~ANEXO 6 DO ANEXO LXXVII~~
 
@@ -44251,11 +44337,15 @@ Para a adequada assistência à mulher e ao recém-nascido no momento do parto, 
 
 ### ANEXO LXXXIII — FICHA DE REGISTRO DIÁRIO DOS ATENDIMENTOS DAS GESTANTES DO SISPRENATAL E IDENTIFICAÇÃO DA GESTANTE (Origem: PRT MS/GM 570/2000, Anexo 1)
 
-> [Imagem identificada — arquivo prc0005_03_10_2017_37613-2.png; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0005_03_10_2017_37613-2.png; texto da figura pendente de leitura visual (Trilha I)]
+
+![Ficha de cadastramento da gestante (SISPRENATAL)](../assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/figura-8.png)
 
 ### ANEXO LXXXIV — FICHA DE REGISTRO DIÁRIO DOS ATENDIMENTOS DAS GESTANTES DO SISPRENATAL(Origem: PRT MS/GM570/2000,Anexo 2)
 
-> [Imagem identificada — arquivo prc0005_03_10_2017_37614-2_0000.jpg; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0005_03_10_2017_37614-2_0000.jpg; texto da figura pendente de leitura visual (Trilha I)]
+
+![Ficha de registro diário dos atendimentos das gestantes no SISPRENATAL](../assets/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS/figura-9.jpg)
 
 ### ANEXO LXXXV — QUANTITATIVO DE CENTROS DE REFERÊNCIA EM TRATAMENTO DA DOR CRÔNICA - POR ESTADO (Origem: PRT MS/GM 1319/2002, Anexo 1)
 

@@ -2,6 +2,23 @@
 
 ---
 
+## v1.43.0 — 2026-11-29
+
+**Tipo de alteração:** Trilha I — critério de guarda de imagens (opção 2) aplicado; pendências P-07, P-08 e P-22 resolvidas
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor aprovou a opção 2 da avaliação do piloto de imagens (guardar só imagens com informação e transcrever o texto das figuras), aprovou o PR #3 e mandou incluir no acervo as portarias candidatas e o documento N81 do IMDRF.
+
+### Alterações
+- `08-documentos-tecnicos/RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.md` v1.2: 120 fotos e elementos ilustrativos retirados de `assets/` (3,4 MB), com o marcador mantido e anotado; ficam 205 recortes de gráfico e 31 imagens com informação (telas de sistemas e painéis, mapas, quadros, documentos, notícias e peças com texto).
+- Portarias de Consolidação GM/MS 2, 3, 4 e 5/2017 v1.1: as 18 imagens de conteúdo baixadas do Saúde Legis e guardadas em `assets/`; texto transcrito por leitura visual em 8 (quatro fluxogramas de testagem de bolsas de sangue, a etiqueta de transporte de órgãos, o gráfico de acidentes de trânsito de 1998, a fórmula do fluoreto e o aparelho de destilação); os 10 formulários e quadros extensos ficam para a leitura visual da Trilha I (I-04).
+- `07-instrumentos-planejamento/PAS-SESDF-2026.md` v2.2: texto das nove etapas da Figura 1 em tabela abaixo da imagem.
+- `assets/`: de 374 arquivos e 10,8 MB para 272 arquivos e 12,3 MB (entraram 5,1 MB das Portarias de Consolidação). O histórico do Git continua com as fotos retiradas.
+- Skill de transcrição: a v1.11 já estava salva; proposta a v1.12 com o critério de guarda de imagens e o histórico reordenado (cartão mostrado ao Victor).
+- Roadmap v1.7: I-01 e I-03 concluídos; I-04 novo (leituras visuais pendentes); P-07, P-08 e P-22 resolvidas (PR #3 mesclado); P-13 corrigida (as cinco portarias são da SES-DF, não do Ministério) e aprovada, aguardando a forma de obtenção; P-14 aprovada, aguardando o PDF; P-20 com a decisão de onde guardar as anotações.
+
+---
+
 ## v1.42.0 — 2026-11-29
 
 **Tipo de alteração:** Taxonomia v1.1 aprovada, revisão de classificação (M-06) e Resolução CIT nº 5/2026 (P-02)

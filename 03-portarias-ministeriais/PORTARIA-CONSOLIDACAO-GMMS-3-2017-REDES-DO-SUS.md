@@ -11,7 +11,7 @@ status_documental: Vigente — texto compilado do Saúde Legis em 29/11/2026, co
 arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0003_03_10_2017.html
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.0'
+versao_transcricao: '1.1'
 temas: [urgencia-e-emergencia, atencao-hospitalar, saude-mental, atencao-materna-e-infantil]
 ---
 
@@ -30,7 +30,7 @@ temas: [urgencia-e-emergencia, atencao-hospitalar, saude-mental, atencao-materna
 | Número de Páginas | 615 |
 | Nome do Arquivo Original | PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.pdf |
 | Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0003_03_10_2017.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -41,7 +41,7 @@ temas: [urgencia-e-emergencia, atencao-hospitalar, saude-mental, atencao-materna
 - **Retirado do corpo:** advertência do topo, linha final do Saúde Legis e sumário retrátil "+ SUMÁRIO" (oculto na página).
 - **Texto compilado:** 5.364 trechos riscados (inclusive a antiga Rede Cegonha, substituída pela Rede Alyne); alterações anotadas até 14/09/2026.
 - **Tabelas:** 65 tabelas em Markdown; as de 7 colunas ou mais saíram na horizontal no PDF.
-- **Imagens:** 3 imagens de conteúdo (arquivos prc0003_03_10_2017_37321-2.png, 37322-2.png e 37557-2.jpg) não foram transcritas nesta versão (pendência de leitura visual). Brasão no topo (não transcrito).
+- **Imagens (v1.1, Trilha I, 29/11/2026):** 3 imagem(ns) de conteúdo baixada(s) do Saúde Legis no formato original e guardada(s) em `assets/PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS/` (1214 KB), ligada(s) ao marcador. Texto da figura transcrito por leitura visual em 0; nas demais (3), formulários e quadros extensos, a leitura visual fica pendente na Trilha I. Trechos lidos de imagem ficam fora da conferência palavra a palavra. Brasão no topo (não guardado).
 - **Conferência:** palavra a palavra, 362.388 palavras na transcrição; diferenças residuais de 7 palavras no PDF e 12 na transcrição, todas em cadeias muito longas (códigos alfanuméricos e linhas de sublinhado) que o PDF quebrou no fim da linha.
 
 ---
@@ -10525,7 +10525,9 @@ PADRONIZAÇÃO VISUAL E GRAFISMO DO CAPACETE (Origem: PRT MS/GM 2971/2008, Anexo
 
 PADRONIZAÇÃO VISUAL E GRAFISMO DO CAPACETE
 
-> [Imagem identificada — arquivo prc0003_03_10_2017_37321-2.png; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0003_03_10_2017_37321-2.png; texto da figura pendente de leitura visual (Trilha I)]
+
+![Padronização visual e grafismo do capacete](../assets/PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS/figura-1.png)
 
 ### ANEXO 6 DO ANEXO III
 
@@ -10533,7 +10535,9 @@ PADRONIZAÇÃO VISUAL E GRAFISMO DA MOTOCICLETA (Origem: PRT MS/GM 2971/2008, An
 
 PADRONIZAÇÃO VISUAL E GRAFISMO DA MOTOCICLETA
 
-> [Imagem identificada — arquivo prc0003_03_10_2017_37322-2.png; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0003_03_10_2017_37322-2.png; texto da figura pendente de leitura visual (Trilha I)]
+
+![Padronização visual e grafismo da motocicleta](../assets/PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS/figura-2.png)
 
 ### ANEXO 7 DO ANEXO III
 
@@ -21848,7 +21852,9 @@ O Centro deve contar com Banco de Sangue nas 24 horas do dia, próprio ou por me
 
 RELATÓRIO DE AVALIAÇÃO E ACOMPANHAMENTO DE CENTRO DE ALTA COMPLEXIDADE EM ASSISTÊNCIA A QUEIMADOS (Origem: PRT MS/GM 1273/2000, Anexo 3)
 
-> [Imagem identificada — arquivo prc0003_03_10_2017_37557-2.jpg; conteúdo em imagem não transcrito nesta versão]
+> [Imagem identificada — arquivo prc0003_03_10_2017_37557-2.jpg; texto da figura pendente de leitura visual (Trilha I)]
+
+![Relatório de avaliação e acompanhamento de Centro de Alta Complexidade em Assistência a Queimados](../assets/PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS/figura-3.jpg)
 
 ### ANEXO 4 DO ANEXO VIII
 
