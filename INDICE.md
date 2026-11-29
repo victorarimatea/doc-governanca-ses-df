@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 136 (128 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos)
+**Total de arquivos:** 137 (129 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos)
 
 ---
 
@@ -194,13 +194,14 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 08-documentos-tecnicos/ (1 documento)
+## 08-documentos-tecnicos/ (2 documentos)
 
 Documentos técnicos e de pauta, sem força normativa, guardados pelo valor histórico ou interpretativo.
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
 | `INFORME-CIT-RENASES-2012-OFICINA-TRIPARTITE.md` | Informe RENASES (pauta da CIT, fev/2012) — recomendações da oficina tripartite para a 1ª versão | ~90 |
+| `PLANO-ACAO-REGIONAL-RUE-SESDF-2018.md` | Plano de Ação Regional da Rede de Atenção às Urgências e Emergências do DF (SES-DF, 2018; ações 2018-2022) — diagnóstico, componentes da RUE, linhas de cuidado e Quadros 1 a 19 de ações | ~2022 |
 
 ---
 

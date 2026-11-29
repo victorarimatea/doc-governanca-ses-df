@@ -2,6 +2,27 @@
 
 ---
 
+## v1.27.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 2, E2-11)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor pediu a transcrição do Plano de Ação Regional da RUE localizado no portal da SES-DF.
+
+### Arquivos incluídos
+- `08-documentos-tecnicos/PLANO-ACAO-REGIONAL-RUE-SESDF-2018.md`: Plano de Ação Regional da Rede de Atenção às Urgências e Emergências do DF (2018), 119 páginas. Conversão Revisada: Figura 2 (tabela em imagem) e Gráfico 3 (setores em imagem) por leitura visual; Tabela 1 reconstruída das células coloridas; Gráficos 1, 2 e 4 com os rótulos de dados em tabelas. Conferência palavra a palavra: 29.185 palavras do PDF presentes, salvo os 27 valores das escalas dos eixos.
+
+### Arquivos atualizados
+- `README.md`: v1.26.0 → v1.27.0; pasta 08 com 2 documentos.
+- `INDICE.md`: 1 linha nova; total de 136 para 137 arquivos.
+- `ROADMAP-ACERVO.md`: R2-01 com o E2-11.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-11 transcrito.
+
+### Pendências
+- E2-11: registrar o endereço exato do PDF no portal da SES-DF; procurar o PAR com vigência 2023-2026.
+
+---
+
 ## v1.26.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documentos (Onda 2, item R2-07) e situação de E2-11 e E2-17
