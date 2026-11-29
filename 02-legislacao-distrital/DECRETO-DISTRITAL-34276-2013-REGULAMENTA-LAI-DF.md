@@ -42,7 +42,7 @@ versao_transcricao: '1.0'
 - **Texto riscado:** 1 trecho(s) riscado(s) na página.
 - **Notas de alteração no texto:** DECRETO Nº 36.690, DE 24 DE AGOSTO DE 2015.
 - **Alterações registradas na ficha do DFLegis:** DECRETO Nº 36.690, DE 24 DE AGOSTO DE 2015.
-- **Conferência:** palavra a palavra. o PDF (sem o cabeçalho e a frase final do portal) e a transcrição têm o mesmo número de palavras (7.102). sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o cabeçalho e a frase final do portal) e a transcrição têm o mesmo número de palavras (7.102), sem nenhuma faltando ou sobrando.
 
 ---
 

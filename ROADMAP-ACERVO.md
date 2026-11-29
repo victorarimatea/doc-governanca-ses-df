@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v1.1 — 2026-11-29
+**Versão:** v1.3 — 2026-11-29
 **Mantenedor:** victorarimatea
 
 ---
@@ -123,17 +123,17 @@ Completa os temas com cobertura fraca e acrescenta normas transversais de gestã
 
 | ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
 |---|---|---|---|---|---|---|
-| R4-01 | Lei nº 14.510/2022 — Telessaúde na Lei nº 8.080/1990 | 1 | F1 | Base legal atual da telessaúde | `01-legislacao-federal/LEI-FEDERAL-14510-2022-TELESSAUDE.md` | Identificada |
-| R4-02 | Lei nº 10.216/2001 — Proteção e direitos das pessoas com transtornos mentais | 1 | B3 | B3 tem uma obra | `01-legislacao-federal/LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA.md` | Identificada |
-| R4-03 | Lei nº 6.259/1975 — Vigilância epidemiológica e notificação compulsória | 1 | B5 | B5 tem uma obra | `01-legislacao-federal/LEI-FEDERAL-6259-1975-VIGILANCIA-EPIDEMIOLOGICA.md` | Identificada |
-| R4-04 | Portaria GM/MS nº 529/2013 — Programa Nacional de Segurança do Paciente | 2 | E4 | E4 tem duas obras | `03-portarias-ministeriais/PORTARIA-GMMS-529-2013-SEGURANCA-DO-PACIENTE.md` | Identificada; conferir consolidação |
-| R4-05 | Resolução CNS nº 338/2004 — Política Nacional de Assistência Farmacêutica | 2 | B4 | B4 tem uma obra | `03-portarias-ministeriais/RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA.md` | Identificada |
-| R4-06 | Lei nº 14.063/2020 — Assinaturas eletrônicas | 1 | E2 | Citada por 3 obras | `01-legislacao-federal/LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS.md` | Identificada |
-| R4-07 | Lei nº 14.133/2021 — Licitações e contratos administrativos | 1 | A6 | Citada por 3 obras | `01-legislacao-federal/LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.md` | Identificada |
-| R4-08 | Lei nº 13.460/2017 — Direitos do usuário dos serviços públicos | 1 | F3 | Ouvidoria e participação do usuário | `01-legislacao-federal/LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS.md` | Identificada |
-| R4-09 | Plano Plurianual 2024-2027 do DF — programa da saúde | 5 | A3 | Liga o PDS e a PAS ao orçamento | `07-instrumentos-planejamento/PPA-DF-2024-2027-SAUDE.md` | Localizar; número da lei a confirmar |
-| R4-10 | Relatório Anual de Gestão da SES-DF mais recente | 5 | A3 | Fecha o ciclo PDS, PAS e RAG | `07-instrumentos-planejamento/RAG-SESDF-2025.md` | Localizar |
-| R4-11 | Atos que alteram normas da Onda 3 e não estão incorporados ao texto: RDC ANVISA nº 307/2002, 51/2011 e 920/2024 (RDC 50/2002); RDC nº 26/2012 e 137/2017 (RDC 7/2010); Resolução CFM nº 2.448/2025 e a decisão do Processo nº 1017752-74.2026.4.01.3400 (Res. CFM 2.147/2016); Resoluções CFM nº 2.132/2015 e 2.139/2016 (Res. CFM 2.110/2014) | 4 | B1, C3, D4 | As fontes usadas trazem a redação original (Saúde Legis) ou só anotam a alteração | uma transcrição por ato, nas pastas `04-resolucoes-anvisa/` e `03-resolucoes-cfm/` | Concluída em 29/11/2026: RDC 7/2010 refeita do texto compilado da AnvisaLegis (v2.0); transcritas as RDC 26/2012, 137/2017, 307/2002, 51/2011 e 920/2024 e as Resoluções CFM 2.448/2025, 2.132/2015 e 2.139/2016. RDC 50/2002 refeita do texto compilado da AnvisaLegis (v2.0) no mesmo dia, depois que o Victor enviou a página impressa pelo iPhone e a busca do portal revelou o registro `seqAto=002`. Sem acesso: o texto da decisão judicial (consulta restrita às partes do processo); as RDC nº 918/2024 e nº 38/2008, que também alteram a RDC 50/2002, não estão no acervo |
+| R4-01 | Lei nº 14.510/2022 — Telessaúde na Lei nº 8.080/1990 | 1 | F1 | Base legal atual da telessaúde | `01-legislacao-federal/LEI-FEDERAL-14510-2022-TELESSAUDE.md` | Transcrita em 29/11/2026 (Planalto) |
+| R4-02 | Lei nº 10.216/2001 — Proteção e direitos das pessoas com transtornos mentais | 1 | B3 | B3 tem uma obra | `01-legislacao-federal/LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA.md` | Transcrita em 29/11/2026 (Planalto) |
+| R4-03 | Lei nº 6.259/1975 — Vigilância epidemiológica e notificação compulsória | 1 | B5 | B5 tem uma obra | `01-legislacao-federal/LEI-FEDERAL-6259-1975-VIGILANCIA-EPIDEMIOLOGICA.md` | Transcrita em 29/11/2026 (Planalto) |
+| R4-04 | Portaria GM/MS nº 529/2013 — Programa Nacional de Segurança do Paciente | 2 | E4 | E4 tem duas obras | `03-portarias-ministeriais/PORTARIA-GMMS-529-2013-SEGURANCA-DO-PACIENTE.md` | Coberta, sem transcrição à parte: revogada por consolidação pela Portaria de Consolidação GM/MS nº 5/2017 (art. 864, XIX); o texto do PNSP está nos arts. 157 a 166 dela, já no acervo |
+| R4-05 | Resolução CNS nº 338/2004 — Política Nacional de Assistência Farmacêutica | 2 | B4 | B4 tem uma obra | `03-portarias-ministeriais/RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA.md` | Transcrita em 29/11/2026 (Saúde Legis) |
+| R4-06 | Lei nº 14.063/2020 — Assinaturas eletrônicas | 1 | E2 | Citada por 3 obras | `01-legislacao-federal/LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS.md` | Transcrita em 29/11/2026 (Planalto) |
+| R4-07 | Lei nº 14.133/2021 — Licitações e contratos administrativos | 1 | A6 | Citada por 3 obras | `01-legislacao-federal/LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.md` | Transcrita em 29/11/2026 (Planalto; texto compilado até a Lei 15.471/2026) |
+| R4-08 | Lei nº 13.460/2017 — Direitos do usuário dos serviços públicos | 1 | F3 | Ouvidoria e participação do usuário | `01-legislacao-federal/LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS.md` | Transcrita em 29/11/2026 (Planalto) |
+| R4-09 | Plano Plurianual 2024-2027 do DF — programa da saúde | 5 | A3 | Liga o PDS e a PAS ao orçamento | `07-instrumentos-planejamento/PPA-DF-2024-2027-SAUDE.md` | Transcrita em 29/11/2026, como recorte da "Lei do PPA atualizada" da SEEC (lei e Programa Temático 6202); a revisão do Decreto nº 47.723/2025 transcrita à parte (recorte do Programa 6202) |
+| R4-10 | Relatório Anual de Gestão da SES-DF mais recente | 5 | A3 | Fecha o ciclo PDS, PAS e RAG | `07-instrumentos-planejamento/RAG-SESDF-2025.md` | Em espera: o RAG 2025 foi aprovado pelo Conselho de Saúde do DF (Resolução nº 678, de 22/09/2026), mas ainda não está publicado; o mais recente publicado é o RAG 2024 (358 páginas), guardado na `00-entrada` |
+| R4-11 | Atos que alteram normas da Onda 3 e não estão incorporados ao texto: RDC ANVISA nº 307/2002, 51/2011 e 920/2024 (RDC 50/2002); RDC nº 26/2012 e 137/2017 (RDC 7/2010); Resolução CFM nº 2.448/2025 e a decisão do Processo nº 1017752-74.2026.4.01.3400 (Res. CFM 2.147/2016); Resoluções CFM nº 2.132/2015 e 2.139/2016 (Res. CFM 2.110/2014) | 4 | B1, C3, D4 | As fontes usadas trazem a redação original (Saúde Legis) ou só anotam a alteração | uma transcrição por ato, nas pastas `04-resolucoes-anvisa/` e `03-resolucoes-cfm/` | Concluída em 29/11/2026: RDC 7/2010 refeita do texto compilado da AnvisaLegis (v2.0); transcritas as RDC 26/2012, 137/2017, 307/2002, 51/2011 e 920/2024 e as Resoluções CFM 2.448/2025, 2.132/2015 e 2.139/2016. RDC 50/2002 refeita do texto compilado da AnvisaLegis (v2.0) no mesmo dia, depois que o Victor enviou a página impressa pelo iPhone e a busca do portal revelou o registro `seqAto=002`. Sem acesso: o texto da decisão judicial (consulta restrita às partes do processo); as RDC nº 918/2024 e nº 38/2008, que também alteram a RDC 50/2002, transcritas da AnvisaLegis em 29/11/2026 (pendência P-04) |
 ## Trilhas permanentes
 
 As ondas trazem normas novas. As trilhas cuidam do que já está no acervo e do que muda fora dele; não terminam, rodam em ciclos.
@@ -144,7 +144,7 @@ Garante que cada documento continue fiel à fonte, transcrito pelo padrão atual
 
 | ID | Entrega | Situação |
 |---|---|---|
-| M-01 | Controle de revisão: `REVISAO-CONTROLE.md` com uma linha por documento (versão da skill usada, data da última revisão, PDF-fonte guardado e seu SHA-256, data da última conferência de vigência, próxima revisão) e os campos `skill_versao` e `vigencia_conferida_em` no front matter | Proposta |
+| M-01 | Controle de revisão: `REVISAO-CONTROLE.md` com uma linha por documento (versão da skill usada, data da última revisão, PDF-fonte guardado e seu SHA-256, data da última conferência de vigência, próxima revisão) e os campos `skill_versao` e `vigencia_conferida_em` no front matter | Concluído em 29/11/2026: `REVISAO-CONTROLE.md`; SHA-256 calculado para os PDFs de 94 documentos guardados na `00-entrada` (166 linhas ao fim do dia) (72 documentos têm o PDF em outra pasta do Drive ou sem PDF guardado, pendência P-17). Os campos de front matter ficaram para quando a revisão for agendada (M-05) |
 | M-02 | Revisão de conformidade: refazer a conferência palavra a palavra e os pontos da skill atual, começando pelos documentos transcritos antes da v1.4 (sem conferência) e pelos sem PDF-fonte guardado (ex.: PAS 2026). Saída: relatório do lote e correções em versão nova de cada arquivo | Piloto na PAS 2026 concluído em 29/11/2026 (v2.0). Primeiro ciclo completo nas pastas 01 a 05 em 29/11/2026: 6 leis federais, 3 resoluções CFM, 6 portarias ministeriais, a Resolução de Consolidação CIT 1/2021 e a Lei distrital 7.215/2023 refeitas; front matter dos 4 documentos IMDRF corrigido (ver backlog v1.37.0 e v1.38.0) |
 | M-03 | Vigilância de vigência: conferir na fonte compilada (Planalto, AnvisaLegis para atos da ANVISA, Saúde Legis, ficha do DFLegis) se cada norma foi alterada ou revogada desde a última conferência; as consolidações do Ministério da Saúde com mais frequência | Primeiro ciclo nas RDCs em 29/11/2026: todas as 14 RDCs do acervo conferidas na AnvisaLegis (situação e publicação); RDC 7/2010, 50/2002 e 36/2013 refeitas do texto compilado; RDC 657/2022 com retificação do art. 22 registrada. Leis e decretos federais conferidos no Planalto no mesmo dia: os 13 do acervo transcritos em 29/11 já estavam em dia; os 6 mais antigos foram refeitos (LGPD e Marco Civil não marcavam o texto riscado; Lei 13.989/2020 está revogada e a versão antiga tinha metade das palavras). Segundo lote no mesmo dia: portarias ministeriais e resoluções CIT no Saúde Legis (Portarias de Consolidação GM/MS 1/2017 e SAES/MS 1/2022 trocadas pelo texto compilado; Resolução de Consolidação CIT 1/2021 com quatro atos alteradores, três transcritos); leis e decretos distritais na ficha do DFLegis (as alterações anotadas coincidem com as transcrições do SINJ-DF); IMDRF N10 e N12 seguem publicados |
 | M-04 | Vigilância temática: buscar atos novos por tema da taxonomia (DOU, DODF, portais da SES-DF, CFM e ANVISA) e propor entradas nas ondas | Proposta; depende da taxonomia validada |
@@ -170,22 +170,21 @@ Lista única do que ficou aberto, de qualquer onda ou trilha. Cada item sai daqu
 
 | ID | Pendência | Depende de | Origem |
 |---|---|---|---|
-| P-01 | Revisar e aprovar o PR #1 (`roadmap-acervo` → `main`) | Victor | v1.15.0 a v1.38.0 |
+| P-18 | Revisar e aprovar o PR #2 (ramo `pendencias-p03`, v1.39.0) | Victor | v1.39.0 |
 | P-02 | Resolução CIT nº 5/2026 (Rede Vera Coelho, Anexo I-B da Resolução de Consolidação CIT 1/2021), publicada em edição extra do DOU de 21/10/2026: não está no Saúde Legis e o portal do DOU recusou a conexão automatizada | Victor salvar a página do DOU, ou nova tentativa no Saúde Legis | v1.38.0 |
-| P-03 | Lei nº 14.510/2022 (telessaúde), que revogou a Lei 13.989/2020 | Transcrição (R4-01) | v1.37.0 |
-| P-04 | RDC ANVISA nº 918/2024 e nº 38/2008, que também alteram a RDC 50/2002 | Transcrição (AnvisaLegis) | v1.35.0 |
 | P-05 | Texto da decisão do Processo nº 1017752-74.2026.4.01.3400 (suspensão de itens da Res. CFM 2.448/2025); possível transcrição do despacho do CFM | Consulta restrita às partes; sem ação possível por ora | v1.36.0 |
 | P-06 | Normas que dependem do SINJ-DF (salvar pelo iPhone): Lei distrital 5.321/2014 (Código de Saúde, texto compilado); Instrução Normativa SES/DF 01/2023 e Portaria SES/DF 513/2022 (transcritas em maio de 2026, sem endereço exato nem conferência); vigência das portarias SES/DF transcritas do SINJ em outubro e novembro de 2026 (próximo ciclo M-03) | Victor | v1.38.0 |
 | P-07 | Avaliação do piloto de imagens (I-03), incluindo as 18 imagens não transcritas das Portarias de Consolidação 2 a 5 | Victor | v1.31.0 |
-| P-08 | Skill de transcrição: salvar os cartões v1.9 e v1.10 e incorporar os ajustes de conversor desta revisão (UTF-8 antes do conjunto declarado; quadro do Planalto; conversor de PDF do CFM; notas do DFLegis; aspas 0x91/0x92 do Saúde Legis; texto compilado do Saúde Legis e da AnvisaLegis) | Victor aprovar a proposta da skill | v1.9 e v1.10; v1.33.0 a v1.38.0 |
-| P-09 | Controle de revisão (M-01), vigilância temática (M-04) e agendamento (M-05) | M-01 primeiro; M-04 depende da taxonomia validada | v1.0 do roadmap |
+| P-08 | Skill de transcrição v1.11 (AnvisaLegis, Saúde Legis compilado ou não, PDFs do CFM, codificação das páginas, sinais de problema nas transcrições antigas, número da linha de conferência): proposta mostrada em 29/11/2026 | Victor salvar o cartão da proposta | v1.33.0 a v1.39.0 |
+| P-09 | Vigilância temática (M-04) e agendamento da revisão (M-05) | M-04 depende da taxonomia validada; M-05, da aprovação do Victor para a tarefa agendada | v1.0 do roadmap |
 | P-10 | Validação da taxonomia de temas | Victor | v1.0 do roadmap |
 | P-11 | Fila E2: Deliberação CGSES 33/2014, fluxo, E2-03, E2-04, E2-16, E2-12 (contrato) e E2-17 (protocolo) | Fontes indicadas pelo Victor | v1.21.0; Fase 9 do WORKFLOW |
-| P-12 | Plano de Ação Regional da RUE 2023–2026 e endereço exato do PAR 2018 | Localizar | v1.25.0 |
+| P-12 | Plano de Ação Regional da RUE 2023–2026, citado no PDS 2024-2027: não está publicado nos portais da SES-DF (busca de 29/11/2026). O endereço exato do PAR 2018 foi achado e registrado | Victor pedir o arquivo à área da RUE ou ao Grupo Condutor Distrital | v1.25.0 |
 | P-13 | Portarias candidatas: GM/MS 269/2024, 47/2014, 773/2018, 132/2020 e 365/2024 | Decidir entrada na Onda 4 | v1.22.0 |
 | P-14 | Documento IMDRF/SaMD WG/N81 FINAL:2025 (caracterização de risco de software médico), que complementa o N12 | Decidir entrada na Onda 4 | v1.38.0 |
-| P-15 | Abas do painel do guia e linha desatualizada da Fase 3 do `WORKFLOW-ESPECIFICACAO.md` | Revisão documental | sessões anteriores |
-| P-16 | Itens identificados da Onda 4 (R4-01 a R4-10) | Ordem da Onda 4 | v1.0 do roadmap |
+| P-15 | Abas do painel do guia (a linha desatualizada da Fase 3 do `WORKFLOW-ESPECIFICACAO.md` foi corrigida em 29/11/2026) | Victor dizer quais abas e de qual painel | sessões anteriores |
+| P-16 | R4-10: transcrever o RAG 2024 (358 páginas, já publicado) ou esperar a publicação do RAG 2025 (aprovado pelo CSDF em 22/09/2026) | Victor decidir | v1.0 do roadmap |
+| P-17 | SHA-256 dos PDFs-fonte guardados fora da `00-entrada` (72 documentos, a maioria na pasta da base normativa no Drive) e PDF-fonte dos que não têm | Conectar a pasta "PROJETO - BASE NORMATIVA E DOCUMENTAL" à sessão, ou mover os PDFs para a `00-entrada` | v1.39.0 |
 
 ---
 

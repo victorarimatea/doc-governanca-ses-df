@@ -41,7 +41,7 @@ versao_transcricao: '1.0'
 - **Retirado do corpo:** rodapé de impressão de cada página (endereço da norma no SINJ-DF, data e hora, "Página N de 19"), duas imagens de interface na página 1 e a indicação "(Legislação Correlata - Portaria 365 de 15/08/2024)", que a página põe ao lado do título do Anexo II (regra 8 do §SINJ). Nenhum trecho riscado.
 - **Método:** extração caractere a caractere com PyMuPDF (`get_text("rawdict")`); parágrafo novo pelo espaço entre linhas; na quebra de página, alínea, inciso, artigo ou parágrafo que começa a página abre parágrafo novo, e linha terminada em " -" continua na seguinte. Na página, rótulo e nome de CAPÍTULO, Seção e ANEXO ficam colados; foram separados com travessão em títulos `####`, `#####` e `###` (D11). Sem marcadores de página.
 - **Como na fonte:** dois artigos numerados como 38 ("Fica revogada a Portaria nº 182, de 01 de junho de 2023" e "Esta Portaria entra em vigor na data de sua publicação"); no Anexo II, duas alíneas "h" no subgrupo gestor; no Anexo V, a última alínea do subgrupo assistencial repete a Região Centro Sul; siglas GVDANT e GVDANTPS para a mesma gerência; "Distritail" no Anexo VI.
-- **Conferência:** palavra a palavra. o PDF (sem rodapé. frase final e legislação correlata) e a transcrição têm 6.093 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem rodapé, frase final e legislação correlata) e a transcrição têm 6.093 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

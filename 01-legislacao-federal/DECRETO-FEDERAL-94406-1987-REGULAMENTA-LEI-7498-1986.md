@@ -40,7 +40,7 @@ versao_transcricao: '1.0'
 - **Retirado do corpo:** quadro de topo do Planalto ("Presidência da República / Casa Civil / Subchefia para Assuntos Jurídicos"). Os links do topo ("Mensagem de veto", "Vigência", "Regulamento", "Vide …") ficam como na página.
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); a norma não tem divisão em capítulos. Sem marcadores de página.
 - **Texto compilado:** nenhum trecho riscado nem alteração anotada.
-- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo. 13 palavras) e a transcrição têm 1.804 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o quadro de topo. 13 palavras) e a transcrição têm 1.804 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

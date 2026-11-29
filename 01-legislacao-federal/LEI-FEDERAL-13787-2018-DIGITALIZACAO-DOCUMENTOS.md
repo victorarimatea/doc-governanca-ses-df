@@ -41,7 +41,7 @@ versao_transcricao: '2.0'
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); a norma não tem divisão em capítulos. Sem marcadores de página.
 - **Texto:** sem trechos riscados nem anotações de alteração.
 - **Versão 2.0:** refeita em 29/11/2026 na conferência de vigência (Trilha M, M-03), no lugar da versão 1.3. O texto foi convertido de novo da página atual, com o método e a conferência da skill vigente.
-- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo e o texto alternativo do brasão) e a transcrição têm 611 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o quadro de topo e o texto alternativo do brasão) e a transcrição têm 611 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

@@ -43,7 +43,7 @@ versao_transcricao: '3.0'
 - **Títulos com anotação:** o título do Capítulo IX aparece três vezes na página (redação original e as dadas pela Medida Provisória nº 1.317/2025 e pela Lei nº 15.352/2026), com a anotação entre o rótulo e o nome; nos títulos, a anotação ficou entre o rótulo e o travessão.
 - **Extração do PDF:** num parágrafo justificado do art. 55-A, o PDF juntou "administrativaefinanceira"; a conferência trata essas 3 palavras como iguais.
 - **Versão 3.0:** refeita em 29/11/2026 na conferência de vigência (Trilha M, M-03), no lugar da versão 2.3. A versão anterior não marcava o texto riscado da página; esta marca 61 trechos. O texto foi convertido de novo da página atual, com o método e a conferência da skill vigente.
-- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo e o texto alternativo do brasão) e a transcrição têm 16.979 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o quadro de topo e o texto alternativo do brasão) e a transcrição têm 16.979 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

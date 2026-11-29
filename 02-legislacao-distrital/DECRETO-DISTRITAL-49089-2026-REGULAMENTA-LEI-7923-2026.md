@@ -39,7 +39,7 @@ versao_transcricao: '1.0'
 - **Publicação:** DODF nº 156 - Seção I, de 24/08/2026, conforme a ficha da norma no DFLegis (situação: "Sem revogação expressa"). O título traz "(*)" e a ficha aponta a página da norma como republicada; a data de publicação é a da republicação.
 - **Retirado do corpo:** "Versão Digital", o cabeçalho "GOVERNO DO DISTRITO FEDERAL / CASA CIVIL", os botões e a frase final "Este texto não substitui o publicado no Diário Oficial do Distrito Federal.", inseridos pelo portal.
 - **Método:** cada parágrafo da página (classes do DFLegis para artigo, parágrafo, inciso, alínea, ementa, preâmbulo, assinatura) virou um parágrafo; texto riscado com `~~ ~~` (D9); Capítulo com `####`, Seção com `#####` e Subseção com `######`, com a descrição reunida por travessão (D11). Sem marcadores de página.
-- **Conferência:** palavra a palavra. o PDF (sem o cabeçalho e a frase final do portal) e a transcrição têm o mesmo número de palavras (3.519). sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o cabeçalho e a frase final do portal) e a transcrição têm o mesmo número de palavras (3.519), sem nenhuma faltando ou sobrando.
 
 ---
 

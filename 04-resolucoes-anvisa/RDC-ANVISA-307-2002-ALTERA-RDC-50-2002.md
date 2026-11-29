@@ -41,7 +41,7 @@ versao_transcricao: '1.1'
 - **Relação com a RDC nº 50/2002:** esta resolução dá nova redação às considerações e a vários itens do Regulamento Técnico da RDC nº 50/2002 (Partes I, II e III, inclusive tabelas de ambientes); as linhas pontilhadas ("..........") indicam trechos mantidos. A RDC nº 50/2002 está em `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` (versão 2.0, texto compilado da AnvisaLegis, que já incorpora estas alterações).
 - **Método:** transcrição do código HTML; PARTE com `####`, itens numerados de primeiro nível com `#####` e de segundo nível que são títulos com `######`, como na transcrição da RDC nº 50/2002 (D11) — 21 títulos. 22 tabelas em Markdown, com as células mescladas distribuídas na grade. Sem marcadores de página.
 - **Unidades:** como na RDC nº 50/2002, o Saúde Legis grafa as áreas sem o expoente ("m" por "m²"); mantido como na página.
-- **Conferência:** palavra a palavra. o PDF (sem a advertência e a linha final) e a transcrição têm 5.120 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem a advertência e a linha final) e a transcrição têm 5.120 palavras cada, sem nenhuma faltando ou sobrando.
 - **Versão 1.1 (29/11/2026):** situação e data de publicação conferidas na AnvisaLegis, onde o ato está no registro `seqAto=002`; as alterações já estão no texto compilado da RDC nº 50/2002 (versão 2.0). Texto mantido do Saúde Legis.
 
 ---

@@ -42,7 +42,7 @@ versao_transcricao: '1.0'
 - **Texto riscado:** 34 trecho(s) riscado(s) na página — o decreto inteiro aparece riscado, com a nota "(Decreto revogado(a) pelo(a) DECRETO Nº 46.855, DE 12 DE FEVEREIRO DE 2025)" no topo, transcrita como primeiro parágrafo após o título.
 - **Notas de alteração no texto:** DECRETO Nº 46.855, DE 12 DE FEVEREIRO DE 2025.
 - **Alterações registradas na ficha do DFLegis:** DECRETO Nº 46.855, DE 12 DE FEVEREIRO DE 2025.
-- **Conferência:** palavra a palavra. o PDF (sem o cabeçalho e a frase final do portal) e a transcrição têm o mesmo número de palavras (699). sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o cabeçalho e a frase final do portal) e a transcrição têm o mesmo número de palavras (699), sem nenhuma faltando ou sobrando.
 
 ---
 

@@ -42,7 +42,7 @@ versao_transcricao: '2.0'
 - **Texto compilado:** a AnvisaLegis mostra a redação vigente, com a anotação "(Redação dada pela Resolução 26/2012)" ou "(Redação dada pela Resolução 137/2017)" nos dispositivos alterados e o § 2º do art. 13 como "(Revogado pela Resolução 137/2017)". Os 5 links "Redações Anteriores", que abrem a redação antiga numa janela à parte, foram retirados do corpo. A redação original está na versão 1.0 desta transcrição (histórico do repositório), feita do Saúde Legis, e nas RDC alteradoras, transcritas à parte (`RDC-ANVISA-26-2012-ALTERA-RDC-7-2010-UTI.md` e `RDC-ANVISA-137-2017-ALTERA-ART-13-RDC-7-2010.md`).
 - **Versão 2.0:** refeita em 29/11/2026 a partir da AnvisaLegis, no lugar da versão 1.0 (redação original do Saúde Legis, sem as alterações).
 - **Método:** transcrição do código HTML; CAPÍTULO com `####` e Seção com `#####`, com o nome reunido por travessão; ANEXO com `###` (D11) — 23 títulos. Sem marcadores de página.
-- **Conferência:** palavra a palavra. o PDF e a transcrição têm 6.717 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF e a transcrição têm 6.717 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

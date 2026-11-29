@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 164 (156 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Total de arquivos:** 176 (167 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + REVISAO-CONTROLE + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -14,11 +14,12 @@
 | [`INDICE.md`](./INDICE.md) | Este arquivo | Navegação rápida |
 | [`WORKFLOW-ESPECIFICACAO.md`](./WORKFLOW-ESPECIFICACAO.md) | Especificação técnica completa do pipeline de transcrição — 10 problemas documentados, protocolo de exceção, critérios de auto-verificação | Para entender ou reproduzir o processo de transcrição |
 | [`ROADMAP-ACERVO.md`](./ROADMAP-ACERVO.md) | Objetivo do acervo, camadas que definem um tema completo e fila de 47 normas em quatro ondas | Para planejar o que pesquisar, baixar e transcrever |
+| [`REVISAO-CONTROLE.md`](./REVISAO-CONTROLE.md) | Uma linha por documento: versão, data da transcrição, versão da skill, PDF-fonte com SHA-256, data da última conferência de vigência e próxima revisão | Para saber o que está em dia e o que revisar |
 | [`backlog-versoes.md`](./backlog-versoes.md) | Histórico de versões do repositório | Rastreabilidade |
 
 ---
 
-## 01-legislacao-federal/ (19 documentos)
+## 01-legislacao-federal/ (25 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -34,6 +35,7 @@
 | `LEI-FEDERAL-13787-2018-DIGITALIZACAO-DOCUMENTOS.md` | Lei 13.787/2018 — Digitalização e guarda de prontuário de paciente (v2.0) | ~122 |
 | `LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD.md` | Lei 13.853/2019 — Altera a LGPD e cria a ANPD (v2.0) | ~490 |
 | `LEI-FEDERAL-13989-2020-TELEMEDICINA.md` | Lei 13.989/2020 — Telemedicina durante a pandemia de covid-19 (revogada pela Lei 14.510/2022; v2.0) | ~131 |
+| `LEI-FEDERAL-14510-2022-TELESSAUDE.md` | Lei 14.510/2022 — telessaúde: acrescenta o Título III-A à Lei 8.080/1990 e revoga a Lei 13.989/2020 | ~145 |
 | `LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA.md` | Lei 3.268/1957 — Conselhos de Medicina (texto compilado, alterações até a Lei 15.527/2026 e a MP 1.370/2026, inclusive o Enamed como requisito de inscrição) | ~360 |
 | `DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957.md` | Decreto 44.045/1958 — Regulamento do CFM e dos CRMs (texto compilado, reescrito em boa parte pelo Decreto 10.911/2021) | ~537 |
 | `LEI-FEDERAL-12842-2013-ATO-MEDICO.md` | Lei 12.842/2013 — Lei do Ato Médico (texto compilado, alteração da Lei 13.270/2016) | ~202 |
@@ -41,10 +43,15 @@
 | `DECRETO-FEDERAL-94406-1987-REGULAMENTA-LEI-7498-1986.md` | Decreto 94.406/1987 — Regulamenta a Lei 7.498/1986 (sem alterações) | ~279 |
 | `LEI-FEDERAL-6932-1981-RESIDENCIA-MEDICA.md` | Lei 6.932/1981 — Atividades do médico residente (texto compilado, alterações até 2026) | ~256 |
 | `LEI-FEDERAL-11788-2008-ESTAGIOS.md` | Lei 11.788/2008 — Estágio de estudantes (texto compilado, alterações até a Lei 14.913/2024) | ~274 |
+| `LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA.md` | Lei 10.216/2001 — proteção e direitos das pessoas com transtornos mentais; redireciona o modelo assistencial em saúde mental | ~150 |
+| `LEI-FEDERAL-6259-1975-VIGILANCIA-EPIDEMIOLOGICA.md` | Lei 6.259/1975 — vigilância epidemiológica, Programa Nacional de Imunizações e notificação compulsória | ~164 |
+| `LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS.md` | Lei 14.063/2020 — assinaturas eletrônicas em interações com entes públicos e em questões de saúde | ~301 |
+| `LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.md` | Lei 14.133/2021 — Lei de Licitações e Contratos Administrativos (texto compilado até a Lei 15.471/2026) | ~3297 |
+| `LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS.md` | Lei 13.460/2017 — participação, proteção e defesa dos direitos do usuário dos serviços públicos | ~382 |
 
 ---
 
-## 02-legislacao-distrital/ (50 documentos)
+## 02-legislacao-distrital/ (51 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
@@ -100,10 +107,11 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PORTARIA-SESDF-55-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO.md` | Portaria SES-DF 55/2024 — Protocolos de Acolhimento e Classificação de Risco (revogada pela Portaria 434/2024; registro histórico, texto do SINJ-DF em HTML) | ~127 |
 | `PORTARIA-SESDF-570-2020-TRANSFERENCIAS-INTER-HOSPITALARES.md` | Portaria SES-DF 570/2020 — Transferências inter-hospitalares pelo CRDF (revogada pela Portaria 839/2020) | ~104 |
 | `PORTARIA-SESDF-839-2020-REVOGA-PORTARIA-570-2020.md` | Portaria SES-DF 839/2020 — Revoga a Portaria 570/2020 | ~75 |
+| `DECRETO-DISTRITAL-47723-2025-REVISAO-PPA-SAUDE.md` | Decreto distrital 47.723/2025 — revisão do PPA 2024–2027 (recorte: alterações do Programa Temático 6202 – Saúde em Movimento) | ~382 |
 
 ---
 
-## 03-portarias-ministeriais/ (26 documentos — portarias do Ministério da Saúde, inclusive portarias de consolidação, e resoluções da Comissão Intergestores Tripartite)
+## 03-portarias-ministeriais/ (27 documentos — portarias do Ministério da Saúde, inclusive portarias de consolidação, e resoluções da Comissão Intergestores Tripartite)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -133,6 +141,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PORTARIA-GMMS-1646-2015-INSTITUI-O-CNES.md` | Portaria GM/MS 1.646/2015 — institui o CNES na forma atual, com os considerandos (revogada por consolidação; texto nos arts. 358 a 373 e 384 a 390 da Portaria de Consolidação GM/MS 1/2017) | ~301 |
 | `PORTARIA-GMMS-2022-2017-TIPO-DE-ESTABELECIMENTO-CNES.md` | Portaria GM/MS 2.022/2017, redação republicada — tipo de estabelecimento classificado pelas atividades; anexo com a justificativa, a terminologia de atividades e a tabela de tipos (revogada por consolidação; texto nos arts. 374 a 378 e no Anexo XV da Portaria de Consolidação GM/MS 1/2017) | ~221 |
 | `PORTARIA-GMMS-11211-2026-LISTA-NOTIFICACAO-COMPULSORIA.md` | Portaria GM/MS 11.211/2026 — Lista Nacional de Notificação Compulsória (nova redação do Anexo 1 do Anexo V da PRC GM/MS 4/2017, 66 itens: inclui caxumba e febre do Oropouche, retira a covid-19) e vigilância sentinela (Anexo XLIII da PRC GM/MS 5/2017). Art. 2º, I (caxumba imediata) diverge do Anexo I (semanal) | ~275 |
+| `RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA.md` | Resolução CNS 338/2004 — Política Nacional de Assistência Farmacêutica | ~132 |
 
 ---
 
@@ -163,7 +172,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 04-resolucoes-anvisa/ (14 documentos)
+## 04-resolucoes-anvisa/ (16 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -174,6 +183,8 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.md` | RDC ANVISA 53/2013 — Nova redação do art. 12 da RDC 36/2013 (prazos do NSP e do PSP); revogada pela RDC 292/2019, com a alteração mantida no texto da RDC 36/2013 | ~91 |
 | `RDC-ANVISA-657-2022-SAMD.md` | RDC ANVISA 657/2022 — SaMD (art. 22 retificado no DOU de 08/06/2022: "RDC nº 546, de 2021") | ~315 |
 | `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` | RDC ANVISA 50/2002 — Regulamento técnico de projetos físicos de estabelecimentos assistenciais de saúde (v2.0: texto compilado da AnvisaLegis, com as RDC 307/2002, 38/2008, 51/2011 e 918/2024 e as notas sobre a RDC 920/2024 e o hospital-dia; 45 tabelas e o diagrama das atribuições) | ~5866 |
+| `RDC-ANVISA-38-2008-MEDICINA-NUCLEAR-IN-VIVO.md` | RDC 38/2008 — serviços de medicina nuclear "in vivo" (altera a RDC 50/2002) | ~803 |
+| `RDC-ANVISA-918-2024-BANCOS-DE-LEITE-HUMANO.md` | RDC 918/2024 — funcionamento de bancos de leite humano (altera a RDC 50/2002) | ~705 |
 | `RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.md` | RDC ANVISA 63/2011 — Boas práticas de funcionamento dos serviços de saúde | ~439 |
 | `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md` | RDC ANVISA 7/2010 — Requisitos mínimos para funcionamento de UTI (v2.0: texto compilado da AnvisaLegis, com as RDC 26/2012 e 137/2017) | ~917 |
 | `RDC-ANVISA-26-2012-ALTERA-RDC-7-2010-UTI.md` | RDC ANVISA 26/2012 — Altera a RDC 7/2010 (equipe mínima da UTI, art. 14) | ~102 |
@@ -211,7 +222,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 07-instrumentos-planejamento/ (3 documentos + 1 nota comparativa)
+## 07-instrumentos-planejamento/ (4 documentos + 1 nota comparativa)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -219,6 +230,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PDS-SESDF-2024-2027-REVISAO-2-2025.md` | **Plano Distrital de Saúde 2024-2027 — Revisão 2/2025 (versão vigente publicada, v3.0 do controle de versões, 231 páginas)**: análise situacional, eixos, diretrizes, objetivos, metas e indicadores (capítulo V), gestão do plano; Anexos I (inclusões de 2024), II (revisão de 17 indicadores para 2025) e III (2 indicadores novos do "Agora Tem Especialistas"). Não inclui a revisão para 2026 (Deliberação nº 02/2026) | ~6900 |
 | `PDS-SESDF-2024-2027-REVISADO-2025.md` | PDS 2024-2027, rascunho de março de 2025 da versão 2.0 (230 páginas). **Substituído** pela Revisão 2/2025; guardado como registro histórico | ~6950 |
 | `PDS-SESDF-2024-2027-COMPARATIVO-VERSOES.md` | Nota comparativa (não é transcrição): versões e aprovações do PDS 2024-2027, composição da versão intermediária de maio de 2025 ("pós-aprovação do CG"), divergências entre o rascunho de março de 2025 e a Revisão 2/2025 e alterações propostas para 2026 no Catálogo de Indicadores PDS (dez/2025), com a transcrição do trecho do Catálogo | ~370 |
+| `PPA-DF-2024-2027-SAUDE.md` | PPA 2024–2027 do DF (Lei distrital 7.378/2023, texto atualizado pela SEEC até dez/2024): texto da lei e Programa Temático 6202 – Saúde em Movimento | ~1035 |
 
 > **Nota de numeração:** a categoria recebeu o número `07` (não `06`) para
 > reservar a posição correta na sequência resultante da futura correção da

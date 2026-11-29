@@ -39,7 +39,7 @@ versao_transcricao: '1.0'
 - **Publicação:** DODF nº 013 - Seção I, de 12/02/2025, conforme a ficha da norma no DFLegis (situação: "Sem revogação expressa").
 - **Retirado do corpo:** "Versão Digital", o cabeçalho "GOVERNO DO DISTRITO FEDERAL / CASA CIVIL", os botões e a frase final "Este texto não substitui o publicado no Diário Oficial do Distrito Federal.", inseridos pelo portal.
 - **Método:** cada parágrafo da página (classes do DFLegis para artigo, parágrafo, inciso, alínea, ementa, preâmbulo, assinatura) virou um parágrafo; texto riscado com `~~ ~~` (D9); Capítulo com `####`, Seção com `#####` e Subseção com `######`, com a descrição reunida por travessão (D11). Sem marcadores de página.
-- **Conferência:** palavra a palavra. o PDF (sem o cabeçalho e a frase final do portal) e a transcrição têm o mesmo número de palavras (759). sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o cabeçalho e a frase final do portal) e a transcrição têm o mesmo número de palavras (759), sem nenhuma faltando ou sobrando.
 
 ---
 

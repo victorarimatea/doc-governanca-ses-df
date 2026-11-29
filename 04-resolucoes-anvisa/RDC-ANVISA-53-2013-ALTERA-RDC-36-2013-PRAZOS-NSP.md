@@ -42,7 +42,7 @@ versao_transcricao: '2.0'
 - **Revogação:** a AnvisaLegis marca o ato como "REVOGADO" e traz, abaixo da ementa, "Revogada pela Resolução 292/2019/RDC/DC/ANVISA/MS", mantido no corpo. A revogação do ato alterador não desfaz a alteração: a AnvisaLegis mantém o art. 12 da RDC nº 36/2013 na redação dada por esta resolução (ver `RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE.md`, versão 2.0).
 - **Versão 2.0:** refeita em 29/11/2026 a partir da AnvisaLegis, no lugar da versão 1.0 (Saúde Legis, sem data de publicação nem situação); o `id_documento` passa a seguir o nome do arquivo.
 - **Método:** transcrição do código HTML; o ato não tem divisão em capítulos. Sem marcadores de página.
-- **Conferência:** palavra a palavra. o PDF e a transcrição têm 312 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF e a transcrição têm 312 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

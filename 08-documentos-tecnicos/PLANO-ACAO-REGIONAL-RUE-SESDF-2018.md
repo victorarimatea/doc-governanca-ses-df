@@ -9,9 +9,9 @@ data_publicacao: Não identificado (capa "BRASÍLIA 2018"; PDF gerado em 2019-01
 idioma: Português (Brasil)
 status_documental: Documento técnico de planejamento, versão de 2018 (ações 2018-2022); versão posterior (vigência 2023-2026, citada no PDS 2024-2027) não localizada
 arquivo_original: PLANO-ACAO-REGIONAL-RUE-SESDF-2018.pdf
-fonte_externa: Portal da SES-DF (www.saude.df.gov.br) — arquivo baixado em 29/11/2026; endereço exato do arquivo não registrado
+fonte_externa: https://www.saude.df.gov.br/documents/37101/90810/Plano-de-Ac%CC%A7a%CC%83o-Regional-da-Rede-de-Atenc%CC%A7a%CC%83o-a%CC%80s-Urge%CC%82ncias-e-Emerge%CC%82ncias-do-Distrito-Federal.pdf
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.1'
+versao_transcricao: '1.2'
 ---
 
 # Ficha Técnica Documental
@@ -28,8 +28,8 @@ versao_transcricao: '1.1'
 | Idioma | Português (Brasil) |
 | Número de Páginas | 119 |
 | Nome do Arquivo Original | PLANO-ACAO-REGIONAL-RUE-SESDF-2018.pdf |
-| Link Externo de Acesso | Portal da SES-DF (www.saude.df.gov.br) — arquivo baixado em 29/11/2026; endereço exato do arquivo não registrado |
-| Versão da Transcrição | 1.1 |
+| Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/90810/Plano-de-Ac%CC%A7a%CC%83o-Regional-da-Rede-de-Atenc%CC%A7a%CC%83o-a%CC%80s-Urge%CC%82ncias-e-Emerge%CC%82ncias-do-Distrito-Federal.pdf |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -49,6 +49,7 @@ versao_transcricao: '1.1'
 - **Imagens guardadas (v1.1, piloto da Trilha I do roadmap):** as 13 figuras, gráficos e a Tabela 1 estão em `assets/PLANO-ACAO-REGIONAL-RUE-SESDF-2018/`, ligadas ao corpo logo depois de cada marcador, com a legenda do documento como texto alternativo. As 9 imagens embutidas no PDF foram extraídas no formato e na resolução originais (JPEG ou PNG; o Gráfico 3 com a transparência aplicada sobre fundo branco); os Gráficos 1, 2 e 4, desenhados no PDF, e a Tabela 1, de células coloridas, foram recortados da página em 200 dpi, sem a legenda. A marca da capa ficou de fora. Total de 0,7 MB. As linhas de imagem ficam fora da conferência palavra a palavra, como os marcadores.
 - **Método:** PyMuPDF (`get_text("dict")`), com as palavras de cada linha visual reunidas pela posição (o texto justificado vem palavra a palavra); parágrafo novo pelo recuo da primeira linha, por linha que começa com marcador ("•", "- ", "a)", algarismo romano) ou pelo espaço entre linhas; título pelo negrito e pela numeração. Na quebra de página, a primeira linha continua o parágrafo anterior quando está na margem.
 - **Conferência:** palavra a palavra (NFC, minúsculas), o texto do PDF sem número de página tem 29.185 palavras. A transcrição, sem marcadores e sem as duas tabelas lidas de imagem (368 palavras), tem todas elas, com estas diferenças explicadas: faltam os 27 valores das escalas dos eixos dos Gráficos 1 e 2 e a palavra colada "UPAsErro" da Lista de Tabelas, que virou "UPAs" + "Erro" ao separar a coluna de página; sobram "Item", "Página" e "PDF" dos cabeçalhos das quatro tabelas de listas e sumário.
+- **Versão 1.2 (29/11/2026):** endereço exato do arquivo no portal da SES-DF registrado em `fonte_externa` (pendência P-12); o arquivo baixado desse endereço tem o mesmo SHA-256 do PDF guardado (`7a1d6887…`). O texto não mudou.
 
 ---
 

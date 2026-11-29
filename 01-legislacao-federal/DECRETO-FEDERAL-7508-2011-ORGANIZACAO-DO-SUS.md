@@ -41,7 +41,7 @@ versao_transcricao: '2.0'
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); CAPÍTULO com `####`, Seção com `#####` e Subseção com `######`, com o nome reunido por travessão (D11) — 12 títulos. Sem marcadores de página.
 - **Texto compilado:** 4 anotações do Decreto nº 11.161/2022; nenhum trecho riscado. Sem mudança de texto em relação à versão anterior; a página atual traz a frase final de publicação, que a versão anterior não tinha.
 - **Versão 2.0:** refeita em 29/11/2026 na conferência de vigência (Trilha M, M-03), no lugar da versão 1.1. O texto foi convertido de novo da página atual, com o método e a conferência da skill vigente.
-- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo) e a transcrição têm 3.380 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o quadro de topo) e a transcrição têm 3.380 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 

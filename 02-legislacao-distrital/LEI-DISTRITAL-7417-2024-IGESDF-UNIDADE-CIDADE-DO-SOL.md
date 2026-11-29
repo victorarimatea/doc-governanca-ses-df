@@ -42,7 +42,7 @@ versao_transcricao: '1.0'
 - **Texto riscado:** 1 trecho(s) riscado(s) na página.
 - **Notas de alteração no texto:** LEI Nº 7.552, DE 09 DE SETEMBRO DE 2024.
 - **Alterações registradas na ficha do DFLegis:** LEI Nº 7.552, DE 09 DE SETEMBRO DE 2024.
-- **Conferência:** palavra a palavra. o PDF (sem o cabeçalho e a frase final do portal e sem a legislação correlata) e a transcrição têm o mesmo número de palavras (318). sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o cabeçalho e a frase final do portal e sem a legislação correlata) e a transcrição têm o mesmo número de palavras (318), sem nenhuma faltando ou sobrando.
 
 ---
 

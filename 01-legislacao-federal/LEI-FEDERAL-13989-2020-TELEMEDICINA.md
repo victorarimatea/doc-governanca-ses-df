@@ -11,7 +11,7 @@ status_documental: Revogada pela Lei nº 14.510, de 2022 (anotação no topo da 
 arquivo_original: LEI-FEDERAL-13989-2020-TELEMEDICINA.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/L13989.htm
 data_transcricao: '2026-11-29'
-versao_transcricao: '2.0'
+versao_transcricao: '2.1'
 ---
 
 # Ficha Técnica Documental
@@ -29,7 +29,7 @@ versao_transcricao: '2.0'
 | Número de Páginas | 3 |
 | Nome do Arquivo Original | LEI-FEDERAL-13989-2020-TELEMEDICINA.pdf |
 | Link Externo de Acesso | https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/L13989.htm |
-| Versão da Transcrição | 2.0 |
+| Versão da Transcrição | 2.1 |
 
 ---
 
@@ -39,10 +39,11 @@ versao_transcricao: '2.0'
 - **Publicação:** DOU de 16/04/2020 (partes vetadas promulgadas no DOU de 20/08/2020), conforme a frase final da página ("Este texto não substitui o publicado no DOU de …"), mantida no corpo.
 - **Retirado do corpo:** quadro de topo do Planalto ("Presidência da República / Secretaria-Geral / Subchefia para Assuntos Jurídicos") e os controles da página ("Não remover", "Down", "Up", "Texto para impressão", "Texto atualizado Texto compilado").
 - **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); a norma não tem divisão em capítulos. Sem marcadores de página.
-- **Revogação:** a página traz, no topo, "(Revogado pela Lei nº 14.510, de 2022)". A Lei nº 14.510/2022, que trata da telessaúde, está na Onda 4 do roadmap (R4-01) e ainda não está no acervo. 2 trechos riscados.
+- **Revogação:** a página traz, no topo, "(Revogado pela Lei nº 14.510, de 2022)". A Lei nº 14.510/2022, que trata da telessaúde, está transcrita nesta pasta (`LEI-FEDERAL-14510-2022-TELESSAUDE.md`). 2 trechos riscados.
 - **Codificação:** a página está em UTF-8, mas se declara ISO-8859-1; o texto foi lido como UTF-8 (a versão anterior saiu com letras soltas e cerca de metade das palavras).
 - **Versão 2.0:** refeita em 29/11/2026 na conferência de vigência (Trilha M, M-03), no lugar da versão 1.2. A versão anterior não marcava o texto riscado da página; esta marca 2 trechos. O texto foi convertido de novo da página atual, com o método e a conferência da skill vigente.
-- **Conferência:** palavra a palavra. o PDF (sem o quadro de topo e os controles) e a transcrição têm 488 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF (sem o quadro de topo e os controles) e a transcrição têm 488 palavras cada, sem nenhuma faltando ou sobrando.
+- **Versão 2.1 (29/11/2026):** observação sobre a Lei nº 14.510/2022 atualizada, depois da transcrição dela; o texto não mudou.
 
 ---
 

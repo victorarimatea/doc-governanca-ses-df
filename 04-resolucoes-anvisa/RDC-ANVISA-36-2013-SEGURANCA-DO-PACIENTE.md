@@ -42,7 +42,7 @@ versao_transcricao: '2.0'
 - **Texto compilado:** a AnvisaLegis mostra o art. 12 na redação dada pela RDC nº 53/2013 (180 dias para estruturar o NSP e elaborar o PSP; 210 dias para iniciar a notificação mensal), com a anotação "(Redação dada pela Resolução 53/2013)"; o link "Redações Anteriores" foi retirado do corpo. A redação original está na versão 1.1 desta transcrição (histórico do repositório), feita do Saúde Legis.
 - **Versão 2.0:** refeita em 29/11/2026 a partir da AnvisaLegis, no lugar da versão 1.1 (redação original do Saúde Legis); o `id_documento` passa a seguir o nome do arquivo.
 - **Método:** transcrição do código HTML; CAPÍTULO com `####` e Seção com `#####`, com o nome reunido por travessão; ANEXO com `###` (D11) — 9 títulos. Sem marcadores de página.
-- **Conferência:** palavra a palavra. o PDF e a transcrição têm 1.602 palavras cada. sem nenhuma faltando ou sobrando.
+- **Conferência:** palavra a palavra, o PDF e a transcrição têm 1.602 palavras cada, sem nenhuma faltando ou sobrando.
 
 ---
 
