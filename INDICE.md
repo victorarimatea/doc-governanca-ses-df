@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 161 (153 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF e 1 da RDC ANVISA nº 50/2002, da AnvisaLegis)
+**Total de arquivos:** 161 (153 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -107,15 +107,15 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
-| `PORTARIA-GMMS-3632-2020-ESTRATEGIA-SAUDE-DIGITAL-ESD28.md` | Portaria GM/MS 3.632/2020 — ESD 2020-2028 | ~132 |
-| `PORTARIA-GMMS-3233-2024-PROGRAMA-SUS-DIGITAL.md` | Portaria GM/MS 3.233/2024 — Programa SUS Digital | ~6064 |
-| `PORTARIA-GMMS-3727-2024-INMSD.md` | Portaria GM/MS 3.727/2024 — INMSD | ~200 |
-| `PORTARIA-GMMS-7495-2025-SUS-DIGITAL-AGORA-TEM-ESPECIALISTAS.md` | Portaria GM/MS 7.495/2025 — SUS Digital Agora Tem Especialistas | ~248 |
+| `PORTARIA-GMMS-3632-2020-ESTRATEGIA-SAUDE-DIGITAL-ESD28.md` | Portaria GM/MS 3.632/2020 — ESD 2020-2028 (v2.0, Saúde Legis) | ~128 |
+| `PORTARIA-GMMS-3233-2024-PROGRAMA-SUS-DIGITAL.md` | Portaria GM/MS 3.233/2024 — Programa SUS Digital, etapa 1 (v2.0, Saúde Legis; anexos com 56 tabelas completas) | ~5867 |
+| `PORTARIA-GMMS-3727-2024-INMSD.md` | Portaria GM/MS 3.727/2024 — INMSD (v2.0, Saúde Legis) | ~198 |
+| `PORTARIA-GMMS-7495-2025-SUS-DIGITAL-AGORA-TEM-ESPECIALISTAS.md` | Portaria GM/MS 7.495/2025 — SUS Digital Agora Tem Especialistas (v2.0, Saúde Legis) | ~234 |
 | `PORTARIA-SAESMS-2326-2024-TELESSAUDE-TABELA-SUS.md` | Portaria SAES/MS 2.326/2024 — Telessaúde Tabela SUS | ~302 |
 | `PORTARIA-GMMS-841-2012-RENASES-1A-VERSAO.md` | Portaria GM/MS 841/2012 — publica a RENASES; inclui a lista completa da 1ª versão (2012), com 201 ações e serviços e os critérios de acesso 1 a 6 | ~601 |
 | `RESOLUCAO-CIT-2-2012-DIRETRIZES-RENASES.md` | Resolução CIT 2/2012 — Diretrizes nacionais para a elaboração da RENASES (revogada por consolidação; texto nos arts. 26 a 46 da Resolução de Consolidação CIT nº 1/2021) | ~169 |
 | `RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT.md` | Resolução de Consolidação CIT 1/2021 — consolida as resoluções da CIT (3 títulos, 123 artigos e 11 anexos): regionalização e planejamento regional integrado, comissões intergestores, RENASES (arts. 26 a 46), RENAME, RAPS, cuidados paliativos, transporte sanitário, saúde digital; Anexo I é o Regimento Interno da CIT; o art. 122 revoga 58 resoluções | ~3.132 |
-| `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS.md` | Portaria de Consolidação GM/MS 1/2017 — direitos e deveres dos usuários. organização e funcionamento do SUS (561 artigos e 37 anexos; texto compilado do Saúde Legis com alterações até 24/10/2018). Inclui a RENASES (arts. 14 a 21) e o CNES (arts. 358 a 390) | ~9.388 |
+| `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS.md` | Portaria de Consolidação GM/MS 1/2017 — direitos e deveres dos usuários, organização e funcionamento do SUS (v2.0: texto compilado do Saúde Legis em 29/11/2026, alterações até a PRT GM/MS 12.263/2026; 2.530 trechos riscados) | ~15253 |
 | `PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` | Portaria de Consolidação GM/MS 2/2017 — políticas nacionais de saúde (texto compilado do Saúde Legis em 29/11/2026; Anexo XXVI, antiga Política Nacional de Regulação, tachado e revogado pela Portaria GM/MS 9.262/2025) | ~29.915 |
 | `PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.md` | Portaria de Consolidação GM/MS 3/2017 — redes do SUS (RAS, RUE no Anexo III, Rede Alyne, RAPS, Rede de Cuidados à Pessoa com Deficiência e outras; alterações até 14/09/2026) | ~26.547 |
 | `PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.md` | Portaria de Consolidação GM/MS 4/2017 — sistemas e subsistemas do SUS (vigilância, notificação compulsória, transplantes, sangue, laboratórios e outros; alterações até 24/07/2026) | ~20.958 |
@@ -123,7 +123,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO.md` | Portaria de Consolidação GM/MS 6/2017 — financiamento e transferência dos recursos federais (blocos de custeio e investimento, incentivos e valores; alterações até 28/11/2026) | ~31.922 |
 | `PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO.md` | Portaria GM/MS 9.262/2025 — Política Nacional de Regulação em Saúde do SUS (PNR-SUS); revoga o Anexo XXVI da PRC GM/MS 2/2017 | ~655 |
 | `PORTARIA-GMMS-1604-2023-PNAES.md` | Portaria GM/MS 1.604/2023 — Política Nacional de Atenção Especializada em Saúde (PNAES); base da Portaria SES-DF 632/2025 | ~583 |
-| `PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA.md` | Portaria de Consolidação SAES/MS 1/2022 — normas sobre atenção especializada (4 títulos, 433 artigos e 61 anexos; redação do DOU de 31/03/2022). Inclui habilitações e critérios de alta complexidade, TFD, centrais de regulação, sistemas de informação (SCNES, SIA, SIH, CIHA, BPA, AIH) e o CNES (arts. 217 a 290); o art. 432 lista as normas revogadas por consolidação | ~13.528 |
+| `PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA.md` | Portaria de Consolidação SAES/MS 1/2022 — atenção especializada (v2.0: texto compilado do Saúde Legis, alterações até 2024; 1.666 trechos riscados; ficha FPO em imagem) | ~14784 |
 | `PORTARIA-SASMS-118-2014-DESATIVACAO-CNES-REPUBLICADA.md` | Portaria SAS/MS 118/2014, redação republicada (DOU de 16/06/2014) — desativa no CNES o estabelecimento sem atualização por mais de seis meses e lista os impedimentos (revogada por consolidação; texto nos arts. 227 a 230 da Portaria de Consolidação SAES/MS nº 1/2022). Fonte em imagem, transcrita por leitura visual | ~124 |
 | `PORTARIA-SASMS-118-2014-DESATIVACAO-CNES-ORIGINAL.md` | Portaria SAS/MS 118/2014, redação original (DOU de 19/02/2014), substituída pela republicação; guardada como registro histórico | ~102 |
 | `PORTARIA-SASMS-511-2000-FICHA-CADASTRAL-CNES.md` | Portaria SAS/MS 511/2000 — Ficha Cadastral dos Estabelecimentos de Saúde e Banco de Dados Nacional: origem do cadastro atual (sem os Anexos I a III; vigência não conferida) | ~160 |

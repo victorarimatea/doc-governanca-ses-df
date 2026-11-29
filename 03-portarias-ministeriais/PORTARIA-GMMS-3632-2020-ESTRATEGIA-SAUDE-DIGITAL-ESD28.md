@@ -1,17 +1,17 @@
 ---
-id_documento: PORTARIA-GMMS-3632-2020
+id_documento: PORTARIA-GMMS-3632-2020-ESTRATEGIA-SAUDE-DIGITAL-ESD28
 titulo: Portaria GM/MS nº 3.632, de 21 de dezembro de 2020 — Institui a Estratégia de Saúde Digital para o Brasil 2020-2028 (ESD28)
 tipo_documental: Portaria Ministerial
 instituicao_origem: Ministério da Saúde — Gabinete do Ministro
 autor: Ministério da Saúde
-data_criacao: 2020-12-21
-data_publicacao: 2020-12-22
+data_criacao: '2020-12-21'
+data_publicacao: '2020-12-22'
 idioma: Português (Brasil)
-status_documental: Vigente
-arquivo_original: PORTARIA GM MS Nº 3.632 DE 2020 - INSTITUI ESTRATÉGIA DE SAÚDE DIGITAL 2020-2028.pdf
+status_documental: Vigente — sem alteração anotada no Saúde Legis em 29/11/2026
+arquivo_original: PORTARIA-GMMS-3632-2020-ESTRATEGIA-SAUDE-DIGITAL-ESD28.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2020/prt3632_22_12_2020.html
-data_transcricao: 2026-05-31
-versao_transcricao: 1.2
+data_transcricao: '2026-11-29'
+versao_transcricao: '2.0'
 ---
 
 # Ficha Técnica Documental
@@ -23,27 +23,29 @@ versao_transcricao: 1.2
 | Instituição de Origem | Ministério da Saúde — Gabinete do Ministro |
 | Autor(es) | Ministério da Saúde |
 | Data de Criação | 2020-12-21 |
-| Data de Publicação | 2020-12-22 |
-| Data de Transcrição | 2026-05-31 |
+| Data de Publicação | 2020-12-22 (DOU) |
+| Data de Transcrição | 2026-11-29 |
 | Idioma | Português (Brasil) |
 | Número de Páginas | 2 |
-| Nome do Arquivo Original | PORTARIA GM MS Nº 3.632 DE 2020 - INSTITUI ESTRATÉGIA DE SAÚDE DIGITAL 2020-2028.pdf |
+| Nome do Arquivo Original | PORTARIA-GMMS-3632-2020-ESTRATEGIA-SAUDE-DIGITAL-ESD28.pdf |
 | Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/gm/2020/prt3632_22_12_2020.html |
-| Versão da Transcrição | 1.2 |
+| Versão da Transcrição | 2.0 |
 
 ---
 
 # Observações da Conversão
 
-PDF extraído do BVS Saúde Legis (Biblioteca Virtual em Saúde), processado localmente. As 2 páginas referem-se ao PDF processado. Extração por modo dict com detecção de estrutura jurídica. Artefatos de rodapé BVS filtrados.
+- **Fonte:** página oficial da norma no Saúde Legis (Ministério da Saúde) (https://bvsms.saude.gov.br/bvs/saudelegis/gm/2020/prt3632_22_12_2020.html), baixada em 29/11/2026, às 14h20 (horário de Brasília). O PDF guardado na pasta `00-entrada` foi gerado a partir dessa mesma página (HTML convertido em PDF com WeasyPrint 70, largura limitada à página A4); não é o fac-símile do DOU (§HTML da skill).
+- **Retirado do corpo:** advertência do topo ("ADVERTÊNCIA" / "Este texto não substitui o publicado no Diário Oficial da União") e linha final do Saúde Legis. Brasão no topo registrado por marcador.
+- **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); TÍTULO, LIVRO e ANEXO com `###`, CAPÍTULO com `####`, Seção com `#####` e Subseção com `######`, com o nome reunido por travessão (D11). Sem marcadores de página.
+- **Versão 2.0:** refeita em 29/11/2026 na revisão da Trilha M, no lugar da versão 1.2. Texto igual ao da versão anterior, que tinha "Ministério da Saúde" com letras perdidas por erro de codificação ("Minist rio da Sa de").
+- **Conferência:** palavra a palavra. o PDF (sem a advertência e a linha final) e a transcrição têm 685 palavras cada. sem nenhuma faltando ou sobrando.
 
 ---
 
 # Conteúdo Integral Transcrito
 
-Minist¿rio da Sa¿de
-
-ADVERTÊNCIA
+> [Imagem identificada — brasão da República]
 
 Ministério da Saúde
 
@@ -89,8 +91,6 @@ II - Plano de Monitoramento e Avaliação (M&A) de Saúde Digital."(NR)
 
 "Art. 244-E. O Plano de Ação para a Saúde Digital 2020-2028 deverá conter:
 
-Minist¿rio da Sa¿de
-
 I - o conjunto de ações e subações a serem executadas, considerando os objetivos previstos no art. 244-C;
 
 II - os recursos necessários para a implementação da ESD28; e
@@ -105,15 +105,11 @@ II - indicadores de saúde, metas, mecanismos e metodologias para avaliar a impl
 
 "Art. 244-G. A governança da ESD28 será de responsabilidade do Comitê Gestor de Saúde Digital (CGSD), nos termos do Capítulo I-B deste Título." (NR)
 
-"Art. 244-H. A ESD28 e os relatórios de monitoramento e avaliação serão divulgados no sítio eletrônico
+"Art. 244-H. A ESD28 e os relatórios de monitoramento e avaliação serão divulgados no sítio eletrônico https://saudedigital.saude.gov.br." (NR)
 
 Art. 2º Esta Portaria entra em vigor na data de sua publicação.
 
 EDUARDO PAZUELLO
-
-Saֺde Legis - Sistema de Legislaֺֺo da
-
-Saֺde
 
 ---
 

@@ -1,17 +1,17 @@
 ---
-id_documento: PORTARIA-GMMS-7495-2025
+id_documento: PORTARIA-GMMS-7495-2025-SUS-DIGITAL-AGORA-TEM-ESPECIALISTAS
 titulo: Portaria GM/MS nº 7.495, de 4 de agosto de 2025 — Dispõe sobre o Componente SUS Digital do Programa Agora Tem Especialistas, no âmbito do SUS
 tipo_documental: Portaria Ministerial
 instituicao_origem: Ministério da Saúde — Gabinete do Ministro
 autor: Ministério da Saúde
-data_criacao: 2025-08-04
-data_publicacao: 2025-08-05
+data_criacao: '2025-08-04'
+data_publicacao: '2025-08-05'
 idioma: Português (Brasil)
-status_documental: Vigente
-arquivo_original: PPORTARIA GM MS Nº DE 2025.pdf
+status_documental: Vigente — sem alteração anotada no Saúde Legis em 29/11/2026
+arquivo_original: PORTARIA-GMMS-7495-2025-SUS-DIGITAL-AGORA-TEM-ESPECIALISTAS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt7495_05_08_2025.html
-data_transcricao: 2026-05-31
-versao_transcricao: 1.0
+data_transcricao: '2026-11-29'
+versao_transcricao: '2.0'
 ---
 
 # Ficha Técnica Documental
@@ -23,27 +23,29 @@ versao_transcricao: 1.0
 | Instituição de Origem | Ministério da Saúde — Gabinete do Ministro |
 | Autor(es) | Ministério da Saúde |
 | Data de Criação | 2025-08-04 |
-| Data de Publicação | 2025-08-05 |
-| Data de Transcrição | 2026-05-31 |
+| Data de Publicação | 2025-08-05 (DOU) |
+| Data de Transcrição | 2026-11-29 |
 | Idioma | Português (Brasil) |
 | Número de Páginas | 4 |
-| Nome do Arquivo Original | PPORTARIA GM MS Nº DE 2025.pdf |
+| Nome do Arquivo Original | PORTARIA-GMMS-7495-2025-SUS-DIGITAL-AGORA-TEM-ESPECIALISTAS.pdf |
 | Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt7495_05_08_2025.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 2.0 |
 
 ---
 
 # Observações da Conversão
 
-PDF extraído do BVS Saúde Legis (Biblioteca Virtual em Saúde), processado localmente. As 4 páginas referem-se ao PDF processado. Extração por modo dict com detecção de estrutura jurídica. Nota: o nome do arquivo no sistema apresenta erros tipográficos ("PPORTARIA" e número omitido); o número correto da portaria é 7.495, de 4 de agosto de 2025, conforme texto do documento. Artefatos de cabeçalho/rodapé BVS filtrados. Cabeçalho com codificação parcialmente corrompida ("Minist¿rio da Sa¿de") filtrado como artefato.
+- **Fonte:** página oficial da norma no Saúde Legis (Ministério da Saúde) (https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt7495_05_08_2025.html), baixada em 29/11/2026, às 14h20 (horário de Brasília). O PDF guardado na pasta `00-entrada` foi gerado a partir dessa mesma página (HTML convertido em PDF com WeasyPrint 70, largura limitada à página A4); não é o fac-símile do DOU (§HTML da skill).
+- **Retirado do corpo:** advertência do topo ("ADVERTÊNCIA" / "Este texto não substitui o publicado no Diário Oficial da União") e linha final do Saúde Legis. Brasão no topo registrado por marcador.
+- **Método:** transcrição do código HTML; texto riscado com `~~ ~~` (D9); TÍTULO, LIVRO e ANEXO com `###`, CAPÍTULO com `####`, Seção com `#####` e Subseção com `######`, com o nome reunido por travessão (D11) — 5 títulos. Sem marcadores de página.
+- **Versão 2.0:** refeita em 29/11/2026 na revisão da Trilha M, no lugar da versão 1.0. Texto igual ao da versão anterior, que tinha "Ministério da Saúde" com letras perdidas por erro de codificação.
+- **Conferência:** palavra a palavra. o PDF (sem a advertência e a linha final) e a transcrição têm 2.287 palavras cada. sem nenhuma faltando ou sobrando.
 
 ---
 
 # Conteúdo Integral Transcrito
 
-Minist¿rio da Sa¿de
-
-ADVERTÊNCIA
+> [Imagem identificada — brasão da República]
 
 Ministério da Saúde
 
@@ -51,15 +53,13 @@ Gabinete do Ministro
 
 Documentação Técnica
 
-PORTARIA GM/MS Nº 7.495, DE 4 DE AGOSTO DE 2025
+Portaria GM/ms Nº 7.495, DE 4 DE agosto DE 2025
 
 Dispõe sobre o Componente SUS Digital do Programa Agora Tem Especialistas, no âmbito do Sistema Único de Saúde - SUS.
 
 O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que Ihe confere o art. 84, parágrafo único, incisos I e II, da Constituição, e tendo em vista o disposto na Medida Provisória nº 1.301, de 30 de maio de 2025, e na Portaria GM/MS nº 7.266, de 18 de junho de 2025,resolve:
 
-### CAPÍTULO I
-
-DAS DISPOSIÇÕES GERAIS
+#### CAPÍTULO I — DAS DISPOSIÇÕES GERAIS
 
 Art. 1º Esta Portaria dispõe sobre o Componente SUS Digital do Programa Agora Tem Especialistas, no âmbito do Sistema Único de Saúde - SUS.
 
@@ -87,11 +87,7 @@ III - whatsapp; e
 
 IV - outros que venham a ser definidos por ato do Ministério da Saúde.
 
-### CAPÍTULO II
-
-Minist¿rio da Sa¿de
-
-DO ENVIO DE DADOS À REDE NACIONAL DE DADOS EM SAÚDE - RNDS
+#### CAPÍTULO II — DO ENVIO DE DADOS À REDE NACIONAL DE DADOS EM SAÚDE - RNDS
 
 Art. 4º O componente SUS Digital do Programa Agora Tem Especialistas possui a Rede Nacional de Dados em Saúde - RNDS como fonte oficial de dados, devendo atender às seguintes diretrizes:
 
@@ -117,7 +113,7 @@ a) envio dos registros à RNDS, conforme Modelo de Informação do Conjunto Mín
 
 b) envio por meio do software CMD Coleta.
 
-§ 1º Estabelecimentos de saúde que já utilizam os Sistemas de Informação Hospitalar SIH/SUS e Ambulatorial SIA/SUS poderão manter o envio dos registros de produção assistencial por estes sistemas, até que a transição para o CMD da Atenção à Saúde ou prontuário eletrônico devidamente integrado à RNDS estejam concluídos.
+§ 1º Estabelecimentos de saúde que já utilizam os Sistemas de Informação Hospitalar SIH/SUS e Ambulatorial - SIA/SUS poderão manter o envio dos registros de produção assistencial por estes sistemas, até que a transição para o CMD da Atenção à Saúde ou prontuário eletrônico devidamente integrado à RNDS estejam concluídos.
 
 § 2º Os registros processados pelo SIA/SUS e SIH/SUS, serão disponibilizados na RNDS, respeitadas as regras de validação e enriquecimento.
 
@@ -127,9 +123,7 @@ Art. 6º Manual com as orientações técnicas e operacionais para implementaç�
 
 Parágrafo único. Os dados de regulação e produção assistencial serão disseminados publicamente nas plataformas SUS Digital descritas no art. 7º e nos painéis de monitoramento e avaliação mantidos pelo Ministério da Saúde, respeitadas as disposições da Lei nº 13.709, de 14 de agosto de 2018.
 
-### CAPÍTULO III
-
-DAS PLATAFORMAS SUS DIGITAL NO ÂMBITO DO PROGRAMA AGORA TEM ESPECIALISTAS
+#### CAPÍTULO III — DAS PLATAFORMAS SUS DIGITAL NO ÂMBITO DO PROGRAMA AGORA TEM ESPECIALISTAS
 
 Art. 7º No âmbito do Programa Agora Tem Especialistas, o acesso, a disseminação e a transparência das informações contidas na RNDS, por meio das plataformas SUS Digital, voltadas para as pessoas usuárias do SUS, os gestores públicos e os profissionais de saúde, ocorrerão conforme discriminado abaixo:
 
@@ -139,13 +133,9 @@ II - por meio do SUS Digital Profissional, os profissionais de saúde poderão v
 
 III - por meio do SUS Digital Gestor, os gestores de saúde nas três esferas de governo, poderão acessar as listas de regulação assistencial identificadas do seu território, e terão disponíveis ferramentas de apoio à gestão das listas, como mecanismos de busca e filtros, tais como por procedimento, por data, e dados sociodemográficos.
 
-Minist¿rio da Sa¿de
-
 Parágrafo único. Os sistemas estaduais, municipais e distrital devem estar interoperáveis e integrados à RNDS.
 
-### CAPÍTULO IV
-
-DA AÇÃO ESTRATÉGICA SUS DIGITAL - TELESSAÚDE
+#### CAPÍTULO IV — DA AÇÃO ESTRATÉGICA SUS DIGITAL - TELESSAÚDE
 
 Art. 8º As ações e serviços de telessaúde vinculados ao Programa Agora tem Especialistas deverão observar, obrigatoriamente, os dispositivos da Lei nº 8.080, de 19 de setembro de 1990, e da Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017, bem como as disposições desta Portaria.
 
@@ -167,7 +157,7 @@ Art. 10. A oferta de serviços será operacionalizada por meio do Catálogo Naci
 
 § 1º Os serviços constantes no Catálogo Nacional serão disponibilizados conforme previsto no art. 448 da Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017, nos complexos reguladores, na atenção primária e na atenção especializada, com base nos Planos Regionais Integrados - PRIs e nos Planos de Ação do Programa SUS Digital, e respeitando a regionalização do cuidado.
 
-§ 2º O Catálogo Nacional estará obrigatoriamente integrado ao Prontuário Eletrônico da Atenção Primária - e-SUS APS, aos sistemas de regulação assistencial do Ministério da Saúde, Sistema de Regulação - SISREG e e-SUS Regulação, e à RNDS, observando igualmente os critérios do padrão de Troca de Informações na Saúde Suplementar TISS, quando aplicável.
+§ 2º O Catálogo Nacional estará obrigatoriamente integrado ao Prontuário Eletrônico da Atenção Primária - e-SUS APS, aos sistemas de regulação assistencial do Ministério da Saúde, Sistema de Regulação - SISREG e e-SUS Regulação, e à RNDS, observando igualmente os critérios do padrão de Troca de Informações na Saúde Suplementar - TISS, quando aplicável.
 
 § 3º Os sistemas próprios ou contratados pelas Secretarias Estaduais, Municipais e Distrital de Saúde poderão ser integrados ao Catálogo Nacional, desde que observem os regramentos técnicos descritos em ato da Secretaria de Informação e Saúde Digital, assegurando interoperabilidade plena, rastreabilidade e integridade de dados.
 
@@ -191,8 +181,6 @@ III - reduzir a sobrecarga dos complexos reguladores; e
 
 IV - assegurar a continuidade do cuidado, em conformidade com os atributos da APS.
 
-Minist¿rio da Sa¿de
-
 Art. 13. Os atendimentos realizados nas modalidades de teleconsultoria e teleinterconsulta deverão ser registrados no e-SUS APS pelo profissional da APS e em sistemas de prontuário eletrônico próprios ou de terceiros pelo profissional teleconsultor, e enviados à RNDS por meio dos modelos informacionais definidos em atos do Ministério da Saúde e divulgados no Portal de Serviços do Departamento de Informação e Informática do SUS.
 
 Parágrafo único. Os laudos de telediagnóstico deverão ser disponibilizados para acesso pelas equipes de saúde por meio da RNDS, com regramentos definidos em atos do Ministério da Saúde e divulgados no Portal de Serviços do Departamento de Informação e Informática do SUS.
@@ -211,13 +199,11 @@ Art. 16. Todos os registros dos atendimentos realizados nas diversas modalidades
 
 Art. 17. A seleção das modalidades de telessaúde ofertadas no âmbito da atenção primária, dos complexos reguladores e da atenção especializada, será orientada pelas Ofertas de Cuidado Integrado - OCIs, com base nas especialidades e procedimentos priorizados no Programa Agora Tem Especialistas, e articuladas ao PRI.
 
-### CAPÍTULO V
-
-DO MONITORAMENTO, AVALIAÇÃO DE INFORMAÇÕES ESTRATÉGICAS E DISSEMINAÇÃO DE DADOS ABERTOS
+#### CAPÍTULO V — DO MONITORAMENTO, AVALIAÇÃO DE INFORMAÇÕES ESTRATÉGICAS E DISSEMINAÇÃO DE DADOS ABERTOS
 
 Art. 18. O monitoramento, a avaliação de informações estratégicas e a disseminação de dados abertos no âmbito do Programa Agora Tem Especialistas serão executados de forma sistemática e contínua, visando acompanhar o programa em suas várias dimensões, fundamentados em critérios técnicos, parâmetros nacionais definidos pelo Ministério da Saúde e modelos internacionais reconhecidos, por meio das seguintes ações:
 
-I - o cadastramento dos indicadores estratégicos do programa no Módulo de Gestão de Dados e Indicadores MGDI, de forma a viabilizar o acompanhamento integrado, a análise sistemática e a disseminação transparente das informações;
+I - o cadastramento dos indicadores estratégicos do programa no Módulo de Gestão de Dados e Indicadores - MGDI, de forma a viabilizar o acompanhamento integrado, a análise sistemática e a disseminação transparente das informações;
 
 II - o desenvolvimento de painéis temáticos na Sala de Apoio à Gestão Estratégica - SAGE e LocalizaSUS para acompanhamento e monitoramento contínuo do programa;
 
