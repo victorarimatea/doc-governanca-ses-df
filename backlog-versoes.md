@@ -2,6 +2,27 @@
 
 ---
 
+## v1.23.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 2, item E2-06)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor salvou no iPhone a página da Portaria SES-DF 188/2026 no SINJ-DF.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/PORTARIA-SESDF-188-2026-GRUPOS-CONDUTORES-DAS-REDES.md` (E2-06): Grupos Condutores das Redes de Atenção à Saúde, publicada no DODF nº 61 de 01/04/2026; 19 páginas, 7 anexos, conferência palavra a palavra sem diferença (6.093 palavras).
+
+### Arquivos atualizados
+- `README.md`: v1.22.0 → v1.23.0; pasta 02 com 45 documentos.
+- `INDICE.md`: linha nova; total de 130 para 131 arquivos.
+- `ROADMAP-ACERVO.md`: R2-01 com o E2-06.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-06 concluído.
+
+### Pendências
+- A página do SINJ-DF associa ao Anexo II a Portaria SES-DF 365/2024 como legislação correlata; avaliar se entra no acervo.
+
+---
+
 ## v1.22.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documento (Onda 2, item E2-05)
