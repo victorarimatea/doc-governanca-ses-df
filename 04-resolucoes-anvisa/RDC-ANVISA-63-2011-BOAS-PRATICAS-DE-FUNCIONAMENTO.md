@@ -5,13 +5,13 @@ tipo_documental: Resolução da Diretoria Colegiada (RDC) ANVISA
 instituicao_origem: Agência Nacional de Vigilância Sanitária (ANVISA)
 autor: Diretoria Colegiada da ANVISA
 data_criacao: '2011-11-25'
-data_publicacao: Não identificado
+data_publicacao: '2011-11-28'
 idioma: Português (Brasil)
-status_documental: Vigente — sem revogação localizada em 29/11/2026; redação original do Saúde Legis
+status_documental: Vigente — situação na AnvisaLegis em 29/11/2026 ("Vigente", sem alterações); redação do Saúde Legis
 arquivo_original: RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2011/rdc0063_25_11_2011.html
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.0'
+versao_transcricao: '1.1'
 ---
 
 # Ficha Técnica Documental
@@ -23,13 +23,13 @@ versao_transcricao: '1.0'
 | Instituição de Origem | Agência Nacional de Vigilância Sanitária (ANVISA) |
 | Autor(es) | Diretoria Colegiada da ANVISA |
 | Data de Criação | 2011-11-25 |
-| Data de Publicação | Não identificado (a página do Saúde Legis não informa a edição do DOU) |
+| Data de Publicação | 2011-11-28 (DOU, Seção 1, conforme a AnvisaLegis) |
 | Data de Transcrição | 2026-11-29 |
 | Idioma | Português (Brasil) |
 | Número de Páginas | 7 |
 | Nome do Arquivo Original | RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.pdf |
 | Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2011/rdc0063_25_11_2011.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -38,9 +38,10 @@ versao_transcricao: '1.0'
 - **Fonte:** página oficial da norma no Saúde Legis (Ministério da Saúde) (https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2011/rdc0063_25_11_2011.html), baixada em 29/11/2026, às 13h15 (horário de Brasília). O PDF guardado na pasta `00-entrada` foi gerado a partir dessa mesma página (HTML convertido em PDF com WeasyPrint 70, sem cabeçalho nem rodapé de impressão); não é o fac-símile do DOU (§HTML da skill).
 - **Retirado do corpo:** advertência do topo ("ADVERTÊNCIA" / "Este texto não substitui o publicado no Diário Oficial da União") e linha final do Saúde Legis. Brasão no topo registrado por marcador.
 - **Método:** transcrição do código HTML; CAPÍTULO com `####` e Seção com `#####`, com o nome reunido por travessão (D11) — 15 títulos. Sem marcadores de página.
-- **Publicação:** a página do Saúde Legis não informa a data nem a edição do DOU, e elas não foram conferidas; campo marcado "Não identificado".
+- **Publicação:** DOU de 28/11/2011, Seção 1, conforme a ficha do ato na AnvisaLegis ("PUB D.O.U., 28/11/2011 - Seção 1"), consultada em 29/11/2026; a página do Saúde Legis não informa a data.
 - **Grafia da página:** o preâmbulo traz "Decreto no- . 3.029", "§ § 1o- e 3o-" e "Diretora- Presidente", resíduos da diagramação do DOU copiados pelo Saúde Legis; mantidos como na página.
 - **Conferência:** palavra a palavra. o PDF (sem a advertência e a linha final) e a transcrição têm 3.327 palavras cada. sem nenhuma faltando ou sobrando.
+- **Versão 1.1 (29/11/2026):** data de publicação e situação conferidas na AnvisaLegis, que mostra o ato como "Vigente", sem alterações; o texto não mudou.
 
 ---
 

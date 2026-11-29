@@ -11,7 +11,7 @@ status_documental: Vigente, com alterações não incorporadas — redação ori
 arquivo_original: RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.0'
+versao_transcricao: '1.1'
 ---
 
 # Ficha Técnica Documental
@@ -29,7 +29,7 @@ versao_transcricao: '1.0'
 | Número de Páginas | 122 |
 | Nome do Arquivo Original | RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.pdf |
 | Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -38,12 +38,13 @@ versao_transcricao: '1.0'
 - **Fonte:** página oficial da norma no Saúde Legis (Ministério da Saúde) (https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0050_21_02_2002.html), baixada em 29/11/2026, às 13h15 (horário de Brasília). O PDF guardado na pasta `00-entrada` foi gerado a partir dessa mesma página (HTML convertido em PDF com WeasyPrint 70, sem cabeçalho nem rodapé de impressão, com a largura limitada à página A4); não é o fac-símile do DOU (§HTML da skill).
 - **Publicação:** a página do Saúde Legis não informa a data nem a edição do DOU, e elas não foram conferidas; campo marcado "Não identificado".
 - **Retirado do corpo:** advertência do topo ("ADVERTÊNCIA" / "Este texto não substitui o publicado no Diário Oficial da União") e linha final do Saúde Legis. Brasão no topo registrado por marcador.
-- **Alterações não incorporadas:** a página traz a redação original de 2002, sem anotar alterações. A norma foi alterada pela RDC nº 307/2002, teve partes revogadas pela RDC nº 51/2011 (que também revogou a RDC nº 189/2003, outra alteradora) e teve os itens referentes à atenção obstétrica e neonatal alterados pela RDC nº 920/2024 (art. 14 e Anexo I). Nenhuma dessas RDCs está no acervo; antes de aplicar um item, conferir se foi alterado.
+- **Alterações não incorporadas:** a página traz a redação original de 2002, sem anotar alterações. A norma foi alterada pela RDC nº 307/2002 (nova redação das considerações e de vários itens das Partes I a III), teve os itens 1.2.2.1, 1.3 e 1.6 revogados pela RDC nº 51/2011 (art. 33) e teve os itens de atenção obstétrica e neonatal alterados pela RDC nº 920/2024 (art. 14 e Anexo). As três estão no acervo (`RDC-ANVISA-307-2002-ALTERA-RDC-50-2002.md`, `RDC-ANVISA-51-2011-ANALISE-DE-PROJETOS-FISICOS.md` e `RDC-ANVISA-920-2024-ATENCAO-OBSTETRICA-E-NEONATAL.md`); antes de aplicar um item, conferir nelas. Texto compilado oficial não obtido: na AnvisaLegis o ato aparece como "Este ato está sendo processado", e o PDF compilado do portal antigo da ANVISA (`RDC_50_2002_COMP.pdf`) recusou o download automatizado.
 - **Método:** transcrição do código HTML. "ANEXO" com `###`; PARTE I, II e III com `####`; os itens numerados de primeiro nível ("1. ELABORAÇÃO DE PROJETOS FÍSICOS" etc.) com `#####`; os de segundo nível que são títulos ("1.1.. TERMINOLOGIA", "4.1 - ACESSOS", "7.2. Instalações Elétricas e Eletrônicas (I)" etc.) com `######` (D11). Os itens de terceiro nível em diante ("1.1.1. Programa de Necessidades") e as listas de atividades ("2.1-Nos casos…") ficaram como texto. A numeração e a pontuação dos itens ("1.1..", "5.1-CONFORTO") seguem a página.
 - **Tabelas:** 52 tabelas em Markdown. As células mescladas da página (várias linhas ou colunas) foram distribuídas na grade, com o texto na primeira célula e as demais vazias, para manter as colunas alinhadas. O cabeçalho "D I M E N S I O N A M E N TO" vem com as letras espaçadas na página.
 - **Unidades:** a página do Saúde Legis grafa as áreas sem o expoente ("9,0 m", "1,0 m por ouvinte"), exceto em poucos trechos ("7,0 m²"); mantido como na página. Onde se lê "m" de área, entender m².
 - **Imagem:** a figura da página 16 (diagrama das atribuições dos estabelecimentos assistenciais de saúde) é uma imagem do Saúde Legis (`IMG/rdc0050_21_02_2002_fig1.jpg`, 1254 × 687 pixels), guardada em `assets/RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS/p016-figura-1.jpg` e ligada logo após o marcador. Os textos visíveis foram registrados no marcador; a imagem publicada mostra as atribuições 1 a 5 e 7 e corta as laterais, onde estariam as atribuições 6 e 8, que o texto seguinte descreve.
 - **Conferência:** palavra a palavra, o PDF (sem a advertência e a linha final) e a transcrição (sem a linha da imagem) têm 54.926 palavras cada, sem nenhuma faltando ou sobrando.
+- **Versão 1.1 (29/11/2026):** observação das alterações ligada às RDC alteradoras, transcritas no mesmo dia; o texto não mudou.
 
 ---
 
