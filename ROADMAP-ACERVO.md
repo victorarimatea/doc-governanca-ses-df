@@ -182,7 +182,7 @@ Lista única do que ficou aberto, de qualquer onda ou trilha. Cada item sai daqu
 | P-12 | Plano de Ação Regional da RUE 2023–2026, citado no PDS 2024-2027: não está publicado nos portais da SES-DF (busca de 29/11/2026). O endereço exato do PAR 2018 foi achado e registrado | Victor pedir o arquivo à área da RUE ou ao Grupo Condutor Distrital | v1.25.0 |
 | P-13 | Portarias candidatas: GM/MS 269/2024, 47/2014, 773/2018, 132/2020 e 365/2024 | Decidir entrada na Onda 4 | v1.22.0 |
 | P-14 | Documento IMDRF/SaMD WG/N81 FINAL:2025 (caracterização de risco de software médico), que complementa o N12 | Decidir entrada na Onda 4 | v1.38.0 |
-| P-15 | Abas do painel do guia e linha desatualizada da Fase 3 do `WORKFLOW-ESPECIFICACAO.md` | Revisão documental | sessões anteriores |
+| P-15 | Abas do painel do guia (a linha desatualizada da Fase 3 do `WORKFLOW-ESPECIFICACAO.md` foi corrigida em 29/11/2026) | Victor dizer quais abas e de qual painel | sessões anteriores |
 | P-16 | Itens identificados da Onda 4 (R4-02 a R4-10) | Ordem da Onda 4 | v1.0 do roadmap |
 | P-17 | SHA-256 dos PDFs-fonte guardados fora da `00-entrada` (72 documentos, a maioria na pasta da base normativa no Drive) e PDF-fonte dos que não têm | Conectar a pasta "PROJETO - BASE NORMATIVA E DOCUMENTAL" à sessão, ou mover os PDFs para a `00-entrada` | v1.39.0 |
 

@@ -2,7 +2,7 @@
 
 **Projeto:** Transcrição de Documento para Arquivamento em Markdown
 **Responsável:** Diretor de Transformação Digital — SES-DF
-**Versão:** 1.1 — 2026-06-01
+**Versão:** 1.2 — 2026-11-29
 **Status:** Ativo
 
 ---
@@ -410,7 +410,7 @@ Fila aberta em 18/11/2026. Fonte da lista: documento "CUIDAR, DECIDIR, CONDUZIR 
 
 ### Fase 3 — Migração GitHub (este repositório)
 ✅ Repositório `governanca-ses-df` criado em 2026-06-02
-🔄 Upload dos 28 arquivos .md — pendente
+✅ Upload dos 28 arquivos .md das Fases 1 e 2 concluído; o acervo cresceu depois pelas fases seguintes e pelo `ROADMAP-ACERVO.md` (159 documentos em 29/11/2026; ver `INDICE.md` e `REVISAO-CONTROLE.md`)
 
 ---
 
