@@ -2,6 +2,27 @@
 
 ---
 
+## v1.17.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documento (Onda 1 do roadmap)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou o PDF da Lei Orgânica do DF publicado pela CLDF, já que o SINJ-DF não abriu por erro de certificado do site.
+
+### Arquivos incluídos
+- `02-legislacao-distrital/LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.md` (R1-05): Capítulo II do Título VI (Da Saúde), arts. 204 a 216, com as notas de rodapé 165 a 169. Conferência palavra a palavra sem diferença (2.608 palavras).
+
+### Arquivos atualizados
+- `README.md`: v1.16.0 → v1.17.0; pasta 02 com 27 documentos.
+- `INDICE.md`: linha nova; total de 109 para 110 arquivos.
+- `ROADMAP-ACERVO.md`: R1-05 como "Transcrita"; fonte trocada para a CLDF.
+
+### Pendências
+- Alterações da Lei Orgânica posteriores a 08/01/2025 (data da atualização do texto da CLDF) não verificadas.
+- Itens do SINJ-DF ainda sem PDF: R1-06, R1-14 e R1-15.
+
+---
+
 ## v1.16.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documentos (Onda 1 do roadmap)
