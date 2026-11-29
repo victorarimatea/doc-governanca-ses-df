@@ -170,12 +170,12 @@ Lista única do que ficou aberto, de qualquer onda ou trilha. Cada item sai daqu
 
 | ID | Pendência | Depende de | Origem |
 |---|---|---|---|
-| P-01 | Revisar e aprovar o PR #1 (`roadmap-acervo` → `main`) | Victor | v1.15.0 a v1.38.0 |
+| P-18 | Revisar e aprovar o PR do ramo `pendencias-p03` (v1.39.0) | Victor | v1.39.0 |
 | P-02 | Resolução CIT nº 5/2026 (Rede Vera Coelho, Anexo I-B da Resolução de Consolidação CIT 1/2021), publicada em edição extra do DOU de 21/10/2026: não está no Saúde Legis e o portal do DOU recusou a conexão automatizada | Victor salvar a página do DOU, ou nova tentativa no Saúde Legis | v1.38.0 |
 | P-05 | Texto da decisão do Processo nº 1017752-74.2026.4.01.3400 (suspensão de itens da Res. CFM 2.448/2025); possível transcrição do despacho do CFM | Consulta restrita às partes; sem ação possível por ora | v1.36.0 |
 | P-06 | Normas que dependem do SINJ-DF (salvar pelo iPhone): Lei distrital 5.321/2014 (Código de Saúde, texto compilado); Instrução Normativa SES/DF 01/2023 e Portaria SES/DF 513/2022 (transcritas em maio de 2026, sem endereço exato nem conferência); vigência das portarias SES/DF transcritas do SINJ em outubro e novembro de 2026 (próximo ciclo M-03) | Victor | v1.38.0 |
 | P-07 | Avaliação do piloto de imagens (I-03), incluindo as 18 imagens não transcritas das Portarias de Consolidação 2 a 5 | Victor | v1.31.0 |
-| P-08 | Skill de transcrição: salvar os cartões v1.9 e v1.10 e incorporar os ajustes de conversor desta revisão (UTF-8 antes do conjunto declarado; quadro do Planalto; conversor de PDF do CFM; notas do DFLegis; aspas 0x91/0x92 do Saúde Legis; texto compilado do Saúde Legis e da AnvisaLegis) | Victor aprovar a proposta da skill | v1.9 e v1.10; v1.33.0 a v1.38.0 |
+| P-08 | Skill de transcrição v1.11 (AnvisaLegis, Saúde Legis compilado ou não, PDFs do CFM, codificação das páginas, sinais de problema nas transcrições antigas, número da linha de conferência): proposta mostrada em 29/11/2026 | Victor salvar o cartão da proposta | v1.33.0 a v1.39.0 |
 | P-09 | Vigilância temática (M-04) e agendamento da revisão (M-05) | M-04 depende da taxonomia validada; M-05, da aprovação do Victor para a tarefa agendada | v1.0 do roadmap |
 | P-10 | Validação da taxonomia de temas | Victor | v1.0 do roadmap |
 | P-11 | Fila E2: Deliberação CGSES 33/2014, fluxo, E2-03, E2-04, E2-16, E2-12 (contrato) e E2-17 (protocolo) | Fontes indicadas pelo Victor | v1.21.0; Fase 9 do WORKFLOW |
