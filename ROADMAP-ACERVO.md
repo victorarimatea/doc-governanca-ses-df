@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v0.1 — 2026-11-28
+**Versão:** v0.2 — 2026-11-28
 **Mantenedor:** victorarimatea
 
 ---
@@ -43,21 +43,43 @@ Fecha a camada 1 (base legal) de A1, A3 e A4 e traz para o acervo as seis Portar
 
 | ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
 |---|---|---|---|---|---|---|
-| R1-01 | Constituição Federal de 1988, arts. 196 a 200 (Seção da Saúde) | 1 | A1 | Alicerce do SUS | `01-legislacao-federal/CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE.md` | Identificada |
-| R1-02 | Lei nº 8.080/1990 — Lei Orgânica da Saúde, texto compilado integral | 1 | A1 | Citada por 12 obras; substitui o recorte do art. 19 previsto no item E2-14 | `01-legislacao-federal/LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.md` | Fase 9 (E2-14), ampliar para integral |
-| R1-03 | Lei nº 8.142/1990 — Participação da comunidade e transferências | 1 | A1, A4 | Alicerce do SUS | `01-legislacao-federal/LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS.md` | Identificada |
-| R1-04 | Lei Complementar nº 141/2012 — Financiamento do SUS | 1 | A4, A3 | Citada por 2 obras; base da PAS, do RAG e do PDS | `01-legislacao-federal/LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.md` | Identificada |
-| R1-05 | Lei Orgânica do Distrito Federal (1993), capítulo da Saúde | 1 | A2 | Camada 1 do DF vazia | `02-legislacao-distrital/LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.md` | Identificada |
-| R1-06 | Lei distrital nº 5.321/2014 — Código de Saúde do DF | 3 | A1, A2 | Camada 3 vazia em A1 | `02-legislacao-distrital/LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.md` | Identificada; conferir vigência |
-| R1-07 | Portaria de Consolidação GM/MS nº 2/2017 — Políticas nacionais de saúde | 2 | B1, B4, C1 | Consolidação; o Anexo XXVI foi revogado pela Portaria GM/MS nº 9.262/2025 | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` | Identificada |
-| R1-08 | Portaria de Consolidação GM/MS nº 3/2017 — Redes do SUS | 2 | B2, B3 | Consolidação; o Anexo III (RUE) já está no item E2-09 | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.md` | Identificada |
-| R1-09 | Portaria de Consolidação GM/MS nº 4/2017 — Sistemas e subsistemas | 2 | B5, F5 | Consolidação; alterada pela Portaria GM/MS nº 11.211/2026, já no acervo | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.md` | Identificada |
-| R1-10 | Portaria de Consolidação GM/MS nº 5/2017 — Ações e serviços de saúde | 2 | B5, E4 | Consolidação; citada pela Portaria GM/MS nº 11.211/2026 | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.md` | Identificada |
-| R1-11 | Portaria de Consolidação GM/MS nº 6/2017 — Financiamento e transferência de recursos | 2 | A4 | Consolidação | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO.md` | Identificada |
-| R1-12 | Portaria GM/MS nº 9.262/2025 — Política Nacional de Regulação em Saúde (PNR-SUS) | 2 | C1 | C1 tem uma obra principal; norma nova | `03-portarias-ministeriais/PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO.md` | Identificada |
-| R1-13 | Portaria GM/MS nº 1.604/2023 — Política Nacional de Atenção Especializada (PNAES) | 2 | B1 | Base da Portaria SES-DF nº 632/2025 (E2-05) | `03-portarias-ministeriais/PORTARIA-GMMS-1604-2023-PNAES.md` | Identificada |
-| R1-14 | Lei distrital nº 4.604/2011 — Conselho de Saúde do DF | 3 | A2 | Controle social no DF sem nenhuma norma | `02-legislacao-distrital/LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.md` | Identificada |
-| R1-15 | Lei Complementar distrital nº 840/2011 — Regime jurídico dos servidores do DF | 3 | D1 | Citada por 4 obras | `02-legislacao-distrital/LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES.md` | Identificada |
+| R1-01 | Constituição Federal de 1988, arts. 196 a 200 (Seção da Saúde) | 1 | A1 | Alicerce do SUS | `01-legislacao-federal/CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE.md` | Fonte localizada |
+| R1-02 | Lei nº 8.080/1990 — Lei Orgânica da Saúde, texto compilado integral | 1 | A1 | Citada por 12 obras; substitui o recorte do art. 19 previsto no item E2-14 | `01-legislacao-federal/LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.md` | Fonte localizada; E2-14 ampliado para integral |
+| R1-03 | Lei nº 8.142/1990 — Participação da comunidade e transferências | 1 | A1, A4 | Alicerce do SUS | `01-legislacao-federal/LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS.md` | Fonte localizada |
+| R1-04 | Lei Complementar nº 141/2012 — Financiamento do SUS | 1 | A4, A3 | Citada por 2 obras; base da PAS, do RAG e do PDS | `01-legislacao-federal/LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.md` | Fonte localizada |
+| R1-05 | Lei Orgânica do Distrito Federal (1993), capítulo da Saúde | 1 | A2 | Camada 1 do DF vazia | `02-legislacao-distrital/LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.md` | Fonte localizada |
+| R1-06 | Lei distrital nº 5.321/2014 — Código de Saúde do DF | 3 | A1, A2 | Camada 3 vazia em A1 | `02-legislacao-distrital/LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.md` | Localizar no SINJ-DF |
+| R1-07 | Portaria de Consolidação GM/MS nº 2/2017 — Políticas nacionais de saúde | 2 | B1, B4, C1 | Consolidação; o Anexo XXVI foi revogado pela Portaria GM/MS nº 9.262/2025 | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` | Fonte localizada |
+| R1-08 | Portaria de Consolidação GM/MS nº 3/2017 — Redes do SUS | 2 | B2, B3 | Consolidação; o Anexo III (RUE) já está no item E2-09 | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.md` | Fonte localizada |
+| R1-09 | Portaria de Consolidação GM/MS nº 4/2017 — Sistemas e subsistemas | 2 | B5, F5 | Consolidação; alterada pela Portaria GM/MS nº 11.211/2026, já no acervo | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.md` | Fonte localizada |
+| R1-10 | Portaria de Consolidação GM/MS nº 5/2017 — Ações e serviços de saúde | 2 | B5, E4 | Consolidação; citada pela Portaria GM/MS nº 11.211/2026 | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.md` | Fonte localizada (conferir ao abrir) |
+| R1-11 | Portaria de Consolidação GM/MS nº 6/2017 — Financiamento e transferência de recursos | 2 | A4 | Consolidação | `03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO.md` | Fonte localizada |
+| R1-12 | Portaria GM/MS nº 9.262/2025 — Política Nacional de Regulação em Saúde (PNR-SUS) | 2 | C1 | C1 tem uma obra principal; norma nova | `03-portarias-ministeriais/PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO.md` | Fonte localizada |
+| R1-13 | Portaria GM/MS nº 1.604/2023 — Política Nacional de Atenção Especializada (PNAES) | 2 | B1 | Base da Portaria SES-DF nº 632/2025 (E2-05) | `03-portarias-ministeriais/PORTARIA-GMMS-1604-2023-PNAES.md` | Fonte localizada |
+| R1-14 | Lei distrital nº 4.604/2011 — Conselho de Saúde do DF | 3 | A2 | Controle social no DF sem nenhuma norma | `02-legislacao-distrital/LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.md` | Localizar no SINJ-DF |
+| R1-15 | Lei Complementar distrital nº 840/2011 — Regime jurídico dos servidores do DF | 3 | D1 | Citada por 4 obras | `02-legislacao-distrital/LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES.md` | Fonte localizada |
+
+## Fontes da Onda 1
+
+Conferidas em 28/11/2026. Páginas da web são salvas em PDF pelo navegador (WORKFLOW, P15), com o nome-base do arquivo previsto, na pasta `00-entrada` do Drive.
+
+| ID | Fonte oficial | Observação |
+|---|---|---|
+| R1-01 | [Planalto — Constituição](https://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao.htm) | Texto compilado; transcrever só os arts. 196 a 200 |
+| R1-02 | [Planalto — Lei 8.080/1990](https://www.planalto.gov.br/ccivil_03/leis/l8080.htm) | Texto compilado, com alterações até 2026 |
+| R1-03 | [Planalto — Lei 8.142/1990](https://www.planalto.gov.br/ccivil_03/leis/l8142.htm) | Sem revogação expressa |
+| R1-04 | [Planalto — LC 141/2012](https://www.planalto.gov.br/ccivil_03/leis/LCP/Lcp141.htm) | Alterada pelas LC 209/2024 e 227/2026 |
+| R1-05 | [SINJ-DF — Lei Orgânica do DF](https://www.sinj.df.gov.br/sinj/Norma/66634/LODF.html) | Transcrever o capítulo da Saúde (inclui o art. 215, Conselho de Saúde) |
+| R1-06 | SINJ-DF, busca por "Lei 5.321/2014" | Página da norma não localizada na pesquisa; alterada pela Lei distrital 5.547/2015 |
+| R1-07 | [Saúde Legis — PRC 2/2017](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html) | Texto compilado e muito extenso; a página não traz nota de revogação do Anexo XXVI, revogado pela Portaria GM/MS 9.262/2025 |
+| R1-08 | [Saúde Legis — PRC 3/2017](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0003_03_10_2017.html) | Texto compilado; o Anexo III (RUE) atende também o E2-09 |
+| R1-09 | [Saúde Legis — PRC 4/2017](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0004_03_10_2017.html) | Texto compilado |
+| R1-10 | [Saúde Legis — PRC 5/2017](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0005_03_10_2017.html) | Endereço no padrão do Saúde Legis, não aberto na pesquisa; alterada pela Portaria GM/MS 10.244/2026 |
+| R1-11 | [Saúde Legis — PRC 6/2017](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0006_03_10_2017.html) | Texto compilado |
+| R1-12 | [DOU — Portaria GM/MS 9.262/2025](https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.262-de-30-de-dezembro-de-2025-678996477) | DOU de 31/12/2025, Seção 1 |
+| R1-13 | [Ministério da Saúde (SAES) — Portaria GM/MS 1.604/2023](https://www.gov.br/saude/pt-br/composicao/saes/legislacao/portaria-gm-ms-no-1-604-de-18-de-outubro-de-2023/view) | DOU de 20/10/2023, Seção 1, p. 87 |
+| R1-14 | SINJ-DF, busca por "Lei 4.604/2011" | Página da norma não localizada na pesquisa; há lei posterior que a altera |
+| R1-15 | [SINJ-DF — LC 840/2011](https://www.sinj.df.gov.br/sinj/DetalhesDeNorma.aspx?id_norma=70196) | DODF nº 246, de 26/12/2011; muitas alterações posteriores |
 
 ## Onda 2 — DF operacional
 

@@ -10,7 +10,7 @@
 **Exposição de motivos:** o Victor definiu o objetivo do acervo: um domínio de normas amplo, completo e detalhado para pesquisa, documentos, respostas técnicas e projetos de gestão em saúde, com cobertura especial do DF. A fila de normas a pesquisar, baixar e transcrever passa a ficar neste repositório, ligada à taxonomia de gestão em saúde (esboço v0.1, 27 temas em 6 eixos) e à ferramenta Biblioteca Normativa (repositório `biblioteca`).
 
 ### Arquivos incluídos
-- `ROADMAP-ACERVO.md` (v0.1): objetivo; definição de tema completo por cinco camadas normativas; critérios de entrada e de ordem; 47 itens em quatro ondas (Alicerce, DF operacional, Exercício profissional e regulação sanitária, Complementos), com arquivo previsto e situação.
+- `ROADMAP-ACERVO.md` (v0.2): objetivo; definição de tema completo por cinco camadas normativas; critérios de entrada e de ordem; 47 itens em quatro ondas (Alicerce, DF operacional, Exercício profissional e regulação sanitária, Complementos), com arquivo previsto e situação.
 
 ### Arquivos atualizados
 - `README.md`: v1.14.1 → v1.15.0; linha do `ROADMAP-ACERVO.md` na estrutura.
@@ -21,9 +21,12 @@
 - A Política Nacional de Regulação do Anexo XXVI da Portaria de Consolidação GM/MS nº 2/2017 foi revogada pela Portaria GM/MS nº 9.262/2025 (PNR-SUS), que entra como R1-12.
 - A fila E2 (Fase 9 do `WORKFLOW-ESPECIFICACAO.md`) continua controlada lá; o roadmap a referencia como R2-01. O item E2-14 passa a pedir a Lei 8.080/1990 integral (R1-02), não só o art. 19.
 
+### Fontes da Onda 1 (v0.2 do roadmap)
+- 13 dos 15 itens com fonte oficial localizada (Planalto, Saúde Legis, DOU, SINJ-DF). Faltam as páginas do SINJ-DF da Lei distrital 5.321/2014 (R1-06) e da Lei distrital 4.604/2011 (R1-14).
+
 ### Pendências
 - Validar a taxonomia (esboço v0.1) e criar `taxonomia-temas.yml`.
-- Localizar a fonte oficial dos itens da Onda 1.
+- Baixar os PDFs da Onda 1 para a `00-entrada` e localizar no SINJ-DF os itens R1-06 e R1-14.
 - Definir a pasta das resoluções de conselhos não médicos (R3-06), junto com a correção da numeração das pastas (SEV4).
 
 ---
