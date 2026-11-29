@@ -12,6 +12,7 @@ arquivo_original: LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/LCP/Lcp141.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.1'
+temas: [financiamento-e-descentralizacao, planejamento-em-saude]
 ---
 
 # Ficha Técnica Documental

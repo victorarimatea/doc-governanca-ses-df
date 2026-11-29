@@ -15,6 +15,7 @@ arquivo_original: PAHO - 8 PRINCIPLES FOR DIGITAL TRANSFORMATION.pdf
 fonte_externa: https://www.paho.org/en/topics/health-information-systems/8-guiding-principles-digital-transformation-health-sector
 data_transcricao: 2026-06-01
 versao_transcricao: 1.0
+temas: [estrategia-de-saude-digital]
 ---
 
 # Ficha Técnica Documental

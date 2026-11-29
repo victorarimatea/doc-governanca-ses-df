@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-13787-2018-DIGITALIZACAO-DOCUMENTOS.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13787.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [prontuario, protecao-de-dados-e-acesso-a-informacao]
 ---
 
 # Ficha Técnica Documental

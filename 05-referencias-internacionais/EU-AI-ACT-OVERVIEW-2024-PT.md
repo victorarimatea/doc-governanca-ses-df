@@ -15,6 +15,7 @@ arquivo_original: EU IA ACT - OVERVIEW - 2024.pdf
 fonte_externa: https://artificialintelligenceact.eu/wp-content/uploads/2024/11/Future-of-Life-InstituteAI-Act-overview-30-May-2024.pdf
 data_transcricao: 2026-06-01
 versao_transcricao: 1.0
+temas: [ia-e-software-medico]
 ---
 
 # Ficha Técnica Documental

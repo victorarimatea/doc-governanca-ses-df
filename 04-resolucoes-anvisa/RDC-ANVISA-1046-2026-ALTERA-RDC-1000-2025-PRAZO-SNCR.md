@@ -12,6 +12,7 @@ arquivo_original: "RDC-ANVISA-1046-2026-ALTERA-RDC-1000-2025-PRAZO-SNCR.pdf"
 fonte_externa: "https://www.in.gov.br/en/web/dou/-/resolucao-da-diretoria-colegiada-anvisa-n-1.046-de-29-de-outubro-de-2026-741186261"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.2"
+temas: [prescricao-e-receituario]
 ---
 # Ficha Técnica Documental
 

@@ -12,6 +12,7 @@ arquivo_original: LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.pdf
 fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/68849/Lei_4604_2011.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [organizacao-do-sus, estrutura-da-ses-df]
 ---
 
 # Ficha Técnica Documental

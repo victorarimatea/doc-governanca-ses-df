@@ -12,6 +12,7 @@ arquivo_original: LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVID
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-complementar-840-de-23-de-dezembro-de-2011
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [jornada-e-escalas, remuneracao-e-incentivos]
 ---
 
 # Ficha Técnica Documental

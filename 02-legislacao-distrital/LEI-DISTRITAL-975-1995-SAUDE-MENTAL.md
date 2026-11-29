@@ -12,6 +12,7 @@ arquivo_original: LEI-DISTRITAL-975-1995-SAUDE-MENTAL.pdf
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-975-de-12-de-dezembro-de-1995
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [saude-mental]
 ---
 
 # Ficha Técnica Documental

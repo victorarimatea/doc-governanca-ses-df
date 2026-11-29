@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CFM-2448-2025-AUDITORIA-MEDICA.pdf
 fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2025/2448_2025.pdf
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [etica-e-exercicio-profissional, contratualizacao-e-parcerias]
 ---
 
 # Ficha Técnica Documental

@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-GMMS-7495-2025-SUS-DIGITAL-AGORA-TEM-ESPECIALISTAS.pd
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt7495_05_08_2025.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [estrategia-de-saude-digital, telessaude]
 ---
 
 # Ficha Técnica Documental

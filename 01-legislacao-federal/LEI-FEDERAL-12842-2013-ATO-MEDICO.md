@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-12842-2013-ATO-MEDICO.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12842.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [etica-e-exercicio-profissional]
 ---
 
 # Ficha Técnica Documental

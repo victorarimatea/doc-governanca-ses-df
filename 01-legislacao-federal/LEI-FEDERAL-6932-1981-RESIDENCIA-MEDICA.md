@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-6932-1981-RESIDENCIA-MEDICA.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l6932.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [ensino-em-servico, etica-e-exercicio-profissional]
 ---
 
 # Ficha Técnica Documental

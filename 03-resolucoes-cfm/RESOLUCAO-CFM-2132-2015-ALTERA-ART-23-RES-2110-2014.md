@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CFM-2132-2015-ALTERA-ART-23-RES-2110-2014.pdf
 fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2015/2132_2015.pdf
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [urgencia-e-emergencia]
 ---
 
 # Ficha Técnica Documental

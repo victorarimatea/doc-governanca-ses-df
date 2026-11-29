@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0006_03_10_2017.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [financiamento-e-descentralizacao]
 ---
 
 # Ficha Técnica Documental

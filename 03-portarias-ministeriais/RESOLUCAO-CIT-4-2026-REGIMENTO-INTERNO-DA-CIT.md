@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CIT-4-2026-REGIMENTO-INTERNO-DA-CIT.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/cit/2026/rsc0004_26_08_2026.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [organizacao-do-sus]
 ---
 
 # Ficha Técnica Documental

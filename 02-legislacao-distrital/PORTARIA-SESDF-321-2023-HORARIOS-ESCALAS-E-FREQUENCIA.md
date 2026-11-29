@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SESDF-321-2023-HORARIOS-ESCALAS-E-FREQUENCIA.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/2649af64ce264b459737b3feceae08c1/Portaria_321_15_08_2023.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [jornada-e-escalas]
 ---
 # Ficha Técnica Documental
 

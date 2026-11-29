@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-GMMS-3233-2024-PROGRAMA-SUS-DIGITAL.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3233_04_03_2024.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [estrategia-de-saude-digital, financiamento-e-descentralizacao]
 ---
 
 # Ficha Técnica Documental

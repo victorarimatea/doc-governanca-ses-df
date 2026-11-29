@@ -12,6 +12,7 @@ arquivo_original: PAS-SESDF-2026.pdf
 fonte_externa: "https://info.saude.df.gov.br/wp-content/uploads/2026/04/PAS_2026_Aprovada_pelo_Colegiado_de_Gestao_SESDF_18.03.2026_Revisado.pdf"
 data_transcricao: "2026-11-29"
 versao_transcricao: "2.1"
+temas: [planejamento-em-saude]
 ---
 
 # Ficha Técnica Documental

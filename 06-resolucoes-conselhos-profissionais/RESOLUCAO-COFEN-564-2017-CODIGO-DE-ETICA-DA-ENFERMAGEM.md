@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-COFEN-564-2017-CODIGO-DE-ETICA-DA-ENFERMAGEM.pdf
 fonte_externa: https://www.cofen.gov.br/resolucao-cofen-no-5642017/
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [etica-e-exercicio-profissional]
 ---
 
 # Ficha Técnica Documental

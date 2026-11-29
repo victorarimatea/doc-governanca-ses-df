@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SESDF-1357-2018-ATENCAO-HOSPITALAR.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/536a9f4da0a9459f96bd8c3bc06dfc50/Portaria_1357_06_12_2018.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [atencao-hospitalar]
 ---
 # Ficha Técnica Documental
 

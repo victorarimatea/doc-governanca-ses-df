@@ -12,6 +12,7 @@ arquivo_original: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/c7d8594440ea48969cee564fafa77865/Decreto_39546_19_12_2018.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [estrutura-da-ses-df]
 ---
 # Ficha Técnica Documental
 

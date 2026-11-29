@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l8142.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [organizacao-do-sus, financiamento-e-descentralizacao]
 ---
 
 # Ficha Técnica Documental

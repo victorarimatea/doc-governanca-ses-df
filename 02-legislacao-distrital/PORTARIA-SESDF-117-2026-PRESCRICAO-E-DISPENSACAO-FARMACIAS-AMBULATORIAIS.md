@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SESDF-117-2026-PRESCRICAO-E-DISPENSACAO-FARMACIAS-AM
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/2fc01aa935834c729138eea708b7a9bd/Portaria_117_20_02_2026.html"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
+temas: [assistencia-farmaceutica, prescricao-e-receituario]
 ---
 # Ficha Técnica Documental
 

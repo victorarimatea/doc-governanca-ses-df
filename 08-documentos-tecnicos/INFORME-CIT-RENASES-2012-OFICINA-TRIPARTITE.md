@@ -12,6 +12,7 @@ arquivo_original: "INFORME-CIT-RENASES-2012-OFICINA-TRIPARTITE.pdf"
 fonte_externa: "https://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/articulacao-interfederativa/cit/pautas-de-reunioes-e-resumos/2012/fevereiro/4-b-renases-cit-fevereiro-2012.pdf"
 data_transcricao: "2026-10-22"
 versao_transcricao: "1.1"
+temas: [carteira-de-servicos]
 ---
 # Ficha Técnica Documental
 

@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SESDF-55-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO.h
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/f29c8d8a7e19413fb6000e11f380e990/Portaria_55_09_02_2024.html"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
+temas: [classificacao-de-risco, urgencia-e-emergencia]
 ---
 # Ficha Técnica Documental
 

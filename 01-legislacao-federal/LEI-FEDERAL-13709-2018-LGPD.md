@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-13709-2018-LGPD.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '3.0'
+temas: [protecao-de-dados-e-acesso-a-informacao]
 ---
 
 # Ficha Técnica Documental

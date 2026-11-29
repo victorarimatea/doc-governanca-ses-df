@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0003_03_10_2017.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [urgencia-e-emergencia, atencao-hospitalar, saude-mental]
 ---
 
 # Ficha Técnica Documental

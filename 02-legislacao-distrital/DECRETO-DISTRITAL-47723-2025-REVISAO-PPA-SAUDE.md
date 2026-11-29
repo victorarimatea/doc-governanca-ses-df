@@ -12,6 +12,7 @@ arquivo_original: DECRETO-DISTRITAL-47723-2025-REVISAO-PPA-SAUDE.pdf
 fonte_externa: "https://economia.df.gov.br/documents/d/seec/revisao-ppa-decreto-n-47-723-de-19-de-setembro-de-2025-1-pdf"
 data_transcricao: 2026-11-29
 versao_transcricao: 1.0
+temas: [planejamento-em-saude, financiamento-e-descentralizacao]
 ---
 
 # Ficha Técnica Documental

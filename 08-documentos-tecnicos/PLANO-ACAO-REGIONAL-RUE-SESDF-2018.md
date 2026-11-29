@@ -12,6 +12,7 @@ arquivo_original: PLANO-ACAO-REGIONAL-RUE-SESDF-2018.pdf
 fonte_externa: https://www.saude.df.gov.br/documents/37101/90810/Plano-de-Ac%CC%A7a%CC%83o-Regional-da-Rede-de-Atenc%CC%A7a%CC%83o-a%CC%80s-Urge%CC%82ncias-e-Emerge%CC%82ncias-do-Distrito-Federal.pdf
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.2'
+temas: [urgencia-e-emergencia, planejamento-em-saude, transferencias-e-capacidade]
 ---
 
 # Ficha Técnica Documental

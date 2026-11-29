@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SESDF-839-2020-REVOGA-PORTARIA-570-2020.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/ebe5173f031e44049a5f679030cc8608/ses_prt_839_2020.html#art1"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [transferencias-e-capacidade, regulacao-do-acesso]
 ---
 # Ficha Técnica Documental
 

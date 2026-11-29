@@ -15,6 +15,7 @@ arquivo_original: IMDRF - SaMD - RISK CATEGORIZATION.pdf
 fonte_externa: https://www.imdrf.org/sites/default/files/docs/imdrf/final/technical/imdrf-tech-140918-samd-framework-risk-categorization-141013.pdf
 data_transcricao: 2026-05-31
 versao_transcricao: 1.1
+temas: [ia-e-software-medico]
 ---
 
 # Ficha Técnica Documental

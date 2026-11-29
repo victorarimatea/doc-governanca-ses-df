@@ -12,6 +12,7 @@ arquivo_original: "DECRETO-DISTRITAL-39048-2018-REGULAMENTA-TPD.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/e0052a2140c04a619a622f823baf2e4c/exec_dec_39048_2018.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [remuneracao-e-incentivos, jornada-e-escalas]
 ---
 # Ficha Técnica Documental
 

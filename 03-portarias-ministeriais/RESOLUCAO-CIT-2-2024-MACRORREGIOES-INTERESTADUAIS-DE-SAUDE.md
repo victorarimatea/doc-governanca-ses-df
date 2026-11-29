@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CIT-2-2024-MACRORREGIOES-INTERESTADUAIS-DE-SAUDE.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/res0002_12_12_2024.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [organizacao-do-sus, planejamento-em-saude]
 ---
 
 # Ficha Técnica Documental

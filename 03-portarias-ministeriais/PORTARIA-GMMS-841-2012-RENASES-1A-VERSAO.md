@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-GMMS-841-2012-RENASES-1A-VERSAO.pdf"
 fonte_externa: "https://bvsms.saude.gov.br/bvs/publicacoes/relacao_nacional_acoes_saude.pdf"
 data_transcricao: "2026-10-22"
 versao_transcricao: "1.2"
+temas: [carteira-de-servicos]
 ---
 # Ficha Técnica Documental
 

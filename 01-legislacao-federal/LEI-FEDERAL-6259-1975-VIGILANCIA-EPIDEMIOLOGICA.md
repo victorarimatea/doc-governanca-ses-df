@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-6259-1975-VIGILANCIA-EPIDEMIOLOGICA.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l6259.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [vigilancia-em-saude]
 ---
 
 # Ficha Técnica Documental

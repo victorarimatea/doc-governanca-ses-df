@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SESDF-570-2020-TRANSFERENCIAS-INTER-HOSPITALARES.pdf
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/4e48dfdae96e47fb8e69d29a61eee852/Portaria_570_30_07_2020.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [transferencias-e-capacidade, regulacao-do-acesso]
 ---
 # Ficha Técnica Documental
 

@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SESDF-473-2023-REGULAMENTA-PDPAS.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/49fa3b0036844f1994274190e7ad8fdb/Portaria_473_04_12_2023.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [financiamento-e-descentralizacao]
 ---
 # Ficha Técnica Documental
 

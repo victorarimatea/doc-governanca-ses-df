@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-GMMS-11211-2026-LISTA-NOTIFICACAO-COMPULSORIA.pdf"
 fonte_externa: "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-11.211-de-13-de-maio-de-2026-705371404"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.1"
+temas: [vigilancia-em-saude]
 ---
 # Ficha Técnica Documental
 

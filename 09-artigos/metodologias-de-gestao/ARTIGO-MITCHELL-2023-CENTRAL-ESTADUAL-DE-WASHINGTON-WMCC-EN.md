@@ -16,6 +16,7 @@ fonte_externa: "https://doi.org/10.1017/dmp.2023.212"
 data_transcricao: "2026-11-12"
 versao_transcricao: "1.0"
 licenca: "Creative Commons Attribution 4.0 (CC BY 4.0), declarada na página 1"
+temas: [transferencias-e-capacidade]
 ---
 # Ficha Técnica Documental
 

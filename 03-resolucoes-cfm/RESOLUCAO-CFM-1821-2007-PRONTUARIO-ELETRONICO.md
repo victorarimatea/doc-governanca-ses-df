@@ -12,6 +12,7 @@ arquivo_original: "RESOLUCAO-CFM-1821-2007-PRONTUARIO-ELETRONICO.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2007/1821_2007.pdf"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
+temas: [prontuario, protecao-de-dados-e-acesso-a-informacao]
 ---
 # Ficha Técnica Documental
 

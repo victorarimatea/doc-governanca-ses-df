@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-SESDF-1321-2018-VINCULACAO-PARTO-E-NASCIMENTO.pdf
 fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/e841640c81d34189bfa8502fccd0ec7f/Portaria_1321_14_12_2018.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [regulacao-do-acesso, atencao-hospitalar]
 ---
 
 # Ficha Técnica Documental

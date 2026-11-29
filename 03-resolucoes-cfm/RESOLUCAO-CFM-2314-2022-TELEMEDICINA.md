@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CFM-2314-2022-TELEMEDICINA.pdf
 fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2022/2314_2022.pdf
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [telessaude]
 ---
 
 # Ficha Técnica Documental

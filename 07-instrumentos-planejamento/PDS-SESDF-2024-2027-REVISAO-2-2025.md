@@ -12,6 +12,7 @@ arquivo_original: "PDS-SESDF-2024-2027-REVISAO-2-2025.pdf (publicado como 'PDS-2
 fonte_externa: "https://info.saude.df.gov.br/wp-content/uploads/2025/08/PDS-2024-2027-Revisao-2-2025.pdf"
 data_transcricao: "2026-11-06"
 versao_transcricao: "1.0"
+temas: [planejamento-em-saude]
 ---
 
 # Plano Distrital de Saúde – PDS 2024-2027 (Revisão 2/2025)

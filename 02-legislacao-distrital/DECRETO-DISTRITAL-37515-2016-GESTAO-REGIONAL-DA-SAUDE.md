@@ -12,6 +12,7 @@ arquivo_original: DECRETO-DISTRITAL-37515-2016-GESTAO-REGIONAL-DA-SAUDE.pdf
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=decreto-37515-de-26-de-julho-de-2016
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [estrutura-da-ses-df, planejamento-em-saude, financiamento-e-descentralizacao]
 ---
 
 # Ficha Técnica Documental

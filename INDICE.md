@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 176 (167 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + REVISAO-CONTROLE + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Total de arquivos:** 178 (167 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -14,6 +14,8 @@
 | [`INDICE.md`](./INDICE.md) | Este arquivo | Navegação rápida |
 | [`WORKFLOW-ESPECIFICACAO.md`](./WORKFLOW-ESPECIFICACAO.md) | Especificação técnica completa do pipeline de transcrição — 10 problemas documentados, protocolo de exceção, critérios de auto-verificação | Para entender ou reproduzir o processo de transcrição |
 | [`ROADMAP-ACERVO.md`](./ROADMAP-ACERVO.md) | Objetivo do acervo, camadas que definem um tema completo e fila de 47 normas em quatro ondas | Para planejar o que pesquisar, baixar e transcrever |
+| [`TAXONOMIA.md`](./TAXONOMIA.md) | Temas da taxonomia de gestão em saúde, com a distribuição do acervo, regras de classificação e de evolução, propostas e histórico | Para classificar documentos e propor temas |
+| [`taxonomia-temas.yml`](./taxonomia-temas.yml) | A mesma taxonomia em formato de dados, lida pela ferramenta da biblioteca | Para scripts e para a ferramenta |
 | [`REVISAO-CONTROLE.md`](./REVISAO-CONTROLE.md) | Uma linha por documento: versão, data da transcrição, versão da skill, PDF-fonte com SHA-256, data da última conferência de vigência e próxima revisão | Para saber o que está em dia e o que revisar |
 | [`backlog-versoes.md`](./backlog-versoes.md) | Histórico de versões do repositório | Rastreabilidade |
 

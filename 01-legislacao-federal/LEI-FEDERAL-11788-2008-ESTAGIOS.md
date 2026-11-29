@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-11788-2008-ESTAGIOS.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [ensino-em-servico]
 ---
 
 # Ficha Técnica Documental

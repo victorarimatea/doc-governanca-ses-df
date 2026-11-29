@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [contratualizacao-e-parcerias]
 ---
 
 # Ficha Técnica Documental

@@ -12,6 +12,7 @@ arquivo_original: RESOLUCAO-CFM-2227-2018-TELEMEDICINA.pdf
 fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2227_2018.pdf
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [telessaude]
 ---
 
 # Ficha Técnica Documental

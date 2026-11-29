@@ -12,6 +12,7 @@ arquivo_original: DODF-GDF-133-2020-INTEGRA-2020-07-16.pdf
 fonte_externa: https://dodf.df.gov.br/index/visualizar-arquivo/?pasta=2020|07_Julho|DODF%20133%2016-07-2020|&arquivo=DODF%20133%2016-07-2020%20INTEGRA.pdf
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [transferencias-e-capacidade, atencao-hospitalar, regulacao-do-acesso]
 ---
 
 # Ficha Técnica Documental

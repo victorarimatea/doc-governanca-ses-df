@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l3268.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [etica-e-exercicio-profissional]
 ---
 
 # Ficha Técnica Documental

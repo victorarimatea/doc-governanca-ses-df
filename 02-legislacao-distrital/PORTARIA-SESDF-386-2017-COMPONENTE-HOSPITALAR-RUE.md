@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/e65da923a385422db118f7f891747e3e/Portaria_386_27_07_2017.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.1"
+temas: [urgencia-e-emergencia, atencao-hospitalar, transferencias-e-capacidade]
 ---
 # Ficha Técnica Documental
 

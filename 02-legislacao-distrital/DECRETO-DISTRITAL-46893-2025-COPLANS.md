@@ -12,6 +12,7 @@ arquivo_original: "DECRETO-DISTRITAL-46893-2025-COPLANS.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/896f3c4706f545e8bb026becba4439e8/Decreto_46893_24_02_2025.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [planejamento-em-saude, estrutura-da-ses-df]
 ---
 # Ficha Técnica Documental
 

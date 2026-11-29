@@ -12,6 +12,7 @@ arquivo_original: LEI-FEDERAL-7498-1986-EXERCICIO-DA-ENFERMAGEM.pdf
 fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l7498.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [etica-e-exercicio-profissional]
 ---
 
 # Ficha Técnica Documental

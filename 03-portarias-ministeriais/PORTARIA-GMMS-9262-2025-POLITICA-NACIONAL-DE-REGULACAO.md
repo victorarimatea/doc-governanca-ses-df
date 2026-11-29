@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt9262_31_12_2025.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [regulacao-do-acesso]
 ---
 
 # Ficha Técnica Documental

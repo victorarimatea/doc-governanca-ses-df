@@ -12,6 +12,7 @@ arquivo_original: "RESOLUCAO-CFM-2218-2018-REVOGA-ART-10-RES-1821-2007.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2218_2018.pdf"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
+temas: [prontuario]
 ---
 # Ficha Técnica Documental
 

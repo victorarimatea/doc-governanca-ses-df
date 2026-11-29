@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-GMMS-2022-2017-TIPO-DE-ESTABELECIMENTO-CNES.pdf"
 fonte_externa: "https://www.jacarei.sp.gov.br/wp-content/uploads/2021/02/Portaria-2022-de-7-de-agosto-de-2017.pdf"
 data_transcricao: "2026-10-26"
 versao_transcricao: "1.0"
+temas: [cadastros-e-sistemas-de-informacao]
 ---
 # Ficha Técnica Documental
 

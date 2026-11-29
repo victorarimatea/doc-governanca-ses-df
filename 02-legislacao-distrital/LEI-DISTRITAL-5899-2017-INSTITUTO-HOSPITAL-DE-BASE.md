@@ -12,6 +12,7 @@ arquivo_original: LEI-DISTRITAL-5899-2017-INSTITUTO-HOSPITAL-DE-BASE.pdf
 fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-5899-de-03-de-julho-de-2017
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [contratualizacao-e-parcerias, atencao-hospitalar]
 ---
 
 # Ficha Técnica Documental

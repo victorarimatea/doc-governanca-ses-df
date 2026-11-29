@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-CONJUNTA-SESDF-FEPECS-2-2023-PRATICAS-CURRICULARES.p
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/f95c1f26161544d1a667f0b98d8314c6/Portaria_Conjunta_2_26_01_2023"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
+temas: [ensino-em-servico]
 ---
 # Ficha Técnica Documental
 

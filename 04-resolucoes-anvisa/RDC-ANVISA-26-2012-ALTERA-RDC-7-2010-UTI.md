@@ -12,6 +12,7 @@ arquivo_original: RDC-ANVISA-26-2012-ALTERA-RDC-7-2010-UTI.pdf
 fonte_externa: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&seqAto=000&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_menu=8542&numeroAto=00000026&valorAno=2012
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [atencao-hospitalar]
 ---
 
 # Ficha Técnica Documental

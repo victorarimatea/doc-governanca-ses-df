@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-SESDF-188-2026-GRUPOS-CONDUTORES-DAS-REDES.pdf
 fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/2659f6302fef4b48a78d25d1bc949bad/Portaria_188_24_03_2026.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [estrutura-da-ses-df]
 ---
 
 # Ficha Técnica Documental

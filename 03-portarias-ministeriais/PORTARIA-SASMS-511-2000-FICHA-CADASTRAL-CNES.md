@@ -12,6 +12,7 @@ arquivo_original: "PORTARIA-SASMS-511-2000-FICHA-CADASTRAL-CNES.pdf"
 fonte_externa: "https://www.saude.am.gov.br/wp-content/uploads/2025/01/PT-CNES-PORTARIA-No-511-DE29-DE-DEZEMBRO-DE-2000.pdf"
 data_transcricao: "2026-10-26"
 versao_transcricao: "1.0"
+temas: [cadastros-e-sistemas-de-informacao]
 ---
 # Ficha Técnica Documental
 

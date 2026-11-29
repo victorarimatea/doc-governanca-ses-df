@@ -12,6 +12,7 @@ arquivo_original: "RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2024/2418_2024.pdf"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
+temas: [documentos-medicos]
 ---
 # Ficha Técnica Documental
 

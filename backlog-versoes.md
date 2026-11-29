@@ -2,6 +2,22 @@
 
 ---
 
+## v1.41.0 — 2026-11-29
+
+**Tipo de alteração:** Taxonomia de gestão em saúde aprovada (P-10) e classificação de todo o acervo
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor aprovou o esboço v0.1 sem correções, porque a taxonomia nasceu do próprio conteúdo do acervo, e pediu que ela continue aberta a revisões: cada entrada nova pode propor temas, e cada nova versão deve gerar uma revisão planejada dos documentos classificados.
+
+### Alterações
+- `taxonomia-temas.yml` (novo): v1.0, 6 eixos e 27 temas, com código, slug, nome e descrição, igual ao esboço v0.1.
+- `TAXONOMIA.md` (novo): temas com a distribuição do acervo, regras de classificação (1 a 5), regras de evolução (6 a 10, da observação do Victor), propostas para a v1.1 e histórico.
+- Campo `temas` gravado no front matter dos 168 arquivos (sem mudança de versão das transcrições: é metadado, não texto). Todos os 27 temas têm ao menos um documento como tema principal.
+- Proposta v1.1, surgida na classificação dos documentos que entraram depois do esboço: A7 Direitos dos usuários e equidade (4 documentos), B6 Atenção materna e infantil (3) e E5 Funcionamento e infraestrutura de serviços (10, as RDC de requisitos de funcionamento e infraestrutura), mais oito ajustes de descrição. Enquanto não aprovada, esses documentos ficam no tema mais próximo da v1.0. Atenção primária registrada como lacuna sem tema, por falta de documento próprio.
+- Roadmap v1.5: P-10 resolvida; M-04 desbloqueada; nova trilha M-06 (revisão de classificação a cada versão da taxonomia); nova pendência P-21 (aprovar a v1.1).
+
+---
+
 ## v1.40.0 — 2026-11-29
 
 **Tipo de alteração:** Onda 4, pendência P-16 (R4-09 e R4-10)

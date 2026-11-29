@@ -12,6 +12,7 @@ arquivo_original: PORTARIA-GMMS-3632-2020-ESTRATEGIA-SAUDE-DIGITAL-ESD28.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2020/prt3632_22_12_2020.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
+temas: [estrategia-de-saude-digital]
 ---
 
 # Ficha Técnica Documental

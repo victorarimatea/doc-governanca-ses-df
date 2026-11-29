@@ -12,6 +12,7 @@ arquivo_original: LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.pdf
 fonte_externa: https://www2.senado.leg.br (cópia do PDF da CLDF; endereço completo não registrado no PDF)
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
+temas: [organizacao-do-sus, estrutura-da-ses-df]
 ---
 
 # Ficha Técnica Documental

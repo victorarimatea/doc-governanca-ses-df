@@ -15,6 +15,7 @@ arquivo_original: IMDRF - Software as a Medical Device (SaMD)- Key Definitions.p
 fonte_externa: https://www.imdrf.org/sites/default/files/docs/imdrf/final/technical/imdrf-tech-131209-samd-key-definitions-140901.pdf
 data_transcricao: 2026-05-31
 versao_transcricao: 1.1
+temas: [ia-e-software-medico]
 ---
 
 # Ficha Técnica Documental
