@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 113 (105 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos)
+**Total de arquivos:** 129 (121 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos)
 
 ---
 
@@ -18,10 +18,12 @@
 
 ---
 
-## 01-legislacao-federal/ (10 documentos)
+## 01-legislacao-federal/ (12 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
+| `CONSTITUICAO-FEDERAL-1988-ART-32-DISTRITO-FEDERAL.md` | Constituição Federal — art. 32 (Seção I do Capítulo V do Título III: Do Distrito Federal), texto compilado do Planalto | ~83 |
+| `LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO.md` | Lei 12.527/2011 — Lei de Acesso à Informação (texto compilado, alterações até a Lei 15.141/2025) | ~633 |
 | `CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE.md` | Constituição Federal de 1988 — Seção II (Da Saúde), arts. 196 a 200, do texto compilado do Planalto (29/11/2026) | ~178 |
 | `LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.md` | Lei 8.080/1990 — Lei Orgânica da Saúde, integral (texto compilado do Planalto, alterações até a Lei 15.471/2026) | ~997 |
 | `LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS.md` | Lei 8.142/1990 — participação da comunidade na gestão do SUS (conferências e conselhos) e transferências intergovernamentais | ~137 |
@@ -35,12 +37,25 @@
 
 ---
 
-## 02-legislacao-distrital/ (30 documentos)
+## 02-legislacao-distrital/ (43 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
+| `LEI-DISTRITAL-975-1995-SAUDE-MENTAL.md` | Lei distrital 975/1995 — diretrizes para a atenção à saúde mental no DF | ~140 |
+| `LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF.md` | Lei distrital 4.990/2012 — acesso a informações no DF (LAI distrital) | ~619 |
+| `DECRETO-DISTRITAL-34276-2013-REGULAMENTA-LAI-DF.md` | Decreto distrital 34.276/2013 — regulamenta a Lei 4.990/2012 | ~711 |
+| `DECRETO-DISTRITAL-37515-2016-GESTAO-REGIONAL-DA-SAUDE.md` | Decreto distrital 37.515/2016 — Programa de Gestão Regional da Saúde (PRS), Regiões de Saúde e Unidades de Referência Distrital | ~300 |
+| `LEI-DISTRITAL-5899-2017-INSTITUTO-HOSPITAL-DE-BASE.md` | Lei distrital 5.899/2017 — autoriza a instituição do Instituto Hospital de Base do DF (IHBDF) | ~252 |
+| `LEI-DISTRITAL-6270-2019-IGESDF.md` | Lei distrital 6.270/2019 — muda o IHBDF para IGESDF | ~100 |
+| `DECRETO-DISTRITAL-39674-2019-REGULAMENTA-IGESDF.md` | Decreto distrital 39.674/2019 — regulamenta o IGESDF | ~262 |
+| `LEI-DISTRITAL-7417-2024-IGESDF-UNIDADE-CIDADE-DO-SOL.md` | Lei distrital 7.417/2024 — gestão da Unidade Cidade do Sol pelo IGESDF | ~89 |
+| `LEI-DISTRITAL-7552-2024-ALTERA-LEI-7417-2024.md` | Lei distrital 7.552/2024 — altera a Lei 7.417/2024 | ~82 |
+| `DECRETO-DISTRITAL-46833-2025-COMITE-GESTOR-DE-SAUDE.md` | Decreto distrital 46.833/2025 — Comitê Gestor de Saúde do DF (revogado pelo Decreto 46.855/2025; texto riscado) | ~137 |
+| `DECRETO-DISTRITAL-46855-2025-COMITE-DE-PLANEJAMENTO-DA-SAUDE.md` | Decreto distrital 46.855/2025 — Comitê de Planejamento da Saúde do DF (SES-DF, Economia, Casa Civil, CSDF; IGESDF, ICT e HCB consultivos) | ~144 |
+| `LEI-DISTRITAL-7923-2026-POPULACAO-EM-SITUACAO-DE-RUA.md` | Lei distrital 7.923/2026 — acolhimento humanizado e atenção integral à população em situação de rua | ~326 |
+| `DECRETO-DISTRITAL-49089-2026-REGULAMENTA-LEI-7923-2026.md` | Decreto distrital 49.089/2026 — regulamenta a Lei 7.923/2026 (republicado) | ~380 |
 | `LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES.md` | LC distrital 840/2011 — regime jurídico dos servidores públicos civis do DF (provimento, estágio probatório, remuneração, vantagens, licenças, afastamentos, regime disciplinar e processo disciplinar); texto compilado do DFLegis com alterações até a LC 1.039/2024 | ~3.341 |
 | `LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.md` | Lei distrital 4.604/2011 — organização, composição (32 titulares, paritário) e atribuições do Conselho de Saúde do DF; texto compilado do SINJ-DF com as alterações da Lei 7.121/2022 | ~314 |
 | `LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.md` | Lei distrital 5.321/2014 — Código de Saúde do DF (272 artigos: vigilância ambiental, epidemiológica, sanitária e de saúde do trabalhador, estabelecimentos, licença sanitária). Título III (infrações e processo administrativo) revogado pela Lei 5.547/2015; alteração mais recente anotada: Lei 6.345/2019. Fonte não oficial (Jusbrasil, cópia do texto compilado do SINJ-DF), conferida com a cópia da SEJUS-DF | ~2.933 |
@@ -104,10 +119,11 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 03-resolucoes-cfm/ (12 documentos)
+## 03-resolucoes-cfm/ (13 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
+| `RESOLUCAO-CFM-2079-2014-UNIDADES-DE-PRONTO-ATENDIMENTO.md` | Resolução CFM 2.079/2014 — funcionamento das UPAs 24h, classificação de risco, fluxo e dimensionamento da equipe médica (com anexo e diagrama de fluxo) | ~233 |
 | `RESOLUCAO-CFM-1638-2002-PRONTUARIO-MEDICO.md` | Resolução CFM 1.638/2002 — Define prontuário médico, responsabilidade pelo prontuário e Comissão de Revisão de Prontuários (itens obrigatórios do prontuário) | ~140 |
 | `RESOLUCAO-CFM-1779-2005-DECLARACAO-DE-OBITO.md` | Resolução CFM 1.779/2005 — Responsabilidade médica no fornecimento da Declaração de Óbito (morte natural com e sem assistência, morte fetal, mortes violentas) | ~157 |
 | `RESOLUCAO-CFM-1821-2007-PRONTUARIO-ELETRONICO.md` | Resolução CFM 1.821/2007 — Digitalização e sistemas informatizados para o prontuário (NGS1 e NGS2, guarda permanente, 20 anos para o papel); art. 10 revogado pela Res. 2.218/2018 | ~249 |

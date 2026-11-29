@@ -2,6 +2,46 @@
 
 ---
 
+## v1.21.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documentos (Onda 2 do roadmap, primeiro lote)
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** início da Onda 2 (DF operacional). O DFLegis, portal de legislação da Casa Civil do GDF, abre do computador do Victor e traz leis e decretos distritais compilados; as normas foram baixadas e transcritas sem passo manual.
+
+### Arquivos incluídos
+- `01-legislacao-federal/CONSTITUICAO-FEDERAL-1988-ART-32-DISTRITO-FEDERAL.md` (E2-14)
+- `01-legislacao-federal/LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO.md` (R2-04)
+- `02-legislacao-distrital/DECRETO-DISTRITAL-39674-2019-REGULAMENTA-IGESDF.md` (R2-02)
+- `02-legislacao-distrital/DECRETO-DISTRITAL-46833-2025-COMITE-GESTOR-DE-SAUDE.md` e `DECRETO-DISTRITAL-46855-2025-COMITE-DE-PLANEJAMENTO-DA-SAUDE.md` (R2-03)
+- `02-legislacao-distrital/LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF.md` e `DECRETO-DISTRITAL-34276-2013-REGULAMENTA-LAI-DF.md` (R2-05)
+- `02-legislacao-distrital/LEI-DISTRITAL-975-1995-SAUDE-MENTAL.md` (R2-06)
+- `02-legislacao-distrital/LEI-DISTRITAL-5899-2017-INSTITUTO-HOSPITAL-DE-BASE.md` e `LEI-DISTRITAL-6270-2019-IGESDF.md` (E2-12)
+- `02-legislacao-distrital/DECRETO-DISTRITAL-37515-2016-GESTAO-REGIONAL-DA-SAUDE.md` (E2-13)
+- `02-legislacao-distrital/LEI-DISTRITAL-7417-2024-IGESDF-UNIDADE-CIDADE-DO-SOL.md` e `LEI-DISTRITAL-7552-2024-ALTERA-LEI-7417-2024.md` (E2-15)
+- `02-legislacao-distrital/LEI-DISTRITAL-7923-2026-POPULACAO-EM-SITUACAO-DE-RUA.md` e `DECRETO-DISTRITAL-49089-2026-REGULAMENTA-LEI-7923-2026.md` (E2-10)
+- `03-resolucoes-cfm/RESOLUCAO-CFM-2079-2014-UNIDADES-DE-PRONTO-ATENDIMENTO.md` (E2-08)
+
+### Arquivos atualizados
+- `README.md`: v1.20.0 → v1.21.0; pastas 01 (12), 02 (43) e 03-resolucoes-cfm (13).
+- `INDICE.md`: 16 linhas novas; total de 113 para 129 arquivos.
+- `ROADMAP-ACERVO.md`: v0.4 → v0.5; R2-02 a R2-06 transcritos; R2-01 em andamento.
+- `WORKFLOW-ESPECIFICACAO.md`, Fase 9: E2-08, E2-10, E2-13, E2-14 e E2-15 concluídos; E2-12 parcial (falta o contrato de gestão).
+
+### Método
+- DFLegis: o portal monta o texto compilado (riscados e notas) por código da página. Cada norma foi aberta num Chrome sem interface no computador do Victor; a transcrição veio do HTML montado e o PDF foi impresso pelo mesmo Chrome. Publicação e situação tiradas da ficha da norma no DFLegis.
+- Conferência palavra a palavra sem diferença nas 16 transcrições.
+
+### Achados
+- O Decreto 46.833/2025 (Comitê Gestor de Saúde, previsto como R2-03) foi revogado em 12/02/2025 pelo Decreto 46.855/2025, que criou o Comitê de Planejamento da Saúde do DF, vinculado à SES-DF. A ficha do DFLegis ainda registra "Sem revogação expressa" para o 46.833.
+
+### Pendências
+- Portarias SES-DF 632/2025, 188/2026 e 1.321/2018, Deliberação CGSES-DF 33/2014 e Portaria SES-DF 386/2017, Anexo III.A: não estão no DFLegis; salvar pelo SINJ-DF no iPhone.
+- E2-03, E2-04 e E2-16: pedir à SAIS e ao HSVP. E2-11 (Plano de Ação Regional da RUE) e E2-17 (protocolo da CPPAS): procurar no portal da SES-DF. Contrato de gestão do IGES-DF (E2-12): SEI ou transparência.
+- R2-07 (atos dos NIR, DODF 2020): localizar no DODF.
+
+---
+
 ## v1.20.0 — 2026-11-29
 
 **Tipo de alteração:** Inclusão de documento (Onda 1 do roadmap concluída)
