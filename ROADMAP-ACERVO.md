@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v0.6 — 2026-11-29
+**Versão:** v0.7 — 2026-11-29
 **Mantenedor:** victorarimatea
 
 ---
@@ -97,7 +97,7 @@ Fecha a camada 3 (normas do DF) de A6, B3, C1, C3 e F3, os temas mais próximos 
 
 ## Onda 3 — Exercício profissional e regulação sanitária
 
-Fecha a camada 4 (regulação profissional e sanitária) de D3, D4, B1 e E4, hoje restrita a resoluções do CFM e da ANVISA sobre prontuário, documentos e receitas.
+Fecha a camada 4 (regulação profissional e sanitária) de D3, D4, B1 e E4, antes restrita a resoluções do CFM e da ANVISA sobre prontuário, documentos e receitas. Concluída em 29/11/2026: os 15 itens transcritos, todos com conferência palavra a palavra sem palavra faltando ou sobrando.
 
 | ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
 |---|---|---|---|---|---|---|
@@ -133,6 +133,7 @@ Completa os temas com cobertura fraca e acrescenta normas transversais de gestã
 | R4-08 | Lei nº 13.460/2017 — Direitos do usuário dos serviços públicos | 1 | F3 | Ouvidoria e participação do usuário | `01-legislacao-federal/LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS.md` | Identificada |
 | R4-09 | Plano Plurianual 2024-2027 do DF — programa da saúde | 5 | A3 | Liga o PDS e a PAS ao orçamento | `07-instrumentos-planejamento/PPA-DF-2024-2027-SAUDE.md` | Localizar; número da lei a confirmar |
 | R4-10 | Relatório Anual de Gestão da SES-DF mais recente | 5 | A3 | Fecha o ciclo PDS, PAS e RAG | `07-instrumentos-planejamento/RAG-SESDF-2025.md` | Localizar |
+| R4-11 | Atos que alteram normas da Onda 3 e não estão incorporados ao texto: RDC ANVISA nº 307/2002, 51/2011 e 920/2024 (RDC 50/2002); RDC nº 26/2012 e 137/2017 (RDC 7/2010); Resolução CFM nº 2.448/2025 e a decisão do Processo nº 1017752-74.2026.4.01.3400 (Res. CFM 2.147/2016); Resoluções CFM nº 2.132/2015 e 2.139/2016 (Res. CFM 2.110/2014) | 4 | B1, C3, D4 | As fontes usadas trazem a redação original (Saúde Legis) ou só anotam a alteração | uma transcrição por ato, nas pastas `04-resolucoes-anvisa/` e `03-resolucoes-cfm/` | Identificada |
 ## Trilhas permanentes
 
 As ondas trazem normas novas. As trilhas cuidam do que já está no acervo e do que muda fora dele; não terminam, rodam em ciclos.

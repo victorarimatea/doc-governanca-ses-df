@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-11-29
-**Total de arquivos:** 138 (130 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF)
+**Total de arquivos:** 153 (145 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (13 arquivos do Plano de Ação Regional da RUE, 3 da PAS 2026 e 356 do Relatório de Gestão do IgesDF e 1 da RDC ANVISA nº 50/2002)
 
 ---
 
@@ -18,7 +18,7 @@
 
 ---
 
-## 01-legislacao-federal/ (12 documentos)
+## 01-legislacao-federal/ (19 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -34,6 +34,13 @@
 | `LEI-FEDERAL-13787-2018-DIGITALIZACAO-DOCUMENTOS.md` | Lei 13.787/2018 — Digitalização de Documentos | ~100 |
 | `LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD.md` | Lei 13.853/2019 — Altera LGPD e cria ANPD | ~328 |
 | `LEI-FEDERAL-13989-2020-TELEMEDICINA.md` | Lei 13.989/2020 — Telemedicina | ~88 |
+| `LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA.md` | Lei 3.268/1957 — Conselhos de Medicina (texto compilado, alterações até a Lei 15.527/2026 e a MP 1.370/2026, inclusive o Enamed como requisito de inscrição) | ~360 |
+| `DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957.md` | Decreto 44.045/1958 — Regulamento do CFM e dos CRMs (texto compilado, reescrito em boa parte pelo Decreto 10.911/2021) | ~537 |
+| `LEI-FEDERAL-12842-2013-ATO-MEDICO.md` | Lei 12.842/2013 — Lei do Ato Médico (texto compilado, alteração da Lei 13.270/2016) | ~202 |
+| `LEI-FEDERAL-7498-1986-EXERCICIO-DA-ENFERMAGEM.md` | Lei 7.498/1986 — Exercício da enfermagem (texto compilado, com o piso salarial da Lei 14.434/2022) | ~299 |
+| `DECRETO-FEDERAL-94406-1987-REGULAMENTA-LEI-7498-1986.md` | Decreto 94.406/1987 — Regulamenta a Lei 7.498/1986 (sem alterações) | ~279 |
+| `LEI-FEDERAL-6932-1981-RESIDENCIA-MEDICA.md` | Lei 6.932/1981 — Atividades do médico residente (texto compilado, alterações até 2026) | ~256 |
+| `LEI-FEDERAL-11788-2008-ESTAGIOS.md` | Lei 11.788/2008 — Estágio de estudantes (texto compilado, alterações até a Lei 14.913/2024) | ~274 |
 
 ---
 
@@ -126,7 +133,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 03-resolucoes-cfm/ (13 documentos)
+## 03-resolucoes-cfm/ (17 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -143,10 +150,14 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RESOLUCAO-CFM-2314-2022-TELEMEDICINA.md` | Resolução CFM 2.314/2022 — Telemedicina | ~306 |
 | `RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024.md` | Resolução CFM 2.418/2024 — Nova redação do art. 3º da Res. 2.381/2024 (identificação do examinado; certidão de nascimento para menores de 16 anos no BPC) | ~116 |
 | `RESOLUCAO-CFM-2454-2026-INTELIGENCIA-ARTIFICIAL.md` | Resolução CFM 2.454/2026 — Normatiza IA | ~353 |
+| `RESOLUCAO-CFM-2110-2014-ATENDIMENTO-PRE-HOSPITALAR-MOVEL.md` | Resolução CFM 2.110/2014 — Serviços pré-hospitalares móveis de urgência e emergência (regulação médica, vaga zero, anexo e exposição de motivos; modificada pelas Res. 2.132/2015 e 2.139/2016) | ~265 |
+| `RESOLUCAO-CFM-2147-2016-DIRETORES-TECNICOS-E-CLINICOS.md` | Resolução CFM 2.147/2016 — Diretores técnicos, diretores clínicos e chefias de serviço (modificada pela Res. 2.448/2025, com dispositivos suspensos por decisão judicial de 2026, riscados como no PDF do CFM) | ~330 |
+| `RESOLUCAO-CFM-2156-2016-ADMISSAO-E-ALTA-EM-UTI.md` | Resolução CFM 2.156/2016 — Critérios de admissão e alta em UTI (prioridades 1 a 5) | ~196 |
+| `RESOLUCAO-CFM-2228-2019-REVOGA-RES-2227-2018.md` | Resolução CFM 2.228/2019 — Revoga a Res. 2.227/2018 (telemedicina) e restabelece a Res. 1.643/2002 | ~106 |
 
 ---
 
-## 04-resolucoes-anvisa/ (6 documentos)
+## 04-resolucoes-anvisa/ (9 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -156,6 +167,9 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE.md` | RDC ANVISA 36/2013 — Ações para a segurança do paciente em serviços de saúde: Núcleo de Segurança do Paciente (NSP), Plano de Segurança do Paciente (PSP) e notificação de eventos adversos (óbito em até 72 horas); texto original do Saúde Legis, sem a alteração do art. 12 pela RDC 53/2013 | ~237 |
 | `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.md` | RDC ANVISA 53/2013 — Nova redação do art. 12 da RDC 36/2013 (180 dias para NSP e PSP; 210 dias para a notificação mensal de eventos adversos) | ~80 |
 | `RDC-ANVISA-657-2022-SAMD.md` | RDC ANVISA 657/2022 — SaMD | ~315 |
+| `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` | RDC ANVISA 50/2002 — Regulamento técnico de projetos físicos de estabelecimentos assistenciais de saúde (52 tabelas de ambientes; redação original do Saúde Legis, sem as alterações das RDC 307/2002, 51/2011 e 920/2024) | ~6030 |
+| `RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.md` | RDC ANVISA 63/2011 — Boas práticas de funcionamento dos serviços de saúde | ~439 |
+| `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.md` | RDC ANVISA 7/2010 — Requisitos mínimos para funcionamento de UTI (redação original do Saúde Legis, sem as alterações das RDC 26/2012 e 137/2017) | ~923 |
 
 ---
 
@@ -175,6 +189,14 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PAHO-8-PRINCIPLES-DIGITAL-TRANSFORMATION-2021-PT.md` | PAHO 8 Principles Digital Transformation 2021 — Tradução PT-BR |
 | `NHSE-INTEGRATED-OPEL-FRAMEWORK-2026-2028-EN.md` | NHS England — Integrated OPEL framework 2026 to 2028 — Original EN |
 | `NHSE-INTEGRATED-OPEL-FRAMEWORK-2026-2028-PT.md` | NHS England — Marco OPEL integrado 2026 a 2028 — Tradução PT-BR |
+
+---
+
+## 06-resolucoes-conselhos-profissionais/ (1 documento)
+
+| Arquivo | Documento | Linhas |
+|---|---|---|
+| `RESOLUCAO-COFEN-564-2017-CODIGO-DE-ETICA-DA-ENFERMAGEM.md` | Resolução Cofen 564/2017 — Código de Ética dos Profissionais de Enfermagem (direitos, deveres, proibições e penalidades) | ~500 |
 
 ---
 
@@ -229,6 +251,6 @@ Artigos e literatura técnica, por tema. Formato conforme a licença: transcriç
 
 ---
 
-> **Nota:** 64 documentos transcritos e publicados, organizados por categoria. Os PDFs originais ficam na pasta compartilhada de normas do Google Drive, com o mesmo nome-base de cada Markdown.
+> **Nota:** 145 documentos transcritos e publicados, organizados por categoria. Os PDFs originais ficam na pasta compartilhada de normas do Google Drive, com o mesmo nome-base de cada Markdown.
 
 *Mantido por victorarimatea — DTD/SETIS/SES-DF*

@@ -2,6 +2,39 @@
 
 ---
 
+## v1.33.0 — 2026-11-29
+
+**Tipo de alteração:** Inclusão de documentos (Onda 3 do roadmap) e correção de codificação
+**Autorizado por:** victorarimatea
+**Status:** ativo
+**Exposição de motivos:** o Victor escolheu seguir com a Onda 3 (exercício profissional e regulação sanitária) e criar a pasta `06-resolucoes-conselhos-profissionais` para o Cofen e outros conselhos, sem renumerar as demais.
+
+### Arquivos incluídos (15)
+- `01-legislacao-federal/`: Lei 3.268/1957, Decreto 44.045/1958, Lei 12.842/2013, Lei 7.498/1986, Decreto 94.406/1987, Lei 6.932/1981 e Lei 11.788/2008 — §HTML pelo Planalto (texto compilado de 29/11/2026). O Planalto não respondeu ao download direto; as páginas foram abertas pelo Chromium sem interface.
+- `03-resolucoes-cfm/`: Resoluções CFM 2.147/2016, 2.156/2016, 2.110/2014 e 2.228/2019 — PDF do CFM lido caractere a caractere (`rawdict`), com detecção de risco: a 2.147/2016 traz riscados 8 incisos da Res. 2.448/2025 suspensos pela decisão no Processo nº 1017752-74.2026.4.01.3400.
+- `06-resolucoes-conselhos-profissionais/` (pasta nova): Resolução Cofen 564/2017 — Código de Ética dos Profissionais de Enfermagem, §HTML da página do Cofen (o portal recusa download direto; PDFs da resolução e do anexo são digitalizados sem texto). Página do DOU de 06/12/2017 guardada na `00-entrada` para referência.
+- `04-resolucoes-anvisa/`: RDC 50/2002 (122 páginas, 52 tabelas), RDC 63/2011 e RDC 7/2010 — §HTML pelo Saúde Legis, redação original.
+- `assets/RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS/p016-figura-1.jpg`: diagrama das atribuições (imagem do Saúde Legis).
+- Todos com conferência palavra a palavra: 0 palavra faltando ou sobrando. PDFs na `00-entrada` com o nome-base.
+
+### Arquivos corrigidos
+- `LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO.md`, `LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS.md` e `LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.md`: v1.0 → v1.1. As páginas do Planalto se declaram ISO-8859-1 mas gravam travessões e aspas em Windows-1252; 26 caracteres tinham ficado como caracteres de controle invisíveis. Nenhuma palavra mudou.
+
+### Ajustes no conversor (para a skill)
+- Página do Planalto: decodificar ISO-8859-1 declarado como Windows-1252.
+- Tabelas HTML: `rowspan` agora distribuído na grade (antes só o `colspan`), o que desalinhava colunas em tabelas com cabeçalho de duas linhas.
+- PDF gerado de página do Saúde Legis: limitar a largura ao A4 (`max-width: 100%`); a folha de estilo do portal fixa largura maior e o PyMuPDF cortava as letras fora da página (achado na RDC 7/2010 pela conferência).
+
+### Arquivos atualizados
+- `INDICE.md` (145 documentos), `README.md` (v1.32.0 → v1.33.0; pasta 06; nota da numeração), `ROADMAP-ACERVO.md` (v0.6 → v0.7; R3-01 a R3-15 transcritos; R4-11 com os atos alteradores não incorporados).
+
+### Pendências
+- R4-11: transcrever os atos que alteram a RDC 50/2002, a RDC 7/2010 e as Resoluções CFM 2.147/2016 e 2.110/2014, ou procurar texto compilado oficial.
+- Data de publicação no DOU da RDC 50/2002 e da RDC 63/2011 (o Saúde Legis não informa).
+- Outras normas do Planalto transcritas antes desta versão por outro caminho (CF, Decreto 7.508, LGPD etc.) não tinham o defeito de codificação; a Trilha M deve conferir a cada revisão.
+
+---
+
 ## v1.32.0 — 2026-11-29
 
 **Tipo de alteração:** Correção de metadados
