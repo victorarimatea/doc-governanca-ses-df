@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v1.12 — 2026-11-29
+**Versão:** v1.13 — 2026-11-30
 **Mantenedor:** victorarimatea
 
 ---
@@ -164,6 +164,15 @@ Achado para a revisão: o texto compilado da PRC 2 no acervo não traz os Anexos
 
 ---
 
+## Onda 6 — Notas técnicas e protocolos assistenciais da SES-DF
+
+Braço assistencial do acervo, aprovado pelo Victor em 30/11/2026: notas técnicas e protocolos clínicos publicados no site da SES-DF (da ordem de poucas centenas), com `natureza: assistencial`. Permite afirmar o que a SES-DF tem e não tem e comparar com protocolos de outras instituições e com as normas federais (jornada J11 da Biblioteca). A comparação mostra diferenças; o julgamento clínico é dos médicos.
+
+| ID | Entrega | Situação |
+|---|---|---|
+| R6-01 | Inventário: listar no site da SES-DF todas as notas técnicas e protocolos, com título, data, área e endereço, em `revisoes/INVENTARIO-ASSISTENCIAL.md` | Aprovado; primeiro passo, roda na nuvem |
+| R6-02 | Transcrição em lotes pela skill, começando pelos ligados à regulação e urgência (recorte A-02) | Depois do R6-01 |
+
 ## Trilhas permanentes
 
 As ondas trazem normas novas. As trilhas cuidam do que já está no acervo e do que muda fora dele; não terminam, rodam em ciclos.
@@ -194,6 +203,16 @@ Mapas, gráficos, fluxogramas e tabelas em imagem estão em quase todos os docum
 | I-03 | Avaliação do piloto e aplicação retroativa | Concluída em 29/11/2026: opção 2 aprovada; 120 fotos retiradas do Relatório do IgesDF (3,4 MB); 18 imagens das Portarias de Consolidação 2 a 5 guardadas, 8 com texto transcrito; texto da Figura 1 da PAS 2026 transcrito |
 | I-04 | Leitura visual pendente do texto de figuras guardadas: 10 formulários e quadros extensos das Portarias de Consolidação 2 a 5 (entre eles os Calendários Nacionais de Vacinação do Anexo LVIII e LIX da PRC 5) e o texto das demais figuras do piloto (RUE, PAS, IgesDF) | Lote da Trilha I, sem prazo |
 
+### Trilha A — Metadados analíticos
+
+Prepara o acervo para as análises avançadas da ferramenta Biblioteca (coerência normativa, vazios normativos e evolução de um assunto, descritivo da P-20). Cada documento declara no front matter esfera, espécie, natureza, vigência, relações com outros atos, publicação oficial e acesso (skill v1.13, aprovada pelo Victor em 30/11/2026).
+
+| ID | Entrega | Situação |
+|---|---|---|
+| A-01 | Preencher os campos analíticos nos 175 documentos, em lotes da revisão semanal: primeiro os campos de classificação (esfera, espécie, natureza, publicação, acesso), depois vigência e relações conferidas na fonte | Aprovado em 30/11/2026; começa depois que a skill v1.13 for salva |
+| A-02 | Certificado de cobertura do primeiro recorte, ligado à CICS: normas vigentes sobre regulação do acesso e urgência e emergência (federais e distritais). O certificado registra fontes consultadas, termos de busca, data e resultado; só depois dele uma ausência pode ser afirmada nesse recorte | Aprovado em 30/11/2026; depende de A-01 no recorte |
+| A-03 | Checagem automática dos campos analíticos antes de mesclar (valores controlados; `alvo` das relações aponta para `id_documento` existente) | Proposta em PR separado para o Victor aprovar: muda a `AUTONOMIA.md`, que só ele altera |
+
 ---
 
 ## Pendências abertas
@@ -210,7 +229,7 @@ Lista única do que ficou aberto, de qualquer onda ou trilha. Cada item sai daqu
 | P-17 | SHA-256 dos PDFs-fonte guardados fora da `00-entrada`: 63 de 71 calculados em 29/11/2026, depois de conectada a pasta da base normativa (10 PDFs que estavam em outras pastas do Drive foram copiados para a `00-entrada`). Faltam 8: IN SES-DF 01/2023 e Portaria SES-DF 513/2022 (refeitas pelo Diário Oficial do DF, R5-18 e R5-19), Portaria SES-DF 55/2024, Portaria SAES/MS 2.326/2024, EU AI Act (EN/PT) e as duas versões do PDS (comparativo e revisão 2), cujo PDF não foi achado no Drive | Revisão semanal | v1.40.0 |
 | P-24 | A tarefa agendada da revisão semanal roda sem o computador do Victor (nenhuma pasta ligada; o pedido de acesso foi recusado pela política da tarefa). Sem ele, o DODF, o Saúde Legis e o Planalto não abrem: ficaram sem fazer, em 29/11/2026, as R5-18 e R5-19 (DODF nº 243/2023 e nº 145/2022) e a nova conferência da PRC 2 | Victor ligar o computador e a pasta da base normativa à tarefa agendada, ou salvar as duas edições do DODF na `00-entrada` | Revisão semanal de 29/11/2026 |
 | P-19 | Série histórica dos Relatórios Anuais de Gestão da SES-DF (RAG 2024 em diante, depois os anteriores), para análise panorâmica ao longo dos anos | Sem prioridade agora (decisão do Victor, 29/11/2026) | v1.40.0 |
-| P-20 | Ferramenta de consulta e análise da biblioteca técnica e normativa (repositório `victorarimatea/biblioteca`): leitura, destaques e anotações, navegação por temas e normas correlatas, planejamento da complementação do acervo | Plano da primeira versão. Decidido em 29/11/2026: taxonomia v1.1 como eixo de navegação; anotações feitas no celular e no computador, o que exige sincronização entre os dois. Anotações (opção A, aprovada pelo Victor em 29/11/2026): banco de dados da própria página no Claude, sincronizado entre aparelhos e consultável pelo Claude, com tarefa agendada que exporta as anotações para o repositório `biblioteca` (cópia de segurança versionada), criada junto com a primeira versão | v1.0 do roadmap |
+| P-20 | Ferramenta de consulta e análise da biblioteca técnica e normativa (repositório `victorarimatea/biblioteca`): leitura, destaques e anotações, navegação por temas e normas correlatas, planejamento da complementação do acervo | Plano da primeira versão. Decidido em 29/11/2026: taxonomia v1.1 como eixo de navegação; anotações feitas no celular e no computador, o que exige sincronização entre os dois. Anotações (opção A, aprovada pelo Victor em 29/11/2026): banco de dados da própria página no Claude, sincronizado entre aparelhos e consultável pelo Claude, com tarefa agendada que exporta as anotações para o repositório `biblioteca` (cópia de segurança versionada), criada junto com a primeira versão. Descritivo em elaboração com o Victor desde 29/11/2026 (página "Biblioteca SES-DF — Descritivo da ferramenta"): Fase 1 concluída em 30/11/2026 (finalidade principal: responder perguntas técnicas; jornadas J1 a J3 mais frequentes; leitores convidados só para leitura; análises avançadas J8 a J11 para estudo pessoal, que podem virar peça institucional depois de maduras) | v1.0 do roadmap |
 
 ---
 

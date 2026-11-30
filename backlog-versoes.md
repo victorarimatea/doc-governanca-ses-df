@@ -2,6 +2,18 @@
 
 ---
 
+## v1.47.0 — 2026-11-30
+
+**Tipo de alteração:** Planejamento do acervo para as análises da ferramenta Biblioteca
+**Autorizado por:** victorarimatea (conversa de 30/11/2026)
+**Status:** ativo
+**Exposição de motivos:** no descritivo da ferramenta (P-20), o Victor aprovou as análises avançadas (coerência normativa, vazios normativos, evolução de um assunto e comparação de protocolos), os campos analíticos no front matter, o primeiro recorte certificado ligado à CICS e o braço de notas técnicas e protocolos assistenciais.
+
+### Alterações
+- `ROADMAP-ACERVO.md` v1.13: Trilha A (A-01 campos analíticos nos 175 documentos em lotes; A-02 certificado de cobertura de regulação e urgência; A-03 checagem automática, proposta à parte); Onda 6 (inventário e transcrição das notas técnicas e protocolos da SES-DF); P-20 com a Fase 1 do descritivo concluída.
+
+---
+
 ## v1.46.0 — 2026-11-29
 
 **Tipo de alteração:** Trilha M — 1ª revisão semanal agendada (M-02 e M-03) e itens da Onda 5

@@ -2,7 +2,7 @@
 
 **Tipo:** D — Documento
 **ID:** D01
-**Versão:** v1.45.0 — 2026-11-29
+**Versão:** v1.47.0 — 2026-11-30
 **Visibilidade:** Público
 **Mantenedor:** victorarimatea
 
