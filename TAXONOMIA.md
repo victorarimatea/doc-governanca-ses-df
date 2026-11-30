@@ -8,24 +8,24 @@
 
 ## Temas e distribuição do acervo
 
-6 eixos e 30 temas. Contagem em 29/11/2026 sobre os 169 arquivos do acervo (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados).
+6 eixos e 30 temas. Contagem em 29/11/2026 (revisão semanal) sobre os 173 arquivos do acervo (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados).
 
 | Código | Tema | Slug | O que reúne | Tema principal | Total |
 |---|---|---|---|---|---|
 | A1 | Organização do SUS | `organizacao-do-sus` | Regras gerais do SUS, articulação interfederativa, participação social e normas consolidadas | 14 | 16 |
-| A2 | Estrutura da SES-DF | `estrutura-da-ses-df` | Regimento, colegiados, redes e órgãos instituídos na SES-DF | 5 | 12 |
+| A2 | Estrutura da SES-DF | `estrutura-da-ses-df` | Regimento, colegiados, redes e órgãos instituídos na SES-DF | 6 | 13 |
 | A3 | Planejamento em saúde | `planejamento-em-saude` | PDS, PAS, PPA e demais instrumentos de planejamento e seus colegiados | 8 | 16 |
 | A4 | Financiamento e descentralização | `financiamento-e-descentralizacao` | Repasse e execução descentralizada de recursos, incentivos financeiros e tabela SUS | 4 | 11 |
 | A5 | Carteira de serviços | `carteira-de-servicos` | RENASES e definição das ações e serviços ofertados | 3 | 4 |
 | A6 | Contratualização e parcerias | `contratualizacao-e-parcerias` | Licitações, contratos de gestão, convênios e parceiros que executam serviços | 7 | 8 |
 | A7 | Direitos dos usuários e equidade | `direitos-dos-usuarios-e-equidade` | Direitos e deveres dos usuários, ouvidoria, populações em situação de vulnerabilidade e decisões de direitos humanos aplicadas ao SUS | 4 | 5 |
 | B1 | Atenção hospitalar | `atencao-hospitalar` | Organização dos hospitais, da atenção especializada e da alta | 6 | 25 |
-| B2 | Urgência e emergência | `urgencia-e-emergencia` | Portas de urgência, componente hospitalar da RUE, atendimento pré-hospitalar, unidades de pronto atendimento e funcionamento dos prontos-socorros | 8 | 11 |
+| B2 | Urgência e emergência | `urgencia-e-emergencia` | Portas de urgência, componente hospitalar da RUE, atendimento pré-hospitalar, unidades de pronto atendimento e funcionamento dos prontos-socorros | 8 | 13 |
 | B3 | Saúde mental | `saude-mental` | Fluxos e serviços da atenção psicossocial | 3 | 7 |
 | B4 | Assistência farmacêutica | `assistencia-farmaceutica` | Fornecimento, dispensação e controle de medicamentos | 2 | 4 |
 | B5 | Vigilância em saúde | `vigilancia-em-saude` | Notificação compulsória e vigilância epidemiológica e sanitária | 4 | 7 |
-| B6 | Atenção materna e infantil | `atencao-materna-e-infantil` | Parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano | 1 | 5 |
-| C1 | Regulação do acesso | `regulacao-do-acesso` | Política e operação da regulação de consultas, exames e leitos | 3 | 14 |
+| B6 | Atenção materna e infantil | `atencao-materna-e-infantil` | Parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano | 2 | 6 |
+| C1 | Regulação do acesso | `regulacao-do-acesso` | Política e operação da regulação de consultas, exames e leitos | 3 | 15 |
 | C2 | Classificação de risco | `classificacao-de-risco` | Acolhimento e classificação de risco nas portas de entrada | 2 | 2 |
 | C3 | Transferências e capacidade | `transferencias-e-capacidade` | Transferências inter-hospitalares, giro de leitos, escalonamento operacional e centros de comando | 16 | 22 |
 | D1 | Jornada e escalas | `jornada-e-escalas` | Regime jurídico dos servidores, horários, escalas de serviço, frequência e dimensionamento de equipes | 3 | 7 |
@@ -40,7 +40,7 @@
 | F1 | Telessaúde | `telessaude` | Telemedicina, teleconsulta e procedimentos de telessaúde | 9 | 10 |
 | F2 | Estratégia de saúde digital | `estrategia-de-saude-digital` | Estratégias, programas e índices de maturidade em saúde digital | 6 | 6 |
 | F3 | Proteção de dados e acesso à informação | `protecao-de-dados-e-acesso-a-informacao` | LGPD, ANPD, governança de dados de saúde e transparência | 8 | 12 |
-| F4 | IA e software médico | `ia-e-software-medico` | Inteligência artificial e software como dispositivo médico | 8 | 8 |
+| F4 | IA e software médico | `ia-e-software-medico` | Inteligência artificial e software como dispositivo médico | 10 | 10 |
 | F5 | Cadastros e sistemas de informação | `cadastros-e-sistemas-de-informacao` | CNES, cadastros nacionais e sistemas de informação da rede | 6 | 8 |
 
 ## Regras de classificação
