@@ -2,6 +2,19 @@
 
 ---
 
+## v1.45.0 — 2026-11-29
+
+**Tipo de alteração:** Respostas da caixa de decisões; P-17 (impressões digitais dos PDFs-fonte)
+**Autorizado por:** victorarimatea (caixa de decisões) e `AUTONOMIA.md`
+**Status:** ativo
+**Exposição de motivos:** primeira leitura da caixa de decisões: o Victor aprovou a troca do SINJ-DF pelo Diário Oficial do DF (P-06), salvou a skill 1.12 e o PDF do N90, preparou o Mac e conectou a pasta da base normativa (P-17).
+
+### Alterações
+- `REVISAO-CONTROLE.md`: SHA-256 de 63 dos 71 PDFs-fonte que estavam fora da `00-entrada` (41 na pasta da base normativa, 3 edições do Diário Oficial do DF em `diarios-oficiais/` e 10 PDFs copiados de outras pastas do Drive para a `00-entrada`). Faltam 8, listados na P-17.
+- `ROADMAP-ACERVO.md` v1.11: P-06 resolvida (vira R5-18 e R5-19 na Onda 5); P-17 atualizada; R5-11 com o PDF do N90 (`IMDRF-SAMD-PCCP-2026.pdf`) na `00-entrada`.
+
+---
+
 ## v1.44.0 — 2026-11-29
 
 **Tipo de alteração:** Trilha M — decisão da P-09 (opção C, híbrida), 1º ciclo da busca temática e tarefas agendadas; decisão da P-20 sobre as anotações
