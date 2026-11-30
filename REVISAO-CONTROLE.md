@@ -1,12 +1,12 @@
 # Controle de Revisão — governanca-ses-df
 
 **Tipo:** Controle da Trilha M (M-01)
-**Versão:** v1.0 — 2026-11-29
+**Versão:** v1.1 — 2026-11-29 (revisão semanal)
 **Mantenedor:** victorarimatea
 
 ---
 
-Uma linha por documento do acervo (169 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
+Uma linha por documento do acervo (173 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
 
 | Coluna | Conteúdo |
 |---|---|
@@ -20,12 +20,12 @@ Uma linha por documento do acervo (169 linhas, inclusive a nota comparativa do P
 ## 01-legislacao-federal/
 
 | Documento | Versão | Transcrito em | Skill | PDF-fonte | Vigência conferida em | Próxima revisão |
+|---|---|---|---|---|---|---|
 | `LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA.pdf` · 22 KB · `318c085762e9c40b` | 2026-11-29 | 2027-05-29 |
 | `LEI-FEDERAL-6259-1975-VIGILANCIA-EPIDEMIOLOGICA` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-FEDERAL-6259-1975-VIGILANCIA-EPIDEMIOLOGICA.pdf` · 30 KB · `0abc018d5b02b561` | 2026-11-29 | 2027-05-29 |
 | `LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS.pdf` · 38 KB · `69a92a185c9e5d74` | 2026-11-29 | 2027-05-29 |
 | `LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.pdf` · 383 KB · `361f23ded04b9071` | 2026-11-29 | 2027-02-28 |
 | `LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS.pdf` · 45 KB · `cbff5d5f8693f1e6` | 2026-11-29 | 2027-05-29 |
-|---|---|---|---|---|---|---|
 | `CONSTITUICAO-FEDERAL-1988-ART-32-DISTRITO-FEDERAL` | 1.0 | 2026-11-29 | v1.7–v1.10 | `CONSTITUICAO-FEDERAL-1988-ART-32-DISTRITO-FEDERAL.pdf` · 1.112 KB · `b46f22e5de3d4115` | 2026-11-29 | 2027-05-29 |
 | `CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE` | 1.0 | 2026-11-29 | v1.7–v1.10 | `CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE.pdf` · 1.112 KB · `b46f22e5de3d4115` | 2026-11-29 | 2027-05-29 |
 | `DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957` | 1.0 | 2026-11-29 | v1.7–v1.10 | `DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957.pdf` · 90 KB · `f55fbf855e25d51a` | 2026-11-29 | 2027-05-29 |
@@ -50,8 +50,8 @@ Uma linha por documento do acervo (169 linhas, inclusive a nota comparativa do P
 ## 02-legislacao-distrital/
 
 | Documento | Versão | Transcrito em | Skill | PDF-fonte | Vigência conferida em | Próxima revisão |
-| `DECRETO-DISTRITAL-47723-2025-REVISAO-PPA-SAUDE` | 1.0 | 2026-11-29 | v1.7–v1.10 | `DECRETO-DISTRITAL-47723-2025-REVISAO-PPA-SAUDE.pdf` · 1.021 KB · `ad49163b148de670` | 2026-11-29 | 2027-05-29 |
 |---|---|---|---|---|---|---|
+| `DECRETO-DISTRITAL-47723-2025-REVISAO-PPA-SAUDE` | 1.0 | 2026-11-29 | v1.7–v1.10 | `DECRETO-DISTRITAL-47723-2025-REVISAO-PPA-SAUDE.pdf` · 1.021 KB · `ad49163b148de670` | 2026-11-29 | 2027-05-29 |
 | `DECRETO-DISTRITAL-34276-2013-REGULAMENTA-LAI-DF` | 1.0 | 2026-11-29 | v1.7–v1.10 | `DECRETO-DISTRITAL-34276-2013-REGULAMENTA-LAI-DF.pdf` · 361 KB · `ad60fa0be7859dfc` | 2026-11-29 | 2027-05-29 |
 | `DECRETO-DISTRITAL-37515-2016-GESTAO-REGIONAL-DA-SAUDE` | 1.0 | 2026-11-29 | v1.7–v1.10 | `DECRETO-DISTRITAL-37515-2016-GESTAO-REGIONAL-DA-SAUDE.pdf` · 295 KB · `68223aef497ffca7` | 2026-11-29 | 2027-05-29 |
 | `DECRETO-DISTRITAL-39048-2018-REGULAMENTA-TPD` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/DECRETO-DISTRITAL-39048-2018-REGULAMENTA-TPD.pdf` · 86 KB · `5018106b9b7467a3` | 2026-11-29 | 2027-05-29 |
@@ -65,7 +65,7 @@ Uma linha por documento do acervo (169 linhas, inclusive a nota comparativa do P
 | `DECRETO-DISTRITAL-48925-2026-REDE-DISTRITAL-DE-HOSPITAIS-PUBLICOS` | 1.0 | 2026-11-08 | v1.5–v1.6 | `02-legislacao-distrital/diarios-oficiais/DODF-GDF-124-2026-INTEGRA-2026-07-09.pdf` · 1166 KB · `feb875dbc314c65d` | 2026-11-29 | 2027-05-29 |
 | `DECRETO-DISTRITAL-49089-2026-REGULAMENTA-LEI-7923-2026` | 1.0 | 2026-11-29 | v1.7–v1.10 | `DECRETO-DISTRITAL-49089-2026-REGULAMENTA-LEI-7923-2026.pdf` · 319 KB · `817854f42f8902e7` | 2026-11-29 | 2027-05-29 |
 | `DELIBERACAO-CGSESDF-33-2021-QUALIFICACAO-DA-REGULACAO-AMBULATORIAL` | 1.0 | 2026-11-29 | v1.7–v1.10 | `DELIBERACAO-CGSESDF-33-2021-QUALIFICACAO-DA-REGULACAO-AMBULATORIAL.pdf` · 96 KB · `7b28b0728b0b590c` | 2026-11-29 | 2027-05-29 |
-| `IN-SESDF-01-2023-TELEMEDICINA-DF` | 1.0 | 2026-05-31 | anterior à v1.0 | fora da `00-entrada` | não conferida (texto de 2026-05-31) | P-06 |
+| `IN-SESDF-01-2023-TELEMEDICINA-DF` | 1.0 | 2026-05-31 | anterior à v1.0 | fora da `00-entrada` | não conferida (texto de 2026-05-31) | R5-18: aguarda o DODF nº 243/2023 (P-24) |
 | `LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES.pdf` · 927 KB · `bbaddc181bdcd471` | 2026-11-29 | 2027-05-29 |
 | `LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-DISTRITAL-4604-2011-CONSELHO-DE-SAUDE-DO-DF.pdf` · 128 KB · `f4cb8545dfd39ae7` | 2026-11-29 | 2027-05-29 |
 | `LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF` | 1.0 | 2026-11-29 | v1.7–v1.10 | `LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF.pdf` · 361 KB · `2a05cdf79fe49ace` | 2026-11-29 | 2027-05-29 |
@@ -90,13 +90,15 @@ Uma linha por documento do acervo (169 linhas, inclusive a nota comparativa do P
 | `PORTARIA-SESDF-1388-2018-POLITICA-DISTRITAL-DE-REGULACAO` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-1388-2018-POLITICA-DISTRITAL-DE-REGULACAO.pdf` · 108 KB · `534ea5afa7fefe53` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
 | `PORTARIA-SESDF-188-2026-GRUPOS-CONDUTORES-DAS-REDES` | 1.0 | 2026-11-29 | v1.7–v1.10 | `PORTARIA-SESDF-188-2026-GRUPOS-CONDUTORES-DAS-REDES.pdf` · 172 KB · `3b2d85f80b7dbe2e` | 2026-11-29 | 2027-05-29 |
 | `PORTARIA-SESDF-252-2024-ALTERA-PORTARIA-321-2023` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-252-2024-ALTERA-PORTARIA-321-2023.pdf` · 668 KB · `9780b736a34be757` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
+| `PORTARIA-SESDF-269-2024-ALTERA-PORTARIA-1321-2018` | 1.0 | 2026-11-29 | v1.12 | `DODF-GDF-107-2024-INTEGRA-2024-06-07.pdf` · 4.823 KB · `1f62ec0e08d52564` | 2026-11-29 (Anexo VII no texto compilado da Portaria 1.321/2018) | 2027-05-29 |
 | `PORTARIA-SESDF-321-2023-HORARIOS-ESCALAS-E-FREQUENCIA` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-321-2023-HORARIOS-ESCALAS-E-FREQUENCIA.pdf` · 2684 KB · `dd0fec477a42181c` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
+| `PORTARIA-SESDF-365-2024-GRUPO-CONDUTOR-RUE` | 1.0 | 2026-11-29 | v1.12 | `DODF-GDF-157-2024-INTEGRA-2024-08-16.pdf` · 1.047 KB · `8f389b5681ecfe42` | 2026-11-29 (Portaria 182/2023 revogada pela 188/2026) | 2027-05-29 |
 | `PORTARIA-SESDF-337-2023-TPD` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-337-2023-TPD.pdf` · 160 KB · `bfe4aa572892491a` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
 | `PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE` | 1.1 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE.pdf` · 461 KB · `5082eff5b0423737` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
 | `PORTARIA-SESDF-434-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO` | 1.0 | 2026-11-08 | v1.5–v1.6 | `02-legislacao-distrital/diarios-oficiais/DODF-GDF-180-2024-INTEGRA-2024-09-19.pdf` · 1039 KB · `584dbb91a4c9e0a0` | 2026-11-08 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
 | `PORTARIA-SESDF-473-2023-REGULAMENTA-PDPAS` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-473-2023-REGULAMENTA-PDPAS.pdf` · 174 KB · `9c32cdd242293d3d` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
 | `PORTARIA-SESDF-510-2025-EGRESSOS-DE-UTI` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-510-2025-EGRESSOS-DE-UTI.pdf` · 104 KB · `3dad2d54fc8ea2fa` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
-| `PORTARIA-SESDF-513-2022-SERVICO-TELEMEDICINA-DF` | 1.0 | 2026-05-31 | anterior à v1.0 | fora da `00-entrada` | não conferida (texto de 2026-05-31) | P-06 |
+| `PORTARIA-SESDF-513-2022-SERVICO-TELEMEDICINA-DF` | 1.0 | 2026-05-31 | anterior à v1.0 | fora da `00-entrada` | não conferida (texto de 2026-05-31) | R5-19: aguarda o DODF nº 145/2022 (P-24) |
 | `PORTARIA-SESDF-536-2018-URGENCIAS-EM-SAUDE-MENTAL` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-536-2018-URGENCIAS-EM-SAUDE-MENTAL.pdf` · 263 KB · `4d4e8db83f7e9882` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
 | `PORTARIA-SESDF-55-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO` | 1.0 | 2026-11-08 | v1.5–v1.6 | fora da `00-entrada` | 2026-11-08 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
 | `PORTARIA-SESDF-570-2020-TRANSFERENCIAS-INTER-HOSPITALARES` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-570-2020-TRANSFERENCIAS-INTER-HOSPITALARES.pdf` · 77 KB · `cf06f6f570b9c1a0` | revogada — sem nova conferência | — |
@@ -106,8 +108,8 @@ Uma linha por documento do acervo (169 linhas, inclusive a nota comparativa do P
 ## 03-portarias-ministeriais/
 
 | Documento | Versão | Transcrito em | Skill | PDF-fonte | Vigência conferida em | Próxima revisão |
-| `RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA` | 1.0 | 2026-11-29 | v1.7–v1.10 | `RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA.pdf` · 26 KB · `075e4e3572aa2de5` | 2026-11-29 | 2027-05-29 |
 |---|---|---|---|---|---|---|
+| `RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA` | 1.0 | 2026-11-29 | v1.7–v1.10 | `RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA.pdf` · 26 KB · `075e4e3572aa2de5` | 2026-11-29 | 2027-05-29 |
 | `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS` | 2.0 | 2026-11-29 | v1.7–v1.10 | `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS.pdf` · 1.978 KB · `2486c9579b812347` | 2026-11-29 | 2027-02-28 |
 | `PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS` | 1.0 | 2026-11-29 | v1.7–v1.10 | `PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.pdf` · 3.933 KB · `3ef995d976a4b1f2` | 2026-11-29 | 2027-02-28 |
 | `PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS` | 1.0 | 2026-11-29 | v1.7–v1.10 | `PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.pdf` · 4.035 KB · `a654f1b09be55d8a` | 2026-11-29 | 2027-02-28 |
@@ -177,7 +179,7 @@ Uma linha por documento do acervo (169 linhas, inclusive a nota comparativa do P
 | `RDC-ANVISA-51-2011-ANALISE-DE-PROJETOS-FISICOS` | 1.0 | 2026-11-29 | v1.7–v1.10 | `RDC-ANVISA-51-2011-ANALISE-DE-PROJETOS-FISICOS.pdf` · 35 KB · `bd81960f8757608f` | 2026-11-29 | 2027-05-29 |
 | `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP` | 2.0 | 2026-11-29 | v1.7–v1.10 | `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.pdf` · 15 KB · `4a86ef18c17bd0f4` | 2026-11-29 | 2027-05-29 |
 | `RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO` | 1.1 | 2026-11-29 | v1.7–v1.10 | `RDC-ANVISA-63-2011-BOAS-PRATICAS-DE-FUNCIONAMENTO.pdf` · 47 KB · `0b6d5dc46a66c558` | 2026-11-29 | 2027-05-29 |
-| `RDC-ANVISA-657-2022-SAMD` | 1.3 | 2026-05-31 | anterior à v1.0 | `00-entrada/RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 657, DE 24 DE MARÇO DE 2022 - DOU - Imprensa Nacional.pdf` · 442 KB · `50f843502b3d92dc` | 2026-11-29 | 2027-05-29 |
+| `RDC-ANVISA-657-2022-SAMD` | 2.0 | 2026-11-29 | v1.12 | `RDC-ANVISA-657-2022-SAMD.pdf` · 266 KB · `c883949217aa4579` | 2026-11-29 | 2027-05-29 |
 | `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA` | 2.0 | 2026-11-29 | v1.7–v1.10 | `RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA.pdf` · 59 KB · `7bdb28b5fcc5e30a` | 2026-11-29 | 2027-05-29 |
 | `RDC-ANVISA-918-2024-BANCOS-DE-LEITE-HUMANO` | 1.0 | 2026-11-29 | v1.7–v1.10 | `RDC-ANVISA-918-2024-BANCOS-DE-LEITE-HUMANO.pdf` · 46 KB · `c0f3049bced2a260` | 2026-11-29 | 2027-05-29 |
 | `RDC-ANVISA-920-2024-ATENCAO-OBSTETRICA-E-NEONATAL` | 1.0 | 2026-11-29 | v1.7–v1.10 | `RDC-ANVISA-920-2024-ATENCAO-OBSTETRICA-E-NEONATAL.pdf` · 49 KB · `69a842a7c635ef9b` | 2026-11-29 | 2027-05-29 |
@@ -190,14 +192,16 @@ Uma linha por documento do acervo (169 linhas, inclusive a nota comparativa do P
 | `EU-AI-ACT-OVERVIEW-2024-PT` | 1.0 | 2026-06-01 | anterior à v1.0 | fora da `00-entrada` | não conferida (texto de 2026-06-01) | 2027-05-29 |
 | `IMDRF-SAMD-KEY-DEFINITIONS-2013-EN` | 1.1 | 2026-05-31 | anterior à v1.0 | `00-entrada/IMDRF - Software as a Medical Device (SaMD)- Key Definitions.pdf` · 118 KB · `1c9a15ef83f8e798` | 2026-11-29 | 2027-05-29 |
 | `IMDRF-SAMD-KEY-DEFINITIONS-2013-PT` | 1.1 | 2026-05-31 | anterior à v1.0 | `00-entrada/IMDRF - Software as a Medical Device (SaMD)- Key Definitions.pdf` · 118 KB · `1c9a15ef83f8e798` | 2026-11-29 | 2027-05-29 |
+| `IMDRF-SAMD-PCCP-2026-EN` | 1.0 | 2026-11-29 | v1.12 | `IMDRF-SAMD-PCCP-2026.pdf` · 386 KB · `382783f67d1851f5` | 2026-11-29 | 2027-05-29 |
+| `IMDRF-SAMD-PCCP-2026-PT` | 1.0 | 2026-11-29 | v1.12 | `IMDRF-SAMD-PCCP-2026.pdf` · 386 KB · `382783f67d1851f5` | 2026-11-29 | 2027-05-29 |
 | `IMDRF-SAMD-RISK-CATEGORIZATION-2014-EN` | 1.1 | 2026-05-31 | anterior à v1.0 | `00-entrada/IMDRF - SaMD - RISK CATEGORIZATION.pdf` · 242 KB · `f9335eba6f94d2d0` | 2026-11-29 | 2027-05-29 |
 | `IMDRF-SAMD-RISK-CATEGORIZATION-2014-PT` | 1.1 | 2026-05-31 | anterior à v1.0 | `00-entrada/IMDRF - SaMD - RISK CATEGORIZATION.pdf` · 242 KB · `f9335eba6f94d2d0` | 2026-11-29 | 2027-05-29 |
 | `NHSE-INTEGRATED-OPEL-FRAMEWORK-2026-2028-EN` | 1.0 | 2026-11-12 | v1.5–v1.6 | `00-entrada/NHSE-INTEGRATED-OPEL-FRAMEWORK-2026-2028.pdf` · 272 KB · `9104f1f6d40ed90e` | não conferida (texto de 2026-11-12) | 2027-05-29 |
 | `NHSE-INTEGRATED-OPEL-FRAMEWORK-2026-2028-PT` | 1.0 | 2026-11-12 | v1.5–v1.6 | `00-entrada/NHSE-INTEGRATED-OPEL-FRAMEWORK-2026-2028.pdf` · 272 KB · `9104f1f6d40ed90e` | não conferida (texto de 2026-11-12) | 2027-05-29 |
-| `OECD-RECOMMENDATION-HEALTH-DATA-GOVERNANCE-2025-EN` | 1.0 | 2026-06-01 | anterior à v1.0 | `00-entrada/OECD - RECOMENDATION 2025.pdf` · 668 KB · `40efabe8a56dd7b4` | não conferida (texto de 2026-06-01) | 2027-05-29 |
-| `OECD-RECOMMENDATION-HEALTH-DATA-GOVERNANCE-2025-PT` | 1.0 | 2026-06-01 | anterior à v1.0 | `00-entrada/OECD - RECOMENDATION 2025.pdf` · 668 KB · `40efabe8a56dd7b4` | não conferida (texto de 2026-06-01) | 2027-05-29 |
-| `PAHO-8-PRINCIPLES-DIGITAL-TRANSFORMATION-2021-EN` | 1.0 | 2026-06-01 | anterior à v1.0 | `00-entrada/PAHO - 8 PRINCIPLES FOR DIGITAL TRANSFORMATION.pdf` · 1263 KB · `92973b87dd32f540` | não conferida (texto de 2026-06-01) | 2027-05-29 |
-| `PAHO-8-PRINCIPLES-DIGITAL-TRANSFORMATION-2021-PT` | 1.0 | 2026-06-01 | anterior à v1.0 | `00-entrada/PAHO - 8 PRINCIPLES FOR DIGITAL TRANSFORMATION.pdf` · 1263 KB · `92973b87dd32f540` | não conferida (texto de 2026-06-01) | 2027-05-29 |
+| `OECD-RECOMMENDATION-HEALTH-DATA-GOVERNANCE-2025-EN` | 1.1 | 2026-06-01 | anterior à v1.0 (conferida em 2026-11-29) | `00-entrada/OECD - RECOMENDATION 2025.pdf` · 668 KB · `40efabe8a56dd7b4` | 2026-11-29 (busca; sem revogação indicada) | 2027-05-29 |
+| `OECD-RECOMMENDATION-HEALTH-DATA-GOVERNANCE-2025-PT` | 1.1 | 2026-06-01 | anterior à v1.0 (conferida em 2026-11-29) | `00-entrada/OECD - RECOMENDATION 2025.pdf` · 668 KB · `40efabe8a56dd7b4` | 2026-11-29 (busca; sem revogação indicada) | 2027-05-29 |
+| `PAHO-8-PRINCIPLES-DIGITAL-TRANSFORMATION-2021-EN` | 1.1 | 2026-06-01 | anterior à v1.0 (conferida em 2026-11-29) | `00-entrada/PAHO - 8 PRINCIPLES FOR DIGITAL TRANSFORMATION.pdf` · 1263 KB · `92973b87dd32f540` | não se aplica (documento de orientação) | — |
+| `PAHO-8-PRINCIPLES-DIGITAL-TRANSFORMATION-2021-PT` | 1.1 | 2026-06-01 | anterior à v1.0 (conferida em 2026-11-29) | `00-entrada/PAHO - 8 PRINCIPLES FOR DIGITAL TRANSFORMATION.pdf` · 1263 KB · `92973b87dd32f540` | não se aplica (documento de orientação) | — |
 
 ## 06-resolucoes-conselhos-profissionais/
 
@@ -208,8 +212,8 @@ Uma linha por documento do acervo (169 linhas, inclusive a nota comparativa do P
 ## 07-instrumentos-planejamento/
 
 | Documento | Versão | Transcrito em | Skill | PDF-fonte | Vigência conferida em | Próxima revisão |
-| `PPA-DF-2024-2027-SAUDE` | 1.0 | 2026-11-29 | v1.7–v1.10 | `PPA-DF-2024-2027-SAUDE.pdf` · 24.052 KB · `09629c651f5d9ef4` | 2026-11-29 | 2027-02-28 |
 |---|---|---|---|---|---|---|
+| `PPA-DF-2024-2027-SAUDE` | 1.0 | 2026-11-29 | v1.7–v1.10 | `PPA-DF-2024-2027-SAUDE.pdf` · 24.052 KB · `09629c651f5d9ef4` | 2026-11-29 | 2027-02-28 |
 | `PAS-SESDF-2026` | 2.1 | 2026-11-29 | v1.7–v1.10 | `PAS-SESDF-2026.pdf` · 2.339 KB · `7d28527381f932db` | não se aplica | — |
 | `PDS-SESDF-2024-2027-COMPARATIVO-VERSOES` | None | None | v1.7–v1.10 | fora da `00-entrada` | não se aplica | — |
 | `PDS-SESDF-2024-2027-REVISADO-2025` | 1.1 | 2026-11-06 | v1.5–v1.6 | `07-instrumentos-planejamento/PDS-SESDF-2024-2027-REVISADO-2025.pdf` · 8153 KB · `b84c769fa3c4080a` | não se aplica | — |

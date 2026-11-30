@@ -14,7 +14,7 @@ status_documental: Vigente
 arquivo_original: PAHO - 8 PRINCIPLES FOR DIGITAL TRANSFORMATION.pdf
 fonte_externa: https://www.paho.org/en/topics/health-information-systems/8-guiding-principles-digital-transformation-health-sector
 data_transcricao: 2026-06-01
-versao_transcricao: 1.0
+versao_transcricao: '1.1'
 temas: [estrategia-de-saude-digital]
 ---
 
@@ -36,7 +36,7 @@ temas: [estrategia-de-saude-digital]
 | Número de Páginas | 16 |
 | Nome do Arquivo Original | PAHO - 8 PRINCIPLES FOR DIGITAL TRANSFORMATION.pdf |
 | Link Externo de Acesso | https://www.paho.org/en/topics/health-information-systems/8-guiding-principles-digital-transformation-health-sector |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 | Código de Referência | PAHO/EIH/IS/21-0004 |
 
 ---
@@ -44,6 +44,8 @@ temas: [estrategia-de-saude-digital]
 # Observações da Conversão
 
 Tradução integral para o português do Brasil realizada a partir da versão original em inglês (`PAHO-8-PRINCIPLES-DIGITAL-TRANSFORMATION-2021-EN.md`). O documento foi extraído via PyMuPDF sem necessidade de OCR. Página 2 em branco. Páginas 1 e 3 são capas visuais com imagens. Página 16 (contracapa) apresenta texto fragmentado na extração PyMuPDF devido ao layout visual, transcrito na ordem de extração. Múltiplas imagens (ícones dos princípios e fotografias) identificadas ao longo do documento.
+
+- **Conferência (versão 1.1, revisão semanal de 29/11/2026, Trilha M):** a versão em inglês foi conferida palavra a palavra contra o PDF-fonte (`PAHO - 8 PRINCIPLES FOR DIGITAL TRANSFORMATION.pdf`, SHA-256 `92973b87…`), sem palavra do corpo faltando (ver `PAHO-8-PRINCIPLES-DIGITAL-TRANSFORMATION-2021-EN.md`, versão 1.1). Esta tradução tem a mesma sequência de títulos da versão em inglês. Os títulos "Capa", "Informações Legais e de Publicação", "Prefácio", "Contracapa" e o prefixo "Princípio N —" são editoriais, de navigação, e não estão no PDF. O texto não foi alterado.
 
 ---
 

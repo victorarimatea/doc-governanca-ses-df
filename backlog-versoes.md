@@ -2,6 +2,27 @@
 
 ---
 
+## v1.46.0 — 2026-11-29
+
+**Tipo de alteração:** Trilha M — 1ª revisão semanal agendada (M-02 e M-03) e itens da Onda 5
+**Autorizado por:** `AUTONOMIA.md` (publicação de rotina) e caixa de decisões
+**Status:** ativo
+**Exposição de motivos:** primeira execução da tarefa agendada de domingo. Lote de 9 arquivos: três itens aprovados da Onda 5 transcritos e uma RDC e dois pares internacionais anteriores à v1.0 da skill revistos. A tarefa rodou sem o computador do Victor, por isso o DODF, o Saúde Legis e o Planalto ficaram fora de alcance. Relatório em `revisoes/REVISAO-2026-11-29.md`.
+
+### Alterações
+- `02-legislacao-distrital/PORTARIA-SESDF-269-2024-ALTERA-PORTARIA-1321-2018.md` (novo, R5-13) e `PORTARIA-SESDF-365-2024-GRUPO-CONDUTOR-RUE.md` (novo, R5-14): §DODF, edições nº 107/2024 e nº 157/2024 lidas da `00-entrada` pelo Google Drive; conferência palavra a palavra sem diferença (920 e 736 palavras).
+- `05-referencias-internacionais/IMDRF-SAMD-PCCP-2026-EN.md` e `-PT.md` (novos, R5-11): IMDRF/SaMD WG/N90 FINAL:2026; EN conferido palavra a palavra (5.731 palavras, nenhuma faltando); PT em tradução integral, bloco a bloco.
+- `04-resolucoes-anvisa/RDC-ANVISA-657-2022-SAMD.md` v2.0: refeita da AnvisaLegis; a v1.3 tinha perdido 21 palavras do art. 2º, IV, na quebra de página, apagado dois hifens e lido o quadro do art. 11 com erros. Quadro guardado como imagem em `assets/RDC-ANVISA-657-2022-SAMD/tabela-1.png` e transcrito por leitura visual. PDF do bloco do ato na `00-entrada`.
+- Pares OECD 2025 e OPAS 2021 v1.1: conferidos palavra a palavra, sem perda de conteúdo; títulos de navegação e vigência registrados nas Observações.
+- `INDICE.md` (183 arquivos), `REVISAO-CONTROLE.md` v1.1 (173 linhas; separadores de tabela corrigidos), contagem da pasta 03 no `INDICE.md` corrigida (27 → 28, já eram 28 arquivos), `TAXONOMIA.md` (contagem sobre 173 arquivos), `ROADMAP-ACERVO.md` v1.12 (R5-11, R5-13 e R5-14 transcritas; R5-18 e R5-19 à espera; P-24 nova).
+- Caixa de decisões: P-06 aprovada mas não executada (DODF fora de alcance); itens novos P-24 (ligar o computador à tarefa agendada) e Skill 1.13 (três aprimoramentos), ambos reservados.
+
+### Lição para as próximas revisões
+- Transcrições de páginas impressas pelo navegador feitas antes da v1.0 podem ter perdido o texto que passa de uma página para outra junto com o rodapé de impressão: procurar parágrafo que termina sem pontuação.
+- Sem o computador, a `00-entrada` continua acessível pelo conector do Google Drive.
+
+---
+
 ## v1.45.0 — 2026-11-29
 
 **Tipo de alteração:** Respostas da caixa de decisões; P-17 (impressões digitais dos PDFs-fonte)

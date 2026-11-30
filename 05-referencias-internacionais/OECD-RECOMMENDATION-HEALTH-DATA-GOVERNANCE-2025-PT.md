@@ -10,11 +10,11 @@ idioma: Português (Brasil)
 idioma_original: Inglês (EN)
 versao_idioma: Tradução integral PT-BR
 documento_par: OECD-RECOMMENDATION-HEALTH-DATA-GOVERNANCE-2025-EN.md
-status_documental: Vigente
+status_documental: 'Vigente — sem indicação de revogação na busca de 29/11/2026'
 arquivo_original: OECD - RECOMENDATION 2025.pdf
 fonte_externa: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0433
 data_transcricao: 2026-06-01
-versao_transcricao: 1.0
+versao_transcricao: '1.1'
 temas: [protecao-de-dados-e-acesso-a-informacao]
 ---
 
@@ -36,13 +36,15 @@ temas: [protecao-de-dados-e-acesso-a-informacao]
 | Número de Páginas | 11 |
 | Nome do Arquivo Original | OECD - RECOMENDATION 2025.pdf |
 | Link Externo de Acesso | https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0433 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
 # Observações da Conversão
 
 Tradução integral para o Português do Brasil da Recomendação do Conselho da OCDE sobre Governança de Dados de Saúde (OECD/LEGAL/0433). O documento foi adotado originalmente em 13 de dezembro de 2016 e recebido pelos Ministros da Saúde da OCDE em Paris em 17 de janeiro de 2017. A edição de 2025 inclui contexto histórico de implementação e o Relatório ao Conselho de 2022. Termos técnicos do direito internacional, privacidade e governança de dados foram mantidos conforme uso consagrado na literatura regulatória nacional (LGPD, estratégia de saúde digital) e internacional. Identificador oficial: OECD/LEGAL/0433. Documento par em EN: OECD-RECOMMENDATION-HEALTH-DATA-GOVERNANCE-2025-EN.md.
+
+- **Conferência (versão 1.1, revisão semanal de 29/11/2026, Trilha M):** a versão em inglês foi conferida palavra a palavra contra o PDF-fonte (`OECD - RECOMENDATION 2025.pdf`, SHA-256 `40efabe8…`), sem palavra do corpo faltando (ver `OECD-RECOMMENDATION-HEALTH-DATA-GOVERNANCE-2025-EN.md`, versão 1.1). Esta tradução tem a mesma sequência de títulos da versão em inglês; o texto não foi alterado. Vigência: sem indicação de revogação na busca de 29/11/2026.
 
 ---
 

@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-11-29
-**Total de arquivos:** 179 (168 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (272 arquivos, 12,3 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-11-29 (revisão semanal)
+**Total de arquivos:** 183 (172 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -53,7 +53,7 @@
 
 ---
 
-## 02-legislacao-distrital/ (51 documentos)
+## 02-legislacao-distrital/ (53 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
@@ -98,7 +98,9 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PORTARIA-SESDF-117-2026-PRESCRICAO-E-DISPENSACAO-FARMACIAS-AMBULATORIAIS.md` | Portaria SES-DF 117/2026 — Prescrição, fornecimento e dispensação de medicamentos, produtos para a saúde e alimentos nas farmácias ambulatoriais (prescrição consoante a REME-DF, requisitos e validade da receita); texto republicado no DODF nº 177/2026, do SINJ-DF; revoga a Portaria 250/2014 | ~636 |
 | `PORTARIA-SESDF-1357-2018-ATENCAO-HOSPITALAR.md` | Portaria SES-DF 1.357/2018 — Organização da Atenção Hospitalar na SES-DF | ~406 |
 | `PORTARIA-SESDF-1388-2018-POLITICA-DISTRITAL-DE-REGULACAO.md` | Portaria SES-DF 1.388/2018 — Política Distrital de Regulação | ~204 |
+| `PORTARIA-SESDF-269-2024-ALTERA-PORTARIA-1321-2018.md` | Portaria SES-DF 269/2024 — Inclui o Anexo VII (Determinações gerais) na Portaria 1.321/2018: proibição de bandeira de contingenciamento nas emergências gineco-obstétricas, atendimento no primeiro serviço procurado, transporte sanitário (DODF nº 107/2024) | ~124 |
 | `PORTARIA-SESDF-252-2024-ALTERA-PORTARIA-321-2023.md` | Portaria SES-DF 252/2024 — Altera a Portaria 321/2023 (horários, escalas e frequência) | ~619 |
+| `PORTARIA-SESDF-365-2024-GRUPO-CONDUTOR-RUE.md` | Portaria SES-DF 365/2024 — Republica a composição do Grupo Condutor Distrital da RUE (Anexo II da Portaria 182/2023, depois revogada pela Portaria 188/2026) (DODF nº 157/2024) | ~182 |
 | `PORTARIA-SESDF-321-2023-HORARIOS-ESCALAS-E-FREQUENCIA.md` | Portaria SES-DF 321/2023 — Horários, escalas, carga horária e frequência (texto compilado com a Portaria 252/2024) | ~1413 |
 | `PORTARIA-SESDF-337-2023-TPD.md` | Portaria SES-DF 337/2023 — Prestação de TPD na SES-DF | ~479 |
 | `PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE.md` | Portaria SES-DF 386/2017 — Componente hospitalar da Rede de Atenção às Urgências (anexos em imagem lidos visualmente) | ~767 |
@@ -113,7 +115,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 03-portarias-ministeriais/ (27 documentos — portarias do Ministério da Saúde, inclusive portarias de consolidação, e resoluções da Comissão Intergestores Tripartite)
+## 03-portarias-ministeriais/ (28 documentos — portarias do Ministério da Saúde, inclusive portarias de consolidação, e resoluções da Comissão Intergestores Tripartite)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -184,7 +186,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RDC-ANVISA-1046-2026-ALTERA-RDC-1000-2025-PRAZO-SNCR.md` | RDC ANVISA 1.046/2026 — nova redação do art. 18 da RDC 1.000/2025 (receitas de controle especial e sujeitas à retenção sem numeração do SNCR até 03/03/2027; numeração obrigatória a partir de 04/03/2027) | ~86 |
 | `RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE.md` | RDC ANVISA 36/2013 — Ações para a segurança do paciente em serviços de saúde: NSP, PSP e notificação de eventos adversos (v2.0: texto compilado da AnvisaLegis, art. 12 com a redação da RDC 53/2013) | ~241 |
 | `RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP.md` | RDC ANVISA 53/2013 — Nova redação do art. 12 da RDC 36/2013 (prazos do NSP e do PSP); revogada pela RDC 292/2019, com a alteração mantida no texto da RDC 36/2013 | ~91 |
-| `RDC-ANVISA-657-2022-SAMD.md` | RDC ANVISA 657/2022 — SaMD (art. 22 retificado no DOU de 08/06/2022: "RDC nº 546, de 2021") | ~315 |
+| `RDC-ANVISA-657-2022-SAMD.md` | RDC ANVISA 657/2022 — SaMD (v2.0, texto da AnvisaLegis, art. 22 retificado em 08/06/2022; quadro do dossiê técnico guardado como imagem e transcrito) | ~325 |
 | `RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS.md` | RDC ANVISA 50/2002 — Regulamento técnico de projetos físicos de estabelecimentos assistenciais de saúde (v2.0: texto compilado da AnvisaLegis, com as RDC 307/2002, 38/2008, 51/2011 e 918/2024 e as notas sobre a RDC 920/2024 e o hospital-dia; 45 tabelas e o diagrama das atribuições) | ~5866 |
 | `RDC-ANVISA-38-2008-MEDICINA-NUCLEAR-IN-VIVO.md` | RDC 38/2008 — serviços de medicina nuclear "in vivo" (altera a RDC 50/2002) | ~803 |
 | `RDC-ANVISA-918-2024-BANCOS-DE-LEITE-HUMANO.md` | RDC 918/2024 — funcionamento de bancos de leite humano (altera a RDC 50/2002) | ~705 |
@@ -198,10 +200,12 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 05-referencias-internacionais/ (12 documentos bilíngues EN+PT)
+## 05-referencias-internacionais/ (14 documentos bilíngues EN+PT)
 
 | Arquivo | Documento |
 |---|---|
+| `IMDRF-SAMD-PCCP-2026-EN.md` | IMDRF/SaMD WG/N90 FINAL:2026 — Essential Principles and Content of Predetermined Change Control Plans — Original EN |
+| `IMDRF-SAMD-PCCP-2026-PT.md` | IMDRF N90 — Princípios Essenciais e Conteúdo dos Planos Predeterminados de Controle de Mudanças (PCCP) — Tradução PT-BR |
 | `IMDRF-SAMD-KEY-DEFINITIONS-2013-EN.md` | IMDRF SaMD Key Definitions 2013 — Original EN |
 | `IMDRF-SAMD-KEY-DEFINITIONS-2013-PT.md` | IMDRF SaMD Key Definitions 2013 — Tradução PT-BR |
 | `IMDRF-SAMD-RISK-CATEGORIZATION-2014-EN.md` | IMDRF SaMD Risk Categorization 2014 — Original EN |

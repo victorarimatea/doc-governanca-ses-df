@@ -1,17 +1,17 @@
 ---
-id_documento: RDC-ANVISA-657-2022
-titulo: Resolução de Diretoria Colegiada — RDC ANVISA nº 657, de 24 de março de 2022 — Regularização de Software como Dispositivo Médico (SaMD)
-tipo_documental: Resolução de Diretoria Colegiada
-instituicao_origem: Agência Nacional de Vigilância Sanitária (ANVISA)
-autor: Diretoria Colegiada da ANVISA
-data_criacao: 2022-03-24
-data_publicacao: 2022-03-30
-idioma: Português (Brasil)
-status_documental: "Vigente — situação na AnvisaLegis em 29/11/2026; art. 22 retificado no DOU de 08/06/2022 (ver Observações)"
-arquivo_original: RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 657, DE 24 DE MARÇO DE 2022 - DOU - Imprensa Nacional.pdf
-fonte_externa: https://www.in.gov.br/web/dou/-/resolucao-de-diretoria-colegiada-rdc-n-657-de-24-de-marco-de-2022-390612633
-data_transcricao: 2026-05-31
-versao_transcricao: "1.3"
+id_documento: 'RDC-ANVISA-657-2022-SAMD'
+titulo: 'Resolução de Diretoria Colegiada — RDC ANVISA nº 657, de 24 de março de 2022 — Dispõe sobre a regularização de software como dispositivo médico (Software as a Medical Device - SaMD)'
+tipo_documental: 'Resolução de Diretoria Colegiada (RDC) ANVISA'
+instituicao_origem: 'Agência Nacional de Vigilância Sanitária (ANVISA)'
+autor: 'Diretoria Colegiada da ANVISA (Antonio Barra Torres, Diretor-Presidente)'
+data_criacao: '2022-03-24'
+data_publicacao: '2022-03-30'
+idioma: 'Português (Brasil)'
+status_documental: 'Vigente — texto da AnvisaLegis baixado em 29/11/2026 (situação "Vigente"), com o art. 22 na redação da retificação publicada no DOU de 08/06/2022'
+arquivo_original: 'RDC-ANVISA-657-2022-SAMD.pdf'
+fonte_externa: 'https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00000657&seqAto=000&valorAno=2022&orgao=RDC/DC/ANVISA/MS&cod_menu=9434&cod_modulo=310&pesquisa=true'
+data_transcricao: '2026-11-29'
+versao_transcricao: '2.0'
 temas: [ia-e-software-medico]
 ---
 
@@ -19,40 +19,49 @@ temas: [ia-e-software-medico]
 
 | Campo | Valor |
 |---|---|
-| Título do Documento | Resolução de Diretoria Colegiada — RDC ANVISA nº 657, de 24 de março de 2022 — Regularização de Software como Dispositivo Médico (SaMD) |
-| Tipo Documental | Resolução de Diretoria Colegiada |
+| Título do Documento | Resolução de Diretoria Colegiada — RDC ANVISA nº 657, de 24 de março de 2022 — Dispõe sobre a regularização de software como dispositivo médico (Software as a Medical Device - SaMD) |
+| Tipo Documental | Resolução de Diretoria Colegiada (RDC) ANVISA |
 | Instituição de Origem | Agência Nacional de Vigilância Sanitária (ANVISA) |
-| Autor(es) | Diretoria Colegiada da ANVISA |
+| Autor(es) | Diretoria Colegiada da ANVISA (Antonio Barra Torres, Diretor-Presidente) |
 | Data de Criação | 2022-03-24 |
-| Data de Publicação | 2022-03-30 |
-| Data de Transcrição | 2026-05-31 |
+| Data de Publicação | 2022-03-30 (DOU, Seção 1); retificação no DOU de 08/06/2022, Seção 1 |
+| Data de Transcrição | 2026-11-29 |
 | Idioma | Português (Brasil) |
 | Número de Páginas | 7 |
-| Nome do Arquivo Original | RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 657, DE 24 DE MARÇO DE 2022 - DOU - Imprensa Nacional.pdf |
-| Link Externo de Acesso | https://www.in.gov.br/web/dou/-/resolucao-de-diretoria-colegiada-rdc-n-657-de-24-de-marco-de-2022-390612633 |
-| Versão da Transcrição | 1.3 |
+| Nome do Arquivo Original | RDC-ANVISA-657-2022-SAMD.pdf |
+| Link Externo de Acesso | https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00000657&seqAto=000&valorAno=2022&orgao=RDC/DC/ANVISA/MS&cod_menu=9434&cod_modulo=310&pesquisa=true |
+| Versão da Transcrição | 2.0 |
 
 ---
 
 # Observações da Conversão
 
-PDF oficial gerado a partir do DOU/Imprensa Nacional, processado localmente. O arquivo contém o texto integral da publicação conforme indicado em seu cabeçalho e rodapé. As 7 páginas referem-se ao PDF processado. Extração por blocos com detecção de estrutura jurídica e reflow intra-bloco. Artefatos de cabeçalho/rodapé DOU filtrados. Existe também versão PDF extraída do portal ANVISA (5 páginas); foi utilizado o PDF do DOU/Imprensa Nacional (7 páginas) como fonte primária. Running headers repetidos filtrados; título limpo preservado como primeiro parágrafo. O documento não possui CAPÍTULO V — a numeração salta de CAPÍTULO IV para CAPÍTULO VI, conforme publicado no DOU. Ausência confirmada por inspeção direta do PDF original. A tabela referenciada no Art. 11 ("Dossiê Técnico de Dispositivo Médico* — SaMD") está embutida no PDF como imagem JPEG (1024×1147px, DCTDecode/XObject) — não extraível por fluxo de texto. Conteúdo recuperado via OCR (Tesseract 4.1.1) e convertido para tabela Markdown. Encoding corrigido manualmente (tesseract sem pacote de língua portuguesa). Ambas as versões do PDF (DOU e portal ANVISA) apresentam o mesmo problema de imagem embutida.
-
-- **Conferência na AnvisaLegis (29/11/2026, versão 1.3):** situação "Vigente"; publicação no DOU de 30/03/2022 e retificação no DOU de 08/06/2022, ambas na Seção 1 (https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00000657&seqAto=000&valorAno=2022&orgao=RDC/DC/ANVISA/MS&cod_menu=9434&cod_modulo=310&pesquisa=true). O texto da AnvisaLegis coincide com esta transcrição, salvo em dois pontos. (1) O art. 22 retificado diz "Resolução de Diretoria Colegiada - RDC nº 546, de 2021", e não "de 2001", como na publicação original aqui transcrita; o texto foi mantido como publicado em 30/03/2022, e a leitura vigente é "de 2021". (2) A AnvisaLegis traz o quadro do dossiê técnico do art. 11 como imagem; aqui ele está como tabela, transcrita do DOU.
+- **Fonte:** texto do ato na AnvisaLegis, base oficial de normas da ANVISA (https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00000657&seqAto=000&valorAno=2022&orgao=RDC/DC/ANVISA/MS&cod_menu=9434&cod_modulo=310&pesquisa=true), baixado em 29/11/2026, às 23h02 (horário de Brasília). O PDF guardado na pasta `00-entrada` como `RDC-ANVISA-657-2022-SAMD.pdf` (7 páginas, 272.067 bytes, SHA-256 `c883949217aa4579f212f44f2ec14fc430a376a34678718c111899996fec169f`) foi gerado só com o bloco do texto do ato (HTML convertido em PDF com WeasyPrint), sem o menu e os botões do portal; não é o fac-símile do DOU (§HTML, item 8, da skill v1.12).
+- **Situação na AnvisaLegis em 29/11/2026:** "Vigente". Publicação: linha "PUB D.O.U., 30/03/2022 - Seção 1" ao fim do texto; retificação: linha "RET., 08/06/2022 - Seção 1" depois do art. 22. As duas ficam no corpo.
+- **Retirado do corpo:** o link "Veja Também" do topo, o aviso "Este texto não substitui a Publicação Oficial." e a marcação dos links internos do portal (as remissões ficaram como texto).
+- **Títulos:** CAPÍTULO com `####`, reunido ao nome por travessão (D11) — 8 títulos.
+- **Quadro do art. 11:** a AnvisaLegis traz o quadro "Dossiê Técnico de Dispositivo Médico – SaMD" como imagem (arquivo `1923711.png`, 638 × 718 pixels). A imagem foi baixada do mesmo endereço e guardada em `assets/RDC-ANVISA-657-2022-SAMD/tabela-1.png` (200 KB), e o seu texto foi transcrito por leitura visual logo abaixo, em tabela (critério de guarda da ETAPA 4). Na imagem, as duas colunas de marcação ficam sob o título "Notificação" (Classe I e Classe II); as células sem "X" trazem "-" ou "--", mantidos como estão.
+- **Como na fonte:** a AnvisaLegis numera o último capítulo como "CAPÍTULO II — DISPOSIÇÕES FINAIS E TRANSITÓRIAS"; no PDF da página do DOU guardado na versão anterior, o mesmo título é "CAPÍTULO VIII". Não há CAPÍTULO V nas duas fontes. "Lei n º 9.782" (com espaço) e "Da Agência Nacional De Vigilância Sanitária" no preâmbulo; "§1º" sem espaço no art. 5º; ponto e vírgula no fim do parágrafo único do art. 13.
+- **Versão 2.0 (revisão semanal de 29/11/2026, Trilha M):** refeita por inteiro a partir da AnvisaLegis, no lugar da versão 1.3, feita em 31/05/2026 do PDF da página do DOU (anterior à v1.0 da skill, sem conferência palavra a palavra). A conferência mostrou perda de conteúdo na versão anterior: (1) o inciso IV do art. 2º terminava em "integrar ou funcionar sem necessidade de", porque a continuação, na página seguinte do PDF, foi perdida junto com o rodapé de impressão (faltavam 21 palavras: "alteração ou adaptação de qualquer das partes dos dispositivos combinados, ou ser utilizado em conjunto sem conflito/interferência ou reação adversa;"); (2) hifens apagados em "Diretor-Presidente" e "não-regularizado", que viraram "DiretorPresidente" e "nãoregularizado"; (3) o quadro do art. 11, lido por OCR, tinha o cabeçalho errado ("Notificação Classe I | Registro Classe II") e células vazias onde a imagem traz "-" ou "--"; (4) faltavam o cabeçalho do ato (Ministério da Saúde, ANVISA, Diretoria Colegiada) e as linhas de publicação e retificação. A redação original do art. 22 ("RDC nº 546, de 2001") fica no histórico do repositório; o texto vigente diz "de 2021". O `id_documento` passa a seguir o nome do arquivo.
+- **Conferência:** palavra a palavra, o PDF e a transcrição (sem o texto da tabela lida da imagem) têm 2.930 palavras cada, sem nenhuma faltando ou sobrando. O texto da tabela foi conferido visualmente contra a imagem.
 
 ---
 
 # Conteúdo Integral Transcrito
 
+MINISTÉRIO DA SAÚDE
+
+AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA
+
+DIRETORIA COLEGIADA
+
 RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 657, DE 24 DE MARÇO DE 2022
 
 Dispõe sobre a regularização de software como dispositivo médico (Software as a Medical Device - SaMD).
 
-A Diretoria Colegiada Da Agência Nacional De Vigilância Sanitária, no uso das competências que lhe conferem os arts. 7º, inciso III, e 15, incisos III e IV, da Lei n º 9.782, de 26 de janeiro de 1999, e considerando o disposto no art. 187, inciso VI e §§ 1º e 3º, do Regimento Interno, aprovado pela Resolução de Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve adotar a seguinte Resolução de Diretoria Colegiada, conforme deliberado em reunião realizada em 23 de março de 2022, e eu, DiretorPresidente, determino a sua publicação:
+A Diretoria Colegiada Da Agência Nacional De Vigilância Sanitária, no uso das competências que lhe conferem os arts. 7º, inciso III, e 15, incisos III e IV, da Lei n º 9.782, de 26 de janeiro de 1999, e considerando o disposto no art. 187, inciso VI e §§ 1º e 3º, do Regimento Interno, aprovado pela Resolução de Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve adotar a seguinte Resolução de Diretoria Colegiada, conforme deliberado em reunião realizada em 23 de março de 2022, e eu, Diretor-Presidente, determino a sua publicação:
 
-### CAPÍTULO I
-
-DISPOSIÇÕES INICIAIS
+#### CAPÍTULO I — DISPOSIÇÕES INICIAIS
 
 Art. 1º Esta Resolução dispõe sobre a regularização de software como dispositivo médico (Software as a Medical Device - SaMD).
 
@@ -78,7 +87,7 @@ II - avaliação clínica: Conjunto de atividades conduzidas na avaliação e na
 
 III - cibersegurança: Um estado em que informações e sistemas são protegidos contra atividades não autorizadas, como acesso, uso, divulgação, interrupção, modificação ou destruição, a um nível em que os riscos relacionados à confidencialidade, integridade e disponibilidade sejam mantidos em um nível aceitável por todo o ciclo de vida;
 
-IV - compatibilidade: Capacidade de um dispositivo, incluindo software, para, quando utilizado juntamente com um ou mais dispositivos de acordo com a sua finalidade prevista: funcionar sem perder ou comprometer a capacidade para ter o desempenho pretendido, integrar ou funcionar sem necessidade de
+IV - compatibilidade: Capacidade de um dispositivo, incluindo software, para, quando utilizado juntamente com um ou mais dispositivos de acordo com a sua finalidade prevista: funcionar sem perder ou comprometer a capacidade para ter o desempenho pretendido, integrar ou funcionar sem necessidade de alteração ou adaptação de qualquer das partes dos dispositivos combinados, ou ser utilizado em conjunto sem conflito/interferência ou reação adversa;
 
 V - descaracterização da identidade visual: Qualquer alteração que tenha impacto significativo sobre a usabilidade do software ou alteração visual que impeça o reconhecimento do software conforme havia sido regularizado;
 
@@ -96,9 +105,7 @@ XI - validação analítica: Medição da capacidade de um SaMD em gerar, de man
 
 XII - validação clínica ou utilidade clínica: Medição da capacidade de um SaMD em produzir uma saída clinicamente significativa, associada ao uso-alvo da saída SaMD na situação ou condição de cuidados de saúde-alvo identificada na declaração de definição de SaMD. Clinicamente significativo significa o impacto positivo de um SaMD sobre a saúde de um indivíduo ou população, para ser especificado como resultados clínicos relevantes, mensuráveis e relevantes para o paciente, incluindo o(s) resultado(s) relacionado à função do SaMD (por exemplo, diagnóstico, tratamento, previsão de risco, previsão de resposta ao tratamento) ou um impacto positivo na saúde individual ou pública.
 
-### CAPÍTULO II
-
-DISPOSIÇÕES GERAIS
+#### CAPÍTULO II — DISPOSIÇÕES GERAIS
 
 Art. 3º Softwares com aplicações médicas que são considerados acessórios de uso exclusivo de dispositivos médicos e softwares com aplicações médicas embarcados devem ser regularizados em conjunto com os dispositivos médicos sob regime de vigilância sanitária associados.
 
@@ -112,7 +119,7 @@ Art. 5º O SaMD desenvolvido internamente (in house) pelo serviço de saúde e d
 
 § 2º O serviço de saúde deve possuir registros completos da validação do SaMD desenvolvido internamente, incluindo documentação que demonstre o seu desenvolvimento interno e o histórico de alterações.
 
-§ 3º No caso de o serviço de saúde não possuir os registros de validação descritos, por pelo menos 10 (dez) anos após o descarte do SaMD desenvolvido internamente, este será considerado nãoregularizado, estando sujeito às penalidades sanitárias e administrativas cabíveis.
+§ 3º No caso de o serviço de saúde não possuir os registros de validação descritos, por pelo menos 10 (dez) anos após o descarte do SaMD desenvolvido internamente, este será considerado não-regularizado, estando sujeito às penalidades sanitárias e administrativas cabíveis.
 
 § 4º As evidências de validação devem ser suficientes para garantir exatidão, confiabilidade e desempenho pretendido consistentes e a capacidade de discernir os registros inválidos ou alterados.
 
@@ -128,9 +135,7 @@ III - seja considerado risco aceitável no gerenciamento de risco da empresa est
 
 IV - seja descrita nas instruções de uso a necessidade do nível de fluência no idioma como um dos pré-requisitos para os operadores.
 
-### CAPÍTULO III
-
-REQUISITOS DE ROTULAGEM E INSTRUÇÕES DE USO
+#### CAPÍTULO III — REQUISITOS DE ROTULAGEM E INSTRUÇÕES DE USO
 
 Art. 7º As instruções de uso e rotulagem devem seguir as disposições para dispositivos médicos de acordo com as Resoluções de Diretoria Colegiada - RDC nº 185, de 22 de outubro de 2001 e Resolução de Diretoria Colegiada - RDC nº 431, de 13 de outubro de 2020, ou regulamentos posteriores. Adicionalmente, a empresa deve acrescentar, nas instruções de uso ou no próprio SaMD, as seguintes informações necessárias ao funcionamento seguro e eficaz do SaMD:
 
@@ -152,9 +157,7 @@ Art. 8º As informações do rótulo e das instruções de uso podem estar dispo
 
 § 2º A empresa deve incluir nestas informações uma identificação do produto e versão, que permita a rastreabilidade da produção em conformidade com as boas práticas de fabricação, ao invés do lote ou número de série.
 
-### CAPÍTULO IV
-
-REGULARIZAÇÃO DE UM SOFTWARE COMO DISPOSITIVO MÉDICO
+#### CAPÍTULO IV — REGULARIZAÇÃO DE UM SOFTWARE COMO DISPOSITIVO MÉDICO
 
 Art. 9º A regularização de um SaMD deve seguir as disposições gerais de dispositivos médicos, em especial a Resolução de Diretoria Colegiada - RDC nº 185, de 22 de outubro de 2001, e a Resolução de Diretoria Colegiada - RDC nº 40, de 26 de agosto de 2015, incluindo as suas atualizações.
 
@@ -162,42 +165,48 @@ Art. 10. No caso dos SaMD classe de risco I e II deve ser apresentado formulári
 
 Art. 11. O dossiê técnico, do regime de notificação de SaMD, classe de risco I e II, que permanece de posse da empresa detentora da notificação, deverá conter:
 
-| Dossiê Técnico de Dispositivo Médico* — SaMD | Notificação Classe I | Registro Classe II |
+> [Tabela em imagem — arquivo 1923711.png da AnvisaLegis, guardado como `tabela-1.png`; texto transcrito por leitura visual]
+
+![Dossiê Técnico de Dispositivo Médico – SaMD](../assets/RDC-ANVISA-657-2022-SAMD/tabela-1.png)
+
+_Texto da figura (leitura visual):_
+
+| Dossiê Técnico de Dispositivo Médico¹ – SaMD | Notificação — Classe I | Notificação — Classe II |
 |---|:---:|:---:|
-| **Capítulo 1** | | |
-| Informações Administrativas e Técnicas (formulários disponíveis no Portal da Anvisa) | x | x |
-| Lista dos dispositivos (Modelos / Componentes / Variantes) | x | x |
-| **Capítulo 2** | | |
-| Descrição Detalhada do Software e Fundamentos de Funcionamento e Ação | x | x |
-| Finalidade Pretendida (Finalidade de Uso); Propósito de Uso; Usuário Pretendido; Indicação de Uso | x | x |
-| Ambiente / Contexto de Uso Pretendido | x | x |
-| Contraindicações de Uso | x | x |
-| Histórico Global de Comercialização | | x |
-| **Capítulo 3** | | |
-| Gerenciamento de Risco | x | x |
-| Lista dos Requisitos Essenciais de Segurança e Desempenho | | x |
-| Lista de Normas Técnicas | x | x |
-| Descrição do Firmware | x | x |
-| Plano de desenvolvimento de software e plano de manutenção de software | — | x |
-| Arquitetura de Software | x | x |
-| Testes de compatibilidade e interoperabilidade com os outros softwares e hardware que o software médico interage | x | x |
-| Lista de anomalias residuais (incluindo os erros e defeitos conhecidos) não resolvidos com análise de risco | x | x |
-| Documento de Rastreabilidade dos requisitos, especificações, testes de verificação e validação e riscos associados | | x |
-| Histórico de revisão com descrição das mudanças realizadas | x | x |
-| Descritivos das versões (incluindo os componentes) | x | x |
-| Arquitetura de cibersegurança | — | x |
-| Declaração de conformidade com normas internacionais ou suas versões nacionais (constante nos Arts. 13, 14 e 15 desta Resolução) | | x |
-| Usabilidade / Fatores Humanos | x | x |
-| **Capítulo 4** | | |
-| Resumo Geral da Evidência Clínica** | x | x |
-| Literatura Clínica Relevante | — | x |
-| **Capítulo 5** | | |
-| Rotulagem do Produto | x | x |
-| Instruções de Uso / Manual do Usuário | x | x |
-| **Capítulo 6** | | |
-| Informações Gerais de Fabricação (Endereços das Unidades Fabris) | x | x |
-| Processo de Fabricação (Fluxograma) | x | x |
-| Informações de Projeto e Desenvolvimento | x | x |
+| **Capítulo 1** |  |  |
+| Informações Administrativas e Técnicas (formulários disponíveis no Portal da Anvisa) | X | X |
+| Lista dos dispositivos (Modelos / Componentes / Variantes) | X | X |
+| **Capítulo 2** |  |  |
+| Descrição Detalhada do Software e Fundamentos de Funcionamento e Ação | X | X |
+| Finalidade Pretendida (Finalidade de Uso); Propósito de Uso; Usuário Pretendido; Indicação de Uso | X | X |
+| Ambiente / Contexto de Uso Pretendido | X | X |
+| Contraindicações de Uso | X | X |
+| Histórico Global de Comercialização | - | X |
+| **Capítulo 3** |  |  |
+| Gerenciamento de Risco | X | X |
+| Lista dos Requisitos Essenciais de Segurança e Desempenho | - | X |
+| Lista de Normas Técnicas | X | X |
+| Descrição do Firmware | X | X |
+| Plano de desenvolvimento de software e plano de manutenção de software | -- | X |
+| Arquitetura de Software | X | X |
+| Testes de compatibilidade e interoperabilidade com os outros softwares e hardware que o software médico interage | X | X |
+| Lista de anomalias residuais (incluindo os erros e defeitos conhecidos) não resolvidos com análise de risco | X | X |
+| Documento de Rastreabilidade dos requisitos, especificações, testes de verificação e validação e riscos associados. | -- | X |
+| Histórico de revisão com descrição das mudanças realizadas | X | X |
+| Descritivos das versões (incluindo os componentes) | X | X |
+| Arquitetura de cibersegurança | -- | X |
+| Declaração de conformidade com normas internacionais ou suas versões nacionais (constante nos Art. 13., 14. e 15. desta resolução) | -- | X |
+| Usabilidade / Fatores Humanos | X | X |
+| **Capítulo 4** |  |  |
+| Resumo Geral da Evidência Clínica² | X | X |
+| Literatura Clínica Relevante | - | X |
+| **Capítulo 5** |  |  |
+| Rotulagem do Produto | X | X |
+| Instruções de Uso / Manual do Usuário | X | X |
+| **Capítulo 6** |  |  |
+| Informações Gerais de Fabricação (Endereços das Unidades Fabris) | X | X |
+| Processo de Fabricação (Fluxograma) | X | X |
+| Informações de Projeto e Desenvolvimento | X | X |
 
 Notas:
 
@@ -249,9 +258,7 @@ III - Relatório de gerenciamento de risco.
 
 Parágrafo único. No caso de existirem Normas Técnicas específicas para o SaMD, internacionais ou nacionais, seus relatórios de testes e verificações podem ser utilizados para demonstrar a segurança e a eficácia do produto, estando a sua aceitação condicionada à análise técnica da Anvisa.
 
-### CAPÍTULO VI
-
-ALTERAÇÕES PÓS-REGULARIZAÇÃO
+#### CAPÍTULO VI — ALTERAÇÕES PÓS-REGULARIZAÇÃO
 
 Art. 16. As alterações de informações de um SaMD devem seguir as disposições gerais constantes na Resolução de Diretoria Colegiada - RDC nº 340, de 6 de março de 2020, incluindo as suas atualizações. Adicionalmente são sujeitos ao peticionamento de alteração as modificações que:
 
@@ -263,9 +270,7 @@ III - descaracterizem a identidade visual, de forma que não seja mais reconhec�
 
 Parágrafo único. Não são sujeitos ao peticionamento na Anvisa as modificações para manutenções simples, como mudanças visuais que não alterem a identidade visual, correções de erros, revisões na programação, ou apenas modificações de segurança da informação que não afetem as indicações de uso, a eficácia do SaMD ou outro aspecto de segurança do paciente.
 
-### CAPÍTULO VII
-
-SEGURANÇA E EFICÁCIA DE UM SOFTWARE COMO DISPOSITIVO MÉDICO
+#### CAPÍTULO VII — SEGURANÇA E EFICÁCIA DE UM SOFTWARE COMO DISPOSITIVO MÉDICO
 
 Art. 17. A regularização de um SaMD, referente a requisitos essenciais de segurança e eficácia de produtos para saúde, deve seguir as disposições gerais da Resolução de Diretoria Colegiada - RDC nº 546, de 30 de agosto de 2021, e suas atualizações, complementada pelas informações abaixo:
 
@@ -279,9 +284,7 @@ IV - Os softwares que constituam, por si mesmos, um dispositivo médico que se d
 
 V - Os fabricantes devem indicar os requisitos mínimos de hardware, características das redes de computadores e medidas de cibersegurança, nomeadamente proteção contra o acesso não autorizado, necessários para que o software funcione conforme pretendido.
 
-### CAPÍTULO VIII
-
-DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+#### CAPÍTULO II — DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 Art. 18. O fabricante não poderá comercializar, sob a forma de licenciamento ou equivalentes, ou disponibilizar a novos usuários o SaMD ou suas atualizações com a regularização vencida ou cancelada.
 
@@ -291,7 +294,9 @@ Art. 20. Os processos de regularização concedidos anteriormente à vigência d
 
 Art. 21. A manutenção da conformidade entre as informações referentes ao SaMD e aquelas declaradas nos processos de regularização é de responsabilidade da empresa solicitante.
 
-Art. 22. Esta Resolução é complementar às Resoluções de Diretoria Colegiada - RDC nº 185, de 2001, Resolução de Diretoria Colegiada - RDC nº 36, de 2015, Resolução de Diretoria Colegiada - RDC nº 40, de 2015, Resolução de Diretoria Colegiada - RDC nº 15, de 2014, Resolução de Diretoria Colegiada RDC nº 431, de 2020 e Resolução de Diretoria Colegiada - RDC nº 546, de 2001, Resolução de Diretoria Colegiada - RDC nº 340, de 2020, Resolução de Diretoria Colegiada - RDC nº 551, de 2021 e Resolução de Diretoria Colegiada - RDC nº 67, de 2009 e suas atualizações vigentes.
+Art. 22. Esta Resolução é complementar às Resoluções de Diretoria Colegiada - RDC nº 185, de 2001, Resolução de Diretoria Colegiada - RDC nº 36, de 2015, Resolução de Diretoria Colegiada - RDC nº 40, de 2015, Resolução de Diretoria Colegiada - RDC nº 15, de 2014, Resolução de Diretoria Colegiada - RDC nº 431, de 2020 e Resolução de Diretoria Colegiada - RDC nº 546, de 2021, Resolução de Diretoria Colegiada - RDC nº 340, de 2020, Resolução de Diretoria Colegiada - RDC nº 551, de 2021 e Resolução de Diretoria Colegiada - RDC nº 67, de 2009 e suas atualizações vigentes.
+
+RET., 08/06/2022 - Seção 1
 
 Art. 23. O produto regularizado está sujeito a auditoria, monitoramento de mercado e inspeção pela autoridade sanitária competente e, sendo constatada irregularidade, poderá ter sua regularização suspensa até a correção do problema identificado, ou cancelada, sem prejuízo das responsabilidades administrativa, civil e penal cabíveis.
 
@@ -300,6 +305,8 @@ Art. 24. O monitoramento do comportamento do SaMD no pós-mercado, bem como a no
 Art. 25. Esta Resolução entra em vigor em 1° de julho de 2022.
 
 ANTONIO BARRA TORRES
+
+PUB D.O.U., 30/03/2022 - Seção 1
 
 ---
 
@@ -315,4 +322,4 @@ ANTONIO BARRA TORRES
 
 ## Status da Conversão
 
-**Conversão com OCR**
+**Conversão Revisada**

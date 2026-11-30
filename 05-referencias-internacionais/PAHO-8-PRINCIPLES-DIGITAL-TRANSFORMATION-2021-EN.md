@@ -14,7 +14,7 @@ status_documental: Vigente
 arquivo_original: PAHO - 8 PRINCIPLES FOR DIGITAL TRANSFORMATION.pdf
 fonte_externa: https://www.paho.org/en/topics/health-information-systems/8-guiding-principles-digital-transformation-health-sector
 data_transcricao: 2026-06-01
-versao_transcricao: 1.0
+versao_transcricao: '1.1'
 temas: [estrategia-de-saude-digital]
 ---
 
@@ -36,7 +36,7 @@ temas: [estrategia-de-saude-digital]
 | Número de Páginas | 16 |
 | Nome do Arquivo Original | PAHO - 8 PRINCIPLES FOR DIGITAL TRANSFORMATION.pdf |
 | Link Externo de Acesso | https://www.paho.org/en/topics/health-information-systems/8-guiding-principles-digital-transformation-health-sector |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 | Código de Referência | PAHO/EIH/IS/21-0004 |
 
 ---
@@ -44,6 +44,10 @@ temas: [estrategia-de-saude-digital]
 # Observações da Conversão
 
 Documento extraído integralmente via PyMuPDF (fitz) a partir do arquivo local `PAHO - 8 PRINCIPLES FOR DIGITAL TRANSFORMATION.pdf` (16 páginas, 540×720 pt). Extração direta de texto sem necessidade de OCR. Páginas 1 e 3 contêm capas visuais com imagens identificadas. Página 2 está em branco. Página 16 contém texto de contracapa com fragmentos textuais fora de ordem de leitura linear — transcrito na ordem de extração pelo motor PDF. Múltiplas imagens identificadas ao longo do documento (ícones dos 8 princípios, fotografias ilustrativas). Tabela de princípios (página 7) transcrita em formato Markdown.
+
+- **Conferência palavra a palavra (versão 1.1, revisão semanal de 29/11/2026, Trilha M):** o PDF-fonte `PAHO - 8 PRINCIPLES FOR DIGITAL TRANSFORMATION.pdf` (16 páginas, SHA-256 `92973b87dd32f540227d513d8d93702e98c9151c93140cf95c7d322accd5d69c`) tem 3.482 palavras e a transcrição 3.390. Nenhuma palavra do corpo falta: as diferenças são o cabeçalho corrente "8 Guiding Principles for Digital Transformation of the Health Sector" e o rodapé "Page N-15", retirados das páginas, e as aspas das citações, que a camada de texto do PDF codifica como "³" e "´" e a transcrição escreve como aspas.
+- **Títulos editoriais (não estão no PDF):** "Capa", "Informações Legais e de Publicação", "Foreword", "Contracapa", o prefixo "Principle N —" dos títulos dos oito princípios (o PDF traz só o número e o nome, como "1" e "Universal connectivity") e o cabeçalho "# | Principle | Call to Action" da tabela da página 7 foram acrescentados na transcrição original para navegação; ficam mantidos e registrados aqui, como os títulos da D11. A contracapa (página 16), que a camada de texto do PDF traz fora de ordem, está na ordem de leitura da página.
+- Transcrição feita antes da v1.0 da skill; o conteúdo está completo e não foi refeita. Vigência: documento de orientação da OPAS (2021), sem situação jurídica a conferir.
 
 ---
 

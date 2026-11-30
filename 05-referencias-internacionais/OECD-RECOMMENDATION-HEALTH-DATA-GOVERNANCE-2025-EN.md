@@ -10,11 +10,11 @@ idioma: Inglês (EN)
 idioma_original: Inglês (EN)
 versao_idioma: Original
 documento_par: OECD-RECOMMENDATION-HEALTH-DATA-GOVERNANCE-2025-PT.md
-status_documental: Vigente
+status_documental: 'Vigente — sem indicação de revogação na busca de 29/11/2026'
 arquivo_original: OECD - RECOMENDATION 2025.pdf
 fonte_externa: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0433
 data_transcricao: 2026-06-01
-versao_transcricao: 1.0
+versao_transcricao: '1.1'
 temas: [protecao-de-dados-e-acesso-a-informacao]
 ---
 
@@ -36,13 +36,16 @@ temas: [protecao-de-dados-e-acesso-a-informacao]
 | Número de Páginas | 11 |
 | Nome do Arquivo Original | OECD - RECOMENDATION 2025.pdf |
 | Link Externo de Acesso | https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0433 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
 # Observações da Conversão
 
 PDF de 11 páginas extraído diretamente do arquivo local. Conteúdo textual extraível sem necessidade de OCR. Documento composto por: páginas 1–2 (capa e aviso legal), páginas 3–5 (informações de contexto e histórico), páginas 6–10 (texto normativo da Recomendação — THE COUNCIL), página 11 (sobre a OCDE e instrumentos legais). Identificador oficial: OECD/LEGAL/0433. Adotado originalmente pelo Conselho da OCDE em 13 de dezembro de 2016; recebido pelos Ministros da Saúde da OCDE em Paris em 17 de janeiro de 2017. Edição publicada em 2025 inclui contexto de implementação e o Relatório ao Conselho de 2022. Documento par em PT: OECD-RECOMMENDATION-HEALTH-DATA-GOVERNANCE-2025-PT.md.
+
+- **Conferência palavra a palavra (versão 1.1, revisão semanal de 29/11/2026, Trilha M):** o PDF-fonte `OECD - RECOMENDATION 2025.pdf` (11 páginas, SHA-256 `40efabe8a56dd7b410392557e2fafbf0820b1c1511e93a4d110ab4502139e7fb`, o mesmo registrado no controle de revisão) tem 4.598 palavras e a transcrição 4.575. Nenhuma palavra do corpo falta: as diferenças são o cabeçalho corrente "OECD/LEGAL/0433", repetido no alto das páginas (7 ocorrências retiradas), as linhas de sublinhado e os números de página do rodapé (retirados), duas palavras unidas por hífen condicional na camada de texto do PDF ("up-to-date" e o endereço "health-data-governance"), e o título "Recommendation of the Council on Health Data Governance", que a capa traz partido em duas linhas e a transcrição usa também como título de navigação (`##`). Os títulos `##` e `###` são de navigação (D11). Transcrição feita antes da v1.0 da skill; o conteúdo está completo e não foi refeita.
+- **Conferência de vigência (versão 1.1, 29/11/2026):** busca no portal da OCDE sem indicação de revogação ou substituição da Recomendação (OECD/LEGAL/0433); a ficha do instrumento no portal OECD Legal Instruments não foi aberta, porque o shell da nuvem não alcança o site.
 
 ---
 
