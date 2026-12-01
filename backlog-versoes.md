@@ -2,6 +2,20 @@
 
 ---
 
+## v1.49.0 — 2026-12-01
+
+**Tipo de alteração:** Inventário assistencial da SES-DF (Onda 6, R6-01)
+**Autorizado por:** victorarimatea (conversa de 01/12/2026; R6-01 aprovado em 30/11/2026)
+**Status:** ativo
+**Exposição de motivos:** primeiro passo do braço assistencial do acervo: saber o que o site da SES-DF publica de protocolos e notas técnicas antes de baixar e transcrever.
+
+### Alterações
+- `revisoes/INVENTARIO-ASSISTENCIAL.md` v1.0 (novo): 259 documentos da CPPAS (43 protocolos assistenciais vigentes, 15 de acesso, 157 vigentes em atualização, 24 revogados, 5 em consulta pública e 15 referências) e 560 notas técnicas e informativas (328 da página "Notas Técnicas" e 232 de outras páginas), com área, vigência e endereço; 5 links quebrados no próprio site marcados; grupos contados e ainda não itemizados.
+- `ROADMAP-ACERVO.md` v1.14: R6-01 e R6-02 atualizados; pendência P-25 (canal de download pelo computador do Victor).
+- Nenhuma transcrição alterada.
+
+---
+
 ## v1.48.0 — 2026-12-01
 
 **Tipo de alteração:** Documentos acima de 1 MB divididos em partes; instruções para agentes
