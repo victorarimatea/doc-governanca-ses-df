@@ -1,6 +1,6 @@
 # Política de autonomia — governanca-ses-df
 
-**Versão:** v1.0 — 2026-11-29
+**Versão:** v1.1 — 2026-11-30
 **Aprovada por:** victorarimatea (29/11/2026)
 **Vale para:** o Claude nas conversas e nas tarefas agendadas (revisão semanal e busca temática mensal).
 
@@ -19,7 +19,7 @@ Cada entrega vai para um ramo próprio e um PR, que o próprio Claude mescla no 
 ## 2. Checagens antes de mesclar
 
 1. Conferência palavra a palavra registrada nas Observações de cada transcrição.
-2. Front matter válido (YAML lido sem erro) e campo `temas` só com slugs de `taxonomia-temas.yml`.
+2. Front matter válido (YAML lido sem erro), campo `temas` só com slugs de `taxonomia-temas.yml` e, quando presentes, campos analíticos (skill v1.13) só com os valores controlados; todo `alvo` de `relacoes` aponta para um `id_documento` existente ou é `null`.
 3. Totais de `INDICE.md` e `REVISAO-CONTROLE.md` iguais ao número de arquivos.
 4. Nenhum arquivo apagado do acervo.
 5. Entrada nova em `backlog-versoes.md`.
