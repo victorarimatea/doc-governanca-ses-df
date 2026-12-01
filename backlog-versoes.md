@@ -2,6 +2,20 @@
 
 ---
 
+## v1.50.0 — 2026-12-01
+
+**Tipo de alteração:** Manifesto de download da Onda 6
+**Autorizado por:** victorarimatea (conversa de 01/12/2026)
+**Status:** ativo
+**Exposição de motivos:** fila única e rastreável para a transcrição dos protocolos e notas técnicas da SES-DF, lida pela tarefa noturna.
+
+### Alterações
+- `revisoes/ONDA-6-MANIFESTO.tsv` (novo): 819 itens do inventário com código `R6-NNNN`, situação do download, arquivo, tamanho, SHA-256, duplicata, documento-mãe dos anexos, lote e situação da transcrição. 705 PDFs baixados pelo computador do Victor (503 MB), 45 duplicatas, 62 notas federais fora da onda, 7 sem arquivo (links mortos ou sem endereço).
+- `ROADMAP-ACERVO.md` v1.15: R6-02 com a ordem dos lotes e as decisões do Victor; P-25 resolvida.
+- Nenhuma transcrição alterada.
+
+---
+
 ## v1.49.0 — 2026-12-01
 
 **Tipo de alteração:** Inventário assistencial da SES-DF (Onda 6, R6-01)
