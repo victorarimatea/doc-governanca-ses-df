@@ -12,7 +12,7 @@ arquivo_original: "MANUAL-SESDF-2025-FISIOTERAPIA-UTI-ADULTO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/f502b69a-1537-f7c8-df06-48bcabda9d5a"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [atencao-hospitalar, etica-e-exercicio-profissional]
+temas: [reabilitacao-e-fisioterapia, terapia-intensiva, etica-e-exercicio-profissional]
 esfera: distrital
 especie: guia
 natureza: assistencial

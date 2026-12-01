@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-ACESSO-EXAMES-PET-CT.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-acesso-aos-exames-de-pet-ct-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, carteira-de-servicos]
+temas: [regulacao-do-acesso, apoio-diagnostico, atencao-oncologica, carteira-de-servicos]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

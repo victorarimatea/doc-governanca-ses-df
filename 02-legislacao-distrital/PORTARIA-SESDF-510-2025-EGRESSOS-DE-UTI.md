@@ -12,7 +12,7 @@ arquivo_original: "PORTARIA-SESDF-510-2025-EGRESSOS-DE-UTI.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/7c7fb9e1bb4945f0b2a1407f8f5cc99f/Portaria_510_07_11_2025.html"
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
-temas: [transferencias-e-capacidade, atencao-hospitalar]
+temas: [transferencias-e-capacidade, terapia-intensiva, atencao-hospitalar]
 ---
 # Ficha Técnica Documental
 

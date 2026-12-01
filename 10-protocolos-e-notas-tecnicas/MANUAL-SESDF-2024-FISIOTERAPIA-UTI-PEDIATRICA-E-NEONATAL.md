@@ -12,7 +12,7 @@ arquivo_original: "MANUAL-SESDF-2024-FISIOTERAPIA-UTI-PEDIATRICA-E-NEONATAL.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/f5f58cf9-4174-6b32-eb31-2b4c4a6ccf10"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [atencao-hospitalar, atencao-materna-e-infantil, jornada-e-escalas]
+temas: [reabilitacao-e-fisioterapia, terapia-intensiva, saude-da-crianca-e-do-adolescente, atencao-materna-e-infantil]
 esfera: distrital
 especie: guia
 natureza: assistencial

@@ -12,7 +12,7 @@ arquivo_original: "MANUAL-SESDF-2021-ACOLHIMENTO-CLASSIFICACAO-DE-RISCO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/cc24e3ac-2a43-ee88-6685-fbc4c6fd849e"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [classificacao-de-risco, urgencia-e-emergencia, atencao-materna-e-infantil]
+temas: [classificacao-de-risco, urgencia-e-emergencia, atencao-materna-e-infantil, saude-da-crianca-e-do-adolescente]
 esfera: distrital
 especie: guia
 natureza: assistencial

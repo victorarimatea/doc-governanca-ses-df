@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIA-ELETIVA-UROLOGIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/1489455d-19d9-c19d-52f8-eec7c82885b4"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-hospitalar]
+temas: [regulacao-do-acesso, atencao-oncologica, atencao-hospitalar]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

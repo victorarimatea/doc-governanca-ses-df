@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2026-REGULACAO-CONSULTA-FISIOTERAPIA-VASCULAR
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-regulacao-para-acesso-a-consulta-em-fisioterapia-vascular-sesdf-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso]
+temas: [regulacao-do-acesso, reabilitacao-e-fisioterapia]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

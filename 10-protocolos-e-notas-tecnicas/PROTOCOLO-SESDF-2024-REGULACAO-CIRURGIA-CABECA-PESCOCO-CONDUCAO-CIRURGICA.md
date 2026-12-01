@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2024-REGULACAO-CIRURGIA-CABECA-PESCOCO-CONDUC
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/089cd907-5b84-cc77-6218-70c1e0619c25"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-hospitalar]
+temas: [regulacao-do-acesso, atencao-oncologica, atencao-hospitalar]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

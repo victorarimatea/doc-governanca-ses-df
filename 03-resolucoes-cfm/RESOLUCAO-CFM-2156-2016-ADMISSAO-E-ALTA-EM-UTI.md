@@ -12,7 +12,7 @@ arquivo_original: RESOLUCAO-CFM-2156-2016-ADMISSAO-E-ALTA-EM-UTI.pdf
 fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2016/2156_2016.pdf
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
-temas: [atencao-hospitalar, transferencias-e-capacidade]
+temas: [terapia-intensiva, atencao-hospitalar, transferencias-e-capacidade]
 ---
 
 # Ficha Técnica Documental
