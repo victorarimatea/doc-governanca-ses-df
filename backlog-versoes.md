@@ -2,6 +2,24 @@
 
 ---
 
+## v1.52.0 — 2026-12-01
+
+**Tipo de alteração:** Onda 6 — primeiro lote de 50 protocolos, manuais e notas técnicas da SES-DF
+**Autorizado por:** victorarimatea (conversa de 01/12/2026: teste de consumo com 50 transcrições; política de autonomia)
+**Status:** ativo
+**Exposição de motivos:** medir o custo de um lote noturno de 50 obras com 5 agentes em paralelo e adiantar os lotes 1 a 3 do manifesto.
+
+### Alterações
+- 50 transcrições novas em `10-protocolos-e-notas-tecnicas/`, figuras em `assets/<id>/`, todas aprovadas por `ferramentas/onda6_consolidar.py` (YAML, campos analíticos, temas da taxonomia, 5 seções, código R6 e SHA-256, limite de 1 MB). Destaques: Protocolos de Urgência e Emergência da SES-DF de 2006 (R6-0231, 286 páginas, 195 fluxogramas recortados) e Manual de Acolhimento e Classificação de Risco de 2021 (R6-0132, 141 páginas, 66 fluxogramas em texto).
+- R6-0232 identificado como o Anexo III.A da Portaria SES/DF nº 386/2017, dado como não localizado desde 29/11/2026; transcrito por leitura visual e citado nas Observações da portaria.
+- R6-0191 (nutrição do adulto em UTI) devolvido à fila: fichas e formulários exigem sessão própria.
+- `ferramentas/onda6_consolidar.py` (novo): checagem e consolidação dos relatórios dos agentes (manifesto, INDICE, README, REVISAO-CONTROLE e lista de cópias dos PDFs).
+- `ferramentas/onda6_word.py`: opção `--grade` (tabelas só pela grade de traços, ignorando sombreamento) e linha de tabela partida entre páginas volta à linha anterior.
+- PDFs copiados para a `00-entrada` com o nome-base de cada Markdown.
+- Pendências: leitura visual de figuras com texto extenso em R6-0231 (7), R6-0036 (4), R6-0136 (4), R6-0112 (2) e R6-0038 (1); setas dos fluxogramas da R6-0231; propostas de tema novo levadas à caixa de decisões.
+
+---
+
 ## v1.51.0 — 2026-12-01
 
 **Tipo de alteração:** Onda 6 — piloto da transcrição de notas técnicas do SEI; pasta nova
