@@ -27,7 +27,7 @@ fidelidade, rastreabilidade e reprodutibilidade.
 governanca-ses-df/
 ├── WORKFLOW-ESPECIFICACAO.md          Especificação técnica do pipeline de transcrição (v1.2)
 ├── ROADMAP-ACERVO.md                  Objetivo do acervo, definição de completo, fila de normas por onda, trilhas permanentes e pendências abertas (v1.5)
-├── TAXONOMIA.md                       Taxonomia de gestão em saúde: temas, regras de classificação e de evolução, propostas e histórico (v1.1, 30 temas)
+├── TAXONOMIA.md                       Taxonomia de gestão em saúde: temas, regras de classificação e de evolução, propostas e histórico (v1.2, 40 temas)
 ├── taxonomia-temas.yml                Taxonomia em formato de dados (eixos, códigos, slugs e descrições)
 ├── AGENTS.md                          Instruções para agentes: como ler o acervo e os documentos divididos em partes (v1.0)
 ├── AUTONOMIA.md                       Política de autonomia do Claude e caixa de decisões (v1.0)

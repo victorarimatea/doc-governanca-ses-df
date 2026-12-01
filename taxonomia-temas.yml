@@ -1,5 +1,5 @@
-versao: '1.1'
-data: '2026-11-29'
+versao: '1.2'
+data: '2026-12-01'
 aprovada_por: victorarimatea
 eixos:
   - codigo: A
@@ -60,6 +60,42 @@ eixos:
         slug: atencao-materna-e-infantil
         nome: Atenção materna e infantil
         descricao: Parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano
+      - codigo: B7
+        slug: terapia-intensiva
+        nome: Terapia intensiva
+        descricao: Unidades de terapia intensiva adulto, pediátrica e neonatal (admissão, alta, funcionamento e cuidado intensivo)
+      - codigo: B8
+        slug: cuidados-paliativos
+        nome: Cuidados paliativos
+        descricao: Cuidados paliativos, terminalidade, diretivas antecipadas de vontade e controle de sintomas
+      - codigo: B9
+        slug: atencao-domiciliar
+        nome: Atenção domiciliar
+        descricao: Serviço de atenção domiciliar, desospitalização e cuidado no domicílio
+      - codigo: B10
+        slug: atencao-oncologica
+        nome: Atenção oncológica
+        descricao: Diagnóstico, estadiamento, tratamento e acompanhamento do câncer
+      - codigo: B11
+        slug: saude-bucal
+        nome: Saúde bucal
+        descricao: Atenção odontológica na atenção primária, especializada, hospitalar e de urgência
+      - codigo: B12
+        slug: saude-da-crianca-e-do-adolescente
+        nome: Saúde da criança e do adolescente
+        descricao: Atenção à criança e ao adolescente além do período neonatal, inclusive pediatria especializada
+      - codigo: B13
+        slug: reabilitacao-e-fisioterapia
+        nome: Reabilitação e fisioterapia
+        descricao: Fisioterapia, terapia ocupacional, fonoaudiologia e demais cuidados de reabilitação
+      - codigo: B14
+        slug: apoio-diagnostico
+        nome: Apoio diagnóstico
+        descricao: Exames de imagem, medicina nuclear, endoscopia, métodos gráficos e laboratório
+      - codigo: B15
+        slug: praticas-integrativas-e-complementares
+        nome: Práticas integrativas e complementares
+        descricao: Acupuntura e demais práticas integrativas e complementares em saúde (PICS)
   - codigo: C
     nome: Acesso e fluxo de pacientes
     temas:
@@ -117,6 +153,10 @@ eixos:
         slug: funcionamento-e-infraestrutura-de-servicos
         nome: Funcionamento e infraestrutura de serviços
         descricao: Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde
+      - codigo: E6
+        slug: nutricao-clinica
+        nome: Nutrição clínica
+        descricao: Avaliação e terapia nutricional, enteral e parenteral, de pacientes internados e ambulatoriais
   - codigo: F
     nome: Saúde digital e dados
     temas:

@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-REGULACAO-ACESSO-EXAMES-CINTILOGRAFIA.pd
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-acesso-ao-exame-de-cintilografia-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso]
+temas: [regulacao-do-acesso, apoio-diagnostico]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

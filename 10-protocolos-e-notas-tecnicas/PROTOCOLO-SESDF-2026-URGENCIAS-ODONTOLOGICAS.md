@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2026-URGENCIAS-ODONTOLOGICAS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-assistencial-de-urgencias-odontologicas-1-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [urgencia-e-emergencia, classificacao-de-risco, assistencia-farmaceutica]
+temas: [saude-bucal, urgencia-e-emergencia, classificacao-de-risco, assistencia-farmaceutica]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

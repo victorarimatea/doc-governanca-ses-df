@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-ENDOSCOPIA-DIGESTIVA-BAIXA-COL
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/c0ee272f-ceb0-3e52-ffb0-730fd1721b4d"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso]
+temas: [regulacao-do-acesso, apoio-diagnostico]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

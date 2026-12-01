@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2023-DESOSPITALIZACAO-HOSPITAIS-E-UPAS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/cd05be8d-f65c-2802-40b5-c1c740e5f463"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [atencao-hospitalar, transferencias-e-capacidade]
+temas: [atencao-domiciliar, atencao-hospitalar, transferencias-e-capacidade]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

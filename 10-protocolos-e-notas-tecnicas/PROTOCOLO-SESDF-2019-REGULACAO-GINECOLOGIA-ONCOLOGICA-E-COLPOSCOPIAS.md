@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-GINECOLOGIA-ONCOLOGICA-E-COLPO
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/7dd7102c-84ed-3850-43f6-ba697dbc39ea"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso]
+temas: [regulacao-do-acesso, atencao-oncologica, apoio-diagnostico]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

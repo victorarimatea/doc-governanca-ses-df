@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-ACESSO-AMBULATORIAL-INFECCOES-CONGENITAS
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-acesso-ambulatorial-para-pacinetes-com-infecoes-congenitas-1-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-materna-e-infantil]
+temas: [regulacao-do-acesso, atencao-materna-e-infantil, saude-da-crianca-e-do-adolescente]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

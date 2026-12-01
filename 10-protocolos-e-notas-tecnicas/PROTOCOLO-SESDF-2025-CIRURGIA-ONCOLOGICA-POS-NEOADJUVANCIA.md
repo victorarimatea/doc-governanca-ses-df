@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-CIRURGIA-ONCOLOGICA-POS-NEOADJUVANCIA.pd
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/cirurgia-oncologica-pos-tratamento-neoadjuvante-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-hospitalar]
+temas: [regulacao-do-acesso, atencao-oncologica, atencao-hospitalar]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

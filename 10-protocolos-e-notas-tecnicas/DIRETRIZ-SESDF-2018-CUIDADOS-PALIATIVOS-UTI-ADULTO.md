@@ -12,7 +12,7 @@ arquivo_original: "DIRETRIZ-SESDF-2018-CUIDADOS-PALIATIVOS-UTI-ADULTO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/b0db4a00-199e-66f7-4242-29c4b962fd0b"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [atencao-hospitalar, etica-e-exercicio-profissional, direitos-dos-usuarios-e-equidade]
+temas: [cuidados-paliativos, terapia-intensiva, etica-e-exercicio-profissional, direitos-dos-usuarios-e-equidade]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

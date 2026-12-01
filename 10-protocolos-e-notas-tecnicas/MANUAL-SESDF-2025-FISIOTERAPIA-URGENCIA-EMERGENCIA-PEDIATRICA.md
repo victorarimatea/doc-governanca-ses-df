@@ -12,7 +12,7 @@ arquivo_original: "MANUAL-SESDF-2025-FISIOTERAPIA-URGENCIA-EMERGENCIA-PEDIATRICA
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/e6520381-7865-40a7-168d-28d68270b5fa"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [urgencia-e-emergencia, jornada-e-escalas]
+temas: [reabilitacao-e-fisioterapia, urgencia-e-emergencia, saude-da-crianca-e-do-adolescente, jornada-e-escalas]
 esfera: distrital
 especie: guia
 natureza: assistencial

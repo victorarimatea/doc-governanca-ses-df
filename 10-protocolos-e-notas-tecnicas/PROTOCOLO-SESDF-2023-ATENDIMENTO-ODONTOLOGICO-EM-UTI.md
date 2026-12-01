@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2023-ATENDIMENTO-ODONTOLOGICO-EM-UTI.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-atendimento-odontologico-em-uti-1-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [atencao-hospitalar, seguranca-do-paciente]
+temas: [saude-bucal, terapia-intensiva, seguranca-do-paciente]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

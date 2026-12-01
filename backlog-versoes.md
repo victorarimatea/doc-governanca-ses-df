@@ -2,6 +2,20 @@
 
 ---
 
+## v1.53.0 — 2026-12-01
+
+**Tipo de alteração:** Taxonomia v1.2 — dez temas novos e revisão da classificação
+**Autorizado por:** victorarimatea (conversa de 01/12/2026: "Dos 10 temas novos. Já pode incluir")
+**Status:** ativo
+**Exposição de motivos:** os protocolos da Onda 6 trouxeram assuntos assistenciais sem tema próprio; os agentes registraram as propostas e o Victor aprovou as dez.
+
+### Alterações
+- `taxonomia-temas.yml` e `TAXONOMIA.md` v1.2: B7 Terapia intensiva, B8 Cuidados paliativos, B9 Atenção domiciliar, B10 Atenção oncológica, B11 Saúde bucal, B12 Saúde da criança e do adolescente, B13 Reabilitação e fisioterapia, B14 Apoio diagnóstico, B15 Práticas integrativas e complementares e E6 Nutrição clínica (40 temas); distribuição recontada sobre 216 arquivos.
+- Campo `temas` revisto em 33 documentos: 29 protocolos, manuais e notas da pasta 10 e 4 normas sobre UTI (Portaria SES-DF 510/2025, Res. CFM 2.156/2016, RDC ANVISA 7/2010 e 26/2012).
+- `README.md`: linha da taxonomia.
+
+---
+
 ## v1.52.0 — 2026-12-01
 
 **Tipo de alteração:** Onda 6 — primeiro lote de 50 protocolos, manuais e notas técnicas da SES-DF

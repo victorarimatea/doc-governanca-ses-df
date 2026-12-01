@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-REGULACAO-EXAME-DE-OLFATOMETRIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/acesso-eletivo-ao-exame-de-olfatometria-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-hospitalar]
+temas: [regulacao-do-acesso, apoio-diagnostico, atencao-hospitalar]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

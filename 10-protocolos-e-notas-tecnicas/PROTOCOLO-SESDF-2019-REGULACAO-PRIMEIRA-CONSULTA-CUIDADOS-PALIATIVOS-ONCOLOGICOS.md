@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-PRIMEIRA-CONSULTA-CUIDADOS-PAL
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/f0bdb3c8-22bf-ad95-a369-2595339005ee"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-hospitalar]
+temas: [regulacao-do-acesso, cuidados-paliativos, atencao-oncologica]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

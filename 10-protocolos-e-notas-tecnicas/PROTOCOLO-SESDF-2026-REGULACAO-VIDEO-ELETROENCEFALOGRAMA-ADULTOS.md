@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2026-REGULACAO-VIDEO-ELETROENCEFALOGRAMA-ADUL
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-regulacao-para-acesso-ao-exame-de-video-eeg-em-pacientes-adultos_20_08_26-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-hospitalar]
+temas: [regulacao-do-acesso, apoio-diagnostico, atencao-hospitalar]
 esfera: distrital
 especie: protocolo
 natureza: assistencial
