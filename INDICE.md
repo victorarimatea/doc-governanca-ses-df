@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-11-29 (revisão semanal)
-**Total de arquivos:** 183 (172 documentos + 1 nota comparativa + README + INDICE + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-01 (divisão dos documentos acima de 1 MB)
+**Total de arquivos:** 216 (172 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py e dividir.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -11,6 +11,7 @@
 | Arquivo | Descrição | Quando consultar |
 |---|---|---|
 | [`README.md`](./README.md) | Apresentação do repositório | Porta de entrada |
+| [`AGENTS.md`](./AGENTS.md) | Instruções para agentes: estrutura dos documentos, documentos divididos em partes e como reintegrá-los | Antes de um agente ler ou analisar o acervo |
 | [`INDICE.md`](./INDICE.md) | Este arquivo | Navegação rápida |
 | [`WORKFLOW-ESPECIFICACAO.md`](./WORKFLOW-ESPECIFICACAO.md) | Especificação técnica completa do pipeline de transcrição — 10 problemas documentados, protocolo de exceção, critérios de auto-verificação | Para entender ou reproduzir o processo de transcrição |
 | [`ROADMAP-ACERVO.md`](./ROADMAP-ACERVO.md) | Objetivo do acervo, camadas que definem um tema completo e fila de 47 normas em quatro ondas | Para planejar o que pesquisar, baixar e transcrever |
@@ -131,15 +132,15 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RESOLUCAO-CIT-3-2025-DECISOES-DE-DIREITOS-HUMANOS-NO-SUS.md` | Resolução CIT 3/2025 — cumprimento de decisões internacionais de direitos humanos no SUS (acrescenta o Capítulo IV à Resolução de Consolidação CIT 1/2021) | ~198 |
 | `RESOLUCAO-CIT-4-2026-REGIMENTO-INTERNO-DA-CIT.md` | Resolução CIT 4/2026 — novo Regimento Interno da CIT (Anexo I-A; revoga o Anexo I da Resolução de Consolidação CIT 1/2021) | ~317 |
 | `RESOLUCAO-CIT-5-2026-REDE-VERA-COELHO.md` | Resolução CIT 5/2026 — Rede de Comissões Intergestores – Rede Vera Coelho (Anexo I-B da Resolução de Consolidação CIT 1/2021; texto do Conass Informa nº 211/2026, não conferido com o DOU) | ~140 |
-| `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS.md` | Portaria de Consolidação GM/MS 1/2017 — direitos e deveres dos usuários, organização e funcionamento do SUS (v2.0: texto compilado do Saúde Legis em 29/11/2026, alterações até a PRT GM/MS 12.263/2026; 2.530 trechos riscados) | ~15253 |
-| `PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` | Portaria de Consolidação GM/MS 2/2017 — políticas nacionais de saúde (texto compilado do Saúde Legis em 29/11/2026; Anexo XXVI, antiga Política Nacional de Regulação, tachado e revogado pela Portaria GM/MS 9.262/2025) | ~29.915 |
-| `PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.md` | Portaria de Consolidação GM/MS 3/2017 — redes do SUS (RAS, RUE no Anexo III, Rede Alyne, RAPS, Rede de Cuidados à Pessoa com Deficiência e outras; alterações até 14/09/2026) | ~26.547 |
-| `PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.md` | Portaria de Consolidação GM/MS 4/2017 — sistemas e subsistemas do SUS (vigilância, notificação compulsória, transplantes, sangue, laboratórios e outros; alterações até 24/07/2026) | ~20.958 |
-| `PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.md` | Portaria de Consolidação GM/MS 5/2017 — ações e serviços de saúde do SUS (alterações até 21/09/2026); 12 imagens de anexos pendentes de leitura visual | ~59.446 |
-| `PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO.md` | Portaria de Consolidação GM/MS 6/2017 — financiamento e transferência dos recursos federais (blocos de custeio e investimento, incentivos e valores; alterações até 28/11/2026) | ~31.922 |
+| `PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS.md` | Portaria de Consolidação GM/MS 1/2017 — direitos e deveres dos usuários, organização e funcionamento do SUS (v2.0: texto compilado do Saúde Legis em 29/11/2026, alterações até a PRT GM/MS 12.263/2026; 2.530 trechos riscados). **Dividido em 3 partes** (`--PARTE-NN-DE-03.md`, ver AGENTS.md) | ~15253 |
+| `PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` | Portaria de Consolidação GM/MS 2/2017 — políticas nacionais de saúde (texto compilado do Saúde Legis em 29/11/2026; Anexo XXVI, antiga Política Nacional de Regulação, tachado e revogado pela Portaria GM/MS 9.262/2025). **Dividido em 5 partes** (`--PARTE-NN-DE-05.md`, ver AGENTS.md) | ~29.915 |
+| `PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS.md` | Portaria de Consolidação GM/MS 3/2017 — redes do SUS (RAS, RUE no Anexo III, Rede Alyne, RAPS, Rede de Cuidados à Pessoa com Deficiência e outras; alterações até 14/09/2026). **Dividido em 3 partes** (`--PARTE-NN-DE-03.md`, ver AGENTS.md) | ~26.547 |
+| `PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS.md` | Portaria de Consolidação GM/MS 4/2017 — sistemas e subsistemas do SUS (vigilância, notificação compulsória, transplantes, sangue, laboratórios e outros; alterações até 24/07/2026). **Dividido em 3 partes** (`--PARTE-NN-DE-03.md`, ver AGENTS.md) | ~20.958 |
+| `PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.md` | Portaria de Consolidação GM/MS 5/2017 — ações e serviços de saúde do SUS (alterações até 21/09/2026); 12 imagens de anexos pendentes de leitura visual. **Dividido em 10 partes** (`--PARTE-NN-DE-10.md`, ver AGENTS.md) | ~59.446 |
+| `PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO.md` | Portaria de Consolidação GM/MS 6/2017 — financiamento e transferência dos recursos federais (blocos de custeio e investimento, incentivos e valores; alterações até 28/11/2026). **Dividido em 5 partes** (`--PARTE-NN-DE-05.md`, ver AGENTS.md) | ~31.922 |
 | `PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO.md` | Portaria GM/MS 9.262/2025 — Política Nacional de Regulação em Saúde do SUS (PNR-SUS); revoga o Anexo XXVI da PRC GM/MS 2/2017 | ~655 |
 | `PORTARIA-GMMS-1604-2023-PNAES.md` | Portaria GM/MS 1.604/2023 — Política Nacional de Atenção Especializada em Saúde (PNAES); base da Portaria SES-DF 632/2025 | ~583 |
-| `PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA.md` | Portaria de Consolidação SAES/MS 1/2022 — atenção especializada (v2.0: texto compilado do Saúde Legis, alterações até 2024; 1.666 trechos riscados; ficha FPO em imagem) | ~14784 |
+| `PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA.md` | Portaria de Consolidação SAES/MS 1/2022 — atenção especializada (v2.0: texto compilado do Saúde Legis, alterações até 2024; 1.666 trechos riscados; ficha FPO em imagem). **Dividido em 2 partes** (`--PARTE-NN-DE-02.md`, ver AGENTS.md) | ~14784 |
 | `PORTARIA-SASMS-118-2014-DESATIVACAO-CNES-REPUBLICADA.md` | Portaria SAS/MS 118/2014, redação republicada (DOU de 16/06/2014) — desativa no CNES o estabelecimento sem atualização por mais de seis meses e lista os impedimentos (revogada por consolidação; texto nos arts. 227 a 230 da Portaria de Consolidação SAES/MS nº 1/2022). Fonte em imagem, transcrita por leitura visual | ~124 |
 | `PORTARIA-SASMS-118-2014-DESATIVACAO-CNES-ORIGINAL.md` | Portaria SAS/MS 118/2014, redação original (DOU de 19/02/2014), substituída pela republicação; guardada como registro histórico | ~102 |
 | `PORTARIA-SASMS-511-2000-FICHA-CADASTRAL-CNES.md` | Portaria SAS/MS 511/2000 — Ficha Cadastral dos Estabelecimentos de Saúde e Banco de Dados Nacional: origem do cadastro atual (sem os Anexos I a III; vigência não conferida) | ~160 |

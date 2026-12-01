@@ -2,6 +2,22 @@
 
 ---
 
+## v1.48.0 — 2026-12-01
+
+**Tipo de alteração:** Documentos acima de 1 MB divididos em partes; instruções para agentes
+**Autorizado por:** victorarimatea (conversa de 01/12/2026, decisões D029 e B032 do painel da Biblioteca)
+**Status:** ativo
+**Exposição de motivos:** o GitHub não entrega pela leitura comum (API de conteúdo e conectores de agentes) arquivos acima de 1 MB; o teste de 01/12/2026 confirmou a recusa na Portaria de Consolidação GM/MS 5/2017. A ferramenta Biblioteca passa a ler o acervo sob demanda (D029) e agentes de outros projetos têm o mesmo limite. A divisão não altera o texto: cada documento é reintegrado byte a byte e conferido pelo SHA-256 do original.
+
+### Alterações
+- Portarias de Consolidação GM/MS 1, 2, 3, 4, 5 e 6/2017 e SAES/MS 1/2022 divididas em 31 partes (3, 5, 3, 3, 10, 5 e 2), cortadas só antes de título ou anexo inteiro; o arquivo de cada documento mantém nome, cabeçalho, ficha, observações e controle de integridade e ganha o bloco `divisao:` (partes, abrangência, tamanho e SHA-256 de cada trecho e do original) e avisos de documento dividido; cada parte traz `parte_de`, `parte`, `total_partes`, `abrangencia`, `aviso` e o trecho entre marcadores. Maior arquivo do acervo após a divisão: 982 KB.
+- `AGENTS.md` v1.0 (novo): como achar e ler um documento, regras de leitura dos documentos divididos (uma parte nunca é o documento) e de reintegração.
+- `ferramentas/reintegrar.py` e `ferramentas/dividir.py` (novos): reintegração com conferência de SHA-256 (`--verificar-todos`: 7 de 7 conferidos) e divisão de novos documentos acima de 1 MB.
+- `README.md`, `INDICE.md` (216 arquivos; marcação dos 7 documentos divididos).
+- Nenhum arquivo apagado; nenhuma palavra de transcrição alterada; `versao_transcricao` mantida.
+
+---
+
 ## v1.47.0 — 2026-11-30
 
 **Tipo de alteração:** Planejamento do acervo para as análises da ferramenta Biblioteca

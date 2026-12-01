@@ -2,7 +2,7 @@
 
 **Tipo:** D — Documento
 **ID:** D01
-**Versão:** v1.47.0 — 2026-11-30
+**Versão:** v1.48.0 — 2026-12-01
 **Visibilidade:** Público
 **Mantenedor:** victorarimatea
 
@@ -29,13 +29,15 @@ governanca-ses-df/
 ├── ROADMAP-ACERVO.md                  Objetivo do acervo, definição de completo, fila de normas por onda, trilhas permanentes e pendências abertas (v1.5)
 ├── TAXONOMIA.md                       Taxonomia de gestão em saúde: temas, regras de classificação e de evolução, propostas e histórico (v1.1, 30 temas)
 ├── taxonomia-temas.yml                Taxonomia em formato de dados (eixos, códigos, slugs e descrições)
+├── AGENTS.md                          Instruções para agentes: como ler o acervo e os documentos divididos em partes (v1.0)
 ├── AUTONOMIA.md                       Política de autonomia do Claude e caixa de decisões (v1.0)
+├── ferramentas/                       reintegrar.py e dividir.py: documentos acima de 1 MB divididos em partes, com conferência por SHA-256
 ├── REVISAO-CONTROLE.md                Controle de revisão: versão, PDF-fonte, SHA-256 e vigência de cada documento (Trilha M, M-01)
 ├── assets/                            Imagens com informação dos documentos, uma pasta por id_documento (critério de guarda da Trilha I)
 ├── revisoes/                          Relatórios da Trilha M: busca temática mensal e revisão semanal
 ├── 01-legislacao-federal/             Leis e decretos federais (25 documentos)
 ├── 02-legislacao-distrital/           Legislação e portarias distritais (51 documentos)
-├── 03-portarias-ministeriais/         Portarias GM/MS e SAES/MS, portarias de consolidação e resoluções da CIT e do CNS (28 documentos)
+├── 03-portarias-ministeriais/         Portarias GM/MS e SAES/MS, portarias de consolidação e resoluções da CIT e do CNS (28 documentos; 7 divididos em 31 partes)
 ├── 03-resolucoes-cfm/                 Resoluções CFM (20 documentos)
 ├── 04-resolucoes-anvisa/              Resoluções ANVISA/RDC (16 documentos)
 ├── 05-referencias-internacionais/     Referências internacionais bilíngues EN+PT (12 documentos)
