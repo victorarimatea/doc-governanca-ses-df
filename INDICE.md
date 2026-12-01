@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-01 (Onda 6: 50 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 267 (223 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-01 (Onda 6: 1 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 268 (224 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -259,7 +259,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (51 documentos)
+## 10-protocolos-e-notas-tecnicas/ (52 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -316,6 +316,7 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `PROTOCOLO-SESDF-2026-REGULACAO-LESAO-TISSULAR-PE-DIABETICO.md` | Regulação para ambulatórios de pé diabético (lesão tissular) | ~450 |
 | `PROTOCOLO-SESDF-2026-REGULACAO-VIDEO-ELETROENCEFALOGRAMA-ADULTOS.md` | Regulação para vídeo-eletroencefalograma em adultos | ~416 |
 | `PROTOCOLO-SESDF-2026-URGENCIAS-ODONTOLOGICAS.md` | Protocolo assistencial de urgências odontológicas | ~945 |
+| `PROTOCOLO-SESDF-2023-ASSISTENCIA-NUTRICIONAL-ADULTO-UTI.md` | Assistência nutricional do adulto em terapia intensiva | ~1352 |
 
 ---
 

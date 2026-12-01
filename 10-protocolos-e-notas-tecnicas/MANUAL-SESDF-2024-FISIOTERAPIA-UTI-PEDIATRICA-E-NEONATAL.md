@@ -57,7 +57,7 @@ acesso: publico
 - **Títulos (D11):** LISTA DE ABREVIATURAS, LISTA DE TABELAS, LISTA DE QUADROS, SUMÁRIO, os itens 1 a 3 com `###`, 2.1 com `####` e 2.1.1 a 2.1.3 com `#####`; os títulos dos Anexos 1 a 4 com `###`. O título da capa, quebrado em três linhas, foi reunido num parágrafo.
 - **Sumário e listas (D3):** o Sumário, a Lista de Tabelas e a Lista de Quadros viram tabelas Item | Página (PDF); os itens do Sumário levam âncora para o título correspondente. A numeração de página impressa coincide com a do PDF.
 - **Tabelas:** 10 tabelas do Word em Markdown — Tabela 1 (atribuições do fisioterapeuta intensivista), Tabela 2 (códigos SIGTAP, continuada da página 12 para a 13 e unida, sem repetir o cabeçalho) e Tabelas 3 a 10 (fichas de indicadores, com a linha de título na primeira linha da tabela). As legendas ficam abaixo de cada tabela, como no PDF.
-- **Figuras:** 5 imagens guardadas em `assets/MANUAL-SESDF-2024-FISIOTERAPIA-UTI-PEDIATRICA-E-NEONATAL/` (0,7 MB): o Quadro 1 (Functional Status Scale, página 9), tabela em imagem transcrita por leitura visual abaixo da figura (fora da conferência), e as fichas dos Anexos 1 a 4 (páginas 21 a 24), formulários inteiros cuja leitura visual fica pendente (Trilha I). Ficam de fora o logotipo da capa.
+- **Figuras:** 5 imagens guardadas em `assets/MANUAL-SESDF-2024-FISIOTERAPIA-UTI-PEDIATRICA-E-NEONATAL/` (0,7 MB): o Quadro 1 (Functional Status Scale, página 9), tabela em imagem transcrita por leitura visual abaixo da figura (fora da conferência), e as fichas dos Anexos 1 a 4 (páginas 21 a 24), formulários inteiros transcritos por leitura visual na Trilha I, em 01/12/2026, abaixo de cada imagem (campos em branco das grades indicados entre colchetes; fora da conferência). São 5 leituras visuais, nenhuma pendente. A ficha do Anexo 3 tem, na imagem, o título "FICHA DE MONITORIZAÇAO/ FISIOTERAPIA UTIP", diferente do título do anexo no texto ("Ficha de Admissão em Pediatria"); os dois foram mantidos como estão. Ficam de fora o logotipo da capa.
 - **Correções manuais depois do extrator:** lista de abreviaturas separada em uma linha por sigla; título 2.1.3 marcado (em negrito no PDF, com hífen colado ao número); legenda do Quadro 1 separada do parágrafo seguinte; chamada de nota "20-29" da legenda da Tabela 1 posta em sobrescrito; referências bibliográficas quebradas em várias linhas reunidas em um parágrafo por referência; rodapé da página 21 separado do título do Anexo 2.
 - **Fidelidade:** erros do original mantidos, como "CONTEXTO PRETENTIDO", "Núcelo de Saúde Funcional", "Unidade de medica", "multidiciplinar", "expanção" e "UIT Pediátrica"; a capa diz "Manual Assistencial" e o título do site, "Normas e Rotinas Fisioterapêuticas nas UTI Pediátrica e Neonatal".
 - **Conferência palavra a palavra:** 4.357 palavras no PDF (sem o cabeçalho e o rodapé retirados) e na transcrição (sem marcadores, links de imagem e texto de figura), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; nenhuma faltando e nenhuma sobrando.
@@ -580,7 +580,62 @@ Tabela 10: Indicador de efeitos adversos relacionados à mobilização
 
 ![Figura da página 21](../assets/MANUAL-SESDF-2024-FISIOTERAPIA-UTI-PEDIATRICA-E-NEONATAL/p021-figura-2.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
+_Texto da figura (leitura visual):_
+
+**FICHA DE ACOMPANHAMENTO DA FISIOTERAPIA**
+
+**HISTÓRICO DO PACIENTE**
+
+- **Leitos:** | **SES:**
+- Nome da mãe: | Idade:
+- Nome RN: | Sexo: | Tipo de Parto: | APGAR 1º 5º
+- Data de Nasc: / / | PN: | IG: | Data Adm UTIN: / /
+- Local do nascimento: ( ) CO local ( ) outros:
+
+**INTERCORRÊNCIAS NA GRAVIDEZ**
+
+( ) DHEG ( ) ITU ( ) DPP ( ) Placenta Prévia ( ) outros:
+
+**HISTÓRIA DO NASCIMENTO**
+
+[campo em branco]
+
+**DIAGNÓSTICOS**
+
+| | | |
+|---|---|---|
+| ( ) Prematuridade | ( ) SAM | ( ) Onfalocele |
+| ( ) DMH | ( ) Asfixia neonatal | ( ) Enterocolite |
+| ( ) DR precoce | ( ) Atresia de esôfago | ( ) Infecções Inespecífica |
+| ( ) Pneumonia | ( ) Gastrosquise | ( ) Sepse |
+
+- ( ) Cardiopatias:
+- ( ) Síndromes Genéticas:
+- ( ) Malformações:
+- ( ) Outros:
+
+**CLASSIFICAÇÃO DO RN:** ( ) PIG ( ) AIG ( ) GIG ( ) RNPT ( ) RNT ( )RNPósT ( )MMBP ( ) MBP ( ) BP
+
+Muito muito baixo peso: < 1.000g; Muito baixo peso: < 1.500g; Baixo peso: < 2.500g.
+
+**Assistência ventilatória sala de parto:** ( ) Sim ( ) Não Qual:
+
+**SURFACTANTE:** ( ) Sim ( ) Não | 1ª dose: / / | 2ª dose: / /
+
+**RESUMO DA ASSISTÊNCIA VENTILATÓRIA**
+
+| | Modalidade | Entrada | Saída | Motivo |
+|---|---|---|---|---|
+| 1 | | / / | / / | |
+| 2 | | / / | / / | |
+| 3 | | / / | / / | |
+| 4 | | / / | / / | |
+| 5 | | / / | / / | |
+| 6 | | / / | / / | |
+| 7 | | / / | / / | |
+| 8 | | / / | / / | |
+| 9 | | / / | / / | |
+| 10 | | / / | / / | |
 
 ### ANEXO 2 - Ficha de monitorização UTIN e UCIN
 
@@ -588,7 +643,67 @@ _Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
 
 ![Figura da página 22](../assets/MANUAL-SESDF-2024-FISIOTERAPIA-UTI-PEDIATRICA-E-NEONATAL/p022-figura-3.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
+_Texto da figura (leitura visual):_
+
+RN de: ______ Leito: ______ RN: ______ VC ideal (4 a 6ml/Kg): ______
+
+[grade: rótulos à esquerda e 8 colunas em branco para registro]
+
+| | | |
+|---|---|---|
+| | Data | |
+| | Horário do atendimento | |
+| | Fisioterapeuta | |
+| | IG corrigida | |
+| | Peso (último) | |
+| | Dieta | |
+| **Sinais Vitais** | SpO2 | |
+| | FC | |
+| **Drogas** | Sedação | |
+| | DVA | |
+| **Atividade Motora/Neuro** | Tônus | |
+| | Reatividade | |
+| **Aval. Respiratória** | AP | |
+| | DR (L/M/G) | |
+| | Secreção (P/M/G) | TOT |
+| | | **Aspecto** |
+| | | VAS |
+| | | **Aspecto** |
+| **Assistência Ventilatória** | VM/VNI | |
+| | Modo | |
+| | FR prog/real | |
+| | Pinsp | |
+| | PEEP | |
+| | PS | |
+| | Ti | |
+| | Sensibilidade | |
+| | FiO2 | |
+| | Vc | |
+| | MAP | |
+| | Cdyn | |
+| | Rdyn | |
+| | Óxido Nítrico | |
+| | Hora da Extubação | |
+| | CPAP/CAF HOOD/ O2 livre/ CN / AA | Tipo |
+| | | Fluxo |
+| | | FiO2 |
+| | | Pressão |
+| **Interface** | Tamanho | TOT |
+| | | Pronga |
+| | Altura do TOT | RL |
+| | | RX |
+| | Aspecto da narina | |
+| **Posição Canguru (S/N)** | | |
+| **Decúbito** (DD/DLE/DLD/ DV) | | |
+
+**RX:** Data ___/___/___ Aspecto ______
+Data ___/___/___ Aspecto ______
+
+**Gasometria:**
+Data ___/___/___ pH ______ PaO2 ______ PaCO2 ______ HCO3: ______ BE: ______ SaO2 ______
+Data ___/___/___ pH ______ PaO2 ______ PaCO2 ______ HCO3: ______ BE: ______ SaO2 ______
+
+**Observações:** ______
 
 ### ANEXO 3 - Ficha de Admissão em Pediatria
 
@@ -596,7 +711,38 @@ _Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
 
 ![Figura da página 23](../assets/MANUAL-SESDF-2024-FISIOTERAPIA-UTI-PEDIATRICA-E-NEONATAL/p023-figura-4.jpeg)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
+_Texto da figura (leitura visual):_
+
+**FICHA DE MONITORIZAÇAO/ FISIOTERAPIA UTIP**
+
+Paciente: ______ Número do SES: ______
+Leito: ______ Idade: ______ Peso: ______ Data admissão: ____/___/____ Horário admissão: ___:___
+Diagnóstico/ Histórico: ______
+
+| INDICADORES | Data/ Horário | Data/Horário | Data/Horário |
+|---|---|---|---|
+| Intubação/ Início da VM | | | |
+| TOT/RL | | | |
+| Traqueostomia (acrescentar nº TQT) | | | |
+| Extubação Eletiva/ retirada da VM | | | |
+| Extubação não programada | | | |
+| VNI Pós extubação | | | |
+| VNI Preventiva | | | |
+| Intubação Pós VNI preventiva | | | |
+| Motivo da Reintubação | | | |
+| Uso de corticoide pré extubação/Tempo utilizado | ( ) Sim ( ) Não | ( ) Sim ( ) Não | ( ) Sim ( ) Não |
+| Nebulização | ( ) Sim ( ) Não | ( ) Sim ( ) Não | ( ) Sim ( ) Não |
+| Escala de Westley | 1º min:<br>15º min: | 1º min:<br>15º min: | 1º min:<br>15º min: |
+| Momento/ Causa da extubação não programada | | | |
+| Oxigenioterapia | Início- Data/hora: | Data/hora: | Data/hora: |
+
+Functional Status Scale (FSS) DATA: _____/_____/_____
+
+| Domínios | Estado mental | Função sensorial | Comunicação | Função motora | Alimentação | Estado Respiratório | Pontuação total |
+|---|---|---|---|---|---|---|---|
+| Pontuação | | | | | | | |
+
+Data da Alta da UTIP: ___/____/____ Horário: ______ Encaminhado para: ______
 
 ### ANEXO 4 - Ficha de Monitorização UTI Pediátrica
 
@@ -604,7 +750,51 @@ _Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
 
 ![Figura da página 24](../assets/MANUAL-SESDF-2024-FISIOTERAPIA-UTI-PEDIATRICA-E-NEONATAL/p024-figura-5.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
+_Texto da figura (leitura visual):_
+
+**MONITORIZAÇAO** NOME: ______ LEITO_____
+
+[grade: rótulos à esquerda e 9 colunas em branco para registro]
+
+| | |
+|---|---|
+| | **DATA** |
+| **Sinais Vitais** | **Horário** |
+| | Fisioterapeuta |
+| | SpO2 |
+| | EtCO2 |
+| | FC |
+| **Av. Respiratória** | FR |
+| | AP |
+| | DR (BSA 0/1/2) |
+| | Aspecto da Secreção |
+| **As. Ventilatória** | VM/VNI |
+| | Modo |
+| | FR programada/real |
+| | Pinsp/ PS |
+| | PEEP |
+| | Relação I:E |
+| | Ti |
+| | Sens |
+| | FiO2 |
+| | VC |
+| | Vmin |
+| | MAP |
+| | IO/ ISO2 |
+| | REL |
+| **Mec. Respiratória** | Complacência |
+| | Resistência |
+| | Auto Peep |
+| | Ppico |
+| | P Platô |
+| | Pi Max |
+| | Rampa |
+| **Oxigenoterapia** | Cateter N/ Máscara |
+| **TRM** | Tipo |
+| | Carga |
+| | Séries/Repetições |
+
+**Observações:**
 
 ---
 
@@ -617,6 +807,7 @@ _Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
 - OCR utilizado: Não
 - Falhas de leitura: Não
 - Conteúdo parcialmente recuperado: Não
+- Leituras visuais: 5 feitas (4 na Trilha I, em 01/12/2026), nenhuma pendente
 
 ## Status da Conversão
 

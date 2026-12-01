@@ -57,7 +57,7 @@ acesso: publico
 - **Títulos (D11):** o documento não tem sumário; os títulos "N- Título" foram marcados com `###` (marcados à mão; o extrator não os reconheceu), os subitens com `####` e `#####`. Na seção de Procedimento Operacional Padrão, cada POP (I a V) ficou com `####` e os campos do formulário do POP ("1-FINALIDADE:", "2-INDICAÇÃO/CONTRAINDICAÇÃO:" etc.) em negrito, no lugar dos títulos que o extrator criou para cada campo.
 - **Tabelas:** Tabela 1 (parâmetros assistenciais do COFFITO) remontada à mão; as colunas "Ação da Fisioterapia" e "Justificativa" dos POP I, II e III, que no original são duas listas independentes lado a lado (não alinhadas linha a linha), foram lidas coluna por coluna e transcritas numa tabela de uma linha, com um item por linha da célula; o POP III atravessa as páginas 17 e 18. As tabelas dos 10 indicadores foram conferidas uma a uma: nas Tabelas 2 e 4, as linhas finais que passaram para a página seguinte ("Responsável pela tomada de decisão" e "Data de implementação do indicador") foram devolvidas à tabela certa (o extrator as tinha juntado à Tabela 2 em duplicata), e a linha "Propósito/justificativa" da Tabela 10, partida entre as páginas 24 e 25, foi reunida.
 - **Anexo A (Evolução fisioterapêutica padronizada):** é um modelo de evolução com linhas tracejadas, marcas "#" e "-" e campos a preencher; foi transcrito em bloco de texto pré-formatado, linha a linha como no PDF (inclusive as quebras de linha das frases longas), para preservar a disposição e evitar que "#" e "---" virem marcação Markdown.
-- **Figuras:** 10 imagens guardadas em `assets/PROTOCOLO-SESDF-2018-CONDUTA-FISIOTERAPEUTICA-URGENCIA-EMERGENCIA-ADULTO/` (0,6 MB): p. 30 (Anexo B, ICU Mobility Scale, tabela em imagem), p. 31 (Anexo C, fluxograma de VMNI), p. 32 (Anexo D, terapia de expansão pulmonar), p. 33 (Anexo E, duas árvores de terapia de higiene brônquica, em VM e em VE), p. 34 (Anexo F, algoritmo de avaliação para treinamento), p. 35 (Anexo G, níveis de progressão da mobilização), p. 36 (Anexo H, POP de aspiração de vias aéreas artificiais do HBDF), p. 37 (Anexo I, POP de mobilização precoce do HBDF) e p. 38 (Anexo J, ficha de monitorização). Texto de seis delas (p. 31 a 35) transcrito por leitura visual abaixo de cada imagem; as de p. 30, 36, 37 e 38 (tabela e formulários extensos, com mais de 200 palavras) ficaram com a leitura visual pendente para a Trilha I. As fotos dentro do POP de aspiração fazem parte da imagem do formulário.
+- **Figuras:** 10 imagens guardadas em `assets/PROTOCOLO-SESDF-2018-CONDUTA-FISIOTERAPEUTICA-URGENCIA-EMERGENCIA-ADULTO/` (0,6 MB): p. 30 (Anexo B, ICU Mobility Scale, tabela em imagem), p. 31 (Anexo C, fluxograma de VMNI), p. 32 (Anexo D, terapia de expansão pulmonar), p. 33 (Anexo E, duas árvores de terapia de higiene brônquica, em VM e em VE), p. 34 (Anexo F, algoritmo de avaliação para treinamento), p. 35 (Anexo G, níveis de progressão da mobilização), p. 36 (Anexo H, POP de aspiração de vias aéreas artificiais do HBDF), p. 37 (Anexo I, POP de mobilização precoce do HBDF) e p. 38 (Anexo J, ficha de monitorização). Texto de seis delas (p. 31 a 35) transcrito por leitura visual abaixo de cada imagem na conversão; as de p. 30, 36, 37 e 38 (tabela e formulários extensos, com mais de 200 palavras) foram transcritas por leitura visual na Trilha I, em 01/12/2026, lidas da imagem ampliada: 10 leituras visuais no total, nenhuma pendente. No POP de aspiração (p. 36) a numeração das etapas pula de 26 para 28, como no original; as fotos e ilustrações do POP estão indicadas entre colchetes. Na ficha de monitorização (p. 38), imagem de baixa resolução, o texto miúdo abaixo de "VC:" no campo de observações não é legível (provavelmente "(6a8ml/kg)") e ficou marcado assim. As fotos dentro do POP de aspiração fazem parte da imagem do formulário.
 - **Correções manuais depois do extrator:** título da capa reunido; itens de lista e citações partidos reunidos; lista da CID-10 separada em itens; título "12- Regulação/Controle/Avaliação pelo Gestor" separado do texto; referências 1 a 18, que o extrator juntou em blocos, separadas uma por item; dois parágrafos que continuavam na linha da margem (p. 8 e 13) reunidos.
 - **Fidelidade:** grafias do original mantidas, como "não e aplica", "infuenzae", "avalição", "toss.", "reveber", "meia da fala", "artrosplastia", "de do desempenho", "intertegumentar", "extendida", "DASVIAS", "HIGIÊNE BRONQUICA", "ASPIRAÇAÕ", "Taxa de sucesso de VNI" com meta "< 70%", a repetição do Acórdão nº 477 com dois textos e as datas "Seção 1Edição nr 170de 02/09/2016Pág." das referências 10 e 11.
 - **Conferência palavra a palavra:** 7.605 palavras no PDF (sem o rodapé, inclusive o da p. 1, e sem os sublinhados) e 7.604 na transcrição (sem os textos lidos das imagens); 3 faltando e 2 sobrando, explicadas: a chamada de nota "14" colada a "Traduzido" na fonte do Anexo F ("6-22.¹⁴Traduzido de:"), que conta como "14traduzido"; e "oxigenação" (Justificativa do item 05 do POP III), que o texto do PDF tem inteira mas a página corta na borda da célula ("oxigenaç").
@@ -1003,7 +1003,21 @@ Planejamento/observações
 
 ![Figura da página 30](../assets/PROTOCOLO-SESDF-2018-CONDUTA-FISIOTERAPEUTICA-URGENCIA-EMERGENCIA-ADULTO/p030-figura-1.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
+_Texto da figura (leitura visual):_
+
+| | Classificação | Definição |
+|---|---|---|
+| 0 | Nada (deitado no leito) | Rolado passivamente ou exercitado passivamente pela equipe, mas não se movimentando ativamente |
+| 1 | Sentado no leito, exercícios no leito | Qualquer atividade no leito, incluindo rolar, ponte, exercícios ativos, cicloergômetro e exercícios ativo assistidos; sem sair do leito ou sentado à beira do leito |
+| 2 | Transferido passivamente para a cadeira (sem ortostatismo) | Transferência para cadeira por meio de guincho, elevador ou passante, sem ortostatismo ou sem sentar à beira do leito |
+| 3 | Sentado à beira do leito | Pode ser auxiliado pela equipe, mas envolve sentar ativamente à beira do leito e com algum controle de tronco |
+| 4 | Ortostatismo | Sustentação do peso sobre os pés na posição ortostática, com ou sem ajuda. Pode ser considerado o uso do guincho ou prancha ortostática. |
+| 5 | Transferência do leito para cadeira | Ser capaz de dar passos ou arrastar os pés na posição em pé até a cadeira. Isto envolve transferir ativamente o peso de uma perna para outra para ir até a cadeira. Se o paciente já ficou em pé com auxílio de algum equipamento médico, ele deve andar até a cadeira (não aplicável se o paciente é levado por algum equipamento de elevação) |
+| 6 | Marcha estacionária (à beira do leito) | Ser capaz de realizar marcha estacionária erguendo os pés de forma alternada (deve ser capaz de dar no mínimo 4 passos, dois em cada pé), com ou sem auxílio |
+| 7 | Deambular com auxílio de 2 ou mais pessoas | O paciente consegue se distanciar pelo menos 5 metros do leito/ cadeira com auxílio de 2 ou mais pessoas |
+| 8 | Deambular com auxílio de 1 pessoa | O paciente consegue se distanciar pelo menos 5 metros do leito/ cadeira com o auxílio de 1 pessoa |
+| 9 | Deambulação independente com auxílio de um dispositivo de marcha | O paciente consegue se distanciar pelo menos 5 metros do leito/ cadeira com o uso de dispositivos de marcha, mas sem o auxílio de outra pessoa. Em indivíduos cadeirantes, este nível de atividade implica em se locomover com a cadeira de rodas de forma independente por 5 metros para longe do leito/ cadeira. |
+| 10 | Deambulação independente sem auxílio de um dispositivo de marcha | O paciente consegue se distanciar pelo menos 5 metros do leito/ cadeira sem o uso de dispositivos de marcha ou o auxílio de outra pessoa. |
 
 Fonte: Kawaguchi YMF et al. Perme Intensive Care Unit Mobility Score e ICU Mobility Scale: tradução e adaptação cultural para a língua portuguesa falada no Brasil. J Bras Pneumol. 2016;42(6):429-434.
 
@@ -1118,7 +1132,92 @@ Fonte: França EET, et al. Fisioterapia em pacientes críticos adultos: recomend
 
 ![Figura da página 36](../assets/PROTOCOLO-SESDF-2018-CONDUTA-FISIOTERAPEUTICA-URGENCIA-EMERGENCIA-ADULTO/p036-figura-8.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
+_Texto da figura (leitura visual):_
+
+| Procedimento Operacional Padrão (POP) | Nº Doc. | Elaborado por | Aprov. Área | Aprov. Téc. | 1ª Versão | Atualização/ Nº |
+|---|---|---|---|---|---|---|
+| Aspiração de vias aéreas artificiais (sistema aberto) em pacientes com prótese Respiratória (tubo endotraqueal, traqueostomia) | POP.GAM.001 | Equipe Fisioterapia | Elsa Soutinho<br>GAM | Monalisa Barbosa<br>NCIH | 2011 | 22/06/2016<br>3ª Versão |
+
+[logotipo do HBDF no canto superior direito]
+
+| Nº | Etapas do procedimento/tarefa | Responsável |
+|---|---|---|
+| 1 | Reunir os materiais e equipamentos necessários conforme quadro 1 | Médico, enfermeiro, fisioterapeuta e técnico de enfermagem |
+| 2 | Higienizar as mãos com álcool a 70%. | |
+| 3 | Colocar a paramentação na seguinte ordem: Avental, máscara, óculos e luvas de procedimento não estéril | |
+| 4 | Posicionar o paciente em fowler ou semi-fowler se for indicado | |
+| 5 | Interromper a dieta enteral se for o caso | |
+| 6 | Testar o sistema de vácuo. Abrir a embalagem da sonda exteriorizando apenas a parte que será conectada ao silicone. Conectá-la a extensão de silicone | |
+| 7 | Retrar as luvas e higienizar as mãos com álcool a 70% | |
+| 8 | Abrir um pacote de gazes e colocar -lo sobre tórax do paciente. | |
+| 9 | Calçar as luvas de procedimento estéril e colocar a embalagem da luva sobre o paciente/ superfície de apoio. E manter a mão dominante livre | |
+| 10 | Realizar a hiperoxigenação do paciente por aproximadamente 2 minutos (dobrar o valor do O2 em L/min ou FiO2 = 100% quando em ventilador mecânico) | |
+| 11 | Segurar com a mão não dominante a sonda dentro da embalagem | |
+| 12 | Retrar a sonda da embalagem com a mão dominante | |
+| 13 | Colocar a embalagem da sonda sobre a bandeja/superfície de apoio | |
+| 14 | Desconectar o circuito de ventilação da prótese respiratória com a mão não dominante | |
+| 15 | Apoiar o circuito do ventilador sobre a gaze no tórax do paciente ou mante-lo suspenso sem contato com superfícies contaminadas | |
+| 16 | Clampear a extensão de silicone com a mão não dominante | |
+| 17 | Introduzir a sonda de aspiração no tubo com a mão dominante até a carina e retraí-la mais ou menos 1 cm | |
+| 18 | Proceder a aspiração com movimentos rotatórios retirando a sonda com os dedos indicadores e polegar e simultaneamente desclampeando o silicone com a mão não dominante. Permanecer aspirando por 10 a 15' | |
+| 19 | Repetir o procedimento se necessário | |
+| 20 | Reconectar o circuito do ventilador à prótese com a mão não dominante | |
+| 21 | Remover com uma gaze o excesso de secreção da sonda se necessário | |
+| 22 | Aspirar o nariz e na sequência a boca | |
+| 23 | Desconectar a sonda da extensão de silicone e desprezá-la no resíduo do paciente ou sobre a embalagem da luva | |
+| 24 | Aspirar água destilada/ potável pela extensão de silicone para remover o excesso de secreção no lúmen | |
+| 25 | Proteger a extremidade do silicone com a embalagem da sonda utilizando a mão não dominante | |
+| 26 | Fechar o sistema de vácuo com a mão não dominante | |
+| 28 | Recolher o material utilizado e desprezar no resíduo do paciente | |
+| 29 | Retrar as luvas e higienizar as mãos com álcool a 70% ou água e sabão | |
+| 30 | Ajustar os parâmetros do ventilador (fisioterapeuta, enfermeiro, médico) | |
+| 31 | Reiniciar a administração da dieta enteral | |
+| 32 | Desparamentar-se nesta sequência: luvas, óculos, máscara e avental | |
+| 33 | Higienizar as mãos com álcool a 70% ou água e sabão | |
+| 34 | Fazer a anotação no prontuário do paciente | |
+
+**Gerenciamento Visual (GV)**
+
+**QUADRO 1**
+
+Material necessário para o procedimento:
+- Fonte de oxigênio;
+- Bandeja;
+- Vácuo canalizado ou aspirador portátil;
+- Frasco de Aspiração;
+- 2 Sondas de aspiração - Número da sonda = (nº Tubo orotraqueal/traqueostomia x 2);
+- Extensão de silicone esterilizada (látex);
+- 2 ampolas de 10 ml água destilada ou água potável e 2 ampolas de SF 0,9%;
+- EPIs: Luvas de procedimento estéril e não estéril, gorro, capote, máscara descartável e óculos protetor;
+- Gaze estéril - 2 pacotes ;
+
+- [foto] Manter sonda clampeada ao introduzir na prótese
+- [desenho] Introduzir a sonda de 8 à 10 cm
+- [ilustrações numeradas 1 a 4] Sequência de Paramentação
+- [ilustrações numeradas 1 a 5] Sequência de Desparamentação
+
+**Micro-diferenças \***
+
+| Nº Etapa | Descrição da Diferença |
+|---|---|
+| 4 | Se não houver risco de contato com pele não íntegra secreções e excreções do paciente, NÃO há necessidade de utilizar luvas, apenas realizar higiene das mãos com álcool a 70% ou Precauções de Contato |
+| 6 | Se o fisioterapeuta for o executante, solicitar para a equipe de enfermagem a interrupção da dieta. Quando o processo finalizar, o profissional deve comunicar a enfermagem para fornecer a dieta novamente. |
+| 19 | Se secreção estiver espessa, aspirar com seringa de 20ml, soro fisiológico a 0,9% e instilar através da prótese para fluidificar a secreção |
+| 20 | Se houver necessidade de utilizar o ressuscitador manual (AMBU), uma segunda pessoa poderá ser acionada para auxiliar |
+| 29 | Se houver necessidade de reposicionar o paciente tendo risco de contato com fluidos corpóreos ou paciente em precaução de contato, calçar um par de luvas de procedimentos não estéril |
+| 30 | Usar luvas de procedimento não estéril se o paciente estiver em Precauções de contato.Se paciente dessaturar após o procedimento, manter oxigenação elevada até normalização do quadro. |
+
+**Divergências e Ações Corretivas Padronizadas**
+
+| Descrição | Ação Corretiva |
+|---|---|
+| Sangramento de vias aéreas | Interromper o procedimento e comunicar o médico |
+| Vômito durante o procedimento | Interromper o procedimento, virar a cabeça do paciente para o lado esquerdo até que o episódio tenha acabado. Reavaliar o paciente e comunicar o médico, se necessário |
+| Paciente com diagnóstico de fratura de base do crânio | Cuidado com estabilização cervical. Aspirar somente após discussão clínica |
+
+**Documentos Relacionados**
+
+**Áreas Envolvidas**
 
 ### ANEXO I
 
@@ -1128,7 +1227,69 @@ _Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
 
 ![Figura da página 37](../assets/PROTOCOLO-SESDF-2018-CONDUTA-FISIOTERAPEUTICA-URGENCIA-EMERGENCIA-ADULTO/p037-figura-9.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
+_Texto da figura (leitura visual):_
+
+| Procedimento Operacional Padrão (POP) | Nº Doc. | Padrão Quali | Aprov. Área | Aprov. Téc. | 1ª Versão | Atualização/ Nº |
+|---|---|---|---|---|---|---|
+| Mobilização Precoce | POP.GEMEC.004 | COP | ORIGINAL ASSINADO<br>Suzy Galdino Santos<br>GEMEC | ORIGINAL ASSINADO<br>Luciana Tavernard<br>NMFR | 29/01/2015 | 29/01/2015<br>1ª Versão |
+
+[logotipo do HBDF no canto superior direito]
+
+| Nº | Etapas do procedimento/tarefa | Responsável |
+|---|---|---|
+| 1 | Traçar os objetivos da intervenção fisioterápica conforme o nível funcional prévio do paciente de acordo com a pontuação na IMS (quadro 1). | Fisioterapeuta |
+| 2 | Avaliar a presença de contraindicações para a interveção fisioterápica (quadro 2). | |
+| 3 | Proceder à avaliação/ intervenção caso não haja nenhuma contraindicação. | |
+| 4 | Avaliar diariamente o nível de consciência (capacidade de obedecer a 5 comandos: abrir/ fechar os olhos, olhar o examinador, realizar protusão da língua, mover a cabeça, elevar as sobrancelhas). | |
+| 5 | Avaliar diariamente a função muscular por meio do MRC (quadro 3). | |
+| 6 | Estabelecer a conduta de acordo com a avaliação e conforme o organograma dos níveis de progressão da mobilização do doente crítico (figura 1). | |
+| 7 | Monitorizar as variáveis cardiopulmonares (PA, FC, SpO2, FR) durante e após o atendimento. | |
+| 8 | Registrar no prontuário o nível de atividade realizada conforme os itens da escala IMS. | |
+
+**Gerenciamento Visual (GV)**
+
+**Quadro 1**
+
+**ICU Mobility Scale (IMS)**
+
+| | Classification | Aplicação prática |
+|---|---|---|
+| 0 | Nothing (lying in bed) | Exercício passivo |
+| 1 | Sitting in bed, exercises in bed | Exercício ativo no leito (exclui sedestação) |
+| 2 | Passively moved to chair (no standing) | Sedestação passiva |
+| 3 | Sitting over de edge of bed | Sedestação ativo-assistida ou ativa |
+| 4 | Standing | Ortostatismo ativo-assistido ou ativo |
+| 5 | Transferring bed to chair | Transferência ativa da cama para cadeira, inclui descarga de peso |
+| 6 | Marching on spot (at bedside) | Marcha estática, com ou sem apoio |
+| 7 | Walking with assistance of 2 or more people | Deambulação com assistência bilateral (mínimo 5 metros) |
+| 8 | Walking with assistance of 1 person | Deambulação com assistência unilateral (mínimo 5 metros) |
+| 9 | Walking independently with a gait aid | Deambulação independente com auxílio de marcha (mínimo 5 metros. Para cadeirante, considerar capacidade de auto-impulsão) |
+| 10 | Walking independently without a gait aid | Deambulação independente |
+
+Fonte: adaptado de C. Hodgson et al/ Heart and Lung (2014) 19-24.
+
+Demais anexos na próxima página
+
+**Micro-diferenças \***
+
+| Nº Etapa | Descrição da Diferença |
+|---|---|
+| 6 | Caso não seja possível a progressão da atividade, manter no mesmo nível. Pode ser necessário o retorno ao nível anterior, dependendo da evolução do paciente. |
+| 8 | Se for o caso, relatar no prontuário os motivos pelos quais os procedimentos foram interrompidos ou não foram seguidos. |
+
+**Divergências e Ações Corretivas Padronizadas**
+
+| Descrição | Ação Corretiva |
+|---|---|
+| Contraindicação à fisioterapia motora | Manter vigilância diária quanto à correção do parâmetro impeditivo para que seja iniciada a mobilização precoce. |
+
+**Documentos Relacionados**
+
+- Hodgson et al. Feasibility and inter-rater reliability of the ICU Mobility Scale, 2014.
+- Nordon-Craft et al. Intensive care unit-acquired weakness: implications for physical therapist management, 2012.
+- França et al. Fisioterapia em pacientes críticos adultos: recomendações do departamento de março/2012. fisioterapia da Associação de Medicina Intensiva Brasileira, 2012.
+
+**Áreas envolvidas**
 
 ### ANEXO J FICHA DE MONITORIZAÇÃO
 
@@ -1136,7 +1297,62 @@ _Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
 
 ![Figura da página 38](../assets/PROTOCOLO-SESDF-2018-CONDUTA-FISIOTERAPEUTICA-URGENCIA-EMERGENCIA-ADULTO/p038-figura-10.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
+_Texto da figura (leitura visual):_
+
+[logotipo do GDF à esquerda; símbolo com caduceu à direita]
+
+**HOSPITAL DE BASE DO DISTRITO FEDERAL**
+**GERÊNCIA DE EMERGÊNCIA CNCV**
+**Fisioterapia - Monitorização**
+
+- **Nome:** ______ LEITO____
+- Sexo: ( ) F ( ) M **DN:** ___/___/_____ **SES:** ______ **Adm:** ___/___/_____ PaO2 ideal: ______
+- **Hipótese Diagnóstica:** ______
+- Comorbidades: ( ) DPOC ( ) HAS ( ) DM ( ) ICC ( ) DAC ( ) IRC ( ) outras ______
+- TOT: ___/___/_____ Motivo TOT: ( ) RNC ( ) IRpA/I ( ) IRpA/II ( ) proteção VA ( ) outro ______
+- IMS prévio: ______ admissão: ______ alta: ______
+
+[grade: rótulos à esquerda e 8 colunas em branco para registro]
+
+| | |
+|---|---|
+| | Fisioterapeuta |
+| | Data |
+| | Horário |
+| | Nível consciência |
+| | Restrito ao leito S/N |
+| | MRC |
+| | IMS |
+| | Pressão cuff |
+| SINAIS VITAIS | FC |
+| | PAM |
+| | SpO₂ |
+| | HDN/drogas |
+| VENTILAÇÃO | Dias TOT |
+| | Modo |
+| | PI/PSV/VC |
+| | VC exp |
+| | volume min |
+| | FRr/ FRp |
+| | I:E |
+| | Fluxo/ Ti |
+| | PEEP |
+| | FiO₂ |
+| MECÂNICA | P pico |
+| | P platô |
+| | dP |
+| | Cst |
+| | Rst |
+| GASOMETRIA | pH |
+| | PaO2 |
+| | PCO₂ |
+| | SaO2 |
+| | HCO3 |
+| | BE |
+| | Lactato |
+| | PaO₂/ FiO₂ |
+| | VE40 |
+| OBSERVAÇÕES | RL:<br>Nº TOT/TQT:<br>PI:<br>VC:<br>[texto miúdo ilegível na imagem, provavelmente "(6a8ml/kg)"] |
 
 ---
 
@@ -1149,6 +1365,7 @@ _Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
 - OCR utilizado: Não
 - Falhas de leitura: Não
 - Conteúdo parcialmente recuperado: Não
+- Leituras visuais: 10 feitas (4 na Trilha I, em 01/12/2026), nenhuma pendente
 
 ## Status da Conversão
 

@@ -4,13 +4,23 @@
 Uso:
     python3 ferramentas/onda6_sei.py <arquivo.pdf> <saida_corpo.md> [--relatorio]
 
+As linhas retiradas (cabeçalho e rodapé de impressão) ficam em <saida_corpo.md>.removidos e
+saem também do PDF na conferência.
+
 Gera o corpo (Seção 4 da skill de transcrição) e confere palavra a palavra com o PDF.
 Família: documentos do SEI-GDF abertos no visualizador do SEI e impressos pelo Chrome
 (producer "Skia/PDF"). Regras:
+- cabeçalho e rodapé de impressão do Chrome saem do corpo: na faixa de cima (linha que termina
+  até 27 pt do topo), a data e hora ("11/11/2019", "01/12/2026 10:22", "1/12/26, 10:22 AM") e,
+  na mesma página, o título da página ao lado dela; na faixa de baixo (linha que começa a menos
+  de 30 pt do pé), o endereço ("https://…", "file://…", "about:blank") e o contador "n/N".
+  O texto do documento do SEI (brasão, cabeçalho institucional, assinaturas, conferência de
+  autenticidade, rodapé do SEI) não é tocado;
 - linhas visuais: trechos na mesma altura (±2 pt) formam uma linha; trechos a mais de 60 pt
   de distância na mesma altura viram linhas separadas (ex.: número da nota e data);
 - parágrafo novo quando o espaço entre linhas passa de 3 pt, quando a linha começa por
-  numeração (1., 5.3.1.), por marcador de lista (quadradinho desenhado de ~2 pt), quando
+  numeração (1., 5.3.1.), por marcador de lista (quadrado ou bolinha desenhados, de 1 a 4,5 pt,
+  quase tão largos quanto altos, à esquerda do começo da linha e na altura dela), quando
   divide a mesma altura com a linha anterior ou quando é centralizada e não alinhada à
   esquerda com a anterior (o bloco de assinaturas do SEI é alinhado à esquerda no meio da
   página); nos demais casos a linha continua o parágrafo, com espaço (sem espaço depois de
@@ -73,12 +83,32 @@ def visual_lines(page):
 
 
 def bullets(page):
-    ys = []
+    """Marcadores de lista desenhados: quadrados ou bolinhas de 1 a 4,5 pt (o SEI usa 2,1 a 3,75 pt)."""
+    out = []
     for d in page.get_drawings():
         rc = d['rect']
-        if rc.width < 3.5 and rc.height < 3.5 and rc.width > 0.8:
-            ys.append((rc.y0 + rc.y1) / 2)
-    return ys
+        if 1.0 <= rc.width <= 4.5 and 1.0 <= rc.height <= 4.5 and abs(rc.width - rc.height) <= 0.8:
+            out.append(rc)
+    return out
+
+
+DATA_HORA = re.compile(r'^\d{1,2}/\d{1,2}/\d{2,4}(,?\s+\d{1,2}:\d{2}(:\d{2})?(\s*[AaPp]\.?\s?[Mm]\.?)?)?$')
+ENDERECO = re.compile(r'^(https?://|file://|about:blank)')
+CONTADOR = re.compile(r'^\d+\s*/\s*\d+$')
+
+
+def chrome_hf(lines, H):
+    """Linhas do cabeçalho e do rodapé de impressão do Chrome (data e hora, título, endereço, n/N)."""
+    top = [ln for ln in lines if ln['y1'] <= 27]
+    bot = [ln for ln in lines if ln['y0'] >= H - 30]
+    out = []
+    if any(DATA_HORA.match(ln['text']) for ln in top):
+        out += top  # a data e o título da página, lado a lado na faixa de cima
+    out += [ln for ln in bot if ENDERECO.match(ln['text']) or CONTADOR.match(ln['text'])]
+    return out
+
+
+REMOVED = []
 
 
 def extract(pdf):
@@ -88,11 +118,15 @@ def extract(pdf):
     right = 560
     for pno, page in enumerate(doc):
         lines = visual_lines(page)
+        hf = chrome_hf(lines, page.rect.height)
+        REMOVED.extend(ln['text'] for ln in hf)
+        lines = [ln for ln in lines if not any(ln is x for x in hf)]
         bys = bullets(page)
         prev = None
         for ln in lines:
             t = ln['text']
-            is_bullet = any(ln['y0'] - 1 <= by <= ln['y1'] + 1 for by in bys)
+            is_bullet = any(ln['y0'] - 1 <= (b.y0 + b.y1) / 2 <= ln['y1'] + 1 and b.x1 <= ln['x0'] + 1 and ln['x0'] - b.x1 < 30
+                            for b in bys)
             num = NUM.match(t + ' ')
             centered = ln['x0'] > left + 80 and (ln['x1'] < right - 40)
             heading = None
@@ -145,7 +179,7 @@ def words(s):
 def conferir(doc, md):
     pdf_txt = ' '.join(p.get_text() for p in doc)
     plain = re.sub(r'^#+ |^- ', '', md, flags=re.M)
-    a, b = words(pdf_txt), words(plain)
+    a, b = words(pdf_txt) - words(' '.join(REMOVED)), words(plain)
     falta = a - b
     sobra = b - a
     return sum(a.values()), falta, sobra
@@ -155,7 +189,9 @@ if __name__ == '__main__':
     pdf, out = sys.argv[1], sys.argv[2]
     md, doc = extract(pdf)
     open(out, 'w', encoding='utf-8').write(md)
+    open(out + '.removidos', 'w', encoding='utf-8').write('\n'.join(REMOVED) + '\n')
     n, falta, sobra = conferir(doc, md)
-    print(f'paginas={doc.page_count} palavras_pdf={n} faltando={sum(falta.values())} sobrando={sum(sobra.values())}')
+    print(f'paginas={doc.page_count} palavras_pdf={n} faltando={sum(falta.values())} sobrando={sum(sobra.values())} '
+          f'cabecalho_rodape_retirados={len(REMOVED)}')
     if falta: print('faltando:', dict(falta.most_common(20)))
     if sobra: print('sobrando:', dict(sobra.most_common(20)))

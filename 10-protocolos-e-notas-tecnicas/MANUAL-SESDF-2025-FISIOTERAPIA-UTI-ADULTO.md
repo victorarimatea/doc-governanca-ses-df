@@ -57,7 +57,7 @@ acesso: publico
 - **Sumário e lista de quadros (D3):** convertidos em tabelas Item | Página (PDF), com âncoras para os títulos existentes; o item "4. ANEXOS" do Sumário não tem título correspondente no corpo (o documento passa direto ao "ANEXO 1") e ficou sem âncora. A lista de quadros indica as páginas 11 e 12 para os Quadros 1 e 2, que no PDF começam nas páginas 9 e 11; os números foram mantidos como estão.
 - **Tabelas:** Quadro 1 (atribuições do fisioterapeuta, páginas 9 e 10, unido numa tabela); Quadro 2 (códigos SIGTAP, páginas 11 e 12, unido numa tabela, com a linha do código 0302050035, partida entre as páginas, reunida numa só); 11 fichas de indicadores (páginas 12 a 18), cada uma numa tabela de duas colunas com o nome do indicador no cabeçalho; e o Quadro 14 do Anexo 2 (efeitos adversos da mobilização precoce), com os itens de cada célula separados por `<br>`. Nas fórmulas dos indicadores, o numerador (sublinhado no original) vem antes do denominador, na mesma célula, separados por espaço.
 - **Correções manuais depois do extrator:** lista de abreviaturas separada em uma sigla por linha (o extrator a juntou num parágrafo); itens de lista partidos na quebra de linha reunidos; parágrafo partido na quebra das páginas 5 e 6 reunido; "Passagem de plantão" separado da frase seguinte; referência 6, partida entre páginas, reunida; Quadro 2 separado do Quadro 1 (o extrator juntou as duas tabelas por terem três colunas) e colocado depois da frase e da legenda que o apresentam; as 11 fichas de indicadores montadas de novo a partir das páginas, porque o extrator misturou linhas de fichas vizinhas e deixou parte delas como texto corrido; rótulos partidos pela largura da coluna reunidos ("implementaç"/"ão" e "Implementaçã"/"o" → "implementação"/"Implementação", regra 13 do §WORD).
-- **Figuras:** 1 imagem guardada — o formulário "Monitorização - Fisioterapia" do Anexo 1 (página 21), em `assets/MANUAL-SESDF-2025-FISIOTERAPIA-UTI-ADULTO/p021-figura-1.png` (10 KB). É um formulário inteiro em imagem; a leitura visual do texto fica pendente para a Trilha I. Ficou de fora o brasão do GDF no topo da capa.
+- **Figuras:** 1 imagem guardada — o formulário "Monitorização - Fisioterapia" do Anexo 1 (página 21), em `assets/MANUAL-SESDF-2025-FISIOTERAPIA-UTI-ADULTO/p021-figura-1.png` (10 KB). É um formulário inteiro em imagem; o texto foi transcrito por leitura visual na Trilha I, em 01/12/2026, abaixo da imagem (lido da página renderizada em 220 dpi, porque a imagem tem fundo transparente; campos em branco indicados entre colchetes; fora da conferência). 1 leitura visual feita, nenhuma pendente. Ficou de fora o brasão do GDF no topo da capa.
 - **Conferência palavra a palavra:** 4.597 palavras no PDF (sem o rodapé), nenhuma palavra do PDF ausente da transcrição salvo as partes de "implementação" partidas pela largura da coluna nas fichas de indicadores ("implementaçã" ×9, "o" ×9, "implementaç" ×1 e "ão" ×1 faltando), que aparecem reunidas como "implementação" (×10 sobrando). Nenhuma outra diferença.
 
 ---
@@ -556,7 +556,72 @@ Indicadores:
 
 ![Anexo 1 — Monitorização - Fisioterapia](../assets/MANUAL-SESDF-2025-FISIOTERAPIA-UTI-ADULTO/p021-figura-1.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
+_Texto da figura (leitura visual):_
+
+**MONITORIZAÇÃO - FISIOTERAPIA**
+
+- **Paciente:** ______ **Leito:** ______
+- **Idade:** ______ **Data Nasc.:** ______ **PaO2 Ideal:** ______ **Peso Ideal:** ______
+- **Admissão:** ______ **TOT:** ______ **Nível Fix:** ______ **TQT:** ______ **VC Ideal:** ______
+- **Diagnóstico** ______
+
+| **Função Motora** | | **Acamado** | **Sedestação** | **Ortostatismo** | **Deambulação > 10 passos** | **Deambulação > 25 m** | **Deambulação > 100 m** |
+|---|---|---|---|---|---|---|---|
+| | **Pré-internação** | | | | | | |
+| | **Avaliação (24 horas)** | | | | | | |
+| | **Alta da UTI** | | | | | | |
+
+[grade: rótulos à esquerda e 12 colunas em branco para registro]
+
+| | |
+|---|---|
+| **DATA** | |
+| **HORA** | |
+| **ECGLASGOW / RASS** | |
+| **MODO VM / Suporte O2** | |
+| **Pinsp** | |
+| **PSV** | |
+| **VCinsp** | |
+| **VCexp** | |
+| **VM** | |
+| **FRr/FRp** | |
+| **I : E** | |
+| **Fluxo insp / T insp** | |
+| **O2 (FiO2) / (L/MIN)** | |
+| **PEEP** | |
+| **SpO2** | |
+| **Sinais Vitais** | **FC** |
+| | **FR** |
+| | **PA** |
+| | **Temp.** |
+| **Mecânica** | **P pico** |
+| | **P platô** |
+| | **Raw** |
+| | **Cest** |
+| **Pressão de *cuff*** | |
+| **Gasometria** | **pH** |
+| | **PaO2** |
+| | **PaCO2** |
+| | **HCO3** |
+| | **BE** |
+| | **SaO2** |
+| **Desmame** | **PaO2/FiO2** |
+| | **IToBBin** |
+| | **Pins/Pexp** |
+| | **Cuff Leak** |
+| **Drogas** | **Vasoativas** |
+| | **Sedação / Analgesia** |
+| **Hemograma** | **Leucócitos** |
+| | **Plaquetas** |
+| | **Bastões** |
+| **MRC (FORÇA MUSCULAR)** | **MSD** |
+| | **MSE** |
+| | **MID** |
+| | **MIE** |
+| | **MRC TOTAL** |
+| **Nível de Atividade Motora** | **Nível de Atividade Atual** |
+| | **Meta do Plantão** |
+| | **Nível de Assistência** |
 
 ### ANEXO 2 – Efeitos adversos da mobilização precoce
 
@@ -581,7 +646,8 @@ Fonte: (FERREIRA,2023; ROCH 2023)²²,²³
 - OCR utilizado: Não
 - Falhas de leitura: Não
 - Conteúdo parcialmente recuperado: Não
+- Leituras visuais: 1 feita (na Trilha I, em 01/12/2026), nenhuma pendente
 
 ## Status da Conversão
 
-**Conversão Completa**
+**Conversão Revisada**

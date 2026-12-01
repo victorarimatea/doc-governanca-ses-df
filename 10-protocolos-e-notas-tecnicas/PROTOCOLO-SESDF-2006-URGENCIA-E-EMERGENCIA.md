@@ -59,7 +59,7 @@ acesso: publico
 - **Hifenização tipográfica desfeita:** o livro é diagramado com divisão silábica no fim da linha. Foram reunidas 172 palavras partidas ("Toxico- lógica" → "Toxicológica", "zigomá- tica" → "zigomática"); em 18 casos o hífen é real e ficou sem o espaço ("ultra-som", "órgão-alvo", "contra-indicado", "pode-se"); 7 casos ambíguos ficaram como no PDF ("Diálise- em", "HIV- positivos", "motor- inicialmente", "miorrelaxante- rocurônio", "naloxona- flumazenil", "Flúor- quinolona", "gastro- intestinais"). Hífens partidos dentro das tabelas seguiram a mesma regra.
 - **Símbolos:** as setas da fonte Wingdings, que o PDF entrega como letras (Æ, Î = ➔; Ç = ↑; È = ↓) e o marcador \x83 (▪), foram trocados pelo símbolo desenhado; letras gregas e sinais da fonte Symbol vieram corretos. Índices e expoentes (O₂, mm³, 21st) ficaram como `<sub>` e `<sup>`.
 - **Fluxogramas desenhados no PDF:** 195 fluxogramas (e quadros com caixas ligadas) foram recortados da página em 200 dpi, em tons de cinza, e guardados como `pNNN-figura-N.png` (17 MB no total, com as imagens embutidas). O texto das caixas, que é texto do próprio PDF, ficou abaixo de cada recorte, em lista, uma caixa por item, na ordem de leitura da página (de cima para baixo, da esquerda para a direita), com os rótulos das setas (Sim, Não) onde aparecem. As ligações entre as caixas (para onde cada seta aponta) não foram transcritas: a lista não reproduz o caminho do fluxo, que deve ser lido no recorte; em páginas com caixas sobrepostas (ex.: dengue, página 249) a ordem dos itens é irregular. Essa leitura do fluxo fica pendente (Trilha I).
-- **Imagens embutidas:** 34 imagens (fluxogramas e tabelas colados como figura, uma ilustração dos graus de trauma renal), guardadas no formato original. Leitura visual feita em 27, em lista ou tabela abaixo da imagem (fora da conferência). Pendentes (Trilha I), por terem texto extenso: páginas 273 (2 imagens, fluxo da Declaração de Óbito), 278 (2, texto sobre catecolaminas e vasodilatadores), 281 (2, tabelas de antiarrítmicos e analgésicos) e 283 (1, tabela de relaxantes neuromusculares). Nas imagens das páginas 220, 273 e 278 o recorte do original corta parte do texto. As tabelas das páginas 258 e 271 não têm cabeçalho na imagem (a primeira linha ocupa o cabeçalho do Markdown).
+- **Imagens embutidas:** 34 imagens (fluxogramas e tabelas colados como figura, uma ilustração dos graus de trauma renal), guardadas no formato original. Leitura visual feita nas 34, em lista ou tabela abaixo da imagem (fora da conferência): 27 na conversão e 7 na Trilha I, em 01/12/2026 — páginas 273 (2 imagens, fluxo da Declaração de Óbito), 278 (2, texto sobre catecolaminas e vasodilatadores), 281 (2, tabelas de antiarrítmicos e analgésicos, com cada dose conferida duas vezes contra a imagem ampliada) e 283 (1, tabela de relaxantes neuromusculares, idem). Nenhuma leitura visual de imagem embutida pendente. Na imagem da página 220 o recorte do original corta parte do texto. Na página 273, conferida contra o PDF, o título "Procedimentos relativos à Declaração de Óbito" está partido entre as duas imagens, e a última linha de três caixas sai com a parte de baixo cortada dentro da própria imagem embutida (a página não tem outra versão do texto, nem texto do PDF por baixo): essas linhas foram lidas pelo que aparece e marcadas `[trecho cortado no original]`. As duas imagens da página 278 estão completas (a última linha da segunda encosta na borda, mas é legível). Na tabela de relaxantes neuromusculares, a dose de manutenção do rocurônio está impressa "0,3 0,6 mg/kg/h", sem o "a", e foi mantida assim. As tabelas das páginas 258 e 271 não têm cabeçalho na imagem (a primeira linha ocupa o cabeçalho do Markdown).
 - **Correções manuais depois do extrator:** página 249 (dengue), texto de caixas sobrepostas reunido ("< 50.000/mm³, avaliar a indicação de transfusão…", chamadas ¹ e ²); página 231, título "HIPERCALEMIA - III" e cabeçalho da tabela; página 275, "Compuls Especializado" (texto sobreposto no PDF); página 217, expoente de "UI/m²". Textos impressos duas vezes no PDF (ex.: "Não se Não se recomenda recomenda", página 275) foram mantidos.
 - **Conferência palavra a palavra:** 56.782 palavras no PDF (sem cabeçalho e números de página). Depois de descontar as 172 junções da hifenização (344 partes faltando e 172 palavras sobrando, cada uma a soma de duas partes), restam 20 faltando e 24 sobrando, todas explicadas: 12 são as setas Wingdings trocadas por símbolos ("æ" 5, "î" 4, "è" 1, "çtrabalho" e "ætratamento"); as outras vêm da marcação de índices e expoentes ("O₂", "TPSVˢ", "15μg", "1ᵃˢ", "21ˢᵗ"), que o PDF entrega ora colados, ora separados. O texto das imagens embutidas fica fora da conferência; o texto dos fluxogramas desenhados entra, porque é texto do PDF.
 
@@ -11532,13 +11532,39 @@ Coletar amostras de sangue e urina (deve ser aproveitado o material colhido para
 
 ![Imagem da página 273](../assets/PROTOCOLO-SESDF-2006-URGENCIA-E-EMERGENCIA/p273-figura-1.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I] (fluxograma "Procedimentos relativos à Declaração de Óbito" (cortado na imagem), com observações)
+_Texto da figura (leitura visual):_
+
+**…cedimentos relativos à Declaração de Óbito** [título partido entre as duas imagens da página: "Proce" está na imagem seguinte; título completo: "Procedimentos relativos à Declaração de Óbito"]
+
+- Óbito em casa
+  → Declaração de óbito assinada pelo médico assistente
+  - Sim: → Providências para o sepultamento
+  - Não: → Familiares/comunidade faz o boletim de ocorrência policial na Delegacia de Polícia Circunscricional
+
+- Paciente não identificado que deu entrada no hospital sem vida ou vivo foi reanimado tendo ido a óbito.
+  → Deverá ser submetido a exame físico pelo clínico ou pediatra de plantão (de acordo com a faixa estaria estimada), que preencherá o relatório médico e encaminhará para Anatomia Patológica [trecho cortado no original]
+  → Evidência de morte violenta ou suspeita?
+  - Não: → A Anatomia Patológica faz contato com o Instituto de Identificação da Polícia Civil do Distrito Federal [trecho cortado no original] → Se após 15 dias não se conseguir a identificação, o patologista fornecerá a Declaração de Óbito visando providências administrativas para a autorização do sepultamento [trecho cortado no original]
+  - Sim: → Comunicar ao plantão policial ou delegacia de polícia → IML
+
+Observações:
+1. É obrigatória a necropsia em caso de óbito com febre nos últimos 10 dias, sem causa esclarecida e com suspeita de doença que consta da Lista de Notificação Compulsória, independente da autorização familiar.
+2. Declaração de Óbito é parte integrante da assistência médica, conforme Resolução CFM nº1799/2005.
+3. Alguns procedimentos serão revisados e alterados após a criação do Serviço de Verificação de Óbitos do Distrito Federal.
 
 > [Imagem identificada na página 273]
 
 ![Imagem da página 273](../assets/PROTOCOLO-SESDF-2006-URGENCIA-E-EMERGENCIA/p273-figura-2.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I] (continuação do fluxograma da Declaração de Óbito (cortado na imagem))
+_Texto da figura (leitura visual):_
+
+**Proce…** [início do título "Procedimentos relativos à Declaração de Óbito", que continua na imagem anterior]
+
+- Paciente identificado que deu entrada no hospital sem vida ou vivo e foi reanimado tendo ido a óbito.
+  → O médico assistente clínico ou pediatra de plantão (de acordo com a faixa estaria estimada) faz um exame físico e preenche o relatório medico.
+  → Evidência de morte violenta ou suspeita?
+  - Sim: → Comunicar ao plantão policial ou delegacia de polícia → IML
+  - Não: → O médico assistente deve:<br>Conceder a declaração de óbito baseado em relatório médico ou no prontuário médico (caso o paciente possua);<br>Na ausência dos documentos supracitados, solicitar a necropsia à Anatomia Patológica do hospital. Deverá tentar obter o consentimento por escrito dos familiares. Caso os familiares se neguem a autorizar a necropsia e desejem a declaração de óbito, caberá ao médico assistente ou substituto fornece-la como "morte súbita sem assistência médica". Contudo, **deverá esclarecer aos familiares** que esta *causa mortis* gera implicações tais quais – transtornos no recebimento de seguros e na quitação de débitos do sistema habitacional (poderá ou não ocorrer o recebimento do seguro ou a quitação).
 
 <!-- página 274 do PDF -->
 
@@ -11696,13 +11722,33 @@ O primeiro atendimento ao trabalhador vitima de acidente de trabalho com exposi�
 
 ![Imagem da página 278](../assets/PROTOCOLO-SESDF-2006-URGENCIA-E-EMERGENCIA/p278-figura-2.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I] (texto "CATECOLAMINAS", noradrenalina e dopamina)
+_Texto da figura (leitura visual):_
+
+| I | **CATECOLAMINAS:** |
+|---|---|
+| | As catecolaminas têm seus efeitos mediados por sua ação em diferentes receptores. A tabela 1 faz um resumo das ações dos receptores e a tabela 2 resume a atividade de cada catecolamina nos diferentes receptores. As doses, diluições e apresentações das catecolaminas estão resumidas na tabela 3 |
+| a) | **Noradrenalina** |
+| | Pode ser utilizada como vasopressor inicial no choque séptico. Comparada à dopamina, a noradrenalina, aumenta mais consistentemente a pressão arterial com menor efeito sobre o índice cardíaco. Apresenta perfil semelhante sobre a perfusão esplâncnica e não apresenta riscos sobre a perfusão renal em pacientes vasodilatados (aumenta a pressão de filtração glomerular). Ao contrário da dopamina, não tem efeito no eixo hipotálamo – hipófise anterior, com exceção do cortisol. |
+| b) | **Dopamina** |
+| | Assim como a noradrenalina, pode ser utilizada como vasopressor inicial no choque séptico. Por aumentar menos a pressão arterial e mais o débito cardíaco, pode ser utilizada também no choque cardiogênico. Seu uso pode ser limitado em pacientes taquicárdicos ou com taquiarritmias. |
 
 > [Imagem identificada na página 278]
 
 ![Imagem da página 278](../assets/PROTOCOLO-SESDF-2006-URGENCIA-E-EMERGENCIA/p278-figura-1.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I] (texto sobre adrenalina, dobutamina, vasopressina, vasodilatadores e inibidores da fosfodiesterase)
+_Texto da figura (leitura visual):_
+
+| c) | **Adrenalina** |
+|---|---|
+| | Aumenta o PAM em pacientes que não respondem a outras catecolaminas, mas diminui de maneira importante o fluxo esplâncnico e tem tendência de aumentar os níveis de lactato. Seu uso deve ser limitados aos pacientes que não respondem às terapias convencionais. Doses moderadas ou elevadas levam freqüentemente a arritmias. |
+| d) | **Dobutamina** |
+| | Aumenta consistentemente o débito cardíaco em diversas condições clinicas, melhorando a perfusão periférica. Aumenta o consumo de oxigênio pelo miorcádio, o que pode limitar seu uso em pacientes com insuficiência coronariana. Apesar de melhorar agudamente o débito cardíaco, não aumenta a sobrevida em pacientes com choque cardiogênico. Deve ser sempre utilizada após reposição volêmica (assim como a outras catecolaminas), evitando assim taquicardia e hipotensão. |
+| II | **VASOPRESSINA** |
+| | Hormônio antidiurético, arginina vassopressina: por agir também em receptores V1, exerce importante ação vasopressora tem sido testada em pacientes com choque séptico refratário às catecolaminas. A administração é continua na dose de 2,4 a 6 UL/h. como limitante de seu uso, destaca-se a possibilibidade de induzir isquemia tecidual. |
+| III | **VASODILATADORES** |
+| | Normalmente indicados para pacientes com emergência/urgência hipertensiva, estes medicamentos têm a vantagem de um inicio de ação rápida quando administrados por via endovenosa e uma meia –vida de poucos minutos quando suspensos. Os medicamentos mais utilizados são nitroprussiato de sódio, um vasodilatador balanceado, arterial e venoso, e nitroglicerina, vasodilatador principalmente venoso. Os principais efeitos colaterais são hipotensão arterial e, no caso especifico do nitroprussiato, intoxicação por cianeto. |
+| IV | **INIBIDORES DA FOSFODIESTERASE** |
+| | Amrinona e milrirona são inotrópicos positivos e vasodilatadores. Aumentam o débito cardíaco grave. Cuidado especial deve-se ter quanto à pressão arterial. As doses utilizadas e a apresentação estão resumidas na tabela 4. |
 
 <!-- página 279 do PDF -->
 
@@ -11830,13 +11876,40 @@ AMINAS VASOATIVAS E INOTRÓPICOS II
 
 ![Imagem da página 281](../assets/PROTOCOLO-SESDF-2006-URGENCIA-E-EMERGENCIA/p281-figura-1.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I] (tabela ANTIARRÍTMICOS (amiodarona, adenosina, lidocaína, verapamil, procainamida))
+_Texto da figura (leitura visual):_
+
+ANTIARRÍTMICOS
+
+| DROGA | AMIODARONA | ADENOSINA | LIDOCAÍNA | VERAPAMIL | PROCAINAMIDA |
+|---|---|---|---|---|---|
+| Comercial | Ancoron® | Adenocard® | Xilocaína® | Dilacoron® | Procamide® |
+| Indicação | Antiarrítmico FV, TSV, FA | Antiarrítmico TSV | Antiarrítmico (arritmia ventricular) | Antiarrítmico, anti-hipertensivo | Antiarrítmico (arritmia ventricular) |
+| Ampola ou CP | 150 mg/ 3 ml | 6 mg | 20 ml a 2% | 5 mg/ 2 ml | 500 mg 5 ml |
+| Diluição | 5 amp/SG 235 ml | 60 mg/100 ml | 50 ml/SG 200 ml | 50 mg/SG 230 ml | 2 amp/SF 240 ml |
+| Cc. diluição | 3 mg/ ml | 0,6 mg/ ml | 4 mg/ ml | 200 μg/ ml | 4 mg/ ml |
+| Dose inicial | 5 a 10 mg/kg em 5 min | 50 a 250 μg/kg em 1 a 3 seg (1 a 3 amp) | 1 mg/kg | 1 mg/min. até 5 a 20 mg | 100 mg de 5/5 min. (máximo de 1.500 mg) |
+| Dose de manutenção | 5 μg/kg/min. - EV | 50 a 100 μg/kg/min. min em < 10 min. | 1 a 4 mg/min. | 1 a 5 μg/kg/min. | 2 a 5 mg/min. |
+| Efeitos colaterais | IVE, bradicardia hipotensão, doença tireoideana, pneumonite | Broncoespasmo *flush* facial, dispnéia, dor precordial | Confusão, arritmias sonolência, convulsão, hipotensão | Tontura, cefaléia, hipotensão, ICC, BAV | Confusão, convulsão, diminuição PA, diminuiçãoFC |
 
 > [Imagem identificada na página 281]
 
 ![Imagem da página 281](../assets/PROTOCOLO-SESDF-2006-URGENCIA-E-EMERGENCIA/p281-figura-2.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I] (tabela ANALGÉSICOS I (fentanil, morfina, tramadol, metadona, quetamina))
+_Texto da figura (leitura visual):_
+
+ANALGÉSICOS I
+
+| DROGA | FENTANILA | MORFINA | TRAMADOL | METADONA | QUETAMINA |
+|---|---|---|---|---|---|
+| Comercial | Fentanil® | Dimorf® | Tramal® | Metadon® | Ketalar® |
+| Indicação | Analgesia/ Anestesia | Analgesia | Analgesia | Analgesia | Analgesia |
+| Ampola ou CP | 50 μg/ ml | 2 e 10 mg | 50 a 100 mg (cp ou amp) | 5 a 10 mg (cp)<br>10 mg/ ml (amp) | 10 ml = 500 mg |
+| Diluição | 10 mg/SF 200 ml | 50-100 mg/SF 250 | - | - | 500 mg/SG 90 ml |
+| Cc. diluição | 0,2 μg/ ml | 0,2-0,4 mg/ ml | - | - | 5 mg/ ml |
+| Dose inicial | 0,7 a 2 μg/kg | 2,5 a 15 mg | - | - | 0,25 a 2 mg/kg |
+| Dose de manutenção | 1 a 7 μg/kg/h | 2 a 20 mg/h | 100 mg de 12/12h a 6/6h | 0,05 a 0,1 mg/kg de 12/12h a 6/6h | 0,5 a 1,8 mg/kg/h |
+| Efeitos colaterais | Bradicardia, dependência | Hipotensão, prurido, dependência, broncoespasmo | Tontura, cefaléia, sonolência, vômito, boca seca | Delírio, sedação, cefaléia, prurido, retenção urinária | Hipertensão, taquicardia, anafilaxia, diplopia, alucinações, delírio |
+| Gravidez | B | B | C | B | B |
 
 <!-- página 282 do PDF -->
 
@@ -11873,7 +11946,22 @@ ANTAGONISTAS
 
 ![Imagem da página 283](../assets/PROTOCOLO-SESDF-2006-URGENCIA-E-EMERGENCIA/p283-figura-1.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I] (tabela RELAXANTES NEUROMUSCULARES (succinilcolina, pancurônio, vecurônio, atracúrio, rocurônio))
+_Texto da figura (leitura visual):_
+
+RELAXANTES NEUROMUSCULARES
+
+| DROGA | SUCCINILCOLINA | PANCURÔNIO | VECURÔNIO | ATRACÚRIO | ROCURÔNIO |
+|---|---|---|---|---|---|
+| Comercial | Quelicin® | Pavulon® | Norcuron® | Tracrium® | Esmeron® |
+| Indicação | Bloqueio neuromuscular breve | Bloqueio neuromuscular | Bloqueio neuromuscular | Bloqueio neuromuscular | Bloqueio neuromuscular |
+| Ampola | 100 mg | 4 mg | 4 ou 10 mg | 25 ou 50 mg | 50 mg |
+| Diluição | 1 fco / AD 10 ml | 10amp /SF 250 ml | 20 mg / SF 250 ml | 250mg/sf 225 ml | 250mg/SF250 ml |
+| Cc.diluição | 1 mg / ml | 0,16 mg / ml | 0,08 mg / ml | 1 mg / ml | 1mg/ ml |
+| Dose inicial | 0,5 a 1 mg/kg | 0,01 a 0,08 mg/ kg | 0,06 a 0,15 mg/kg | 0,4 a 0,5 mg/kg | 0,5 a 0,7 mg/kg |
+| Dose de manutenção | - | 0,02 a 0,07 mg/kg/h | 0,1 a 0,2 mg/kg/h | 5 a 10 μg/kg/min | 0,3 0,6 mg/kg/h |
+| Efeitos colaterais | aumento FC, diminuição FC, HAS, arritimia, hipertemia maligna, aumento pressão ocular, hipercalemia | aumento FC, HAS, hipersecreção, polineuropatia, isquemia miocardica | Paralisia prolongada, polineuropatia, aumento Mg⁺⁺, acidose metabólica | Liberação histaminica, diminuição DC, polineuropatia | Paralisia prolongada, polineuropatia |
+| | Atrofia muscular, tromboembolismo venoso, escaras de decúbito, úlceras de córnea, lesão nervosa por compressão [célula única que abrange as cinco drogas] | | | | |
+| Gravidez | C | C | C | C | C |
 
 SEDATIVOS I
 
@@ -12033,6 +12121,7 @@ WERHER B. CARVALHO -Atualização em Terapia Intensiva -Analgesia e Sedação no
 - OCR utilizado: Não
 - Falhas de leitura: Não
 - Conteúdo parcialmente recuperado: Não
+- Leituras visuais das imagens embutidas: 34 feitas (7 na Trilha I, em 01/12/2026), nenhuma pendente; segue pendente só a leitura do caminho dos 195 fluxogramas desenhados no PDF (ver Observações)
 
 ## Status da Conversão
 

@@ -6,7 +6,7 @@
 
 ---
 
-Uma linha por documento do acervo (224 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
+Uma linha por documento do acervo (225 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
 
 | Coluna | Conteúdo |
 |---|---|
@@ -295,3 +295,4 @@ Uma linha por documento do acervo (224 linhas, inclusive a nota comparativa do P
 | `PROTOCOLO-SESDF-2026-REGULACAO-LESAO-TISSULAR-PE-DIABETICO` | 1.0 | 2026-12-01 | v1.14 | `PROTOCOLO-SESDF-2026-REGULACAO-LESAO-TISSULAR-PE-DIABETICO.pdf` · 708 KB · `1848dca06a401f9b` | 2026-12-01 (página da CPPAS e portaria de aprovação) | 2028-09-23 |
 | `PROTOCOLO-SESDF-2026-REGULACAO-VIDEO-ELETROENCEFALOGRAMA-ADULTOS` | 1.0 | 2026-12-01 | v1.14 | `PROTOCOLO-SESDF-2026-REGULACAO-VIDEO-ELETROENCEFALOGRAMA-ADULTOS.pdf` · 836 KB · `1b7bafad8837682c` | 2026-12-01 (página da CPPAS e portaria de aprovação) | 2028-08-13 |
 | `PROTOCOLO-SESDF-2026-URGENCIAS-ODONTOLOGICAS` | 1.0 | 2026-12-01 | v1.14 | `PROTOCOLO-SESDF-2026-URGENCIAS-ODONTOLOGICAS.pdf` · 1533 KB · `9030644e83970ab4` | 2026-12-01 (página da CPPAS e portaria de aprovação) | 2028-07-24 |
+| `PROTOCOLO-SESDF-2023-ASSISTENCIA-NUTRICIONAL-ADULTO-UTI` | 1.0 | 2026-12-01 | v1.14 | `PROTOCOLO-SESDF-2023-ASSISTENCIA-NUTRICIONAL-ADULTO-UTI.pdf` · 1144 KB · `0fa5226ce3c8d340` | 2026-12-01 (página da CPPAS e portaria de aprovação) | 2027-12-01 |
