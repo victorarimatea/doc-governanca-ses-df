@@ -2,6 +2,21 @@
 
 ---
 
+## v1.51.0 — 2026-12-01
+
+**Tipo de alteração:** Onda 6 — piloto da transcrição de notas técnicas do SEI; pasta nova
+**Autorizado por:** victorarimatea (conversa de 01/12/2026; política de autonomia)
+**Status:** ativo
+**Exposição de motivos:** fixar, num documento curto e central para a CICS, a pasta, o nome, os campos e o extrator das notas técnicas do SEI antes dos lotes noturnos.
+
+### Alterações
+- `10-protocolos-e-notas-tecnicas/` (pasta nova) com `NOTA-TECNICA-SESDF-1-2026-SAIS-REGULACAO-DE-INTERNADOS-NO-SISREG.md` (R6-0545), conferência palavra a palavra sem diferença (3.046 palavras).
+- `ferramentas/onda6_sei.py` (novo): extrator de documentos do SEI impressos pelo navegador, com conferência palavra a palavra.
+- Convenções da Onda 6: nome `NOTA-TECNICA-SESDF-<nº>-<ano>-<unidade>-<assunto>`, `natureza: assistencial`, `publicacao_oficial.publicado: false` com `publicacao-institucional` (site da SES-DF, sem DODF), conteúdo do SEI (assinaturas, autenticidade, rodapé, processo) mantido; PDF copiado para a `00-entrada` com o nome-base.
+- `INDICE.md`, `README.md`, `REVISAO-CONTROLE.md` e `revisoes/ONDA-6-MANIFESTO.tsv` atualizados.
+
+---
+
 ## v1.50.0 — 2026-12-01
 
 **Tipo de alteração:** Manifesto de download da Onda 6

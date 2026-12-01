@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-01 (divisão dos documentos acima de 1 MB)
-**Total de arquivos:** 216 (172 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py e dividir.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-01 (Onda 6: primeira nota técnica da SES-DF, pasta 10)
+**Total de arquivos:** 217 (173 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -256,6 +256,16 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 | `INFORME-CIT-RENASES-2012-OFICINA-TRIPARTITE.md` | Informe RENASES (pauta da CIT, fev/2012) — recomendações da oficina tripartite para a 1ª versão | ~90 |
 | `PLANO-ACAO-REGIONAL-RUE-SESDF-2018.md` | Plano de Ação Regional da Rede de Atenção às Urgências e Emergências do DF (SES-DF, 2018; ações 2018-2022) — diagnóstico, componentes da RUE, linhas de cuidado e Quadros 1 a 19 de ações | ~2022 |
 | `RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.md` | Relatório de Gestão do IgesDF, 2º quadrimestre de 2025 (2ª ed., ISBN 978-65-80768-15-8) — contrato de gestão, orçamento, contratos, pessoas, indicadores por unidade (HBDF, HRSM, HSol, 13 UPAs) | ~9270 |
+
+---
+
+## 10-protocolos-e-notas-tecnicas/ (1 documento)
+
+Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
+
+| Arquivo | Documento | Linhas |
+|---|---|---|
+| `NOTA-TECNICA-SESDF-1-2026-SAIS-REGULACAO-DE-INTERNADOS-NO-SISREG.md` | Nota Técnica nº 1/2026 - SES/SEAS/SAIS — inserção de pacientes internados no SISREG para cirurgias eletivas/programadas no curso da internação (código 9999007, internados há 10 dias ou mais, Panorama 3 do CRDF) | ~308 |
 
 ---
 

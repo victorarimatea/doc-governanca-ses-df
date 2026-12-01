@@ -6,7 +6,7 @@
 
 ---
 
-Uma linha por documento do acervo (173 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
+Uma linha por documento do acervo (174 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
 
 | Coluna | Conteúdo |
 |---|---|
@@ -239,3 +239,9 @@ Uma linha por documento do acervo (173 linhas, inclusive a nota comparativa do P
 | `ARTIGO-RICHERT-2025-COORDENACAO-ESTADUAL-DE-TRANSFERENCIAS-PT` | 1.0 | 2026-11-12 | v1.5–v1.6 | `00-entrada/ARTIGO-RICHERT-2025-COORDENACAO-ESTADUAL-DE-TRANSFERENCIAS.pdf` · 1031 KB · `0981ab58a541c524` | não se aplica | — |
 | `ARTIGO-SARZYNSKI-2024-TENDENCIAS-DE-TRANSFERENCIAS-NA-PANDEMIA-EN` | 1.0 | 2026-11-12 | v1.5–v1.6 | `00-entrada/ARTIGO-SARZYNSKI-2024-TENDENCIAS-DE-TRANSFERENCIAS-NA-PANDEMIA.pdf` · 1390 KB · `f711c743f4dc9af0` | não se aplica | — |
 | `ARTIGO-SARZYNSKI-2024-TENDENCIAS-DE-TRANSFERENCIAS-NA-PANDEMIA-PT` | 1.0 | 2026-11-12 | v1.5–v1.6 | `00-entrada/ARTIGO-SARZYNSKI-2024-TENDENCIAS-DE-TRANSFERENCIAS-NA-PANDEMIA.pdf` · 1390 KB · `f711c743f4dc9af0` | não se aplica | — |
+
+## 10-protocolos-e-notas-tecnicas/
+
+| Documento | Versão | Transcrito em | Skill | PDF-fonte | Vigência conferida em | Próxima revisão |
+|---|---|---|---|---|---|---|
+| `NOTA-TECNICA-SESDF-1-2026-SAIS-REGULACAO-DE-INTERNADOS-NO-SISREG` | 1.0 | 2026-12-01 | v1.14 | `NOTA-TECNICA-SESDF-1-2026-SAIS-REGULACAO-DE-INTERNADOS-NO-SISREG.pdf` · 207 KB · `1f65aabcf5816ef9` | 2026-12-01 (validade de 1 ano declarada na nota) | 2027-01-28 (fim da validade declarada) |
