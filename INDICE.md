@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-01 (Onda 6: primeira nota técnica da SES-DF, pasta 10)
-**Total de arquivos:** 217 (173 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-01 (Onda 6: 50 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 267 (223 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -259,13 +259,63 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (1 documento)
+## 10-protocolos-e-notas-tecnicas/ (51 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
 | `NOTA-TECNICA-SESDF-1-2026-SAIS-REGULACAO-DE-INTERNADOS-NO-SISREG.md` | Nota Técnica nº 1/2026 - SES/SEAS/SAIS — inserção de pacientes internados no SISREG para cirurgias eletivas/programadas no curso da internação (código 9999007, internados há 10 dias ou mais, Panorama 3 do CRDF) | ~308 |
+| `DIRETRIZ-SESDF-2018-CUIDADOS-PALIATIVOS-UTI-ADULTO.md` | Diretriz de cuidados paliativos em pacientes críticos adultos em UTI | ~1782 |
+| `MANUAL-SESDF-2021-ACOLHIMENTO-CLASSIFICACAO-DE-RISCO.md` | Manual de Acolhimento e Classificação de Risco da Rede SES-DF, 2ª edição (2021) | ~5406 |
+| `MANUAL-SESDF-2024-FISIOTERAPIA-UTI-PEDIATRICA-E-NEONATAL.md` | Normas e rotinas fisioterapêuticas nas UTI pediátrica e neonatal e UCIN | ~624 |
+| `MANUAL-SESDF-2025-FISIOTERAPIA-URGENCIA-EMERGENCIA-PEDIATRICA.md` | Manual de conduta fisioterapêutica nas unidades de urgência e emergência pediátrica | ~718 |
+| `MANUAL-SESDF-2025-FISIOTERAPIA-UTI-ADULTO.md` | Manual de normas e rotinas fisioterapêuticas nas UTI adulto | ~588 |
+| `NOTA-TECNICA-SESDF-33-2019-GESAMB-ENCAMINHAMENTO-ACUPUNTURIATRIA-ADULTO.md` | Nota Técnica nº 33/2019 - GESAMB — critérios de encaminhamento para consulta de acupuntura no adulto | ~559 |
+| `PROTOCOLO-SESDF-2006-URGENCIA-E-EMERGENCIA.md` | Protocolos de Urgência e Emergência da SES-DF (livro, 2006) | ~12040 |
+| `PROTOCOLO-SESDF-2017-FLUXO-ATENDIMENTO-VITIMAS-TRAUMA-ANEXO-III-A.md` | Anexo III.A da Portaria SES/DF 386/2017 — fluxo de atendimento a vítimas de trauma | ~154 |
+| `PROTOCOLO-SESDF-2018-CONDUTA-FISIOTERAPEUTICA-URGENCIA-EMERGENCIA-ADULTO.md` | Conduta fisioterapêutica nas unidades de urgência e emergência adulto | ~1156 |
+| `PROTOCOLO-SESDF-2019-ENCAMINHAMENTO-CRIANCAS-ADOLESCENTES-ESPECIALIDADES.md` | Protocolo de encaminhamento de crianças e adolescentes nas especialidades clínicas e cirúrgicas | ~752 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIA-ELETIVA-UROLOGIA.md` | Regulação de cirurgia eletiva em urologia | ~525 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIA-PLASTICA-OCULAR.md` | Regulação — cirurgia plástica ocular | ~409 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-DE-CATARATA.md` | Protocolo de regulação de cirurgias de catarata | ~339 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-DE-RETINA.md` | Protocolo de regulação de cirurgias de retina | ~292 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-GLAUCOMA.md` | Regulação — cirurgias de glaucoma | ~294 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-PTERIGIO-E-CALAZIO.md` | Regulação de cirurgias de pterígio e calázio | ~249 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-CONSULTA-OFTALMOLOGICA.md` | Regulação de consulta oftalmológica | ~1135 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-CONSULTAS-COLOPROCTOLOGIA.md` | Protocolo de regulação de consultas ambulatoriais em coloproctologia/proctologia | ~617 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-CONSULTAS-UROLOGICAS.md` | Protocolo de regulação de consultas urológicas | ~574 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-ENDOSCOPIA-DIGESTIVA-BAIXA-COLONOSCOPIA.md` | Protocolo de regulação de colonoscopia e retossigmoidoscopia flexível eletivas | ~738 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-GINECOLOGIA-ONCOLOGICA-E-COLPOSCOPIAS.md` | Protocolo de regulação de consultas em ginecologia oncológica e colposcopias | ~365 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-PRIMEIRA-CONSULTA-CUIDADOS-PALIATIVOS-ONCOLOGICOS.md` | Regulação — 1ª consulta em cuidados paliativos oncológicos (adultos) | ~276 |
+| `PROTOCOLO-SESDF-2021-REGULACAO-CIRURGIA-BARIATRICA.md` | Regulação de consultas e cirurgias do serviço de cirurgia bariátrica | ~432 |
+| `PROTOCOLO-SESDF-2023-ATENDIMENTO-ODONTOLOGICO-EM-UTI.md` | Protocolo de atendimento odontológico em UTI | ~557 |
+| `PROTOCOLO-SESDF-2023-DESOSPITALIZACAO-HOSPITAIS-E-UPAS.md` | Desospitalização de pacientes internados em hospitais e UPAs | ~1375 |
+| `PROTOCOLO-SESDF-2023-REGULACAO-CIRURGIA-METABOLICA-DM2.md` | Protocolo de regulação do serviço de cirurgia metabólica para o DM2 | ~512 |
+| `PROTOCOLO-SESDF-2024-ACESSO-AMBULATORIAL-OTORRINOLARINGOLOGIA.md` | Fluxo de acesso eletivo ambulatorial em otorrinolaringologia | ~630 |
+| `PROTOCOLO-SESDF-2024-REGULACAO-CIRURGIA-CABECA-PESCOCO-CONDUCAO-CIRURGICA.md` | Regulação de cirurgia de cabeça e pescoço — condução cirúrgica | ~444 |
+| `PROTOCOLO-SESDF-2024-REGULACAO-CIRURGIA-CABECA-PESCOCO-CONDUCAO-CLINICA.md` | Protocolo de regulação de cirurgia de cabeça e pescoço — condução clínica | ~371 |
+| `PROTOCOLO-SESDF-2024-REGULACAO-CIRURGIA-TORACICA.md` | Regulação — consultas e cirurgias em cirurgia torácica | ~519 |
+| `PROTOCOLO-SESDF-2024-REGULACAO-CIRURGIAS-ELETIVAS-COLOPROCTOLOGIA.md` | Regulação de cirurgias eletivas em coloproctologia | ~419 |
+| `PROTOCOLO-SESDF-2024-URGENCIAS-OBSTETRICAS-PRE-HOSPITALARES-SAMU.md` | Protocolo de urgências e emergências obstétricas pré-hospitalares do SAMU 192 DF | ~960 |
+| `PROTOCOLO-SESDF-2025-ACESSO-AMBULATORIAL-INFECCOES-CONGENITAS.md` | Acesso ambulatorial — infecções congênitas | ~399 |
+| `PROTOCOLO-SESDF-2025-ACESSO-EXAMES-PET-CT.md` | Protocolo de acesso aos exames de PET/CT | ~808 |
+| `PROTOCOLO-SESDF-2025-CIRURGIA-ONCOLOGICA-POS-NEOADJUVANCIA.md` | Regulação — cirurgia oncológica pós-neoadjuvância | ~465 |
+| `PROTOCOLO-SESDF-2025-REGULACAO-ACESSO-EXAMES-CINTILOGRAFIA.md` | Regulação do acesso aos exames de cintilografia | ~1525 |
+| `PROTOCOLO-SESDF-2025-REGULACAO-ACESSO-VASCULAR-HEMODIALISE.md` | Regulação de acesso vascular para hemodiálise eletivo | ~596 |
+| `PROTOCOLO-SESDF-2025-REGULACAO-CIRURGIA-DA-COLUNA.md` | Protocolo de regulação e fluxo de encaminhamento para cirurgia da coluna | ~645 |
+| `PROTOCOLO-SESDF-2025-REGULACAO-EXAME-DE-OLFATOMETRIA.md` | Protocolo de regulação do acesso eletivo ao exame de olfatometria | ~434 |
+| `PROTOCOLO-SESDF-2025-REGULACAO-FISIOTERAPIA-NEUROLOGIA-ADULTO.md` | Regulação para consulta de fisioterapia em neurologia adulto | ~565 |
+| `PROTOCOLO-SESDF-2025-URGENCIAS-CARDIOLOGICAS-SAMU.md` | Protocolo de urgências e emergências cardiológicas pelo SAMU 192 DF | ~1320 |
+| `PROTOCOLO-SESDF-2026-ACIDO-TRANEXAMICO-USA.md` | Ácido tranexâmico por USA (SAMU) | ~481 |
+| `PROTOCOLO-SESDF-2026-ATENDIMENTO-SEPSE-PRIMEIRAS-6-HORAS.md` | Atendimento da sepse nas primeiras 6 horas | ~845 |
+| `PROTOCOLO-SESDF-2026-REGULACAO-CIRURGIA-VASCULAR-URGENCIA-TERAPIA-RENAL-SUBSTITUTIVA.md` | Protocolo de regulação do acesso à cirurgia vascular em urgência/emergência em terapia renal substitutiva | ~504 |
+| `PROTOCOLO-SESDF-2026-REGULACAO-CIRURGIAS-ELETIVAS-CIRURGIA-GERAL.md` | Regulação de cirurgias eletivas da cirurgia geral | ~598 |
+| `PROTOCOLO-SESDF-2026-REGULACAO-CONSULTA-FISIOTERAPIA-VASCULAR.md` | Regulação de consulta em fisioterapia vascular | ~496 |
+| `PROTOCOLO-SESDF-2026-REGULACAO-CONSULTAS-CIRURGIA-GERAL-E-PEQUENA-CIRURGIA.md` | Regulação de consultas em cirurgia geral e pequena cirurgia | ~466 |
+| `PROTOCOLO-SESDF-2026-REGULACAO-LESAO-TISSULAR-PE-DIABETICO.md` | Regulação para ambulatórios de pé diabético (lesão tissular) | ~450 |
+| `PROTOCOLO-SESDF-2026-REGULACAO-VIDEO-ELETROENCEFALOGRAMA-ADULTOS.md` | Regulação para vídeo-eletroencefalograma em adultos | ~416 |
+| `PROTOCOLO-SESDF-2026-URGENCIAS-ODONTOLOGICAS.md` | Protocolo assistencial de urgências odontológicas | ~945 |
 
 ---
 

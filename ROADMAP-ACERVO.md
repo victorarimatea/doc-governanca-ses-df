@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v1.15 — 2026-12-01
+**Versão:** v1.16 — 2026-12-01
 **Mantenedor:** victorarimatea
 
 ---
@@ -171,7 +171,7 @@ Braço assistencial do acervo, aprovado pelo Victor em 30/11/2026: notas técnic
 | ID | Entrega | Situação |
 |---|---|---|
 | R6-01 | Inventário: listar no site da SES-DF todas as notas técnicas e protocolos, com título, data, área e endereço, em `revisoes/INVENTARIO-ASSISTENCIAL.md` | v1.0 em 01/12/2026: site varrido por inteiro (1.601 páginas, 14.818 links de documentos); itemizados 259 documentos da CPPAS (protocolos vigentes, de acesso, em atualização, revogados, em consulta pública e referências) e 560 notas técnicas e informativas, todos fora do acervo. Ficaram contados, sem itemizar: normativas de imunização (125), manuais (48), outros documentos técnicos de páginas de programas (634), normas publicadas no site (598) e atos dos conselhos de saúde (1.432). O site recusa conexões da nuvem: só o navegador do computador do Victor alcança (P-25) |
-| R6-02 | Transcrição em lotes pela skill, na ordem do campo `lote` de `revisoes/ONDA-6-MANIFESTO.tsv`: 1 regulação e urgência (recorte A-02), 2 protocolos assistenciais vigentes, 3 vigentes em atualização, 4 demais notas da SES-DF, 5 revogados, 6 referências da CPPAS. Decisões do Victor (01/12/2026): só documentos da SES-DF (as 62 notas do Ministério da Saúde e da ANVISA republicadas no site ficam fora por ora); fluxogramas e anexos publicados à parte entram no documento-mãe; lote diário à noite pela tarefa agendada | Em andamento. PDFs baixados em 01/12/2026 para `00-entrada/onda-6-ses-df/` (705 arquivos, 503 MB, com nome `R6-NNNN`; 45 duplicatas idênticas por SHA-256; 2 links mortos): 621 obras e 84 anexos. Ao transcrever, o PDF ganha cópia com o nome-base do Markdown na `00-entrada` |
+| R6-02 | Transcrição em lotes pela skill, na ordem do campo `lote` de `revisoes/ONDA-6-MANIFESTO.tsv`: 1 regulação e urgência (recorte A-02), 2 protocolos assistenciais vigentes, 3 vigentes em atualização, 4 demais notas da SES-DF, 5 revogados, 6 referências da CPPAS. Decisões do Victor (01/12/2026): só documentos da SES-DF (as 62 notas do Ministério da Saúde e da ANVISA republicadas no site ficam fora por ora); fluxogramas e anexos publicados à parte entram no documento-mãe; lote diário à noite pela tarefa agendada | Em andamento. PDFs baixados em 01/12/2026 para `00-entrada/onda-6-ses-df/` (705 arquivos, 503 MB, com nome `R6-NNNN`; 45 duplicatas idênticas por SHA-256; 2 links mortos): 621 obras e 84 anexos. Ao transcrever, o PDF ganha cópia com o nome-base do Markdown na `00-entrada`. Em 01/12/2026: 51 transcritas (piloto R6-0545 e lote-teste de 50, v1.52.0); R6-0191 devolvida à fila |
 
 ## Trilhas permanentes
 

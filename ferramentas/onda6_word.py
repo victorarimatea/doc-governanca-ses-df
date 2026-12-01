@@ -23,9 +23,11 @@ Regras (validadas nos protocolos da CPPAS de 2023 a 2026):
 - título: linha toda em negrito, até 160 caracteres, com numeração (1. → ###, 1.1 → ####,
   1.1.1 → #####) ou toda em maiúsculas (###), fora da capa (página 1);
 - sumário com pontilhado ("Item ....... 12") vira tabela Item | Página (PDF) (D3);
-- tabelas: find_tables() com 2 ou mais linhas e colunas; células com `|` escapado e quebras
+- tabelas: find_tables() com 2 ou mais linhas e colunas (com --grade, só pela grade de traços
+  finos, ignorando retângulos de sombreamento que partem linhas); células com `|` escapado e quebras
   de linha como ` <br> `; tabela que continua na página seguinte (mesmo número de colunas,
-  no topo da página) é unida, sem repetir o cabeçalho;
+  no topo da página) é unida, sem repetir o cabeçalho, e a linha partida entre páginas
+  (1ª célula vazia na continuação) volta à última linha;
 - figuras: imagens com mais de 8% da largura e da altura da página e que não se repetem em
   várias páginas (logotipos) são guardadas no formato original; as demais ficam de fora;
 - páginas com muitos traços vetoriais fora de tabelas (possível fluxograma desenhado) são
@@ -97,10 +99,37 @@ def norm_rep(t):
     return re.sub(r'\d+', '#', t)
 
 
+def _light(c):
+    return c is not None and len(c) >= 3 and min(c[:3]) > 0.6
+
+
+def grid_tables(page):
+    """Tabelas pela grade dos traços finos (regra 11 do §WORD): ignora os retângulos de sombreamento."""
+    keep = []
+    for d in page.get_drawings():
+        items = []
+        for it in d['items']:
+            if it[0] == 're':
+                r = it[1]
+                if (r.height < 2.5 and r.width > 0.3) or (r.width < 2.5 and r.height > 0.3):
+                    items.append(it)
+            elif it[0] == 'l':
+                items.append(it)
+        if items and not (_light(d.get('fill')) and (d.get('color') is None or _light(d.get('color')))):
+            dd = dict(d); dd['items'] = items
+            keep.append(dd)
+    try:
+        return page.find_tables(paths=keep, use_layout=False).tables
+    except Exception as e:
+        print('grid_tables: erro', e)
+        return page.find_tables().tables
+
+
 def main():
     pdf, out = sys.argv[1], sys.argv[2]
     did = sys.argv[sys.argv.index('--id') + 1] if '--id' in sys.argv else None
     adir = sys.argv[sys.argv.index('--assets') + 1] if '--assets' in sys.argv else None
+    grade = '--grade' in sys.argv  # tabelas pela grade de traços, ignorando sombreamento
     doc = pymupdf.open(pdf)
     W, H = doc[0].rect.width, doc[0].rect.height
     allpages = [lines_of(p) for p in doc]
@@ -133,7 +162,7 @@ def main():
             if k in rep or (re.fullmatch(r'\d{1,4}', l['text']) and (l['base'] > H * 0.88 or l['base'] < H * 0.12)):
                 removed.append(l['text']); continue
             keep.append(l)
-        tabs = [t for t in page.find_tables().tables if t.row_count >= 2 and t.col_count >= 2]
+        tabs = [t for t in (grid_tables(page) if grade else page.find_tables().tables) if t.row_count >= 2 and t.col_count >= 2]
         tboxes = [pymupdf.Rect(t.bbox) for t in tabs]
         for t in tabs:
             data = t.extract()
@@ -149,6 +178,12 @@ def main():
             if prev_table is not None and prev_table['page'] == i - 1 and top and len(cells[0]) == prev_table['ncol']:
                 hdr = prev_table['rows'][0]
                 body = cells[1:] if cells and cells[0] == hdr else cells
+                if body and not body[0][0].strip() and any(c.strip() for c in body[0]) and len(prev_table['rows']) > 1:
+                    last = prev_table['rows'][-1]
+                    for ci, c in enumerate(body[0]):
+                        if c.strip():
+                            last[ci] = (last[ci] + ' <br> ' + c).strip() if last[ci].strip() else c
+                    body = body[1:]
                 prev_table['rows'].extend(body)
                 prev_table['page'] = i
                 continue
