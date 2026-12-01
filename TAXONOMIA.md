@@ -8,7 +8,7 @@
 
 ## Temas e distribuição do acervo
 
-6 eixos e 40 temas. Contagem em 01/12/2026 sobre os 216 arquivos do acervo (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
+6 eixos e 40 temas. Contagem em 01/12/2026 sobre os 217 arquivos do acervo (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
 
 | Código | Tema | Slug | O que reúne | Tema principal | Total |
 |---|---|---|---|---|---|
@@ -19,13 +19,13 @@
 | A5 | Carteira de serviços | `carteira-de-servicos` | RENASES e definição das ações e serviços ofertados | 3 | 5 |
 | A6 | Contratualização e parcerias | `contratualizacao-e-parcerias` | Licitações, contratos de gestão, convênios e parceiros que executam serviços | 7 | 8 |
 | A7 | Direitos dos usuários e equidade | `direitos-dos-usuarios-e-equidade` | Direitos e deveres dos usuários, ouvidoria, populações em situação de vulnerabilidade e decisões de direitos humanos aplicadas ao SUS | 4 | 6 |
-| B1 | Atenção hospitalar | `atencao-hospitalar` | Organização dos hospitais, da atenção especializada e da alta | 5 | 47 |
+| B1 | Atenção hospitalar | `atencao-hospitalar` | Organização dos hospitais, da atenção especializada e da alta | 5 | 48 |
 | B2 | Urgência e emergência | `urgencia-e-emergencia` | Portas de urgência, componente hospitalar da RUE, atendimento pré-hospitalar, unidades de pronto atendimento e funcionamento dos prontos-socorros | 14 | 24 |
 | B3 | Saúde mental | `saude-mental` | Fluxos e serviços da atenção psicossocial | 3 | 7 |
 | B4 | Assistência farmacêutica | `assistencia-farmaceutica` | Fornecimento, dispensação e controle de medicamentos | 2 | 7 |
 | B5 | Vigilância em saúde | `vigilancia-em-saude` | Notificação compulsória e vigilância epidemiológica e sanitária | 4 | 7 |
 | B6 | Atenção materna e infantil | `atencao-materna-e-infantil` | Parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano | 2 | 10 |
-| B7 | Terapia intensiva | `terapia-intensiva` | Unidades de terapia intensiva adulto, pediátrica e neonatal (admissão, alta, funcionamento e cuidado intensivo) | 1 | 8 |
+| B7 | Terapia intensiva | `terapia-intensiva` | Unidades de terapia intensiva adulto, pediátrica e neonatal (admissão, alta, funcionamento e cuidado intensivo) | 1 | 9 |
 | B8 | Cuidados paliativos | `cuidados-paliativos` | Cuidados paliativos, terminalidade, diretivas antecipadas de vontade e controle de sintomas | 1 | 2 |
 | B9 | Atenção domiciliar | `atencao-domiciliar` | Serviço de atenção domiciliar, desospitalização e cuidado no domicílio | 1 | 1 |
 | B10 | Atenção oncológica | `atencao-oncologica` | Diagnóstico, estadiamento, tratamento e acompanhamento do câncer | 0 | 11 |
@@ -46,7 +46,7 @@
 | E3 | Prescrição e receituário | `prescricao-e-receituario` | Regras de prescrição, receitas de controle especial e receituário eletrônico | 3 | 4 |
 | E4 | Segurança do paciente | `seguranca-do-paciente` | Núcleos de segurança do paciente, notificação de eventos e qualidade | 2 | 5 |
 | E5 | Funcionamento e infraestrutura de serviços | `funcionamento-e-infraestrutura-de-servicos` | Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde | 10 | 10 |
-| E6 | Nutrição clínica | `nutricao-clinica` | Avaliação e terapia nutricional, enteral e parenteral, de pacientes internados e ambulatoriais | 0 | 0 |
+| E6 | Nutrição clínica | `nutricao-clinica` | Avaliação e terapia nutricional, enteral e parenteral, de pacientes internados e ambulatoriais | 1 | 1 |
 | F1 | Telessaúde | `telessaude` | Telemedicina, teleconsulta e procedimentos de telessaúde | 9 | 10 |
 | F2 | Estratégia de saúde digital | `estrategia-de-saude-digital` | Estratégias, programas e índices de maturidade em saúde digital | 6 | 6 |
 | F3 | Proteção de dados e acesso à informação | `protecao-de-dados-e-acesso-a-informacao` | LGPD, ANPD, governança de dados de saúde e transparência | 8 | 12 |
@@ -84,4 +84,4 @@ Lacuna sem proposta: atenção primária. Nenhum documento do acervo tem a aten�
 | v1.1 | 2026-11-29 | Aprovada por victorarimatea: temas A7 Direitos dos usuários e equidade, B6 Atenção materna e infantil e E5 Funcionamento e infraestrutura de serviços; descrições de A1 (participação social), A3 (PPA), A6 (licitações), B2 (atendimento pré-hospitalar e UPAs), D1 (regime jurídico dos servidores), D4 (conselhos e outras profissões de saúde) e E2 (assinaturas eletrônicas) ampliadas. O ajuste de E4 (boas práticas de funcionamento) foi proposto só para o caso de E5 não ser aprovado e não entrou |
 | v1.1 — revisão (M-06) | 2026-11-29 | Revisão da classificação aberta pela v1.1. **Documentos que sustentam os temas novos (15):** Lei 13.460/2017, Lei distrital 7.923/2026, Decreto distrital 49.089/2026 e Res. CIT 3/2025 passam a ter A7 como tema principal (Lei 13.460 e Res. CIT 3 deixam A1; Lei 13.460 deixa A1 por não tratar do SUS); Portaria SES-DF 1.321/2018 passa a ter B6 como principal; RDCs 50, 307, 51, 63, 7, 26, 137, 38, 920 e 918 passam a ter E5 como principal (920 e 918 também com B6; RDC 51 troca B1 por vigilância em saúde, por tratar da análise de projetos pela vigilância sanitária). **Busca no acervo por termos dos temas novos (3):** Portaria de Consolidação 2/2017 ganha A7 (políticas de equidade); Portarias de Consolidação 3/2017 (Rede Cegonha) e 5/2017 (ações de saúde da mulher e da criança) ganham B6. **Temas com descrição ampliada (A1, A3, A6, B2, D1, D4, E2):** os documentos que motivaram os ajustes (Leis 8.142/1990, 4.604/2011, 7.378/2023, 14.133/2021, 3.268/1957, 7.498/1986 e 14.063/2020, Decretos 44.045/1958 e 94.406/1987, LC distrital 840/2011, Res. CFM 2.110/2014 e 2.079/2014, Res. Cofen 564/2017, Decreto distrital 47.723/2025) já tinham esses temas como principais; sem mudança. Total: 18 documentos reclassificados |
 | v1.2 | 2026-12-01 | Aprovada por victorarimatea na conversa de 01/12/2026 (item TEMAS-ONDA6 da caixa de decisões): dez temas novos propostos na transcrição do lote-teste da Onda 6 — B7 Terapia intensiva, B8 Cuidados paliativos, B9 Atenção domiciliar, B10 Atenção oncológica, B11 Saúde bucal, B12 Saúde da criança e do adolescente, B13 Reabilitação e fisioterapia, B14 Apoio diagnóstico, B15 Práticas integrativas e complementares e E6 Nutrição clínica |
-| v1.2 — revisão | 2026-12-01 | Revisão da classificação aberta pela v1.2: 33 documentos reclassificados — 29 da pasta `10-protocolos-e-notas-tecnicas/` e, pelo tema Terapia intensiva, a Portaria SES-DF 510/2025, a Res. CFM 2.156/2016 e as RDC ANVISA 7/2010 e 26/2012 (a Res. CFM passa a ter B7 como principal). E6 Nutrição clínica ainda não tem documento: o primeiro será o Protocolo de Assistência Nutricional do Adulto em UTI (R6-0191), devolvido à fila da Onda 6 |
+| v1.2 — revisão | 2026-12-01 | Revisão da classificação aberta pela v1.2: 33 documentos reclassificados — 29 da pasta `10-protocolos-e-notas-tecnicas/` e, pelo tema Terapia intensiva, a Portaria SES-DF 510/2025, a Res. CFM 2.156/2016 e as RDC ANVISA 7/2010 e 26/2012 (a Res. CFM passa a ter B7 como principal). E6 Nutrição clínica passou a ter o primeiro documento no mesmo dia: o Protocolo de Assistência Nutricional de Adultos em Terapia Intensiva (R6-0191) |

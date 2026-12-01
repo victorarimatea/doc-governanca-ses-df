@@ -57,7 +57,7 @@ acesso: publico
 - **Títulos (D11):** o documento não tem sumário; os títulos "N- Título" foram marcados com `###`, os subitens 1.1 a 1.3 e 8.1 a 8.3 com `####` e 8.3.1 a 8.3.3 com `#####` (o extrator não reconheceu os títulos numerados de 1 a 14, sem negrito reconhecível, e eles foram marcados à mão). Os subtítulos internos (marcados com "➢" ou em itálico no original, como "Conceitos e definições", "Aspectos Jurídicos", "Bioética, terminalidade da vida e cuidados paliativos na UTI") ficaram como texto ou item de lista, como no original.
 - **Parágrafos:** neste documento o parágrafo abre com recuo; linhas que começam na margem depois de uma quebra (inclusive de página) foram reunidas ao parágrafo anterior, conferindo a posição de cada uma no PDF. Os blocos de citação de normas (Código de Ética Médica, resoluções do CFM, portarias, Estatuto do Idoso, Lei Orgânica da Saúde), que no original não têm recuo, ficaram em parágrafos próprios, linha a linha.
 - **Tabelas:** Tabela 1 (PPS), Tabela 2 (prioridades por fase), Tabelas 4, 6, 7 e 8 pelo detector; a Tabela 3 (níveis de suporte por fase), que o detector não reconheceu, foi remontada à mão a partir da página 23; nas Tabelas 2 e 3, o rótulo "TIPO DE CUIDADO", escrito na vertical (uma letra por linha), foi reunido em palavras; a última linha da Tabela 8 (Midazolam, p. 50), que o extrator não ligou à tabela da p. 49, foi remontada à mão. A Tabela 5 (estratégias de comunicação) não tem grade no PDF e ficou como texto e lista. As sugestões de prescrição do item 8.3.1 para dor moderada, em duas colunas no original, foram transcritas uma coluna depois da outra (opioide fraco, "OU", opioide forte em dose baixa).
-- **Figuras:** 9 imagens guardadas em `assets/DIRETRIZ-SESDF-2018-CUIDADOS-PALIATIVOS-UTI-ADULTO/` (0,47 MB): p. 3, Figura 1 (papel dos cuidados paliativos durante a doença e o luto); p. 15 e 16, Figuras 2 e 3 (indicadores NECPAL adaptados à UTI, formulários com campos SIM/NÃO); p. 20, Fluxograma 1; p. 22, Fluxograma 2; p. 24, Fluxograma 3; p. 34, Figura 4 (escalas de dor; as faces da Escala de Faces são ilustração); p. 35, Figura 5 (Behavioural Pain Scale, em imagem, transcrita como tabela); p. 38, Figura 7 (curvas de concentração por via de administração). Texto de sete delas transcrito por leitura visual abaixo de cada imagem; as Figuras 2 e 3 (formulários extensos) ficaram com a leitura visual pendente para a Trilha I. A Figura 6 (escada analgésica da OMS, p. 36) é texto do PDF sobre caixas em imagem de fundo: as caixas não foram guardadas e o texto foi transcrito como tabela, com marcador.
+- **Figuras:** 9 imagens guardadas em `assets/DIRETRIZ-SESDF-2018-CUIDADOS-PALIATIVOS-UTI-ADULTO/` (0,47 MB): p. 3, Figura 1 (papel dos cuidados paliativos durante a doença e o luto); p. 15 e 16, Figuras 2 e 3 (indicadores NECPAL adaptados à UTI, formulários com campos SIM/NÃO); p. 20, Fluxograma 1; p. 22, Fluxograma 2; p. 24, Fluxograma 3; p. 34, Figura 4 (escalas de dor; as faces da Escala de Faces são ilustração); p. 35, Figura 5 (Behavioural Pain Scale, em imagem, transcrita como tabela); p. 38, Figura 7 (curvas de concentração por via de administração). Texto das nove transcrito por leitura visual abaixo de cada imagem: sete na conversão e as Figuras 2 e 3 (formulários extensos, em tabelas com as colunas SIM/NÃO) na Trilha I, em 01/12/2026, lidas da imagem ampliada; nenhuma leitura visual pendente. A Figura 6 (escada analgésica da OMS, p. 36) é texto do PDF sobre caixas em imagem de fundo: as caixas não foram guardadas e o texto foi transcrito como tabela, com marcador.
 - **Correções manuais depois do extrator:** área da capa reunida; chamadas de nota que o extrator deixou soltas em linha própria ("⁷⁻¹⁵", "²¹,⁷⁴,⁷⁶⁻⁷⁸,⁸⁰⁻⁸⁶", "⁷⁶,⁷⁷,⁸⁷,⁸⁹", "¹⁰³,¹⁰⁵⁻¹⁰⁷") recolocadas em sobrescrito; parágrafos e itens de lista partidos reunidos; título "Estatuto do Idoso, 2017: autonomia do paciente" separado do parágrafo anterior; título "6- Critérios de Inclusão" separado do texto; referências bibliográficas (formato "N - …") com as linhas de continuação reunidas, inclusive "- First of two parts", "- Second of two parts" e "- United States, 2016" das referências 55, 56 e 84; linhas "#" da Figura 6 escapadas (`\#`) para não virarem título.
 - **Fidelidade:** grafias do original mantidas, como "paraceramol" (Figura 6), "insufciente", "Reversivilidade", "minimanente", "situaç̧ões", "Fase 1" ao lado de "Fase II" e "Fase III" na Tabela 2, "As DVA", o parágrafo que começa por ". Nesta fase" (p. 43) e a referência "Critically III".
 - **Conferência palavra a palavra:** 24.011 palavras no PDF (sem o rodapé) e 23.983 na transcrição (sem os textos lidos das imagens; o texto da Figura 6, que é texto do PDF, entra na contagem); 42 faltando e 14 sobrando, todas explicadas: o rótulo vertical "T I P O D E C U I D A D O" das Tabelas 2 e 3 reunido em "TIPO DE CUIDADO" (26 letras faltando, 6 palavras sobrando) e 8 chamadas de nota que o PDF separa da palavra por espaço e a transcrição cola em sobrescrito ("paciente³⁰", "comportamentos⁵²", "Scale²¹", "adequados⁷⁶", "opioides⁷⁴", "dispositivo⁵", "indesejáveis⁹⁰", "analgésicos⁷⁴": 16 partes faltando, 8 palavras sobrando).
@@ -448,7 +448,64 @@ O NECPAL CCOMS-ICO é uma ferramenta para identificar pacientes com doenças cr�
 
 ![Figura da página 15](../assets/DIRETRIZ-SESDF-2018-CUIDADOS-PALIATIVOS-UTI-ADULTO/p015-figura-2.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
+_Texto da figura (leitura visual):_
+
+| **Questão intuitiva** que integra comorbidades, aspectos sociais e outros fatores: | |
+|---|---|
+| Você se surpreenderia se este paciente morresse nos próximos 12 meses? | SIM ( ) NÃO ( ) |
+| O paciente com doença avançada ou o principal cuidador solicitou tratamento exclusivamente paliativo ou de conforto? Eles sugeriram Limitação do Esforço Terapêutico ou rejeitaram tratamentos específicos ou com fins curativos? | SIM ( ) NÃO ( ) |
+| A equipe assistente identificou necessidade de Cuidados Paliativos? | SIM ( ) NÃO ( ) |
+
+**INDICADORES CLÍNICOS GERAIS**
+(qualquer 1 dos seguintes indicadores, nos últimos 6 meses)
+
+| Declínio Nutricional: | |
+|---|---|
+| Perda de peso > 10% | SIM ( ) NÃO ( ) |
+
+| Declínio Funcional: | |
+|---|---|
+| Declínio de > 30% na Escala de Performance Paliativa (PPS) | SIM ( ) NÃO ( ) |
+
+| Declínio Cognitivo: | |
+|---|---|
+| Declínio no Mini Exame do Estado Mental (se possível avaliar) OU | SIM ( ) NÃO ( ) |
+| Declínio cognitivo prévio | SIM ( ) NÃO ( ) |
+
+| Dependência acentuada: | |
+|---|---|
+| Escala de Performance Paliativa (PPS) < 50% | SIM ( ) NÃO ( ) |
+
+| Sinais e sintomas geriátricos recorrentes ou persistentes (dados prévios): | |
+|---|---|
+| Quedas | SIM ( ) NÃO ( ) |
+| Infecções | SIM ( ) NÃO ( ) |
+| Disfagia | SIM ( ) NÃO ( ) |
+| Úlceras por pressão | SIM ( ) NÃO ( ) |
+| *Delirium* | SIM ( ) NÃO ( ) |
+
+| Sintomas persistentes: | |
+|---|---|
+| Dor | SIM ( ) NÃO ( ) |
+| Náuseas / Vômitos | SIM ( ) NÃO ( ) |
+| Dispneia | SIM ( ) NÃO ( ) |
+| Caquexia / Hiporexia | SIM ( ) NÃO ( ) |
+| Fadiga | SIM ( ) NÃO ( ) |
+| Sonolência / Insônia | SIM ( ) NÃO ( ) |
+
+| Condições psicossociais prévias: | |
+|---|---|
+| Ansiedade | SIM ( ) NÃO ( ) |
+| Depressão | SIM ( ) NÃO ( ) |
+| Vulnerabilidade social | SIM ( ) NÃO ( ) |
+
+| Múltiplas morbidades prévias: | |
+|---|---|
+| > 2 morbidades crônicas (lista específica de indicadores) | SIM ( ) NÃO ( ) |
+
+| Uso de recursos: | |
+|---|---|
+| > De 2 internações não planejadas nos últimos 6 meses | SIM ( ) NÃO ( ) |
 
 Figura 2: Indicadores clínicos para identificar pacientes com maior probabilidade de necessidade de implementação de Cuidados Paliativos em UTI. Adaptado para contexto de Terapia Intensiva de NECPAL CCOMS-ICO, 2016⁴⁶.
 
@@ -456,7 +513,62 @@ Figura 2: Indicadores clínicos para identificar pacientes com maior probabilida
 
 ![Figura da página 16](../assets/DIRETRIZ-SESDF-2018-CUIDADOS-PALIATIVOS-UTI-ADULTO/p016-figura-3.png)
 
-_Texto da figura:_ [LEITURA VISUAL PENDENTE — Trilha I]
+_Texto da figura (leitura visual):_
+
+**LISTA ESPECÍFICA DE INDICADORES**
+(morbidades prévias)
+
+| DOENÇA NEOPLÁSICA: | |
+|---|---|
+| Câncer metastático (estágio IV e estadio III nos casos de pulmão, pâncreas, estômago e esôfago) que apresentam baixa resposta ou contraindicação a tratamento específico | SIM ( ) NÃO ( ) |
+| Progressão durante o tratamento ou metástases para órgãos vitais (SNC, fígado, pulmão) | SIM ( ) NÃO ( ) |
+| Sintomas refratários (persistência apesar de tratamento otimizado) | SIM ( ) NÃO ( ) |
+
+| CIRROSE HEPÁTICA AVANÇADA: | |
+|---|---|
+| Classificação Child C | SIM ( ) NÃO ( ) |
+| Ascite refratária a diuréticos | SIM ( ) NÃO ( ) |
+| Síndrome hepatorrenal | SIM ( ) NÃO ( ) |
+| Hemorragia digestiva alta devido à hipertensão portal com falha de resposta ao tratamento farmacológico e endoscópico | SIM ( ) NÃO ( ) |
+| Carcinoma hepatocelular estadio C ou D | SIM ( ) NÃO ( ) |
+
+| DOENÇA CARDÍACA CRÔNICA: | |
+|---|---|
+| Insuficiência cardíaca estágio III ou IV da NYHA (*New York Heart Association*), doença valvar grave NÃO operável ou doença coronariana NÃO operável | SIM ( ) NÃO ( ) |
+| Dispneia em repouso ou aos mínimos esforços | SIM ( ) NÃO ( ) |
+| Ecocardiografia mostrando FE < 30% ou hipertensão pulmonar grave (> 60 mmHg) | SIM ( ) NÃO ( ) |
+| Insuficiência renal associada (TFG < 30 L/min) | SIM ( ) NÃO ( ) |
+
+| DOENÇA PULMONAR CRÔNICA: | |
+|---|---|
+| Dispneia em repouso ou aos mínimos esforços | SIM ( ) NÃO ( ) |
+| Sintomas apesar de otimização terapêutica | SIM ( ) NÃO ( ) |
+| Critérios de gravidade pela espirometria: VEF1 < 30% ou CVF < 40% / DLCO < 40% | SIM ( ) NÃO ( ) |
+| Oxigenioterapia domiciliar | SIM ( ) NÃO ( ) |
+| Insuficiência cardíaca sintomática (cor pulmonale) | SIM ( ) NÃO ( ) |
+| Admissões hospitalares recorrentes (> 3 internações em 12 meses devido a exabarções de DPOC) | SIM ( ) NÃO ( ) |
+
+| DOENÇA NEUROLÓGICA MOTORA (Doença do Primeiro Neurônio Motor, Esclerose Múltipla, Esclerose Lateral Amiotrófica, Doença de Parkinson): | |
+|---|---|
+| Deterioração progressiva da função física e/ou cognitiva, apesar de terapia adequada | SIM ( ) NÃO ( ) |
+| Sintomas complexos e difíceis | SIM ( ) NÃO ( ) |
+| Problemas de fala com dificuldade crescente de comunicação | SIM ( ) NÃO ( ) |
+| Disfagia progressiva | SIM ( ) NÃO ( ) |
+| Pneumonia por aspiração recorrente / frequente dispneia ou insuficiência respiratória | SIM ( ) NÃO ( ) |
+
+| DOENÇA VASCULAR CEREBRAL CRÔNICA: | |
+|---|---|
+| Fase aguda (< 3 meses após o Acidente Vascular Cerebral): persistência de rebaixamento do nível de consciência | SIM ( ) NÃO ( ) |
+| Fase crônica (> 3 meses após o Acidente Vascular Cerebral): complicações clínicas reincidentes | SIM ( ) NÃO ( ) |
+| Demência Vascular em fase grave | SIM ( ) NÃO ( ) |
+
+| DEMÊNCIA: | |
+|---|---|
+| Progressão de declínio funcional, nutricional ou cognitivo | SIM ( ) NÃO ( ) |
+
+| FRAGILIDADE: | |
+|---|---|
+| Avaliação Geriátrica Ampla sugerindo piora da fragilidade | SIM ( ) NÃO ( ) |
 
 Figura 3: Lista específica de indicadores clínicos para identificar pacientes com maior probabilidade de necessidade de implementação de Cuidados Paliativos em UTI. Adaptado para contexto de Terapia Intensiva de NECPAL CCOMS-ICO, 2016⁴⁶.
 
@@ -1775,6 +1887,7 @@ o rediscussão de estratégias de implantação e o discussão dos casos clínic
 - OCR utilizado: Não
 - Falhas de leitura: Não
 - Conteúdo parcialmente recuperado: Não
+- Leituras visuais: 9 feitas (2 na Trilha I, em 01/12/2026), nenhuma pendente
 
 ## Status da Conversão
 

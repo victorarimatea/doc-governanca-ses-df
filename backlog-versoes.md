@@ -2,6 +2,25 @@
 
 ---
 
+## v1.54.0 — 2026-12-01
+
+**Tipo de alteração:** Onda 6 — pendências do lote-teste resolvidas; extratores melhorados
+**Autorizado por:** victorarimatea (conversa de 01/12/2026: "Fechar as pequenas", "Transcrever a R6-0191", "Melhorar a rodada noturna")
+**Status:** ativo
+**Exposição de motivos:** fechar o que o lote-teste deixou pendente antes do primeiro lote noturno e levar ao extrator as correções que os agentes acharam.
+
+### Alterações
+- `PROTOCOLO-SESDF-2023-ASSISTENCIA-NUTRICIONAL-ADULTO-UTI.md` (R6-0191, novo): fichas e formulários reconstruídos como tabelas; conferência palavra a palavra sem diferença (11.337 palavras); primeiro documento do tema E6 Nutrição clínica.
+- Leituras visuais feitas nas 18 figuras pendentes (R6-0231 7, R6-0036 4, R6-0136 4, R6-0112 2, R6-0038 1); doses das tabelas de medicamentos relidas contra a imagem. Na R6-0231, a figura da Declaração de Óbito é cortada no próprio PDF (`[trecho cortado no original]`). Continua pendente: a ordem das setas dos 195 fluxogramas desenhados da R6-0231.
+- Imagens da R6-0231 reduzidas por paleta de cores (17 MB → 11 MB), legibilidade conferida.
+- `ferramentas/onda6_word.py`: rodapé e cabeçalho reconhecidos pelo texto em qualquer altura (inclusive na página 1 e sobrepostos), chamada de nota pelo sinalizador de sobrescrito, tabelas de páginas seguidas só unidas quando adjacentes, capa delimitada pelo primeiro título numerado, quebra dentro de célula vira espaço (`<br>` só antes de marcador ou em fração). Regressão em 50 PDFs da Onda 6 sem piora real (ex.: palavras sobrando no R6-0191 de 933 para 7; no R6-0222 de 115 para 3).
+- `ferramentas/onda6_sei.py`: cabeçalho e rodapé de impressão do Chrome retirados; marcadores de lista de 1 a 4,5 pt. R6-0260 de 372 palavras sobrando para 0; R6-0545 com saída idêntica.
+- Vigências vencidas (R6-0107, R6-0110, R6-0198): a CPPAS ainda as lista como "vigentes em atualização" em 01/12/2026, sem versão nova; nada a mudar.
+- `TAXONOMIA.md`: distribuição recontada.
+- Pendências conhecidas do extrator: palavras partidas pela coluna da tabela, células cortadas pelo `find_tables`, linha partida entre páginas com 1ª célula preenchida, sobrescrito isolado no SEI; extrator de fluxogramas de classificação de risco não generalizado (só o R6-0132 usa o modelo).
+
+---
+
 ## v1.53.0 — 2026-12-01
 
 **Tipo de alteração:** Taxonomia v1.2 — dez temas novos e revisão da classificação
