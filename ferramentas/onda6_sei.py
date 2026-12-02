@@ -20,8 +20,8 @@ Família: documentos do SEI-GDF abertos no visualizador do SEI e impressos pelo 
   de distância na mesma altura viram linhas separadas (ex.: número da nota e data);
 - parágrafo novo quando o espaço entre linhas passa de 3 pt, quando a linha começa por
   numeração (1., 5.3.1.), por marcador de lista (quadrado ou bolinha desenhados, de 1 a 4,5 pt,
-  quase tão largos quanto altos, à esquerda do começo da linha e na altura dela), quando
-  divide a mesma altura com a linha anterior ou quando é centralizada e não alinhada à
+  quase tão largos quanto altos, à esquerda do começo da linha, a até 120 pt dele, na altura dela — o SEI separa marcador e texto por tabulação larga; v1.56.0), quando
+  divide a mesma altura com a linha anterior (salvo número de item sozinho, como "1.", que se junta ao texto da mesma altura; v1.56.0) ou quando é centralizada e não alinhada à
   esquerda com a anterior (o bloco de assinaturas do SEI é alinhado à esquerda no meio da
   página); nos demais casos a linha continua o parágrafo, com espaço (sem espaço depois de
   "?" e "&", para não partir o endereço de conferência do SEI); linha terminada em " -"
@@ -39,6 +39,11 @@ from collections import Counter
 import pymupdf
 
 NUM = re.compile(r'^(\d+(?:\.\d+)*\.)\s')
+
+
+def same_row_num(paras, prev, ln, t):
+    # número de item sozinho ("1.") seguido, na mesma altura, do texto separado por tabulação larga
+    return bool(paras) and prev is not None and ln['y0'] < prev['y1'] - 1 and ln['x0'] > prev['x1'] and re.fullmatch(r'\d+(\.\d+)*\.', paras[-1]['text'].strip()) is not None
 
 
 def visual_lines(page):
@@ -125,7 +130,7 @@ def extract(pdf):
         prev = None
         for ln in lines:
             t = ln['text']
-            is_bullet = any(ln['y0'] - 1 <= (b.y0 + b.y1) / 2 <= ln['y1'] + 1 and b.x1 <= ln['x0'] + 1 and ln['x0'] - b.x1 < 30
+            is_bullet = any(ln['y0'] - 1 <= (b.y0 + b.y1) / 2 <= ln['y1'] + 1 and b.x1 <= ln['x0'] + 1 and ln['x0'] - b.x1 < 120
                             for b in bys)
             num = NUM.match(t + ' ')
             centered = ln['x0'] > left + 80 and (ln['x1'] < right - 40)
@@ -149,6 +154,8 @@ def extract(pdf):
                 short_end = prev['x1'] < right - 60 and re.search(r'[:.;]$', prev['text'])
                 new = (gap > 3 or same_row or short_end or bool(num) or is_bullet or centered_break or heading is not None
                        or paras[-1]['kind'] == 'h' or (paras[-1].get('centered') and not same_block))
+            if new and same_row_num(paras, prev, ln, t):
+                paras[-1]['text'] += ' ' + t; prev = ln; continue
             if new:
                 kind = 'h' if heading else ('li' if is_bullet else 'p')
                 paras.append({'kind': kind, 'level': heading, 'text': t, 'centered': centered})

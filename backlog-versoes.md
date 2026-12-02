@@ -2,6 +2,42 @@
 
 ---
 
+## v1.56.0 — 2026-12-01
+
+**Tipo de alteração:** Onda 6 — primeiro lote noturno (44 protocolos, manuais e notas técnicas da SES-DF); lote 1 do manifesto concluído
+**Autorizado por:** `AUTONOMIA.md` §1 (transcrição nova com conferência palavra a palavra); tarefa agendada noturna da Onda 6
+**Status:** ativo
+**Exposição de motivos:** seguir a fila do R6-02: as 32 obras restantes do lote 1 (regulação e urgência) e as primeiras 18 do lote 2 (protocolos assistenciais vigentes).
+
+### Alterações
+- 44 transcrições novas em `10-protocolos-e-notas-tecnicas/` (28 notas técnicas e informativas, 11 protocolos e 5 manuais), todas aprovadas por `ferramentas/onda6_consolidar.py`; figuras em 8 pastas de `assets/`. Destaques: os três Protocolos de Regulação Médica de Urgência do SAMU-DF (clínica médica, pediatria e obstetrícia), critérios de admissão em UTI e UCI neonatal (NT 5/2020 GESTI), regulação de cirurgias eletivas de ortopedia e de cirurgia geral, encaminhamento em saúde mental, odontologia, geriatria, endocrinologia e oftalmologia, PrEP para pessoas privadas de liberdade, afirmação de gênero, dupilumabe, liraglutida e sugamadex.
+- Seis PDFs digitalizados, sem camada de texto (R6-0304, R6-0319, R6-0432, R6-0523, R6-0530, R6-0583), transcritos por OCR (`tesseract -l por`) revisado página a página na imagem; a conferência palavra a palavra é contra o OCR revisado, como dizem as Observações. R6-0627 (PDF24/Ghostscript sem tabela de caracteres) decodificado pelo desenho das letras e conferido com OCR.
+- Lote 1 do manifesto concluído (83 obras). 95 das 621 obras transcritas; 526 na fila.
+- Seis obras longas devolvidas à fila sem .md (não couberam com qualidade): R6-0028 Manual de Organização da APS (122 p.), R6-0033 Manual de Enfermagem no Parto e Nascimento (111 p.), R6-0041 Nutrição em Cuidados Paliativos (78 p.), R6-0032 Enfermagem nos Centros de Parto Normal (67 p.), R6-0029 Pé diabético (57 p.) e R6-0035 Cuidado farmacêutico na tuberculose (57 p.). O manifesto as marca de novo como "pendente".
+- `ferramentas/onda6_sei.py`: marcador de lista aceito a até 120 pt do texto (era 30 pt; o SEI separa marcador e texto por tabulação larga) e número de item sozinho ("1.") juntado ao texto da mesma altura. Testado em 13 notas do SEI publicadas neste lote: conferência palavra a palavra igual em todas (12 sem diferença; R6-0506 com as mesmas 12/24 do cabeçalho de dois níveis); itens de lista recuperados na R6-0467 (5 → 155), R6-0349 (8 → 42) e R6-0657 (0 → 7), e títulos numerados inteiros na R6-0611.
+- PDFs copiados para a `00-entrada` com o nome-base de cada Markdown (44).
+- `TAXONOMIA.md`: distribuição recontada sobre 261 arquivos; propostas de tema novo listadas em "Propostas em aberto" e levadas à caixa de decisões (item TEMAS-ONDA6-L2, reservado).
+- `INDICE.md`, `README.md`, `REVISAO-CONTROLE.md` e `revisoes/ONDA-6-MANIFESTO.tsv` atualizados por `onda6_consolidar.py --aplicar`.
+
+### Lições do lote
+- Peso das obras: protocolo do Word com mais de ~50 páginas e muitas tabelas (doses, formulários, fluxogramas vetoriais) pesa como 5 ou mais obras comuns, não só os de mais de 100 páginas. Dos seis devolvidos, nenhum passava de 122 páginas, mas todos ficaram por último e sem tempo. Na próxima noite, dar a cada obra longa um agente só seu, ou uma a duas por agente com o resto do grupo em notas curtas.
+- Documentos digitalizados (6 de 50) não aparecem no manifesto: contar páginas e palavras extraíveis antes de montar os grupos e pesar a página digitalizada como ~1.000 palavras.
+- Os agentes acharam repetições prováveis para lotes futuros: R6-0392 (mesma NT 2/2021 GESNUT do R6-0591) e R6-0303 (outra versão da NT 8/2021 GESCIR do R6-0304, com mais assinaturas); conferir quando chegarem na fila.
+- Anexos citados como documentos SEI à parte e ausentes do PDF publicado: R6-0507 (Anexos I e II), R6-0508 (Anexo I), R6-0523 (Anexo 1), R6-0552 (quatro anexos).
+- R6-0611 (Nota Informativa 1/2024, questionamentos ao termo de referência do SAMU) é de gestão, não assistencial: gravada com `natureza: gestao` e `sem-vigencia-normativa`.
+- Vigência para a revisão: R6-0657 e R6-0583 marcadas `exaurida` (nota substituída por protocolo de 2023; piloto de 30 dias em 2018); R6-0523 `nao-verificada` (vale até protocolo que a substitua; o acervo já tem o protocolo de 2026 de cirurgia geral, que não a cita); R6-0349, R6-0468, R6-0591, R6-0765 e R6-0319 com prazo vencido, marcadas vigentes com o vencimento no `status_documental`; R6-0439, R6-0440 e R6-0442 sem data nem portaria, ano tirado da geração do PDF.
+- R6-0441 (SAMU pediatria, 56 p.): conferência palavra a palavra explicada (60/2), mas a revisão visual da estrutura foi por amostragem (p. 1–4, 31 e 41–46); rever o resto numa revisão semanal.
+
+### Pendências
+- Leitura visual (Trilha I): R6-0027, as duas faces do folder do Anexo IV (p. 35 e 36).
+- Ajustes de extrator propostos e não incorporados (sem teste em 3 obras publicadas nesta noite):
+  - `onda6_sei.py`: retirar o rodapé "… (nº SEI) SEI processo / pg. N" do PDF exportado pelo próprio SEI (wkhtmltopdf e Qt), com parágrafos partidos entre páginas (R6-0417, R6-0432, R6-0378); entrelinha de ~3,1 pt do wkhtmltopdf abre um parágrafo por linha (cópia `onda6_sei_wk.py` do grupo 4); montar tabelas pela grade de traços, sem cabeçalho repetido por página e com linha partida reunida; reconhecer o negrito da fonte do SEI nos títulos; bolinha vazada como segundo nível de lista; ligaduras do Calibri sem caractere ("ti", "tí", "fí", "tt" saindo como "/", "Ɵ", "Ʃ" ou "9").
+  - `onda6_word.py`: marcadores das fontes Symbol/Wingdings (U+F000–U+F0FF) e "o" de segundo nível em Courier New; continuação de item com recuo pendente; logotipo de cabeçalho repetido com objeto de imagem diferente em cada página (98 falsas figuras na R6-0440, 110 na R6-0441, 22 na R6-0439) — comparar pelo conteúdo; chamada de nota sobrescrita perto do rodapé tomada por número de página (R6-0030, R6-0021) e chamada em fonte maior que 7,5 pt deslocada (R6-0034); linha sombreada da tabela abrindo colunas vazias (quadros da REME em R6-0025 e R6-0040); diagramas de caixas em vetor não apontados (R6-0026, p. 24).
+  - Geral: avisar quando houver caractere sem correspondência no texto extraído; decodificação de fontes sem tabela (PDF24/Ghostscript) pelo desenho das letras, como na R6-0627 (`t3map.py` do grupo 3).
+- Seis obras longas de volta à fila (acima).
+
+---
+
 ## v1.55.0 — 2026-12-01
 
 **Tipo de alteração:** Busca temática mensal — 2º ciclo (M-04); Onda 7 no roadmap

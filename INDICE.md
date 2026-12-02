@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-01 (Onda 6: 1 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 268 (224 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-01 (Onda 6: 44 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 312 (268 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -259,7 +259,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (52 documentos)
+## 10-protocolos-e-notas-tecnicas/ (96 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -317,6 +317,50 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `PROTOCOLO-SESDF-2026-REGULACAO-VIDEO-ELETROENCEFALOGRAMA-ADULTOS.md` | Regulação para vídeo-eletroencefalograma em adultos | ~416 |
 | `PROTOCOLO-SESDF-2026-URGENCIAS-ODONTOLOGICAS.md` | Protocolo assistencial de urgências odontológicas | ~945 |
 | `PROTOCOLO-SESDF-2023-ASSISTENCIA-NUTRICIONAL-ADULTO-UTI.md` | Assistência nutricional do adulto em terapia intensiva | ~1352 |
+| `MANUAL-SESDF-2025-ACOMPANHAMENTO-PSICOEDUCATIVO-APS-PRIVADOS-DE-LIBERDADE.md` | Manual de acompanhamento psicoeducativo na APS das pessoas privadas de liberdade que respondem por crimes contra a dignidade sexual | ~797 |
+| `MANUAL-SESDF-2026-ENFERMAGEM-DO-TRABALHO.md` | Manual de Enfermagem do Trabalho da SES-DF | ~1284 |
+| `MANUAL-SESDF-2026-FLUXO-ATENDIMENTO-FARMACEUTICO-PREP-PEP-TARV.md` | Manual do fluxo de atendimento farmacêutico em PrEP, PEP e TARV na APS | ~456 |
+| `MANUAL-SESDF-2026-PREP-PESSOAS-PRIVADAS-DE-LIBERDADE.md` | Manual de ampliação do acesso à PrEP para pessoas privadas de liberdade no DF | ~827 |
+| `NOTA-INFORMATIVA-SESDF-1-2024-GD-QUESTIONAMENTOS-TERMO-REFERENCIA-SAMU.md` | Nota Informativa nº 1/2024 GD — respostas a questionamentos de empresas sobre o Termo de Referência da solução de TI do SAMU-DF | ~194 |
+| `NOTA-TECNICA-SESDF-1-2018-DISSAM-ENCAMINHAMENTO-CRIANCAS-ADOLESCENTES-SAUDE-MENTAL.md` | Nota Técnica nº 1/2018 DISSAM — encaminhamento de crianças e adolescentes aos serviços de saúde mental infantojuvenil da atenção secundária | ~347 |
+| `NOTA-TECNICA-SESDF-1-2022-DISSAM-REGULACAO-INTERNACAO-TRANSTORNOS-MENTAIS.md` | Nota Técnica nº 1/2022 DISSAM — critérios de regulação para internação por transtornos mentais e comportamentais | ~458 |
+| `NOTA-TECNICA-SESDF-1-2023-DISSAM-ENCAMINHAMENTO-CENTROS-ESPECIALIZADOS-SAUDE-MENTAL.md` | Nota Técnica nº 1/2023 - SES/SAIS/COASIS/DISSAM — encaminhamento e classificação de risco para os Centros Especializados em Saúde Mental | ~607 |
+| `NOTA-TECNICA-SESDF-1-2026-GEO-AVALIACAO-ORTODONTIA-PRE-CIRURGICA.md` | Nota Técnica nº 1/2026 GEO — avaliação para ortodontia prévia à cirurgia ortognática | ~235 |
+| `NOTA-TECNICA-SESDF-11-2025-COASIS-REGULACAO-ACESSO-OFTALMOLOGIA.md` | Nota Técnica nº 11/2025 COASIS — regulação do acesso à Oftalmologia | ~619 |
+| `NOTA-TECNICA-SESDF-12-2023-DASIS-ENCAMINHAMENTO-HOMEOPATIA.md` | Nota Técnica nº 12/2023 DASIS — encaminhamento para Homeopatia na Atenção Secundária | ~219 |
+| `NOTA-TECNICA-SESDF-16-2018-DASIS-ENCAMINHAMENTO-ALERGIA-IMUNOLOGIA-PEDIATRICA.md` | Nota Técnica nº 16/2018 DASIS — encaminhamento em Alergia e Imunologia Pediátrica | ~325 |
+| `NOTA-TECNICA-SESDF-2-2018-CRDF-PILOTO-REGULA-MAIS-BRASIL-REGIAO-SUDOESTE.md` | Nota Técnica SEI-GDF nº 2/2018 - SES/CRDF — piloto do Projeto Regula Mais Brasil na Região Sudoeste | ~145 |
+| `NOTA-TECNICA-SESDF-2-2019-DISSAM-ENCAMINHAMENTO-ADULTOS-SAUDE-MENTAL-ATENCAO-SECUNDARIA.md` | Nota Técnica DISSAM nº 2/2019 — encaminhamento de adultos aos serviços de saúde mental da atenção secundária | ~516 |
+| `NOTA-TECNICA-SESDF-2-2020-ARAS-GENITALIA-AMBIGUA-DDS.md` | Nota Técnica nº 2/2020 ARAS — crianças com distúrbio de diferenciação sexual (genitália ambígua) | ~221 |
+| `NOTA-TECNICA-SESDF-2-2020-GESCIR-REGULACAO-CIRURGIAS-ELETIVAS-CIRURGIA-GERAL.md` | Nota Técnica nº 2/2020 GESCIR — regulação de cirurgias eletivas da cirurgia geral | ~852 |
+| `NOTA-TECNICA-SESDF-2-2021-GESNUT-ENCAMINHAMENTO-NUTRICAO-ATENCAO-SECUNDARIA.md` | Nota Técnica nº 2/2021 GESNUT — Encaminhamento à Nutrição na atenção secundária | ~415 |
+| `NOTA-TECNICA-SESDF-2-2021-GSS-DESOSPITALIZACAO-ASSISTENTES-SOCIAIS.md` | Nota Técnica nº 2/2021 GSS — Atuação dos assistentes sociais na desospitalização | ~337 |
+| `NOTA-TECNICA-SESDF-2-2023-NUEDU-VISITA-TECNICA-SUPERVISIONADA-SAMU.md` | Nota Técnica nº 2/2023 SAMU/NUEDU — Visita Técnica Supervisionada no SAMU 192DF | ~258 |
+| `NOTA-TECNICA-SESDF-2-2026-GEO-ENCAMINHAMENTO-ORTODONTIA-PRE-CIRURGICA.md` | Nota Técnica nº 2/2026 - SES/SEAS/SAIS/COASIS/DASIS/GEO — encaminhamento para ortodontia prévia à cirurgia ortognática | ~229 |
+| `NOTA-TECNICA-SESDF-20-2023-DASIS-ENCAMINHAMENTO-GERIATRIA.md` | Nota Técnica nº 20/2023 DASIS — critérios de encaminhamento para a especialidade de Geriatria | ~257 |
+| `NOTA-TECNICA-SESDF-21-2023-GESCIR-ENCAMINHAMENTO-ORTOPEDIA-TRAUMATOLOGIA.md` | Nota Técnica nº 21/2023 GESCIR — regulação de consultas ambulatoriais de ortopedia e traumatologia | ~527 |
+| `NOTA-TECNICA-SESDF-23-2023-GESCIR-REGULACAO-CIRURGIAS-ELETIVAS-ORTOPEDIA.md` | Nota Técnica nº 23/2023 - SES/SAIS/CATES/DUAEC/GESCIR — regulação de cirurgias eletivas de ortopedia e traumatologia | ~489 |
+| `NOTA-TECNICA-SESDF-24-2023-GESCIR-RETAGUARDA-URGENCIA-ORTOPEDIA-TRAUMATOLOGIA.md` | Nota Técnica nº 24/2023 GESCIR — retaguarda à urgência e emergência em ortopedia e traumatologia | ~237 |
+| `NOTA-TECNICA-SESDF-4-2022-GESTI-EXTUBACAO-PALIATIVA.md` | Nota Técnica nº 4/2022 GESTI — extubação paliativa | ~398 |
+| `NOTA-TECNICA-SESDF-4-2026-GEO-ENCAMINHAMENTO-PROTESE-DENTARIA.md` | Nota Técnica nº 4/2026 GEO — critérios de encaminhamento para consulta em Prótese dentária | ~249 |
+| `NOTA-TECNICA-SESDF-5-2020-GESTI-CRITERIOS-ADMISSAO-UTI-E-UCI.md` | Nota Técnica nº 5/2020 GESTI — Critérios de admissão em UTI e UCI | ~1088 |
+| `NOTA-TECNICA-SESDF-5-2025-GESTI-SRAG-BRONQUIOLITE-NEONATAL.md` | Nota Técnica nº 5/2025 GESTI — fluxo do recém-nascido com SG/SRAG (bronquiolite) | ~314 |
+| `NOTA-TECNICA-SESDF-7-2019-GESCIR-LITIASE-URINARIA-URGENCIA.md` | Nota Técnica nº 7/2019 GESCIR — litíase urinária nos serviços de urgência | ~316 |
+| `NOTA-TECNICA-SESDF-7-2025-SAIS-ENCAMINHAMENTO-TRIAGEM-PRIMEIRA-CONSULTA-RADIOTERAPIA.md` | Nota Técnica nº 7/2025 SAIS — triagem e primeira consulta em radioterapia (fluxo ambulatorial e emergencial) | ~337 |
+| `NOTA-TECNICA-SESDF-8-2021-GESAMB-ENCAMINHAMENTO-ENDOCRINOLOGIA-ADULTO.md` | Nota Técnica nº 8/2021 GESAMB — Regulação do acesso em Endocrinologia (adulto) | ~435 |
+| `NOTA-TECNICA-SESDF-8-2021-GESCIR-ESCLEROTERAPIA-VARIZES-MEMBROS-INFERIORES.md` | Nota Técnica nº 8/2021 GESCIR — Escleroterapia não estética de varizes (outra versão) | ~259 |
+| `PROTOCOLO-SESDF-2019-ATIVIDADES-CONDUTOR-VIATURAS-SAMU.md` | Protocolo de atividades do condutor de viaturas do SAMU DF 192 | ~420 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-MEDICA-SAMU-CLINICA-MEDICA.md` | Protocolos de regulação médica de urgência do SAMU-DF 192 — Clínica Médica (CM01 a CM15) | ~2155 |
+| `PROTOCOLO-SESDF-2019-REGULACAO-MEDICA-SAMU-PEDIATRIA.md` | Protocolos de regulação médica do SAMU-DF 192 — emergências pediátricas (PED 01 a PED 11) | ~1407 |
+| `PROTOCOLO-SESDF-2021-REGULACAO-MEDICA-SAMU-OBSTETRICIA.md` | Protocolos de regulação médica de urgência do SAMU-DF 192 e critérios de despacho de viaturas — obstetrícia (2021) | ~834 |
+| `PROTOCOLO-SESDF-2024-OBESIDADE-LIRAGLUTIDA.md` | Protocolo de tratamento da obesidade com liraglutida | ~493 |
+| `PROTOCOLO-SESDF-2024-TERAPIA-ORAL-DISFUNCAO-ERETIL.md` | Protocolo de terapia oral para disfunção erétil (tadalafila) | ~274 |
+| `PROTOCOLO-SESDF-2025-DUPILUMABE-DERMATITE-ATOPICA-GRAVE.md` | Protocolo de uso de dupilumabe na dermatite atópica grave | ~787 |
+| `PROTOCOLO-SESDF-2025-ETILEFRINA-HIPOTENSAO-TRANSOPERATORIA.md` | Protocolo — Etilefrina na hipotensão normovolêmica transoperatória | ~342 |
+| `PROTOCOLO-SESDF-2025-IODOPOVIDONA-PROFILAXIA-OFTALMIA-NEONATAL.md` | Protocolo — Iodopovidona 2,5% na profilaxia da oftalmia neonatal | ~397 |
+| `PROTOCOLO-SESDF-2025-SUGAMADEX-REVERSOR-BLOQUEADOR-NEUROMUSCULAR.md` | Protocolo para o uso do sugamadex como reversor de bloqueador neuromuscular em anestesia | ~345 |
+| `PROTOCOLO-SESDF-2026-AZATIOPRINA-ANEMIA-HEMOLITICA-AUTOIMUNE.md` | Protocolo de uso da azatioprina na anemia hemolítica autoimune | ~408 |
+| `PROTOCOLO-SESDF-2026-FARMACOLOGICO-AFIRMACAO-GENERO-PESSOAS-TRANS-ADULTAS.md` | Protocolo assistencial farmacológico para afirmação de gênero de pessoas trans adultas | ~872 |
 
 ---
 
