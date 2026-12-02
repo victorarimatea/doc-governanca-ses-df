@@ -16,6 +16,13 @@ temas: [financiamento-e-descentralizacao, planejamento-em-saude]
 esfera: federal
 especie: lei-complementar
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado do Planalto"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2012-01-16"

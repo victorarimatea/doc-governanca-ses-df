@@ -16,6 +16,13 @@ temas: [planejamento-em-saude, estrutura-da-ses-df]
 esfera: distrital
 especie: decreto
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2025-02-12 (DODF nº 013 - Seção I)"

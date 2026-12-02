@@ -16,6 +16,14 @@ temas: [prontuario]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: nao-verificada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-08"
+  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+relacoes:
+  - {tipo: revoga, referencia: "Resolução CFM nº 1.821/2007", alvo: "RESOLUCAO-CFM-1821-2007-PRONTUARIO-ELETRONICO", dispositivo: "art. 10"}
 publicacao_oficial:
   publicado: true
   veiculo: "2018-11-29 (DOU, Seção I)"

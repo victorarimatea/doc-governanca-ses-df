@@ -16,6 +16,15 @@ temas: [atencao-hospitalar, regulacao-do-acesso]
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes:
+  - {tipo: revoga, referencia: "Portaria SES-DF nº 773/2018", alvo: null, dispositivo: null}
+  - {tipo: revoga, referencia: "Portaria SES-DF nº 132/2020", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-01-15 (DODF nº 9, Seções 1, 2 e 3, p. 55, col. 1)"

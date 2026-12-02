@@ -16,6 +16,13 @@ temas: [contratualizacao-e-parcerias, estrutura-da-ses-df]
 esfera: distrital
 especie: decreto
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2019-02-18 (DODF nº 034 - Seção I)"

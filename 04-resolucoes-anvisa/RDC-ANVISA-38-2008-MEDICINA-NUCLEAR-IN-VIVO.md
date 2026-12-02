@@ -16,6 +16,13 @@ temas: [funcionamento-e-infraestrutura-de-servicos, atencao-hospitalar]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "AnvisaLegis"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "DOU de 5/06/2008, Seção 1"

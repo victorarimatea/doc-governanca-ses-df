@@ -16,6 +16,14 @@ temas: [assistencia-farmaceutica, prescricao-e-receituario]
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-08"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes:
+  - {tipo: revoga, referencia: "Portaria SES-DF nº 250/2014", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-04-01 (DODF nº 61, p. 10 a 15); republicada em 2026-09-23 (DODF nº 177, p. 5, col. 1)"

@@ -16,6 +16,15 @@ temas: [funcionamento-e-infraestrutura-de-servicos, terapia-intensiva, atencao-h
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "AnvisaLegis"
+relacoes:
+  - {tipo: alterada-por, referencia: "RDC nº 26/2012", alvo: "RDC-ANVISA-26-2012-ALTERA-RDC-7-2010-UTI", dispositivo: null}
+  - {tipo: alterada-por, referencia: "RDC nº 137/2017", alvo: "RDC-ANVISA-137-2017-ALTERA-ART-13-RDC-7-2010", dispositivo: "art. 13"}
 publicacao_oficial:
   publicado: true
   veiculo: "DOU de 25/02/2010, Seção 1"

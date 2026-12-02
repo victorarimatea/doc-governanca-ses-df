@@ -16,6 +16,14 @@ temas: [planejamento-em-saude, financiamento-e-descentralizacao]
 esfera: distrital
 especie: decreto
 natureza: normativa
+vigencia:
+  situacao: nao-verificada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Registro da transcrição"
+relacoes:
+  - {tipo: altera, referencia: "Lei distrital nº 7.378/2023 (PPA 2024–2027)", alvo: "PPA-DF-2024-2027-SAUDE", dispositivo: "Anexo II"}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-09-22 (DODF nº 179, seção 1, 2 e 3, p. 40, col. 2)"

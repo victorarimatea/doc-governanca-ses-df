@@ -16,6 +16,13 @@ temas: [cadastros-e-sistemas-de-informacao]
 esfera: distrital
 especie: ordem-de-servico
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-08"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2021-06-29 (DODF nº 120, p. 19, col. 2)"

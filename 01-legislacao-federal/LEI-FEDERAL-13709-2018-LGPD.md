@@ -16,6 +16,14 @@ temas: [protecao-de-dados-e-acesso-a-informacao]
 esfera: federal
 especie: lei
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado do Planalto"
+relacoes:
+  - {tipo: alterada-por, referencia: "Lei nº 13.853/2019", alvo: "LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2018-08-15 (DOU)"

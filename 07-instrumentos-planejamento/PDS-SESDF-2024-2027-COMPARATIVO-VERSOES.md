@@ -12,6 +12,13 @@ temas: [planejamento-em-saude]
 esfera: distrital
 especie: nota-tecnica
 natureza: gestao
+vigencia:
+  situacao: sem-vigencia-normativa
+  inicio: null
+  fim: null
+  verificada_em: "None"
+  fonte_verificacao: "Natureza do documento (não normativo)"
+relacoes: []
 publicacao_oficial:
   publicado: false
   veiculo: "documento-interno"

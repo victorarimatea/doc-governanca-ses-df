@@ -16,6 +16,14 @@ temas: [funcionamento-e-infraestrutura-de-servicos, atencao-hospitalar]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "AnvisaLegis"
+relacoes:
+  - {tipo: altera, referencia: "RDC nº 50/2002", alvo: "RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2002-11-18 (DOU, Seção 1, conforme a AnvisaLegis)"

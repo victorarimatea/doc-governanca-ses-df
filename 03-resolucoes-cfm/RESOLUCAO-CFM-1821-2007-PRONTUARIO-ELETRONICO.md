@@ -16,6 +16,14 @@ temas: [prontuario, protecao-de-dados-e-acesso-a-informacao]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: parcialmente-revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-08"
+  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+relacoes:
+  - {tipo: revogada-por, referencia: "Resolução CFM nº 2.218/2018", alvo: "RESOLUCAO-CFM-2218-2018-REVOGA-ART-10-RES-1821-2007", dispositivo: "art. 10"}
 publicacao_oficial:
   publicado: true
   veiculo: "2007-11-23 (DOU, Seção I, p. 252)"

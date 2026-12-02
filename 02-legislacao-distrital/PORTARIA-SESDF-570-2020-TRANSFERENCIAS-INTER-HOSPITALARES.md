@@ -17,6 +17,14 @@ subtemas: [politica-e-organizacao-da-regulacao, transferencias-inter-hospitalare
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-13"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes:
+  - {tipo: revogada-por, referencia: "Portaria SES-DF nº 839/2020", alvo: "PORTARIA-SESDF-839-2020-REVOGA-PORTARIA-570-2020", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2020-07-31 (DODF nº 144, p. 19)"

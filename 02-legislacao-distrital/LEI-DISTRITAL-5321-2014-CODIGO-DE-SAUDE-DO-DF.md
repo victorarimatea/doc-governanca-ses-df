@@ -16,6 +16,15 @@ temas: [organizacao-do-sus, estrutura-da-ses-df, vigilancia-em-saude]
 esfera: distrital
 especie: lei
 natureza: normativa
+vigencia:
+  situacao: parcialmente-revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes:
+  - {tipo: alterada-por, referencia: "Lei distrital nº 5.547/2015", alvo: null, dispositivo: "Título III e outros dispositivos"}
+  - {tipo: alterada-por, referencia: "Lei distrital nº 6.345/2019", alvo: null, dispositivo: "art. 93"}
 publicacao_oficial:
   publicado: true
   veiculo: "2014-03-07 (DODF nº 48, Seção 1, p. 2, col. 1)"

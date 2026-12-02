@@ -16,6 +16,14 @@ temas: [organizacao-do-sus, planejamento-em-saude, financiamento-e-descentraliza
 esfera: federal
 especie: lei
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado do Planalto"
+relacoes:
+  - {tipo: alterada-por, referencia: "Lei nº 14.510/2022", alvo: "LEI-FEDERAL-14510-2022-TELESSAUDE", dispositivo: "Título III-A"}
 publicacao_oficial:
   publicado: true
   veiculo: "1990-09-20"

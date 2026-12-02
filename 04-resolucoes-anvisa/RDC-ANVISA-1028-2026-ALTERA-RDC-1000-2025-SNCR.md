@@ -16,6 +16,14 @@ temas: [prescricao-e-receituario]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "AnvisaLegis"
+relacoes:
+  - {tipo: altera, referencia: "RDC nº 1.000/2025", alvo: "RDC-ANVISA-1000-2025-RECEITUARIOS-ELETRONICOS-CONTROLE-ESPECIAL", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-06-02 (DOU, Seção 1)"

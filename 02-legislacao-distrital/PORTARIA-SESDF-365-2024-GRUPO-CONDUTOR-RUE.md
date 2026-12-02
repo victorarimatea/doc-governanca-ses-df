@@ -17,6 +17,13 @@ subtemas: [organizacao-da-rede-de-urgencias]
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: nao-verificada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Registro da transcrição"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2024-08-16 (DODF nº 157, Seção I, pp. 6–7)"

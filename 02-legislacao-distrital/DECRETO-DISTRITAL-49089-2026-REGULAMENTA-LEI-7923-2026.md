@@ -16,6 +16,14 @@ temas: [direitos-dos-usuarios-e-equidade, saude-mental, regulacao-do-acesso]
 esfera: distrital
 especie: decreto
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
+relacoes:
+  - {tipo: regulamenta, referencia: "Lei distrital nº 7.923/2026", alvo: "LEI-DISTRITAL-7923-2026-POPULACAO-EM-SITUACAO-DE-RUA", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-08-24 (DODF nº 156 - Seção I)"

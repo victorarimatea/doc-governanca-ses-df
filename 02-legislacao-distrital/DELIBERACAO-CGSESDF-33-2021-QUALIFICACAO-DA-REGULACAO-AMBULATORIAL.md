@@ -17,6 +17,13 @@ subtemas: [politica-e-organizacao-da-regulacao]
 esfera: distrital
 especie: deliberacao
 natureza: normativa
+vigencia:
+  situacao: nao-verificada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2021-07-20 (DODF nº 135, Seções 1, 2 e 3, p. 4, col. 2)"

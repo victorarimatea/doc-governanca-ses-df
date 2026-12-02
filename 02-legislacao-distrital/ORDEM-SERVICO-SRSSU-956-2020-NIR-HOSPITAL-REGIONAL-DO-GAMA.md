@@ -17,6 +17,13 @@ subtemas: [gestao-de-leitos-e-fluxo-interno]
 esfera: distrital
 especie: ordem-de-servico
 natureza: normativa
+vigencia:
+  situacao: nao-verificada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Registro da transcrição"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2020-07-16 (DODF nº 133, p. 8)"

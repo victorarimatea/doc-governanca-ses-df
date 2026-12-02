@@ -16,6 +16,15 @@ temas: [protecao-de-dados-e-acesso-a-informacao]
 esfera: distrital
 especie: decreto
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
+relacoes:
+  - {tipo: regulamenta, referencia: "Lei distrital nº 4.990/2012", alvo: "LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF", dispositivo: null}
+  - {tipo: alterada-por, referencia: "Decreto distrital nº 36.690/2015", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2013-04-12 (DODF nº 075 - Seção I)"

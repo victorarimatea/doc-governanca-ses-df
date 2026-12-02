@@ -19,7 +19,7 @@ divisao:
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 5
   bytes_integral: 3165068
-  sha256_integral: c2192bde0f3ea741e6e90f2c31af8dd28dbef5a0f0543163ec5fe5d646413bff
+  sha256_integral: 783a5f9fd504a1c93b65d0090283ac2098e598ac4b61f54ec25b177879882e93
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS--PARTE-01-DE-05.md
@@ -46,6 +46,14 @@ divisao:
 esfera: federal
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: parcialmente-revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Saúde Legis"
+relacoes:
+  - {tipo: revogada-por, referencia: "Portaria GM/MS nº 9.262/2025", alvo: "PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO", dispositivo: "Anexo XXVI"}
 publicacao_oficial:
   publicado: true
   veiculo: "2017-10-03"

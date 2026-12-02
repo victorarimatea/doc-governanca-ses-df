@@ -2,6 +2,40 @@
 
 ---
 
+## v1.59.0 — 2026-12-02
+
+**Tipo de alteração:** Trilha A, fase 2 — `vigencia` e `relacoes` nos 173 documentos anteriores à skill v1.13
+**Autorizado por:** decisão D019 (campos analíticos, aprovada pelo Victor em 30/11/2026); `AUTONOMIA.md` §2 (checagens)
+**Status:** ativo
+**Exposição de motivos:** a página do tema da ferramenta Biblioteca (requisito RF12) precisa da situação de vigência estruturada e da norma revogadora, que hoje só estão no texto livre de `status_documental`.
+
+### Método
+- A vigência foi transposta do registro de conferência feito na transcrição (`status_documental`), sem nova consulta às fontes. `verificada_em` é a data dessa conferência citada no próprio registro (ex.: "página impressa em 13/10/2026"); `fonte_verificacao` é a fonte que ele cita (Planalto, DFLegis, SINJ-DF, Saúde Legis, AnvisaLegis, PDF do CFM, Cofen, CLDF, SEEC, DOU, DODF).
+- `vigente` só quando o registro afirma a vigência e cita a fonte consultada. Quando o registro não afirma a vigência, não cita fonte, ou cita só fonte secundária, a situação é `nao-verificada` (19 documentos, entre eles a IN SES-DF 01/2023 e a Portaria SES-DF 513/2022, que serão refeitas pelo DODF; a Resolução CIT 5/2026, conferida só no Conass Informa; a Resolução CFM 2.382/2024, suspensa por decisão judicial cujo teor não foi conferido; e o Código de Ética Médica, sem conferência de alterações posteriores a 2019).
+- `parcialmente-revogada` quando o registro aponta revogação de parte do ato: Lei distrital 5.321/2014 (Título III), Resolução CFM 1.821/2007 (art. 10), Portaria de Consolidação GM/MS 2/2017 (Anexo XXVI) e Resolução de Consolidação CIT 1/2021 (Anexo I). `exaurida` para a Resolução CFM 2.228/2019.
+- `inicio` só quando o registro dá a data de início da vigência (6 documentos); nos demais fica `null`, porque a data de publicação não é necessariamente a de início. `fim` fica `null` nos revogados: a data em que a revogação produziu efeito não foi conferida.
+- `relacoes`: 92 relações expressas na ementa, no `status_documental` ou na ficha (altera, revoga, regulamenta e os inversos). `alvo` aponta o `id_documento` quando o ato está no acervo; senão é `null`. Documentos sem relação registrada ficam com `relacoes: []`. Convenção usada para `dispositivo`: é sempre a parte atingida pela alteração, revogação ou regulamentação (ex.: em "revogada-por" da PC 2/2017, `Anexo XXVI` é o anexo da própria PC 2 que foi revogado); o artigo do ato que age fica fora, e `dispositivo` é `null` quando o ato inteiro é atingido.
+- Planos, relatórios, referências e artigos: `sem-vigencia-normativa`.
+
+### Correção da fase 1
+- `PPA-DF-2024-2027-SAUDE.md`: `especie: plano` e `natureza: gestao` passam a `lei` e `normativa`. O título mostra que o documento traz a Lei distrital 7.378/2023 e o programa temático, e não só o plano.
+
+### Alterações
+- 173 documentos: blocos `vigencia` e `relacoes` acrescentados ao cabeçalho, logo depois de `natureza`. Nenhuma palavra do texto mudou.
+- 7 documentos divididos: `divisao.sha256_integral` recalculado; o diff dos índices só acrescenta linhas ao cabeçalho.
+- `ROADMAP-ACERVO.md`: A-01 concluída.
+
+### Checagens
+- YAML lido sem erro nos 269 documentos; `vigencia.situacao` e `relacoes.tipo` só com valores controlados; todo `alvo` aponta para um `id_documento` existente.
+- `ferramentas/reintegrar.py --verificar-todos`: 7/7.
+- Nenhum arquivo apagado; nenhum documento novo.
+
+### Pendências
+- Nova conferência na fonte dos 19 documentos `nao-verificada`, nas revisões semanais.
+- `fim` da vigência dos 12 revogados e `inicio` dos demais, quando conferidos.
+
+---
+
 ## v1.58.0 — 2026-12-02
 
 **Tipo de alteração:** Taxonomia v2.0 (subtemas) — `TAXONOMIA.md` e revisão da classificação

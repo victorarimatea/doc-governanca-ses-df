@@ -20,6 +20,13 @@ subtemas: [escalonamento-operacional-e-centros-de-comando]
 esfera: internacional
 especie: guia
 natureza: referencia-externa
+vigencia:
+  situacao: sem-vigencia-normativa
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-12"
+  fonte_verificacao: "Natureza do documento (não normativo)"
+relacoes: []
 publicacao_oficial:
   publicado: false
   veiculo: "publicacao-institucional"

@@ -16,6 +16,14 @@ temas: [telessaude]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: exaurida
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto da própria resolução e da Resolução CFM nº 2.314/2022"
+relacoes:
+  - {tipo: revoga, referencia: "Resolução CFM nº 2.227/2018", alvo: "RESOLUCAO-CFM-2227-2018-TELEMEDICINA", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2019-03-06 (DOU, Seção I, p. 91)"

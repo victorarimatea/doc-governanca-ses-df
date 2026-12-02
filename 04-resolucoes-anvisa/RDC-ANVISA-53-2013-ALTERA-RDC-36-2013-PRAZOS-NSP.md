@@ -16,6 +16,15 @@ temas: [seguranca-do-paciente]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "AnvisaLegis"
+relacoes:
+  - {tipo: altera, referencia: "RDC nº 36/2013", alvo: "RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE", dispositivo: "art. 12"}
+  - {tipo: revogada-por, referencia: "RDC nº 292/2019", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "DOU de 20/11/2013, Seção 1"

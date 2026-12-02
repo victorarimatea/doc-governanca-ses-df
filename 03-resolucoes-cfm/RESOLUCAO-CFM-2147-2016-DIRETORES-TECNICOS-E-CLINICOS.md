@@ -16,6 +16,14 @@ temas: [etica-e-exercicio-profissional, atencao-hospitalar]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+relacoes:
+  - {tipo: alterada-por, referencia: "Resolução CFM nº 2.448/2025", alvo: "RESOLUCAO-CFM-2448-2025-AUDITORIA-MEDICA", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2016-10-27 (DOU, Seção I, p. 332-334)"

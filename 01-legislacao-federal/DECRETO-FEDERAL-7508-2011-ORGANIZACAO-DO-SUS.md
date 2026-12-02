@@ -16,6 +16,14 @@ temas: [organizacao-do-sus, planejamento-em-saude, carteira-de-servicos, regulac
 esfera: federal
 especie: decreto
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado do Planalto"
+relacoes:
+  - {tipo: regulamenta, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2011-06-29 (DOU)"

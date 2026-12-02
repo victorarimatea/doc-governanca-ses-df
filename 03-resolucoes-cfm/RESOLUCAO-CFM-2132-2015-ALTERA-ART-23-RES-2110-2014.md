@@ -17,6 +17,15 @@ subtemas: [samu-192]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto da resolução revogadora"
+relacoes:
+  - {tipo: altera, referencia: "Resolução CFM nº 2.110/2014", alvo: "RESOLUCAO-CFM-2110-2014-ATENDIMENTO-PRE-HOSPITALAR-MOVEL", dispositivo: "art. 23"}
+  - {tipo: revogada-por, referencia: "Resolução CFM nº 2.139/2016", alvo: "RESOLUCAO-CFM-2139-2016-ALTERA-ART-23-RES-2110-2014", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2016-01-13 (DOU, Seção I, p. 67)"

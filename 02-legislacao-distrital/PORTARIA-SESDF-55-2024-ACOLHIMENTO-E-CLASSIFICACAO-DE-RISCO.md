@@ -16,6 +16,14 @@ temas: [classificacao-de-risco, urgencia-e-emergencia]
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-08"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes:
+  - {tipo: revogada-por, referencia: "Portaria SES-DF nº 434/2024", alvo: "PORTARIA-SESDF-434-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-02-15 (DODF nº 31, seção I, p. 3, col. 1)"

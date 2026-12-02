@@ -17,6 +17,13 @@ subtemas: [upa-e-portas-hospitalares-de-urgencia]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Registro da transcrição"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2014-09-16 (DOU, Seção I, p. 81)"

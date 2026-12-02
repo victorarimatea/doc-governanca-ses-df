@@ -16,6 +16,13 @@ temas: [contratualizacao-e-parcerias, atencao-hospitalar]
 esfera: distrital
 especie: lei
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2017-07-04 (DODF nº 126 - Seção I)"

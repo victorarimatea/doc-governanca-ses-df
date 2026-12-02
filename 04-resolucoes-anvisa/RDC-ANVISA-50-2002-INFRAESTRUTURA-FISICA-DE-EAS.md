@@ -16,6 +16,17 @@ temas: [funcionamento-e-infraestrutura-de-servicos, atencao-hospitalar]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "AnvisaLegis"
+relacoes:
+  - {tipo: alterada-por, referencia: "RDC nº 307/2002", alvo: "RDC-ANVISA-307-2002-ALTERA-RDC-50-2002", dispositivo: null}
+  - {tipo: alterada-por, referencia: "RDC nº 38/2008", alvo: "RDC-ANVISA-38-2008-MEDICINA-NUCLEAR-IN-VIVO", dispositivo: null}
+  - {tipo: alterada-por, referencia: "RDC nº 51/2011", alvo: "RDC-ANVISA-51-2011-ANALISE-DE-PROJETOS-FISICOS", dispositivo: null}
+  - {tipo: alterada-por, referencia: "RDC nº 918/2024", alvo: "RDC-ANVISA-918-2024-BANCOS-DE-LEITE-HUMANO", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2002-02-22 (DOU, Seção 1, conforme a AnvisaLegis)"

@@ -16,6 +16,13 @@ temas: [etica-e-exercicio-profissional, contratualizacao-e-parcerias]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2025-11-04 (DOU, Edição 210, Seção 1, p. 168)"

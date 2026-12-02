@@ -16,6 +16,14 @@ temas: [funcionamento-e-infraestrutura-de-servicos, terapia-intensiva, atencao-h
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "AnvisaLegis"
+relacoes:
+  - {tipo: altera, referencia: "RDC nº 7/2010", alvo: "RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "DOU de 14/05/2012, Seção 1"

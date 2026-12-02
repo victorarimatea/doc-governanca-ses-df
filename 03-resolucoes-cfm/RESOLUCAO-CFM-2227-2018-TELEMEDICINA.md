@@ -16,6 +16,14 @@ temas: [telessaude]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto da resolução revogadora"
+relacoes:
+  - {tipo: revogada-por, referencia: "Resolução CFM nº 2.228/2019", alvo: "RESOLUCAO-CFM-2228-2019-REVOGA-RES-2227-2018", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2019-02-06 (DOU, Seção I, p. 58)"

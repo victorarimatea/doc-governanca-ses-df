@@ -14,8 +14,15 @@ data_transcricao: 2026-11-29
 versao_transcricao: 1.0
 temas: [planejamento-em-saude, financiamento-e-descentralizacao]
 esfera: distrital
-especie: plano
-natureza: gestao
+especie: lei
+natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto atualizado pela SEEC"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2023-12-29 (data da lei); texto atualizado da SEEC em PDF de 2024-12-12"

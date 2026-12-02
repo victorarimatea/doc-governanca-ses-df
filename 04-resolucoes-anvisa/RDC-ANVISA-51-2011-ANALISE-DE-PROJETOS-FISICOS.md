@@ -16,6 +16,13 @@ temas: [funcionamento-e-infraestrutura-de-servicos, vigilancia-em-saude]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "AnvisaLegis"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "DOU de 07/10/2011, Seção 1"

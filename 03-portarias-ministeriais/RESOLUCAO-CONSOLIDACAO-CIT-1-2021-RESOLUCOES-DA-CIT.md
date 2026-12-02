@@ -16,6 +16,18 @@ temas: [organizacao-do-sus, planejamento-em-saude]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: parcialmente-revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Saúde Legis"
+relacoes:
+  - {tipo: alterada-por, referencia: "Resolução CIT nº 2/2024", alvo: "RESOLUCAO-CIT-2-2024-MACRORREGIOES-INTERESTADUAIS-DE-SAUDE", dispositivo: null}
+  - {tipo: alterada-por, referencia: "Resolução CIT nº 3/2025", alvo: "RESOLUCAO-CIT-3-2025-DECISOES-DE-DIREITOS-HUMANOS-NO-SUS", dispositivo: null}
+  - {tipo: alterada-por, referencia: "Resolução CIT nº 4/2026", alvo: "RESOLUCAO-CIT-4-2026-REGIMENTO-INTERNO-DA-CIT", dispositivo: null}
+  - {tipo: revogada-por, referencia: "Resolução CIT nº 4/2026", alvo: "RESOLUCAO-CIT-4-2026-REGIMENTO-INTERNO-DA-CIT", dispositivo: "Anexo I"}
+  - {tipo: alterada-por, referencia: "Resolução CIT nº 5/2026", alvo: "RESOLUCAO-CIT-5-2026-REDE-VERA-COELHO", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2021-06-02 (DOU)"

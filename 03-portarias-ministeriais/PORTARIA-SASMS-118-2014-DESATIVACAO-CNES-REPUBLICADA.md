@@ -16,6 +16,14 @@ temas: [cadastros-e-sistemas-de-informacao]
 esfera: federal
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-25"
+  fonte_verificacao: "Texto da norma de consolidação"
+relacoes:
+  - {tipo: revogada-por, referencia: "Portaria de Consolidação SAES/MS nº 1/2022", alvo: "PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2014-06-16"

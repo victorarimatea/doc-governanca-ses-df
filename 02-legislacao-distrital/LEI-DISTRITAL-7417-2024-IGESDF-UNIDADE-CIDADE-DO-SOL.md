@@ -16,6 +16,14 @@ temas: [contratualizacao-e-parcerias]
 esfera: distrital
 especie: lei
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
+relacoes:
+  - {tipo: alterada-por, referencia: "Lei distrital nº 7.552/2024", alvo: "LEI-DISTRITAL-7552-2024-ALTERA-LEI-7417-2024", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-02-07 (DODF nº 011 - Seção I)"

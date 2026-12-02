@@ -16,6 +16,14 @@ temas: [contratualizacao-e-parcerias]
 esfera: distrital
 especie: lei
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
+relacoes:
+  - {tipo: altera, referencia: "Lei distrital nº 7.417/2024", alvo: "LEI-DISTRITAL-7417-2024-IGESDF-UNIDADE-CIDADE-DO-SOL", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-09-10 (DODF nº 173 - Seção I)"

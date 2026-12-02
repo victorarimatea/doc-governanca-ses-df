@@ -16,6 +16,13 @@ temas: [cadastros-e-sistemas-de-informacao]
 esfera: federal
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: nao-verificada
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-26"
+  fonte_verificacao: "Texto da norma de consolidação"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "não informado na ficha técnica"

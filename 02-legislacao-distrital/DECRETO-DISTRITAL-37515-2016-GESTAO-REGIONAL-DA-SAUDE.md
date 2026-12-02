@@ -16,6 +16,13 @@ temas: [estrutura-da-ses-df, planejamento-em-saude, financiamento-e-descentraliz
 esfera: distrital
 especie: decreto
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2016-07-27 (DODF nº 143 - Seção I)"

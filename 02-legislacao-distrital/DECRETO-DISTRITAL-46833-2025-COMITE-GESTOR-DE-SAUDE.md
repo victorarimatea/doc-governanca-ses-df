@@ -16,6 +16,14 @@ temas: [estrutura-da-ses-df, planejamento-em-saude]
 esfera: distrital
 especie: decreto
 natureza: normativa
+vigencia:
+  situacao: revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
+relacoes:
+  - {tipo: revogada-por, referencia: "Decreto distrital nº 46.855/2025", alvo: "DECRETO-DISTRITAL-46855-2025-COMITE-DE-PLANEJAMENTO-DA-SAUDE", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-02-07 (DODF nº 012 - Seção I)"

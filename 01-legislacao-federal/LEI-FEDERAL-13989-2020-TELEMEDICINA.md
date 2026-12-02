@@ -16,6 +16,14 @@ temas: [telessaude]
 esfera: federal
 especie: lei
 natureza: normativa
+vigencia:
+  situacao: revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado do Planalto"
+relacoes:
+  - {tipo: revogada-por, referencia: "Lei nº 14.510/2022", alvo: "LEI-FEDERAL-14510-2022-TELESSAUDE", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2020-04-16 (DOU)"
