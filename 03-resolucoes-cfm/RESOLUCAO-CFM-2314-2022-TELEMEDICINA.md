@@ -23,7 +23,7 @@ vigencia:
   verificada_em: "2026-11-29"
   fonte_verificacao: "PDF da resolução publicado pelo CFM"
 relacoes:
-  - {tipo: revoga, referencia: "Resolução CFM nº 1.643/2002", alvo: null, dispositivo: "art. 21"}
+  - {tipo: revoga, referencia: "Resolução CFM nº 1.643/2002", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2022-05-05 (DOU, Seção I, p. 227)"

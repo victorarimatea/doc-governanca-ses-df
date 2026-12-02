@@ -23,7 +23,7 @@ vigencia:
   verificada_em: "2026-11-08"
   fonte_verificacao: "PDF da resolução publicado pelo CFM"
 relacoes:
-  - {tipo: revoga, referencia: "Resolução CFM nº 1.601/2000", alvo: null, dispositivo: "art. 3º"}
+  - {tipo: revoga, referencia: "Resolução CFM nº 1.601/2000", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2005-12-05 (DOU, Seção I, p. 121; a data não consta do PDF do CFM e vem de cópias secundárias)"

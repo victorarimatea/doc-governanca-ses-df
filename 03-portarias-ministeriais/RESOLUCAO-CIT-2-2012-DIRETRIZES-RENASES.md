@@ -23,7 +23,7 @@ vigencia:
   verificada_em: "2026-10-22"
   fonte_verificacao: "Texto da norma de consolidação"
 relacoes:
-  - {tipo: revogada-por, referencia: "Resolução de Consolidação CIT nº 1/2021", alvo: "RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT", dispositivo: "art. 122, IV"}
+  - {tipo: revogada-por, referencia: "Resolução de Consolidação CIT nº 1/2021", alvo: "RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2012-01-18"

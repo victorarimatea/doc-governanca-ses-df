@@ -24,7 +24,7 @@ vigencia:
   fonte_verificacao: "PDF da resolução publicado pelo CFM"
 relacoes:
   - {tipo: alterada-por, referencia: "Resolução CFM nº 2.418/2024", alvo: "RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024", dispositivo: "art. 3º"}
-  - {tipo: revoga, referencia: "Resolução CFM nº 1.658/2002", alvo: null, dispositivo: "art. 8º"}
+  - {tipo: revoga, referencia: "Resolução CFM nº 1.658/2002", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-07-02 (DOU nº 125, Seção 1, p. 277)"

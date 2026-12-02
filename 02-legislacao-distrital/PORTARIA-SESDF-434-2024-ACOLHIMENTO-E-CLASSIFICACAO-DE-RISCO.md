@@ -23,7 +23,7 @@ vigencia:
   verificada_em: "2026-11-08"
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
-  - {tipo: revoga, referencia: "Portaria SES-DF nº 55/2024", alvo: "PORTARIA-SESDF-55-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO", dispositivo: "art. 9º"}
+  - {tipo: revoga, referencia: "Portaria SES-DF nº 55/2024", alvo: "PORTARIA-SESDF-55-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-09-19 (DODF nº 180, seção I, p. 5, col. 1)"

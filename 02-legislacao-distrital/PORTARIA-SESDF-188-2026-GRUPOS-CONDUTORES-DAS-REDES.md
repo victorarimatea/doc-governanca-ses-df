@@ -23,7 +23,7 @@ vigencia:
   verificada_em: "2026-11-29"
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
-  - {tipo: revoga, referencia: "Portaria SES-DF nº 182/2023", alvo: null, dispositivo: "art. 38"}
+  - {tipo: revoga, referencia: "Portaria SES-DF nº 182/2023", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-04-01 (DODF nº 61, Seções 1, 2 e 3, p. 19, col. 2)"

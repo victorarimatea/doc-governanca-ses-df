@@ -23,7 +23,7 @@ vigencia:
   verificada_em: "2026-10-25"
   fonte_verificacao: "Texto da norma de consolidação"
 relacoes:
-  - {tipo: revogada-por, referencia: "Portaria de Consolidação SAES/MS nº 1/2022", alvo: "PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA", dispositivo: "art. 432, LXIV"}
+  - {tipo: revogada-por, referencia: "Portaria de Consolidação SAES/MS nº 1/2022", alvo: "PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2014-02-19"

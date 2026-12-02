@@ -23,7 +23,7 @@ vigencia:
   verificada_em: "2026-10-26"
   fonte_verificacao: "Texto da norma de consolidação"
 relacoes:
-  - {tipo: revogada-por, referencia: "Portaria de Consolidação GM/MS nº 1/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS", dispositivo: "art. 560, XLII"}
+  - {tipo: revogada-por, referencia: "Portaria de Consolidação GM/MS nº 1/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2015-10-05 (DOU nº 190, Seção 1, p. 669, conforme o cabeçalho da cópia)"
