@@ -13,6 +13,7 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/e65da923a385422db118f7f891
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.1"
 temas: [urgencia-e-emergencia, atencao-hospitalar, transferencias-e-capacidade]
+subtemas: [upa-e-portas-hospitalares-de-urgencia, escalonamento-operacional-e-centros-de-comando]
 esfera: distrital
 especie: portaria
 natureza: normativa

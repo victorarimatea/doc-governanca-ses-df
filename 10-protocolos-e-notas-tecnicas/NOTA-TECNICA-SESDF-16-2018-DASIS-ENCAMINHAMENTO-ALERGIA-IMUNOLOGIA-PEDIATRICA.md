@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/25eb6aa7-efb7-a352-8
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [regulacao-do-acesso, saude-da-crianca-e-do-adolescente]
+subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 especie: nota-tecnica
 natureza: assistencial

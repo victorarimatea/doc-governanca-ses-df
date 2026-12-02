@@ -13,6 +13,7 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/61d302d0c57548879a1302b814
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [regulacao-do-acesso]
+subtemas: [politica-e-organizacao-da-regulacao]
 esfera: distrital
 especie: portaria
 natureza: normativa

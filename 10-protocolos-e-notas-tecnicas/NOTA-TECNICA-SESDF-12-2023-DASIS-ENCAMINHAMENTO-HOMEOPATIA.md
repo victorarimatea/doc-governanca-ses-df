@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/6d89ad65-7c6e-22d8-d
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [praticas-integrativas-e-complementares, regulacao-do-acesso]
+subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 especie: nota-tecnica
 natureza: assistencial

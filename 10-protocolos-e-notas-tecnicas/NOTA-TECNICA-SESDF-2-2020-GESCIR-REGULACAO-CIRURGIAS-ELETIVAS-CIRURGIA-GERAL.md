@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/64117/Nota+T%C3%A9cn
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [regulacao-do-acesso, atencao-hospitalar]
+subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
 especie: nota-tecnica
 natureza: assistencial

@@ -13,6 +13,7 @@ fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2016/21
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [urgencia-e-emergencia]
+subtemas: [samu-192]
 esfera: federal
 especie: resolucao
 natureza: normativa

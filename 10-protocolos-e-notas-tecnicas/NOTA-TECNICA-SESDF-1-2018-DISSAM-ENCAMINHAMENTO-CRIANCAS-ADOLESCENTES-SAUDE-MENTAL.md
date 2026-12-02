@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/64120/Nota+t%C3%A9cn
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [saude-mental, regulacao-do-acesso, saude-da-crianca-e-do-adolescente]
+subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 especie: nota-tecnica
 natureza: assistencial

@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/ecf99c75-7517-e112-f
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [reabilitacao-e-fisioterapia, urgencia-e-emergencia, atencao-hospitalar, etica-e-exercicio-profissional]
+subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

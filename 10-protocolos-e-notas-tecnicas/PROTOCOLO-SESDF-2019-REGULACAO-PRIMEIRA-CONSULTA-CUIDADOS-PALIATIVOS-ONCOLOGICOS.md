@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/f0bdb3c8-22bf-ad95-a
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [regulacao-do-acesso, cuidados-paliativos, atencao-oncologica]
+subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

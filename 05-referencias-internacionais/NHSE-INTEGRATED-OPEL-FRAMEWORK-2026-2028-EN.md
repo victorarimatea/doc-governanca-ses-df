@@ -16,6 +16,7 @@ fonte_externa: "https://www.england.nhs.uk/long-read/integrated-opel-framework/"
 data_transcricao: "2026-11-12"
 versao_transcricao: "1.0"
 temas: [transferencias-e-capacidade]
+subtemas: [escalonamento-operacional-e-centros-de-comando]
 esfera: internacional
 especie: guia
 natureza: referencia-externa

@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/nota-t-c3-a9cnica_
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [saude-mental, regulacao-do-acesso, atencao-hospitalar]
+subtemas: [acesso-em-urgencia-e-internacao]
 esfera: distrital
 especie: nota-tecnica
 natureza: assistencial

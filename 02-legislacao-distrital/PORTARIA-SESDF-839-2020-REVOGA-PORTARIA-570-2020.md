@@ -13,6 +13,7 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/ebe5173f031e44049a5f679030
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [transferencias-e-capacidade, regulacao-do-acesso]
+subtemas: [politica-e-organizacao-da-regulacao, transferencias-inter-hospitalares]
 esfera: distrital
 especie: portaria
 natureza: normativa

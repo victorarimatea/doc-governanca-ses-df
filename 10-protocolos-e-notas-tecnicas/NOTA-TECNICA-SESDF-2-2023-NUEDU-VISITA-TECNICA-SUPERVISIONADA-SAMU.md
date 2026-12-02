@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/3a57f766-2270-5fa2-9
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [ensino-em-servico, urgencia-e-emergencia]
+subtemas: [samu-192]
 esfera: distrital
 especie: nota-tecnica
 natureza: assistencial

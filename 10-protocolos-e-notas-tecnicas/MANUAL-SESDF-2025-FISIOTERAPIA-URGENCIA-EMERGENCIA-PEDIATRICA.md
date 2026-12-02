@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/e6520381-7865-40a7-1
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [reabilitacao-e-fisioterapia, urgencia-e-emergencia, saude-da-crianca-e-do-adolescente, jornada-e-escalas]
+subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
 especie: guia
 natureza: assistencial

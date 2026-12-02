@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-do-atend
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [urgencia-e-emergencia, atencao-hospitalar, assistencia-farmaceutica]
+subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

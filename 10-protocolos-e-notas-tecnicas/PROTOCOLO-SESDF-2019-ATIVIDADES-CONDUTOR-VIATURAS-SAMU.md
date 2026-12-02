@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/30ba73f8-9ea9-e2b4-1
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [urgencia-e-emergencia, seguranca-do-paciente]
+subtemas: [samu-192]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

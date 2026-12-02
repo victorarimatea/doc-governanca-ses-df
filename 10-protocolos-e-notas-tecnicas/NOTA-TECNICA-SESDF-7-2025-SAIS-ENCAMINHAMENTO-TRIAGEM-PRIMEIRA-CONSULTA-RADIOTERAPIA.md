@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/sei_187174996_nota
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [regulacao-do-acesso, atencao-oncologica, contratualizacao-e-parcerias]
+subtemas: [acesso-ambulatorial-eletivo, acesso-em-urgencia-e-internacao]
 esfera: distrital
 especie: nota-tecnica
 natureza: assistencial

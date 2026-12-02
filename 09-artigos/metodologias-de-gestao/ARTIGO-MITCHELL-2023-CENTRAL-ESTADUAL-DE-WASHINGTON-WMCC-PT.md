@@ -17,6 +17,7 @@ data_transcricao: "2026-11-12"
 versao_transcricao: "1.0"
 licenca: "Creative Commons Attribution 4.0 (CC BY 4.0), declarada na página 1"
 temas: [transferencias-e-capacidade]
+subtemas: [transferencias-inter-hospitalares, escalonamento-operacional-e-centros-de-comando]
 esfera: internacional
 especie: artigo
 natureza: artigo

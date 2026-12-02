@@ -13,6 +13,7 @@ fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2016/21
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [terapia-intensiva, atencao-hospitalar, transferencias-e-capacidade]
+subtemas: [gestao-de-leitos-e-fluxo-interno]
 esfera: federal
 especie: resolucao
 natureza: normativa

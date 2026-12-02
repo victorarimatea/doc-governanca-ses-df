@@ -1,6 +1,6 @@
 # Taxonomia de Gestão em Saúde — governanca-ses-df
 
-**Versão:** v1.2 — 2026-12-01 (aprovada por victorarimatea)
+**Versão:** v2.0 — 2026-12-02 (aprovada por victorarimatea pela mesclagem do PR #21)
 **Arquivo de dados:** `taxonomia-temas.yml`
 **Mantenedor:** victorarimatea
 
@@ -53,6 +53,24 @@
 | F4 | IA e software médico | `ia-e-software-medico` | Inteligência artificial e software como dispositivo médico | 10 | 10 |
 | F5 | Cadastros e sistemas de informação | `cadastros-e-sistemas-de-informacao` | CNES, cadastros nacionais e sistemas de informação da rede | 6 | 9 |
 
+## Subtemas
+
+Terceiro nível, opcional (regras 11 a 15). Contagem em 02/12/2026; o documento pode ter mais de um subtema, e o de um tema com subtemas que não se encaixa em nenhum fica em "Outros documentos do tema".
+
+| Código | Subtema | Slug | Tema | O que reúne | Documentos |
+|---|---|---|---|---|---|
+| B2.1 | Organização da Rede de Atenção às Urgências | `organizacao-da-rede-de-urgencias` | B2 Urgência e emergência | A rede como um todo: componentes, plano de ação regional e grupo condutor | 3 |
+| B2.2 | SAMU 192 | `samu-192` | B2 Urgência e emergência | Serviço de Atendimento Móvel de Urgência e Centrais de Regulação Médica das Urgências | 12 |
+| B2.3 | UPA 24h e portas hospitalares de urgência | `upa-e-portas-hospitalares-de-urgencia` | B2 Urgência e emergência | Unidades de pronto atendimento, serviços de urgência 24 horas e componente hospitalar da rede | 3 |
+| B2.4 | Condutas assistenciais em urgência | `condutas-assistenciais-em-urgencia` | B2 Urgência e emergência | Protocolos de conduta clínica nas urgências, em qualquer componente da rede | 7 |
+| C1.1 | Política e organização da regulação | `politica-e-organizacao-da-regulacao` | C1 Regulação do acesso | Políticas nacional e distrital de regulação, complexos e centrais de regulação e qualificação do processo regulatório | 6 |
+| C1.2 | Acesso ambulatorial eletivo | `acesso-ambulatorial-eletivo` | C1 Regulação do acesso | Protocolos de acesso a consultas, exames e terapias ambulatoriais eletivos | 33 |
+| C1.3 | Acesso cirúrgico eletivo | `acesso-cirurgico-eletivo` | C1 Regulação do acesso | Protocolos de acesso a cirurgias eletivas | 18 |
+| C1.4 | Acesso em urgência e internação | `acesso-em-urgencia-e-internacao` | C1 Regulação do acesso | Regulação de eventos agudos e de leitos de internação | 12 |
+| C3.1 | Transferências inter-hospitalares | `transferencias-inter-hospitalares` | C3 Transferências e capacidade | Coordenação e regulação de transferências entre hospitais | 10 |
+| C3.2 | Gestão de leitos e fluxo interno | `gestao-de-leitos-e-fluxo-interno` | C3 Transferências e capacidade | Núcleos internos de regulação, giro de leitos, egressos de UTI e desospitalização | 7 |
+| C3.3 | Escalonamento operacional e centros de comando | `escalonamento-operacional-e-centros-de-comando` | C3 Transferências e capacidade | Níveis de pressão operacional, bandeiras, centros de comando e inteligência | 6 |
+
 ## Regras de classificação
 
 1. Cada documento tem no front matter o campo `temas`, com os slugs; o primeiro é o tema principal, seguido de até três outros.
@@ -68,6 +86,14 @@
 8. Um tema novo ou alterado entra primeiro na taxonomia, com nova versão aprovada, e só depois nos documentos.
 9. Cada nova versão abre uma revisão da classificação dos documentos afetados: os que sustentam o tema novo e os dos temas cujo escopo mudou. A revisão fica registrada no histórico, inclusive quando não muda nenhum documento.
 10. Numeração: a segunda parte sobe com inclusão de tema ou ajuste de descrição (1.0 → 1.1); a primeira sobe quando um tema é dividido, fundido, renomeado ou removido (1.x → 2.0), e aí a revisão cobre todos os documentos do tema.
+
+## Regras dos subtemas (v2.0)
+
+11. Um tema só recebe subtemas quando tem 20 documentos ou mais, dos quais 10 ou mais como tema principal. Cada subtema nasce com pelo menos 3 documentos.
+12. Quando uma norma do acervo define a estrutura do próprio tema (componentes de uma rede, dimensões de uma política), os subtemas seguem essa estrutura e usam os nomes dela. A norma fica registrada no campo `base` do subtema.
+13. O subtema não substitui os temas transversais. Financiamento, força de trabalho, regulação ou vigilância de um assunto continuam indicados pelo 2º ao 4º tema do documento.
+14. O campo `subtemas` do documento é opcional e pode ter mais de um slug. Cada subtema tem de pertencer a um dos temas listados em `temas`. O documento de um tema com subtemas que não se encaixa em nenhum aparece em "Outros documentos do tema".
+15. Criar, dividir, fundir ou renomear subtema segue as regras 6 a 9. Numeração: a introdução do nível de subtema levou à v2.0; depois, subtema novo ou alterado sobe a segunda parte (2.0 → 2.1).
 
 ## Propostas em aberto
 
@@ -93,3 +119,5 @@ Propostas do 1º lote noturno da Onda 6 (01/12/2026), levadas à caixa de decis�
 | v1.1 — revisão (M-06) | 2026-11-29 | Revisão da classificação aberta pela v1.1. **Documentos que sustentam os temas novos (15):** Lei 13.460/2017, Lei distrital 7.923/2026, Decreto distrital 49.089/2026 e Res. CIT 3/2025 passam a ter A7 como tema principal (Lei 13.460 e Res. CIT 3 deixam A1; Lei 13.460 deixa A1 por não tratar do SUS); Portaria SES-DF 1.321/2018 passa a ter B6 como principal; RDCs 50, 307, 51, 63, 7, 26, 137, 38, 920 e 918 passam a ter E5 como principal (920 e 918 também com B6; RDC 51 troca B1 por vigilância em saúde, por tratar da análise de projetos pela vigilância sanitária). **Busca no acervo por termos dos temas novos (3):** Portaria de Consolidação 2/2017 ganha A7 (políticas de equidade); Portarias de Consolidação 3/2017 (Rede Cegonha) e 5/2017 (ações de saúde da mulher e da criança) ganham B6. **Temas com descrição ampliada (A1, A3, A6, B2, D1, D4, E2):** os documentos que motivaram os ajustes (Leis 8.142/1990, 4.604/2011, 7.378/2023, 14.133/2021, 3.268/1957, 7.498/1986 e 14.063/2020, Decretos 44.045/1958 e 94.406/1987, LC distrital 840/2011, Res. CFM 2.110/2014 e 2.079/2014, Res. Cofen 564/2017, Decreto distrital 47.723/2025) já tinham esses temas como principais; sem mudança. Total: 18 documentos reclassificados |
 | v1.2 | 2026-12-01 | Aprovada por victorarimatea na conversa de 01/12/2026 (item TEMAS-ONDA6 da caixa de decisões): dez temas novos propostos na transcrição do lote-teste da Onda 6 — B7 Terapia intensiva, B8 Cuidados paliativos, B9 Atenção domiciliar, B10 Atenção oncológica, B11 Saúde bucal, B12 Saúde da criança e do adolescente, B13 Reabilitação e fisioterapia, B14 Apoio diagnóstico, B15 Práticas integrativas e complementares e E6 Nutrição clínica |
 | v1.2 — revisão | 2026-12-01 | Revisão da classificação aberta pela v1.2: 33 documentos reclassificados — 29 da pasta `10-protocolos-e-notas-tecnicas/` e, pelo tema Terapia intensiva, a Portaria SES-DF 510/2025, a Res. CFM 2.156/2016 e as RDC ANVISA 7/2010 e 26/2012 (a Res. CFM passa a ter B7 como principal). E6 Nutrição clínica passou a ter o primeiro documento no mesmo dia: o Protocolo de Assistência Nutricional de Adultos em Terapia Intensiva (R6-0191) |
+| v2.0 | 2026-12-02 | Aprovada por victorarimatea pela mesclagem do PR #21 (proposta em `revisoes/PROPOSTA-TAXONOMIA-2.0.md`; decisão D037 do painel da Biblioteca): terceiro nível opcional, de subtemas, com 11 subtemas em C1 Regulação do acesso, B2 Urgência e emergência e C3 Transferências e capacidade, e as regras 11 a 15 |
+| v2.0 — revisão | 2026-12-02 | Revisão da classificação aberta pela v2.0 (regra 9), nos 116 documentos dos três temas: 107 recebem o campo `subtemas` (117 atribuições). Ficam em "Outros documentos do tema", por não se encaixarem em nenhum subtema: Decreto 7.508/2011, Lei distrital 7.923/2026 e Decreto distrital 49.089/2026 (população em situação de rua), Portaria GM/MS 1.604/2023 (PNAES), Portaria SES-DF 632/2025 (atenção ambulatorial especializada), RDC ANVISA 7/2010, o Manual de Acolhimento e Classificação de Risco (2021) e as Portarias SES-DF 55/2024 e 434/2024 (acolhimento e classificação de risco). Os temas dos documentos não mudaram |

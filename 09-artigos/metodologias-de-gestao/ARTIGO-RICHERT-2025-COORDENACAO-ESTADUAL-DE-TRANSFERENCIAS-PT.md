@@ -17,6 +17,7 @@ data_transcricao: "2026-11-12"
 versao_transcricao: "1.0"
 licenca: "CC-BY (declarada no PDF: “open access article distributed under the terms of the CC-BY License”)"
 temas: [transferencias-e-capacidade]
+subtemas: [transferencias-inter-hospitalares]
 esfera: internacional
 especie: artigo
 natureza: artigo

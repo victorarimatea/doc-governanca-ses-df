@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/cd05be8d-f65c-2802-4
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [atencao-domiciliar, atencao-hospitalar, transferencias-e-capacidade]
+subtemas: [gestao-de-leitos-e-fluxo-interno]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

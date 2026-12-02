@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/475a9405-50eb-be13-e
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [urgencia-e-emergencia, regulacao-do-acesso, saude-da-crianca-e-do-adolescente]
+subtemas: [samu-192, acesso-em-urgencia-e-internacao]
 esfera: distrital
 especie: protocolo
 natureza: assistencial
