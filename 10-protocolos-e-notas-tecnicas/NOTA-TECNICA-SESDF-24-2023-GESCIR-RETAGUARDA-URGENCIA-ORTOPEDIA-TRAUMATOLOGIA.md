@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/nota-tecnica-n-24-
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [urgencia-e-emergencia, transferencias-e-capacidade, regulacao-do-acesso]
+subtemas: [acesso-em-urgencia-e-internacao]
 esfera: distrital
 especie: nota-tecnica
 natureza: assistencial

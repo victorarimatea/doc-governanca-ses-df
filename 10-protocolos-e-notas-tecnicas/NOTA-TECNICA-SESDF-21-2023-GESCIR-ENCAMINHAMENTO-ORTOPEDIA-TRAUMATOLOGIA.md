@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/nota-tecnica-n-21-
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [regulacao-do-acesso, atencao-hospitalar, carteira-de-servicos]
+subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 especie: nota-tecnica
 natureza: assistencial

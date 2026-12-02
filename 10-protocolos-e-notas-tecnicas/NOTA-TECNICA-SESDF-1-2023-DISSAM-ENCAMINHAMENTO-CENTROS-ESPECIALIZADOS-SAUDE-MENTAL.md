@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/sei_gdf___12632598
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [saude-mental, regulacao-do-acesso]
+subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 especie: nota-tecnica
 natureza: assistencial

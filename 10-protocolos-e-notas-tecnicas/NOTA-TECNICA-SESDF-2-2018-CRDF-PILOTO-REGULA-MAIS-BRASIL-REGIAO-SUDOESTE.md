@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/63767/Nota_Tecnica_2
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [regulacao-do-acesso, telessaude]
+subtemas: [politica-e-organizacao-da-regulacao]
 esfera: distrital
 especie: nota-tecnica
 natureza: assistencial

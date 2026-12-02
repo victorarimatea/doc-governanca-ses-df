@@ -13,6 +13,7 @@ fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/e841640c81d34189bfa8502fccd
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [atencao-materna-e-infantil, regulacao-do-acesso, atencao-hospitalar]
+subtemas: [acesso-em-urgencia-e-internacao]
 esfera: distrital
 especie: portaria
 natureza: normativa

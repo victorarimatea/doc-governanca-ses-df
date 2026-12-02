@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/fce65b44-7df8-d498-a
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [urgencia-e-emergencia, transferencias-e-capacidade]
+subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

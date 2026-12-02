@@ -13,6 +13,7 @@ fonte_externa: 'https://dodf.df.gov.br/index/visualizar-arquivo/?pasta=2024|06_J
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [atencao-materna-e-infantil, regulacao-do-acesso, urgencia-e-emergencia]
+subtemas: [acesso-em-urgencia-e-internacao]
 esfera: distrital
 especie: portaria
 natureza: normativa

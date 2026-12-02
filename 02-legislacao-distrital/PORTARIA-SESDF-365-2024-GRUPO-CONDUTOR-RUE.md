@@ -13,6 +13,7 @@ fonte_externa: 'https://dodf.df.gov.br/index/visualizar-arquivo/?pasta=2024|08_A
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [estrutura-da-ses-df, urgencia-e-emergencia]
+subtemas: [organizacao-da-rede-de-urgencias]
 esfera: distrital
 especie: portaria
 natureza: normativa

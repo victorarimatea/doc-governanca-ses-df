@@ -13,6 +13,7 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/7c7fb9e1bb4945f0b2a1407f8f
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [transferencias-e-capacidade, terapia-intensiva, atencao-hospitalar]
+subtemas: [gestao-de-leitos-e-fluxo-interno]
 esfera: distrital
 especie: portaria
 natureza: normativa

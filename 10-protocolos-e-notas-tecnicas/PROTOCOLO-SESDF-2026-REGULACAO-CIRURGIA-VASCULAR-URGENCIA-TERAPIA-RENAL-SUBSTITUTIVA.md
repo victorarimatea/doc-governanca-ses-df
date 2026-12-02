@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/formatado-acesso-a
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [regulacao-do-acesso, urgencia-e-emergencia, transferencias-e-capacidade]
+subtemas: [acesso-em-urgencia-e-internacao]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

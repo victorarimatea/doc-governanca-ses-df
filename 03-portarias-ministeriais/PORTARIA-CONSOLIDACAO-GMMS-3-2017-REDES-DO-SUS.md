@@ -13,13 +13,14 @@ fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0003_03_10_2
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.1'
 temas: [urgencia-e-emergencia, atencao-hospitalar, saude-mental, atencao-materna-e-infantil]
+subtemas: [organizacao-da-rede-de-urgencias]
 # >>> divisao-em-partes (bloco acrescentado na divisão; não faz parte da transcrição)
 divisao:
   dividido: true
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 3
   bytes_integral: 2263702
-  sha256_integral: bc04f2356c4ab0481e1b1f441b950cb834af21290946c0ddddaf134690aca07e
+  sha256_integral: 35870dfd23bc3c67df7de0ae14eaf43c60e7f1c52e367b4c75b8c10ce7b44223
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS--PARTE-01-DE-03.md

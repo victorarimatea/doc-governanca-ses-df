@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/52d0c183-47e0-efd4-6
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [terapia-intensiva, regulacao-do-acesso, transferencias-e-capacidade]
+subtemas: [acesso-em-urgencia-e-internacao, gestao-de-leitos-e-fluxo-interno]
 esfera: distrital
 especie: nota-tecnica
 natureza: assistencial

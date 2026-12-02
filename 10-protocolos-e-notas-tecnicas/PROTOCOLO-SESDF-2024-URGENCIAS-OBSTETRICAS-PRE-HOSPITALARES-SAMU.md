@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/fbddd7b0-1533-4cc5-2
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [urgencia-e-emergencia, atencao-materna-e-infantil, regulacao-do-acesso]
+subtemas: [samu-192]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

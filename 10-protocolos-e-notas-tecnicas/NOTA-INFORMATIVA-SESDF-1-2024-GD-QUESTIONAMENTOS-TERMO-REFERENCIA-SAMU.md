@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/7bd27599-7112-d3dc-5
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [contratualizacao-e-parcerias, urgencia-e-emergencia, cadastros-e-sistemas-de-informacao]
+subtemas: [samu-192]
 esfera: distrital
 especie: nota-tecnica
 natureza: gestao

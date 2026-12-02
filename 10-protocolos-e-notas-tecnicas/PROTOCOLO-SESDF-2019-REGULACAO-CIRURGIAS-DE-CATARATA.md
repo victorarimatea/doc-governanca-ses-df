@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/cf2e5293-2694-ac50-3
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [regulacao-do-acesso]
+subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

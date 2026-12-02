@@ -13,6 +13,7 @@ fonte_externa: "https://www.saude.df.gov.br/documents/37101/eec6adef-1230-af59-0
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [regulacao-do-acesso]
+subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 especie: protocolo
 natureza: assistencial

@@ -13,6 +13,7 @@ fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2014/2
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [urgencia-e-emergencia, jornada-e-escalas]
+subtemas: [upa-e-portas-hospitalares-de-urgencia]
 esfera: federal
 especie: resolucao
 natureza: normativa

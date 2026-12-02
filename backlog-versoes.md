@@ -2,6 +2,29 @@
 
 ---
 
+## v1.58.0 — 2026-12-02
+
+**Tipo de alteração:** Taxonomia v2.0 (subtemas) — `TAXONOMIA.md` e revisão da classificação
+**Autorizado por:** aprovação da taxonomia 2.0 pelo Victor (mesclagem do PR #21; decisão D037 do painel da Biblioteca); regra 9 de `TAXONOMIA.md` (revisão da classificação depois de cada versão); `AUTONOMIA.md` §2 (checagens)
+**Status:** ativo
+**Exposição de motivos:** passos 1 a 3 da seção 4 de `revisoes/PROPOSTA-TAXONOMIA-2.0.md`. A página do tema da ferramenta Biblioteca agrupa os documentos por subtema.
+
+### Alterações
+- `TAXONOMIA.md`: versão 2.0; tabela "Subtemas", com a contagem; regras 11 a 15; duas linhas no histórico (v2.0 e revisão).
+- Campo `subtemas` gravado logo abaixo de `temas` em 107 dos 116 documentos de Regulação do acesso, Urgência e emergência e Transferências e capacidade (117 atribuições). Os 9 que não se encaixam em nenhum subtema estão listados no histórico de `TAXONOMIA.md`. Nenhum tema mudou.
+- Portaria de Consolidação GM/MS 3/2017 (documento dividido): `divisao.sha256_integral` recalculado (`bc04f235…` → `35870dfd…`), depois de conferido que o integral sem a linha `subtemas` tem o SHA-256 anterior.
+- `ferramentas/ONDA6-INSTRUCOES-AGENTE.md`: o lote noturno passa a gravar `subtemas` nas transcrições novas desses três temas; `onda6_consolidar.py` já valida o campo desde o PR #21.
+
+### Checagens
+- YAML lido sem erro; todo subtema pertence a um dos `temas` do documento.
+- `ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos com SHA-256 conferido.
+- Nenhum arquivo apagado; nenhum documento novo.
+
+### Pendências
+- Passo 4 da proposta: campo `subtemas` na skill de transcrição (mudança de regra da skill; aprovação do Victor em separado).
+
+---
+
 ## v1.57.0 — 2026-12-02
 
 **Tipo de alteração:** Trilha A, fase 1 — campos analíticos de classificação nos 173 documentos anteriores à skill v1.13

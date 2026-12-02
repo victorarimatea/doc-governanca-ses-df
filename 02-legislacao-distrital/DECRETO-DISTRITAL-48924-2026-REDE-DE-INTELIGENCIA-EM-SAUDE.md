@@ -13,6 +13,7 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/cef3a3acef5f49628e599c47a3
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [estrutura-da-ses-df, transferencias-e-capacidade]
+subtemas: [escalonamento-operacional-e-centros-de-comando]
 esfera: distrital
 especie: decreto
 natureza: normativa
