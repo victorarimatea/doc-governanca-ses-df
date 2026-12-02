@@ -1,4 +1,4 @@
-versao: '1.2'
+versao: '2.0'
 data: '2026-12-01'
 aprovada_por: victorarimatea
 eixos:
@@ -44,6 +44,26 @@ eixos:
         slug: urgencia-e-emergencia
         nome: Urgência e emergência
         descricao: Portas de urgência, componente hospitalar da RUE, atendimento pré-hospitalar, unidades de pronto atendimento e funcionamento dos prontos-socorros
+        subtemas:
+          - codigo: B2.1
+            slug: organizacao-da-rede-de-urgencias
+            nome: "Organização da Rede de Atenção às Urgências"
+            descricao: "A rede como um todo: componentes, plano de ação regional e grupo condutor"
+            base: "Portaria de Consolidação GM/MS nº 3/2017, componentes da Rede de Atenção às Urgências (origem: Portaria GM/MS nº 1.600/2011, art. 4º)"
+          - codigo: B2.2
+            slug: samu-192
+            nome: "SAMU 192"
+            descricao: "Serviço de Atendimento Móvel de Urgência e Centrais de Regulação Médica das Urgências"
+            base: "Portaria de Consolidação GM/MS nº 3/2017, componentes da Rede de Atenção às Urgências (origem: Portaria GM/MS nº 1.600/2011, art. 4º)"
+          - codigo: B2.3
+            slug: upa-e-portas-hospitalares-de-urgencia
+            nome: "UPA 24h e portas hospitalares de urgência"
+            descricao: "Unidades de pronto atendimento, serviços de urgência 24 horas e componente hospitalar da rede"
+            base: "Portaria de Consolidação GM/MS nº 3/2017, componentes da Rede de Atenção às Urgências (origem: Portaria GM/MS nº 1.600/2011, art. 4º)"
+          - codigo: B2.4
+            slug: condutas-assistenciais-em-urgencia
+            nome: "Condutas assistenciais em urgência"
+            descricao: "Protocolos de conduta clínica nas urgências, em qualquer componente da rede"
       - codigo: B3
         slug: saude-mental
         nome: Saúde mental
@@ -103,6 +123,27 @@ eixos:
         slug: regulacao-do-acesso
         nome: Regulação do acesso
         descricao: Política e operação da regulação de consultas, exames e leitos
+        subtemas:
+          - codigo: C1.1
+            slug: politica-e-organizacao-da-regulacao
+            nome: "Política e organização da regulação"
+            descricao: "Políticas nacional e distrital de regulação, complexos e centrais de regulação e qualificação do processo regulatório"
+            base: "Portaria GM/MS nº 9.262/2025 (PNR-SUS), arts. 9º, V, e 10"
+          - codigo: C1.2
+            slug: acesso-ambulatorial-eletivo
+            nome: "Acesso ambulatorial eletivo"
+            descricao: "Protocolos de acesso a consultas, exames e terapias ambulatoriais eletivos"
+            base: "Portaria GM/MS nº 9.262/2025 (PNR-SUS), arts. 9º, V, e 10"
+          - codigo: C1.3
+            slug: acesso-cirurgico-eletivo
+            nome: "Acesso cirúrgico eletivo"
+            descricao: "Protocolos de acesso a cirurgias eletivas"
+            base: "Portaria GM/MS nº 9.262/2025 (PNR-SUS), arts. 9º, V, e 10"
+          - codigo: C1.4
+            slug: acesso-em-urgencia-e-internacao
+            nome: "Acesso em urgência e internação"
+            descricao: "Regulação de eventos agudos e de leitos de internação"
+            base: "Portaria GM/MS nº 9.262/2025 (PNR-SUS), arts. 9º, V, e 10"
       - codigo: C2
         slug: classificacao-de-risco
         nome: Classificação de risco
@@ -111,6 +152,19 @@ eixos:
         slug: transferencias-e-capacidade
         nome: Transferências e capacidade
         descricao: Transferências inter-hospitalares, giro de leitos, escalonamento operacional e centros de comando
+        subtemas:
+          - codigo: C3.1
+            slug: transferencias-inter-hospitalares
+            nome: "Transferências inter-hospitalares"
+            descricao: "Coordenação e regulação de transferências entre hospitais"
+          - codigo: C3.2
+            slug: gestao-de-leitos-e-fluxo-interno
+            nome: "Gestão de leitos e fluxo interno"
+            descricao: "Núcleos internos de regulação, giro de leitos, egressos de UTI e desospitalização"
+          - codigo: C3.3
+            slug: escalonamento-operacional-e-centros-de-comando
+            nome: "Escalonamento operacional e centros de comando"
+            descricao: "Níveis de pressão operacional, bandeiras, centros de comando e inteligência"
   - codigo: D
     nome: Força de trabalho
     temas:
