@@ -2,6 +2,22 @@
 
 ---
 
+## v1.55.0 — 2026-12-01
+
+**Tipo de alteração:** Busca temática mensal — 2º ciclo (M-04); Onda 7 no roadmap
+**Autorizado por:** `AUTONOMIA.md` §1 (inclusão dos candidatos de prioridade alta da busca temática mensal); tarefa agendada mensal
+**Status:** ativo
+**Exposição de motivos:** procurar atos novos desde o 1º ciclo (29/11/2026) e fazer a primeira varredura dos dez temas criados na taxonomia v1.2.
+
+### Alterações
+- `revisoes/BUSCA-TEMATICA-2026-12-01.md` (novo): 9 candidatos de prioridade alta, 7 de média, 8 itens a monitorar, achados para a revisão e calibração das fontes; nenhuma proposta de tema novo.
+- `ROADMAP-ACERVO.md` v1.17: Onda 7 (R7-01 a R7-10, situação "Aprovada (AUTONOMIA.md)"): Lei 15.378/2026 (Estatuto dos Direitos do Paciente), Res. CFM 2.171/2017 e 2.469/2026 (Comissões de Revisão de Óbito), Leis 14.758/2023 (câncer) e 14.572/2023 (saúde bucal), RDC ANVISA 1.002/2025 (odontologia), 978/2025 e 1.043/2026 (análises clínicas), 503/2021 (nutrição enteral) e 11/2006 (atenção domiciliar), Res. CFM 1.805/2006 e 1.995/2012 (terminalidade e diretivas antecipadas); linha M-04 atualizada.
+- Caixa de decisões: 7 itens de prioridade média (BT2612-M1 a M7), prazo 08/12/2026.
+- Achados para a revisão semanal: a PRC 2 do acervo já traz o Anexo XLV (R5-02 pode ser dada como coberta); falta o Anexo XLVI (R5-01) e a Portaria GM/MS 12.555/2026 (povos indígenas, DOU 26/11/2026); o Padi (Portaria 9.584/2025) já está na PRC 5.
+- Nenhum documento do acervo incluído, alterado ou apagado.
+
+---
+
 ## v1.54.0 — 2026-12-01
 
 **Tipo de alteração:** Onda 6 — pendências do lote-teste resolvidas; extratores melhorados
