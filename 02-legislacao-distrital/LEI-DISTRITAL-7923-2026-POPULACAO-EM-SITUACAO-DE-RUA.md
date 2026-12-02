@@ -13,6 +13,13 @@ fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-7923-de-17-de-julho-de-20
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [direitos-dos-usuarios-e-equidade, saude-mental, regulacao-do-acesso]
+esfera: distrital
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2026-07-17 (DODF nº 071 - Seção I)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

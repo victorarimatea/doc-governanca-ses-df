@@ -13,6 +13,13 @@ fonte_externa: https://dflegis.df.gov.br/ato.php?p=decreto-39674-de-19-de-fevere
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [contratualizacao-e-parcerias, estrutura-da-ses-df]
+esfera: distrital
+especie: decreto
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2019-02-18 (DODF nº 034 - Seção I)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

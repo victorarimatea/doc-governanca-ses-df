@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/a53a036acd8c453598b52a2f1f
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [jornada-e-escalas]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2024-05-28 (DODF nº 101, p. 14)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

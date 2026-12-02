@@ -13,6 +13,13 @@ fonte_externa: "https://economia.df.gov.br/documents/d/seec/revisao-ppa-decreto-
 data_transcricao: 2026-11-29
 versao_transcricao: 1.0
 temas: [planejamento-em-saude, financiamento-e-descentralizacao]
+esfera: distrital
+especie: decreto
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2025-09-22 (DODF nº 179, seção 1, 2 e 3, p. 40, col. 2)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

@@ -13,6 +13,13 @@ fonte_externa: 'https://anvisalegis.datalegis.net/action/ActionDatalegis.php?aca
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [ia-e-software-medico]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2022-03-30 (DOU, Seção 1); retificação no DOU de 08/06/2022, Seção 1"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

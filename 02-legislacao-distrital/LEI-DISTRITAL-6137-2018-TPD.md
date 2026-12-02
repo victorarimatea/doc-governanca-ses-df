@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/894641dcd4ae45c091e2544689
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [remuneracao-e-incentivos]
+esfera: distrital
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2018-04-20 (DODF nº 25, edição extra, p. 1)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

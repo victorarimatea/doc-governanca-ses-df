@@ -13,6 +13,13 @@ fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-complementar-840-de-23-de
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [jornada-e-escalas, remuneracao-e-incentivos]
+esfera: distrital
+especie: lei-complementar
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2011-12-26 (DODF nº 246, Seção I)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

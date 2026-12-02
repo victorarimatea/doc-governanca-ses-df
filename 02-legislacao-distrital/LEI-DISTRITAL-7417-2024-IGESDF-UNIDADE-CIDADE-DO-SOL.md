@@ -13,6 +13,13 @@ fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-7417-de-07-de-fevereiro-d
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [contratualizacao-e-parcerias]
+esfera: distrital
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2024-02-07 (DODF nº 011 - Seção I)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

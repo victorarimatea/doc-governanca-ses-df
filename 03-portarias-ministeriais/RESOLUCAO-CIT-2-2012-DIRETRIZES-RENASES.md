@@ -13,6 +13,13 @@ fonte_externa: "https://www.conass.org.br/wp-content/uploads/2017/02/CIT2-2012.p
 data_transcricao: "2026-10-22"
 versao_transcricao: "1.3"
 temas: [carteira-de-servicos]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2012-01-18"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

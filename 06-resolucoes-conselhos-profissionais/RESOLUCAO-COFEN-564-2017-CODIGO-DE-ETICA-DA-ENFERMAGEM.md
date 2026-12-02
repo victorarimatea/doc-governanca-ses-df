@@ -13,6 +13,13 @@ fonte_externa: https://www.cofen.gov.br/resolucao-cofen-no-5642017/
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [etica-e-exercicio-profissional]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2017-12-06 (DOU, Seção 1, p. 157)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

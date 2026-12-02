@@ -13,6 +13,13 @@ fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/cns/2004/res0338_06_05_
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [assistencia-farmaceutica]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2004-05-20 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

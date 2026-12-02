@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l134
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [direitos-dos-usuarios-e-equidade, protecao-de-dados-e-acesso-a-informacao]
+esfera: federal
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2017-06-27 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

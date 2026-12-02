@@ -13,6 +13,13 @@ fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/cit/2026/rsc0004_26_08_
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [organizacao-do-sus]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2026-08-26 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

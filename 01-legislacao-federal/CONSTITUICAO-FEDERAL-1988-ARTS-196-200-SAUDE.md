@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao.h
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [organizacao-do-sus]
+esfera: federal
+especie: constituicao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "1988-10-05"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

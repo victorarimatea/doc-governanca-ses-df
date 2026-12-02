@@ -16,6 +16,13 @@ fonte_externa: https://artificialintelligenceact.eu/wp-content/uploads/2024/11/F
 data_transcricao: 2026-06-01
 versao_transcricao: 1.0
 temas: [ia-e-software-medico]
+esfera: internacional
+especie: outro
+natureza: referencia-externa
+publicacao_oficial:
+  publicado: false
+  veiculo: "publicacao-institucional"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

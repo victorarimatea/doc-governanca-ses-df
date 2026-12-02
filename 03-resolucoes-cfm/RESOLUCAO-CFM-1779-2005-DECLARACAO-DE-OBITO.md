@@ -13,6 +13,13 @@ fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2005/1
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [documentos-medicos]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2005-12-05 (DOU, Seção I, p. 121; a data não consta do PDF do CFM e vem de cópias secundárias)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

@@ -13,6 +13,13 @@ fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-6270-de-30-de-janeiro-de-
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [contratualizacao-e-parcerias]
+esfera: distrital
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2019-01-31 (DODF nº 022 - Seção I)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/49fa3b0036844f1994274190e7
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [financiamento-e-descentralizacao]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2023-12-06 (DODF nº 227, p. 9)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

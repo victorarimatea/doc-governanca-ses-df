@@ -13,6 +13,13 @@ fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/b084b23835b742528b1d1174059
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [regulacao-do-acesso]
+esfera: distrital
+especie: deliberacao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2021-07-20 (DODF nº 135, Seções 1, 2 e 3, p. 4, col. 2)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

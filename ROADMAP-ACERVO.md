@@ -228,7 +228,7 @@ Prepara o acervo para as análises avançadas da ferramenta Biblioteca (coerênc
 
 | ID | Entrega | Situação |
 |---|---|---|
-| A-01 | Preencher os campos analíticos nos 175 documentos, em lotes da revisão semanal: primeiro os campos de classificação (esfera, espécie, natureza, publicação, acesso), depois vigência e relações conferidas na fonte | Aprovado em 30/11/2026; começa depois que a skill v1.13 for salva |
+| A-01 | Preencher os campos analíticos nos 175 documentos, em lotes da revisão semanal: primeiro os campos de classificação (esfera, espécie, natureza, publicação, acesso), depois vigência e relações conferidas na fonte | Em andamento. Fase 1 (esfera, espécie, natureza, publicação e acesso) feita em 02/12/2026 nos 173 documentos anteriores à skill v1.13 (v1.57.0); falta a fase 2 (vigência e relações conferidas na fonte) |
 | A-02 | Certificado de cobertura do primeiro recorte, ligado à CICS: normas vigentes sobre regulação do acesso e urgência e emergência (federais e distritais). O certificado registra fontes consultadas, termos de busca, data e resultado; só depois dele uma ausência pode ser afirmada nesse recorte | Aprovado em 30/11/2026; depende de A-01 no recorte |
 | A-03 | Checagem automática dos campos analíticos antes de mesclar (valores controlados; `alvo` das relações aponta para `id_documento` existente) | Proposta em PR separado para o Victor aprovar: muda a `AUTONOMIA.md`, que só ele altera |
 

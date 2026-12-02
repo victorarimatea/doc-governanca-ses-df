@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/decreto/1950-1969/d44045.ht
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [etica-e-exercicio-profissional]
+esfera: federal
+especie: decreto
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "1958-08-12 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

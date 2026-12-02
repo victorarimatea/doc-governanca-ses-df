@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l3268.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [etica-e-exercicio-profissional]
+esfera: federal
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "1957-10-01 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

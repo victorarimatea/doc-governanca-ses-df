@@ -13,6 +13,13 @@ fonte_externa: "Campo não encontrado no documento — o PDF não traz endereço
 data_transcricao: "2026-11-06"
 versao_transcricao: "1.1"
 temas: [planejamento-em-saude]
+esfera: distrital
+especie: plano
+natureza: gestao
+publicacao_oficial:
+  publicado: false
+  veiculo: "rascunho"
+acesso: publico
 ---
 
 # Plano Distrital de Saúde – PDS 2024-2027 (versão atualizada 2025)

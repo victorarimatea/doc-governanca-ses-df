@@ -13,6 +13,13 @@ fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2007/1
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [prontuario, protecao-de-dados-e-acesso-a-informacao]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2007-11-23 (DOU, Seção I, p. 252)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

@@ -13,6 +13,13 @@ fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2014/20
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [urgencia-e-emergencia, jornada-e-escalas]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2014-09-16 (DOU, Seção I, p. 81)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

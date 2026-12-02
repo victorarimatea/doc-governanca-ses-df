@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [organizacao-do-sus, planejamento-em-saude, carteira-de-servicos, regulacao-do-acesso]
+esfera: federal
+especie: decreto
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2011-06-29 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

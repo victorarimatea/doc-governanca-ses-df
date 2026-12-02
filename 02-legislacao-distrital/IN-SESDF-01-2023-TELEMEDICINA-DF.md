@@ -13,6 +13,13 @@ fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/3712c7db7354410c8eaac7a4529
 data_transcricao: 2026-05-31
 versao_transcricao: 1.0
 temas: [telessaude]
+esfera: distrital
+especie: instrucao-normativa
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2023-12-29"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

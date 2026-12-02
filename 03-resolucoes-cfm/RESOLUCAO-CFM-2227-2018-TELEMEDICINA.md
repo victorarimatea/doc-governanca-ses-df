@@ -13,6 +13,13 @@ fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/22
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [telessaude]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2019-02-06 (DOU, Seção I, p. 58)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

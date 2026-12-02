@@ -13,6 +13,13 @@ fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2002/rdc0307_14_
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.1'
 temas: [funcionamento-e-infraestrutura-de-servicos, atencao-hospitalar]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2002-11-18 (DOU, Seção 1, conforme a AnvisaLegis)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

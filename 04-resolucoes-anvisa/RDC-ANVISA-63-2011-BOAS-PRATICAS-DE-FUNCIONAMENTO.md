@@ -13,6 +13,13 @@ fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2011/rdc0063_25_
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.1'
 temas: [funcionamento-e-infraestrutura-de-servicos, seguranca-do-paciente, atencao-hospitalar]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2011-11-28 (DOU, Seção 1, conforme a AnvisaLegis)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

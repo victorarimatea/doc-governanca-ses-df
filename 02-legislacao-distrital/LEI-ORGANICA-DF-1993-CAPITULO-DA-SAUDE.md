@@ -13,6 +13,13 @@ fonte_externa: https://www2.senado.leg.br (cópia do PDF da CLDF; endereço comp
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [organizacao-do-sus, estrutura-da-ses-df]
+esfera: distrital
+especie: lei-organica
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "1993-06-09 (DODF, Suplemento especial)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

@@ -13,6 +13,13 @@ fonte_externa: "https://www.in.gov.br/en/web/dou/-/portaria-saes/ms-n-2.326-de-6
 data_transcricao: "2026-05-31"
 versao_transcricao: "1.3"
 temas: [telessaude, financiamento-e-descentralizacao]
+esfera: federal
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "16 de dezembro de 2024"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

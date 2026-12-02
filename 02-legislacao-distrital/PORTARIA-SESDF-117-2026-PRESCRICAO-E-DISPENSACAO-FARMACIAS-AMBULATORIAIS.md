@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/2fc01aa935834c729138eea708
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [assistencia-farmaceutica, prescricao-e-receituario]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2026-04-01 (DODF nº 61, p. 10 a 15); republicada em 2026-09-23 (DODF nº 177, p. 5, col. 1)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

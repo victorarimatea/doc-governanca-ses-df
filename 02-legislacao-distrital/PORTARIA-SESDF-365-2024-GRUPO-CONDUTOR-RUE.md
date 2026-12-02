@@ -13,6 +13,13 @@ fonte_externa: 'https://dodf.df.gov.br/index/visualizar-arquivo/?pasta=2024|08_A
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [estrutura-da-ses-df, urgencia-e-emergencia]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2024-08-16 (DODF nº 157, Seção I, pp. 6–7)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

@@ -13,6 +13,13 @@ fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2016/21
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [urgencia-e-emergencia]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2016-05-06 (DOU, Seção I, p. 284)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

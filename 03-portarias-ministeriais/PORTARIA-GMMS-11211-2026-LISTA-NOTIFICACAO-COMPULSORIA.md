@@ -13,6 +13,13 @@ fonte_externa: "https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-11.211-de-13-de
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.1"
 temas: [vigilancia-em-saude]
+esfera: federal
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2026-05-14 (DOU nº 89, Seção 1, p. 1120)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

@@ -9,6 +9,13 @@ idioma: "pt-BR"
 status_documental: "Versão 1.0"
 versao: "1.0"
 temas: [planejamento-em-saude]
+esfera: distrital
+especie: nota-tecnica
+natureza: gestao
+publicacao_oficial:
+  publicado: false
+  veiculo: "documento-interno"
+acesso: publico
 ---
 
 # PDS 2024-2027 — versões, aprovações e divergências

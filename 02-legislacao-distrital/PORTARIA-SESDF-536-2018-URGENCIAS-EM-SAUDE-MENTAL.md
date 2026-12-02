@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/d1a268b0b8054cf1821cda2ce6
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [saude-mental, urgencia-e-emergencia]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2018-06-19 (DODF nº 115, p. 3)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

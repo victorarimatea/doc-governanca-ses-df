@@ -13,6 +13,13 @@ fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/prt3233_04_03_2
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [estrategia-de-saude-digital, financiamento-e-descentralizacao]
+esfera: federal
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2024-03-04 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

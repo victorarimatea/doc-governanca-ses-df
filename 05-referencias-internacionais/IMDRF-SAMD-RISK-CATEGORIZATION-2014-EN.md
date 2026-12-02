@@ -16,6 +16,13 @@ fonte_externa: https://www.imdrf.org/sites/default/files/docs/imdrf/final/techni
 data_transcricao: 2026-05-31
 versao_transcricao: 1.1
 temas: [ia-e-software-medico]
+esfera: internacional
+especie: guia
+natureza: referencia-externa
+publicacao_oficial:
+  publicado: false
+  veiculo: "publicacao-institucional"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

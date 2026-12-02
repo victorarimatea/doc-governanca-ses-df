@@ -13,6 +13,13 @@ fonte_externa: "https://info.saude.df.gov.br/wp-content/uploads/2026/04/PAS_2026
 data_transcricao: "2026-11-29"
 versao_transcricao: "2.2"
 temas: [planejamento-em-saude]
+esfera: distrital
+especie: plano
+natureza: gestao
+publicacao_oficial:
+  publicado: false
+  veiculo: "publicacao-institucional"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

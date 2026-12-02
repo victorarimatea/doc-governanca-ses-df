@@ -13,6 +13,13 @@ fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/e841640c81d34189bfa8502fccd
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [atencao-materna-e-infantil, regulacao-do-acesso, atencao-hospitalar]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2018-12-18 (DODF nº 88, Edição Extra, Seção 1, p. 1, col. 1); republicada em 2018-12-31 (DODF nº 247, Seções 1, 2 e 3, p. 41, col. 1)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

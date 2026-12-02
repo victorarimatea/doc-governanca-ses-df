@@ -13,6 +13,13 @@ fonte_externa: "https://www.gov.br/ans/pt-br/centrais-de-conteudo/portaria-n-164
 data_transcricao: "2026-10-26"
 versao_transcricao: "1.0"
 temas: [cadastros-e-sistemas-de-informacao]
+esfera: federal
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2015-10-05 (DOU nº 190, Seção 1, p. 669, conforme o cabeçalho da cópia)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

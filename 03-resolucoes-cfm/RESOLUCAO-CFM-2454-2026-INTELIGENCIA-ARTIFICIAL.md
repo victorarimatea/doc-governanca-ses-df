@@ -13,6 +13,13 @@ fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/24
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [ia-e-software-medico, etica-e-exercicio-profissional]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2026-02-27 (DOU, Edição 39, Seção 1, p. 158); retificação no DOU de 05/03/2026, Edição 43, Seção 1, p. 91"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

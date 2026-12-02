@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10216.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [saude-mental]
+esfera: federal
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2001-04-09 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

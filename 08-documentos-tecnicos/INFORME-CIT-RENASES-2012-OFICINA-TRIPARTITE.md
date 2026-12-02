@@ -13,6 +13,13 @@ fonte_externa: "https://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus
 data_transcricao: "2026-10-22"
 versao_transcricao: "1.1"
 temas: [carteira-de-servicos]
+esfera: federal
+especie: outro
+natureza: gestao
+publicacao_oficial:
+  publicado: false
+  veiculo: "publicacao-institucional"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

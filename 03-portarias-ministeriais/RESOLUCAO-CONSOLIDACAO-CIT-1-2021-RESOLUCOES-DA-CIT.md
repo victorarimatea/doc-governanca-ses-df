@@ -13,6 +13,13 @@ fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/rsc0001_02_06_2
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [organizacao-do-sus, planejamento-em-saude]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2021-06-02 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

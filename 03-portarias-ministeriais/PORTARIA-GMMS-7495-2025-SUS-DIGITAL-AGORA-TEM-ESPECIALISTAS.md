@@ -13,6 +13,13 @@ fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt7495_05_08_2
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [estrategia-de-saude-digital, telessaude]
+esfera: federal
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2025-08-05 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

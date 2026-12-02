@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l137
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [prontuario, protecao-de-dados-e-acesso-a-informacao]
+esfera: federal
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2018-12-28 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

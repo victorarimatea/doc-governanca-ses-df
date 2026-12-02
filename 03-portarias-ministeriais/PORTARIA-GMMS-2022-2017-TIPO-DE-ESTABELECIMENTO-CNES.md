@@ -13,6 +13,13 @@ fonte_externa: "https://www.jacarei.sp.gov.br/wp-content/uploads/2021/02/Portari
 data_transcricao: "2026-10-26"
 versao_transcricao: "1.0"
 temas: [cadastros-e-sistemas-de-informacao]
+esfera: federal
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2017-08-14 (DOU nº 155, Seção 1, p. 94), republicada por incorreção no original"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

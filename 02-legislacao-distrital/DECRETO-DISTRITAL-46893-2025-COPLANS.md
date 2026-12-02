@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/896f3c4706f545e8bb026becba
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [planejamento-em-saude, estrutura-da-ses-df]
+esfera: distrital
+especie: decreto
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2025-02-24 (DODF nº 17 A, p. 1)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

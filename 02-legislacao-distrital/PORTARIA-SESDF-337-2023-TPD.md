@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/044316ff848841f5ae5c0c2ad5
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [remuneracao-e-incentivos, jornada-e-escalas]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2023-09-13 (DODF nº 172, p. 10)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

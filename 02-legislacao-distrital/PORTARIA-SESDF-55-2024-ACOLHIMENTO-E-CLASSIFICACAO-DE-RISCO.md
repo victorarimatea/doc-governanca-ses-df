@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/f29c8d8a7e19413fb6000e11f3
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [classificacao-de-risco, urgencia-e-emergencia]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2024-02-15 (DODF nº 31, seção I, p. 3, col. 1)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

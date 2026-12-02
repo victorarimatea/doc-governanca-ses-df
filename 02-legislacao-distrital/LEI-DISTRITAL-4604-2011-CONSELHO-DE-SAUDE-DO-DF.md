@@ -13,6 +13,13 @@ fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/68849/Lei_4604_2011.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [organizacao-do-sus, estrutura-da-ses-df]
+esfera: distrital
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2011-07-18 (DODF nº 137, Seção 1, p. 7, col. 1)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental
