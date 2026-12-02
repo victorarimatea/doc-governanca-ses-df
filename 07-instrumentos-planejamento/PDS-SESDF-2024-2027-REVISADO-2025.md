@@ -16,6 +16,13 @@ temas: [planejamento-em-saude]
 esfera: distrital
 especie: plano
 natureza: gestao
+vigencia:
+  situacao: sem-vigencia-normativa
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-06"
+  fonte_verificacao: "Natureza do documento (não normativo)"
+relacoes: []
 publicacao_oficial:
   publicado: false
   veiculo: "rascunho"

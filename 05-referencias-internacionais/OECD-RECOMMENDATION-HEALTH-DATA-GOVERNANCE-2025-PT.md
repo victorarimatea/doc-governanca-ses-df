@@ -19,6 +19,13 @@ temas: [protecao-de-dados-e-acesso-a-informacao]
 esfera: internacional
 especie: outro
 natureza: referencia-externa
+vigencia:
+  situacao: sem-vigencia-normativa
+  inicio: null
+  fim: null
+  verificada_em: "2026-06-01"
+  fonte_verificacao: "Natureza do documento (não normativo)"
+relacoes: []
 publicacao_oficial:
   publicado: false
   veiculo: "publicacao-institucional"

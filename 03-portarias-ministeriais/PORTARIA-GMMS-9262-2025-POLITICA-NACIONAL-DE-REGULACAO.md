@@ -17,6 +17,14 @@ subtemas: [politica-e-organizacao-da-regulacao]
 esfera: federal
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Saúde Legis"
+relacoes:
+  - {tipo: revoga, referencia: "Portaria de Consolidação GM/MS nº 2/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS", dispositivo: "Anexo XXVI"}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-12-31 (DOU, Seção 1)"

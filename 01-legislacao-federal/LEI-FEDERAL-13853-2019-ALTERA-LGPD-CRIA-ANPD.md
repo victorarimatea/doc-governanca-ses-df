@@ -16,6 +16,14 @@ temas: [protecao-de-dados-e-acesso-a-informacao]
 esfera: federal
 especie: lei
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado do Planalto"
+relacoes:
+  - {tipo: altera, referencia: "Lei nº 13.709/2018", alvo: "LEI-FEDERAL-13709-2018-LGPD", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2019-07-09 (DOU)"

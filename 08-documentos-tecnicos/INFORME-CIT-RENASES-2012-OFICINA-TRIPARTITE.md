@@ -16,6 +16,13 @@ temas: [carteira-de-servicos]
 esfera: federal
 especie: outro
 natureza: gestao
+vigencia:
+  situacao: sem-vigencia-normativa
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-22"
+  fonte_verificacao: "Natureza do documento (não normativo)"
+relacoes: []
 publicacao_oficial:
   publicado: false
   veiculo: "publicacao-institucional"

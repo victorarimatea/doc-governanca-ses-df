@@ -16,6 +16,13 @@ temas: [remuneracao-e-incentivos]
 esfera: distrital
 especie: lei
 natureza: normativa
+vigencia:
+  situacao: nao-verificada
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-24"
+  fonte_verificacao: "Diário Oficial do Distrito Federal"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2018-04-20 (DODF nº 25, edição extra, p. 1)"

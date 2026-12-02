@@ -16,6 +16,14 @@ temas: [documentos-medicos]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: nao-verificada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-08"
+  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+relacoes:
+  - {tipo: revoga, referencia: "Resolução CFM nº 1.601/2000", alvo: null, dispositivo: "art. 3º"}
 publicacao_oficial:
   publicado: true
   veiculo: "2005-12-05 (DOU, Seção I, p. 121; a data não consta do PDF do CFM e vem de cópias secundárias)"

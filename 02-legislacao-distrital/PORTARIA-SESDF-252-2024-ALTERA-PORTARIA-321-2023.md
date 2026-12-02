@@ -16,6 +16,14 @@ temas: [jornada-e-escalas]
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-13"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes:
+  - {tipo: altera, referencia: "Portaria SES-DF nº 321/2023", alvo: "PORTARIA-SESDF-321-2023-HORARIOS-ESCALAS-E-FREQUENCIA", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-05-28 (DODF nº 101, p. 14)"

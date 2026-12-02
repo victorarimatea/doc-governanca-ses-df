@@ -16,6 +16,14 @@ temas: [protecao-de-dados-e-acesso-a-informacao]
 esfera: distrital
 especie: lei
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
+relacoes:
+  - {tipo: alterada-por, referencia: "Lei distrital nº 6.432/2019", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2012-12-13 (DODF nº 252 - Seção I)"

@@ -16,6 +16,13 @@ temas: [etica-e-exercicio-profissional]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: nao-verificada
+  inicio: "2019-04-30"
+  fim: null
+  verificada_em: "2026-11-08"
+  fonte_verificacao: "Registro da transcrição"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2018-11-01 (DOU, Seção I, p. 179); edição de bolso: Brasília, CFM, 2019"

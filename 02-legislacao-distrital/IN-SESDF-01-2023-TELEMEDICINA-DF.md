@@ -16,6 +16,13 @@ temas: [telessaude]
 esfera: distrital
 especie: instrucao-normativa
 natureza: normativa
+vigencia:
+  situacao: nao-verificada
+  inicio: null
+  fim: null
+  verificada_em: "2026-05-31"
+  fonte_verificacao: "Registro da transcrição"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2023-12-29"

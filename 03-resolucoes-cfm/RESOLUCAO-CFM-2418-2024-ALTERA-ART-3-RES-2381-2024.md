@@ -16,6 +16,14 @@ temas: [documentos-medicos]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: "2024-10-09"
+  fim: null
+  verificada_em: "2026-11-08"
+  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+relacoes:
+  - {tipo: altera, referencia: "Resolução CFM nº 2.381/2024", alvo: "RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS", dispositivo: "art. 3º"}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-10-09 (DOU nº 196, Seção 1, p. 265)"

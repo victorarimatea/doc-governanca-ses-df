@@ -16,6 +16,13 @@ temas: [remuneracao-e-incentivos, jornada-e-escalas]
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-13"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2023-09-13 (DODF nº 172, p. 10)"

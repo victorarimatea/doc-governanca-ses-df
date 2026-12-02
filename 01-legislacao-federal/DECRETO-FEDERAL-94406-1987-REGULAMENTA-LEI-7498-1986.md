@@ -16,6 +16,14 @@ temas: [etica-e-exercicio-profissional]
 esfera: federal
 especie: decreto
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado do Planalto"
+relacoes:
+  - {tipo: regulamenta, referencia: "Lei nº 7.498/1986", alvo: "LEI-FEDERAL-7498-1986-EXERCICIO-DA-ENFERMAGEM", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "1987-06-09 (DOU)"

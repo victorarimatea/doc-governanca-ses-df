@@ -17,6 +17,15 @@ subtemas: [samu-192]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+relacoes:
+  - {tipo: alterada-por, referencia: "Resolução CFM nº 2.132/2015", alvo: "RESOLUCAO-CFM-2132-2015-ALTERA-ART-23-RES-2110-2014", dispositivo: "art. 23"}
+  - {tipo: alterada-por, referencia: "Resolução CFM nº 2.139/2016", alvo: "RESOLUCAO-CFM-2139-2016-ALTERA-ART-23-RES-2110-2014", dispositivo: "art. 23"}
 publicacao_oficial:
   publicado: true
   veiculo: "2014-11-19 (DOU, Seção I, p. 199)"

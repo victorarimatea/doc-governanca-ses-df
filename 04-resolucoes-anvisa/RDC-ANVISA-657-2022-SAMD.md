@@ -16,6 +16,13 @@ temas: [ia-e-software-medico]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "AnvisaLegis"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2022-03-30 (DOU, Seção 1); retificação no DOU de 08/06/2022, Seção 1"

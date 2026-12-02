@@ -16,6 +16,16 @@ temas: [telessaude, organizacao-do-sus]
 esfera: federal
 especie: lei
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado do Planalto"
+relacoes:
+  - {tipo: altera, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: altera, referencia: "Lei nº 13.146/2015", alvo: null, dispositivo: null}
+  - {tipo: revoga, referencia: "Lei nº 13.989/2020", alvo: "LEI-FEDERAL-13989-2020-TELEMEDICINA", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2022-12-28 (DOU)"

@@ -17,6 +17,14 @@ subtemas: [acesso-em-urgencia-e-internacao]
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes:
+  - {tipo: alterada-por, referencia: "Portaria SES-DF nº 269/2024", alvo: "PORTARIA-SESDF-269-2024-ALTERA-PORTARIA-1321-2018", dispositivo: "Anexo VII"}
 publicacao_oficial:
   publicado: true
   veiculo: "2018-12-18 (DODF nº 88, Edição Extra, Seção 1, p. 1, col. 1); republicada em 2018-12-31 (DODF nº 247, Seções 1, 2 e 3, p. 41, col. 1)"

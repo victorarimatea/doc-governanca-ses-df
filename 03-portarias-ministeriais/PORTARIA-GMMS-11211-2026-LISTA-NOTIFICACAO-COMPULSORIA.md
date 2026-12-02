@@ -16,6 +16,15 @@ temas: [vigilancia-em-saude]
 esfera: federal
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: "2026-05-14"
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Saúde Legis"
+relacoes:
+  - {tipo: altera, referencia: "Portaria de Consolidação GM/MS nº 4/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS", dispositivo: "Anexo 1 do Anexo V"}
+  - {tipo: altera, referencia: "Portaria de Consolidação GM/MS nº 5/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS", dispositivo: "Anexo XLIII"}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-05-14 (DOU nº 89, Seção 1, p. 1120)"

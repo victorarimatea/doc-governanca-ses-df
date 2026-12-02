@@ -16,6 +16,14 @@ temas: [cadastros-e-sistemas-de-informacao]
 esfera: federal
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-26"
+  fonte_verificacao: "Texto da norma de consolidação"
+relacoes:
+  - {tipo: revogada-por, referencia: "Portaria de Consolidação GM/MS nº 1/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS", dispositivo: "art. 560, XLIII"}
 publicacao_oficial:
   publicado: true
   veiculo: "2017-08-14 (DOU nº 155, Seção 1, p. 94), republicada por incorreção no original"

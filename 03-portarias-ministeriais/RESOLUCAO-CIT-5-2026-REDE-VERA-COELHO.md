@@ -16,6 +16,13 @@ temas: [organizacao-do-sus]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: nao-verificada
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Conass Informa (fonte secundária)"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2026-10-21 (DOU, edição extra)"

@@ -16,6 +16,13 @@ temas: [contratualizacao-e-parcerias, atencao-hospitalar]
 esfera: institucional
 especie: relatorio
 natureza: gestao
+vigencia:
+  situacao: sem-vigencia-normativa
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Natureza do documento (não normativo)"
+relacoes: []
 publicacao_oficial:
   publicado: false
   veiculo: "publicacao-institucional"

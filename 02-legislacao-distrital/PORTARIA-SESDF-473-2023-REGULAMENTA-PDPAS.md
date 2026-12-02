@@ -16,6 +16,14 @@ temas: [financiamento-e-descentralizacao]
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-13"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes:
+  - {tipo: regulamenta, referencia: "Decreto distrital nº 44.322/2023", alvo: "DECRETO-DISTRITAL-44322-2023-PDPAS", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2023-12-06 (DODF nº 227, p. 9)"

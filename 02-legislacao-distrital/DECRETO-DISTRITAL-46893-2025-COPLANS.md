@@ -16,6 +16,13 @@ temas: [planejamento-em-saude, estrutura-da-ses-df]
 esfera: distrital
 especie: decreto
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-09-26"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2025-02-24 (DODF nº 17 A, p. 1)"

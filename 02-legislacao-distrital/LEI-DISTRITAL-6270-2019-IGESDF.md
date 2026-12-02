@@ -16,6 +16,13 @@ temas: [contratualizacao-e-parcerias]
 esfera: distrital
 especie: lei
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2019-01-31 (DODF nº 022 - Seção I)"

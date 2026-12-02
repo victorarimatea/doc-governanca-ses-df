@@ -16,6 +16,14 @@ temas: [jornada-e-escalas]
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-13"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes:
+  - {tipo: alterada-por, referencia: "Portaria SES-DF nº 252/2024", alvo: "PORTARIA-SESDF-252-2024-ALTERA-PORTARIA-321-2023", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2023-08-17 (DODF nº 156, p. 7)"

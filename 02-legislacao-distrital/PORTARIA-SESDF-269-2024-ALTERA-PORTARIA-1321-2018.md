@@ -17,6 +17,14 @@ subtemas: [acesso-em-urgencia-e-internacao]
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes:
+  - {tipo: altera, referencia: "Portaria SES-DF nº 1.321/2018", alvo: "PORTARIA-SESDF-1321-2018-VINCULACAO-PARTO-E-NASCIMENTO", dispositivo: "Anexo VII"}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-06-07 (DODF nº 107, Seção I, pp. 7–8)"

@@ -19,7 +19,7 @@ divisao:
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 3
   bytes_integral: 1545240
-  sha256_integral: 1a449102ed79bf50d1d825969f0e070a2571507cb1c18ab837ebeda562be36e5
+  sha256_integral: e0c1c1ab90ce49913cc265cd247ee152970bef7577df6e6c2d40a0543f16e357
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS--PARTE-01-DE-03.md
@@ -38,6 +38,14 @@ divisao:
 esfera: federal
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Saúde Legis"
+relacoes:
+  - {tipo: alterada-por, referencia: "Portaria GM/MS nº 12.263/2026", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2017-10-03 (DOU)"

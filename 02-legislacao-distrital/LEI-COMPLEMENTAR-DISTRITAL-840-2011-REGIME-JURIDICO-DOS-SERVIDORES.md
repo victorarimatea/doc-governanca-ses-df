@@ -16,6 +16,14 @@ temas: [jornada-e-escalas, remuneracao-e-incentivos]
 esfera: distrital
 especie: lei-complementar
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
+relacoes:
+  - {tipo: alterada-por, referencia: "Lei Complementar distrital nº 1.039/2024", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2011-12-26 (DODF nº 246, Seção I)"

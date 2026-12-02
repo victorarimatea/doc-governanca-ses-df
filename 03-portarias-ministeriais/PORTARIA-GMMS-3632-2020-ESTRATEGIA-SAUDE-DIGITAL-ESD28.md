@@ -16,6 +16,13 @@ temas: [estrategia-de-saude-digital]
 esfera: federal
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Saúde Legis"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2020-12-22 (DOU)"

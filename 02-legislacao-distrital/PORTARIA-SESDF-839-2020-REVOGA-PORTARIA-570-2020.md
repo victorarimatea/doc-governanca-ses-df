@@ -17,6 +17,14 @@ subtemas: [politica-e-organizacao-da-regulacao, transferencias-inter-hospitalare
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-13"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes:
+  - {tipo: revoga, referencia: "Portaria SES-DF nº 570/2020", alvo: "PORTARIA-SESDF-570-2020-TRANSFERENCIAS-INTER-HOSPITALARES", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2020-11-04 (DODF nº 208, p. 12)"

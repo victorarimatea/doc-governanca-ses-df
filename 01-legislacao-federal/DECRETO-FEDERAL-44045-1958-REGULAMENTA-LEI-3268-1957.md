@@ -16,6 +16,14 @@ temas: [etica-e-exercicio-profissional]
 esfera: federal
 especie: decreto
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto compilado do Planalto"
+relacoes:
+  - {tipo: regulamenta, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "1958-08-12 (DOU)"

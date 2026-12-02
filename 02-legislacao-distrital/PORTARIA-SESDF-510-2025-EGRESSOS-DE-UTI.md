@@ -17,6 +17,13 @@ subtemas: [gestao-de-leitos-e-fluxo-interno]
 esfera: distrital
 especie: portaria
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-13"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2025-11-19 (DODF nº 220, p. 11)"

@@ -16,6 +16,13 @@ temas: [organizacao-do-sus, estrutura-da-ses-df]
 esfera: distrital
 especie: lei-organica
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto atualizado pela CLDF"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "1993-06-09 (DODF, Suplemento especial)"

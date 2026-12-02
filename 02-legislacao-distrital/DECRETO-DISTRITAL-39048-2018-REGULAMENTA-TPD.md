@@ -16,6 +16,14 @@ temas: [remuneracao-e-incentivos, jornada-e-escalas]
 esfera: distrital
 especie: decreto
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-10-13"
+  fonte_verificacao: "Página da norma no SINJ-DF"
+relacoes:
+  - {tipo: regulamenta, referencia: "Lei distrital nº 6.137/2018", alvo: "LEI-DISTRITAL-6137-2018-TPD", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2018-05-14 (DODF nº 91, p. 2)"

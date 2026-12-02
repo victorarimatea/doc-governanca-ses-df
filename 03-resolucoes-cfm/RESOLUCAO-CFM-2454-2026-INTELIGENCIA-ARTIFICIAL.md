@@ -16,6 +16,13 @@ temas: [ia-e-software-medico, etica-e-exercicio-profissional]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: "2026-08-26"
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Texto da própria resolução (art. 23)"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2026-02-27 (DOU, Edição 39, Seção 1, p. 158); retificação no DOU de 05/03/2026, Edição 43, Seção 1, p. 91"

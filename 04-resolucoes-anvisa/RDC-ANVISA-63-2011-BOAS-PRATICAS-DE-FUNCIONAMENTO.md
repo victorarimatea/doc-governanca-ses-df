@@ -16,6 +16,13 @@ temas: [funcionamento-e-infraestrutura-de-servicos, seguranca-do-paciente, atenc
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "Saúde Legis"
+relacoes: []
 publicacao_oficial:
   publicado: true
   veiculo: "2011-11-28 (DOU, Seção 1, conforme a AnvisaLegis)"

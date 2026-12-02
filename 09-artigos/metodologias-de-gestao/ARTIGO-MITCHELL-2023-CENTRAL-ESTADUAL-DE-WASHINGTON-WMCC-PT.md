@@ -21,6 +21,13 @@ subtemas: [transferencias-inter-hospitalares, escalonamento-operacional-e-centro
 esfera: internacional
 especie: artigo
 natureza: artigo
+vigencia:
+  situacao: sem-vigencia-normativa
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-12"
+  fonte_verificacao: "Natureza do documento (não normativo)"
+relacoes: []
 publicacao_oficial:
   publicado: false
   veiculo: "publicacao-institucional"

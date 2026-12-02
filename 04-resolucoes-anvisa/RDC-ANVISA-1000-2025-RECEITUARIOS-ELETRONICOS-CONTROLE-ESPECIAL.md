@@ -16,6 +16,15 @@ temas: [prescricao-e-receituario, assistencia-farmaceutica]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-08"
+  fonte_verificacao: "Página de legislação da Anvisa"
+relacoes:
+  - {tipo: alterada-por, referencia: "RDC nº 1.028/2026", alvo: "RDC-ANVISA-1028-2026-ALTERA-RDC-1000-2025-SNCR", dispositivo: "art. 5º, I, e art. 16"}
+  - {tipo: alterada-por, referencia: "RDC nº 1.046/2026", alvo: "RDC-ANVISA-1046-2026-ALTERA-RDC-1000-2025-PRAZO-SNCR", dispositivo: "art. 18"}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-12-15 (DOU nº 238, Seção 1, p. 174)"

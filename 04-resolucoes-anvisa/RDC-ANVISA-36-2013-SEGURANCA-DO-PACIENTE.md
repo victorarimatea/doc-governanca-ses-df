@@ -16,6 +16,14 @@ temas: [seguranca-do-paciente]
 esfera: federal
 especie: resolucao
 natureza: normativa
+vigencia:
+  situacao: vigente
+  inicio: null
+  fim: null
+  verificada_em: "2026-11-29"
+  fonte_verificacao: "AnvisaLegis"
+relacoes:
+  - {tipo: alterada-por, referencia: "RDC nº 53/2013", alvo: "RDC-ANVISA-53-2013-ALTERA-RDC-36-2013-PRAZOS-NSP", dispositivo: "art. 12"}
 publicacao_oficial:
   publicado: true
   veiculo: "DOU de 26/07/2013, Seção 1"
