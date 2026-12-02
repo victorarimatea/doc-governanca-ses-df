@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/c7d8594440ea48969cee564faf
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [estrutura-da-ses-df]
+esfera: distrital
+especie: decreto
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2018-12-20 (DODF nº 241, p. 12)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

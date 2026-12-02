@@ -13,6 +13,13 @@ fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2024/2
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [documentos-medicos]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2024-09-06 (DOU nº 173, Seção 1, p. 146)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

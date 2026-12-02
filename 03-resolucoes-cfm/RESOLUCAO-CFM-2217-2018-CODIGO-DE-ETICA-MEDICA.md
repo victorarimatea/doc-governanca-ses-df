@@ -13,6 +13,13 @@ fonte_externa: "https://portal.cfm.org.br/images/PDF/cem2019.pdf"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [etica-e-exercicio-profissional]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2018-11-01 (DOU, Seção I, p. 179); edição de bolso: Brasília, CFM, 2019"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

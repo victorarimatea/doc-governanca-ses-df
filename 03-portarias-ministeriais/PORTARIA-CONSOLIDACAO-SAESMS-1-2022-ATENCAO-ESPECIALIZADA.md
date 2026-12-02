@@ -19,7 +19,7 @@ divisao:
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 2
   bytes_integral: 1159306
-  sha256_integral: 229b76642a9919273b60efaeb48295fe7c8e17bd653470390174531d868303c5
+  sha256_integral: 572b5730ba2d9411a3def4db6bfd76a08e9e41db2105ba494ec4a0d91d8df4ce
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA--PARTE-01-DE-02.md
@@ -31,6 +31,13 @@ divisao:
       bytes: 359142
       sha256: 73f713cd42467a898078ed386e8ea2ff08f50c57d0a6beba476746acff6bcd55
 # <<< divisao-em-partes
+esfera: federal
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2022-03-31 (DOU)"
+acesso: publico
 ---
 <!-- >>> divisao-em-partes:aviso -->
 > **Documento dividido em 2 partes — este arquivo é o índice e a ficha técnica, não o texto integral.** O original passou de 1 MB, limite de leitura do GitHub, e o Conteúdo Integral Transcrito foi distribuído, sem nenhuma alteração, pelas 2 partes listadas na seção "Conteúdo Integral Transcrito". Para analisar a redação completa, leia todas as partes, na ordem, ou reintegre com `python3 ferramentas/reintegrar.py 03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA.md` (o script confere o SHA-256 do original). Regras: [AGENTS.md](../AGENTS.md).

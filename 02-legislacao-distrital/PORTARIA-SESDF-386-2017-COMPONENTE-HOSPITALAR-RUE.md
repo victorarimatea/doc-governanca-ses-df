@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/e65da923a385422db118f7f891
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.1"
 temas: [urgencia-e-emergencia, atencao-hospitalar, transferencias-e-capacidade]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2017-08-03 (DODF nº 148, p. 185)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

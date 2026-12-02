@@ -16,6 +16,13 @@ fonte_externa: "https://www.england.nhs.uk/long-read/integrated-opel-framework/"
 data_transcricao: "2026-11-12"
 versao_transcricao: "1.0"
 temas: [transferencias-e-capacidade]
+esfera: internacional
+especie: guia
+natureza: referencia-externa
+publicacao_oficial:
+  publicado: false
+  veiculo: "publicacao-institucional"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

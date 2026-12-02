@@ -13,6 +13,13 @@ fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-4990-de-12-de-dezembro-de
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [protecao-de-dados-e-acesso-a-informacao]
+esfera: distrital
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2012-12-13 (DODF nº 252 - Seção I)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

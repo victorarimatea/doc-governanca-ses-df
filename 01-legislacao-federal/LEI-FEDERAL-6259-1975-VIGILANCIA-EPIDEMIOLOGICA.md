@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l6259.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [vigilancia-em-saude]
+esfera: federal
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "1975-10-31 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l117
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [ensino-em-servico]
+esfera: federal
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2008-09-26 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

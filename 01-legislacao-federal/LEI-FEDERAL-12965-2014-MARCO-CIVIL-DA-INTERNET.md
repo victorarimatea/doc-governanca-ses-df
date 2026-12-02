@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l129
 data_transcricao: '2026-11-29'
 versao_transcricao: '3.0'
 temas: [protecao-de-dados-e-acesso-a-informacao]
+esfera: federal
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2014-04-24 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

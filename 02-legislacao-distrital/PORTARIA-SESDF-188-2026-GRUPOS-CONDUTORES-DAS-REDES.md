@@ -13,6 +13,13 @@ fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/2659f6302fef4b48a78d25d1bc9
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [estrutura-da-ses-df]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2026-04-01 (DODF nº 61, Seções 1, 2 e 3, p. 19, col. 2)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

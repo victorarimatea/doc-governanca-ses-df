@@ -13,6 +13,13 @@ fonte_externa: https://www.saude.df.gov.br/documents/37101/90810/Plano-de-Ac%CC%
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.2'
 temas: [urgencia-e-emergencia, planejamento-em-saude, transferencias-e-capacidade]
+esfera: distrital
+especie: plano
+natureza: gestao
+publicacao_oficial:
+  publicado: false
+  veiculo: "publicacao-institucional"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

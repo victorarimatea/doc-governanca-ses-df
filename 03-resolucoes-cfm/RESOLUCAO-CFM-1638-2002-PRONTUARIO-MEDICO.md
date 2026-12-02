@@ -13,6 +13,13 @@ fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2002/1
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [prontuario]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2002-08-09 (DOU, Seção I, p. 184-5)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

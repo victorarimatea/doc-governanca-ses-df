@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/536a9f4da0a9459f96bd8c3bc0
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [atencao-hospitalar]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2018-12-14 (DODF nº 237, p. 16)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

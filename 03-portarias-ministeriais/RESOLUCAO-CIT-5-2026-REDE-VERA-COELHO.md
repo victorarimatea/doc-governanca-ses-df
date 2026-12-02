@@ -13,6 +13,13 @@ fonte_externa: https://www.conass.org.br/conass-informa-n-211-2026-publicada-res
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [organizacao-do-sus]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2026-10-21 (DOU, edição extra)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

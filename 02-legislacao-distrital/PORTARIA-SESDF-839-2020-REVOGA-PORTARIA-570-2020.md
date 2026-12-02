@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/ebe5173f031e44049a5f679030
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [transferencias-e-capacidade, regulacao-do-acesso]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2020-11-04 (DODF nº 208, p. 12)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

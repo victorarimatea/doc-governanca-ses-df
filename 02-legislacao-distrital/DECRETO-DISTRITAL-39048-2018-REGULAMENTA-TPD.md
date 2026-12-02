@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/e0052a2140c04a619a622f823b
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [remuneracao-e-incentivos, jornada-e-escalas]
+esfera: distrital
+especie: decreto
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2018-05-14 (DODF nº 91, p. 2)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

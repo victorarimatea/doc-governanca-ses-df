@@ -13,6 +13,13 @@ fonte_externa: https://dflegis.df.gov.br/ato.php?p=decreto-46855-de-12-de-fevere
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [planejamento-em-saude, estrutura-da-ses-df]
+esfera: distrital
+especie: decreto
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2025-02-12 (DODF nº 013 - Seção I)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

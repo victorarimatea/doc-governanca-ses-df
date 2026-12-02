@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l8142.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [organizacao-do-sus, financiamento-e-descentralizacao]
+esfera: federal
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "1990-12-31"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

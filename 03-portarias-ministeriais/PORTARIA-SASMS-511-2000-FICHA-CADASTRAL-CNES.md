@@ -13,6 +13,13 @@ fonte_externa: "https://www.saude.am.gov.br/wp-content/uploads/2025/01/PT-CNES-P
 data_transcricao: "2026-10-26"
 versao_transcricao: "1.0"
 temas: [cadastros-e-sistemas-de-informacao]
+esfera: federal
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "não informado na ficha técnica"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

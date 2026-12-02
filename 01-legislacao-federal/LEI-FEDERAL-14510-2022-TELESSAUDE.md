@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l145
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [telessaude, organizacao-do-sus]
+esfera: federal
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2022-12-28 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

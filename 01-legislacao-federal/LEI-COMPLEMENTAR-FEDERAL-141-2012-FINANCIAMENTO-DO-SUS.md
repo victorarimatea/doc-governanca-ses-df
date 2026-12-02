@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/LCP/Lcp141.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.1'
 temas: [financiamento-e-descentralizacao, planejamento-em-saude]
+esfera: federal
+especie: lei-complementar
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2012-01-16"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

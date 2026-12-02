@@ -13,6 +13,13 @@ fonte_externa: https://dodf.df.gov.br/index/visualizar-arquivo/?pasta=2020|07_Ju
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [transferencias-e-capacidade, atencao-hospitalar, regulacao-do-acesso]
+esfera: distrital
+especie: ordem-de-servico
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2020-07-27 (DODF nº 140, p. 8)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

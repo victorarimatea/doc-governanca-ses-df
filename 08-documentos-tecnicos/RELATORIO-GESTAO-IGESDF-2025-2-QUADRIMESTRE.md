@@ -13,6 +13,13 @@ fonte_externa: "https://igesdf.org.br/wp-content/uploads/2025/12/12-Relatorio_de
 data_transcricao: "2026-11-29"
 versao_transcricao: "1.2"
 temas: [contratualizacao-e-parcerias, atencao-hospitalar]
+esfera: institucional
+especie: relatorio
+natureza: gestao
+publicacao_oficial:
+  publicado: false
+  veiculo: "publicacao-institucional"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

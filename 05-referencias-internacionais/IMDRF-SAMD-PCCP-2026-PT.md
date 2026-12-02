@@ -16,6 +16,13 @@ idioma_original: 'Inglês (EN)'
 versao_idioma: 'Tradução integral PT-BR'
 documento_par: 'IMDRF-SAMD-PCCP-2026-EN.md'
 temas: [ia-e-software-medico]
+esfera: internacional
+especie: guia
+natureza: referencia-externa
+publicacao_oficial:
+  publicado: false
+  veiculo: "publicacao-institucional"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

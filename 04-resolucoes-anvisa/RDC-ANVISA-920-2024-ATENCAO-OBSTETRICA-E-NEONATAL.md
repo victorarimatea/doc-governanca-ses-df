@@ -13,6 +13,13 @@ fonte_externa: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [funcionamento-e-infraestrutura-de-servicos, atencao-materna-e-infantil, atencao-hospitalar]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "DOU de 26/09/2024, Seção 1"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

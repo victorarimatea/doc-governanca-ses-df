@@ -13,6 +13,13 @@ fonte_externa: "https://info.saude.df.gov.br/wp-content/uploads/2025/08/PDS-2024
 data_transcricao: "2026-11-06"
 versao_transcricao: "1.0"
 temas: [planejamento-em-saude]
+esfera: distrital
+especie: plano
+natureza: gestao
+publicacao_oficial:
+  publicado: false
+  veiculo: "publicacao-institucional"
+acesso: publico
 ---
 
 # Plano Distrital de Saúde – PDS 2024-2027 (Revisão 2/2025)

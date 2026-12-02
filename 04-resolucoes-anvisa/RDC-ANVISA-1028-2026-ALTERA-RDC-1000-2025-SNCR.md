@@ -13,6 +13,13 @@ fonte_externa: "Campo não encontrado no documento"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.2"
 temas: [prescricao-e-receituario]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2026-06-02 (DOU, Seção 1)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

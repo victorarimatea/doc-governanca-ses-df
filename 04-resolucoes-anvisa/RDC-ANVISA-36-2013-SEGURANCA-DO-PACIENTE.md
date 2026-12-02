@@ -13,6 +13,13 @@ fonte_externa: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [seguranca-do-paciente]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "DOU de 26/07/2013, Seção 1"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

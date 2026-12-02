@@ -13,6 +13,13 @@ fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2024/res0002_12_12_2
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [organizacao-do-sus, planejamento-em-saude]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2024-12-12 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

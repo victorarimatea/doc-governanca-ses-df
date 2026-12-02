@@ -13,6 +13,13 @@ fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2016/21
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [etica-e-exercicio-profissional, atencao-hospitalar]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2016-10-27 (DOU, Seção I, p. 332-334)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

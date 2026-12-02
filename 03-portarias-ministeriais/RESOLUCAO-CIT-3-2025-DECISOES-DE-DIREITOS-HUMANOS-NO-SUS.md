@@ -13,6 +13,13 @@ fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/res0003_14_10_2
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [direitos-dos-usuarios-e-equidade, organizacao-do-sus]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2025-10-14 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

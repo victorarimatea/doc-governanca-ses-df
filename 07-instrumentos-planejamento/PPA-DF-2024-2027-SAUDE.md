@@ -13,6 +13,13 @@ fonte_externa: "https://economia.df.gov.br/documents/d/seec/lei-ppa-atualizada-p
 data_transcricao: 2026-11-29
 versao_transcricao: 1.0
 temas: [planejamento-em-saude, financiamento-e-descentralizacao]
+esfera: distrital
+especie: plano
+natureza: gestao
+publicacao_oficial:
+  publicado: true
+  veiculo: "2023-12-29 (data da lei); texto atualizado da SEEC em PDF de 2024-12-12"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

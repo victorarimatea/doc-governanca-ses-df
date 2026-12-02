@@ -16,6 +16,13 @@ fonte_externa: https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0433
 data_transcricao: 2026-06-01
 versao_transcricao: '1.1'
 temas: [protecao-de-dados-e-acesso-a-informacao]
+esfera: internacional
+especie: outro
+natureza: referencia-externa
+publicacao_oficial:
+  publicado: false
+  veiculo: "publicacao-institucional"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

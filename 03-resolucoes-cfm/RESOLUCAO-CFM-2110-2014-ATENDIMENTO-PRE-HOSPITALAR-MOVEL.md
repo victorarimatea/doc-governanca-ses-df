@@ -13,6 +13,13 @@ fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2014/21
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [urgencia-e-emergencia, transferencias-e-capacidade]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2014-11-19 (DOU, Seção I, p. 199)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

@@ -13,6 +13,13 @@ fonte_externa: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2025/24
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [etica-e-exercicio-profissional, contratualizacao-e-parcerias]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2025-11-04 (DOU, Edição 210, Seção 1, p. 168)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

@@ -13,6 +13,13 @@ fonte_externa: "https://bvsms.saude.gov.br/bvs/publicacoes/relacao_nacional_acoe
 data_transcricao: "2026-10-22"
 versao_transcricao: "1.2"
 temas: [carteira-de-servicos]
+esfera: federal
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2012-05-02"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

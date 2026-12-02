@@ -13,6 +13,13 @@ fonte_externa: https://dflegis.df.gov.br/ato.php?p=decreto-37515-de-26-de-julho-
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [estrutura-da-ses-df, planejamento-em-saude, financiamento-e-descentralizacao]
+esfera: distrital
+especie: decreto
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2016-07-27 (DODF nº 143 - Seção I)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

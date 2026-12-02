@@ -13,6 +13,13 @@ fonte_externa: "https://sapl.fozdoiguacu.pr.leg.br/media/sapl/public/materialegi
 data_transcricao: "2026-10-25"
 versao_transcricao: "1.1"
 temas: [cadastros-e-sistemas-de-informacao]
+esfera: federal
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2014-06-16"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

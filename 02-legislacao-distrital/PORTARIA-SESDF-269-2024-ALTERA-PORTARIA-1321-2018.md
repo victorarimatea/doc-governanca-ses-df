@@ -13,6 +13,13 @@ fonte_externa: 'https://dodf.df.gov.br/index/visualizar-arquivo/?pasta=2024|06_J
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [atencao-materna-e-infantil, regulacao-do-acesso, urgencia-e-emergencia]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2024-06-07 (DODF nº 107, Seção I, pp. 7–8)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

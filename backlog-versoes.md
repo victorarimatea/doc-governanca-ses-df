@@ -2,6 +2,30 @@
 
 ---
 
+## v1.57.0 — 2026-12-02
+
+**Tipo de alteração:** Trilha A, fase 1 — campos analíticos de classificação nos 173 documentos anteriores à skill v1.13
+**Autorizado por:** decisão D019 (campos analíticos e preenchimento nos documentos antigos, aprovada pelo Victor em 30/11/2026); `AUTONOMIA.md` §2 (checagens)
+**Status:** ativo
+**Exposição de motivos:** os filtros do catálogo e a página do tema da ferramenta Biblioteca (etapa E3, requisitos RF01 e RF12) dependem de `esfera`, `especie` e `natureza`. Só os 96 documentos da Onda 6 tinham esses campos.
+
+### Alterações
+- `esfera`, `especie`, `natureza`, `publicacao_oficial` e `acesso` acrescentados ao fim do cabeçalho YAML de 173 documentos (todos os que não tinham campos analíticos; partes de documentos divididos não mudam). Nenhuma palavra do texto, da ficha ou dos demais campos foi alterada.
+- Regra usada: `esfera` pela pasta e pelo órgão emissor (regra da skill v1.13: conselhos federais, ANVISA e CIT são `federal`; IGESDF é `institucional`); `especie` pelo `tipo_documental` (todas as variantes de portaria e resolução, inclusive RDC, CIT, CNS, CFM e Cofen, viram `portaria` e `resolucao`); `natureza` `normativa` para atos com força de norma, `referencia-externa` para a pasta 05, `artigo` para a pasta 09 e `gestao` para planos, relatórios e notas de análise.
+- `publicacao_oficial` dos atos normativos: `publicado: true` com o `veiculo` copiado literalmente da linha "Data de Publicação" da ficha técnica; onde a ficha não informa o veículo, o valor é "não informado na ficha técnica" (fase 2). Planos, relatórios, referências externas e artigos: `publicado: false` com `publicacao-institucional`; o rascunho de 2025 do PDS (`PDS-SESDF-2024-2027-REVISADO-2025.md`) com `rascunho`; a nota comparativa do PDS com `documento-interno`.
+- Casos de julgamento, para conferência: o PPA 2024–2027 (`PPA-DF-2024-2027-SAUDE.md`) ficou `plano`/`gestao`, com `publicado: true`, porque o documento é o anexo do plano aprovado por lei; as recomendações da OCDE e o resumo do AI Act ficaram `especie: outro`; os documentos técnicos do IMDRF, os princípios da OPAS e o marco OPEL do NHS England ficaram `guia`.
+- Documentos divididos (7 consolidações): o índice ganhou os campos no cabeçalho, o que muda o arquivo integral. `divisao.sha256_integral` foi recalculado depois de conferir que o integral sem as linhas novas tem exatamente o SHA-256 anterior. SHA-256 anteriores: PC 1/2017 `976c8cdb…`, PC 2/2017 `bbb869e0…`, PC 3/2017 `bc8e8ad8…`, PC 4/2017 `bfe401e7…`, PC 5/2017 `bd43441d…`, PC 6/2017 `90631b70…`, SAES/MS 1/2022 `229b7664…`.
+
+### Checagens
+- YAML lido sem erro nos 269 documentos; `esfera`, `especie`, `natureza` e `acesso` só com valores controlados; `publicado: false` só com `rascunho`, `documento-interno` ou `publicacao-institucional`.
+- `ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos reintegrados com SHA-256 conferido.
+- Nenhum arquivo apagado; totais de `INDICE.md` e `REVISAO-CONTROLE.md` inalterados (nenhum documento novo).
+
+### Pendências
+- Fase 2 (A-01): `vigencia` conferida na fonte e `relacoes` nos 173 documentos; veículo de publicação onde a ficha não o informa.
+
+---
+
 ## v1.56.0 — 2026-12-01
 
 **Tipo de alteração:** Onda 6 — primeiro lote noturno (44 protocolos, manuais e notas técnicas da SES-DF); lote 1 do manifesto concluído

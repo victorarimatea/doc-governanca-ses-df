@@ -13,6 +13,13 @@ fonte_externa: https://dflegis.df.gov.br/ato.php?p=lei-5899-de-03-de-julho-de-20
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [contratualizacao-e-parcerias, atencao-hospitalar]
+esfera: distrital
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2017-07-04 (DODF nº 126 - Seção I)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

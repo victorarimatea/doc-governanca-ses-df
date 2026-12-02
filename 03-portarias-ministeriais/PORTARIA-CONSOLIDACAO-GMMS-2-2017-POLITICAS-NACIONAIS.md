@@ -19,7 +19,7 @@ divisao:
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 5
   bytes_integral: 3165068
-  sha256_integral: bbb869e013b76abd5de44872425ce07236028b9f6b0b511b4308f4b9775f8ba7
+  sha256_integral: c2192bde0f3ea741e6e90f2c31af8dd28dbef5a0f0543163ec5fe5d646413bff
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS--PARTE-01-DE-05.md
@@ -43,6 +43,13 @@ divisao:
       bytes: 155405
       sha256: 10feb7e8464fea524fa785132f69ad222dbed8b7114c86f5fd17d4966c9a2361
 # <<< divisao-em-partes
+esfera: federal
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2017-10-03"
+acesso: publico
 ---
 <!-- >>> divisao-em-partes:aviso -->
 > **Documento dividido em 5 partes — este arquivo é o índice e a ficha técnica, não o texto integral.** O original passou de 1 MB, limite de leitura do GitHub, e o Conteúdo Integral Transcrito foi distribuído, sem nenhuma alteração, pelas 5 partes listadas na seção "Conteúdo Integral Transcrito". Para analisar a redação completa, leia todas as partes, na ordem, ou reintegre com `python3 ferramentas/reintegrar.py 03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` (o script confere o SHA-256 do original). Regras: [AGENTS.md](../AGENTS.md).

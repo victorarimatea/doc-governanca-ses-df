@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/BaixarArquivoDiario.aspx?id_file
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [atencao-hospitalar, estrutura-da-ses-df]
+esfera: distrital
+especie: decreto
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2026-07-09 (DODF nº 124, seção I, p. 3, col. 2, a p. 4)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

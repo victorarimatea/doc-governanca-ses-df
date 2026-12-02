@@ -13,6 +13,13 @@ fonte_externa: "Campo não encontrado no documento"
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.1"
 temas: [prescricao-e-receituario, assistencia-farmaceutica]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2025-12-15 (DOU nº 238, Seção 1, p. 174)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

@@ -13,6 +13,13 @@ fonte_externa: https://www.sinj.df.gov.br/sinj/Norma/b7211d3fbde0433080327172604
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [atencao-hospitalar, regulacao-do-acesso]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2026-01-15 (DODF nº 9, Seções 1, 2 e 3, p. 55, col. 1)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

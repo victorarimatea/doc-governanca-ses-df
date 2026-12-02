@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/f95c1f26161544d1a667f0b98d
 data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [ensino-em-servico]
+esfera: distrital
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2023-01-27 (DODF nº 20, p. 12)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

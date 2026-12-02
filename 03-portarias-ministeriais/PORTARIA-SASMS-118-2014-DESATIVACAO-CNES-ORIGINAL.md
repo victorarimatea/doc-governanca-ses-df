@@ -13,6 +13,13 @@ fonte_externa: "https://www.saude.mt.gov.br/storage/old/files/118-%5B9554-070314
 data_transcricao: "2026-10-25"
 versao_transcricao: "1.1"
 temas: [cadastros-e-sistemas-de-informacao]
+esfera: federal
+especie: portaria
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2014-02-19"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

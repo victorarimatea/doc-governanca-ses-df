@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l140
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [documentos-medicos, protecao-de-dados-e-acesso-a-informacao]
+esfera: federal
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2020-09-24 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

@@ -13,6 +13,13 @@ fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/13ac4265e589423695455b8c2c
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [cadastros-e-sistemas-de-informacao]
+esfera: distrital
+especie: ordem-de-servico
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2021-06-29 (DODF nº 120, p. 19, col. 2)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

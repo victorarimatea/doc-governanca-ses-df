@@ -16,6 +16,13 @@ fonte_externa: https://www.paho.org/en/topics/health-information-systems/8-guidi
 data_transcricao: 2026-06-01
 versao_transcricao: '1.1'
 temas: [estrategia-de-saude-digital]
+esfera: internacional
+especie: guia
+natureza: referencia-externa
+publicacao_oficial:
+  publicado: false
+  veiculo: "publicacao-institucional"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

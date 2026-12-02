@@ -13,6 +13,13 @@ fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [prontuario]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2018-11-29 (DOU, Seção I)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

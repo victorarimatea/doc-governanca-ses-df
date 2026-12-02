@@ -13,6 +13,13 @@ fonte_externa: "https://www.in.gov.br/en/web/dou/-/resolucao-da-diretoria-colegi
 data_transcricao: "2026-11-08"
 versao_transcricao: "1.2"
 temas: [prescricao-e-receituario]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2026-11-03 (DOU nº 206, Seção 1, p. 244)"
+acesso: publico
 ---
 # Ficha Técnica Documental
 

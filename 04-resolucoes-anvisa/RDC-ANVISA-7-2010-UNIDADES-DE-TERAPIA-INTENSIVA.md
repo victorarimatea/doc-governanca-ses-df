@@ -13,6 +13,13 @@ fonte_externa: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [funcionamento-e-infraestrutura-de-servicos, terapia-intensiva, atencao-hospitalar, transferencias-e-capacidade]
+esfera: federal
+especie: resolucao
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "DOU de 25/02/2010, Seção 1"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

@@ -13,6 +13,13 @@ fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l6932.htm
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [ensino-em-servico, etica-e-exercicio-profissional]
+esfera: federal
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "1981-07-09 (DOU)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental

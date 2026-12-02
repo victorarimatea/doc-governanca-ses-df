@@ -13,6 +13,13 @@ fonte_externa: https://www.jusbrasil.com.br/legislacao/2822277418/lei-5321-14-df
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [organizacao-do-sus, estrutura-da-ses-df, vigilancia-em-saude]
+esfera: distrital
+especie: lei
+natureza: normativa
+publicacao_oficial:
+  publicado: true
+  veiculo: "2014-03-07 (DODF nº 48, Seção 1, p. 2, col. 1)"
+acesso: publico
 ---
 
 # Ficha Técnica Documental
