@@ -29,8 +29,9 @@ SECOES = ['# Ficha Técnica Documental', '# Observações da Conversão', '# Con
 
 
 def temas_validos():
-    t = open(os.path.join(RAIZ, 'taxonomia-temas.yml'), encoding='utf-8').read()
-    return set(re.findall(r'slug:\s*([a-z0-9-]+)', t))
+    """Tema -> conjunto dos slugs dos seus subtemas (taxonomia v2.0); só o nível de tema vale no campo `temas`."""
+    tax = yaml.safe_load(open(os.path.join(RAIZ, 'taxonomia-temas.yml'), encoding='utf-8'))
+    return {t['slug']: {s['slug'] for s in t.get('subtemas') or []} for e in tax['eixos'] for t in e['temas']}
 
 
 def validar(o, slugs):
@@ -49,6 +50,10 @@ def validar(o, slugs):
     for t in fm.get('temas') or []:
         if t not in slugs:
             erros.append(f'tema fora da taxonomia: {t}')
+    permitidos = set().union(*(slugs.get(t, set()) for t in fm.get('temas') or [])) if fm.get('temas') else set()
+    for st in fm.get('subtemas') or []:
+        if st not in permitidos:
+            erros.append(f'subtema fora dos temas do documento: {st}')
     for s in SECOES:
         if s not in txt:
             erros.append(f'seção ausente: {s}')
