@@ -44,7 +44,7 @@ governanca-ses-df/
 ├── 06-resolucoes-conselhos-profissionais/  Resoluções de conselhos profissionais além do CFM — Cofen e outros (1 documento)
 ├── 07-instrumentos-planejamento/      Instrumentos de planejamento estratégico-orçamentário (4 documentos + 1 nota comparativa)
 ├── 08-documentos-tecnicos/            Documentos técnicos e de pauta, não normativos (3 documentos)
-├── 10-protocolos-e-notas-tecnicas/    Protocolos, manuais e notas técnicas da SES-DF — Onda 6 (96 documentos)
+├── 10-protocolos-e-notas-tecnicas/    Protocolos, manuais e notas técnicas da SES-DF — Onda 6 (134 documentos)
 └── 09-artigos/                        Artigos e literatura técnica por tema; transcrição integral EN+PT ou ficha de leitura, conforme a licença
     └── metodologias-de-gestao/        Huddles escalonados, centros de comando e coordenação de capacidade (0 documentos)
 ```
