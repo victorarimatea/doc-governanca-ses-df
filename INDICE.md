@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-02 (Onda 6: 38 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 350 (306 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-03 (primeiro ato ordinatório: Memorando Circular nº 27/2026 - SES/SETIS na pasta 11)
+**Total de arquivos:** 351 (307 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -399,6 +399,14 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `PROTOCOLO-SESDF-2026-FIBROSE-PULMONAR-IDIOPATICA.md` | Diagnóstico e tratamento da fibrose pulmonar idiopática (FPI) | ~724 |
 | `PROTOCOLO-SESDF-2026-ORTODONTIA-DEFORMIDADE-DENTOFACIAL-APNEIA-OBSTRUTIVA-SONO.md` | Ortodontia para Pacientes com Deformidade Dentofacial e Síndrome da Apneia Obstrutiva do Sono | ~596 |
 | `PROTOCOLO-SESDF-2026-PROTESE-DENTARIA.md` | Protocolo Assistencial de Prótese Dentária (Portaria SES-DF nº 118/2026) | ~1080 |
+
+---
+
+## 11-atos-ordinatorios/ (1 documento — memorandos circulares e circulares de circulação ampla da SES-DF, camada F)
+
+| Arquivo | Documento | Linhas |
+|---|---|---|
+| `MEMORANDO-CIRCULAR-SESDF-27-2026-SETIS-RISCOS-DESENVOLVIMENTO-COM-IA.md` | Memorando Circular nº 27/2026 - SES/SETIS — riscos e limitações do desenvolvimento de soluções tecnológicas com auxílio de IA (vibe coding) | ~141 |
 
 ---
 

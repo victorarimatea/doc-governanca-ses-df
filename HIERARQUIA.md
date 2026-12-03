@@ -86,4 +86,5 @@ A camada e o ramo **não são gravados** nos documentos. São calculados do cabe
 ## 7. Histórico
 
 - **v1.0, acervo v1.62.0 (2026-12-03):** `orgao_emissor` nos 307 documentos, `aprovado-por` em 93 documentos da pasta 10, pasta `11-atos-ordinatorios`.
+- **Acervo v1.63.0 (2026-12-03):** primeiro documento da camada F, o Memorando Circular nº 27/2026 - SES/SETIS.
 - **v1.0 (2026-12-03):** criação, a partir da proposta discutida na sessão S010 (D050 a D056).

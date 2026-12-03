@@ -2,6 +2,24 @@
 
 ---
 
+## v1.63.0 — 2026-12-03
+
+**Tipo de alteração:** Primeiro ato ordinatório (etapa H6; pendência B082)
+**Autorizado por:** victorarimatea (D053: circulares e memorandos de circulação ampla entram no acervo; D054: assinatura com nome, matrícula e cargo; skill de transcrição v1.16 aprovada em 03/12/2026, sessão S010)
+**Status:** ativo
+**Exposição de motivos:** abrir a camada F com o documento que o Victor indicou como exemplo e validar a §SEI da skill v1.16.
+
+### Alterações
+- `11-atos-ordinatorios/MEMORANDO-CIRCULAR-SESDF-27-2026-SETIS-RISCOS-DESENVOLVIMENTO-COM-IA.md`: Memorando Circular nº 27/2026 - SES/SETIS, de 11/11/2026 (riscos e limitações do desenvolvimento de soluções tecnológicas com auxílio de IA), transcrito pela §SEI. Temas: IA e software médico (principal), proteção de dados e cadastros e sistemas de informação. Relações `fundamenta-se-em` com o Decreto nº 48.901/2026 (PGIA/DF), o Memorando Circular nº 24/2026 - SES/SETIS e o Decreto nº 36.756/2015, nenhum deles no acervo (`alvo: null`).
+- `INDICE.md`, `REVISAO-CONTROLE.md`, `README.md`, `HIERARQUIA.md` e a distribuição de `TAXONOMIA.md` atualizados.
+
+### Checagens
+- Conferência palavra a palavra: 1.191 palavras, nenhuma faltando e nenhuma sobrando, com os 12 marcadores de lista e o endereço do SEI unido explicados nas Observações.
+- `python3 ferramentas/hierarquia.py`: 308 documentos, todos com camada; F com 1.
+- O PDF (62.187 bytes, SHA-256 `f80a0e83…`) precisa ser copiado para a `00-entrada` com o nome-base do Markdown.
+
+---
+
 ## v1.62.0 — 2026-12-03
 
 **Tipo de alteração:** Árvore da força normativa — preenchimento (etapa H3)
