@@ -2,6 +2,42 @@
 
 ---
 
+## v1.60.0 — 2026-12-02
+
+**Tipo de alteração:** Onda 6 — segundo lote noturno (38 protocolos e manuais da SES-DF)
+**Autorizado por:** `AUTONOMIA.md` §1 (transcrição nova com conferência palavra a palavra); tarefa agendada noturna da Onda 6
+**Status:** ativo
+**Exposição de motivos:** seguir a fila do R6-02: as 6 obras longas devolvidas na v1.56.0, o resto do lote 2 (protocolos assistenciais vigentes) e as primeiras obras do lote 3 (vigentes em atualização).
+
+### Alterações
+- 38 transcrições novas em `10-protocolos-e-notas-tecnicas/` (35 protocolos e 3 manuais), todas aprovadas por `ferramentas/onda6_consolidar.py`; figuras em `assets/`. Destaques: os protocolos de Segurança do Paciente da SES-DF (cirurgia segura, comunicação efetiva, higienização das mãos, identificação do usuário, prescrição e administração de medicamentos, lesão por pressão, quedas, deterioração clínica no adulto e na obstetrícia), saúde bucal (prótese, endodontia, ortodontia, radiologia odontológica, odontologia prisional), anticoagulantes e clopidogrel, análogos de insulina, câncer de mama e colorretal, fibrose pulmonar, agitação psicomotora, oxigenoterapia domiciliar, enfermagem obstétrica, analgesia de parto, checklist do parto seguro e ambulatório trans (R6-0080, com o fluxograma R6-0081 como anexo).
+- Fila sem repetição: `ferramentas/onda6_fila.py` não achou obra já no acervo entre as 50; os agentes também não.
+- Doze obras devolvidas à fila sem .md (não couberam com qualidade): R6-0028 Manual de Organização da APS (122 p., 2ª devolução), R6-0033 Enfermagem no Parto e Nascimento (111 p., 2ª), R6-0115 Diabetes Mellitus (94 p.), R6-0041 Nutrição em Cuidados Paliativos (78 p., 2ª), R6-0130 Casa de Parto São Sebastião (78 p.), R6-0047 Estomatologia (70 p.), R6-0032 Centros de Parto Normal (67 p., 2ª), R6-0029 Pé diabético (57 p., 2ª), R6-0035 Tuberculose (57 p., 2ª), R6-0042 Nutrição na doença renal (51 p.), R6-0048 Periodontia (47 p.) e R6-0087 Demandas Espontâneas na APS (6 p. com 13 anexos de fluxogramas, 38 p.). O manifesto as marca de novo como "pendente".
+- PDFs copiados para a `00-entrada` com o nome-base de cada Markdown (38).
+- `TAXONOMIA.md`: distribuição recontada sobre 307 arquivos; propostas em aberto atualizadas com os documentos deste lote (item TEMAS-ONDA6-L2 da caixa de decisões, reservado).
+- `INDICE.md`, `README.md`, `REVISAO-CONTROLE.md` e `revisoes/ONDA-6-MANIFESTO.tsv` atualizados por `onda6_consolidar.py --aplicar`.
+
+### Checagens
+- `onda6_consolidar.py`: 38 aprovadas (YAML, campos analíticos, temas e subtemas da taxonomia, 5 seções, código R6 e SHA-256, limite de 1 MB).
+- Conferência da coordenadora nos 38 .md (defeitos do item EXTRATOR-ONDA6-L2): nenhum marcador "•", "◦", "o" ou símbolo Symbol/Wingdings deixado como texto no começo da linha; nenhuma ligadura sem caractere (Ɵ, Ʃ, İ); os candidatos a parágrafo partido são alíneas "a) / b)", siglas em minúscula ("eAPP") e endereços, não defeitos.
+- Nenhum arquivo apagado.
+
+### Lições do lote
+- Capacidade por agente: cada um concluiu entre 7 e 8 obras, cerca de 48 mil palavras de PDF (≈ 600 mil tokens por agente; 3,09 milhões no lote). O lote tinha 488 mil palavras em 1.722 páginas: o dobro do que cabe. Todas as 12 devolvidas têm mais de 11 mil palavras e estavam no fim do grupo. Na próxima noite a fila começa por elas de novo: montar os grupos com teto de ~50 mil palavras por agente, dar a cada obra acima de ~25 mil palavras (R6-0028, R6-0033, R6-0115, R6-0130) um agente só, e pedir à fila menos de 50 obras quando o peso passar disso.
+- Obra curta com muitos anexos pesa pelos anexos: R6-0087 tem 6 páginas e 13 anexos de fluxogramas em vetor com quadros de medicamentos (31 p., ~10.600 palavras). Somar as palavras dos anexos ao peso da obra (o lote fez isso, mas o agente a deixou por último por ser de fluxogramas).
+- Diagnósticos deixados pelos agentes para adiantar as devolvidas (no relatório de cada grupo, campo "problemas"): R6-0028 (gerada pelo Google Docs; `onda6_word.py` dá a melhor estrutura; títulos numerados com espaço de largura zero U+200B depois do número, não reconhecidos como título; imagem em todas as 122 páginas); R6-0047 (~35 tabelas com colunas partidas; 4 figuras com muito texto; Apêndice 1 em 16 pedaços de imagem: recortar em 200 dpi); R6-0048 (Quadros 1–11 e tabelas vetoriais dos Anexos I–VI a refazer pela grade; 6 figuras); R6-0087 (recorte em 200 dpi de cada página de anexo).
+- Ano no nome do arquivo: os agentes seguiram critérios diferentes quando a vigência foi prorrogada ou reaprovada depois da portaria (R6-0121 e R6-0122 com 2019, ano da portaria, e vigência prorrogada de 2024; R6-0057 com 2026, ano da vigência atual, e portaria de 2024). As instruções dizem "ano de início da vigência ou da portaria"; fixar um só critério na próxima revisão das instruções.
+- R6-0056 (fibrose pulmonar): a capa cita "DODF Nº 15 de abril de 2026", sem o número da edição; `veiculo` ficou como está no documento.
+- R6-0128 (checklist do parto): o Anexo I, formulário em imagem de ~450 palavras, estava legível e foi transcrito por inteiro em vez de ficar para a Trilha I.
+
+### Pendências
+- Leitura visual (Trilha I): R6-0118 (Anexo I, Lista de Verificação de Segurança Cirúrgica, ~300 palavras); R6-0119 (quadro SBAR, ~300 palavras); R6-0086 (formulários dos Anexos IV a VII); R6-0116 (duas tabelas de percentis de Margotto do Anexo I, imagem de ~570 × 270 pixels em que 3, 6 e 8 não se distinguem: procurar fonte de melhor resolução antes de transcrever os números).
+- Ajustes de extrator propostos e não incorporados (sem teste em 3 obras publicadas nesta noite); somam-se aos da v1.56.0 e ao item EXTRATOR-ONDA6-L2:
+  - `onda6_word.py`: marcadores Symbol/Wingdings (U+F0B7, U+F0A7, U+F0D7, U+F076, U+F0D8, U+F0FC) e o espaço U+F020 saem como texto em todas as obras do Word — converter em lista (cópia com o ajuste em `/tmp/grupo3/bin/onda6_word.py`, que também trata "a. " como início de item e continua o item de recuo pendente na linha seguinte); chamada de nota colada à palavra mesmo com espaço antes no PDF; filtro de número de página retira linhas só de chamadas de nota ("1 2 12") e as notas de rodapé em 8 pt se misturam ao corpo (R6-0057, R6-0051, R6-0058); acentos decompostos deslocados pelo `find_tables()` (R6-0043 "peś simo", R6-0127); "<" e ">" sublinhados não viram ≤ e ≥ (R6-0043); linha do itraconazol perdida nas Tabelas 1 e 2 da R6-0046; tabelas sem borda (abreviaturas, glossário) e quadros com rótulo vertical não reconhecidos (R6-0122); rodapé da p. 20 da R6-0129 gravado duas vezes no `.removidos`; títulos com U+200B depois do número (R6-0028).
+- Doze obras longas de volta à fila (acima).
+
+---
+
 ## v1.59.0 — 2026-12-02
 
 **Tipo de alteração:** Trilha A, fase 2 — `vigencia` e `relacoes` nos 173 documentos anteriores à skill v1.13

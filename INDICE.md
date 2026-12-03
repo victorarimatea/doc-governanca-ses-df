@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-01 (Onda 6: 44 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 312 (268 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-02 (Onda 6: 38 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 350 (306 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -259,7 +259,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (96 documentos)
+## 10-protocolos-e-notas-tecnicas/ (134 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -361,6 +361,44 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `PROTOCOLO-SESDF-2025-SUGAMADEX-REVERSOR-BLOQUEADOR-NEUROMUSCULAR.md` | Protocolo para o uso do sugamadex como reversor de bloqueador neuromuscular em anestesia | ~345 |
 | `PROTOCOLO-SESDF-2026-AZATIOPRINA-ANEMIA-HEMOLITICA-AUTOIMUNE.md` | Protocolo de uso da azatioprina na anemia hemolítica autoimune | ~408 |
 | `PROTOCOLO-SESDF-2026-FARMACOLOGICO-AFIRMACAO-GENERO-PESSOAS-TRANS-ADULTAS.md` | Protocolo assistencial farmacológico para afirmação de gênero de pessoas trans adultas | ~872 |
+| `MANUAL-SESDF-2025-SERVICO-SOCIAL-ATENCAO-PRIMARIA-PRISIONAL.md` | Manual para Atuação do Serviço Social na Atenção Primária Prisional do DF (Portaria SES-DF nº 136/2025) | ~635 |
+| `MANUAL-SESDF-2026-ORIENTACOES-FLUXO-VISITAS-UNIDADES-DE-SAUDE.md` | Manual de Orientações e Fluxo das Visitas nas Unidades de Saúde da SES/DF (CPPAS, 2026) | ~716 |
+| `PROTOCOLO-SESDF-2014-OXICODONA-DOR-CRONICA-MODERADA-INTENSA.md` | Protocolo de uso de oxicodona na dor crônica moderada a intensa (CPPAS, 2014) | ~285 |
+| `PROTOCOLO-SESDF-2018-FLUXO-ATENDIMENTO-AMBULATORIO-TRANS.md` | Fluxo de Atendimento do Ambulatório de Assistência Especializada às Pessoas Travestis e Transexuais (com o fluxograma R6-0081 como anexo) | ~359 |
+| `PROTOCOLO-SESDF-2019-ASSISTENCIA-DOENCA-ARTERIAL-OBSTRUTIVA-PERIFERICA.md` | Organização da Assistência ao Portador de Doença Arterial Obstrutiva Periférica | ~406 |
+| `PROTOCOLO-SESDF-2019-CRIANCA-NASCIDA-PEQUENA-PARA-IDADE-GESTACIONAL.md` | Criança nascida pequena para a idade gestacional (somatropina) | ~508 |
+| `PROTOCOLO-SESDF-2019-SEGURANCA-DO-PACIENTE-IDENTIFICACAO-DO-USUARIO.md` | Segurança do paciente: identificação do usuário | ~317 |
+| `PROTOCOLO-SESDF-2019-SEGURANCA-DO-PACIENTE-PRESCRICAO-USO-ADMINISTRACAO-MEDICAMENTOS.md` | Segurança do paciente: prescrição, uso e administração de medicamentos | ~789 |
+| `PROTOCOLO-SESDF-2021-HIPOTENSAO-BLOQUEIO-ESPINHAL-ANESTESICO.md` | Protocolo de Tratamento de Hipotensão Associada ao Bloqueio Espinhal Anestésico (Portaria SES-DF nº 1123/2021) | ~208 |
+| `PROTOCOLO-SESDF-2023-LISTA-VERIFICACAO-PARTOS-SEGUROS.md` | Lista de Verificação para Partos Seguros (Checklist do Parto Seguro) | ~327 |
+| `PROTOCOLO-SESDF-2023-OXIGENOTERAPIA-DOMICILIAR.md` | Protocolo de Oxigenoterapia Domiciliar no DF (CPPAS, 2023) | ~833 |
+| `PROTOCOLO-SESDF-2023-PREVENCAO-DETERIORACAO-CLINICA-SERVICOS-OBSTETRICOS.md` | Segurança do Paciente — Prevenção de Deterioração Clínica em Serviços Obstétricos (MEOWS) | ~523 |
+| `PROTOCOLO-SESDF-2023-USO-DE-ANTICOAGULANTES.md` | Protocolo de Uso de Anticoagulantes na SES-DF (Portaria SES-DF nº 488/2023) | ~1322 |
+| `PROTOCOLO-SESDF-2023-USO-DE-CLOPIDOGREL.md` | Protocolo de Uso de Clopidogrel (Portaria SES-DF nº 488/2023; vigente em atualização) | ~423 |
+| `PROTOCOLO-SESDF-2024-ANALGESIA-PARTO-VAGINAL.md` | Protocolo de analgesia de parto vaginal (CPPAS, 2021; vigência prorrogada 2024–2026) | ~343 |
+| `PROTOCOLO-SESDF-2024-DIABETES-ANALOGOS-INSULINA-MONITORIZACAO-CONTINUA-GLICOSE.md` | Protocolo de Manejo da Diabetes em Uso de Análogos de Insulina, Monitorização Contínua de Glicose e Sistema de Infusão Contínua de Insulina (Portaria SES-DF nº 279/2024) | ~565 |
+| `PROTOCOLO-SESDF-2024-ENFERMAGEM-OBSTETRICA-CENTROS-OBSTETRICOS.md` | Assistência de Enfermagem Obstétrica: atuação nos Centros Obstétricos dos hospitais da SES-DF (Portaria SES-DF nº 91/2024; vigente em atualização) | ~1047 |
+| `PROTOCOLO-SESDF-2024-HIGIENIZACAO-DAS-MAOS.md` | Segurança do Paciente: higienização das mãos nos serviços de saúde (Portaria SES-DF nº 31/2019; vigente em atualização) | ~571 |
+| `PROTOCOLO-SESDF-2024-IMIQUIMODE-CERATOSE-ACTINICA-CARCINOMA-BASOCELULAR.md` | Imiquimode nas ceratoses actínicas e no carcinoma basocelular superficial | ~344 |
+| `PROTOCOLO-SESDF-2024-OMALIZUMABE-URTICARIA-CRONICA-ESPONTANEA.md` | Omalizumabe na urticária crônica espontânea | ~882 |
+| `PROTOCOLO-SESDF-2024-PREVENCAO-DETERIORACAO-CLINICA-ADULTO-HOSPITALAR.md` | Segurança do paciente: prevenção da deterioração clínica em adultos no serviço hospitalar (NEWS 2) | ~341 |
+| `PROTOCOLO-SESDF-2024-PREVENCAO-LESAO-POR-PRESSAO.md` | Segurança do Paciente — Prevenção de Lesão por Pressão | ~547 |
+| `PROTOCOLO-SESDF-2024-SEGURANCA-DO-PACIENTE-CIRURGIA-SEGURA.md` | Protocolo de Segurança do Paciente — Cirurgia Segura (Portaria SES-DF nº 470/2022; vigência prorrogada 2024-2026) | ~517 |
+| `PROTOCOLO-SESDF-2024-SEGURANCA-PACIENTE-COMUNICACAO-EFETIVA.md` | Protocolo Segurança do paciente: comunicação efetiva (CPPAS, 2019; vigência prorrogada 2024–2026) | ~421 |
+| `PROTOCOLO-SESDF-2024-SEGURANCA-PACIENTE-PREVENCAO-DE-QUEDAS.md` | Protocolo Segurança do paciente: prevenção de quedas (CPPAS, 2019; vigência prorrogada 2024–2026) | ~751 |
+| `PROTOCOLO-SESDF-2024-SISTEMA-MANEJO-INCONTINENCIA-FECAL.md` | Protocolo de utilização do sistema de manejo à incontinência fecal de pacientes internados restritos ao leito (Portaria SES-DF nº 1356/2018; vigente em atualização) | ~356 |
+| `PROTOCOLO-SESDF-2025-ASSISTENCIA-NUTRICIONAL-DOMICILIAR-DOENCAS-INFLAMATORIAS-INTESTINAIS.md` | Protocolo de Assistência Nutricional Domiciliar nas Doenças Inflamatórias Intestinais (Portaria SES-DF nº 94/2025) | ~681 |
+| `PROTOCOLO-SESDF-2025-ATENDIMENTO-ODONTOLOGICO-UNIDADES-PRISIONAIS.md` | Atendimento Odontológico nas Unidades Prisionais (Portaria SES-DF nº 283/2025) | ~900 |
+| `PROTOCOLO-SESDF-2025-CANCER-COLORRETAL-PREVENCAO-RASTREAMENTO.md` | Protocolo de Ação Programática no Câncer Colorretal — Prevenção e Rastreamento (Portaria SES-DF nº 136/2025) | ~483 |
+| `PROTOCOLO-SESDF-2025-MANEJO-CASOS-ENDODONTIA.md` | Manejo dos casos de endodontia | ~1173 |
+| `PROTOCOLO-SESDF-2025-PADRONIZACAO-CONSULTAS-AMBULATORIAIS-MASTOLOGIA.md` | Padronização do Número de Consultas Ambulatoriais na Especialidade de Mastologia (Portaria SES-DF nº 136/2025) | ~416 |
+| `PROTOCOLO-SESDF-2025-RADIOLOGIA-IMAGINOLOGIA-ODONTOLOGICA.md` | Protocolo Assistencial de Radiologia e Imaginologia Odontológica (Portaria SES-DF nº 539/2025) | ~710 |
+| `PROTOCOLO-SESDF-2026-AGITACAO-PSICOMOTORA-AGUDA.md` | Protocolo Assistencial para Atendimento Médico a Pessoas com Agitação Psicomotora Aguda (Portaria SES-DF nº 91/2024, atualizado em 2026) | ~743 |
+| `PROTOCOLO-SESDF-2026-ASSISTENCIA-NUTRICIONAL-CRIANCAS-ADOLESCENTES-TEA-INTERNACAO.md` | Protocolo de assistência nutricional de crianças a partir de 2 anos e adolescentes com TEA na internação hospitalar (CPPAS, 2026) | ~961 |
+| `PROTOCOLO-SESDF-2026-ASSISTENCIAL-CANCER-DE-MAMA.md` | Protocolo Assistencial Câncer de Mama | ~963 |
+| `PROTOCOLO-SESDF-2026-FIBROSE-PULMONAR-IDIOPATICA.md` | Diagnóstico e tratamento da fibrose pulmonar idiopática (FPI) | ~724 |
+| `PROTOCOLO-SESDF-2026-ORTODONTIA-DEFORMIDADE-DENTOFACIAL-APNEIA-OBSTRUTIVA-SONO.md` | Ortodontia para Pacientes com Deformidade Dentofacial e Síndrome da Apneia Obstrutiva do Sono | ~596 |
+| `PROTOCOLO-SESDF-2026-PROTESE-DENTARIA.md` | Protocolo Assistencial de Prótese Dentária (Portaria SES-DF nº 118/2026) | ~1080 |
 
 ---
 
