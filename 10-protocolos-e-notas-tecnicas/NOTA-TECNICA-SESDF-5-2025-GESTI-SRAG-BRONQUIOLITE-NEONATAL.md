@@ -14,6 +14,7 @@ data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [terapia-intensiva, saude-da-crianca-e-do-adolescente, vigilancia-em-saude]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: nota-tecnica
 natureza: assistencial
 vigencia:

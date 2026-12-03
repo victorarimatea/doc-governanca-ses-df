@@ -15,6 +15,7 @@ versao_transcricao: '1.0'
 temas: [terapia-intensiva, atencao-hospitalar, transferencias-e-capacidade]
 subtemas: [gestao-de-leitos-e-fluxo-interno]
 esfera: federal
+orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:

@@ -10,7 +10,8 @@ status_documental: "Versão 1.0"
 versao: "1.0"
 temas: [planejamento-em-saude]
 esfera: distrital
-especie: nota-tecnica
+orgao_emissor: "Não identificado"
+especie: relatorio
 natureza: gestao
 vigencia:
   situacao: sem-vigencia-normativa

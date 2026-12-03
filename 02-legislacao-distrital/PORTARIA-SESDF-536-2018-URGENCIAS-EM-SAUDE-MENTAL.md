@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [saude-mental, urgencia-e-emergencia]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
+orgao_emissor: sesdf-gabinete
 especie: portaria
 natureza: normativa
 vigencia:

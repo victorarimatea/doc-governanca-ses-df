@@ -15,6 +15,8 @@ versao_transcricao: '1.0'
 temas: [transferencias-e-capacidade, atencao-hospitalar, regulacao-do-acesso]
 subtemas: [gestao-de-leitos-e-fluxo-interno]
 esfera: distrital
+orgao_emissor: sesdf-unidade
+unidade_emissora: "SES/SRSNO"
 especie: ordem-de-servico
 natureza: normativa
 vigencia:

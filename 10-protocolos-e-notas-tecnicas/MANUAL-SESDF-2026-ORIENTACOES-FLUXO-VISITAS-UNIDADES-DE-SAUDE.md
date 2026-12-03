@@ -14,7 +14,8 @@ data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
 temas: [atencao-hospitalar, direitos-dos-usuarios-e-equidade, terapia-intensiva]
 esfera: distrital
-especie: guia
+orgao_emissor: sesdf-unidade
+especie: manual
 natureza: assistencial
 vigencia:
   situacao: vigente
@@ -22,7 +23,7 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: []
+relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 118, de 23/02/2026", alvo: null}]
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 118, de 23/02/2026, DODF nº 52, de 19/03/2026"

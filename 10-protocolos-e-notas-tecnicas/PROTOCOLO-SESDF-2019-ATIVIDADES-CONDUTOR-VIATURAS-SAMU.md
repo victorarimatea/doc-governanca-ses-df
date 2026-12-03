@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [urgencia-e-emergencia, seguranca-do-paciente]
 subtemas: [samu-192]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: protocolo
 natureza: assistencial
 vigencia:

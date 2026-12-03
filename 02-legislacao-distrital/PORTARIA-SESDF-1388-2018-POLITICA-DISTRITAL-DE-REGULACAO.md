@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [regulacao-do-acesso]
 subtemas: [politica-e-organizacao-da-regulacao]
 esfera: distrital
+orgao_emissor: sesdf-gabinete
 especie: portaria
 natureza: normativa
 vigencia:

@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [estrategia-de-saude-digital, telessaude]
 esfera: federal
+orgao_emissor: ministerio-da-saude
 especie: portaria
 natureza: normativa
 vigencia:

@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [etica-e-exercicio-profissional, contratualizacao-e-parcerias]
 esfera: federal
+orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:

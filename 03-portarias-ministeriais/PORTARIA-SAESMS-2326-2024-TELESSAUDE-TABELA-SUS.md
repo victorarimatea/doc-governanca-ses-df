@@ -14,6 +14,7 @@ data_transcricao: "2026-05-31"
 versao_transcricao: "1.3"
 temas: [telessaude, financiamento-e-descentralizacao]
 esfera: federal
+orgao_emissor: ministerio-da-saude
 especie: portaria
 natureza: normativa
 vigencia:

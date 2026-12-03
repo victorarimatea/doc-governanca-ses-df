@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [telessaude, organizacao-do-sus]
 esfera: federal
+orgao_emissor: congresso-nacional
 especie: lei
 natureza: normativa
 vigencia:

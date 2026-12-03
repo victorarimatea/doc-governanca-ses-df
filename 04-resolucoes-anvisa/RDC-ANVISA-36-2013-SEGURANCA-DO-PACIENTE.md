@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [seguranca-do-paciente]
 esfera: federal
+orgao_emissor: anvisa
 especie: resolucao
 natureza: normativa
 vigencia:

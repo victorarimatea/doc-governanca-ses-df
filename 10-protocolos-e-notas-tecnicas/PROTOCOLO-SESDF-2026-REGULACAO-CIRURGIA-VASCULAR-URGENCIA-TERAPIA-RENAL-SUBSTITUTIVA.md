@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [regulacao-do-acesso, urgencia-e-emergencia, transferencias-e-capacidade]
 subtemas: [acesso-em-urgencia-e-internacao]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: protocolo
 natureza: assistencial
 vigencia:
@@ -23,7 +24,7 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: []
+relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 479, de 08/06/2026", alvo: null}]
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 479, de 08/06/2026, DODF nº 107, de 15/06/2026"

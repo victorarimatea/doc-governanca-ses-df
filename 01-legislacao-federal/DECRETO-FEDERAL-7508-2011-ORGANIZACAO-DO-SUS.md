@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [organizacao-do-sus, planejamento-em-saude, carteira-de-servicos, regulacao-do-acesso]
 esfera: federal
+orgao_emissor: presidencia-da-republica
 especie: decreto
 natureza: normativa
 vigencia:

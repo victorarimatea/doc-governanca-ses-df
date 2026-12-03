@@ -15,6 +15,7 @@ versao_transcricao: '1.2'
 temas: [urgencia-e-emergencia, planejamento-em-saude, transferencias-e-capacidade]
 subtemas: [organizacao-da-rede-de-urgencias]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: plano
 natureza: gestao
 vigencia:

@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '1.1'
 temas: [financiamento-e-descentralizacao, planejamento-em-saude]
 esfera: federal
+orgao_emissor: congresso-nacional
 especie: lei-complementar
 natureza: normativa
 vigencia:

@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [atencao-domiciliar, atencao-hospitalar, transferencias-e-capacidade]
 subtemas: [gestao-de-leitos-e-fluxo-interno]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: protocolo
 natureza: assistencial
 vigencia:

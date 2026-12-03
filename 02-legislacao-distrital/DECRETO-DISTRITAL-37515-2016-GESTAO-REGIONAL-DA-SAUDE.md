@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [estrutura-da-ses-df, planejamento-em-saude, financiamento-e-descentralizacao]
 esfera: distrital
+orgao_emissor: governo-do-df
 especie: decreto
 natureza: normativa
 vigencia:

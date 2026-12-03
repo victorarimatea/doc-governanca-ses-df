@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [urgencia-e-emergencia, transferencias-e-capacidade]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: protocolo
 natureza: assistencial
 vigencia:

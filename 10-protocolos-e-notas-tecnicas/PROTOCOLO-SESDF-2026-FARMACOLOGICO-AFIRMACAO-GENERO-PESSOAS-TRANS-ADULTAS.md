@@ -14,6 +14,7 @@ data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [direitos-dos-usuarios-e-equidade, assistencia-farmaceutica, prescricao-e-receituario]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: protocolo
 natureza: assistencial
 vigencia:
@@ -22,7 +23,7 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: []
+relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 784, de 22/09/2026", alvo: null}]
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 784, de 22/09/2026, DODF nº 177, de 23/09/2026"

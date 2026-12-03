@@ -14,6 +14,7 @@ data_transcricao: "2026-11-08"
 versao_transcricao: "1.1"
 temas: [vigilancia-em-saude]
 esfera: federal
+orgao_emissor: ministerio-da-saude
 especie: portaria
 natureza: normativa
 vigencia:

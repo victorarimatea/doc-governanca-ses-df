@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [etica-e-exercicio-profissional]
 esfera: federal
+orgao_emissor: cofen
 especie: resolucao
 natureza: normativa
 vigencia:

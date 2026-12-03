@@ -14,6 +14,7 @@ data_transcricao: "2026-10-22"
 versao_transcricao: "1.1"
 temas: [carteira-de-servicos]
 esfera: federal
+orgao_emissor: cit
 especie: outro
 natureza: gestao
 vigencia:

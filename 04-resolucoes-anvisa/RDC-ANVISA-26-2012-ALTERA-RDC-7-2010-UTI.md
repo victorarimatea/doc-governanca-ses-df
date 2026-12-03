@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [funcionamento-e-infraestrutura-de-servicos, terapia-intensiva, atencao-hospitalar]
 esfera: federal
+orgao_emissor: anvisa
 especie: resolucao
 natureza: normativa
 vigencia:

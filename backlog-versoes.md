@@ -2,6 +2,29 @@
 
 ---
 
+## v1.62.0 — 2026-12-03
+
+**Tipo de alteração:** Árvore da força normativa — preenchimento (etapa H3)
+**Autorizado por:** victorarimatea (D050 a D056; contrato mesclado no PR #28; skill de transcrição v1.16 aprovada em 03/12/2026, sessão S010)
+**Status:** ativo
+**Exposição de motivos:** dar a cada documento o órgão emissor, para que a camada e o ramo calculados por `hierarquia.yml` fiquem completos (conselhos de classe no ramo próprio; sub-ramos da camada D), e registrar o ato que aprova cada protocolo (força emprestada, D052).
+
+### Alterações
+- `orgao_emissor` nos 307 documentos, por regra a partir da pasta, da espécie e de `instituicao_origem`: congresso-nacional 22, presidencia-da-republica 3, ministerio-da-saude 21, cit 7, cns 1, anvisa 16, cfm 20, cofen 1, cldf 14, governo-do-df 13, sesdf-gabinete 22 (portarias e instrução normativa do Secretário), cgsesdf 1, sesdf-unidade 142 (pasta 10, ordens de serviço e planos), igesdf 1, organismo-internacional 14, periodico 8; "Não identificado" 1 (comparativo do PDS, que é análise).
+- `unidade_emissora` nas ordens de serviço das superintendências (SES/SRSNO, SES/SRSSU).
+- `relacoes`: `aprovado-por` em 93 documentos da pasta 10, tirado da portaria de aprovação registrada no `status_documental` de cada um (nenhuma dessas portarias está no acervo: `alvo: null`).
+- Espécie `guia` → `manual` nos 10 manuais assistenciais da SES-DF (pasta 10).
+- B081: o comparativo de versões do PDS deixa de ser `nota-tecnica` e passa a `relatorio` (natureza `gestao`).
+- Pasta nova `11-atos-ordinatorios/` (vazia; D053).
+- `ferramentas/ONDA6-INSTRUCOES-AGENTE.md`: os lotes noturnos passam a gravar `orgao_emissor`, `especie: manual` e a relação `aprovado-por`.
+- `README.md` e `HIERARQUIA.md` atualizados.
+
+### Checagens
+- `python3 ferramentas/hierarquia.py`: 307 documentos, todos com camada; D se abre em conselhos 21, SUS no DF 23, unidades da SES-DF 4, regulação sanitária 16 e SUS federal 28.
+- YAML de todos os arquivos lido sem erro; nenhum texto de documento alterado, só o cabeçalho; nenhum arquivo apagado; totais de `INDICE.md` inalterados.
+
+---
+
 ## v1.61.0 — 2026-12-03
 
 **Tipo de alteração:** Árvore da força normativa — contrato (etapa H1)

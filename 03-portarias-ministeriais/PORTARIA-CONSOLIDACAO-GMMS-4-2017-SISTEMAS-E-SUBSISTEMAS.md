@@ -36,6 +36,7 @@ divisao:
       sha256: 300bfdda20c5014b5981efd9b3a093f9400571b536f44db83573dd816049e650
 # <<< divisao-em-partes
 esfera: federal
+orgao_emissor: ministerio-da-saude
 especie: portaria
 natureza: normativa
 vigencia:

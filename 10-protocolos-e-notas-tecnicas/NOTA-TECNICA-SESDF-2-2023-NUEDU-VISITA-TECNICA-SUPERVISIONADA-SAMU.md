@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [ensino-em-servico, urgencia-e-emergencia]
 subtemas: [samu-192]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: nota-tecnica
 natureza: assistencial
 vigencia:

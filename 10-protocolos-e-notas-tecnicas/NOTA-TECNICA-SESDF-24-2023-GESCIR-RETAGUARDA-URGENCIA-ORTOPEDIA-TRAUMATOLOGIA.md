@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [urgencia-e-emergencia, transferencias-e-capacidade, regulacao-do-acesso]
 subtemas: [acesso-em-urgencia-e-internacao]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: nota-tecnica
 natureza: assistencial
 vigencia:

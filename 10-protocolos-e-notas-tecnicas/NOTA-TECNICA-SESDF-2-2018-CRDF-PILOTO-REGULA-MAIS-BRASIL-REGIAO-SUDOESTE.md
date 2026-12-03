@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [regulacao-do-acesso, telessaude]
 subtemas: [politica-e-organizacao-da-regulacao]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: nota-tecnica
 natureza: assistencial
 vigencia:

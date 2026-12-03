@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [estrutura-da-ses-df, transferencias-e-capacidade]
 subtemas: [escalonamento-operacional-e-centros-de-comando]
 esfera: distrital
+orgao_emissor: governo-do-df
 especie: decreto
 natureza: normativa
 vigencia:

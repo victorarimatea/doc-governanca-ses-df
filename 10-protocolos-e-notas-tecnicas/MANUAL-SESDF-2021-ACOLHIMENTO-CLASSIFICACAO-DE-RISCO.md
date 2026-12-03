@@ -14,7 +14,8 @@ data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [classificacao-de-risco, urgencia-e-emergencia, atencao-materna-e-infantil, saude-da-crianca-e-do-adolescente]
 esfera: distrital
-especie: guia
+orgao_emissor: sesdf-unidade
+especie: manual
 natureza: assistencial
 vigencia:
   situacao: vigente

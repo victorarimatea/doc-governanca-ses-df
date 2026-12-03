@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [contratualizacao-e-parcerias, urgencia-e-emergencia, cadastros-e-sistemas-de-informacao]
 subtemas: [samu-192]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: nota-tecnica
 natureza: gestao
 vigencia:

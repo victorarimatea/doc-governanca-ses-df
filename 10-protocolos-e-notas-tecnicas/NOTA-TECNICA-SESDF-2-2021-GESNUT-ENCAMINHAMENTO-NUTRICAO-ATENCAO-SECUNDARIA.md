@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [regulacao-do-acesso, nutricao-clinica]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: nota-tecnica
 natureza: assistencial
 vigencia:

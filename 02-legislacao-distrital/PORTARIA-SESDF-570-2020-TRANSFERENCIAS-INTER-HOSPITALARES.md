@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [transferencias-e-capacidade, regulacao-do-acesso]
 subtemas: [politica-e-organizacao-da-regulacao, transferencias-inter-hospitalares]
 esfera: distrital
+orgao_emissor: sesdf-gabinete
 especie: portaria
 natureza: normativa
 vigencia:
