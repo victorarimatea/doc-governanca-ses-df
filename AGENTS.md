@@ -12,6 +12,7 @@ Este repositório é um acervo de normas e documentos técnicos da saúde públi
 - `INDICE.md` lista os documentos por pasta, com uma linha de descrição.
 - `REVISAO-CONTROLE.md` tem uma linha por documento: versão da transcrição, PDF-fonte com SHA-256 e conferência de vigência.
 - `TAXONOMIA.md` e `taxonomia-temas.yml` definem os temas; o campo `temas` de cada documento usa os slugs de lá.
+- `HIERARQUIA.md` e `hierarquia.yml` definem a árvore da força normativa: a camada (A a H) e o ramo de cada documento são calculados do cabeçalho por `ferramentas/hierarquia.py`; entre ramos lado a lado vale a competência, não a hierarquia.
 - As pastas `01-` a `09-` guardam os documentos por tipo; `assets/<id_documento>/` guarda as figuras de cada um.
 
 ## 2. Como é um documento
