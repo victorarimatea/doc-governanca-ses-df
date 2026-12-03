@@ -49,9 +49,9 @@
 | E6 | Nutrição clínica | `nutricao-clinica` | Avaliação e terapia nutricional, enteral e parenteral, de pacientes internados e ambulatoriais | 3 | 5 |
 | F1 | Telessaúde | `telessaude` | Telemedicina, teleconsulta e procedimentos de telessaúde | 9 | 11 |
 | F2 | Estratégia de saúde digital | `estrategia-de-saude-digital` | Estratégias, programas e índices de maturidade em saúde digital | 6 | 6 |
-| F3 | Proteção de dados e acesso à informação | `protecao-de-dados-e-acesso-a-informacao` | LGPD, ANPD, governança de dados de saúde e transparência | 8 | 12 |
-| F4 | IA e software médico | `ia-e-software-medico` | Inteligência artificial e software como dispositivo médico | 10 | 10 |
-| F5 | Cadastros e sistemas de informação | `cadastros-e-sistemas-de-informacao` | CNES, cadastros nacionais e sistemas de informação da rede | 6 | 9 |
+| F3 | Proteção de dados e acesso à informação | `protecao-de-dados-e-acesso-a-informacao` | LGPD, ANPD, governança de dados de saúde e transparência | 8 | 13 |
+| F4 | IA e software médico | `ia-e-software-medico` | Inteligência artificial e software como dispositivo médico | 11 | 11 |
+| F5 | Cadastros e sistemas de informação | `cadastros-e-sistemas-de-informacao` | CNES, cadastros nacionais e sistemas de informação da rede | 6 | 10 |
 
 ## Subtemas
 
