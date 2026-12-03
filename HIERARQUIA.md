@@ -75,7 +75,7 @@ A camada e o ramo **não são gravados** nos documentos. São calculados do cabe
 - `natureza`: `normativa`, `assistencial`, `ordinatoria` (valor novo), `gestao`, `referencia-externa`, `artigo`.
 - `especie`: lista da skill de transcrição. Valores novos propostos para a v1.16: `emenda-constitucional`, `medida-provisoria`, `decreto-legislativo`, `pcdt`, `manual`, `linha-de-cuidado`, `pop`, `parecer`, `memorando-circular`, `circular`, `oficio-circular`, `comunicado`.
 - `esfera`: dá o ramo quando o documento ainda não tem `orgao_emissor`.
-- `orgao_emissor` (campo novo, valores em `hierarquia.yml`) e `unidade_emissora` (campo novo, texto livre com a sigla da unidade, como SES/SETIS). Os dois serão preenchidos nos 307 documentos na etapa H3. Até lá, os conselhos de classe aparecem no ramo federal.
+- `orgao_emissor` (campo novo, valores em `hierarquia.yml`) e `unidade_emissora` (campo novo, texto livre com a sigla da unidade, como SES/SETIS). `orgao_emissor` está preenchido nos 307 documentos desde a v1.62.0 (etapa H3); `unidade_emissora` é opcional e vai sendo preenchido nas transcrições novas e nas revisões.
 
 ## 6. Como evolui
 
@@ -85,4 +85,5 @@ A camada e o ramo **não são gravados** nos documentos. São calculados do cabe
 
 ## 7. Histórico
 
+- **v1.0, acervo v1.62.0 (2026-12-03):** `orgao_emissor` nos 307 documentos, `aprovado-por` em 93 documentos da pasta 10, pasta `11-atos-ordinatorios`.
 - **v1.0 (2026-12-03):** criação, a partir da proposta discutida na sessão S010 (D050 a D056).

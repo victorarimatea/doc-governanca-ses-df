@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [transferencias-e-capacidade, terapia-intensiva, atencao-hospitalar]
 subtemas: [gestao-de-leitos-e-fluxo-interno]
 esfera: distrital
+orgao_emissor: sesdf-gabinete
 especie: portaria
 natureza: normativa
 vigencia:

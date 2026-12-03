@@ -15,7 +15,8 @@ versao_transcricao: "1.0"
 temas: [reabilitacao-e-fisioterapia, urgencia-e-emergencia, saude-da-crianca-e-do-adolescente, jornada-e-escalas]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
-especie: guia
+orgao_emissor: sesdf-unidade
+especie: manual
 natureza: assistencial
 vigencia:
   situacao: vigente
@@ -23,7 +24,7 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: []
+relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 56, de 14/02/2025", alvo: null}]
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 56, de 14/02/2025, DODF nº 34, de 18/02/2025"

@@ -17,6 +17,7 @@ versao_idioma: 'Tradução integral PT-BR'
 documento_par: 'IMDRF-SAMD-PCCP-2026-EN.md'
 temas: [ia-e-software-medico]
 esfera: internacional
+orgao_emissor: organismo-internacional
 especie: guia
 natureza: referencia-externa
 vigencia:

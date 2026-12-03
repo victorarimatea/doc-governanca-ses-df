@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [organizacao-do-sus, estrutura-da-ses-df]
 esfera: distrital
+orgao_emissor: cldf
 especie: lei-organica
 natureza: normativa
 vigencia:

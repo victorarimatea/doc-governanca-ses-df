@@ -17,6 +17,7 @@ data_transcricao: 2026-05-31
 versao_transcricao: 1.1
 temas: [ia-e-software-medico]
 esfera: internacional
+orgao_emissor: organismo-internacional
 especie: guia
 natureza: referencia-externa
 vigencia:

@@ -15,6 +15,7 @@ versao_transcricao: "1.1"
 temas: [urgencia-e-emergencia, atencao-hospitalar, transferencias-e-capacidade]
 subtemas: [upa-e-portas-hospitalares-de-urgencia, escalonamento-operacional-e-centros-de-comando]
 esfera: distrital
+orgao_emissor: sesdf-gabinete
 especie: portaria
 natureza: normativa
 vigencia:

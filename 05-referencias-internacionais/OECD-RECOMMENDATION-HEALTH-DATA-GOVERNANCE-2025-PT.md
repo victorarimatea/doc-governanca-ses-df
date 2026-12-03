@@ -17,6 +17,7 @@ data_transcricao: 2026-06-01
 versao_transcricao: '1.1'
 temas: [protecao-de-dados-e-acesso-a-informacao]
 esfera: internacional
+orgao_emissor: organismo-internacional
 especie: outro
 natureza: referencia-externa
 vigencia:

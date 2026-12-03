@@ -14,6 +14,7 @@ data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [cadastros-e-sistemas-de-informacao]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: ordem-de-servico
 natureza: normativa
 vigencia:

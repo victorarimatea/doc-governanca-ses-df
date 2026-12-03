@@ -14,6 +14,7 @@ data_transcricao: 2026-05-31
 versao_transcricao: 1.0
 temas: [telessaude]
 esfera: distrital
+orgao_emissor: sesdf-gabinete
 especie: portaria
 natureza: normativa
 vigencia:

@@ -15,6 +15,7 @@ versao_transcricao: '1.0'
 temas: [urgencia-e-emergencia, transferencias-e-capacidade]
 subtemas: [samu-192]
 esfera: federal
+orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:

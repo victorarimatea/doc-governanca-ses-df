@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [direitos-dos-usuarios-e-equidade, saude-mental, regulacao-do-acesso]
 esfera: distrital
+orgao_emissor: governo-do-df
 especie: decreto
 natureza: normativa
 vigencia:

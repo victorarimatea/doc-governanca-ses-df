@@ -14,6 +14,7 @@ data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
 temas: [assistencia-farmaceutica, cuidados-paliativos]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: protocolo
 natureza: assistencial
 vigencia:
@@ -22,7 +23,7 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: []
+relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 335, de 30/12/2013", alvo: null}]
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 335, de 30/12/2013, DODF nº 2, de 03/01/2014"

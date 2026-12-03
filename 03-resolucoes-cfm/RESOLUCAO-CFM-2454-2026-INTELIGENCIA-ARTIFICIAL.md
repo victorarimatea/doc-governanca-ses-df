@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [ia-e-software-medico, etica-e-exercicio-profissional]
 esfera: federal
+orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:

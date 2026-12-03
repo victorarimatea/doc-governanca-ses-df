@@ -14,6 +14,7 @@ data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [remuneracao-e-incentivos]
 esfera: distrital
+orgao_emissor: cldf
 especie: lei
 natureza: normativa
 vigencia:

@@ -15,6 +15,7 @@ versao_transcricao: '1.0'
 temas: [regulacao-do-acesso]
 subtemas: [politica-e-organizacao-da-regulacao]
 esfera: federal
+orgao_emissor: ministerio-da-saude
 especie: portaria
 natureza: normativa
 vigencia:

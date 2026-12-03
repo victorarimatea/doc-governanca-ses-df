@@ -14,6 +14,7 @@ data_transcricao: "2026-11-06"
 versao_transcricao: "1.1"
 temas: [planejamento-em-saude]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: plano
 natureza: gestao
 vigencia:

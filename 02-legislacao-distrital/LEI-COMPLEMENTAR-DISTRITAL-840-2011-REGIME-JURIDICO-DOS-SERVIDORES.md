@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '1.0'
 temas: [jornada-e-escalas, remuneracao-e-incentivos]
 esfera: distrital
+orgao_emissor: cldf
 especie: lei-complementar
 natureza: normativa
 vigencia:

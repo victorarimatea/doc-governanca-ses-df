@@ -15,6 +15,7 @@ versao_transcricao: '1.0'
 temas: [urgencia-e-emergencia, jornada-e-escalas]
 subtemas: [upa-e-portas-hospitalares-de-urgencia]
 esfera: federal
+orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:

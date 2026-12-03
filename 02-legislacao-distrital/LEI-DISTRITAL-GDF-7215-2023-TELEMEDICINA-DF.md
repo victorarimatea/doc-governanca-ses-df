@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
 temas: [telessaude]
 esfera: distrital
+orgao_emissor: cldf
 especie: lei
 natureza: normativa
 vigencia:

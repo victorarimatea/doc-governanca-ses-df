@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [urgencia-e-emergencia, atencao-materna-e-infantil, regulacao-do-acesso]
 subtemas: [samu-192]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: protocolo
 natureza: assistencial
 vigencia:
@@ -23,7 +24,7 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: []
+relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 509, de 30/10/2024", alvo: null}]
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 509, de 30/10/2024, DODF nº 214, de 07/11/2024"

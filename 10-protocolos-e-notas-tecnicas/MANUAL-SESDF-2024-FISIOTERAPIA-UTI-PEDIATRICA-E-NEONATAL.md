@@ -14,7 +14,8 @@ data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [reabilitacao-e-fisioterapia, terapia-intensiva, saude-da-crianca-e-do-adolescente, atencao-materna-e-infantil]
 esfera: distrital
-especie: guia
+orgao_emissor: sesdf-unidade
+especie: manual
 natureza: assistencial
 vigencia:
   situacao: vigente
@@ -22,7 +23,7 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: []
+relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 509, de 30/10/2024", alvo: null}]
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 509, de 30/10/2024, DODF nº 214, de 07/11/2024"

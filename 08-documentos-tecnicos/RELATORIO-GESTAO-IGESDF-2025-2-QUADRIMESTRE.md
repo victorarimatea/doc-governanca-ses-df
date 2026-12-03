@@ -14,6 +14,7 @@ data_transcricao: "2026-11-29"
 versao_transcricao: "1.2"
 temas: [contratualizacao-e-parcerias, atencao-hospitalar]
 esfera: institucional
+orgao_emissor: igesdf
 especie: relatorio
 natureza: gestao
 vigencia:

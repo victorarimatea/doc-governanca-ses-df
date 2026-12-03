@@ -14,6 +14,7 @@ data_transcricao: 2026-11-29
 versao_transcricao: 1.0
 temas: [planejamento-em-saude, financiamento-e-descentralizacao]
 esfera: distrital
+orgao_emissor: cldf
 especie: lei
 natureza: normativa
 vigencia:

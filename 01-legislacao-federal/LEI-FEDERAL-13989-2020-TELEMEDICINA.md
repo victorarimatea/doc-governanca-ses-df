@@ -14,6 +14,7 @@ data_transcricao: '2026-11-29'
 versao_transcricao: '2.1'
 temas: [telessaude]
 esfera: federal
+orgao_emissor: congresso-nacional
 especie: lei
 natureza: normativa
 vigencia:

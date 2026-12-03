@@ -14,6 +14,7 @@ data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
 temas: [atencao-materna-e-infantil, seguranca-do-paciente, atencao-hospitalar]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: protocolo
 natureza: assistencial
 vigencia:
@@ -22,7 +23,7 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: []
+relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 488, de 14/12/2023", alvo: null}]
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 488, de 14/12/2023, DODF nº 235, de 18/12/2023"

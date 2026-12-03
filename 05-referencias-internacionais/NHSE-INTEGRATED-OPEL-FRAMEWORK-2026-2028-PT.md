@@ -18,6 +18,7 @@ versao_transcricao: "1.0"
 temas: [transferencias-e-capacidade]
 subtemas: [escalonamento-operacional-e-centros-de-comando]
 esfera: internacional
+orgao_emissor: organismo-internacional
 especie: guia
 natureza: referencia-externa
 vigencia:

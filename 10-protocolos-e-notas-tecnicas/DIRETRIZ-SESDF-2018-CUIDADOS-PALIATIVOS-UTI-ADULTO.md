@@ -14,6 +14,7 @@ data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
 temas: [cuidados-paliativos, terapia-intensiva, etica-e-exercicio-profissional, direitos-dos-usuarios-e-equidade]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: protocolo
 natureza: assistencial
 vigencia:
@@ -22,7 +23,7 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: []
+relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 418, de 04/05/2018", alvo: null}]
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 418, de 04/05/2018, DODF nº 94, de 17/05/2018"

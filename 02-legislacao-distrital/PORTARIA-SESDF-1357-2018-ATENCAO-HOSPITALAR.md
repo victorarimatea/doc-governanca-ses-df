@@ -14,6 +14,7 @@ data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [atencao-hospitalar]
 esfera: distrital
+orgao_emissor: sesdf-gabinete
 especie: portaria
 natureza: normativa
 vigencia:

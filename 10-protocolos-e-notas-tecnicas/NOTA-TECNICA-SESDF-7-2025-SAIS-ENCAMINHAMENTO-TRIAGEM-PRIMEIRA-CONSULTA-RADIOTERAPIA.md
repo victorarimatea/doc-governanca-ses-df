@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [regulacao-do-acesso, atencao-oncologica, contratualizacao-e-parcerias]
 subtemas: [acesso-ambulatorial-eletivo, acesso-em-urgencia-e-internacao]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: nota-tecnica
 natureza: assistencial
 vigencia:

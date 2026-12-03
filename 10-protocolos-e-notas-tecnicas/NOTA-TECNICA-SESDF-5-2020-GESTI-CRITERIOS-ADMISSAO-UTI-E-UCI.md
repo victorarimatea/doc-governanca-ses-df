@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [terapia-intensiva, regulacao-do-acesso, transferencias-e-capacidade]
 subtemas: [acesso-em-urgencia-e-internacao, gestao-de-leitos-e-fluxo-interno]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: nota-tecnica
 natureza: assistencial
 vigencia:

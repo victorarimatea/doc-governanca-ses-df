@@ -19,6 +19,7 @@ licenca: "CC-BY (declarada no PDF: “open access article distributed under the 
 temas: [transferencias-e-capacidade]
 subtemas: [transferencias-inter-hospitalares]
 esfera: internacional
+orgao_emissor: periodico
 especie: artigo
 natureza: artigo
 vigencia:

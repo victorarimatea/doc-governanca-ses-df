@@ -15,6 +15,7 @@ versao_transcricao: "1.0"
 temas: [urgencia-e-emergencia, regulacao-do-acesso]
 subtemas: [samu-192, acesso-em-urgencia-e-internacao]
 esfera: distrital
+orgao_emissor: sesdf-unidade
 especie: protocolo
 natureza: assistencial
 vigencia:

@@ -14,6 +14,7 @@ data_transcricao: "2026-10-26"
 versao_transcricao: "1.0"
 temas: [cadastros-e-sistemas-de-informacao]
 esfera: federal
+orgao_emissor: ministerio-da-saude
 especie: portaria
 natureza: normativa
 vigencia:

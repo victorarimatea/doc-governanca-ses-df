@@ -14,6 +14,7 @@ data_transcricao: "2026-11-08"
 versao_transcricao: "1.0"
 temas: [prontuario]
 esfera: federal
+orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:

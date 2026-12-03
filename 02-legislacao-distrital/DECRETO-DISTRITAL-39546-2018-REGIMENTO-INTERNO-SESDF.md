@@ -14,6 +14,7 @@ data_transcricao: "2026-10-24"
 versao_transcricao: "1.0"
 temas: [estrutura-da-ses-df]
 esfera: distrital
+orgao_emissor: governo-do-df
 especie: decreto
 natureza: normativa
 vigencia:

@@ -15,6 +15,7 @@ versao_transcricao: '1.0'
 temas: [estrutura-da-ses-df, urgencia-e-emergencia]
 subtemas: [organizacao-da-rede-de-urgencias]
 esfera: distrital
+orgao_emissor: sesdf-gabinete
 especie: portaria
 natureza: normativa
 vigencia:
