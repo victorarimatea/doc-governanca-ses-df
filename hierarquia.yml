@@ -1,0 +1,100 @@
+# Árvore da força normativa — contrato do acervo (D050 a D056)
+# Explicação, regras de leitura e fundamentos: HIERARQUIA.md
+# A camada e o ramo NÃO são gravados nos documentos: são calculados do cabeçalho
+# (natureza, especie, esfera, orgao_emissor) pelas regras abaixo, na ordem.
+versao: '1.0'
+data: '2026-12-03'
+aprovada_por: victorarimatea   # pela mesclagem do PR que cria este arquivo
+
+camadas:
+  - codigo: A
+    nome: Normas constitucionais
+    forca: normativa
+    descricao: Topo da ordem jurídica. Nada abaixo pode contrariar.
+  - codigo: B
+    nome: Leis
+    forca: normativa
+    descricao: Atos primários, que criam direitos e obrigações. Federal e distrital lado a lado, por competência.
+  - codigo: C
+    nome: Decretos regulamentares
+    forca: normativa
+    descricao: Atos do chefe do Executivo para a fiel execução das leis.
+  - codigo: D
+    nome: Atos normativos setoriais
+    forca: normativa
+    descricao: Atos de órgãos e entidades com competência dada por lei, abaixo da lei e do decreto.
+  - codigo: E
+    nome: Documentos técnico-assistenciais
+    forca: emprestada
+    descricao: Orientam a prática. Valem com a força do ato que os aprova (relação aprovado-por).
+  - codigo: F
+    nome: Atos ordinatórios e comunicações internas
+    forca: ordinatoria
+    descricao: Organizam o serviço e orientam condutas; não criam obrigação para terceiros. Só os de circulação ampla e sem caráter restrito (D053).
+  - codigo: G
+    nome: Planejamento e gestão
+    forca: nenhuma
+    lateral: true
+    descricao: Instrumentos obrigatórios, mas que não são comandos normativos.
+  - codigo: H
+    nome: Referências externas e literatura
+    forca: nenhuma
+    lateral: true
+    descricao: Orientam e comparam; não obrigam no DF.
+
+# Ramos: lado a lado, sem subordinação entre si (competência, não hierarquia)
+ramos:
+  - codigo: federal
+    nome: Federal
+  - codigo: distrital
+    nome: Distrital
+  - codigo: conselhos
+    nome: Conselhos de classe
+    descricao: Ramo próprio (D051). Autarquias criadas por lei; suas resoluções obrigam o profissional inscrito.
+  - codigo: internacional
+    nome: Internacional
+
+# Órgão emissor (campo orgao_emissor do cabeçalho): ramo e sub-ramo
+orgaos:
+  congresso-nacional:          {nome: Congresso Nacional, ramo: federal}
+  presidencia-da-republica:    {nome: Presidência da República, ramo: federal}
+  ministerio-da-saude:         {nome: Ministério da Saúde, ramo: federal, subramo: sus-federal}
+  cit:                         {nome: Comissão Intergestores Tripartite, ramo: federal, subramo: sus-federal}
+  cns:                         {nome: Conselho Nacional de Saúde, ramo: federal, subramo: sus-federal}
+  anvisa:                      {nome: ANVISA, ramo: federal, subramo: regulacao-sanitaria}
+  cfm:                         {nome: Conselho Federal de Medicina, ramo: conselhos}
+  cofen:                       {nome: Conselho Federal de Enfermagem, ramo: conselhos}
+  outro-conselho-profissional: {nome: Outro conselho profissional, ramo: conselhos}
+  cldf:                        {nome: Câmara Legislativa do DF, ramo: distrital}
+  governo-do-df:               {nome: Governo do DF (Governador e outras secretarias), ramo: distrital}
+  sesdf-gabinete:              {nome: SES-DF — Secretário de Saúde, ramo: distrital, subramo: sus-df}
+  cgsesdf:                     {nome: Colegiado de Gestão da SES-DF, ramo: distrital, subramo: sus-df}
+  csdf:                        {nome: Conselho de Saúde do DF, ramo: distrital, subramo: sus-df}
+  sesdf-unidade:               {nome: SES-DF — subsecretarias, superintendências, diretorias e comissões, ramo: distrital, subramo: unidades-sesdf}
+  igesdf:                      {nome: IGESDF, ramo: distrital}
+  organismo-internacional:     {nome: Organismo ou órgão estrangeiro, ramo: internacional}
+  periodico:                   {nome: Periódico científico, ramo: internacional}
+
+subramos:
+  sus-federal:         SUS federal (Ministério da Saúde, CIT, CNS)
+  regulacao-sanitaria: Regulação sanitária (ANVISA)
+  sus-df:              SUS no DF (Secretário de Saúde e colegiados)
+  unidades-sesdf:      Unidades da SES-DF
+
+# Regras de camada, avaliadas na ordem; vale a primeira que casar
+regras:
+  - {natureza: normativa, especie: [constituicao, emenda-constitucional, lei-organica], camada: A}
+  - {natureza: normativa, especie: [lei-complementar, lei, medida-provisoria, decreto-legislativo], camada: B}
+  - {natureza: normativa, especie: [decreto], camada: C}
+  - {natureza: normativa, camada: D}
+  - {natureza: assistencial, camada: E}
+  - {natureza: ordinatoria, camada: F}
+  - {natureza: gestao, camada: G}
+  - {natureza: [referencia-externa, artigo], camada: H}
+
+# Ramo: o do orgao_emissor; sem ele, a esfera (institucional conta como distrital)
+ramo_por_esfera:
+  federal: federal
+  distrital: distrital
+  institucional: distrital
+  internacional: internacional

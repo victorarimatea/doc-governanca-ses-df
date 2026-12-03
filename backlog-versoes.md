@@ -2,6 +2,29 @@
 
 ---
 
+## v1.61.0 — 2026-12-03
+
+**Tipo de alteração:** Árvore da força normativa — contrato (etapa H1)
+**Autorizado por:** victorarimatea (decisões D050 a D056, sessão S010; aprovação pela mesclagem deste PR, por ser mudança reservada da AUTONOMIA.md §3)
+**Status:** ativo
+**Exposição de motivos:** a hierarquia normativa usada pela Biblioteca estava escrita só no código da página (grupos h1 a h8) e ignorava a esfera. Ela passa a ser um contrato do acervo, como a taxonomia: duas perguntas (que força tem: camadas A a F e laterais G e H; quem emitiu: ramos federal, distrital, conselhos de classe e internacional).
+
+### Alterações
+- `HIERARQUIA.md` (novo): árvore, regras de leitura, fundamentos com grau de conferência e campos usados no cálculo.
+- `hierarquia.yml` (novo): camadas, ramos, órgãos emissores, sub-ramos e regras de cálculo.
+- `ferramentas/hierarquia.py` (novo): calcula camada e ramo de cada documento e confere que nenhum fica sem camada.
+- `AGENTS.md` e `README.md`: referência ao contrato novo.
+
+### Checagens
+- `python3 ferramentas/hierarquia.py`: 307 documentos, todos com camada (A 3, B 33, C 16, D 92, E 133, G 8, H 22). Os 21 documentos de conselhos de classe ficam no ramo federal até o preenchimento de `orgao_emissor` (etapa H3).
+- Nenhum documento alterado; nenhum arquivo apagado.
+
+### Próximas etapas
+- H2: skill de transcrição v1.16 (campos `orgao_emissor` e `unidade_emissora`, espécies, natureza `ordinatoria`, relação `aprovado-por`, padrão do SEI com nome, função e matrícula do signatário, D054).
+- H3: preenchimento dos 307 documentos, pasta `11-atos-ordinatorios` e reclassificação do comparativo do PDS (B081).
+
+---
+
 ## v1.60.0 — 2026-12-02
 
 **Tipo de alteração:** Onda 6 — segundo lote noturno (38 protocolos e manuais da SES-DF)
