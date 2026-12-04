@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2022-FORNECIMENTO-FRALDAS-DESCARTAVEIS-INCONT
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/b92e6ecf-8f7c-20d9-df6e-95cb8f49d82e"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.1"
-temas: [atencao-domiciliar, assistencia-farmaceutica]
+temas: [atencao-domiciliar, assistencia-farmaceutica, atencao-primaria-a-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

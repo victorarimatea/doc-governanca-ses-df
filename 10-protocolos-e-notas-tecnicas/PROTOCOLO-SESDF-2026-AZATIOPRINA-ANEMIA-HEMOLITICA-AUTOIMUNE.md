@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2026-AZATIOPRINA-ANEMIA-HEMOLITICA-AUTOIMUNE.
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo_de_uso_da_azatioprina_na_anemia_hemolitica_autoimune-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [assistencia-farmaceutica]
+temas: [assistencia-farmaceutica, hematologia-e-hemoterapia]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

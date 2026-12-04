@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-2-2019-DISSAM-ENCAMINHAMENTO-ADULTOS-SAUDE
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/nota-t-c3-a9cnica-dissam-n-c2-ba2-2019-crit-c3-a9rios-para-encaminhamento-aos-servi-c3-a7os-de-adultos-para-os-servi-c3-a7os-de-sa-c3-bade-mental-da-aten-c3-a7-c3-a3o-secund-c3-a1ria-281-29"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [saude-mental, regulacao-do-acesso]
+temas: [saude-mental, regulacao-do-acesso, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

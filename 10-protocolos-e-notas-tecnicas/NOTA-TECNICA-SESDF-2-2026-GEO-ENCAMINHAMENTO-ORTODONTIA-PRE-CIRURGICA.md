@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-2-2026-GEO-ENCAMINHAMENTO-ORTODONTIA-PRE-C
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/sei_191537693_nota_tecnica_2__criterios_de_encaminhamento_de_pacientes_para_tratamento_ortodontico_previo_a_cirurgia-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, saude-bucal]
+temas: [regulacao-do-acesso, saude-bucal, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

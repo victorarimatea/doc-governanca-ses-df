@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2024-SEGURANCA-DO-PACIENTE-CIRURGIA-SEGURA.pd
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/f43e5113-8f42-c162-e1fd-1d519607057b"
 data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
-temas: [seguranca-do-paciente, atencao-hospitalar]
+temas: [seguranca-do-paciente, cuidado-perioperatorio, atencao-hospitalar]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

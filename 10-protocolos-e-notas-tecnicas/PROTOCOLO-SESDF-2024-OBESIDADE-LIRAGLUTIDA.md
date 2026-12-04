@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2024-OBESIDADE-LIRAGLUTIDA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/e3b6f54f-fae8-3cec-0202-4b98b8a69dc2"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [assistencia-farmaceutica, nutricao-clinica]
+temas: [assistencia-farmaceutica, doencas-cronicas-nao-transmissiveis, nutricao-clinica]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

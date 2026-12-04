@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-1-2023-DISSAM-ENCAMINHAMENTO-CENTROS-ESPEC
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/sei_gdf___126325989___nota_tecnica_1_de_2023_criterios_de_encaminhamento_cesme__5_-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [saude-mental, regulacao-do-acesso]
+temas: [saude-mental, regulacao-do-acesso, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

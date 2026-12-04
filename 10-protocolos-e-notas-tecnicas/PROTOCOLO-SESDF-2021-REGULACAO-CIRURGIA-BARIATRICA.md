@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2021-REGULACAO-CIRURGIA-BARIATRICA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/b9b49d82-83c5-0428-2491-21fa0c246319"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-hospitalar]
+temas: [regulacao-do-acesso, atencao-hospitalar, doencas-cronicas-nao-transmissiveis]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

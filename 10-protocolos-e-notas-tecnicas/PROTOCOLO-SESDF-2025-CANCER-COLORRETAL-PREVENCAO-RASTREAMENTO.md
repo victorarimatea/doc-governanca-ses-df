@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-CANCER-COLORRETAL-PREVENCAO-RASTREAMENTO
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/40c9872e-5690-90a7-644d-a59ca5009ad8"
 data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
-temas: [atencao-oncologica, regulacao-do-acesso, apoio-diagnostico]
+temas: [atencao-oncologica, regulacao-do-acesso, apoio-diagnostico, atencao-primaria-a-saude]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

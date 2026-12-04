@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2024-DOENCA-INFLAMATORIA-PELVICA-AGUDA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/1df7afab-44e8-61bb-9e11-026dd8db1563"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.1"
-temas: [urgencia-e-emergencia, atencao-hospitalar, assistencia-farmaceutica]
+temas: [saude-da-mulher, ist-hiv-e-hepatites-virais, urgencia-e-emergencia, atencao-hospitalar]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
 orgao_emissor: sesdf-unidade

@@ -2,6 +2,31 @@
 
 ---
 
+## v1.67.0 — 2026-12-04
+
+**Tipo de alteração:** Taxonomia v2.1 — nove temas novos e reclassificação das obras afetadas
+**Autorizado por:** victorarimatea — itens TEMAS-ONDA6-L2 e TEMAS-ONDA6-L3 da caixa de decisões, aprovados na conversa de 04/12/2026 ("aprova a criação dos 9 temas ... já pode, nesse mesmo ato, reclassificar as obras necessárias")
+**Status:** ativo
+**Exposição de motivos:** os agentes noturnos da Onda 6 vinham classificando no tema mais próximo as obras de atenção primária, atenção especializada, perioperatório, saúde prisional, IST/HIV, doenças crônicas, ginecologia, pessoa idosa e hemoterapia. Com 375 notas técnicas ainda na fila, aprovar agora evita reclassificar centenas de obras depois. A numeração v1.65.0 não foi usada.
+
+### Alterações
+- `taxonomia-temas.yml` v2.1: B16 Atenção primária à saúde, B17 Atenção ambulatorial especializada, B18 Cuidado perioperatório, B19 Saúde prisional, B20 IST, HIV e hepatites virais, B21 Doenças crônicas não transmissíveis, B22 Saúde da mulher, B23 Saúde da pessoa idosa e B24 Hematologia e hemoterapia; descrições de B1 (atenção especializada hospitalar e condutas clínicas no hospital) e B6 (gestação) ajustadas.
+- Orientações do Victor aplicadas: Saúde da mulher só para ginecologia e reprodução (gestação e parto continuam em B6); ascite e encefalopatia hepática em B1 (a encefalopatia passa a ter B1 como principal); IST, HIV e hepatites cobre assistência e notificação; a regra 1 de `TAXONOMIA.md` passa a dizer que uma norma pode e deve ter mais de um tema quando trata de assuntos relacionados.
+- Reclassificação no mesmo ato (regra 9): 65 documentos com `temas` novos (lista no histórico da v2.1 em `TAXONOMIA.md`); nenhum subtema retirado. Totais por tema novo: B17 32, B21 10, B16 9, B22 5, B18 4, B19 4, B23 4, B20 3, B24 3.
+- Documentos divididos tocados: Portaria de Consolidação GM/MS 5/2017 (B24, pelo regulamento técnico hemoterápico) e Portaria de Consolidação SAES/MS 1/2022 (B17); `sha256_integral` e `bytes_integral` recalculados.
+- `TAXONOMIA.md`: tabela de distribuição recontada (333 arquivos, 49 temas), propostas em aberto reduzidas às seis com um documento só, histórico v2.1 e v2.1 — revisão. `README.md` (v2.1, 49 temas) e `ferramentas/ONDA6-INSTRUCOES-AGENTE.md` (orientação de uso dos temas novos para os agentes noturnos).
+
+### Checagens
+- YAML de todos os .md lido sem erro; todos os `temas` e `subtemas` existem em `taxonomia-temas.yml` e cada subtema pertence a um tema do documento; no máximo quatro temas por documento.
+- `python3 ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos conferidos.
+- Nenhum arquivo apagado; totais de `INDICE.md` e `REVISAO-CONTROLE.md` inalterados (a reclassificação não muda a versão das transcrições).
+
+### Pendências
+- Portarias de Consolidação GM/MS 2/2017 e 3/2017 continuam sem os temas novos pelo limite de quatro temas; revisitar se a Biblioteca passar a classificar por anexo.
+- Seis propostas com um documento só seguem abertas (regra 6).
+
+---
+
 ## v1.66.0 — 2026-12-04
 
 **Tipo de alteração:** Ferramentas da Onda 6 (normalização de listas, ligaduras e parágrafos partidos; rastro dos ajustes de extrator) e revisão 1.1 de 65 transcrições da pasta 10

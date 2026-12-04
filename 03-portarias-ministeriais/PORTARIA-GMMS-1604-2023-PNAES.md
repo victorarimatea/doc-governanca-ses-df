@@ -12,7 +12,7 @@ arquivo_original: PORTARIA-GMMS-1604-2023-PNAES.pdf
 fonte_externa: https://www.gov.br/saude/pt-br/composicao/saes/legislacao/portaria-gm-ms-no-1-604-de-18-de-outubro-de-2023/view
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.1'
-temas: [atencao-hospitalar, regulacao-do-acesso]
+temas: [atencao-ambulatorial-especializada, atencao-hospitalar, regulacao-do-acesso]
 esfera: federal
 orgao_emissor: ministerio-da-saude
 especie: portaria

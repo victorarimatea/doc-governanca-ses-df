@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-CONSULTAS-COLOPROCTOLOGIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/regulacao-de-consultas-ambulatoriais-em-coloproctologia_proctologia-na-rede-ses_df-1-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [regulacao-do-acesso, atencao-oncologica]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, atencao-oncologica]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

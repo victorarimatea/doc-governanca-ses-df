@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-2-2021-GESNUT-ENCAMINHAMENTO-NUTRICAO-ATEN
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/6cf43d5e-b084-7a8b-59e1-c1974abb6d44"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [regulacao-do-acesso, nutricao-clinica]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, nutricao-clinica]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

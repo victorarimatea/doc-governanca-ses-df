@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-12-2023-DASIS-ENCAMINHAMENTO-HOMEOPATIA.pd
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/6d89ad65-7c6e-22d8-dc8a-9215ced68a85"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [praticas-integrativas-e-complementares, regulacao-do-acesso]
+temas: [praticas-integrativas-e-complementares, regulacao-do-acesso, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2018-FLUXO-ATENDIMENTO-AMBULATORIO-TRANS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/5c9707cb-ae2a-66ee-e17c-603238aaca5e"
 data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
-temas: [direitos-dos-usuarios-e-equidade, regulacao-do-acesso, saude-mental]
+temas: [direitos-dos-usuarios-e-equidade, regulacao-do-acesso, saude-mental, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

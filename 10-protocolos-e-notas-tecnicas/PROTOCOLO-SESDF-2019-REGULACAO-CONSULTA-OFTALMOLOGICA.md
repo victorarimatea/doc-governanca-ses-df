@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-CONSULTA-OFTALMOLOGICA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/7e740259-26a6-d299-8fec-66361d7ed0ea"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

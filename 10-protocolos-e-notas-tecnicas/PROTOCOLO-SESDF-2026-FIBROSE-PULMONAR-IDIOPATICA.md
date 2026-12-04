@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2026-FIBROSE-PULMONAR-IDIOPATICA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-assistencial-para-diagnostico-e-tratamento-da-fibrose-pulmonar-idiopatica-fpi-no-distrito-federal-word-pdf"
 data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
-temas: [assistencia-farmaceutica, carteira-de-servicos]
+temas: [assistencia-farmaceutica, carteira-de-servicos, doencas-cronicas-nao-transmissiveis]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

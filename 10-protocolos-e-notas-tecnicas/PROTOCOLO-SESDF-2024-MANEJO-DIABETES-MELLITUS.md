@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2024-MANEJO-DIABETES-MELLITUS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/f1c2f712-5cb1-0f8f-5e36-5a51b0be280a"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.0"
-temas: [assistencia-farmaceutica, atencao-materna-e-infantil, atencao-hospitalar, nutricao-clinica]
+temas: [doencas-cronicas-nao-transmissiveis, assistencia-farmaceutica, atencao-materna-e-infantil, nutricao-clinica]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SAIS/COASIS/DASIS"

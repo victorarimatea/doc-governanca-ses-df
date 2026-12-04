@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-REGULACAO-FISIOTERAPIA-NEUROLOGIA-ADULTO
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-regulacao-para-acesso-a-consulta-de-fisioterapia-em-neurologia-adulto-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [regulacao-do-acesso, reabilitacao-e-fisioterapia]
+temas: [regulacao-do-acesso, reabilitacao-e-fisioterapia, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

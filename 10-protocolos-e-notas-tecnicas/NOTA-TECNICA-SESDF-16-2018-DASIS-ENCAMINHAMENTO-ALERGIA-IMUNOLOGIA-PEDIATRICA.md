@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-16-2018-DASIS-ENCAMINHAMENTO-ALERGIA-IMUNO
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/25eb6aa7-efb7-a352-8e5b-b7544271f2d1"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [regulacao-do-acesso, saude-da-crianca-e-do-adolescente]
+temas: [regulacao-do-acesso, saude-da-crianca-e-do-adolescente, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

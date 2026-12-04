@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2024-ACESSO-AMBULATORIAL-OTORRINOLARINGOLOGIA
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/eec6adef-1230-af59-0adb-8e2e5c6e1b03"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

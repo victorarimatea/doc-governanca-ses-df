@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-1-2018-DISSAM-ENCAMINHAMENTO-CRIANCAS-ADOL
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/64120/Nota+t%C3%A9cnica+-+Crit%C3%A9rios+para+encaminhamento+de+Crian%C3%A7as+e+Adolescentes+para+os+Servi%C3%A7os+de+Sa%C3%BAde+Mental+Infanto-Juvenil+da+Aten%C3%A7%C3%A3o+Secund%C3%A1ria.pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [saude-mental, regulacao-do-acesso, saude-da-crianca-e-do-adolescente]
+temas: [saude-mental, regulacao-do-acesso, saude-da-crianca-e-do-adolescente, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

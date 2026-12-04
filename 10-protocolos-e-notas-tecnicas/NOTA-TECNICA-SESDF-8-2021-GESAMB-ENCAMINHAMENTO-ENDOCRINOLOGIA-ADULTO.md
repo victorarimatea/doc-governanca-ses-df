@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-8-2021-GESAMB-ENCAMINHAMENTO-ENDOCRINOLOGI
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/d202f3d6-55ba-8d39-30f4-6f0c9992206e"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

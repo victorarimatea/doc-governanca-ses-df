@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-33-2019-GESAMB-ENCAMINHAMENTO-ACUPUNTURIAT
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/0ff55f5b-51c9-1be0-1059-82bbb86a3752"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [praticas-integrativas-e-complementares, regulacao-do-acesso]
+temas: [praticas-integrativas-e-complementares, regulacao-do-acesso, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

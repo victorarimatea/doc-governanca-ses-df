@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2026-REGULACAO-LESAO-TISSULAR-PE-DIABETICO.pd
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-regulacao-lesao-tissular-dm-1-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso]
+temas: [regulacao-do-acesso, doencas-cronicas-nao-transmissiveis, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

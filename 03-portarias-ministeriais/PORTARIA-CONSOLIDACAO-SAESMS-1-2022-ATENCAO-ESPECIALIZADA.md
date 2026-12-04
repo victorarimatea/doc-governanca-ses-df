@@ -12,14 +12,14 @@ arquivo_original: PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/saes/2022/prc0001_31_03_2022.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '2.0'
-temas: [atencao-hospitalar, cadastros-e-sistemas-de-informacao]
+temas: [atencao-hospitalar, atencao-ambulatorial-especializada, cadastros-e-sistemas-de-informacao]
 # >>> divisao-em-partes (bloco acrescentado na divisão; não faz parte da transcrição)
 divisao:
   dividido: true
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 2
-  bytes_integral: 1159713
-  sha256_integral: 66a651a6d32ed90be16ce69d5fe9a46e1cc07182ab2e13b6ec1dc36bb164a5f9
+  bytes_integral: 1159749
+  sha256_integral: 95aa26ccb5f2c537d40102784f11442d44ef2228c0f961351cb84aadf3da6a79
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA--PARTE-01-DE-02.md

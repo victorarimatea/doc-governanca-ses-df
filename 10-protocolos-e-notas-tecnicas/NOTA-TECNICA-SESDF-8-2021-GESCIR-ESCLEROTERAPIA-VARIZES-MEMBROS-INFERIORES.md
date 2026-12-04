@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-8-2021-GESCIR-ESCLEROTERAPIA-VARIZES-MEMBR
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/be78dd2b-0b2c-7241-d1b3-86bc12bca400"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

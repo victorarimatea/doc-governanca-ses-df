@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-REGULACAO-ACESSO-VASCULAR-HEMODIALISE.pd
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/b9f21753-d15b-e896-d11c-7c7fb7fc3333"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [regulacao-do-acesso, atencao-hospitalar]
+temas: [regulacao-do-acesso, atencao-hospitalar, doencas-cronicas-nao-transmissiveis]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

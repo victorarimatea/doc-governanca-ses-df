@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2023-REGULACAO-CIRURGIA-METABOLICA-DM2.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/ef42546c-b773-dda7-6dd8-f81544cca61c"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [regulacao-do-acesso, atencao-hospitalar]
+temas: [regulacao-do-acesso, atencao-hospitalar, doencas-cronicas-nao-transmissiveis]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade
