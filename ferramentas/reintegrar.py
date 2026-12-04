@@ -69,7 +69,8 @@ def reintegrar(caminho_indice):
 
 def verificar_todos(acervo):
     n = 0
-    for f in sorted(glob.glob(os.path.join(acervo, '0*', '**', '*.md'), recursive=True)):
+    # pastas numeradas do acervo (01- a 11-; antes só '0*', o que deixava de fora 10- e 11-)
+    for f in sorted(glob.glob(os.path.join(acervo, '[0-9][0-9]-*', '**', '*.md'), recursive=True)):
         if '--PARTE-' in os.path.basename(f):
             continue
         s = open(f, encoding='utf-8', newline='').read()
