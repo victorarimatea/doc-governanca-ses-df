@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-PADRONIZACAO-CONSULTAS-AMBULATORIAIS-MAS
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/7cbf0c3a-d410-285a-1c26-ce75b5e97a5a"
 data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
-temas: [atencao-oncologica, regulacao-do-acesso, jornada-e-escalas, atencao-hospitalar]
+temas: [atencao-oncologica, regulacao-do-acesso, atencao-ambulatorial-especializada, jornada-e-escalas]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

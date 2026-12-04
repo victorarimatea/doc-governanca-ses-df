@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2014-AVALIACAO-FUNCIONAL-IDOSO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/c5e58717-86ce-f873-463a-02412a49732e"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.0"
-temas: [direitos-dos-usuarios-e-equidade, atencao-domiciliar]
+temas: [saude-da-pessoa-idosa, atencao-domiciliar]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

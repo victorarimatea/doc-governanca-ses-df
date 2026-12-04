@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-11-2025-COASIS-REGULACAO-ACESSO-OFTALMOLOG
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/nota-tecnica-n-11-2025-ses-seas-sais-coasis-nota-tecnica-de-regulacao-do-acesso-a-oftalmologia-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, classificacao-de-risco]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, classificacao-de-risco]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

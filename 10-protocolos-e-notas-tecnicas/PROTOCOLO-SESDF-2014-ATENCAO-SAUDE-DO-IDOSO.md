@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2014-ATENCAO-SAUDE-DO-IDOSO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/e602089b-30e6-022d-5202-8dcbcf8bb6e2"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.1"
-temas: [regulacao-do-acesso, classificacao-de-risco, atencao-domiciliar]
+temas: [saude-da-pessoa-idosa, atencao-primaria-a-saude, regulacao-do-acesso, atencao-domiciliar]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

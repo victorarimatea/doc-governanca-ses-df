@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-7-2025-SAIS-ENCAMINHAMENTO-TRIAGEM-PRIMEIR
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/sei_187174996_nota_tecnica_7_2025-_-ses-seas-sais-rotina_para_encaminhamento_triagem_primeira_consulta_radioterapia_fluxo-ambulatorial_fluxo_emergencial-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-oncologica, contratualizacao-e-parcerias]
+temas: [regulacao-do-acesso, atencao-oncologica, atencao-ambulatorial-especializada, contratualizacao-e-parcerias]
 subtemas: [acesso-ambulatorial-eletivo, acesso-em-urgencia-e-internacao]
 esfera: distrital
 orgao_emissor: sesdf-unidade

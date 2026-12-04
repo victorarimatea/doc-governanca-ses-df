@@ -1,5 +1,5 @@
-versao: '2.0'
-data: '2026-12-01'
+versao: '2.1'
+data: '2026-12-04'
 aprovada_por: victorarimatea
 eixos:
   - codigo: A
@@ -39,7 +39,7 @@ eixos:
       - codigo: B1
         slug: atencao-hospitalar
         nome: Atenção hospitalar
-        descricao: Organização dos hospitais, da atenção especializada e da alta
+        descricao: Organização dos hospitais, da atenção especializada hospitalar e da alta, e condutas clínicas no hospital
       - codigo: B2
         slug: urgencia-e-emergencia
         nome: Urgência e emergência
@@ -79,7 +79,7 @@ eixos:
       - codigo: B6
         slug: atencao-materna-e-infantil
         nome: Atenção materna e infantil
-        descricao: Parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano
+        descricao: Gestação (pré-natal e intercorrências), parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano
       - codigo: B7
         slug: terapia-intensiva
         nome: Terapia intensiva
@@ -116,6 +116,42 @@ eixos:
         slug: praticas-integrativas-e-complementares
         nome: Práticas integrativas e complementares
         descricao: Acupuntura e demais práticas integrativas e complementares em saúde (PICS)
+      - codigo: B16
+        slug: atencao-primaria-a-saude
+        nome: Atenção primária à saúde
+        descricao: Organização da atenção primária, unidades básicas e equipes de saúde da família, acesso, acolhimento e cuidado longitudinal na APS
+      - codigo: B17
+        slug: atencao-ambulatorial-especializada
+        nome: Atenção ambulatorial especializada
+        descricao: Ambulatórios e centros de especialidades, consultas e procedimentos ambulatoriais especializados e critérios de encaminhamento da APS à atenção secundária (o processo regulatório fica em C1)
+      - codigo: B18
+        slug: cuidado-perioperatorio
+        nome: Cuidado perioperatório
+        descricao: Anestesia, cirurgia segura e cuidados pré, intra e pós-operatórios
+      - codigo: B19
+        slug: saude-prisional
+        nome: Saúde prisional
+        descricao: Atenção à saúde das pessoas privadas de liberdade no sistema prisional
+      - codigo: B20
+        slug: ist-hiv-e-hepatites-virais
+        nome: IST, HIV e hepatites virais
+        descricao: Prevenção (PrEP e PEP), diagnóstico, tratamento, assistência e notificação das infecções sexualmente transmissíveis, do HIV e das hepatites virais
+      - codigo: B21
+        slug: doencas-cronicas-nao-transmissiveis
+        nome: Doenças crônicas não transmissíveis
+        descricao: Diabetes, obesidade, doenças cardiovasculares e renais crônicas, doenças respiratórias crônicas e suas complicações
+      - codigo: B22
+        slug: saude-da-mulher
+        nome: Saúde da mulher
+        descricao: Ginecologia, saúde reprodutiva, reprodução assistida e rastreamento ginecológico; gestação e parto ficam em B6
+      - codigo: B23
+        slug: saude-da-pessoa-idosa
+        nome: Saúde da pessoa idosa
+        descricao: Atenção à pessoa idosa, avaliação geriátrica e funcional e acesso à geriatria
+      - codigo: B24
+        slug: hematologia-e-hemoterapia
+        nome: Hematologia e hemoterapia
+        descricao: Doenças do sangue, hemoterapia, transfusão de hemocomponentes e serviços de sangue
   - codigo: C
     nome: Acesso e fluxo de pacientes
     temas:

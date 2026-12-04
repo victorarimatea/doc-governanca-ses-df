@@ -12,7 +12,7 @@ arquivo_original: "MANUAL-SESDF-2026-ORGANIZACAO-ATENCAO-PRIMARIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-de-organizacao-da-atencao-primaria-a-saude-1-pdf"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.1"
-temas: [regulacao-do-acesso, classificacao-de-risco, direitos-dos-usuarios-e-equidade, cadastros-e-sistemas-de-informacao]
+temas: [atencao-primaria-a-saude, regulacao-do-acesso, classificacao-de-risco, cadastros-e-sistemas-de-informacao]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

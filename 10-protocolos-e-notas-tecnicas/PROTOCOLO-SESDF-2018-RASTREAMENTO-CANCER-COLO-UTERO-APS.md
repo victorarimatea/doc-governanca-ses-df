@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2018-RASTREAMENTO-CANCER-COLO-UTERO-APS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/46a5792b-4850-e2e5-2b69-f05fa0d02bc8"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.0"
-temas: [atencao-oncologica, apoio-diagnostico]
+temas: [atencao-oncologica, saude-da-mulher, atencao-primaria-a-saude, apoio-diagnostico]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SAS/NUSM"

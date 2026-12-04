@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2024-ENCEFALOPATIA-HEPATICA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/7fa820b9-f9fc-c4f7-cf3d-8c980a56221c"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.0"
-temas: [assistencia-farmaceutica, atencao-hospitalar]
+temas: [atencao-hospitalar, assistencia-farmaceutica]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

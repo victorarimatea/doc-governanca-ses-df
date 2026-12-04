@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-ASSISTENCIA-NUTRICIONAL-CUIDADOS-PALIATI
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/assistencia-nutricional-em-cuidados-paliativos-atualizacao-06-11-25-1-pdf"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.0"
-temas: [cuidados-paliativos, nutricao-clinica]
+temas: [cuidados-paliativos, nutricao-clinica, saude-da-pessoa-idosa]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "GSNUT"

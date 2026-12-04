@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2023-SANGRAMENTO-UTERINO-ANORMAL.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-sangramento-uterino-anormal-3-pdf"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.0"
-temas: [atencao-materna-e-infantil, urgencia-e-emergencia]
+temas: [saude-da-mulher, urgencia-e-emergencia]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
 orgao_emissor: sesdf-unidade

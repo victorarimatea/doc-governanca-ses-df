@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2019-TRANSFUSAO-HEMOCOMPONENTES-UNIDADES-SEM-
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/98e39784-e698-b568-6799-be6bbf40c7e2"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.0"
-temas: [atencao-hospitalar, urgencia-e-emergencia, seguranca-do-paciente]
+temas: [hematologia-e-hemoterapia, atencao-hospitalar, urgencia-e-emergencia, seguranca-do-paciente]
 subtemas: [upa-e-portas-hospitalares-de-urgencia]
 esfera: distrital
 orgao_emissor: sesdf-unidade

@@ -149,7 +149,7 @@ def checar_ajustes(o):
 
 
 def temas_validos():
-    """Tema -> conjunto dos slugs dos seus subtemas (taxonomia v2.0); só o nível de tema vale no campo `temas`."""
+    """Tema -> conjunto dos slugs dos seus subtemas (taxonomia v2.0 em diante); só o nível de tema vale no campo `temas`."""
     tax = yaml.safe_load(open(os.path.join(RAIZ, 'taxonomia-temas.yml'), encoding='utf-8'))
     return {t['slug']: {s['slug'] for s in t.get('subtemas') or []} for e in tax['eixos'] for t in e['temas']}
 

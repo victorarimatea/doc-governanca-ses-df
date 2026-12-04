@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2026-REGULACAO-CIRURGIA-VASCULAR-URGENCIA-TER
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/formatado-acesso-ao-servico-de-cirurgia-vascular-urg-emerg-terapia-renal_17-06-2026-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [regulacao-do-acesso, urgencia-e-emergencia, transferencias-e-capacidade]
+temas: [regulacao-do-acesso, urgencia-e-emergencia, transferencias-e-capacidade, doencas-cronicas-nao-transmissiveis]
 subtemas: [acesso-em-urgencia-e-internacao]
 esfera: distrital
 orgao_emissor: sesdf-unidade

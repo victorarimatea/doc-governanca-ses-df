@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-CONSULTAS-UROLOGICAS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/870f6c1d-f374-00bd-dcea-62619b48f4bd"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [regulacao-do-acesso, atencao-oncologica, atencao-hospitalar]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, atencao-oncologica, atencao-hospitalar]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

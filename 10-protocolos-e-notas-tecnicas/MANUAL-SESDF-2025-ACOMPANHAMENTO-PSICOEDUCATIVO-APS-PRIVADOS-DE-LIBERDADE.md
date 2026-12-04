@@ -12,7 +12,7 @@ arquivo_original: "MANUAL-SESDF-2025-ACOMPANHAMENTO-PSICOEDUCATIVO-APS-PRIVADOS-
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-de-acompanhamento-psicoeducativo-violencia-sexual-1-"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [saude-mental, direitos-dos-usuarios-e-equidade]
+temas: [saude-prisional, atencao-primaria-a-saude, saude-mental, direitos-dos-usuarios-e-equidade]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: manual

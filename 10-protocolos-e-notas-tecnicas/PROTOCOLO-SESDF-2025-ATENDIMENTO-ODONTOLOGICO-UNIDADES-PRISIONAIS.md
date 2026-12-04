@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-ATENDIMENTO-ODONTOLOGICO-UNIDADES-PRISIO
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/4f761596-1e3b-607d-3481-eb755b4549e4"
 data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
-temas: [saude-bucal, direitos-dos-usuarios-e-equidade]
+temas: [saude-bucal, saude-prisional, atencao-primaria-a-saude, direitos-dos-usuarios-e-equidade]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

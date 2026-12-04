@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-SUGAMADEX-REVERSOR-BLOQUEADOR-NEUROMUSCU
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/17-09-2026_protocolo-para-o-uso-do-sugamadex-como-reversor-de-bloqueador-neuromuscular-em-anestesia-1-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [atencao-hospitalar, assistencia-farmaceutica, seguranca-do-paciente]
+temas: [cuidado-perioperatorio, assistencia-farmaceutica, seguranca-do-paciente, atencao-hospitalar]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

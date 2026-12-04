@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2019-ENCAMINHAMENTO-CRIANCAS-ADOLESCENTES-ESP
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/9efdfc05-66cf-7d7c-f053-b92a7f848195"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [regulacao-do-acesso, saude-da-crianca-e-do-adolescente]
+temas: [regulacao-do-acesso, saude-da-crianca-e-do-adolescente, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

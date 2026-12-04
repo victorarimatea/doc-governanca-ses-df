@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-1-2026-GEO-AVALIACAO-ORTODONTIA-PRE-CIRURG
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/sei_191537492_nota_tecnica_1_criterios_de_encaminhamento_de_pacientes_para_consulta_de_avaliacao_para_tratamento-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [saude-bucal, regulacao-do-acesso]
+temas: [saude-bucal, regulacao-do-acesso, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

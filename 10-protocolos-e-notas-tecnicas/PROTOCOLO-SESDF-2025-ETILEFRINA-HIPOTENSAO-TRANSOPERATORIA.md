@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2025-ETILEFRINA-HIPOTENSAO-TRANSOPERATORIA.pd
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/b6c57a06-5871-8090-b2e9-4e9423ee34db"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [atencao-hospitalar, assistencia-farmaceutica, seguranca-do-paciente]
+temas: [cuidado-perioperatorio, assistencia-farmaceutica, seguranca-do-paciente, atencao-hospitalar]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

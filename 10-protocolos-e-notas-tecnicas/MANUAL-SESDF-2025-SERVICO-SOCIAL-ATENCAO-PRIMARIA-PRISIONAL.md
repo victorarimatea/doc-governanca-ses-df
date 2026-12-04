@@ -12,7 +12,7 @@ arquivo_original: "MANUAL-SESDF-2025-SERVICO-SOCIAL-ATENCAO-PRIMARIA-PRISIONAL.p
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/211374ff-af0c-546a-0df9-8da204ede192"
 data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
-temas: [direitos-dos-usuarios-e-equidade, etica-e-exercicio-profissional]
+temas: [saude-prisional, atencao-primaria-a-saude, direitos-dos-usuarios-e-equidade, etica-e-exercicio-profissional]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: manual

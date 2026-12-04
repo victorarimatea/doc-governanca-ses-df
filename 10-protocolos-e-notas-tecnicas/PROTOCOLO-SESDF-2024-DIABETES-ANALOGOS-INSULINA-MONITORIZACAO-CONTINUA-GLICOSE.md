@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2024-DIABETES-ANALOGOS-INSULINA-MONITORIZACAO
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/e21597f1-3480-6ac7-a3fb-c486ec6a2749"
 data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
-temas: [assistencia-farmaceutica, atencao-hospitalar, saude-da-crianca-e-do-adolescente, atencao-materna-e-infantil]
+temas: [assistencia-farmaceutica, doencas-cronicas-nao-transmissiveis, saude-da-crianca-e-do-adolescente, atencao-materna-e-infantil]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

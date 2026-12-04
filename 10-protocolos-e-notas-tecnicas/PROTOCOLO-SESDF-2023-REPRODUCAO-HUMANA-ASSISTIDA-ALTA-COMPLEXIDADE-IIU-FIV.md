@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2023-REPRODUCAO-HUMANA-ASSISTIDA-ALTA-COMPLEX
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-tratamento-de-reproducao-humana-assistida-de-alta-complexidade-iiu-e-fiv-1-pdf"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.1"
-temas: [atencao-materna-e-infantil, regulacao-do-acesso]
+temas: [saude-da-mulher, regulacao-do-acesso]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

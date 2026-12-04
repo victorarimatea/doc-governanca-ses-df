@@ -12,7 +12,7 @@ arquivo_original: "MANUAL-SESDF-2026-PREP-PESSOAS-PRIVADAS-DE-LIBERDADE.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-de-ampliacao-do-acesso-a-prpe-para-pessoas-privadas-de-liberdade-no-distrito-federal-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [vigilancia-em-saude, direitos-dos-usuarios-e-equidade, assistencia-farmaceutica]
+temas: [ist-hiv-e-hepatites-virais, saude-prisional, assistencia-farmaceutica, vigilancia-em-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: manual

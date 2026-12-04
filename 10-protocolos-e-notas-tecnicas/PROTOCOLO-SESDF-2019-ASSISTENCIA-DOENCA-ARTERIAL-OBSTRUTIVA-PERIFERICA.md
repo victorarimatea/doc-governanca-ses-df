@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2019-ASSISTENCIA-DOENCA-ARTERIAL-OBSTRUTIVA-P
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/71701f90-64ca-fa98-c8f1-f4ebfcaf190a"
 data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, assistencia-farmaceutica, atencao-hospitalar]
+temas: [regulacao-do-acesso, doencas-cronicas-nao-transmissiveis, assistencia-farmaceutica, atencao-hospitalar]
 subtemas: [acesso-ambulatorial-eletivo, acesso-em-urgencia-e-internacao]
 esfera: distrital
 orgao_emissor: sesdf-unidade

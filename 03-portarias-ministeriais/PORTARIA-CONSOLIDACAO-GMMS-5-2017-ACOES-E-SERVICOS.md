@@ -12,14 +12,14 @@ arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0005_03_10_2017.html
 data_transcricao: '2026-11-29'
 versao_transcricao: '1.1'
-temas: [vigilancia-em-saude, seguranca-do-paciente, atencao-materna-e-infantil]
+temas: [vigilancia-em-saude, seguranca-do-paciente, atencao-materna-e-infantil, hematologia-e-hemoterapia]
 # >>> divisao-em-partes (bloco acrescentado na divisão; não faz parte da transcrição)
 divisao:
   dividido: true
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 10
-  bytes_integral: 6025082
-  sha256_integral: 39a899517e32c5ff39e29543cbc0c14d6c2041e340380c5e948b9891b20936f1
+  bytes_integral: 6025109
+  sha256_integral: 244c2c2c9e42cc21cf3cf692f1e8b90972a9727adc50e1f824c1831a1ce14d57
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS--PARTE-01-DE-10.md

@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-21-2023-GESCIR-ENCAMINHAMENTO-ORTOPEDIA-TR
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/nota-tecnica-n-21-2023-ses-sais-cates-duaec-gescir-criterios-para-encaminhamento-de-pacientes-para-os-servicos-de-ortopedia-e-traumatologia-da-atencao-1-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-hospitalar, carteira-de-servicos]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, atencao-hospitalar, carteira-de-servicos]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

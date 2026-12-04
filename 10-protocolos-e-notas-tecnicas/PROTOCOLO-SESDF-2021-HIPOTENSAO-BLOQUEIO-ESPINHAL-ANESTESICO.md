@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2021-HIPOTENSAO-BLOQUEIO-ESPINHAL-ANESTESICO.
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/795ede70-99e7-b4ca-d0c4-375b9c10fd41"
 data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
-temas: [atencao-hospitalar, assistencia-farmaceutica, seguranca-do-paciente]
+temas: [cuidado-perioperatorio, assistencia-farmaceutica, seguranca-do-paciente, atencao-hospitalar]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

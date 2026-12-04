@@ -12,7 +12,7 @@ arquivo_original: "MANUAL-SESDF-2026-FLUXO-ATENDIMENTO-FARMACEUTICO-PREP-PEP-TAR
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-para-o-fluxo-de-atendimento-farmaceutico-nas-profilaxias-pre-exposicao-prep-profilaxia-pos-exp-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [assistencia-farmaceutica, prescricao-e-receituario]
+temas: [assistencia-farmaceutica, ist-hiv-e-hepatites-virais, prescricao-e-receituario, atencao-primaria-a-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: manual
