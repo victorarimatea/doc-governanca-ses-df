@@ -61,7 +61,17 @@ Regras (validadas nos protocolos da CPPAS de 2023 a 2026):
   Symbol viram espaço; marcador no começo da linha das fontes Symbol/Wingdings (U+F0B7,
   U+F0A7, U+F0D8, U+F0FC, U+F076, U+F0D7, U+F0A8) ou •, ●, ▪ vira "- " e o "o" de segundo
   nível em Courier vira "  - " (testado em R6-0043, R6-0051 e R6-0057: conferência palavra a
-  palavra igual; 62, 8 e 78 itens de lista reconhecidos, antes 0, 0 e 1).
+  palavra igual; 62, 8 e 78 itens de lista reconhecidos, antes 0, 0 e 1);
+- (v1.66.0, decisão EXTRATOR-ONDA6-L2) ligaduras sem caractere próprio (Ɵ = ti, Ʃ = tt,
+  İ = fí, ﬁ = fi, ﬂ = fl, ﬀ, ﬃ, ﬄ) são desfeitas; também ❖, ➢, ✓, ►, ■ no começo da linha
+  viram "- " e ◦, ○ viram "  - ". A conferência palavra a palavra normaliza os dois lados:
+  desfaz as ligaduras no texto do PDF e desconta do PDF os "o" de segundo nível retirados
+  (o marcador não é palavra; antes apareciam como "o" faltando);
+- (v1.66.0) a linha que começa por minúscula continua o parágrafo anterior sem pontuação
+  final, mesmo com recuo, salvo marcador ou numeração: na quebra de página (item de lista
+  partido entre páginas) e, na mesma página, sem espaço maior entre as linhas e no mesmo
+  tamanho de fonte (recuo pendente do item numerado). Figura entre as duas partes (logotipo
+  repetido em objetos diferentes) ainda impede a junção: a revisão manual une.
 """
 import re, sys, os, unicodedata, statistics
 from collections import Counter, defaultdict
@@ -70,6 +80,9 @@ import pymupdf
 BUL = re.compile(r'^\s*([•●▪■◦○\-–]\s|[a-z]\)\s|\d{1,2}\)\s|[IVXL]+\s*[-–—]\s|\d+(\.\d+)*\.?\s+[A-ZÀ-Ú])')
 NUMH = re.compile(r'^(\d+(?:\.\d+)*)(?:\.|\s?[-–])?\s+\S')
 SUM = re.compile(r'^(.*?\S)\s*\.{4,}\s*(\d+)\s*$')
+# ligaduras sem caractere próprio (v1.66.0, EXTRATOR-ONDA6-L2)
+LIGADURAS = str.maketrans({'Ɵ': 'ti', 'Ʃ': 'tt', 'İ': 'fí', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl'})
+MARCADORES_O = [0]  # "o" de segundo nível retirados do texto (descontados do PDF na conferência)
 
 
 SUPTXT = re.compile(r'[\d,;\-–.\s*†‡]{1,16}')
@@ -131,10 +144,13 @@ def lines_of(page):
             txt += t; prev = s
         txt = re.sub(r'\s+', ' ', txt.replace('\xa0', ' ').replace('\u200b', ' ').replace('\uf020', ' ')).strip()
         # marcadores das fontes Symbol/Wingdings e "o" de segundo nível em Courier viram item de lista (v1.64.0)
-        txt = re.sub(r'^[\uf0b7\uf0a7\uf0d8\uf0fc\uf076\uf0d7\uf0a8•●▪]\s*', '- ', txt)
+        txt = txt.translate(LIGADURAS)
+        txt = re.sub(r'^[\uf0b7\uf0a7\uf0d8\uf0fc\uf076\uf0d7\uf0a8•●▪■❖➢✓►]\s*', '- ', txt)
+        txt = re.sub(r'^[◦○]\s*', '  - ', txt)
         _fs = [x for x in r['spans'] if x['text'].strip()]
         if len(_fs) > 1 and _fs[0]['text'].strip() == 'o' and 'Courier' in _fs[0]['font']:
             txt = '  - ' + txt[1:].lstrip()
+            r['_omarc'] = True  # contado na conferência quando a linha sai no corpo
         if not txt:
             continue
         sizes = [round(s['size']) for s in r['spans'] if not s.get('_sup')] or [round(r['spans'][0]['size'])]
@@ -507,6 +523,8 @@ def main():
                 s += f"\n\n![Figura da página {x['page']}]({x['link']})\n\n_Texto da figura:_ [LEITURA VISUAL PENDENTE]"
             md.append(s); prevl = None; continue
         t = x['text']
+        if x.get('_omarc'):
+            MARCADORES_O[0] += 1
         m = SUM.match(t)
         if m and pg > 0:
             flush(); sumario.append((m.group(1).strip(), m.group(2))); prevl = x; continue
@@ -532,9 +550,17 @@ def main():
                        or BUL.match(t) is not None
                        or (prevl['x1'] < rmax - 40 and re.search(r'[.:;!?]$', prev_text))
                        or abs(x['size'] - prevl['size']) >= 2)
+                # recuo pendente (continuação de item numerado ou de lista alinhada ao texto do item):
+                # começa por minúscula, sem espaço maior e o anterior não fechou a frase (v1.66.0)
+                if (new and gap <= lead * 1.6 and t[:1].islower() and BUL.match(t) is None
+                        and abs(x['size'] - prevl['size']) < 2 and re.search(r'[.:;!?]$', prev_text) is None):
+                    new = False
             else:  # quebra de página
                 new = (BUL.match(t) is not None or re.search(r'[.:;!?]$', prev_text) is not None
                        or x['x0'] > margin + 8)
+                # começa por minúscula e o parágrafo anterior não fechou a frase: continua (v1.66.0)
+                if new and t[:1].islower() and BUL.match(t) is None and re.search(r'[.:;!?]$', prev_text) is None:
+                    new = False
         if new:
             flush(); para = t
         else:
@@ -547,8 +573,11 @@ def main():
     # conferência
     def words(s):
         return Counter(re.findall(r'\w+', unicodedata.normalize('NFKC', s).lower()))
-    pdf_txt = ' '.join(p.get_text() for p in doc)
-    a = words(pdf_txt) - words(' '.join(removed))
+    # normalização dos dois lados (v1.66.0): ligaduras desfeitas e "o" marcador descontado
+    pdf_txt = ' '.join(p.get_text() for p in doc).translate(LIGADURAS)
+    a = words(pdf_txt) - words(' '.join(removed).translate(LIGADURAS))
+    a['o'] -= MARCADORES_O[0]
+    a = +a
     plain = re.sub(r'^#+ |^> \[Imagem.*$|^!\[.*$|^_Texto da figura:_.*$', '', body, flags=re.M)
     plain = plain.replace('<br>', ' ')
     plain = re.sub(r'^\| Item \| Página \(PDF\) \|$', '', plain, flags=re.M)
