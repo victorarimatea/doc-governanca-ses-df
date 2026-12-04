@@ -11,7 +11,7 @@ status_documental: "Vigente — sem prazo de validade declarado; assinaturas de 
 arquivo_original: "NOTA-TECNICA-SESDF-33-2019-GESAMB-ENCAMINHAMENTO-ACUPUNTURIATRIA-ADULTO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/0ff55f5b-51c9-1be0-1059-82bbb86a3752"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [praticas-integrativas-e-complementares, regulacao-do-acesso]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 12 |
 | Nome do Arquivo Original | NOTA-TECNICA-SESDF-33-2019-GESAMB-ENCAMINHAMENTO-ACUPUNTURIATRIA-ADULTO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/0ff55f5b-51c9-1be0-1059-82bbb86a3752 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** número da nota e data, que ficam na mesma linha no PDF, separados; título da nota reunido numa linha; o "2" sobrescrito de "1,73m²" (item 5), que o extrator deixou num parágrafo próprio, recolocado na unidade, e o item reunido; "De acordo.", colado pelo extrator ao cargo da página anterior, separado.
 - **Fidelidade:** grafias do original mantidas, como "complementare(s)", "Medicina e Comunidade" na assinatura da RTD e as ligaturas trocadas pela fonte do SEI ("MarƟns", "autenƟcidade", "hƩp").
 - **Conferência palavra a palavra:** 3.663 palavras no PDF (sem o cabeçalho e o rodapé de impressão) e na transcrição; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 10 caracteres de ligadura da fonte do SEI desfeitos em 10 palavras (7 "ﬁ" = "fi", 2 "Ɵ" = "ti", 1 "Ʃ" = "tt"; ex.: "diagnósƟco" → "diagnóstico", "hƩp" → "http", "diİcil" → "difícil"), conferidos no contexto. Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.666 palavras antes e 3.666 depois; as 10 palavras com ligadura foram trocadas pelas mesmas palavras escritas com as letras. Conferida também contra o PDF (baixado da `00-entrada` em 04/12/2026, SHA-256 igual ao registrado acima), com cabeçalho e rodapé de impressão descontados e ligaduras desfeitas dos dois lados: 3.663 palavras no PDF e na transcrição, nenhuma faltando e nenhuma sobrando.
 
 ---
 
@@ -493,7 +494,7 @@ ELABORADORES: Fernando Cláudio Genschow – DASIS/COASIS/SAIS/SES e Serviço de
 
 REVISÃO TÉCNICA: Alice Ponte Lima – DESF/COAPS/SAIS - RTD Medicina de Família e Comunidade
 
-Fernanda MarƟns de Siqueira Chagas
+Fernanda Martins de Siqueira Chagas
 
 DASIS/COASIS/SAIS/SES
 
@@ -519,21 +520,21 @@ SAIS/SES
 
 Subsecretário de Atenção Integral à Saúde
 
-Documento assinado eletronicamente por FERNANDO CLAUDIO ZUVANOV GENSCHOW - Matr.0147472-3, Referência Técnica Distrital (RTD) Acupuntura, em 31/10/2019, às 14:57, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por FERNANDO CLAUDIO ZUVANOV GENSCHOW - Matr.0147472-3, Referência Técnica Distrital (RTD) Acupuntura, em 31/10/2019, às 14:57, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por ALICE PONTE LIMA - Matr.1687622-9, Referência Técnica Distrital (RTD) Medicina e Comunidade, em 31/10/2019, às 19:45, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por ALICE PONTE LIMA - Matr.1687622-9, Referência Técnica Distrital (RTD) Medicina e Comunidade, em 31/10/2019, às 19:45, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por FERNANDA MARTINS DE SIQUEIRA CHAGAS - Matr.1690168-1, Diretor(a) de Atenção Secundária e Integração de Serviços, em 01/11/2019, às 10:36, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por FERNANDA MARTINS DE SIQUEIRA CHAGAS - Matr.1690168-1, Diretor(a) de Atenção Secundária e Integração de Serviços, em 01/11/2019, às 10:36, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por ELIENE FERREIRA DE SOUSA - Matr.0214740-8, Coordenador(a) de Atenção Secundária e Integração de Serviços, em 01/11/2019, às 18:42, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por ELIENE FERREIRA DE SOUSA - Matr.0214740-8, Coordenador(a) de Atenção Secundária e Integração de Serviços, em 01/11/2019, às 18:42, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por MARIA MARTINS ALESSIO - Matr.1675426-3, Coordenador(a) de Atenção Primária à Saúde, em 06/11/2019, às 19:14, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por MARIA MARTINS ALESSIO - Matr.1675426-3, Coordenador(a) de Atenção Primária à Saúde, em 06/11/2019, às 19:14, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por RICARDO TAVARES MENDES - Matr.0142531-5, Subsecretário(a) de Atenção Integral à Saúde, em 08/11/2019, às 15:07, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por RICARDO TAVARES MENDES - Matr.0142531-5, Subsecretário(a) de Atenção Integral à Saúde, em 08/11/2019, às 15:07, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-A autenƟcidade do documento pode ser conferida no site:
+A autenticidade do documento pode ser conferida no site:
 
-hƩp://sei.df.gov.br/sei/controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0 veriﬁcador= 28744893 código CRC= A8997BE3.
+http://sei.df.gov.br/sei/controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0 verificador= 28744893 código CRC= A8997BE3.
 
 "Brasília - Patrimônio Cultural da Humanidade"
 

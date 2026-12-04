@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — vigência de 24/10/2023 a 24/10
 arquivo_original: "PROTOCOLO-SESDF-2023-ATENDIMENTO-ODONTOLOGICO-EM-UTI.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-atendimento-odontologico-em-uti-1-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [saude-bucal, terapia-intensiva, seguranca-do-paciente]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 16 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2023-ATENDIMENTO-ODONTOLOGICO-EM-UTI.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-atendimento-odontologico-em-uti-1-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -64,6 +64,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** itens de lista colados na mesma linha separados; notas "* Caso o ambiente…" e "* Nos locais…" e "OBS: Todos os tratamentos…" separadas do item anterior; continuações de itens de lista reunidas ao item (inclusive "0,12%;" e "06 horas;", que no PDF começam linha nova).
 - **Fidelidade:** grafias do original mantidas, como "Lavas as mãos", "Effectivenessof", "ChlorhexidineGluconate", "IntensiveCare", "Multipleparameters", "a beira leito", "dexapantenol"/"dexpantenol", o "." isolado depois da declaração de acordo do Anexo I e a referência 6 ("Projeto de lei nº 252/2015 … que o dispõe"), embora o texto cite a Lei nº 5.744/2016.
 - **Conferência palavra a palavra:** 5.512 palavras no PDF (sem o rodapé repetido) e na transcrição; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 52 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 52 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 5.517 palavras antes e 5.517 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -113,13 +114,13 @@ Os estudos mostram que há interferência considerável na evolução do quadro 
 
 O serviço justifica-se:
 
-• Pelo comprovado aporte de internos em UTIs em toda a Secretaria de Estado de Saúde do DF (SES-DF) com urgentes necessidades de manutenção da saúde bucal;
+- Pelo comprovado aporte de internos em UTIs em toda a Secretaria de Estado de Saúde do DF (SES-DF) com urgentes necessidades de manutenção da saúde bucal;
 
-• Por existirem evidências na literatura de que houve redução em cinco dias do tempo de internação dos pacientes após a instituição do serviço odontológico diário na rotina das UTIs;
+- Por existirem evidências na literatura de que houve redução em cinco dias do tempo de internação dos pacientes após a instituição do serviço odontológico diário na rotina das UTIs;
 
-• Pela necessidade de se padronizar e normatizar a atuação da Odontologia nas UTIs da SES-DF;
+- Pela necessidade de se padronizar e normatizar a atuação da Odontologia nas UTIs da SES-DF;
 
-• Em cumprimento à RDC 7 da ANVISA.
+- Em cumprimento à RDC 7 da ANVISA.
 
 ### 4- Classificação Estatística Internacional de Doenças e Problemas Relacionados à Saúde (CID-10)
 
@@ -150,21 +151,21 @@ O diagnóstico é realizado pelo cirurgião dentista e é eminentemente clínico
 
 ### 6- Critérios de Inclusão
 
-• Pacientes internados em UTIs com estabilidade hemodinâmica;
+- Pacientes internados em UTIs com estabilidade hemodinâmica;
 
-• Possuir cartão SUS.
+- Possuir cartão SUS.
 
 ### 7- Critérios de Exclusão
 
-• Pacientes com comorbidades que sejam contraindicações absolutas ao tratamento;
+- Pacientes com comorbidades que sejam contraindicações absolutas ao tratamento;
 
-• Situações clínicas nas quais o tratamento odontológico possa provocar riscos como pacientes em broncoespasmo e/ou com pressão intracraniana (PIC) acima dos níveis recomendados. Nesses casos a higiene bucal deverá ser postergada para um outro momento;
+- Situações clínicas nas quais o tratamento odontológico possa provocar riscos como pacientes em broncoespasmo e/ou com pressão intracraniana (PIC) acima dos níveis recomendados. Nesses casos a higiene bucal deverá ser postergada para um outro momento;
 
-• Pacientes sem parecer médico favorável autorizando o procedimento cirúrgico;
+- Pacientes sem parecer médico favorável autorizando o procedimento cirúrgico;
 
-• Termo de Esclarecimento e Responsabilidade (TER) não assinado pelo responsável pelo paciente;
+- Termo de Esclarecimento e Responsabilidade (TER) não assinado pelo responsável pelo paciente;
 
-• Paciente em quadro de morte iminente.
+- Paciente em quadro de morte iminente.
 
 ### 8- Conduta
 
@@ -290,17 +291,17 @@ Anotar os antibióticos em uso pelo paciente na data do atendimento, avaliando a
 
 Em sequência, a evolução deverá conter a descrição do quadro do paciente. Descrever o estado de consciência de acordo com a escala de Glasgow. Em caso de sedação, utilizamos a Escala de Ramsay. Essa escala compreende valores que vão de 1 a 6, atribuídos observando as respostas dadas pelo paciente após estímulos:
 
-• Grau 1: paciente ansioso, agitado;
+- Grau 1: paciente ansioso, agitado;
 
-• Grau 2: cooperativo, orientado, tranquilo;
+- Grau 2: cooperativo, orientado, tranquilo;
 
-• Grau 3: sonolento, atendendo aos comandos;
+- Grau 3: sonolento, atendendo aos comandos;
 
-• Grau 4: dormindo, responde rapidamente ao estímulo glabelar ou ao estímulo sonoro vigoroso;
+- Grau 4: dormindo, responde rapidamente ao estímulo glabelar ou ao estímulo sonoro vigoroso;
 
-• Grau 5: dormindo, responde lentamente ao estímulo glabelar ou ao estímulo sonoro vigoroso;
+- Grau 5: dormindo, responde lentamente ao estímulo glabelar ou ao estímulo sonoro vigoroso;
 
-• Grau 6: dormindo, sem resposta.
+- Grau 6: dormindo, sem resposta.
 
 Além disso, incluímos os medicamentos administrados, suas concentrações e a forma de ventilação do paciente: espontânea ou mecânica (anotar o modo de ventilação e a frequência respiratória), se há ou não necessidade de suporte de oxigênio e por qual dispositivo isso é estabelecido.
 
@@ -318,39 +319,39 @@ OBS 3: A gaze deverá ser trocada após limpeza de cada região citada anteriorm
 
 Principais procedimentos realizados pelo CD
 
-• Exodontias de dentes com mobilidade ou restos radiculares que possam estar servindo de focos de infecção, comprometendo assim a saúde do paciente;
+- Exodontias de dentes com mobilidade ou restos radiculares que possam estar servindo de focos de infecção, comprometendo assim a saúde do paciente;
 
-• Regularizar arestas dentais cortantes;
+- Regularizar arestas dentais cortantes;
 
-• Sutura de lacerações por trauma;
+- Sutura de lacerações por trauma;
 
-• Confeccionar e/ou instalar protetores bucais;
+- Confeccionar e/ou instalar protetores bucais;
 
-• Selamento de cavidades/adequação do meio bucal;
+- Selamento de cavidades/adequação do meio bucal;
 
-• Raspagens para eliminação de cálculos;
+- Raspagens para eliminação de cálculos;
 
-• Contenções em caso de dentes que sofreram luxação por traumas ou durante procedimentos de intubação;
+- Contenções em caso de dentes que sofreram luxação por traumas ou durante procedimentos de intubação;
 
-• Diagnóstico de lesões utilizando os meios necessários (exame físico, exames histopatológicos ou laboratoriais, isoladamente ou em conjunto);
+- Diagnóstico de lesões utilizando os meios necessários (exame físico, exames histopatológicos ou laboratoriais, isoladamente ou em conjunto);
 
-• Tratamento de lesões de tecidos moles, por meio farmacológico ou por laserterapia.
+- Tratamento de lesões de tecidos moles, por meio farmacológico ou por laserterapia.
 
 OBS: Todos os tratamentos poderão ser realizados, desde que necessários e oportunos.
 
 #### 8.1 Conduta Preventiva
 
-• Controlar efetivamente o biofilme na cavidade bucal;
+- Controlar efetivamente o biofilme na cavidade bucal;
 
-• Contribuir de maneira decisiva para a diminuição do risco de pneumonia nosocomial;
+- Contribuir de maneira decisiva para a diminuição do risco de pneumonia nosocomial;
 
-• Detectar e prevenir lesões bucais;
+- Detectar e prevenir lesões bucais;
 
-• Contribuir para redução do tempo de internação/permanência sob internação e racionalizar o uso de antibióticos;
+- Contribuir para redução do tempo de internação/permanência sob internação e racionalizar o uso de antibióticos;
 
-• Identificar e eliminar focos infecciosos;
+- Identificar e eliminar focos infecciosos;
 
-• Melhorar a assistência ao paciente grave e/ou crítico implicando melhoria dos indicadores.
+- Melhorar a assistência ao paciente grave e/ou crítico implicando melhoria dos indicadores.
 
 #### 8.2 Tratamento Não Farmacológico
 
@@ -374,39 +375,39 @@ Para a hidratação labial costuma-se utilizar lanolina anidra ou dexpantenol cr
 
 ##### 8.3.1 Fármaco(s)
 
-• 36811 - Digluconato de clorexidina 0,12%;
+- 36811 - Digluconato de clorexidina 0,12%;
 
-• 90924 - Nistatina suspensão oral 100.000UI;
+- 90924 - Nistatina suspensão oral 100.000UI;
 
-• 90925 - Cefazolina sódica pó para solução injetável 1g frasco-ampola;
+- 90925 - Cefazolina sódica pó para solução injetável 1g frasco-ampola;
 
-• 10275 - Fluconazol solução injetável 2 mg/ml, bolsa ou frasco 100 ml. Sistema fechado de infusão;
+- 10275 - Fluconazol solução injetável 2 mg/ml, bolsa ou frasco 100 ml. Sistema fechado de infusão;
 
-• 33711 - Dexametasona solução injetável 4 mg/ml 2,5 ml frasco-ampola;
+- 33711 - Dexametasona solução injetável 4 mg/ml 2,5 ml frasco-ampola;
 
-• 90105 - Dexametasona (acetato) creme 0,1% bisnaga 10 g;
+- 90105 - Dexametasona (acetato) creme 0,1% bisnaga 10 g;
 
-• 90063 - Dipirona solução injetável 500 mg/ml ampola 2 ml;
+- 90063 - Dipirona solução injetável 500 mg/ml ampola 2 ml;
 
-• 90870 - Aciclovir (sódico) pó para solução injetável 250 mg frasco-ampola.
+- 90870 - Aciclovir (sódico) pó para solução injetável 250 mg frasco-ampola.
 
 ##### 8.3.2 Esquema de Administração
 
-• Digluconato de Clorexidina 0,12%: uso durante o procedimento de higienização da mucosa bucal e dos dentes de 8/8 horas;
+- Digluconato de Clorexidina 0,12%: uso durante o procedimento de higienização da mucosa bucal e dos dentes de 8/8 horas;
 
-• Nistatina suspensão oral 100.000UI: uso tópico a cada 06 horas;
+- Nistatina suspensão oral 100.000UI: uso tópico a cada 06 horas;
 
-• Cefazolina sódica pó para solução injetável 1g frasco-ampola: aplicar 01 ampola diluída em 10 ml em água destilada, EV, 1 hora antes do procedimento;
+- Cefazolina sódica pó para solução injetável 1g frasco-ampola: aplicar 01 ampola diluída em 10 ml em água destilada, EV, 1 hora antes do procedimento;
 
-• Dipirona solução injetável 500 mg/ml ampola 2 ml: aplicar 01 ampola, EV, a cada 06 horas;
+- Dipirona solução injetável 500 mg/ml ampola 2 ml: aplicar 01 ampola, EV, a cada 06 horas;
 
-• Fluconazol solução injetável 2 mg/ml, bolsa ou frasco 100 ml. Sistema fechado de infusão: aplicar uma bolsa EV, a cada 24 horas, por 7 a 14 dias;
+- Fluconazol solução injetável 2 mg/ml, bolsa ou frasco 100 ml. Sistema fechado de infusão: aplicar uma bolsa EV, a cada 24 horas, por 7 a 14 dias;
 
-• Dexametasona solução injetável 4 mg/ml - 2,5 ml frasco-ampola: aplicar EV, dose única;
+- Dexametasona solução injetável 4 mg/ml - 2,5 ml frasco-ampola: aplicar EV, dose única;
 
-• Dexametasona (acetato) creme 0,1% bisnaga 10 g: aplicar nas lesões a cada 12h por no máximo 5 dias;
+- Dexametasona (acetato) creme 0,1% bisnaga 10 g: aplicar nas lesões a cada 12h por no máximo 5 dias;
 
-• Aciclovir (sódico) pó para solução injetável 250 mg frasco: aplicar 5mg/kg a cada 8 horas, por 05 dias.
+- Aciclovir (sódico) pó para solução injetável 250 mg frasco: aplicar 5mg/kg a cada 8 horas, por 05 dias.
 
 OBS: Avaliar a necessidade de profilaxia antibiótica antes do procedimento odontológico.
 
@@ -416,13 +417,13 @@ Os antibióticos são usados profilaticamente, apenas nos casos em que o pacient
 
 ### 9- Benefícios Esperados
 
-• Redução do tempo e do custo por internação, por diminuição na incidência de PAVs;
+- Redução do tempo e do custo por internação, por diminuição na incidência de PAVs;
 
-• Alta precoce dos pacientes, favorecendo maior rotatividade de leitos, gerando maior lucratividade;
+- Alta precoce dos pacientes, favorecendo maior rotatividade de leitos, gerando maior lucratividade;
 
-• Redução de indicadores de infecção hospitalar;
+- Redução de indicadores de infecção hospitalar;
 
-• Contribuir com a recuperação da saúde do paciente mais precocemente.
+- Contribuir com a recuperação da saúde do paciente mais precocemente.
 
 ### 10- Monitorização
 

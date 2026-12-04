@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 19/11/2025 a 19/11/2027 informada p
 arquivo_original: "PROTOCOLO-SESDF-2025-REGULACAO-EXAME-DE-OLFATOMETRIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/acesso-eletivo-ao-exame-de-olfatometria-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, apoio-diagnostico, atencao-hospitalar]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 13 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-REGULACAO-EXAME-DE-OLFATOMETRIA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/acesso-eletivo-ao-exame-de-olfatometria-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -61,6 +61,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista do CID-10 separada em um código por linha; itens "D)" e "F)" colados ao item anterior separados; cabeçalho institucional e campos do formulário do Anexo separados linha a linha como no original.
 - **Figuras:** 1 imagem guardada — `assets/PROTOCOLO-SESDF-2025-REGULACAO-EXAME-DE-OLFATOMETRIA/p009-figura-1.png` (fluxograma "Solicitação de exame de olfatometria", página 9), com o texto transcrito por leitura visual abaixo da imagem ("antenção" está assim na figura). Ficou de fora o brasão do GDF, que aparece na capa e no cabeçalho do formulário do Anexo.
 - **Conferência palavra a palavra:** 3.250 palavras na cópia de trabalho do PDF (sem o rodapé) e na transcrição, nenhuma faltando e nenhuma sobrando. O texto lido do fluxograma fica fora da conferência.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 44 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 39 "•", 5 "o" (segundo nível do Word, em Courier). Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.472 palavras antes e 3.467 depois; a diferença são os 5 "o" de marcador retirados, que não são palavra. O resultado da conferência contra o PDF registrado acima continua valendo para o texto, que não mudou; os 5 "o" de marcador, que já eram explicados ali ou contados como palavra dos dois lados, passam a ser descontados do PDF, como manda a regra da v1.66.0.
 
 ---
 
@@ -176,65 +177,65 @@ Benefícios Esperados:
 
 CIDs comumente utilizados para justificar a olfatometria:
 
-• R43.0 – Anosmia (ausência completa do olfato)
+- R43.0 – Anosmia (ausência completa do olfato)
 
-• R43.1 – Hiposmia (redução da capacidade olfativa)
+- R43.1 – Hiposmia (redução da capacidade olfativa)
 
-• R43.2 – Parosmia (alteração na percepção dos odores)
+- R43.2 – Parosmia (alteração na percepção dos odores)
 
-• R43.8 – Outras perturbações do olfato
+- R43.8 – Outras perturbações do olfato
 
-• R43.9 – Perturbação não especificada do olfato e do paladar
+- R43.9 – Perturbação não especificada do olfato e do paladar
 
-• J31.0 – Rinite crônica (pode afetar o olfato)
+- J31.0 – Rinite crônica (pode afetar o olfato)
 
-• J32.0 a J32.9 – Sinusites crônicas (maxilar, frontal, etmoidal, esfenoidal)
+- J32.0 a J32.9 – Sinusites crônicas (maxilar, frontal, etmoidal, esfenoidal)
 
-• G35 – Esclerose múltipla (condição neurológica que pode afetar o olfato)
+- G35 – Esclerose múltipla (condição neurológica que pode afetar o olfato)
 
-• G93.3 – Síndrome da fadiga crônica (possível envolvimento olfatório)
+- G93.3 – Síndrome da fadiga crônica (possível envolvimento olfatório)
 
-• F07.8 – Outros transtornos orgânicos da personalidade e do comportamento (quando há suspeita de disfunções neurossensoriais)
+- F07.8 – Outros transtornos orgânicos da personalidade e do comportamento (quando há suspeita de disfunções neurossensoriais)
 
-• F48.0 – Neurastenia (em casos de sintomas neuropsicológicos com queixas olfativas)
+- F48.0 – Neurastenia (em casos de sintomas neuropsicológicos com queixas olfativas)
 
 Se houver histórico de COVID-19, os seguintes CIDs também podem ser relevantes:
 
-• U07.1 – COVID-19, vírus identificado
+- U07.1 – COVID-19, vírus identificado
 
-• B94.8 – Sequelas de outras doenças infecciosas e parasitárias especificadas (usado para sequelas como perda de olfato pós-COVID)
+- B94.8 – Sequelas de outras doenças infecciosas e parasitárias especificadas (usado para sequelas como perda de olfato pós-COVID)
 
 ### 5. CRITÉRIOS DE INCLUSÃO
 
-• Pacientes com 12 anos ou mais,
+- Pacientes com 12 anos ou mais,
 
-• Pacientes com queixas ou suspeita de disfunção olfatória
+- Pacientes com queixas ou suspeita de disfunção olfatória
 
-• Pacientes com diagnóstico ou em fase de investigação:
+- Pacientes com diagnóstico ou em fase de investigação:
 
-o Rinossinusite crônica;
+  - Rinossinusite crônica;
 
-o Rinite alérgica;
+  - Rinite alérgica;
 
-o Infecções virais;
+  - Infecções virais;
 
-o Traumatismo crânio encefálico;
+  - Traumatismo crânio encefálico;
 
-o Doenças neurodegenerativas como demência, Parkinson, Alzheimer, entre outras.
+  - Doenças neurodegenerativas como demência, Parkinson, Alzheimer, entre outras.
 
-• Avaliação pré e pós-operatória em cirurgias nasossinusais;
+- Avaliação pré e pós-operatória em cirurgias nasossinusais;
 
-• Pacientes expostos a substâncias tóxicas voláteis..
+- Pacientes expostos a substâncias tóxicas voláteis..
 
 ### 6. CRITÉRIOS DE EXCLUSÃO
 
-• Idade menor que 12 anos;
+- Idade menor que 12 anos;
 
-• Cirurgias na cavidade nasal nos últimos 3 meses;
+- Cirurgias na cavidade nasal nos últimos 3 meses;
 
-• Alergias severas a substâncias odoríferas;
+- Alergias severas a substâncias odoríferas;
 
-• Incapacidade de responder a comandos verbais ou escritos.
+- Incapacidade de responder a comandos verbais ou escritos.
 
 ### 7. CONDUTA
 
@@ -242,31 +243,31 @@ O exame será realizado no ambulatório do Hospital Universitário de Brasília 
 
 Indicações
 
-• Suspeita de distúrbios olfativos devido a doenças nasossinusais crônicas;
+- Suspeita de distúrbios olfativos devido a doenças nasossinusais crônicas;
 
-• Avaliação pré e pós-operatória em cirurgias nasossinusais;
+- Avaliação pré e pós-operatória em cirurgias nasossinusais;
 
-• Monitoramento de doenças neurodegenerativas;
+- Monitoramento de doenças neurodegenerativas;
 
-• Avaliação de pacientes expostos a substâncias tóxicas; e
+- Avaliação de pacientes expostos a substâncias tóxicas; e
 
-• Investigação de queixas subjetivas de perda ou alteração do olfato.
+- Investigação de queixas subjetivas de perda ou alteração do olfato.
 
 Contra-indicações
 
-• Infecções agudas das vias respiratórias superiores;
+- Infecções agudas das vias respiratórias superiores;
 
-• Doenças nasossinusais agudas;
+- Doenças nasossinusais agudas;
 
-• Estado mental alterado;
+- Estado mental alterado;
 
-• Uso recente de medicamentos que afetam o olfato;
+- Uso recente de medicamentos que afetam o olfato;
 
-• Alergias severas a substâncias odoríferas;
+- Alergias severas a substâncias odoríferas;
 
-• Cirurgias recentes na cavidade nasal;
+- Cirurgias recentes na cavidade nasal;
 
-• Traumatismo crânio-facial recente.
+- Traumatismo crânio-facial recente.
 
 ### 8. FLUXO DE ACESSO
 
@@ -314,15 +315,15 @@ O Sistema de Regulação – SISREG III é um software web desenvolvido pelo DAT
 
 ### 9. DOCUMENTOS NECESSÁRIOS
 
-• Os pacientes obrigatoriamente devem manter vinculação e acompanhamento com a Unidade Básica de Saúde de referência;
+- Os pacientes obrigatoriamente devem manter vinculação e acompanhamento com a Unidade Básica de Saúde de referência;
 
-• Número do cartão SUS;
+- Número do cartão SUS;
 
-• Documento oficial com foto para usuários com idade maior ou igual a 18 anos;
+- Documento oficial com foto para usuários com idade maior ou igual a 18 anos;
 
-• Usuários menores de 18 anos ou incapazes deverão estar acompanhados dos responsáveis legais, ambos portando documentos de identificação oficial;
+- Usuários menores de 18 anos ou incapazes deverão estar acompanhados dos responsáveis legais, ambos portando documentos de identificação oficial;
 
-• Formulário de Encaminhamento ou Solicitação de Exames: deverá conter todas as informações exigidas no Formulário de Encaminhamento, garantindo o correto registro dos dados clínicos e administrativos necessários para a regulação e realização do exame.
+- Formulário de Encaminhamento ou Solicitação de Exames: deverá conter todas as informações exigidas no Formulário de Encaminhamento, garantindo o correto registro dos dados clínicos e administrativos necessários para a regulação e realização do exame.
 
 ### 10. REGULAÇÃO/CONTROLE/AVALIAÇÃO PELO GESTOR
 

@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — a CPPAS o lista em \"Protocolos
 arquivo_original: "PROTOCOLO-SESDF-2019-ENCAMINHAMENTO-CRIANCAS-ADOLESCENTES-ESPECIALIDADES.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/9efdfc05-66cf-7d7c-f053-b92a7f848195"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, saude-da-crianca-e-do-adolescente]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 69 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-ENCAMINHAMENTO-CRIANCAS-ADOLESCENTES-ESPECIALIDADES.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/9efdfc05-66cf-7d7c-f053-b92a7f848195 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** linhas da capa (áreas) e do item 1.3, partidas na quebra de linha, reunidas; itens dos critérios de inclusão e exclusão reunidos; referências partidas reunidas ou separadas; marcadores "➢" do Anexo III (Wingdings U+F0D8 no PDF) restituídos.
 - **Figuras:** 16 imagens guardadas em `assets/PROTOCOLO-SESDF-2019-ENCAMINHAMENTO-CRIANCAS-ADOLESCENTES-ESPECIALIDADES/` (1,8 MB), todas com o texto transcrito por leitura visual abaixo da imagem: p054 (quadro "Sugestões para diferenciar alguns tipos de Diabetes Mellitus", em tabela); p055 a p057 (estágios de Tanner — mamas e pelos pubianos em meninas, genitais e pelos pubianos em meninos; a linha de fonte no pé dessas três imagens está cortada na própria imagem e ilegível); p058 a p069 (12 curvas de crescimento da OMS — peso, comprimento/estatura e IMC por idade, meninos e meninas; transcritos título, subtítulo, rótulos dos eixos, curvas dos escores-z, logotipo e fonte; as escalas dos eixos ficam só na imagem, §WORD regra 7).
 - **Conferência palavra a palavra:** 9.070 palavras na cópia de trabalho do PDF (sem o rodapé), 284 faltando e 24 sobrando, todas explicadas: 233 faltando são as palavras dos 9 cabeçalhos de tabela repetidos no topo das páginas e retirados; as outras 51 faltando são os pedaços das palavras partidas pela coluna, que aparecem reunidas nas 24 sobrando (duas das palavras reunidas, "AMBULATÓRIO" e "ESPECIALIDADE", compensam palavras iguais dos cabeçalhos retirados e não aparecem como sobrando). O texto lido das figuras fica fora da conferência.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 7 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 7 "➢". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 10.829 palavras antes e 10.829 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -497,19 +498,19 @@ MURAHOVSCHI, J. Pediatria: diagnóstico e tratamento. 6 ed. São Paulo: Editora 
 
 #### 1. Valores de referência da velocidade de crescimento para a idade:
 
-➢ 1º ano de vida: 23-27 cm/ano.
+- 1º ano de vida: 23-27 cm/ano.
 
-➢ 1º a 2º ano de vida: 10 a 14 cm/ano.
+- 1º a 2º ano de vida: 10 a 14 cm/ano.
 
-➢ 2º a 3º ano de vida: 8 cm/ano.
+- 2º a 3º ano de vida: 8 cm/ano.
 
-➢ 3º a 5º ano de vida: 7 cm /ano.
+- 3º a 5º ano de vida: 7 cm /ano.
 
-➢ 5º ano até a puberdade: 5-6 cm/ano.
+- 5º ano até a puberdade: 5-6 cm/ano.
 
-➢ Durante a puberdade em meninas: 8-12 cm /ano.
+- Durante a puberdade em meninas: 8-12 cm /ano.
 
-➢ Durante a puberdade em meninos: 10-14 cm/ano.
+- Durante a puberdade em meninos: 10-14 cm/ano.
 
 Fonte: Am Fam Physician. 2015 Jul 1;92(1):43-50.
 

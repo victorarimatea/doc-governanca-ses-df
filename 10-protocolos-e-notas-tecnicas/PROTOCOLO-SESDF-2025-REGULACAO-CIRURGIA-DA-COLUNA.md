@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 18/02/2025 a 18/02/2027 informada p
 arquivo_original: "PROTOCOLO-SESDF-2025-REGULACAO-CIRURGIA-DA-COLUNA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/c1116bf3-bd51-3fe7-5984-068b2834b0e0"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-hospitalar]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 19 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-REGULACAO-CIRURGIA-DA-COLUNA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/c1116bf3-bd51-3fe7-5984-068b2834b0e0 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista de abreviaturas separada em uma sigla por linha; listas de códigos do CID-10 (seções 4 e 6) separadas em um código por linha; frases e itens partidos na quebra de linha ou de página reunidos; itens de lista colados separados; marcador "➢" (caractere Wingdings U+F0D8 no PDF) restituído; referências 2 e 3, coladas, separadas, e referências 3, 5 e 6, partidas, reunidas; Formulário de Encaminhamento e Apêndice II separados linha a linha como no original.
 - **Figuras:** 1 imagem guardada — `assets/PROTOCOLO-SESDF-2025-REGULACAO-CIRURGIA-DA-COLUNA/p012-figura-1.jpeg` (fluxograma do Serviço de Cirurgia de Coluna, página 12), com o texto transcrito por leitura visual abaixo da imagem. Ficaram de fora o brasão do GDF na capa e os ícones decorativos do Apêndice II (alfinete, marca de verificação, sirenes e sinal de proibido, página 19).
 - **Conferência palavra a palavra:** 3.501 palavras na cópia de trabalho do PDF (sem o rodapé), 14 faltando e 7 sobrando, todas explicadas pelas 7 palavras partidas pela largura da coluna na tabela de priorização, reunidas na transcrição (as 14 partes faltando somam as 7 palavras sobrando). O texto lido do fluxograma fica fora da conferência.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 28 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 16 "•", 5 "o" (segundo nível do Word, em Courier), 5 "●", 2 "➢". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.718 palavras antes e 3.713 depois; a diferença são os 5 "o" de marcador retirados, que não são palavra. O resultado da conferência contra o PDF registrado acima continua valendo para o texto, que não mudou; os 5 "o" de marcador, que já eram explicados ali ou contados como palavra dos dois lados, passam a ser descontados do PDF, como manda a regra da v1.66.0.
 
 ---
 
@@ -456,15 +457,15 @@ EXCEÇÃO: Pacientes classificados como VERMELHO (Quadro 1), com sua prioridade 
 
 7.6 Quanto à estratificação de nível de atendimento deve-se observar:
 
-• Atenção Primária (APS): O paciente com queixas sugestivas de disfunção de coluna deverá ser inserido no sistema de regulação (SISREG III) para o atendimento na atenção secundária quando houver falha no tratamento conservador por no mínimo 6 meses ( incluindo fisioterapia, tratamento medicamentoso, perda ponderal, condicionamento físico) para consulta na atenção secundária na especialidade relacionada à sua queixa identificada – ortopedia geral (panorama 1) e/ou outras especialidades afins.
+- Atenção Primária (APS): O paciente com queixas sugestivas de disfunção de coluna deverá ser inserido no sistema de regulação (SISREG III) para o atendimento na atenção secundária quando houver falha no tratamento conservador por no mínimo 6 meses ( incluindo fisioterapia, tratamento medicamentoso, perda ponderal, condicionamento físico) para consulta na atenção secundária na especialidade relacionada à sua queixa identificada – ortopedia geral (panorama 1) e/ou outras especialidades afins.
 
-• Atenção Secundária: os ambulatórios de especialidades (reumatologistas, psiquiatras, ortopedistas, ambulatório de dor, fisioterapia) absorverão os pacientes que a atenção primária não obtiver êxito em seu tratamento inicial e necessitar do especialista da secundária para o seguimento.
+- Atenção Secundária: os ambulatórios de especialidades (reumatologistas, psiquiatras, ortopedistas, ambulatório de dor, fisioterapia) absorverão os pacientes que a atenção primária não obtiver êxito em seu tratamento inicial e necessitar do especialista da secundária para o seguimento.
 
-• Atenção Terciária
+- Atenção Terciária
 
-o Hospitais regionais habilitados em alta complexidade (HBDF, HRS e HRT – Portaria SAS/MS 90 de 27/03/2009) e o IGES-DF deverão encaminhar os casos potencialmente cirúrgicos que já foram investigados a partir de exames específicos, para parecer do SCC.
+  - Hospitais regionais habilitados em alta complexidade (HBDF, HRS e HRT – Portaria SAS/MS 90 de 27/03/2009) e o IGES-DF deverão encaminhar os casos potencialmente cirúrgicos que já foram investigados a partir de exames específicos, para parecer do SCC.
 
-o Hospitais Regionais não habilitados em alta complexidade deverão avaliar e acompanhar os casos que não são cirúrgicos conforme protocolos específicos próprios.
+  - Hospitais Regionais não habilitados em alta complexidade deverão avaliar e acompanhar os casos que não são cirúrgicos conforme protocolos específicos próprios.
 
 EXCEÇÃO: Pacientes com PRIORIDADE VERMELHA – encaminhar para atendimento imediato no pronto socorro do Hospital da Região Leste.
 
@@ -488,57 +489,57 @@ _Texto da figura:_ FLUXOGRAMA DO SERVIÇO DE CIRURGIA DE COLUNA
 
 ##### 8.1.1 Fluxo PÓS 1º atendimento ambulatorial pelo Serviço de Cirurgia de Coluna (marcado via SISREG)
 
-• Caso não cirúrgico: retorna à unidade de origem com as devidas orientações.
+- Caso não cirúrgico: retorna à unidade de origem com as devidas orientações.
 
-• Caso cirúrgico: o especialista de coluna determinará se há urgência para internar ou se o paciente deve ser inserido em lista eletiva no SIS
+- Caso cirúrgico: o especialista de coluna determinará se há urgência para internar ou se o paciente deve ser inserido em lista eletiva no SIS
 
 Fluxo dos pareceres, retornos ou reavaliações:
 
 8.1.1.1 Pacientes para parecer (obrigatoriamente deverão estar internados no hospital solicitante do parecer), agendados pela Gestão de Leitos (apêndice II):
 
-o Pacientes potencialmente instáveis e graves (exemplo: entubação orotraqueal, recém operado por outra clinica cirúrgica, drenagem de tórax por exemplo), deverão ser internados na UTI do HRL, e terão o parecer respondido no leito – casos não cirúrgicos deverão retornar à unidade de origem.
+  - Pacientes potencialmente instáveis e graves (exemplo: entubação orotraqueal, recém operado por outra clinica cirúrgica, drenagem de tórax por exemplo), deverão ser internados na UTI do HRL, e terão o parecer respondido no leito – casos não cirúrgicos deverão retornar à unidade de origem.
 
-o Pacientes estáveis ou sem gravidades, internados em pronto socorro ou enfermaria da regional solicitante, serão agendados pela Gestão de Leitos para parecer conforme oferta de vaga do SCC
+  - Pacientes estáveis ou sem gravidades, internados em pronto socorro ou enfermaria da regional solicitante, serão agendados pela Gestão de Leitos para parecer conforme oferta de vaga do SCC
 
-• Para casos cirúrgicos, será solicitada internação, que ficará condicionada à disponibilidade de vagas, a critério do NGINT.
+- Para casos cirúrgicos, será solicitada internação, que ficará condicionada à disponibilidade de vagas, a critério do NGINT.
 
-• A solicitação do pedido de cirurgia de casos eletivos deverá ser feito no SISREG III pelo especialista do SCC que avaliou o caso.
+- A solicitação do pedido de cirurgia de casos eletivos deverá ser feito no SISREG III pelo especialista do SCC que avaliou o caso.
 
 8.1.1.2 Pacientes pós cirúrgicos em condições de alta hospitalar:
 
-• O primeiro atendimento ( retorno ambulatorial) deverá ocorrer em até 30 dias do pós operatório – a marcação será feita pela Gestão de Leitos do HRL, panorama 1 e os retornos subsequentes serão a critério do médico assistente.
+- O primeiro atendimento ( retorno ambulatorial) deverá ocorrer em até 30 dias do pós operatório – a marcação será feita pela Gestão de Leitos do HRL, panorama 1 e os retornos subsequentes serão a critério do médico assistente.
 
 8.1.1.3 Pacientes pós cirúrgicos, sem condições de alta hospitalar:
 
-• Pacientes pós internação e alta do SCC, porém com necessidade de manutenção da internação relacionada a outras especialidades – deverá retornar para a regional de origem em 24 horas após o contato, via SISLeitos.
+- Pacientes pós internação e alta do SCC, porém com necessidade de manutenção da internação relacionada a outras especialidades – deverá retornar para a regional de origem em 24 horas após o contato, via SISLeitos.
 
-• Pacientes pós resolução do problema cirúrgico da coluna, com cronicidade de sintomas, sem indicação de outras intervenções cirúrgicas da coluna – deverá retornar ao hospital de origem ou da região de residência do paciente e/ou familiares responsáveis em até 7 dias.
+- Pacientes pós resolução do problema cirúrgico da coluna, com cronicidade de sintomas, sem indicação de outras intervenções cirúrgicas da coluna – deverá retornar ao hospital de origem ou da região de residência do paciente e/ou familiares responsáveis em até 7 dias.
 
-o O retorno ao ambulatório do SCC será definido e programado no momento da alta pelo especialista responsável pelo caso. O agendamento será feito pelo NGINT.
+  - O retorno ao ambulatório do SCC será definido e programado no momento da alta pelo especialista responsável pelo caso. O agendamento será feito pelo NGINT.
 
 Todo paciente atendido e operado ou não pelo SCC, porém com conduta concluída, deverá retornar para a regional de origem ou de referência da sua residência.
 
 #### 8.2 Sistema Informatizado
 
-• SISREG III : CONSULTA EM CIRURGIA DA COLUNA- CE – ORTOPEDIA COLUNA
+- SISREG III : CONSULTA EM CIRURGIA DA COLUNA- CE – ORTOPEDIA COLUNA
 
-• SISLeitos: pareceres de pacientes internados
+- SISLeitos: pareceres de pacientes internados
 
-• TrakCare: Ambulatório de cirurgia – consulta e acompanhamento
+- TrakCare: Ambulatório de cirurgia – consulta e acompanhamento
 
 #### 8.3 Priorização de risco
 
 Casos de urgência absoluta, destacados como PRIORIDADE VERMELHA no quadro abaixo:
 
-● – cauda equina há menos de 48hs – eficit para urinar e/ou evacuar e parestesia/anestesia perineal, com ou sem eficit motor.
+- – cauda equina há menos de 48hs – eficit para urinar e/ou evacuar e parestesia/anestesia perineal, com ou sem eficit motor.
 
-● – pé caído há menos de 48 hs: perda súbita do movimento de dorsiflexão do pé, com melhora da dor ( em geral
+- – pé caído há menos de 48 hs: perda súbita do movimento de dorsiflexão do pé, com melhora da dor ( em geral
 
-● – eficitsia grave (não fica mais em pé sem apoio) igual ou menor que 15 dias
+- – eficitsia grave (não fica mais em pé sem apoio) igual ou menor que 15 dias
 
-➢ SOLICITAR RM COMO URGÊNCIA E ENCAMINHAR DIRETAMENTE AO SCC (sem passar pela consulta ambulatorial do SCC)
+  - SOLICITAR RM COMO URGÊNCIA E ENCAMINHAR DIRETAMENTE AO SCC (sem passar pela consulta ambulatorial do SCC)
 
-➢
+  - 
 
 | QUANTO A ORIGEM DA PATOLOGIA | PATOLOGIA | PRIORIDADE VERMELHA | PRIORIDADE AMARELA | PRIORIDADE VERDE |
 |---|---|---|---|---|
@@ -555,9 +556,9 @@ Casos de urgência absoluta, destacados como PRIORIDADE VERMELHA no quadro abaix
 
 ### 9 DOCUMENTOS NECESSÁRIOS
 
-● Apêndice I – Formulário de Encaminhamento para agendamento de primeira consulta ambulatorial em cirurgia da coluna.
+- Apêndice I – Formulário de Encaminhamento para agendamento de primeira consulta ambulatorial em cirurgia da coluna.
 
-● Exames de imagem – deverão ser entregues em CD ou filme, não sendo aceitos somente laudos ou protocolos para visualização através da web.
+- Exames de imagem – deverão ser entregues em CD ou filme, não sendo aceitos somente laudos ou protocolos para visualização através da web.
 
 ### 10 REFERÊNCIAS BIBLIOGRÁFICAS
 
@@ -599,11 +600,11 @@ Fez algum tratamento adjuvante para dor? Exemplo: acupuntura, osteopatia Tem exa
 
 Existe alteração no laudo ( não há necessidade de descrever o laudo)
 
-• RX do segmento afetado (máx 6 meses) : sim ou não
+- RX do segmento afetado (máx 6 meses) : sim ou não
 
-• Tomografia computadorizada do segmento afetado (máx 6 meses): sim ou não
+- Tomografia computadorizada do segmento afetado (máx 6 meses): sim ou não
 
-• Ressonância magnética (máx 2 meses): sim ou não – obrigatório para todos os casos com eficit,ou falha no tratamento conservador.
+- Ressonância magnética (máx 2 meses): sim ou não – obrigatório para todos os casos com eficit,ou falha no tratamento conservador.
 
 ### APÊNDICE II
 

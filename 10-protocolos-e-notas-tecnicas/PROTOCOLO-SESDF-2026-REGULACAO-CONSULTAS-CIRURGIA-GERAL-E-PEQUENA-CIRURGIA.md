@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência declarada pela CPPAS de 12/02/2026 a 1
 arquivo_original: "PROTOCOLO-SESDF-2026-REGULACAO-CONSULTAS-CIRURGIA-GERAL-E-PEQUENA-CIRURGIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-regulacao-para-acesso-a-consultas-em-cirurgia-geral-e-em-pequena-cirurgia-3-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 13 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2026-REGULACAO-CONSULTAS-CIRURGIA-GERAL-E-PEQUENA-CIRURGIA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-de-regulacao-para-acesso-a-consultas-em-cirurgia-geral-e-em-pequena-cirurgia-3-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista de códigos CID-10 do item 3 separada em um item por linha; títulos 4.1 e 4.2 separados do texto "Não se aplica"; rodapé da página 8 retirado; células "Descrição da Meta Ano" e "Tempo de espera … – Cirurgia Geral" reunidas.
 - **Fidelidade:** a camada de texto do PDF separa a ligadura "fi" da letra seguinte ("científi ca", "fi rmado", "classifi cação", "defi nida") e as referências bibliográficas vêm em versalete com espaços ("SCHWARTZ ' S PRINCIPLES OF SURGERY . 10 TH ED . MCGRAW -HILL"); as duas coisas foram mantidas como estão no texto do PDF. Mantidos também "cir-giões", "código 030101007" (no item 7.1, com um dígito a menos que no item 6), "Vermelho até 30%", "Não foram evidênciadas", "numero de dias", "ocasiao" no fluxograma e a menção à "Tabela 2" no item 6, que corresponde ao Quadro 2.
 - **Conferência palavra a palavra:** 2.481 palavras no PDF (sem o cabeçalho e o rodapé retirados) e na transcrição (sem marcadores, links de imagem e texto de figura), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 49 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 47 "•", 2 "●". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 2.582 palavras antes e 2.582 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -185,95 +186,95 @@ A padronização do acesso às consultas em Cirurgia Geral é fundamental para o
 
 ### 3. CLASSIFICAÇÃO ESTATÍSTICA INTERNACIONAL DE DOENÇAS E PROBLEMAS RELACIONADOS À SAÚDE (CID-10)
 
-• B07 - Verrugas
+- B07 - Verrugas
 
-• C15 - Neoplasia maligna de esôfago
+- C15 - Neoplasia maligna de esôfago
 
-• C16 - Neoplasia maligna de estômago
+- C16 - Neoplasia maligna de estômago
 
-• C18, C19 - Neoplasia maligna de apêndice e cólon
+- C18, C19 - Neoplasia maligna de apêndice e cólon
 
-• C22, C24 - Neoplasia maligna de fígado e vias biliares
+- C22, C24 - Neoplasia maligna de fígado e vias biliares
 
-• C23 - Neoplasia maligna da vesícula biliar
+- C23 - Neoplasia maligna da vesícula biliar
 
-• C25 - Neoplasia maligna de pâncreas
+- C25 - Neoplasia maligna de pâncreas
 
-• C26 - Neoplasia maligna de outros órgãos digestivos
+- C26 - Neoplasia maligna de outros órgãos digestivos
 
-• C43, C44 - Tumores malignos de pele e anexos
+- C43, C44 - Tumores malignos de pele e anexos
 
-• D01 - Carcinoma in situ de outros órgãos digestivos
+- D01 - Carcinoma in situ de outros órgãos digestivos
 
-• D13 - Neoplasia benigna de outras partes do aparelho digestivo / Tumores benignos de esôfago
+- D13 - Neoplasia benigna de outras partes do aparelho digestivo / Tumores benignos de esôfago
 
-• D17, D18, D21, D22, D23, L72 - Tumores benignos de pele e anexos (ex: cisto sebáceo, lipoma, nevus, hemangioma, fibroma mole, acrocórdons)
+- D17, D18, D21, D22, D23, L72 - Tumores benignos de pele e anexos (ex: cisto sebáceo, lipoma, nevus, hemangioma, fibroma mole, acrocórdons)
 
-• D20 - Neoplasia benigna de tecido mole do retroperitônio e do peritônio / Tumores benignos do retroperitônio / peritônio
+- D20 - Neoplasia benigna de tecido mole do retroperitônio e do peritônio / Tumores benignos do retroperitônio / peritônio
 
-• D21 - Tumores benignos de tecido mole
+- D21 - Tumores benignos de tecido mole
 
-• D37.1 - Neoplasia de comportamento incerto do estômago
+- D37.1 - Neoplasia de comportamento incerto do estômago
 
-• D48.5, L92.3, L98 - Outras afecções da pele e do tecido subcutâneo não classificadas em outra parte (ex: corpo estranho, granuloma, biópsia de pele)
+- D48.5, L92.3, L98 - Outras afecções da pele e do tecido subcutâneo não classificadas em outra parte (ex: corpo estranho, granuloma, biópsia de pele)
 
-• D69, D73, R16 - Doenças do baço (afecções benignas e hematológicas)
+- D69, D73, R16 - Doenças do baço (afecções benignas e hematológicas)
 
-• E04, E05 - Doenças benignas da tireoide
+- E04, E05 - Doenças benignas da tireoide
 
-• K21, K23 - Doença do refl uxo gastroesofágico
+- K21, K23 - Doença do refl uxo gastroesofágico
 
-• K22.0 - Acalásia do esôfago
+- K22.0 - Acalásia do esôfago
 
-• K22.2–K22.3, K22.8 - Doenças do esôfago (estenose cáustica e outras)
+- K22.2–K22.3, K22.8 - Doenças do esôfago (estenose cáustica e outras)
 
-• K22.5 Divertículo de Zenker
+- K22.5 Divertículo de Zenker
 
-• K23.1 - Megaesôfago
+- K23.1 - Megaesôfago
 
-• K25–K28, K31 - Doença ulcerosa péptica e complicações
+- K25–K28, K31 - Doença ulcerosa péptica e complicações
 
-• K40 - Hérnia inguinal
+- K40 - Hérnia inguinal
 
-• K41 - Hérnia femoral
+- K41 - Hérnia femoral
 
-• K42 - Hérnia umbilical
+- K42 - Hérnia umbilical
 
-• K43–K46 - Hérnia incisional / ventral
+- K43–K46 - Hérnia incisional / ventral
 
-• K44, Q40 - Hérnia diafragmática / de hiato
+- K44, Q40 - Hérnia diafragmática / de hiato
 
-• K45, K46 - Hérnia epigástrica
+- K45, K46 - Hérnia epigástrica
 
-• K50 - Doença de Crohn
+- K50 - Doença de Crohn
 
-• K51 - Colite ulcerativa
+- K51 - Colite ulcerativa
 
-• K59.3, K91–K93 - Megacólon / Doenças diverticulares e outras dos intestinos
+- K59.3, K91–K93 - Megacólon / Doenças diverticulares e outras dos intestinos
 
-• K72–K76 - Doenças benignas do fígado
+- K72–K76 - Doenças benignas do fígado
 
-• K80, K80.2 - Colelitíase / Colecistopatia crônica calculosa
+- K80, K80.2 - Colelitíase / Colecistopatia crônica calculosa
 
-• K80.5, K80.8, K83.1 - Cálculos de via biliar / Coledocolitíase
+- K80.5, K80.8, K83.1 - Cálculos de via biliar / Coledocolitíase
 
-• K82 Pólipos de vesícula biliar
+- K82 Pólipos de vesícula biliar
 
-• K85–K87, D13 - Doenças benignas do pâncreas
+- K85–K87, D13 - Doenças benignas do pâncreas
 
-• K87 - Transtornos das vias biliares e pâncreas
+- K87 - Transtornos das vias biliares e pâncreas
 
-• L57, L82 - Ceratose actínica / Ceratose seborréica
+- L57, L82 - Ceratose actínica / Ceratose seborréica
 
-• L60 - Afecção das unhas (ex: onicocriptose)
+- L60 - Afecção das unhas (ex: onicocriptose)
 
-• L72 - Cistos foliculares de pele e tecido subcutâneo
+- L72 - Cistos foliculares de pele e tecido subcutâneo
 
-• L84 - Calosidade
+- L84 - Calosidade
 
-• R13 - Disfagia / necessidade de via alimentar transcutânea
+- R13 - Disfagia / necessidade de via alimentar transcutânea
 
-• Z93.2, Z93.3 - Estados de derivação intestinal
+- Z93.2, Z93.3 - Estados de derivação intestinal
 
 ### 4. CRITÉRIOS DE INCLUSÃO
 
@@ -387,9 +388,9 @@ Até o momento, não há padronização defi nida pela SES-DF para a parametriza
 
 A recomendação é que:
 
-• Para ambulatórios de 4 horas, sejam realizadas 5 a 6 primeiras consultas;
+- Para ambulatórios de 4 horas, sejam realizadas 5 a 6 primeiras consultas;
 
-• Para ambulatórios de 5 horas, sejam realizadas 6 a 7 primeiras consultas.
+- Para ambulatórios de 5 horas, sejam realizadas 6 a 7 primeiras consultas.
 
 ### 8. DOCUMENTOS E INFORMAÇÕES NECESSÁRIAS
 
@@ -446,9 +447,9 @@ Para solicitação de consulta regulada em Cirurgia Geral são obrigatórios: la
 
 #### ELABORADORES(AS):
 
-● Diego Viegas Barbosa
+- Diego Viegas Barbosa
 
-● Caroline Neiva Mendes
+- Caroline Neiva Mendes
 
 ---
 

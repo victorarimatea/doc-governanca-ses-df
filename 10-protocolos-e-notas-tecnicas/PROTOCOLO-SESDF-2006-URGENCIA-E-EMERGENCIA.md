@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — a CPPAS lista o documento entre
 arquivo_original: "PROTOCOLO-SESDF-2006-URGENCIA-E-EMERGENCIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/40144541-1787-c0eb-94fe-2fb828bd66f8"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [urgencia-e-emergencia, atencao-hospitalar]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 286 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2006-URGENCIA-E-EMERGENCIA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/40144541-1787-c0eb-94fe-2fb828bd66f8 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -64,6 +64,7 @@ acesso: publico
 - **Imagens embutidas:** 34 imagens (fluxogramas e tabelas colados como figura, uma ilustração dos graus de trauma renal), guardadas no formato original. Leitura visual feita nas 34, em lista ou tabela abaixo da imagem (fora da conferência): 27 na conversão e 7 na Trilha I, em 01/12/2026 — páginas 273 (2 imagens, fluxo da Declaração de Óbito), 278 (2, texto sobre catecolaminas e vasodilatadores), 281 (2, tabelas de antiarrítmicos e analgésicos, com cada dose conferida duas vezes contra a imagem ampliada) e 283 (1, tabela de relaxantes neuromusculares, idem). Nenhuma leitura visual de imagem embutida pendente. Na imagem da página 220 o recorte do original corta parte do texto. Na página 273, conferida contra o PDF, o título "Procedimentos relativos à Declaração de Óbito" está partido entre as duas imagens, e a última linha de três caixas sai com a parte de baixo cortada dentro da própria imagem embutida (a página não tem outra versão do texto, nem texto do PDF por baixo): essas linhas foram lidas pelo que aparece e marcadas `[trecho cortado no original]`. As duas imagens da página 278 estão completas (a última linha da segunda encosta na borda, mas é legível). Na tabela de relaxantes neuromusculares, a dose de manutenção do rocurônio está impressa "0,3 0,6 mg/kg/h", sem o "a", e foi mantida assim. As tabelas das páginas 258 e 271 não têm cabeçalho na imagem (a primeira linha ocupa o cabeçalho do Markdown).
 - **Correções manuais depois do extrator:** página 249 (dengue), texto de caixas sobrepostas reunido ("< 50.000/mm³, avaliar a indicação de transfusão…", chamadas ¹ e ²); página 231, título "HIPERCALEMIA - III" e cabeçalho da tabela; página 275, "Compuls Especializado" (texto sobreposto no PDF); página 217, expoente de "UI/m²". Textos impressos duas vezes no PDF (ex.: "Não se Não se recomenda recomenda", página 275) foram mantidos.
 - **Conferência palavra a palavra:** 56.782 palavras no PDF (sem cabeçalho e números de página). Depois de descontar as 172 junções da hifenização (344 partes faltando e 172 palavras sobrando, cada uma a soma de duas partes), restam 20 faltando e 24 sobrando, todas explicadas: 12 são as setas Wingdings trocadas por símbolos ("æ" 5, "î" 4, "è" 1, "çtrabalho" e "ætratamento"); as outras vêm da marcação de índices e expoentes ("O₂", "TPSVˢ", "15μg", "1ᵃˢ", "21ˢᵗ"), que o PDF entrega ora colados, ora separados. O texto das imagens embutidas fica fora da conferência; o texto dos fluxogramas desenhados entra, porque é texto do PDF.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 37 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 37 "•"; 10 marcadores repetidos logo depois do primeiro ("- • texto", "● ➢ texto", "• •texto") saíram; 1 parágrafo partido no meio da frase (quebra de página, de coluna ou recuo pendente) unido ao anterior, cada um conferido no contexto. Feita com `ferramentas/onda6_normalizar.py` e edição à mão. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 70.039 palavras antes e 70.039 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -1273,7 +1274,7 @@ Não melhorou, usar sangue
 | SNC | Ligeiramente ansioso | Moderadamente <br> ansioso | Ansioso e confuso | Confuso e letárgico |
 | Reposição de fluidos <br> (Regra 3:1) | Cristalóide | Cristalóide | Cristalóide e sangue | Cristalóide e sangue |
 
-• Regra 3:1 - reposição de 300ml de solução eletrolítica para cada 100ml de perda sanguínea.
+- Regra 3:1 - reposição de 300ml de solução eletrolítica para cada 100ml de perda sanguínea.
 
 <!-- página 26 do PDF -->
 
@@ -1459,7 +1460,7 @@ _Texto da figura:_
 - Urgente
 - Ambulatorial
 - * Intubar, hiperventilar se Glasgow cair após intubação mantendo PaCO2 entre 25 e 35.
-- • LOC – Perda de consciência • HVT – Hiperventilação
+- LOC – Perda de consciência • HVT – Hiperventilação
 
 <!-- página 30 do PDF -->
 
@@ -1545,29 +1546,29 @@ Tratamento das lesões associadas.
 
 Fatores preditivos de lesão intracraniana (LIC)
 
-• Mecanismo de trauma;
+- Mecanismo de trauma;
 
-• Idade inferior a 2 anos com hematoma de couro cabeludo;
+- Idade inferior a 2 anos com hematoma de couro cabeludo;
 
-• Fontanela tensa e abaulada;
+- Fontanela tensa e abaulada;
 
-• Amnésia prolongada;
+- Amnésia prolongada;
 
-• Perda da consciência maior que 5 minutos;
+- Perda da consciência maior que 5 minutos;
 
-• Déficits neurológicos;
+- Déficits neurológicos;
 
-• Vômitos incoercíveis;
+- Vômitos incoercíveis;
 
-• Cefaléia intensa ou moderada;
+- Cefaléia intensa ou moderada;
 
-• Fratura craniana e fratura de base do crânio (sinal de Battle: equimose da região mastóide; “olhos de guaxinim”: equimose periorbitária);
+- Fratura craniana e fratura de base do crânio (sinal de Battle: equimose da região mastóide; “olhos de guaxinim”: equimose periorbitária);
 
-• Rinorréia, otorréia e hemotímpano;
+- Rinorréia, otorréia e hemotímpano;
 
-• Alteração do diâmetro pupilar;
+- Alteração do diâmetro pupilar;
 
-• Suspeita de maus-tratos.
+- Suspeita de maus-tratos.
 
 Observação Pode ocorrer uma lesão intracraniana em 3 a 7% dos pacientes pediátricos sintomáticos com TCE neurologicamente normais.
 
@@ -1646,11 +1647,11 @@ _Texto da figura:_
 
 TCE MODERADO – ECG = 13 A 9
 
-• Atendimento inicial: ABC – PALS/ATLS (no hospital do primeiro atendimento);
+- Atendimento inicial: ABC – PALS/ATLS (no hospital do primeiro atendimento);
 
-• Internação e tomografia de crânio para todos os casos – HBDF;
+- Internação e tomografia de crânio para todos os casos – HBDF;
 
-• Deteriorização clínica, considerar TCE grave – HBDF.
+- Deteriorização clínica, considerar TCE grave – HBDF.
 
 <!-- página 34 do PDF -->
 
@@ -2299,9 +2300,9 @@ _Texto da figura:_
 - Normal
 - Encaminhar Ambulatório Reumatologia (HRT, HRS, HBDF)
 - Artrocentese/Análise do líquido sinovial • Celularidade total • Porcentagem de PMN • Glicose (comparar com o sangue) • Gram, Cultura (cervical, uretral, faríngea e/ou avaliação retal para gonococo e clamídia) • Pesquisa de cristais
-- • Gram mostra bactérias • Cultura positiva Artrite infecciosa
-- • líquido sinovial estéril ou inflamatório Suspeitar: AR, ARJ, artrite viral LES e outras colagenoses Espondiartropatias
-- • Cristal de Urato identificado Gota aguda
+- Gram mostra bactérias • Cultura positiva Artrite infecciosa
+- líquido sinovial estéril ou inflamatório Suspeitar: AR, ARJ, artrite viral LES e outras colagenoses Espondiartropatias
+- Cristal de Urato identificado Gota aguda
 - Antibioticoterapia empírica • idade, comorbidades, fatores de risco ou cultura/antibioticoterapia Drenagem articular • por agulha ou cirurgia, se indicado Controle da dor • repouso • analgésicos (dipirona, paracetamol) • AINES: (diclofenaco, ibuprofeno, COX-2) Fisioterapia • ampl. Articular • exercícios gradativos
 - Internação/enfermaria ou Encaminhar Ambulatório Reumatoligia (HRT, HRS, HBDF)
 - Repouso articular • Na fase aguda • AINES: (diclofenaco, ibuprofeno, COX-2) • Atenção`a função renal • Atenção a efeitos gastrintestinais principalmente em idosos • Colchicina 1,5mg/dia • Corticóides em casos de contra-indicações de AINES ou colchicina.
@@ -3087,12 +3088,12 @@ _Texto da figura:_
 - Onda P’ dentro do QRS ou não visível ou até 120ms / do QRS.
 - Onda P’ de 120 m/ s a 200 m / s do QRS.
 - Onda P’ acima de 200 m / s do QRS.
-- • T. Nodal incomum.
+- T. Nodal incomum.
 - T. Reentrante Nodal Comum.
 - T. Ortodrômico por via acessória
-- • T.Atrial.
-- • T. Coumel
-- • T. Via anômala no Ebstein.
+- T.Atrial.
+- T. Coumel
+- T. Via anômala no Ebstein.
 
 <!-- página 69 do PDF -->
 
@@ -3447,13 +3448,13 @@ EXAMES A SEREM REALIZADOS:
 
 - ECG, rad. de tórax no leito, gasometria, enzimas cardíacas, função renal, eletrólitos, hemograma.
 
-• Em caso de não melhora dos sintomas, parada Cardiorrespiratória, proceder intubação
+- Em caso de não melhora dos sintomas, parada Cardiorrespiratória, proceder intubação
 
 Orotraqueal e transferir para UTI (após realização de medidas cabíveis para transferir com segurança).
 
-• Observar critérios para intubação Orotraqueal.
+- Observar critérios para intubação Orotraqueal.
 
-• Se FA com freqüência ventricular elevada usar Cedilanide.
+- Se FA com freqüência ventricular elevada usar Cedilanide.
 
 <!-- página 77 do PDF -->
 
@@ -6209,9 +6210,7 @@ Insucesso: Encaminhar para serviço terciário para avaliação urológica de em
 
 MANOBRAS INVASIVAS
 
-Período Tardio (paciente com varias horas de evolução, edema prepucial importante, presença de necrose de prepúcio e glande): Sempre encaminhar para serviço
-
-terciário para avaliação urológica de emergência.
+Período Tardio (paciente com varias horas de evolução, edema prepucial importante, presença de necrose de prepúcio e glande): Sempre encaminhar para serviço terciário para avaliação urológica de emergência.
 
 Manobras invasivas para redução de parafimose: Procedimentos devem ser realizados sob anestesia local.
 
@@ -7316,9 +7315,9 @@ Achados eletroencefalográficos altamente sugestivos de encefalopatias metabóli
 
 Causas de E.C.A:
 
-• Sistêmicas
+- Sistêmicas
 
-• Intoxicações
+- Intoxicações
 
 - Sépsis
 
@@ -7342,7 +7341,7 @@ Causas de E.C.A:
 
 - Infecção urinária
 
-• Infecções do SNC
+- Infecções do SNC
 
 - Distúrbios hidroeletrolíticos
 
@@ -7352,11 +7351,11 @@ Causas de E.C.A:
 
 - Síndrome carcinóide
 
-• Lesões intracranianas
+- Lesões intracranianas
 
 - TCE
 
-• Endocrinopatias
+- Endocrinopatias
 
 - Lesões agudas (parietal, occipital bilateral, talâ-
 
@@ -7374,11 +7373,11 @@ Causas de E.C.A:
 
 - Pâncreas (hiperglicemia/encefalopatia pancreática)
 
-• Encefalopatia hipertensiva
+- Encefalopatia hipertensiva
 
-• Deficiências nutricionais
+- Deficiências nutricionais
 
-• Psiquiátricas
+- Psiquiátricas
 
 - Tiamina (encefalopatia de Wernicke)
 
@@ -7394,7 +7393,7 @@ Causas de E.C.A:
 
 - Folato
 
-•
+- 
 
 Outros
 
@@ -9172,11 +9171,11 @@ SISTEMA DE PONTUAÇÃO DE BURCH E WARTOFSKY > 45 PONTOS
 
 EXAMES COMPLEMENTARES (não devem retardar o início do tratamento):
 
-• Hiperglicemia, hipercalcemia, aumento de enzimas hepáticas e bilirrubinas
+- Hiperglicemia, hipercalcemia, aumento de enzimas hepáticas e bilirrubinas
 
-• Aumento de T3, T4 e T4 livre e TSH suprimido
+- Aumento de T3, T4 e T4 livre e TSH suprimido
 
-• ECG
+- ECG
 
 <!-- página 211 do PDF -->
 
@@ -9211,7 +9210,7 @@ _Texto da figura:_
 
 FATORES PRECIPITANTES:
 
-• Má aderência à reposição de T4, infecção, exposição ao frio, medicamentos, drogas, doença pulmonar, AVC, ICC, sangramento digestivo, trauma ,cirurgia.
+- Má aderência à reposição de T4, infecção, exposição ao frio, medicamentos, drogas, doença pulmonar, AVC, ICC, sangramento digestivo, trauma ,cirurgia.
 
 EXAMES COMPLEMENTARES:
 
@@ -9920,15 +9919,15 @@ _Texto da figura:_
 
 *ALTERAÇÕES ST:
 
-• infradesnivelamento ST
+- infradesnivelamento ST
 
-• onda T com duração acentuada
+- onda T com duração acentuada
 
-• onda U proeminente
+- onda U proeminente
 
-• BAV I - II grau
+- BAV I - II grau
 
-• arritmias
+- arritmias
 
 <!-- página 229 do PDF -->
 
@@ -10092,8 +10091,8 @@ _Texto da figura:_
 - Cálcio sérico < 7mg/dl ou Cálcio ionizado < 3-3,5
 - Assintomático ou pouco Sintomático
 - Sintomáticos (Tetania ou Convulsões)
-- • Fazer Gluconaco de Cálcio a 10% 4ml/Kg/dia • Manter por 24 a 48 horas
-- • “Push” de Gluconaco de cálcio 10% 2ml/Kg ev lentamente • Monitorização cardíaca • Manutenção 4ml/Kg/dia
+- Fazer Gluconaco de Cálcio a 10% 4ml/Kg/dia • Manter por 24 a 48 horas
+- “Push” de Gluconaco de cálcio 10% 2ml/Kg ev lentamente • Monitorização cardíaca • Manutenção 4ml/Kg/dia
 
 ### HIPOCALCEMIA NO RECÉM NASCIDO (RN)
 

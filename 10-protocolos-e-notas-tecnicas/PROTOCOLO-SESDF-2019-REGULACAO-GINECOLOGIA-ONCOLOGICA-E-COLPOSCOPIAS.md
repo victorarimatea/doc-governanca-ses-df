@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — listado pela CPPAS na página \
 arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-GINECOLOGIA-ONCOLOGICA-E-COLPOSCOPIAS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/7dd7102c-84ed-3850-43f6-ba697dbc39ea"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-oncologica, apoio-diagnostico]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 10 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-REGULACAO-GINECOLOGIA-ONCOLOGICA-E-COLPOSCOPIAS.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/7dd7102c-84ed-3850-43f6-ba697dbc39ea |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** título da capa reunido numa linha; subtítulos 1. e 1.1 a 1.3 marcados; lista de CID-10 separada em um código por linha; continuações de itens de lista e de referências reunidas ao item.
 - **Fidelidade:** erros do original mantidos, como "BUSCADA LITERATURA", "Ginecology", "altamentes", "altograu", "progres são", "cirúgica" e "confirmado por biópsia" no item V da prioridade vermelha.
 - **Conferência palavra a palavra:** 1.724 palavras no PDF (sem o rodapé repetido) e na transcrição (sem os textos das figuras); nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 8 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 8 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 1.947 palavras antes e 1.947 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -223,11 +224,11 @@ II. Massas pélvicas fixas ou nodulares palpáveis ao exame clínico ou massas a
 
 OBS:
 
-• Outras massas anexiais que não se enquadram nestes critérios deverão ser encaminhadas ao Ambulatório de Cirurgia Ginecológica ou outro especialista e este, caso ache necessário, encaminhará ao Ambulatório de Ginecologia Oncológica;
+- Outras massas anexiais que não se enquadram nestes critérios deverão ser encaminhadas ao Ambulatório de Cirurgia Ginecológica ou outro especialista e este, caso ache necessário, encaminhará ao Ambulatório de Ginecologia Oncológica;
 
-• Sangramentos uterinos anormais deverão ser encaminhados ao Ambulatório de Cirurgia Ginecológica / Histeroscopia, conforme Protocolo de SUA – Sangramento Uterino Anormal – da Ginecologia Geral;
+- Sangramentos uterinos anormais deverão ser encaminhados ao Ambulatório de Cirurgia Ginecológica / Histeroscopia, conforme Protocolo de SUA – Sangramento Uterino Anormal – da Ginecologia Geral;
 
-• Pacientes avaliadas por outras especialidades médicas que necessitem avaliação oncoginecológica deverão embasar a solicitação e, caso o médico regulador julgue procedente, poderá prosseguir a marcação.
+- Pacientes avaliadas por outras especialidades médicas que necessitem avaliação oncoginecológica deverão embasar a solicitação e, caso o médico regulador julgue procedente, poderá prosseguir a marcação.
 
 - Conteúdo descritivo mínimo para o encaminhamento:
 
@@ -235,15 +236,15 @@ O encaminhamento se dará através do sistema de regulação SISREG III, e a pac
 
 A solicitação da consulta deverá conter obrigatoriamente:
 
-• Sinais e sintomas (tempo de evolução, outras informações relevantes);
+- Sinais e sintomas (tempo de evolução, outras informações relevantes);
 
-• Exame físico ginecológico (exame especular e toque vaginal);
+- Exame físico ginecológico (exame especular e toque vaginal);
 
-• Descrição da fase reprodutiva da mulher (menacme, perimenopausa ou pós-menopausa);
+- Descrição da fase reprodutiva da mulher (menacme, perimenopausa ou pós-menopausa);
 
-• Resultados dos exames com a data;
+- Resultados dos exames com a data;
 
-• Possíveis tratamentos já realizados.
+- Possíveis tratamentos já realizados.
 
 #### 8.1 Conduta Preventiva
 

@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — a CPPAS lista o protocolo entre
 arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIA-PLASTICA-OCULAR.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/3f1c39e5-d843-1645-5648-414b0b543461"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-hospitalar]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 8 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIA-PLASTICA-OCULAR.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/3f1c39e5-d843-1645-5648-414b0b543461 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -61,6 +61,7 @@ acesso: publico
 - **Tabela** do pré-operatório (Quadro clínico | Solicitar): em Markdown, com as quebras de linha das células unidas; a célula mesclada "Suspeita de exoftalmia" fica só na primeira das três linhas.
 - **Figuras:** 2 imagens guardadas, JPEG no formato original: o Fluxo 1 (página 6, `p006-figura-1.jpeg`, feito no Bizagi Modeler) e o Quadro 1 "Critérios de Classificação de Cirurgia de Plástica Ocular" (página 7, `p007-figura-2.jpeg`). Leitura visual feita: o fluxo em lista aninhada (o ramo da segunda decisão que leva a "Manter acompanhamento Ambulatorial" não tem rótulo na imagem; as caixas trazem "Avaliação do Padente" e "Avisar o padente", grafias do original) e o Quadro 1 em tabela (critérios por cor, iguais aos do item 6). O texto das figuras não entra na conferência. Nenhuma leitura pendente.
 - **Conferência palavra a palavra:** 1.403 palavras no PDF (sem o rodapé e os números de página) e 1.403 na transcrição, nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 4 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 4 "➢". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 1.779 palavras antes e 1.779 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -256,7 +257,7 @@ Atualmente a demanda por Cirurgia Oftalmológica tem aumentado, gerando grandes 
 
 Os pacientes encaminhados para realização da Consulta no Ambulatório de Plástica Ocular quando necessário serão encaminhados para fila Cirúrgica Eletiva da Plástica Ocular. E serão inseridos na Fila Eletiva de Cirurgia de acordo com os seguintes critérios:
 
-➢ Vermelho:
+- Vermelho:
 
 - Paciente com possibilidade de perda visual por lesão corneana por mal posicionamento dos cílios, pálpebras ou mal oclusão ocular, como nas paralisias por 7º par craniano ou ectrópio;
 
@@ -272,7 +273,7 @@ Os pacientes encaminhados para realização da Consulta no Ambulatório de Plás
 
 - Crianças com ptose congênita com comprometimento de eixo visual, com risco de ambliopia;
 
-➢ Amarelo:
+- Amarelo:
 
 - Pacientes com dacriocistite aguda de repetição que respondem bem antibioticoterapia sistêmica;
 
@@ -280,7 +281,7 @@ Os pacientes encaminhados para realização da Consulta no Ambulatório de Plás
 
 - Paciente com lagoftalmo por paralisia de Bell, que responde bem à oclusão com pomada ou gel noturno e lubrificantes oculares;
 
-➢ Verde:
+- Verde:
 
 - Pacientes com dermatocalase funcional;
 
@@ -292,7 +293,7 @@ Os pacientes encaminhados para realização da Consulta no Ambulatório de Plás
 
 - Pacientes com obstrução de pontos lacrimais superiores;
 
-➢ Pré Operatório Oftalmológico com validade de 01 ano:
+- Pré Operatório Oftalmológico com validade de 01 ano:
 
 | Quadro clínico | Solicitar |
 |---|---|

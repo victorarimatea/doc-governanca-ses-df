@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — a CPPAS o lista em \"Protocolos
 arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-CONSULTAS-UROLOGICAS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/870f6c1d-f374-00bd-dcea-62619b48f4bd"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-oncologica, atencao-hospitalar]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 14 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-REGULACAO-CONSULTAS-UROLOGICAS.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/870f6c1d-f374-00bd-dcea-62619b48f4bd |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -59,6 +59,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** linhas da seção 1.1, partidas na quebra de linha, reunidas; códigos do CID-10 colados na mesma linha separados; itens "•" colados separados; marcadores "➢" das classificações de prioridade (Wingdings U+F0D8 no PDF) restituídos; referências coladas separadas e referências partidas reunidas.
 - **Figuras:** 4 imagens guardadas em `assets/PROTOCOLO-SESDF-2019-REGULACAO-CONSULTAS-UROLOGICAS/`: p004-figura-1.png (Fluxo 1, regulação de atendimento na Urologia) e p011-figura-2 a p011-figura-4.jpeg (Quadros 1 a 3, critérios vermelho, amarelo, verde e azul), com o texto de cada uma transcrito por leitura visual abaixo da imagem.
 - **Conferência palavra a palavra:** 2.512 palavras na cópia de trabalho do PDF (sem o rodapé) e na transcrição, nenhuma faltando e nenhuma sobrando. O texto lido das figuras fica fora da conferência.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 22 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 19 "➢", 3 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.191 palavras antes e 3.191 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -219,7 +220,7 @@ Doença: Neoplasias Malignas – CID C60 a C68
 
 Pacientes com diagnóstico de neoplasia em trato geniturinário (lesões sólidas no trato geniturinário ou cisto renal com classificação de Bosniak 3 ou 4) devem ter preferência absoluta no encaminhamento ao urologista (PRIORIDADE VERMELHO), quando comparados com outras condições clínicas previstas nos protocolos.
 
-➢ Vermelho:
+- Vermelho:
 
 – Neoplasia Maligna do Pênis;
 
@@ -241,7 +242,7 @@ Pacientes com diagnóstico de neoplasia em trato geniturinário (lesões sólida
 
 Doença: Hiperplasia prostática benigna (HBP) – CID N40
 
-➢ Amarelo:
+- Amarelo:
 
 - Episódio de obstrução urinária aguda (retenção urinária) em paciente com hiperplasia prostática benigna, com ou sem uso de sonda vesical de demora, após avaliação de emergência;
 
@@ -253,13 +254,13 @@ Doença: Hiperplasia prostática benigna (HBP) – CID N40
 
 - HPB associado a hematúria macroscópica persistente;
 
-➢ Verde:
+- Verde:
 
 - Próstatas abaixo de 50 gramas e sintomas do trato urinário inferior (jato urinário fraco ou intermitente, esforço miccional, esvaziamento incompleto da bexiga, polaciúria, urgência, urge-incontinência, noctúria) refratários ao tratamento clínico otimizado (uso de medicamento alfa-bloqueador por pelo menos 30 dias em doses usuais, como doxazosina 4 mg/dia, mantendo IPSS > 7) – IPSS em anexo;
 
 - Próstatas acima de 50 gramas com sintomas miccionais moderados (IPSS> 7);
 
-➢ Azul:
+- Azul:
 
 - Pacientes com próstata maior que 50 g, com sintomas leves do trato urinário inferior (IPSS < 8);
 
@@ -287,11 +288,11 @@ Faixa de idade para solicitação de PSA conforme concordância com o paciente:
 
 - Paciente entre 45 e 75 anos de idade, com fatores de risco associados, como raça negra, obesidade ou história familiar de câncer de próstata;
 
-➢ Vermelho:
+- Vermelho:
 
 - Neoplasia maligna da próstata diagnosticada;
 
-➢ Amarelo:
+- Amarelo:
 
 - Suspeita clínica (toque retal suspeito com nódulo, endurecimento ou assimetria);
 
@@ -309,11 +310,11 @@ Conteúdo descritivo mínimo que o encaminhamento deve ter:
 
 Doença: Patologias escrotais benignas – Hidrocele (CID: N43), varicocele (CID: I86.1), cistos de cordão e epidídimo (CID N43; N51)
 
-➢ Verde:
+- Verde:
 
 - Patologias escrotais benignas sintomáticas;
 
-➢ Azul:
+- Azul:
 
 - Patologias escrotais benignas assintomáticas;
 
@@ -327,13 +328,13 @@ Conteúdo descritivo mínimo que o encaminhamento deve ter:
 
 Doença: Disfunção sexual masculina (CID: F52)
 
-➢ Verde:
+- Verde:
 
 - Disfunção erétil em paciente acima de 40 anos;
 
 - Suspeita ou diagnóstico de hipogonadismo (testosterona total abaixo de 350 ng/dl);
 
-➢ Azul
+- Azul
 
 - Disfunção erétil em pacientes abaixo de 40 anos;
 
@@ -359,13 +360,13 @@ Doença: Litíase urinária (CID: N20; N21)
 
 A Nota Técnica SEI-GDF n.º 7/2019 - SES/SAIS/CATES/DUAEC/GESCIR - Fluxo de Encaminhamento de Pacientes com Litíase Urinária atendidos nos Serviços de Urgência da Rede Pública de Saúde do Distrito Federal, descreve as formas de conduta e fluxo desta patologia em caráter de urgência (pacientes com sinais de gravidade – verificar Nota Técnica). Para os pacientes SEM sinais de gravidade, o encaminhamento para a consulta em Urologia segue os seguintes parâmetros:
 
-➢ Vermelho:
+- Vermelho:
 
 - Cálculo ureteral maior que 10 mm, sem sinais de gravidade;
 
 - Cálculo ureteral menor que 10 mm, sem sinais de gravidade, após prescrição de terapia clínico-expulsiva (doxazosina 4 mg/dia);
 
-➢ Amarelo:
+- Amarelo:
 
 - Cálculo vesical;
 
@@ -373,7 +374,7 @@ A Nota Técnica SEI-GDF n.º 7/2019 - SES/SAIS/CATES/DUAEC/GESCIR - Fluxo de Enc
 
 - Cálculo renal assintomático maior ou igual a 10 mm;
 
-➢ Verde:
+- Verde:
 
 - Cálculo renal assintomático menor que 10 mm;
 
@@ -391,17 +392,17 @@ Conteúdo descritivo mínimo que o encaminhamento deve ter:
 
 Doença: Cistos renais (N28.1)
 
-➢ Vermelho:
+- Vermelho:
 
 - Cistos renais com alterações sugestivas de malignidade (achados ecográficos como paredes espessas e irregulares, septações, calcificações ou resultado de tomografia com classificação de Bosniak maior ou igual a 3);
 
-➢ Amarelo:
+- Amarelo:
 
 - Cistos renais com classificação de Bosniak 2F);
 
 - Cistos renais simples sintomáticos (dor lombar, hematúria persistente, obstrução de via urinária);
 
-➢ Verde:
+- Verde:
 
 - Cistos do tipo Bosniak 2;
 
@@ -415,15 +416,15 @@ Conteúdo descritivo mínimo que o encaminhamento deve ter:
 
 Doença: Hematúria (CID: R31; N02)
 
-➢ Vermelho:
+- Vermelho:
 
 - Hematúria macroscópica em paciente acima de 50 anos, excluída etiologia por hiperplasia prostática benigna (HPB);
 
-➢ Amarelo:
+- Amarelo:
 
 - Hematúria macroscópica persistente, em pacientes abaixo de 50 anos;
 
-➢ Verde:
+- Verde:
 
 - Hematúria microscópica persistente (confirmada em dois exames de EAS/Urina tipo 1, com 8 semanas de intervalo entre os mesmos e pesquisa de hemácias dismórficas n egativa), independente da taxa de filtração glomerular;
 
@@ -504,11 +505,11 @@ Não se aplica.
 
 ### 9- Benefícios Esperados
 
-• Equidade no atendimento baseada na classificação de risco;
+- Equidade no atendimento baseada na classificação de risco;
 
-• Redução da fila de espera para consulta na urologia para casos de maior prioridade;
+- Redução da fila de espera para consulta na urologia para casos de maior prioridade;
 
-• Instrumentalizar os médicos reguladores quanto às solicitações de consultas de urologia.
+- Instrumentalizar os médicos reguladores quanto às solicitações de consultas de urologia.
 
 ### 10- Monitorização
 

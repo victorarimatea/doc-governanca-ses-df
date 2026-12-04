@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 10/12/2025 a 10/12/2027 na lista de
 arquivo_original: "PROTOCOLO-SESDF-2025-SUGAMADEX-REVERSOR-BLOQUEADOR-NEUROMUSCULAR.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/17-09-2026_protocolo-para-o-uso-do-sugamadex-como-reversor-de-bloqueador-neuromuscular-em-anestesia-1-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [atencao-hospitalar, assistencia-farmaceutica, seguranca-do-paciente]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 13 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-SUGAMADEX-REVERSOR-BLOQUEADOR-NEUROMUSCULAR.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/17-09-2026_protocolo-para-o-uso-do-sugamadex-como-reversor-de-bloqueador-neuromuscular-em-anestesia-1-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista de abreviaturas separada em uma linha por sigla (EV, KG e MG; PTC e TOF estão na mesma linha no PDF), com a sigla em negrito como no original; chamadas de nota "simples⁶", "40-50mmHg¹²" e "sugamadex.⁵", que o extrator deixou coladas como texto comum, convertidas em sobrescrito (conferidas contra o corpo 7 pt do PDF; "pacientes5" e "PTC1" estão em corpo normal no PDF e ficaram como estão); referências bibliográficas reunidas por número (1 a 12), com o endereço da referência 4, partido pela justificação, reunido ("medicacao-nova").
 - **Fidelidade:** erros do original mantidos, como "Os relaxantes despolarizantes como rocurônio e vecurônio", "injetável100", "neurosmuscular", "7de junho", "emMicrosoft Word", "Ver Med Minas Gerais", "Pacientes submetidas", o item "adespolarizante," separado do anterior e a referência ao "Protocolo de Acesso por Região de Saúde" no indicador 13.1.
 - **Conferência palavra a palavra:** 2.562 palavras no PDF (sem o rodapé retirado) e na transcrição (sem marcadores e sem os destinos das âncoras do Sumário), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 9 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 8 "•", 1 "●". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 2.617 palavras antes e 2.617 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -182,23 +183,23 @@ O exame clínico pode não ser adequado a avaliação da profundidade do bloquei
 
 ### 6- CRITÉRIOS DE INCLUSÃO
 
-• Pacientes submetidas a anestesia geral nos quais foi utilizado bloqueador neuromuscular
+- Pacientes submetidas a anestesia geral nos quais foi utilizado bloqueador neuromuscular
 
-• adespolarizante,
+- adespolarizante,
 
-• casos onde os efeitos colaterais do uso da neostigmina associada a atropina (ou seus similares) apresentarem um risco para o paciente⁸,
+- casos onde os efeitos colaterais do uso da neostigmina associada a atropina (ou seus similares) apresentarem um risco para o paciente⁸,
 
-• curarização residual,⁶
+- curarização residual,⁶
 
-• extrema urgência, como situações “não-intubo, não-ventilo”,⁸
+- extrema urgência, como situações “não-intubo, não-ventilo”,⁸
 
-• uso adulto e pediátrico, acima dos 2 anos de idade¹².
+- uso adulto e pediátrico, acima dos 2 anos de idade¹².
 
 ### 7- CRITÉRIOS DE EXCLUSÃO
 
-• Reação alérgica conhecida ao fármaco,
+- Reação alérgica conhecida ao fármaco,
 
-• quando não houver necessidade de reversão do bloqueio neuromuscular evidenciado pela monitorização realizada (estimulador de nervos periféricos).
+- quando não houver necessidade de reversão do bloqueio neuromuscular evidenciado pela monitorização realizada (estimulador de nervos periféricos).
 
 Caso seja necessário novo bloqueio (sugere-se o uso dos bloqueadores neuromusculares esteroides somente após 24 horas)⁶.
 
@@ -326,7 +327,7 @@ O TCI deste protocolo se insere no termo comum aos procedimentos anestésicos ha
 
 ### ELABORADORA:
 
-● Lucila Annie Baldiotti Farias, RTD-Anestesiologia/GESCIR/DUAEC/CATES/SAIS
+- Lucila Annie Baldiotti Farias, RTD-Anestesiologia/GESCIR/DUAEC/CATES/SAIS
 
 ---
 

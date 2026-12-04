@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 19/11/2025 a 19/11/2029 na lista de
 arquivo_original: "MANUAL-SESDF-2025-ACOMPANHAMENTO-PSICOEDUCATIVO-APS-PRIVADOS-DE-LIBERDADE.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-de-acompanhamento-psicoeducativo-violencia-sexual-1-"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [saude-mental, direitos-dos-usuarios-e-equidade]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 36 |
 | Nome do Arquivo Original | MANUAL-SESDF-2025-ACOMPANHAMENTO-PSICOEDUCATIVO-APS-PRIVADOS-DE-LIBERDADE.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/manual-de-acompanhamento-psicoeducativo-violencia-sexual-1- |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** capa e página 2 (dirigentes da SES-DF) separadas em uma linha por item; lista de abreviaturas em uma linha por sigla; título do item 2.5, partido em duas linhas, reunido; parágrafos e itens de lista partidos no meio da frase (linha seguinte começando por minúscula) reunidos; o trecho "– VEP/TJDFT, bem como…" no alto da página 8 reunido ao parágrafo da página 7; listas de elaboradores, colaboradores e revisores em uma linha por pessoa; referências coladas ("…aZNlgYbOhms MINISTERIO DEL INTERIOR", "…idNoticia=168> RIBEIRO", "…dez. 2006. SCHREINER") separadas e referências partidas (ECPAT, PSIQWEB) reunidas; "b) Recursos necessários" do item 2.6.5 separado do parágrafo seguinte.
 - **Fidelidade:** erros do original mantidos, como "Librany", "população- alvo", "uma uma abordagem", "concientização", "Simone kathia de Souza" (p. 2), "Maria Cristina Vidal Cardosol" e "Art. 225 Art. 228" sem o parêntese no Anexo II.
 - **Conferência palavra a palavra:** 8.106 palavras no PDF (sem o rodapé retirado) e 8.099 na transcrição (sem marcadores, links de imagem, texto de figura e destinos das âncoras), contadas separando letras de algarismos; 7 faltando e nenhuma sobrando: as 7 ocorrências de "o", marcador de lista de segundo nível em Courier New no PDF, escritas como "◦".
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 33 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 26 "•", 7 "◦". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 8.829 palavras antes e 8.829 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -328,51 +329,51 @@ O acompanhamento do(a) custodiado(a) poderá ser realizado a partir do manejo de
 
 a) Planejamento para os Grupos Psicoeducativos:
 
-• O pedido de ofício (VEP/TJDFT e/ou MPDFT) é protocolado pela Direção do Presídio com a solicitação de inclusão do(a) custodiado(a) em acompanhamento psicoeducativo, ou a pedido do Centro de Observação, ou demanda espontânea para as equipes de saúde;
+- O pedido de ofício (VEP/TJDFT e/ou MPDFT) é protocolado pela Direção do Presídio com a solicitação de inclusão do(a) custodiado(a) em acompanhamento psicoeducativo, ou a pedido do Centro de Observação, ou demanda espontânea para as equipes de saúde;
 
-• A UBSP solicita à Gerência de Assistência ao Interno - GEAIT da SEAPE/DF para consultar a sentença criminal que descreve os fatos relacionados ao crime, necessários para a equipe conhecer o contexto da condenação, caso tais informações não estejam disponibilizadas;
+- A UBSP solicita à Gerência de Assistência ao Interno - GEAIT da SEAPE/DF para consultar a sentença criminal que descreve os fatos relacionados ao crime, necessários para a equipe conhecer o contexto da condenação, caso tais informações não estejam disponibilizadas;
 
-• A equipe de saúde realiza entrevista inicial individual para levantamento das características individuais do(a) custodiado(a), conforme os critérios de inclusão no Grupo (em lista de espera);
+- A equipe de saúde realiza entrevista inicial individual para levantamento das características individuais do(a) custodiado(a), conforme os critérios de inclusão no Grupo (em lista de espera);
 
-• Após avaliados os critérios de inclusão, o(a) custodiado(a) deve ser acompanhado(a) durante os encontros em grupo ou individuais de cada Nível:
+- Após avaliados os critérios de inclusão, o(a) custodiado(a) deve ser acompanhado(a) durante os encontros em grupo ou individuais de cada Nível:
 
-◦ Grupo Nível 1 (promover a conscientização e auto responsabilização em relação ao crime sexual);
+  - Grupo Nível 1 (promover a conscientização e auto responsabilização em relação ao crime sexual);
 
-◦ Grupo Nível 2 (prevenção de recaídas e construção de estratégias de autocontrole).
+  - Grupo Nível 2 (prevenção de recaídas e construção de estratégias de autocontrole).
 
-• Poderá ser realizada uma entrevista final individual para verificar a existência de dúvidas e sanar as que porventura tenham persistido junto ao(a) custodiado(a);
+- Poderá ser realizada uma entrevista final individual para verificar a existência de dúvidas e sanar as que porventura tenham persistido junto ao(a) custodiado(a);
 
-• Confeccionar e emitir comprovante de participação ao final do grupo, para ser encaminhado via Sistema Eletrônico de Informação - SEI à respectiva GEAIT/SEAPE que será responsável por responder à VEP/TJDFT e MPDFT;
+- Confeccionar e emitir comprovante de participação ao final do grupo, para ser encaminhado via Sistema Eletrônico de Informação - SEI à respectiva GEAIT/SEAPE que será responsável por responder à VEP/TJDFT e MPDFT;
 
-• Acolhimento/contato com os familiares durante ou após o término do último encontro (de cada Nível) com os(as) custodiados(as). O contato visa o acolhimento por meio da escuta empática, esclarecendo sobre o trabalho do grupo psicoeducativo, bem como, identificar situações de risco ou de vulnerabilidade, socializar informações sobre os serviços de saúde e da rede de apoio e realizar os encaminhamentos necessários (Anexo III);
+- Acolhimento/contato com os familiares durante ou após o término do último encontro (de cada Nível) com os(as) custodiados(as). O contato visa o acolhimento por meio da escuta empática, esclarecendo sobre o trabalho do grupo psicoeducativo, bem como, identificar situações de risco ou de vulnerabilidade, socializar informações sobre os serviços de saúde e da rede de apoio e realizar os encaminhamentos necessários (Anexo III);
 
-• Havendo necessidade, a discussão de caso pela equipe de saúde prisional se fará a partir das informações contidas nas entrevistas individuais (Anexo II e III), do contato com as famílias e dos encaminhamentos do Sistema de Justiça.
+- Havendo necessidade, a discussão de caso pela equipe de saúde prisional se fará a partir das informações contidas nas entrevistas individuais (Anexo II e III), do contato com as famílias e dos encaminhamentos do Sistema de Justiça.
 
 b) Temáticas:
 
-• Os temas envolvem a interseccionalidade de gênero e suas relações com os atos de violência; a importância da consciência e autoresponsabilização quanto as próprias escolhas e violência praticada; A importância do autocuidado em saúde e sua relação com o desenvolvimento de uma sexualidade saudável; compreensão do significado de crime sexual relacionado às legislações vigentes.
+- Os temas envolvem a interseccionalidade de gênero e suas relações com os atos de violência; a importância da consciência e autoresponsabilização quanto as próprias escolhas e violência praticada; A importância do autocuidado em saúde e sua relação com o desenvolvimento de uma sexualidade saudável; compreensão do significado de crime sexual relacionado às legislações vigentes.
 
-• O primeiro contato da PPL com o tema ocorre no Nível 1 que aborda os seguintes temas:
+- O primeiro contato da PPL com o tema ocorre no Nível 1 que aborda os seguintes temas:
 
-◦ Primeiro encontro: Sexualidade e Identificação dos atos de violência;
+  - Primeiro encontro: Sexualidade e Identificação dos atos de violência;
 
-◦ Segundo Encontro: Compreensão dos ciclos de violências e seus determinantes - questões culturais e a interseccionalidade de gênero;
+  - Segundo Encontro: Compreensão dos ciclos de violências e seus determinantes - questões culturais e a interseccionalidade de gênero;
 
-◦ Terceiro Encontro: Autocuidado e Sexualidade Saudável;
+  - Terceiro Encontro: Autocuidado e Sexualidade Saudável;
 
-◦ Quarto Encontro: Autoconhecimento como estratégia de autocontrole (Tema Crenças individuais/sociais associadas ao comportamento sexual);
+  - Quarto Encontro: Autoconhecimento como estratégia de autocontrole (Tema Crenças individuais/sociais associadas ao comportamento sexual);
 
-◦ Quinto Encontro: Empatia como estratégia de autocontrole.
+  - Quinto Encontro: Empatia como estratégia de autocontrole.
 
-• Os temas podem ser explorados em mais de um encontro, ou serem manejados conforme as características do grupo. Recomenda-se que o Nível 1 seja realizado entre 5 a 10 encontros.
+- Os temas podem ser explorados em mais de um encontro, ou serem manejados conforme as características do grupo. Recomenda-se que o Nível 1 seja realizado entre 5 a 10 encontros.
 
-• O segundo momento de atendimento em grupo com o tema da sexualidade é denominado Nível 2. Recomenda-se que esse atendimento seja realizado entre 4 e 6 encontros. O principal tema abordado no Nível 2 é a prevenção de recaídas e as estratégias de autocontrole. Esse nível é conduzido quando a PPL (Pessoa Privada de Liberdade) progrediu para o regime semiaberto. Este nível ocorre apenas no CIR.
+- O segundo momento de atendimento em grupo com o tema da sexualidade é denominado Nível 2. Recomenda-se que esse atendimento seja realizado entre 4 e 6 encontros. O principal tema abordado no Nível 2 é a prevenção de recaídas e as estratégias de autocontrole. Esse nível é conduzido quando a PPL (Pessoa Privada de Liberdade) progrediu para o regime semiaberto. Este nível ocorre apenas no CIR.
 
 c) Recursos necessários
 
-• Para realização dos grupos com os custodiados, são necessárias condições mínimas de atendimento nos espaços previstos (item 2.5.2), tais como: lugar para sentar, com cadeiras em quantidade suficiente aos participantes do grupo e aos profissionais; quadro branco; instalação de aparelho audiovisual (TV) ou projetor; tempo disponível de escolta; e possibilidade de contato visual com todo o grupo.
+- Para realização dos grupos com os custodiados, são necessárias condições mínimas de atendimento nos espaços previstos (item 2.5.2), tais como: lugar para sentar, com cadeiras em quantidade suficiente aos participantes do grupo e aos profissionais; quadro branco; instalação de aparelho audiovisual (TV) ou projetor; tempo disponível de escolta; e possibilidade de contato visual com todo o grupo.
 
-• Destaca-se a importância de proporcionar às equipes multiprofissionais uma Supervisão Técnica em parceria com acadêmicos ou especialistas das áreas técnicas da SES/DF responsáveis pela temática da violência. Isso cria uma oportunidade para que os profissionais possam esclarecer dúvidas sobre as técnicas de grupo, refletir sobre o vínculo terapêutico e avaliar o impacto desse atendimento aos profissionais responsáveis pela condução dos atendimentos.
+- Destaca-se a importância de proporcionar às equipes multiprofissionais uma Supervisão Técnica em parceria com acadêmicos ou especialistas das áreas técnicas da SES/DF responsáveis pela temática da violência. Isso cria uma oportunidade para que os profissionais possam esclarecer dúvidas sobre as técnicas de grupo, refletir sobre o vínculo terapêutico e avaliar o impacto desse atendimento aos profissionais responsáveis pela condução dos atendimentos.
 
 ##### 2.5.6. RECOMENDAÇÕES /OBSERVAÇÕES PARA A CONTINUIDADE DO CUIDADO
 
@@ -438,19 +439,19 @@ d) Embora ainda existam visões e representações diversas que atuam como obst�
 
 As habilidades recomendadas são semelhantes às ações terapêuticas que podem ser realizadas por todos os profissionais da atenção primária, nos mais diversos dispositivos de cuidado (Brasil, 2013):
 
-• Proporcionar ao usuário um momento para pensar/refletir;
+- Proporcionar ao usuário um momento para pensar/refletir;
 
-• Exercer boa comunicação;
+- Exercer boa comunicação;
 
-• Exercitar a habilidade da empatia;
+- Exercitar a habilidade da empatia;
 
-• Lembrar-se de escutar o que o usuário precisa dizer;
+- Lembrar-se de escutar o que o usuário precisa dizer;
 
-• Acolher o usuário e suas queixas emocionais como legítimas;
+- Acolher o usuário e suas queixas emocionais como legítimas;
 
-• Oferecer suporte na medida certa; uma medida que não torne o usuário dependente e nem gera no profissional uma sobrecarga;
+- Oferecer suporte na medida certa; uma medida que não torne o usuário dependente e nem gera no profissional uma sobrecarga;
 
-• Reconhecer os modelos de entendimento do usuário.
+- Reconhecer os modelos de entendimento do usuário.
 
 Ademais, o profissional de saúde prisional deve estimular uma visão de saúde e cuidado integral humanizada e não punitivista, repressora ou jurídico-legalista.
 
@@ -460,15 +461,15 @@ Por fim, o profissional deve ter compromisso com o aperfeiçoamento profissional
 
 ##### 2.7.1 CARACTERÍSTICAS DESEJÁVEIS NO CONTATO COM OS FAMILIARES
 
-• Predomínio de uma visão de saúde integral não punitivista, repressora ou jurídico legalista, para uma uma abordagem familiar e comunitária na perspectiva da defesa e garantia de direitos (LERMEN, 2015);
+- Predomínio de uma visão de saúde integral não punitivista, repressora ou jurídico legalista, para uma uma abordagem familiar e comunitária na perspectiva da defesa e garantia de direitos (LERMEN, 2015);
 
-• Manter o senso ético (não emitir próprios valores ou julgamentos) e o sigilo;
+- Manter o senso ético (não emitir próprios valores ou julgamentos) e o sigilo;
 
-• Ser paciente e manter-se atento às falas e manifestações dos familiares, para dirimir dúvidas e questionamentos;
+- Ser paciente e manter-se atento às falas e manifestações dos familiares, para dirimir dúvidas e questionamentos;
 
-• Capacidade de identificar os determinantes sociais para encaminhamento à rede intersetorial ou continuidade do cuidado em saúde aos serviços especializados;
+- Capacidade de identificar os determinantes sociais para encaminhamento à rede intersetorial ou continuidade do cuidado em saúde aos serviços especializados;
 
-• Manter linguagem acessível ao conhecimento da população-alvo (CFESS, 2010).
+- Manter linguagem acessível ao conhecimento da população-alvo (CFESS, 2010).
 
 #### 2.8 MONITORIZAÇÃO
 

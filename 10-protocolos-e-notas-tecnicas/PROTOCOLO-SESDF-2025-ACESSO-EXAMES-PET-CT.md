@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 21/01/2025 a 21/01/2027 informada p
 arquivo_original: "PROTOCOLO-SESDF-2025-ACESSO-EXAMES-PET-CT.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-acesso-aos-exames-de-pet-ct-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, apoio-diagnostico, atencao-oncologica, carteira-de-servicos]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 21 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-ACESSO-EXAMES-PET-CT.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-de-acesso-aos-exames-de-pet-ct-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** Lista de Abreviaturas separada em um item por linha (as entradas "CEA", "SISREG" e "SES", que no PDF correm em três linhas sem quebra entre elas, ficaram em três itens); bases de dados do item 1.1 separadas; "FDG-¹⁸F" do item 5.1 reunido; título do item 5.2.1 reunido; "OBSERVAÇÃO" separada do item d.2; itens a. a m. da priorização de risco separados (o extrator os juntou num só parágrafo) com as continuações de linha reunidas; continuações de itens de lista e de referências reunidas ao item.
 - **Fidelidade:** grafias do original mantidas, como "Área(s): DUAEC/GEDIAG)", "Agência Nacional de Saúde" (ANS), "SECTIS/MS" no item 1.3, "ítem 5", "PET INTERIN", "Nuclear Medicin", "Juríridico" e "NUMEM" (Figura 2), as palavras partidas por hífen no meio da linha ("potencial- mente", "lin- fonodo", "esclarecedo- res", "pri- mário") e no fim da linha ("di-agnosticado", "res-sonância", "conven-cionais", "car-cinoma", "ade-quadamente"), e a referência 4, que reúne duas obras.
 - **Conferência palavra a palavra:** 4.534 palavras no PDF (sem o rodapé repetido e sua variante da p. 19) e 4.532 na transcrição (sem os textos das figuras); 4 faltando e 2 sobrando, todas explicadas: as chamadas de nota "1" (depois de "terapêutico", p. 4) e "2" (depois de "então", p. 4), separadas por espaço no PDF, foram convertidas em sobrescrito colado à palavra ("terapêutico¹", "então²"), o que conta como "terapêutico1" e "então2".
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 8 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 8 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 5.005 palavras antes e 5.005 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -206,7 +207,7 @@ Diante disso, este protocolo tem os seguintes objetivos:
 
 #### 4.1 Indicações para realização de PET/CT segundo o Rol de Procedimentos e eventos em saúde de 2021 (ANS):
 
-• CIDs definidos na Tabela SIGTAP/SUS - de acordo com a Portaria número 1.340 de 1º de dezembro de 2014
+- CIDs definidos na Tabela SIGTAP/SUS - de acordo com a Portaria número 1.340 de 1º de dezembro de 2014
 
 - para procedimentos em pacientes com diagnóstico de Câncer de Pulmão, no estadiamento clínico do câncer de pulmão de células não pequenas potencialmente ressecável:
 
@@ -218,7 +219,7 @@ Diante disso, este protocolo tem os seguintes objetivos:
 
 - C34.3 Neoplasia maligna do lobo inferior, brônquio ou pulmão
 
-• CIDs definidos na Tabela SIGTAP/SUS - de acordo com a Portaria número 1.340 de 1º de dezembro de 2014 - para procedimentos em pacientes com diagnóstico de Linfomas, para o estadiamento e avaliação da resposta ao tratamento de linfomas de Hodgkin e não-Hodgkin:
+- CIDs definidos na Tabela SIGTAP/SUS - de acordo com a Portaria número 1.340 de 1º de dezembro de 2014 - para procedimentos em pacientes com diagnóstico de Linfomas, para o estadiamento e avaliação da resposta ao tratamento de linfomas de Hodgkin e não-Hodgkin:
 
 - C81.0 Doença de Hodgkin, predominância linfocítica
 
@@ -280,7 +281,7 @@ Diante disso, este protocolo tem os seguintes objetivos:
 
 - C88.9 Doença imunoproliferativa maligna, não especificada
 
-• CIDs definidos na Tabela SIGTAP/SUS - de acordo com a Portaria número 1.340 de 1º de dezembro de 2014 - para procedimentos em pacientes com diagnóstico de Câncer Colorretal, para a detecção de metástase(s) exclusivamente hepática(s) e potencialmente ressecável(eis) de câncer colorretal:
+- CIDs definidos na Tabela SIGTAP/SUS - de acordo com a Portaria número 1.340 de 1º de dezembro de 2014 - para procedimentos em pacientes com diagnóstico de Câncer Colorretal, para a detecção de metástase(s) exclusivamente hepática(s) e potencialmente ressecável(eis) de câncer colorretal:
 
 - C18.0 Neoplasia maligna do ceco
 
@@ -304,11 +305,11 @@ Diante disso, este protocolo tem os seguintes objetivos:
 
 - C20 Neoplasia maligna do reto
 
-• CIDs para avaliação de nódulo pulmonar solitário:
+- CIDs para avaliação de nódulo pulmonar solitário:
 
 - R91 Achados anormais, de exames para diagnóstico por imagem, do pulmão.
 
-• CIDs para procedimentos em pacientes com diagnóstico de câncer de mama metastático:
+- CIDs para procedimentos em pacientes com diagnóstico de câncer de mama metastático:
 
 - C50.0 Neoplasia maligna do mamilo e aréola
 
@@ -328,7 +329,7 @@ Diante disso, este protocolo tem os seguintes objetivos:
 
 - C50.9 Neoplasia maligna da mama, não especificada
 
-• CIDs para procedimentos em pacientes portadores de câncer de cabeça e pescoço:
+- CIDs para procedimentos em pacientes portadores de câncer de cabeça e pescoço:
 
 - C76.0 Neoplasia maligna da cabeça, face e pescoço
 
@@ -472,7 +473,7 @@ Diante disso, este protocolo tem os seguintes objetivos:
 
 - C32.9 Neoplasia maligna da laringe, não especificada
 
-• CIDs para procedimentos em pacientes com diagnóstico de melanoma:
+- CIDs para procedimentos em pacientes com diagnóstico de melanoma:
 
 - C43.0 Melanoma maligno do lábio
 
@@ -494,7 +495,7 @@ Diante disso, este protocolo tem os seguintes objetivos:
 
 - C43.9 Melanoma maligno de pele, não especificada
 
-• CIDs para procedimentos em pacientes com diagnóstico de câncer de esôfago “localmente avançado”:
+- CIDs para procedimentos em pacientes com diagnóstico de câncer de esôfago “localmente avançado”:
 
 - C15.0 Neoplasia maligna da porção cervical do esôfago (esôfago cervical)
 

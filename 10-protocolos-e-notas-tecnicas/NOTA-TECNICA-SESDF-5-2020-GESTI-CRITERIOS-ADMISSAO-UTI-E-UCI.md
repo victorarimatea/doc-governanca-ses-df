@@ -11,7 +11,7 @@ status_documental: "Vigente — sem prazo de validade declarado (os critérios d
 arquivo_original: "NOTA-TECNICA-SESDF-5-2020-GESTI-CRITERIOS-ADMISSAO-UTI-E-UCI.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/52d0c183-47e0-efd4-6eba-9848f9e2eeed"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [terapia-intensiva, regulacao-do-acesso, transferencias-e-capacidade]
 subtemas: [acesso-em-urgencia-e-internacao, gestao-de-leitos-e-fluxo-interno]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 23 |
 | Nome do Arquivo Original | NOTA-TECNICA-SESDF-5-2020-GESTI-CRITERIOS-ADMISSAO-UTI-E-UCI.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/52d0c183-47e0-efd4-6eba-9848f9e2eeed |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** o ASSUNTO, partido em três linhas, reunido; dois títulos que o extrator colou ao parágrafo seguinte na quebra de página ("…PRIORIDADE 1 E 2" e "PRIORIDADE 1:"; "…PRIORIDADE 3 E 4" e "São considerados…") e o rótulo "NEUROLÓGICA", colado a "Demência grave…", separados; marcação dos títulos.
 - **Fidelidade:** frases partidas em dois parágrafos no próprio original foram mantidas assim (ex.: "…e/ou dor" / "torácica persistente;", "…atividades de vida diária com" / "complicações agudas."), assim como o item de lista "perspectiva terapêutica." separado do anterior e grafias como "possiblidade", "instalibildade", "combaixa", "avida", "raqueostomizado", "toillete", "Pterigin", "Polidacctilia", "Displasiatanatofórica", "Osteogêmese" e "O Resolução".
 - **Conferência palavra a palavra:** 7.308 palavras no PDF (sem o cabeçalho e o rodapé de impressão) e na transcrição; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 3 parágrafos partidos no meio da frase (quebra de página, de coluna ou recuo pendente) unidos ao anterior, cada um conferido no contexto. Feita com edição à mão. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 7.311 palavras antes e 7.311 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). Conferida também contra o PDF (baixado da `00-entrada` em 04/12/2026, SHA-256 igual ao registrado acima), com cabeçalho e rodapé de impressão descontados e ligaduras desfeitas dos dois lados: 7.308 palavras no PDF e na transcrição, nenhuma faltando e nenhuma sobrando.
 
 ---
 
@@ -522,9 +523,7 @@ insuficiência cardíaca congestiva aguda com insuficiência respiratória e/ou 
 
 emergências hipertensivas sem estabilização à conduta inicial;
 
-angina instável complicada com arritmias e/ou instabilidade hemodinâmica e/ou dor
-
-torácica persistente;
+angina instável complicada com arritmias e/ou instabilidade hemodinâmica e/ou dor torácica persistente;
 
 parada cardiorrespiratória pós-reanimação com ou sem indicação de hipotermia terapêutica em paciente sem presença de doença terminal ou irreversível;
 
@@ -990,15 +989,11 @@ Danos graves irreversíveis do cérebro;
 
 morte encefálica de não doadores de órgãos;
 
-demência grave totalmente dependente para atividades de vida diária com
-
-complicações agudas.
+demência grave totalmente dependente para atividades de vida diária com complicações agudas.
 
 ONCOLÓGICAS E HEMATOLÓGICAS
 
-Neoplasias sem possibilidade de tratamento modificador de doença com
-
-complicações agudas irreversíveis.
+Neoplasias sem possibilidade de tratamento modificador de doença com complicações agudas irreversíveis.
 
 OUTRAS
 

@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 30/05/2025 a 30/05/2027 informada p
 arquivo_original: "PROTOCOLO-SESDF-2025-REGULACAO-ACESSO-VASCULAR-HEMODIALISE.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/b9f21753-d15b-e896-d11c-7c7fb7fc3333"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-hospitalar]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 19 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-REGULACAO-ACESSO-VASCULAR-HEMODIALISE.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/b9f21753-d15b-e896-d11c-7c7fb7fc3333 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** título da capa reunido numa linha; Lista de Abreviaturas separada em um item por linha; marcadores colados no meio do parágrafo ("➢") separados; continuações de itens de lista e de referências bibliográficas reunidas ao item; URL da referência 1 reunida sem espaço na quebra de linha.
 - **Fidelidade:** erros do original mantidos, como "Karnovisk", "Cneso Brasileiro de Diálise", "nocampo", "dois viés" e o código CID "T82.8" repetido com descrições diferentes.
 - **Conferência palavra a palavra:** 4.328 palavras no PDF (sem o cabeçalho repetido) e 4.326 na transcrição (sem os textos das figuras); 4 faltando e 2 sobrando, todas explicadas: as chamadas de nota "1" depois de "vascular" e "mortalidade" (p. 7), separadas por espaço no PDF, foram convertidas em sobrescrito colado à palavra ("vascular¹", "mortalidade¹"), o que conta como "vascular1" e "mortalidade1".
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 64 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 39 "●", 20 "➢", 5 "❖"; 1 marcador repetido logo depois do primeiro ("- • texto", "● ➢ texto", "• •texto") saiu. Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 4.777 palavras antes e 4.777 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -157,27 +158,27 @@ Foram considerados 16 artigos relevantes, publicados no período de 2003 a 2024.
 
 A doença renal crônica (DRC) é um problema de saúde pública global, e é classificada em 5 estágios, de acordo com a taxa de filtração glomerular¹:
 
-● Estágio 1: ≥ 90 ml/min/1,73 m² (dano renal com função normal).
+- Estágio 1: ≥ 90 ml/min/1,73 m² (dano renal com função normal).
 
-● Estágio 2: entre 60 e 89 ml/min/1,73 m² (dano renal com leve redução da função).
+- Estágio 2: entre 60 e 89 ml/min/1,73 m² (dano renal com leve redução da função).
 
-● Estágio 3: entre 30 e 59 ml/min/1,73 m² (redução moderada da função).
+- Estágio 3: entre 30 e 59 ml/min/1,73 m² (redução moderada da função).
 
-● Estágio 4: entre 15 e 29 ml/min/1,73 m² (redução grave da função).
+- Estágio 4: entre 15 e 29 ml/min/1,73 m² (redução grave da função).
 
-● Estágio 5: < 15 ml/min/1,73 m² (insuficiência renal terminal, necessitando de terapia de substituição renal).
+- Estágio 5: < 15 ml/min/1,73 m² (insuficiência renal terminal, necessitando de terapia de substituição renal).
 
 A doença renal crônica estágio 5 é caracterizada pela taxa de filtração glomerular abaixo de 15 mL/min/1,73 m² e pode ser tratada de maneira conservadora ou dialítica, a depender da indicação clínica de cada paciente.
 
 Com a progressão da DRC, há uma série de consequências sistêmicas, como:
 
-● Síndrome urêmica;
+- Síndrome urêmica;
 
-● Doença mineral óssea;
+- Doença mineral óssea;
 
-● Anemia do DRC;
+- Anemia do DRC;
 
-● Acidose metabólica e outros.
+- Acidose metabólica e outros.
 
 Atualmente, existem cerca de 158 mil pacientes em diálise no Brasil, com taxa de prevalência estimada de 771 por milhão de pessoas (pmp). Dentre as modalidades de terapia renal substitutiva há a hemodiálise, diálise peritoneal e o transplante renal. Aproximadamente 90% desses pacientes realizam hemodiálise, conforme o Censo de Diálise de 2023 da Sociedade Brasileira de Nefrologia⁴.
 
@@ -259,35 +260,35 @@ I82.9: Embolia e trombose venosas de veia não especificada.
 
 ### 5. CRITÉRIOS DE INCLUSÃO
 
-● Pacientes com insuficiência renal crônica com necessidade de acesso vascular definitivo;
+- Pacientes com insuficiência renal crônica com necessidade de acesso vascular definitivo;
 
-● Pacientes com insuficiência renal crônica com acesso vascular definitivo e necessidade de intervenção;
+- Pacientes com insuficiência renal crônica com acesso vascular definitivo e necessidade de intervenção;
 
-● Síndrome do Roubo sem sinais de isquemia;
+- Síndrome do Roubo sem sinais de isquemia;
 
-● Pseudoaneurisma sem sinais de ruptura iminente;
+- Pseudoaneurisma sem sinais de ruptura iminente;
 
-● Necessidade de superficialização;
+- Necessidade de superficialização;
 
-● Pacientes com indicação de ligadura de fístula arteriovenosa previamente confeccionada.
+- Pacientes com indicação de ligadura de fístula arteriovenosa previamente confeccionada.
 
 ### 6. CRITÉRIOS DE EXCLUSÃO
 
-● Status Funcional Karnovisk menor que 50¹⁶;
+- Status Funcional Karnovisk menor que 50¹⁶;
 
-● Pacientes em tratamento conservador exclusivo;
+- Pacientes em tratamento conservador exclusivo;
 
-● Pacientes já transplantados demonstrando-se efetiva como substitutiva da função renal;
+- Pacientes já transplantados demonstrando-se efetiva como substitutiva da função renal;
 
-● Pacientes em Diálise Peritoneal sem complicações que indiquem mudança de método dialítico.
+- Pacientes em Diálise Peritoneal sem complicações que indiquem mudança de método dialítico.
 
-● Pacientes com intercorrência de FAV com necessidade de atendimento de urgência (HBDF):
+- Pacientes com intercorrência de FAV com necessidade de atendimento de urgência (HBDF):
 
-➢ Infecção de FAV- Aneurisma ou Pseudo-aneurisma com sinais de ruptura iminentes;
+  - Infecção de FAV- Aneurisma ou Pseudo-aneurisma com sinais de ruptura iminentes;
 
-➢ FAV rota -Síndrome do roubo com sinais de isquemia;
+  - FAV rota -Síndrome do roubo com sinais de isquemia;
 
-➢ ICC descompensada pela FAV.
+  - ICC descompensada pela FAV.
 
 Imagem 1 - Critérios de inclusão e exclusão para confecção de FAV eletiva
 
@@ -357,17 +358,17 @@ Os pacientes devem ser encaminhados para avaliação do cirurgião vascular para
 
 A distribuição de vagas mensais eletivas deverão ser pactuadas entre as instituições executoras com a Central de Regulação de Cirurgias Eletivas (CERCE). Os Códigos SIGTAP são :
 
-● 04.18.01.003-0 Confecção de fístula arterio-venosa p/ hemodiálise
+- 04.18.01.003-0 Confecção de fístula arterio-venosa p/ hemodiálise
 
-● 04.18.01.003-3 Confecção de fístula arterio-venosa c/ enxertia de politetrafluoretileno (ptfe)
+- 04.18.01.003-3 Confecção de fístula arterio-venosa c/ enxertia de politetrafluoretileno (ptfe)
 
-● 04.18.02.001-9 Intervenção em fístula arterio-venosa
+- 04.18.02.001-9 Intervenção em fístula arterio-venosa
 
-● 04.18.02.002-7 Ligadura de fístula arterio-venosa
+- 04.18.02.002-7 Ligadura de fístula arterio-venosa
 
-● 04.06.02.040-0 Retirada de prótese infectada em posição não aórtica
+- 04.06.02.040-0 Retirada de prótese infectada em posição não aórtica
 
-● 04.18.01.004-8 Implante de cateter de longa permanência p/ hemodiálise
+- 04.18.01.004-8 Implante de cateter de longa permanência p/ hemodiálise
 
 Tais códigos devem ser informados nas APACs (Autorização de Procedimento Ambulatorial) e nocampo observação deverá ser preenchido o tipo de fístula, lateralidade, necessidade da presença de anestesiologista, para orientar melhor a programação do mapa cirúrgico das equipes dos diferentes hospitais.
 
@@ -393,51 +394,51 @@ As complexidades cirúrgicas: as cirurgias eletivas serão agendadas conforme gr
 
 O rol exemplificativo de encaminhamento aos hospitais de acordo com complexidade, sendo necessária a descrição no campo de observação do formulário de solicitação:
 
-● Procedimentos realizados exclusivamente no Hospital de Base:
+- Procedimentos realizados exclusivamente no Hospital de Base:
 
-➢ FAV com PTFE femoro-femoral;
+  - FAV com PTFE femoro-femoral;
 
-➢ FAV em alça de Safena;
+  - FAV em alça de Safena;
 
-➢ Procedimentos endovasculares para resgate de FAV como angioplastias com e sem stent;
+  - Procedimentos endovasculares para resgate de FAV como angioplastias com e sem stent;
 
-➢ Qualquer procedimento realizado em caráter de emergência/urgência como tratamento cirúrgico de ruptura de FAVs e implantes de cateteres em centro cirúrgico em pacientes com múltiplas estenoses ou obstruções.
+  - Qualquer procedimento realizado em caráter de emergência/urgência como tratamento cirúrgico de ruptura de FAVs e implantes de cateteres em centro cirúrgico em pacientes com múltiplas estenoses ou obstruções.
 
-● Procedimentos realizados em Hospitais da Rede SES, incluso Hospital de Base:
+- Procedimentos realizados em Hospitais da Rede SES, incluso Hospital de Base:
 
-➢ FAV com PTFE (braquio-braquial, braquio-axilar, axilo-axilar);
+  - FAV com PTFE (braquio-braquial, braquio-axilar, axilo-axilar);
 
-➢ FAV braquio-basílica com superficialização primária;
+  - FAV braquio-basílica com superficialização primária;
 
-➢ Ligadura de FAV com aneurismas venosos;
+  - Ligadura de FAV com aneurismas venosos;
 
-➢ FAVs nativas:
+  - FAVs nativas:
 
-❖ Radiocefálica;
+    - Radiocefálica;
 
-❖ Braquiocefálica;
+    - Braquiocefálica;
 
-❖ Braquio mediana;
+    - Braquio mediana;
 
-❖ Braquio basílica sem superficialização;
+    - Braquio basílica sem superficialização;
 
-❖ Ulnar basílica.
+    - Ulnar basílica.
 
 Solicitação para acesso vascular de longa permanência (FAV e cateter de longa permanência), somente nefrologistas e cirurgiões vasculares podem solicitar -> Inserir em SISREG -> Regulação em panorama 3 (CERCE) para as unidades com serviço de cirurgia vascular que realizam procedimento (tabela 1) -> O serviço regulado é responsável por realizar os exames pré operatórios pertinentes e o procedimento em 60 dias.
 
 As diretrizes internacionais de confecção de acesso para hemodiálise orientam¹,⁷,¹⁵:
 
-● Avaliação pré-operatória com exame físico e ecografia Doppler para avaliar calibre e perviedade dos vasos nos casos necessários;
+- Avaliação pré-operatória com exame físico e ecografia Doppler para avaliar calibre e perviedade dos vasos nos casos necessários;
 
-● Técnica cirúrgica otimizada;
+- Técnica cirúrgica otimizada;
 
-● Avaliação em 1-2 semanas no pós-operatório, para afastar complicações como infecção e avaliar perviedade da FAV (frêmito palpável);
+- Avaliação em 1-2 semanas no pós-operatório, para afastar complicações como infecção e avaliar perviedade da FAV (frêmito palpável);
 
-● Nova avaliação em 6 semanas para possível liberação para punção;
+- Nova avaliação em 6 semanas para possível liberação para punção;
 
-● Tentativas de punção de 8 a 12 semanas;
+- Tentativas de punção de 8 a 12 semanas;
 
-● Insucesso na canulação após 12 semanas – solicitação de ecografia Doppler para avaliar possíveis causas de falha da maturação e programar intervenção.
+- Insucesso na canulação após 12 semanas – solicitação de ecografia Doppler para avaliar possíveis causas de falha da maturação e programar intervenção.
 
 ### 8. FLUXO DE ACESSO
 
@@ -484,33 +485,33 @@ As inserções no sistema de regulação se dará no SISREGIII, na aba solicitar
 
 As prioridades deverão seguir a seguinte orientação, com o objetivo principal de diminuir o máximo possível o número de pacientes em uso de cateteres de curta duração e poupar o máximo possível as possibilidades de acessos venosos, uma vez que , sabe-se que o acesso vascular para hemodiálise não é um recurso perene e podem ser esgotados:
 
-● Prioridade Vermelha:
+- Prioridade Vermelha:
 
-➢ Pacientes submetidos à confecção de FAV com falha na sua maturação visando evitar perda do acesso e consequente implante de cateteres;
+  - Pacientes submetidos à confecção de FAV com falha na sua maturação visando evitar perda do acesso e consequente implante de cateteres;
 
-➢ Pacientes com necessidade de intervenção em fístulas arteriovenosas ou próteses com sinais clínicos de disfunção (por exemplo, baixo fluxo, impossibilidade de punções, presença de coágulos, ktv abaixo do alvo,etc.), visando evitar perda do acesso e consequente implante de cateteres;
+  - Pacientes com necessidade de intervenção em fístulas arteriovenosas ou próteses com sinais clínicos de disfunção (por exemplo, baixo fluxo, impossibilidade de punções, presença de coágulos, ktv abaixo do alvo,etc.), visando evitar perda do acesso e consequente implante de cateteres;
 
-➢ Procedimentos de salvamento de fístulas arteriovenosas autógenas ou protética;
+  - Procedimentos de salvamento de fístulas arteriovenosas autógenas ou protética;
 
-➢ Necessidade de superficialização;
+  - Necessidade de superficialização;
 
-➢ Pacientes internados em hemodiálise, já decidido pela equipe de nefrologia tal terapia de substituição renal (HD) deverá ser implementada.
+  - Pacientes internados em hemodiálise, já decidido pela equipe de nefrologia tal terapia de substituição renal (HD) deverá ser implementada.
 
-● Prioridade Amarela:
+- Prioridade Amarela:
 
-➢ Paciente com Insuficiência Renal Crônica em tratamento conservador ambulatorial com clearence de creatinina menor que 20mg/dL aguardando confecção de FAV;
+  - Paciente com Insuficiência Renal Crônica em tratamento conservador ambulatorial com clearence de creatinina menor que 20mg/dL aguardando confecção de FAV;
 
-➢ Pacientes em uso de cateter de duplo lúmen há mais de 04 semanas.
+  - Pacientes em uso de cateter de duplo lúmen há mais de 04 semanas.
 
-● Prioridade Verde:
+- Prioridade Verde:
 
-➢ Pacientes em hemodiálise por cateter tunelizado;
+  - Pacientes em hemodiálise por cateter tunelizado;
 
-➢ FAV com necessidade de intervenção cirúrgica aberta* (Síndrome do Roubo sem sinais de isquemia, pseudoaneurisma sem sinais de ruptura iminente).
+  - FAV com necessidade de intervenção cirúrgica aberta* (Síndrome do Roubo sem sinais de isquemia, pseudoaneurisma sem sinais de ruptura iminente).
 
-● Prioridade Azul:
+- Prioridade Azul:
 
-● ➢ Ligadura de FAV por indicação do nefrologista, sendo que deverá ter um intervalo maior que 12 meses após o transplante renal.
+- Ligadura de FAV por indicação do nefrologista, sendo que deverá ter um intervalo maior que 12 meses após o transplante renal.
 
 ### 9. DOCUMENTOS NECESSÁRIOS
 

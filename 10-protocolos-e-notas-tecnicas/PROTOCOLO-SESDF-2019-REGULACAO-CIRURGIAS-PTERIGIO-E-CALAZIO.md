@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — a CPPAS o lista na página \"Pr
 arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-PTERIGIO-E-CALAZIO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/93bb8367-3fa6-c632-a4eb-07bb0b82f0dd"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 6 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-PTERIGIO-E-CALAZIO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/93bb8367-3fa6-c632-a4eb-07bb0b82f0dd |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -61,6 +61,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** parágrafo da Introdução (página 1, com entrelinha dupla) reunido; os dois códigos CID-10 do item 4 separados; "8- Conduta" separado do parágrafo anterior; último item do item 9 e as duas referências, quebrados em duas linhas, reunidos.
 - **Fidelidade:** mantidos "Cirurgia indicadas", "Basic and Clínical Science Course", "Inserirna Fila" e "Padente" (por "Paciente") no fluxograma.
 - **Conferência palavra a palavra:** 821 palavras no PDF (sem o cabeçalho e o rodapé retirados) e na transcrição (sem marcadores, links de imagem e texto de figura), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 9 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 6 "•", 3 "➢". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 1.058 palavras antes e 1.058 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -120,21 +121,21 @@ Atualmente a demanda por Cirurgia Oftalmológica tem aumentado, gerando grandes 
 
 Os pacientes diagnosticados com Pterígio e Calázio quando necessário serão encaminhados para fila Cirúrgica Eletiva da Pterígio e Calázio. E serão inseridos na Fila Eletiva de Cirurgia de acordo com os seguintes critérios:
 
-➢ Vermelho:
+- Vermelho:
 
 - Pacientes com comorbidades que possam dificultar realização de cirurgias com anestesia local apenas, sendo necessário sedação profunda e/ou anestesia geral, com ou sem necessidade de internação. Possuindo um dos seguintes critérios:
 
-• Risco Cirúrgico ASA III;
+  - Risco Cirúrgico ASA III;
 
-• Alterações neurológicas que impedem colaboração do paciente;
+  - Alterações neurológicas que impedem colaboração do paciente;
 
-• Tremores importantes de cabeça;
+  - Tremores importantes de cabeça;
 
-➢ Amarelo:
+- Amarelo:
 
 - Pacientes com pterígio atingindo borda pupilar;
 
-➢ Verde:
+- Verde:
 
 - Pacientes com indicação de Cirurgia de Pterígio e Calázio;
 
@@ -203,11 +204,11 @@ Não se aplica.
 
 ### 9- Benefícios Esperados
 
-• Equidade no atendimento baseada na classificação de risco;
+- Equidade no atendimento baseada na classificação de risco;
 
-• Redução da fila de espera para cirurgias eletivas de pterígio e calázio;
+- Redução da fila de espera para cirurgias eletivas de pterígio e calázio;
 
-• Instrumentalizar os médicos reguladores quanto às solicitações de cirurgias eletivas de pterígio e calázio.
+- Instrumentalizar os médicos reguladores quanto às solicitações de cirurgias eletivas de pterígio e calázio.
 
 ### 10- Monitorização
 

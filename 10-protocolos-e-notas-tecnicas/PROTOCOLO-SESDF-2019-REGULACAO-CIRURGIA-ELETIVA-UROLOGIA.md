@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — a CPPAS o lista na página \"Pr
 arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIA-ELETIVA-UROLOGIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/1489455d-19d9-c19d-52f8-eec7c82885b4"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-oncologica, atencao-hospitalar]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 16 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIA-ELETIVA-UROLOGIA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/1489455d-19d9-c19d-52f8-eec7c82885b4 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** linhas dos itens 1 a 3 (texto com quebra de linha manual no Word) reunidas em parágrafos; códigos CID-10 colados ("…; C64", "… N26", "…; N35") separados; o primeiro código do item 4 separado do título; "Instrumentalizar…" separado do item anterior do item 9; referências EYRE e LEVEY, quebradas em dois parágrafos, reunidas.
 - **Fidelidade:** erros do original mantidos, como "1 so tempo", "Ceu Aberto", o código 0416010024 repetido para "Cistectomia Total e Derivação em 1 so tempo em Oncologia" e "Cistoenteroplastia em Oncologia", "Alto" na coluna Complexidade da tabela Vermelho/Nível 2, "Incontiência", "Elenfatíase", "Priaprismo", "procedimentos baixo", "dysfuncion" e, no fluxograma, "Contra-referênda" e "Relizar consulta"; as referências não são numeradas no original.
 - **Conferência palavra a palavra:** 2.377 palavras no PDF (sem o cabeçalho e o rodapé retirados) e na transcrição (sem marcadores, links de imagem e texto de figura), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 7 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 4 "•", 3 "➢". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 2.531 palavras antes e 2.531 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -214,7 +215,7 @@ _Texto da figura:_
 - Não → Encaminhar para Contra-referênda na APS → fim
 - Marca d'água: Powered by bizagi Modeler
 
-➢ Vermelho (Risco Alto)
+- Vermelho (Risco Alto)
 
 - Nível de Prioridade 1:
 
@@ -272,7 +273,7 @@ _Texto da figura:_
 | Ureterolitotomia | 0409010561 | Média |
 | Implante de Cateter Ureteral por Técnica Cistoscópica ou Instalação Endoscópica de Cateter Duplo J | 0409010162 0409010170 | Média |
 
-➢ Amarelo ( Risco Médio)
+- Amarelo ( Risco Médio)
 
 - Nível de Prioridade 1:
 
@@ -334,7 +335,7 @@ _Texto da figura:_
 | Uretrostomia Perineal/ Cutânea/ Externa | 0409020168 | Média |
 | Uretrotomia Interna | 0409020176 | Média |
 
-➢ Verde (Risco Baixo)
+- Verde (Risco Baixo)
 
 - Nível de Prioridade 1:
 
@@ -453,13 +454,13 @@ Não se aplica.
 
 ### 9- Benefícios Esperados
 
-• Equidade no atendimento baseada na classificação de risco;
+- Equidade no atendimento baseada na classificação de risco;
 
-• Redução da fila de espera para cirurgia na urologia para casos de maior prioridade;
+- Redução da fila de espera para cirurgia na urologia para casos de maior prioridade;
 
-• Instrumentalizar os médicos reguladores quanto às solicitações de consultas de urologia;
+- Instrumentalizar os médicos reguladores quanto às solicitações de consultas de urologia;
 
-• Reduzir a quantidade de casos judicializados de cirurgias urológicas;
+- Reduzir a quantidade de casos judicializados de cirurgias urológicas;
 
 ### 10- Monitorização
 

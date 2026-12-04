@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — vigência declarada na capa (pr
 arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-CONSULTAS-COLOPROCTOLOGIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/regulacao-de-consultas-ambulatoriais-em-coloproctologia_proctologia-na-rede-ses_df-1-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-oncologica]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 19 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-REGULACAO-CONSULTAS-COLOPROCTOLOGIA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/regulacao-de-consultas-ambulatoriais-em-coloproctologia_proctologia-na-rede-ses_df-1-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** linhas da capa e da seção 1 (p. 1), que o extrator deixou uma por parágrafo, reunidas em parágrafos; títulos "N- Título" marcados; lista de CID-10 separada em um código por linha; itens de lista colados na mesma linha separados; "Para classificação de prioridades", "Para a Regulação", "Para encaminhamento" e "Códigos SIGTAP relacionados" separados do texto seguinte e os códigos SIGTAP em um por linha; continuações de itens de lista reunidas ao item (inclusive "Critérios de Amsterdam II - vide Anexo 1)", partido no PDF antes do traço).
 - **Fidelidade:** erros do original mantidos, como "metodologia científica..", o "." isolado depois do item 1.3, "Não se aplica..", "forma utilizados", "atendiento", "Amarelho", "Atenção Primmária" (Fluxo 1), "parada eliminação", "previnir", "cenora", "ATIVIADADE", "Doença orificiais", "K.60" e o fim da referência 7 sem o sinal ">" e o fim do Anexo 4 sem ponto final.
 - **Conferência palavra a palavra:** 4.066 palavras no PDF (sem o rodapé repetido) e na transcrição (sem os textos das figuras); nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 82 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 77 "•", 5 "➢". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 4.698 palavras antes e 4.698 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -188,19 +189,19 @@ A Coloproctologia é uma especialidade médica de alta demanda no âmbito da SES
 
 Considerando-se as regiões de saúde determinadas de acordo com a territorialização do DF e definidas de acordo com o Decreto nº 38.982, de 10 de abril de 2018, a saber:
 
-• Região de Saúde Central: Asa Norte, Lago Norte, Varjão, Cruzeiro, Sudoeste, Octogonal, Asa Sul, Lago Sul;
+- Região de Saúde Central: Asa Norte, Lago Norte, Varjão, Cruzeiro, Sudoeste, Octogonal, Asa Sul, Lago Sul;
 
-• Região de Saúde Centro-Sul: Núcleo Bandeirante, Riacho Fundo I e II, Park Way, Candangolândia, Guará, Setor de Indústria e Abastecimento (SIA), Setor Complementar de Indústria e Abastecimento (SCIA) e Estrutural;
+- Região de Saúde Centro-Sul: Núcleo Bandeirante, Riacho Fundo I e II, Park Way, Candangolândia, Guará, Setor de Indústria e Abastecimento (SIA), Setor Complementar de Indústria e Abastecimento (SCIA) e Estrutural;
 
-• Região de Saúde Norte: Planaltina, Sobradinho, Sobradinho II e Fercal;
+- Região de Saúde Norte: Planaltina, Sobradinho, Sobradinho II e Fercal;
 
-• Região de Saúde Sul: Gama e Santa Maria;
+- Região de Saúde Sul: Gama e Santa Maria;
 
-• Região de Saúde Leste: Paranoá, Itapoã, Jardim Botânico e São Sebastião;
+- Região de Saúde Leste: Paranoá, Itapoã, Jardim Botânico e São Sebastião;
 
-• Região de Saúde Oeste: Ceilândia e Brazlândia;
+- Região de Saúde Oeste: Ceilândia e Brazlândia;
 
-• Região de Saúde Sudoeste: Taguatinga, Vicente Pires, Águas Claras, Recanto das Emas e Samambaia;
+- Região de Saúde Sudoeste: Taguatinga, Vicente Pires, Águas Claras, Recanto das Emas e Samambaia;
 
 Observa-se vazio assistencial em Coloproctologia nas Regiões de Saúde Centro-Sul e Leste.
 
@@ -245,79 +246,79 @@ Observação: Não há na rede SESDF serviço de atendimento de emergência ou u
 
 ### 8- Conduta
 
-➢ Para classificação de prioridades
+- Para classificação de prioridades
 
 O Sistema Nacional de Regulação – SISREG, é um software disponibilizado pelo Ministério da Saúde para o gerenciamento de todo Complexo Regulatório, indo da rede básica à internação hospitalar, visando à humanização dos serviços, maior controle do fluxo e a otimização na utilização dos recursos, além de integrar a regulação com as áreas de avaliação, controle e auditoria.
 
 Os critérios de classificação de prioridades do SISREG, forma utilizados por base para estratificação das indicações de encaminhamento às consultas ambulatoriais em Coloproctologia a saber:
 
-• Prioridade zero: emergência, necessidade de atendiento imediato (vermelho);
+- Prioridade zero: emergência, necessidade de atendiento imediato (vermelho);
 
-• Prioridade 1: urgência, atendimento o mais rápido possível (amarelo);
+- Prioridade 1: urgência, atendimento o mais rápido possível (amarelo);
 
-• Prioridade 2: Prioridade não urgente (verde);
+- Prioridade 2: Prioridade não urgente (verde);
 
-• Prioridade 3: atendimento eletivo (azul).
+- Prioridade 3: atendimento eletivo (azul).
 
 Enquadram-se como prioridade zero (vermelho) os pacientes que apresentem as seguintes situações clínicas:
 
-• Câncer colorretal diagnosticado (e ainda não tratado);
+- Câncer colorretal diagnosticado (e ainda não tratado);
 
-• Exame radiológico recente apresentando áreas de espessamento em cólon ou reto sugestiva de neoplasia;
+- Exame radiológico recente apresentando áreas de espessamento em cólon ou reto sugestiva de neoplasia;
 
-• Câncer metastático em investigação de sítio primário;
+- Câncer metastático em investigação de sítio primário;
 
-• Avaliação coloproctológica como pré-requisito ao tratamento de doença neoplásica não-colorretal;
+- Avaliação coloproctológica como pré-requisito ao tratamento de doença neoplásica não-colorretal;
 
-• Sangramento retal em pacientes submetidos à radioterapia pélvica recente.
+- Sangramento retal em pacientes submetidos à radioterapia pélvica recente.
 
 Enquadram-se como prioridade 1 (amarelo) os pacientes que apresentem as seguintes situações clínicas:
 
-• Condilomas anais;
+- Condilomas anais;
 
-• História familiar de Câncer Colorretal (parente de 1º grau ou Critérios de Amsterdam II- vide Anexo 1) e com sintomas (hematoquezia e/ou pesquisa de sangue oculto positivo e/ou perda ponderal sem causa aparente e/ou tenesmo);
+- História familiar de Câncer Colorretal (parente de 1º grau ou Critérios de Amsterdam II- vide Anexo 1) e com sintomas (hematoquezia e/ou pesquisa de sangue oculto positivo e/ou perda ponderal sem causa aparente e/ou tenesmo);
 
-• Diarréia crônica refratária ao tratamento clínico;
+- Diarréia crônica refratária ao tratamento clínico;
 
-• Paciente ≥50 anos com sangramento retal (excluída doença orificial aparente) e com sintomas (perda ponderal sem causa aparente e/ou anemia por deficiência de ferro e/ou tenesmo e/ou alteração súbita do ritmo intestinal)
+- Paciente ≥50 anos com sangramento retal (excluída doença orificial aparente) e com sintomas (perda ponderal sem causa aparente e/ou anemia por deficiência de ferro e/ou tenesmo e/ou alteração súbita do ritmo intestinal)
 
-• Seguimento oncológico pós-tratamento de câncer colorretal
+- Seguimento oncológico pós-tratamento de câncer colorretal
 
-• Avaliação com vistas a procedimento cirúrgico de reconstrução de trânsito intestinal em pacientes colostomizados ou ileostomizados;
+- Avaliação com vistas a procedimento cirúrgico de reconstrução de trânsito intestinal em pacientes colostomizados ou ileostomizados;
 
-• Pacientes com diagnóstico de Doença Inflamatória Intestinal (avaliação com vistas a procedimento cirúrgico);
+- Pacientes com diagnóstico de Doença Inflamatória Intestinal (avaliação com vistas a procedimento cirúrgico);
 
 Enquadram-se como prioridade 2 (verde) os pacientes que apresentem as seguintes situações clínicas:
 
-• Paciente ≥50 anos com doença orificial (diagnosticada ou suspeita) e com sintomas (dor e/ou sangramento) refratária ao tratamento clínico inicial;
+- Paciente ≥50 anos com doença orificial (diagnosticada ou suspeita) e com sintomas (dor e/ou sangramento) refratária ao tratamento clínico inicial;
 
-• Prolapso retal (diagnosticado ou suspeito);
+- Prolapso retal (diagnosticado ou suspeito);
 
-• Fístula anal (diagnosticada ou suspeita);
+- Fístula anal (diagnosticada ou suspeita);
 
-• Fístula retovaginal (diagnosticada ou suspeita);
+- Fístula retovaginal (diagnosticada ou suspeita);
 
-• Doença pilonidal sacrococcígea (“cisto pilonidal”);
+- Doença pilonidal sacrococcígea (“cisto pilonidal”);
 
-• Incontinência fecal;
+- Incontinência fecal;
 
-• História familiar de Câncer Colorretal (parente de 1º grau ou Critérios de Amsterdam II - vide Anexo 1) e sem sintomas (hematoquezia e/ou pesquisa de sangue oculto positivo e/ou perda ponderal sem causa aparente e/ou tenesmo);
+- História familiar de Câncer Colorretal (parente de 1º grau ou Critérios de Amsterdam II - vide Anexo 1) e sem sintomas (hematoquezia e/ou pesquisa de sangue oculto positivo e/ou perda ponderal sem causa aparente e/ou tenesmo);
 
-• Paciente ≥50 anos com sangramento retal (excluída doença orificial aparente) ou pesquisa de sangue oculto positivo, sem sintomas de gravidade (perda ponderal sem causa aparente e/ou anemia por deficiência de ferro e/ou tenesmo e/ou alteração súbita do ritmo intestinal);
+- Paciente ≥50 anos com sangramento retal (excluída doença orificial aparente) ou pesquisa de sangue oculto positivo, sem sintomas de gravidade (perda ponderal sem causa aparente e/ou anemia por deficiência de ferro e/ou tenesmo e/ou alteração súbita do ritmo intestinal);
 
-• Vigilância de pólipo adenomatoso colorretal (vide Anexo 2);
+- Vigilância de pólipo adenomatoso colorretal (vide Anexo 2);
 
 Enquadram-se como prioridade 3 (azul) os pacientes que apresentem as seguintes situações clínicas:
 
-• Paciente ≥50 anos assintomático para rastreamento de câncer colorretal;
+- Paciente ≥50 anos assintomático para rastreamento de câncer colorretal;
 
-• Paciente ≥50 anos com doença diverticular (diagnosticada ou suspeita);
+- Paciente ≥50 anos com doença diverticular (diagnosticada ou suspeita);
 
-• Paciente <50 anos com doença orificial (diagnosticada ou suspeita) e com sintomas (dor e/ou sangramento) refratária ao tratamento clínico inicial;
+- Paciente <50 anos com doença orificial (diagnosticada ou suspeita) e com sintomas (dor e/ou sangramento) refratária ao tratamento clínico inicial;
 
-• Investigação de endometriose;
+- Investigação de endometriose;
 
-• Constipação crônica (inclusive megacólon chagásico);
+- Constipação crônica (inclusive megacólon chagásico);
 
 Quadro 1. Critérios Vermelho e Amarelho de Classificação de Consulta Ambulatorial de Coloproctologia
 
@@ -345,7 +346,7 @@ _Texto da figura:_ "Critérios de Classificação da Consulta Ambulatorial de Co
 | - Paciente ≥50 anos com doença orificial (diagnosticada ou suspeita) e com sintomas (dor e/ou sangramento) refratária ao tratamento clínico inicial; <br> - Prolapso retal (diagnosticado ou suspeito); <br> - Fístula anal (diagnosticada ou suspeita); <br> - Fístula retovaginal (diagnosticada ou suspeita); <br> - Doença pilonidal sacrococcígea (“cisto pilonidal”); <br> - Incontinência fecal; <br> - História familiar de Câncer Colorretal (parente de 1º grau ou Critérios de Amsterdam II - vide Anexo 1) e sem sintomas (hematoquezia e/ou pesquisa de sangue oculto positivo e/ou perda ponderal sem causa aparente e/ou tenesmo); <br> - Paciente ≥50 anos com sangramento retal (excluída doença orificial aparente) ou pesquisa de sangue oculto positivo, sem sintomas de gravidade (perda ponderal sem causa aparente e/ou anemia por deficiência de ferro e/ou tenesmo e/ou alteração súbita do ritmo intestinal); <br> - Vigilância de pólipo adenomatoso colorretal (vide Anexo 2); | Verde |
 | - Paciente ≥50 anos assintomático para rastreamento de câncer colorretal; <br> - Paciente ≥50 anos com doença diverticular (diagnosticada ou suspeita); <br> - Paciente <50 anos com doença orificial (diagnosticada ou suspeita) e com sintomas (dor e/ou sangramento) refratária ao tratamento clínico inicial; <br> - Investigação de endometriose; <br> - Constipação crônica (inclusive megacólon chagásico); | Azul |
 
-➢ Para a Regulação
+- Para a Regulação
 
 A regulação de consultas ambulatoriais na rede da SESDF deverá ser realizada em panorama 2, com coordenação local da regulação e pactuação entre regiões de saúde quando necessário for.
 
@@ -359,7 +360,7 @@ No IHBDF existem ambulatórios de Coloproctologia Especializados – de câncer 
 
 Pelo menos 30% das consultas deverão ser destinadas às primeiras consultas.
 
-➢ Códigos SIGTAP relacionados
+- Códigos SIGTAP relacionados
 
 03.01.01.007-2 - CONSULTA MEDICA EM ATENÇÃO ESPECIALIZADA
 
@@ -373,31 +374,31 @@ Pelo menos 30% das consultas deverão ser destinadas às primeiras consultas.
 
 04.01.01.009-0 - FULGURACAO/CAUTERIZACAO QUIMICA DE LESOES CUTANEAS
 
-➢ Para encaminhamento
+- Para encaminhamento
 
 Ressaltamos que situações clínicas, ou mesmo achados na história e no exame físico dos pacientes, podem justificar a necessidade de encaminhamento, portanto solicita-se que todas as informações consideradas relevantes sejam relatadas (1,2)
 
 Conteúdo descritivo relevante ao encaminhamento:
 
-• Sinais e sintomas (descrever inspeção anal e toque retal, se queixa orificial);
+- Sinais e sintomas (descrever inspeção anal e toque retal, se queixa orificial);
 
-• Tratamentos já realizados (tratamento conservador com tempo de duração) e medicamentos (quando realizado);
+- Tratamentos já realizados (tratamento conservador com tempo de duração) e medicamentos (quando realizado);
 
-• Presença de alteração de hábito intestinal? (sim ou não). Se sim, descrever alteração;
+- Presença de alteração de hábito intestinal? (sim ou não). Se sim, descrever alteração;
 
-• Exame de imagem, quando realizado, com data;
+- Exame de imagem, quando realizado, com data;
 
-• Presença de comorbidades relevantes (doença inflamatória intestinal, radioterapia pélvica);
+- Presença de comorbidades relevantes (doença inflamatória intestinal, radioterapia pélvica);
 
-• Se mulher em idade fértil, trata-se de gestante? (sim ou não);
+- Se mulher em idade fértil, trata-se de gestante? (sim ou não);
 
-• Resultado de pesquisa de sangue oculto nas fezes, se realizado, com data;
+- Resultado de pesquisa de sangue oculto nas fezes, se realizado, com data;
 
-• História familiar de câncer colorretal ou pólipo adenomatoso avançado (vide Anexo 2)? (sim ou não). Se sim, qual o grau de parentesco e a idade no diagnóstico;
+- História familiar de câncer colorretal ou pólipo adenomatoso avançado (vide Anexo 2)? (sim ou não). Se sim, qual o grau de parentesco e a idade no diagnóstico;
 
-• História familiar de outras neoplasias compatíveis com Câncer Colorretal Hereditário Não-Polipose (HNPCC)? (sim ou não). Se sim, quais órgãos acometidos? Gerações sucessivas acometidas? Idade dos familiares no diagnóstico das neoplasias e grau de parentesco;
+- História familiar de outras neoplasias compatíveis com Câncer Colorretal Hereditário Não-Polipose (HNPCC)? (sim ou não). Se sim, quais órgãos acometidos? Gerações sucessivas acometidas? Idade dos familiares no diagnóstico das neoplasias e grau de parentesco;
 
-➢ Para informação geral
+  - Para informação geral
 
 Doença orificiais – Hemorroidas (internas, externas e mistas), Fissuras anais e Prurido anal
 
@@ -443,15 +444,15 @@ Não se aplica.
 
 ### 9- Benefícios Esperados
 
-• Garantir o acesso aos serviços de saúde de forma adequada baseada na classificação de prioridades;
+- Garantir o acesso aos serviços de saúde de forma adequada baseada na classificação de prioridades;
 
-• Garantir os princípios da equidade e da integralidade;
+- Garantir os princípios da equidade e da integralidade;
 
-• Diagnosticar, adequar e orientar os fluxos da assistência;
+- Diagnosticar, adequar e orientar os fluxos da assistência;
 
-• Produzir dados para subsidiar as ações de planejamento, controle, avaliação e auditoria em saúde;
+- Produzir dados para subsidiar as ações de planejamento, controle, avaliação e auditoria em saúde;
 
-• Instrumentalizar os médicos reguladores quanto às solicitações de consultas em Coloproctologia.
+- Instrumentalizar os médicos reguladores quanto às solicitações de consultas em Coloproctologia.
 
 ### 10- Monitorização
 
@@ -501,25 +502,25 @@ Pacientes com parentes de primeiro grau acometidos por CCR ou com suspeita para 
 
 Solicitar colonoscopia aos 40 anos ou 10 anos antes da idade de acometimento do familiar mais jovem, se:
 
-• câncer colorretal ou pólipo adenomatoso avançado ocorreu em familiar de primeiro grau antes dos 60 anos;
+- câncer colorretal ou pólipo adenomatoso avançado ocorreu em familiar de primeiro grau antes dos 60 anos;
 
-• câncer colorretal ou pólipo adenomatoso avançado ocorreu em dois familiares de primeiro grau em qualquer idade.
+- câncer colorretal ou pólipo adenomatoso avançado ocorreu em dois familiares de primeiro grau em qualquer idade.
 
 Solicitar colonoscopia aos 50 anos, se:
 
-• câncer colorretal ou pólipo adenomatoso avançado que ocorreu em familiar de primeiro grau com idade maior que 60 anos.
+- câncer colorretal ou pólipo adenomatoso avançado que ocorreu em familiar de primeiro grau com idade maior que 60 anos.
 
 Suspeita de HNPCC - Critérios de Amsterdam II (presença de todos os critérios):
 
-• três ou mais familiares com neoplasias associadas ao HNPCC (adenocarcinoma colorretal, de endométrio, de intestino delgado ou carcinoma de células uroepitelial);
+- três ou mais familiares com neoplasias associadas ao HNPCC (adenocarcinoma colorretal, de endométrio, de intestino delgado ou carcinoma de células uroepitelial);
 
-• um dos familiares deve ser de primeiro grau;
+- um dos familiares deve ser de primeiro grau;
 
-• dois ou mais gerações sucessivas acometidas;
+- dois ou mais gerações sucessivas acometidas;
 
-• um ou mais familiares foram diagnosticados com cancer colorretal antes dos 50 anos;
+- um ou mais familiares foram diagnosticados com cancer colorretal antes dos 50 anos;
 
-• exclusão de polipose adenomatosa familiar.
+- exclusão de polipose adenomatosa familiar.
 
 ### ANEXO 2
 
@@ -551,9 +552,9 @@ Orientações Higieno-Dietéticas em Coloproctologia
 
 A alimentação é fundamental para o bom funcionamento do intestino. A melhor maneira de previnir doenças do cólon, reto e ânus é manter a regularidade intestinal por meio de uma alimentação rica em fibras, líquidos e pobre em gorduras, assim como hábitos corretos de higiene e evacuação.
 
-• TOMAR BASTANTE LÍQUIDO: suco de frutas, chá e água (10 a 12 copos por dia)
+- TOMAR BASTANTE LÍQUIDO: suco de frutas, chá e água (10 a 12 copos por dia)
 
-• COMER ALIMENTOS RICOS EM FIBRAS:
+- COMER ALIMENTOS RICOS EM FIBRAS:
 
 Verduras e legumes: brócolis, espinafre, cenora, beterraba, alface, couve, vagem, milho, abóbora, aspargos, pepino com casca, rúcula, agrião, ervilha, lentilhas, quiabo, palmito, couve-flor, taioba....
 
@@ -563,43 +564,43 @@ Cereais: trigo em grão, arroz integral, granolas, germe de trigo, centeio, cere
 
 Farelo de trigo ou farelo de aveia: Comer 2 colheres de sopa 2 vezes ao dia.
 
-• EVITAR CONDIMENTOS: pimenta, conservas, cominho, catchup, mostarda, molho inglês.
+- EVITAR CONDIMENTOS: pimenta, conservas, cominho, catchup, mostarda, molho inglês.
 
-• EVITAR BEBIDAS ALCOÓLICAS E CHÁ PRETO
+- EVITAR BEBIDAS ALCOÓLICAS E CHÁ PRETO
 
-• FAZER REFEIÇÕES REGULARES E COMER DEVAGAR, MASTIGANDO BEM OS ALIMENTOS
+- FAZER REFEIÇÕES REGULARES E COMER DEVAGAR, MASTIGANDO BEM OS ALIMENTOS
 
-• NÃO USAR PAPEL HIGIÊNICO, USANDO SEMPRE ÁGUA E SABÃO NEUTRO PARA HIGIENE
+- NÃO USAR PAPEL HIGIÊNICO, USANDO SEMPRE ÁGUA E SABÃO NEUTRO PARA HIGIENE
 
-• CAMINHAR, EM MÉDIA, UMA HORA AO DIA OU FAZER UMA ATIVIADADE FÍSICA ROTINEIRAMENTE
+- CAMINHAR, EM MÉDIA, UMA HORA AO DIA OU FAZER UMA ATIVIADADE FÍSICA ROTINEIRAMENTE
 
-• ATENDER A VONTADE DE EVACUAR, PROCURANDO FAZÊ-LO DE MODO NATURAL E SEMPRE NO MESMO HORÁRIO
+- ATENDER A VONTADE DE EVACUAR, PROCURANDO FAZÊ-LO DE MODO NATURAL E SEMPRE NO MESMO HORÁRIO
 
-• NÃO PERMANECER MUITO TEMPO NO VASO SANITÁRIO
+- NÃO PERMANECER MUITO TEMPO NO VASO SANITÁRIO
 
-• USAR ROUPA ÍNTIMA DE ALGODÃO
+- USAR ROUPA ÍNTIMA DE ALGODÃO
 
-• NÃO USAR NENHUM TIPO DE LAXANTES SEM ORIENTAÇÃO MÉDICA
+- NÃO USAR NENHUM TIPO DE LAXANTES SEM ORIENTAÇÃO MÉDICA
 
 ### ANEXO 4
 
 Megacólon Chagásico - Tratamento Clínico (11)
 
-• Aconselhamento e educação em saúde, com vistas a se proporcionar ao paciente maior segurança sobre sua condição clínica.
+- Aconselhamento e educação em saúde, com vistas a se proporcionar ao paciente maior segurança sobre sua condição clínica.
 
-• Adequação dos hábitos alimentares – convém focalizar no maior grau de autocuidado.
+- Adequação dos hábitos alimentares – convém focalizar no maior grau de autocuidado.
 
 Pacientes que evacuam duas a três vezes por semana sem relato de fecaloma devem ser orientados a ingerir maior quantidade de líquidos, frutas e vegetais. O uso de dieta rica em fibras nesses pacientes é controverso, porque existe o receio de que o excesso de fibras possa favorecer a formação de fecaloma e o agravamento dos sintomas. A dieta pode ser a habitual, com restrição de alimentos obstipantes. Recomenda-se a ingestão hídrica abundante, em volume de pelo menos 2 litros/ dia, bem como de alimentos que favoreçam o funcionamento intestinal.
 
-• Deve-se atender sistematicamente ao desejo de evacuar e criar o hábito de evacuar em horas determinadas.
+- Deve-se atender sistematicamente ao desejo de evacuar e criar o hábito de evacuar em horas determinadas.
 
-• Laxativos – estão indicados para pacientes que não respondem adequadamente às medidas dietéticas. Os laxativos osmóticos (polietilenoglicol) são os mais indicados. Óleo mineral é, também, eficaz.
+- Laxativos – estão indicados para pacientes que não respondem adequadamente às medidas dietéticas. Os laxativos osmóticos (polietilenoglicol) são os mais indicados. Óleo mineral é, também, eficaz.
 
-• Medicamentos potencialmente obstipantes – opióides, diuréticos, antidepressivos, anti-histamínicos, anticonvulsivantes, antiparkinsonianos, entre outros – só devem ser prescritos sob monitoramento médico.
+- Medicamentos potencialmente obstipantes – opióides, diuréticos, antidepressivos, anti-histamínicos, anticonvulsivantes, antiparkinsonianos, entre outros – só devem ser prescritos sob monitoramento médico.
 
-• Remoção do fecaloma – os fecalomas, localizados no reto, podem ser retirados manualmente com uso de anestesia, se não responderem às medidas dietéticas e medicamentosas.
+- Remoção do fecaloma – os fecalomas, localizados no reto, podem ser retirados manualmente com uso de anestesia, se não responderem às medidas dietéticas e medicamentosas.
 
-• Lavagem intestinal – pacientes que não respondem satisfatoriamente ao tratamento medicamentoso e dietético, ou aqueles com fecalomas mais altos, devem ser tratados com clister glicerinado ou de soro fisiológico. Para os pacientes resistentes ao tratamento clínico, indica-se a lavagem intestinal
+- Lavagem intestinal – pacientes que não respondem satisfatoriamente ao tratamento medicamentoso e dietético, ou aqueles com fecalomas mais altos, devem ser tratados com clister glicerinado ou de soro fisiológico. Para os pacientes resistentes ao tratamento clínico, indica-se a lavagem intestinal
 
 ---
 

@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — vigência declarada pela CPPAS 
 arquivo_original: "PROTOCOLO-SESDF-2023-ASSISTENCIA-NUTRICIONAL-ADULTO-UTI.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-assistencia-nutricional-de-adultos-em-terapia-intensiva-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [nutricao-clinica, terapia-intensiva, atencao-hospitalar]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 46 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2023-ASSISTENCIA-NUTRICIONAL-ADULTO-UTI.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-de-assistencia-nutricional-de-adultos-em-terapia-intensiva-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Leituras visuais:** feitas todas, sem pendência. As fichas das páginas 37 e 38 (só imagem; o texto das páginas é só o rodapé) foram lidas na imagem girada e transcritas em tabelas por quadro, abaixo de cada imagem, como texto da figura; também o texto do fluxograma da página 42 (na ordem do fluxo), os rótulos da escala de pratos da página 40 e os rótulos "90°" da figura da página 32.
 - **Fidelidade:** erros e grafias do original mantidos, como "Europeian", "derepouso", "seráprejudicado", "paraprocedimentos", "dopaciente", "marçode", "doseletrólitos", "aumentarprogressivamente", "paraa", "gastroinstestinal", "Nutricional Risk Screening", "Screenning", "Psysiology", "Nutricioniostas", "Ceciccola", "duluição", "relacionada e evento crônico", "Desnutrição não relacionado à doença", o "a3er" (ligadura "ft" mal codificada, que aparece assim também na página) da referência 37 e "Concentração de O" (o "2" de O₂ não existe no PDF, cortado pela célula). Em "APACHE > 10" (Anexo 01), o PDF desenha um traço sob o ">", que se lê "≥"; o texto do PDF é ">", mantido. Em "45o" (Anexo 09) o "o" está em sobrescrito no PDF (`<sup>o</sup>`). No Anexo 07, o prato de 50% aparece sem área em preto no PDF.
 - **Conferência palavra a palavra:** 11.337 palavras no PDF (sem o rodapé e sem as palavras desenhadas dentro dos recortes das páginas 40 e 42, que viraram texto da figura: 5 e 111) e 11.337 na transcrição (sem marcadores, links de imagem e texto de figura), contadas em NFKC e separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; 0 faltando e 0 sobrando. As palavras lidas das imagens das páginas 37 e 38 ficam fora da contagem e foram conferidas visualmente.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 65 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 53 "•", 12 "o" (segundo nível do Word, em Courier). Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 12.125 palavras antes e 12.113 depois; a diferença são os 12 "o" de marcador retirados, que não são palavra. O resultado da conferência contra o PDF registrado acima continua valendo para o texto, que não mudou; os 12 "o" de marcador, que já eram explicados ali ou contados como palavra dos dois lados, passam a ser descontados do PDF, como manda a regra da v1.66.0.
 
 ---
 
@@ -135,47 +136,47 @@ Evidências científicas indicam uma melhora significativa na oferta da terapia 
 
 As Unidades de Terapia Intensiva apresentam pacientes internados com as mais diversas patologias. Foram utilizados o CID-10 das patologias mais prevalentes nesse serviço levando em consideração o estado nutricional e sua reabilitação:
 
-• CID-10 E40: Kwashiorkor
+- CID-10 E40: Kwashiorkor
 
-• CID-10 E46: Desnutrição protéico-calórica não especificada;
+- CID-10 E46: Desnutrição protéico-calórica não especificada;
 
-• CID-10 E90: Transtornos Nutricionais e Metabólicos em doenças classificados em outra parte;
+- CID-10 E90: Transtornos Nutricionais e Metabólicos em doenças classificados em outra parte;
 
-• CID-10 R13: Disfagia
+- CID-10 R13: Disfagia
 
-• CID-10 T 14.0: Traumatismo superficial de região não especificada do corpo
+- CID-10 T 14.0: Traumatismo superficial de região não especificada do corpo
 
-• CID-10 T14.9: Traumatismo não especificado
+- CID-10 T14.9: Traumatismo não especificado
 
-• CID-10 M8000/3: Neoplasia maligna
+- CID-10 M8000/3: Neoplasia maligna
 
-• CID-10 J989: Transtorno respiratório não especificados
+- CID-10 J989: Transtorno respiratório não especificados
 
-• CID-10 J960: Insuficiência respiratória aguda
+- CID-10 J960: Insuficiência respiratória aguda
 
-• CID-10 G96: Outros transtornos do sistema nervoso central
+- CID-10 G96: Outros transtornos do sistema nervoso central
 
-• CID-10 I25: Doença isquêmica crônica do coração
+- CID-10 I25: Doença isquêmica crônica do coração
 
-• CID-10 I210: Infarto agudo transmural da parede anterior do miocárdio
+- CID-10 I210: Infarto agudo transmural da parede anterior do miocárdio
 
-• CID-10 I26: Embolia pulmonar com menção de cor pulmonale
+- CID-10 I26: Embolia pulmonar com menção de cor pulmonale
 
-• CID-10 A419: Septicemia não especificada
+- CID-10 A419: Septicemia não especificada
 
-• CID-10 J189 Pneumonia não especificada
+- CID-10 J189 Pneumonia não especificada
 
-• CID-10 K65: Peritonite aguda
+- CID-10 K65: Peritonite aguda
 
-• CID-10 N179: Insuficiência Renal Aguda não especificada
+- CID-10 N179: Insuficiência Renal Aguda não especificada
 
-• CID-10 N390: Infecção do trato urinário de localização não especificada
+- CID-10 N390: Infecção do trato urinário de localização não especificada
 
-• CID-10 I64: Acidente Vascular Cerebral não especificado
+- CID-10 I64: Acidente Vascular Cerebral não especificado
 
-• CID-10 B342: Infecção por coronavírus de localização não especificada
+- CID-10 B342: Infecção por coronavírus de localização não especificada
 
-• CID 10 U049: Síndrome respiratória aguda grave
+- CID 10 U049: Síndrome respiratória aguda grave
 
 ### 5- Diagnóstico Clínico ou Situacional
 
@@ -281,9 +282,9 @@ b) Discutir os casos clínicos com a equipe multiprofissional;
 
 c) Definir conduta nutricional:
 
-• Atualizar as informações relacionadas à dieta via oral e enteral para o técnico em nutrição até o horário pré-determinado em cada hospital;
+- Atualizar as informações relacionadas à dieta via oral e enteral para o técnico em nutrição até o horário pré-determinado em cada hospital;
 
-• Informar a equipe médica quanto a inadequação da ingestão e/ou intolerância da via oral ou enteral e sugerir início de nutrição parenteral ou adequação da formulação de acordo com as necessidades nutricionais;
+- Informar a equipe médica quanto a inadequação da ingestão e/ou intolerância da via oral ou enteral e sugerir início de nutrição parenteral ou adequação da formulação de acordo com as necessidades nutricionais;
 
 d) Realizar a triagem e avaliação nutricional dos pacientes admitidos;
 
@@ -365,95 +366,95 @@ A terapia nutricional deve ser iniciada precocemente, nas primeiras 24 horas de 
 
 **Estimativa das necessidades calóricas**⁴,¹⁵:
 
-• Quando possível, estimar com calorimetria indireta;
+- Quando possível, estimar com calorimetria indireta;
 
-• Ofertar 15 a 20 kcal/kg de peso atual/dia nos primeiros 3 dias após a injúria;
+- Ofertar 15 a 20 kcal/kg de peso atual/dia nos primeiros 3 dias após a injúria;
 
-• Ofertar 20 a 30 kcal/kg de peso/dia a partir do 4º dia;
+- Ofertar 20 a 30 kcal/kg de peso/dia a partir do 4º dia;
 
-• Ajustar individualmente a oferta calórica segundo o quadro clínico e achados das avaliações nutricionais subsequentes em casos de internação prolongada.
+- Ajustar individualmente a oferta calórica segundo o quadro clínico e achados das avaliações nutricionais subsequentes em casos de internação prolongada.
 
-o Quanto maior a gravidade do paciente, menor deve ser a oferta calórica (20kcal/kg) atual;
+  - Quanto maior a gravidade do paciente, menor deve ser a oferta calórica (20kcal/kg) atual;
 
-o Se utilizadas equações preditivas para estimar a necessidade energética do paciente, uma oferta de até 70% das necessidades estimadas deve ser utilizada durante a primeira semana de internação na UTI²⁹.
+  - Se utilizadas equações preditivas para estimar a necessidade energética do paciente, uma oferta de até 70% das necessidades estimadas deve ser utilizada durante a primeira semana de internação na UTI²⁹.
 
-o À medida em que o paciente inicia a recuperação, aumentarprogressivamente a oferta, até atingir 30 kcal/kg/dia;
+  - À medida em que o paciente inicia a recuperação, aumentarprogressivamente a oferta, até atingir 30 kcal/kg/dia;
 
-o Para pacientes em recuperação, a oferta calórica mínima deve ser de 25 kcal/kg;
+  - Para pacientes em recuperação, a oferta calórica mínima deve ser de 25 kcal/kg;
 
-• Pacientes obesos (IMC > 30): não exceder 60 – 70 % do gasto energético estimado pela calorimetria indireta. Quando não disponível, estimar necessidade calórica conforme descrito abaixo:
+- Pacientes obesos (IMC > 30): não exceder 60 – 70 % do gasto energético estimado pela calorimetria indireta. Quando não disponível, estimar necessidade calórica conforme descrito abaixo:
 
-o 11 - 14 kcal / kg de peso atual para IMC 30 a 50 kg/m²;
+  - 11 - 14 kcal / kg de peso atual para IMC 30 a 50 kg/m²;
 
-o 22 - 25 kcal / kg de peso ideal para IMC > 50 kg/m². Considerar o IMC de 25 kg/m² para o cálculo do peso ideal²⁹.
+  - 22 - 25 kcal / kg de peso ideal para IMC > 50 kg/m². Considerar o IMC de 25 kg/m² para o cálculo do peso ideal²⁹.
 
 **Nota:** Considerar outras calorias não dietéticas (soro glicosado, propofol etc.) no cálculo da ingestão diária total do paciente³⁶.
 
 **Estimativa das necessidades proteicas:** ¹⁵,³⁶,³⁸
 
-• Ofertar progressivamente 1,3 a 2,0 g/kg de peso atual. Esta oferta pode ser aumentada em pacientes grandes queimados, com politraumatismo, em hemodiálise contínua, peritoneostomia, grandes cirurgias ou outras situações;
+- Ofertar progressivamente 1,3 a 2,0 g/kg de peso atual. Esta oferta pode ser aumentada em pacientes grandes queimados, com politraumatismo, em hemodiálise contínua, peritoneostomia, grandes cirurgias ou outras situações;
 
-• Para atingir as metas proteicas, geralmente faz-se necessário a utilização de módulo de proteína. Entretanto, sugere-se não utilizar suplementos proteicos nas primeiras 24h, uma vez que a adição de suplementos de proteína enteral concomitante à progressão do volume da alimentação enteral poderá ocasionar hiperalimentação nos pacientes, ou avaliar individualmente cada caso;
+- Para atingir as metas proteicas, geralmente faz-se necessário a utilização de módulo de proteína. Entretanto, sugere-se não utilizar suplementos proteicos nas primeiras 24h, uma vez que a adição de suplementos de proteína enteral concomitante à progressão do volume da alimentação enteral poderá ocasionar hiperalimentação nos pacientes, ou avaliar individualmente cada caso;
 
-• Presença de insuficiência renal aguda, crônica agudizada ou insuficiência hepática não muda esta indicação.
+- Presença de insuficiência renal aguda, crônica agudizada ou insuficiência hepática não muda esta indicação.
 
-• Sugestão para o alcance progressivo da meta proteica (1,3 a 2,0gptn/kg/dia)²⁹,³⁰:
+- Sugestão para o alcance progressivo da meta proteica (1,3 a 2,0gptn/kg/dia)²⁹,³⁰:
 
-o Dias 1 e 2: até 0,8gptn/kg/dia
+  - Dias 1 e 2: até 0,8gptn/kg/dia
 
 **Atenção:** sugere-se não incluir módulo proteico nas primeiras 24h. Incluir a partir do dia 2, caso o paciente não esteja recebendo aproximadamente 0,8g/kg/dia de proteínas);
 
-o Dias 3 e 4: 0,8 a 1,2gptn/kg/dia;
+  - Dias 3 e 4: 0,8 a 1,2gptn/kg/dia;
 
-o A partir do dia 5: >1,2gptn/kg/dia.
+  - A partir do dia 5: >1,2gptn/kg/dia.
 
-• Obesos:
+- Obesos:
 
-o IMC 30 - 40: fornecer ≥ 2,0 g / kg de peso ideal;
+  - IMC 30 - 40: fornecer ≥ 2,0 g / kg de peso ideal;
 
-o IMC ≥ 40: fornecer ≥ 2,5 g / kg de peso ideal.
+  - IMC ≥ 40: fornecer ≥ 2,5 g / kg de peso ideal.
 
-o Considerar o IMC de 25 kg/m²para o cálculo do peso ideal²⁹.
+  - Considerar o IMC de 25 kg/m²para o cálculo do peso ideal²⁹.
 
 **Micronutrientes:**⁴³
 
-• Os pacientes com demanda metabólica elevada ou que recebem uma quantidade inferior a 2000kcal/dia de fórmula enteral deverão ser avaliados quanto à adequação do fornecimento dos micronutrientes e possíveis deficiências que deverão ser corrigidas.
+- Os pacientes com demanda metabólica elevada ou que recebem uma quantidade inferior a 2000kcal/dia de fórmula enteral deverão ser avaliados quanto à adequação do fornecimento dos micronutrientes e possíveis deficiências que deverão ser corrigidas.
 
 **Fibras:**⁴⁴
 
-• Considerar a prescrição de 10 a 20 g/dia de fibras solúveis (em doses divididas ao longo de 24h) nos pacientes hemodinamicamente estáveis para manutenção da microbiota e promoção da saúde intestinal, inclusive para auxiliar no controle da diarreia⁴,³⁵.
+- Considerar a prescrição de 10 a 20 g/dia de fibras solúveis (em doses divididas ao longo de 24h) nos pacientes hemodinamicamente estáveis para manutenção da microbiota e promoção da saúde intestinal, inclusive para auxiliar no controle da diarreia⁴,³⁵.
 
-• Evitar fibras solúveis e insolúveis nos pacientes com risco de isquemia intestinal (avaliar dose prescrita de drogas vasoativas) ou dismotilidade importante.
+- Evitar fibras solúveis e insolúveis nos pacientes com risco de isquemia intestinal (avaliar dose prescrita de drogas vasoativas) ou dismotilidade importante.
 
 **Probióticos:**⁴,¹⁵
 
-• Podem ser utilizados visando a manutenção da microbiota intestinal, atuando como barreira microbiológica à translocação bacteriana, prevenindo infecções por bactérias patogênicas, além do efeito na sinalização gênica para produção de citocinas anti-inflamatórias e modulação da resposta imune.
+- Podem ser utilizados visando a manutenção da microbiota intestinal, atuando como barreira microbiológica à translocação bacteriana, prevenindo infecções por bactérias patogênicas, além do efeito na sinalização gênica para produção de citocinas anti-inflamatórias e modulação da resposta imune.
 
-• O uso pode ser indicado para pacientes selecionados, desde que não estejam imunossuprimidos, sépticos, em pós-operatório recente com anastomose intestinal, cirurgia de vias biliares e pancreática, isquemia intestinal, doenças hematológicas e reumatológicas (populações excluídas dos estudos).
+- O uso pode ser indicado para pacientes selecionados, desde que não estejam imunossuprimidos, sépticos, em pós-operatório recente com anastomose intestinal, cirurgia de vias biliares e pancreática, isquemia intestinal, doenças hematológicas e reumatológicas (populações excluídas dos estudos).
 
-• Não há consenso para a prescrição da dose e tipos de cepas.
+- Não há consenso para a prescrição da dose e tipos de cepas.
 
-• Não há consenso quanto ao uso de probióticos nos casos de pancreatite aguda, com estudo mostrando aumento de mortalidade.
+- Não há consenso quanto ao uso de probióticos nos casos de pancreatite aguda, com estudo mostrando aumento de mortalidade.
 
 **Glutamina:**⁴,¹⁵,³³,²⁹
 
-• Não é recomendado o uso de glutamina enteral ou parenteral rotineiramente em pacientes críticos.
+- Não é recomendado o uso de glutamina enteral ou parenteral rotineiramente em pacientes críticos.
 
-• Em pacientes traumatizados, o uso de glutamina enteral pode ser considerado, numa quantidade de 0,2 a 0,3 g/kg de peso atual nos primeiros 5 dias. No caso de cicatrização prejudicada de feridas, ela pode ser administrada por um período de 10 a 15 dias.
+- Em pacientes traumatizados, o uso de glutamina enteral pode ser considerado, numa quantidade de 0,2 a 0,3 g/kg de peso atual nos primeiros 5 dias. No caso de cicatrização prejudicada de feridas, ela pode ser administrada por um período de 10 a 15 dias. 
 
-• Em pacientes queimados, com a área de superfície corporal queimada acima de 20%, pode ser considerado o uso de glutamina enteral, numa quantidade de 0,3 a 0,5 g/kg de peso atual por um período de 10 a 15 dias.
+- Em pacientes queimados, com a área de superfície corporal queimada acima de 20%, pode ser considerado o uso de glutamina enteral, numa quantidade de 0,3 a 0,5 g/kg de peso atual por um período de 10 a 15 dias.
 
-• O uso parenteral de glutamina está contraindicado em pacientes com disfunção orgânica múltipla, disfunção renal, disfunção hepática ou instabilidade hemodinâmica.
+- O uso parenteral de glutamina está contraindicado em pacientes com disfunção orgânica múltipla, disfunção renal, disfunção hepática ou instabilidade hemodinâmica.
 
 **Dieta imunomoduladora:**⁴,¹⁵,³³,⁴⁴
 
-• Não é recomendado o uso de dieta imunomoduladora rotineiramente em pacientes críticos.
+- Não é recomendado o uso de dieta imunomoduladora rotineiramente em pacientes críticos.
 
-• A prescrição de dieta imunomoduladora em pacientes sépticos deve ser evitada.
+- A prescrição de dieta imunomoduladora em pacientes sépticos deve ser evitada.
 
-• Em pacientes cirúrgicos hemodinamicamente estáveis em pós-operatório de grandes cirurgias por câncer e pós trauma crânio-encefálico, a utilização de fórmulas enterais contendo arginina, ácido eicosapentaenóico (EPA), ácido docosahexaenóico (DHA) e nucleotídeos pode ser considerada.
+- Em pacientes cirúrgicos hemodinamicamente estáveis em pós-operatório de grandes cirurgias por câncer e pós trauma crânio-encefálico, a utilização de fórmulas enterais contendo arginina, ácido eicosapentaenóico (EPA), ácido docosahexaenóico (DHA) e nucleotídeos pode ser considerada.
 
-• O uso de fórmula imunomoduladora como suplemento ou NE no período pré- operatório (por cinco dias) e/ou pós-operatório (por sete dias) é recomendado para pacientes a serem submetidos a cirurgia de grande porte por câncer do TGI ou de cabeça e pescoço, especialmente naqueles com desnutrição ou em risco nutricional.
+- O uso de fórmula imunomoduladora como suplemento ou NE no período pré- operatório (por cinco dias) e/ou pós-operatório (por sete dias) é recomendado para pacientes a serem submetidos a cirurgia de grande porte por câncer do TGI ou de cabeça e pescoço, especialmente naqueles com desnutrição ou em risco nutricional.
 
 **Manejo de intercorrências gastrointestinais:**
 
@@ -1225,15 +1226,15 @@ _Texto da figura:_
 
 **Atenção:**
 
-• Sempre manter cabeceira elevada entre 30 e 45<sup>o</sup>;
+- Sempre manter cabeceira elevada entre 30 e 45<sup>o</sup>;
 
-• A Nutrição enteral deverá ser administrada de forma contínua, preferencialmente em bomba de infusão;
+- A Nutrição enteral deverá ser administrada de forma contínua, preferencialmente em bomba de infusão;
 
-• Volume residual gástrico deve ser aferido **apenas** quando o paciente apresentar algum sinal de intolerância, como: distensão abdominal, regurgitação, vômitos ou broncoaspiração ou no pós-operatório de cirurgia abdominal e/ou à critério médico
+- Volume residual gástrico deve ser aferido **apenas** quando o paciente apresentar algum sinal de intolerância, como: distensão abdominal, regurgitação, vômitos ou broncoaspiração ou no pós-operatório de cirurgia abdominal e/ou à critério médico
 
-• A verificação rotineira do resíduo gástrico não deve ser realizada em pacientes sem sinais de intolerância, pois prejudica o aporte nutricional e não há benefícios em relação a menor ocorrência de broncoaspiração, infecções, morbimortalidade;
+- A verificação rotineira do resíduo gástrico não deve ser realizada em pacientes sem sinais de intolerância, pois prejudica o aporte nutricional e não há benefícios em relação a menor ocorrência de broncoaspiração, infecções, morbimortalidade;
 
-• Em caso de repetição de volume residual gástrico acima de 500 ml, com uso de procinético padronizados na SES, discutir com a equipe médica a passagem endoscópica da sonda enteral pós-pilórica.
+- Em caso de repetição de volume residual gástrico acima de 500 ml, com uso de procinético padronizados na SES, discutir com a equipe médica a passagem endoscópica da sonda enteral pós-pilórica.
 
 #### Anexo 10 - Ficha Técnica para Indicadores de Qualidade
 

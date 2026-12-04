@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — listado pela CPPAS na página \
 arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-DE-CATARATA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/cf2e5293-2694-ac50-34f2-e976dd5edead"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 8 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-DE-CATARATA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/cf2e5293-2694-ac50-34f2-e976dd5edead |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** título da capa reunido numa linha; títulos separados do texto; lista de CID-10 separada em um código por linha; continuações de itens de lista reunidas ao item; referências bibliográficas separadas uma por parágrafo pela numeração em sequência (o extrator juntava referências vizinhas e partia outras).
 - **Fidelidade:** erros do original mantidos, como "H25.1" repetido para "Catarata Senil Incipiente" e "Catarata Senil Nuclear", "serão encaminhado", "Padente" (Fluxo 1), "Normas e Manuais Técnicas", a referência 2 repetida como 4 e referências sem relação com catarata (estrabismo, retinoblastoma, glaucoma etc.), comuns aos protocolos de oftalmologia da época.
 - **Conferência palavra a palavra:** 1.668 palavras no PDF (sem o rodapé repetido) e na transcrição (sem os textos das figuras); nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 10 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 6 "•", 4 "➢". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 1.997 palavras antes e 1.997 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -139,31 +140,31 @@ Atualmente a demanda por Cirurgia Oftalmológica tem aumentado, gerando grandes 
 
 Os pacientes diagnosticados com Catarata serão encaminhado ao Ambulatório Pré Cirúrgico de Catarata e inseridos posteriormente na fila Cirúrgica Eletiva da Catarata de acordo com os seguintes critérios:
 
-➢ Vermelho:
+- Vermelho:
 
 - Paciente com visão no melhor olho pior que 20/200;
 
 - Pacientes com comorbidades que possam dificultar realização de cirurgias com anestesia local apenas, sendo necessário sedação profunda e/ou anestesia geral, com ou sem necessidade de internação. Possuindo um dos seguintes critérios:
 
-• Risco Cirúrgico ASA III;
+  - Risco Cirúrgico ASA III;
 
-• Alterações neurológicas que prejudicam colaboração do paciente no momento da cirurgia;
+  - Alterações neurológicas que prejudicam colaboração do paciente no momento da cirurgia;
 
-• Tremores que dificultam posicionamento na mesa cirúrgica e realização do procedimento;
+  - Tremores que dificultam posicionamento na mesa cirúrgica e realização do procedimento;
 
 - Pacientes com catarata congênita ou infantil menores que 2 anos;
 
-➢ Amarelo:
+- Amarelo:
 
 - Pacientes com visão no melhor olho pior que 20/80 e até 20/200;
 
 - Pacientes com catarata congênita ou infantil maiores que 2 anos;
 
-➢ Verde:
+- Verde:
 
 - Pacientes com visão corrigida de 20/40 a 20/80 no melhor olho;
 
-➢ Pré Operatório Oftalmológico com validade de 1 ano:
+- Pré Operatório Oftalmológico com validade de 1 ano:
 
 - Avaliação de segmento posterior do olho através de Mapeamento de Retina (quando houver transparência de meios que permita exame) ou USG Ocular (quando catarata impedir realização no exame);
 
@@ -239,11 +240,11 @@ Não se aplica.
 
 ### 9- Benefícios Esperados
 
-• Equidade no atendimento baseada na classificação de risco;
+- Equidade no atendimento baseada na classificação de risco;
 
-• Redução da fila de espera para cirurgias eletivas de catarata;
+- Redução da fila de espera para cirurgias eletivas de catarata;
 
-• Instrumentalizar os médicos reguladores quanto às solicitações de cirurgias eletivas de cataratas.
+- Instrumentalizar os médicos reguladores quanto às solicitações de cirurgias eletivas de cataratas.
 
 ### 10- Monitorização
 

@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência declarada no item 9.1 \"até que estej
 arquivo_original: "NOTA-TECNICA-SESDF-5-2025-GESTI-SRAG-BRONQUIOLITE-NEONATAL.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/111e60b3-d0af-39d6-0722-fc548352c00f"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [terapia-intensiva, saude-da-crianca-e-do-adolescente, vigilancia-em-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 9 |
 | Nome do Arquivo Original | NOTA-TECNICA-SESDF-5-2025-GESTI-SRAG-BRONQUIOLITE-NEONATAL.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/111e60b3-d0af-39d6-0722-fc548352c00f |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -59,6 +59,7 @@ acesso: publico
 - **Tabelas:** o quadro das definições de SG e SRAG (páginas 3 e 4) e o quadro de destino conforme o teste rápido e o painel viral (páginas 4 e 5) foram montados à mão em Markdown, com os parágrafos de cada célula separados por `<br>`. No primeiro, a célula da coluna SRAG é mesclada em toda a altura do quadro e ficou na primeira linha, com as demais vazias. Os textos sublinhados do original ("Reagente", "Não reagente" e dois parágrafos) ficaram sem marca.
 - **Imagens:** 8 imagens, nenhuma guardada (critério da Trilha I): brasão do GDF no topo da página 1 e, na página 9, os seis selos de assinatura eletrônica e o código QR de conferência.
 - **Conferência palavra a palavra:** 3.912 palavras no PDF (sem o rodapé de página) e 3.912 na transcrição, nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 4 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 4 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.947 palavras antes e 3.947 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -199,13 +200,13 @@ Para os demais, as medidas de isolamento devem ser mantidas até a resolução d
 
 Observações a serem consideradas:
 
-• Após período definido para as precauções, realizar monitoramento clínico e reforçar as orientações de precaução padrão.
+- Após período definido para as precauções, realizar monitoramento clínico e reforçar as orientações de precaução padrão.
 
-• Se possível, o RN com suspeita de Covid-19 deve ser mantido em precaução de contato e gotículas em um ambiente de transição, separado de RN com Covid-19 confirmada, até a confirmação ou descarte da doença.
+- Se possível, o RN com suspeita de Covid-19 deve ser mantido em precaução de contato e gotículas em um ambiente de transição, separado de RN com Covid-19 confirmada, até a confirmação ou descarte da doença.
 
-• Importante manter a precaução padrão em todas as situações, mesmo após a saída da precaução de contato/gotícula/aerossóis. Nesse sentido, a higienização das mãos e o uso de luvas pelos profissionais de saúde durante a troca de fraldas é fundamental, pois há contato com secreções.
+- Importante manter a precaução padrão em todas as situações, mesmo após a saída da precaução de contato/gotícula/aerossóis. Nesse sentido, a higienização das mãos e o uso de luvas pelos profissionais de saúde durante a troca de fraldas é fundamental, pois há contato com secreções.
 
-• Caso o RN receba alta hospitalar e a mãe ainda esteja com sintomas de COVID-19 ou outra virose respiratória, as orientações de alta devem ser fornecidas em um local específico, fora da UTI, separado dos demais RNs. Orientar a manutenção de máscara cirúrgica e higiene das mãos antes de tocar no RN.
+- Caso o RN receba alta hospitalar e a mãe ainda esteja com sintomas de COVID-19 ou outra virose respiratória, as orientações de alta devem ser fornecidas em um local específico, fora da UTI, separado dos demais RNs. Orientar a manutenção de máscara cirúrgica e higiene das mãos antes de tocar no RN.
 
 ### 8. CONDUTA PARA OS ACOMPANHANTES DE RECÉM-NASCIDOS COM SG E SRAG:
 

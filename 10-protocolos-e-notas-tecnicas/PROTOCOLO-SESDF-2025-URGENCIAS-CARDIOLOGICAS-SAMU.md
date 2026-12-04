@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 18/02/2025 a 18/02/2027 informada p
 arquivo_original: "PROTOCOLO-SESDF-2025-URGENCIAS-CARDIOLOGICAS-SAMU.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/e3454ac0-dee5-4c4e-b1e2-35d1d634aeb8"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [urgencia-e-emergencia, regulacao-do-acesso]
 subtemas: [samu-192]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 35 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-URGENCIAS-CARDIOLOGICAS-SAMU.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/e3454ac0-dee5-4c4e-b1e2-35d1d634aeb8 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista de abreviaturas separada em uma sigla por linha; itens de lista partidos na quebra de linha ou de página reunidos; itens "o", "•" e "▪" colados ao item anterior separados; frase "Caso haja suspeita de PCR, iniciar PROTOCOLO DE PCR." separada do item anterior, como no original; subtítulos "Paciente Bradicárdico FC< 50bpm:" e "Insuflações de boa qualidade compreendem:" separados do texto anterior; lista de orientação médica do item 10.3 refeita linha a linha como no original; referências 1, 11 e 12, partidas na quebra de linha, reunidas.
 - **Figuras:** nenhuma imagem guardada. Além das molduras do número da página, a única imagem do PDF é o brasão do GDF no topo da capa.
 - **Conferência palavra a palavra:** 7.737 palavras na cópia de trabalho do PDF (sem o rodapé) e na transcrição, nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 347 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo, "    - " no terceiro): 171 "o" (segundo nível do Word, em Courier), 134 "•", 42 "▪"; 3 marcadores repetidos logo depois do primeiro ("- • texto", "● ➢ texto", "• •texto") saíram. Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 7.971 palavras antes e 7.800 depois; a diferença são os 171 "o" de marcador retirados, que não são palavra. O resultado da conferência contra o PDF registrado acima continua valendo para o texto, que não mudou; os 171 "o" de marcador, que já eram explicados ali ou contados como palavra dos dois lados, passam a ser descontados do PDF, como manda a regra da v1.66.0.
 
 ---
 
@@ -258,71 +259,71 @@ Ausência de informações coerentes ou verossímeis fornecidas pelo solicitante
 
 Avaliar os questionamentos:
 
-• Avaliar risco de gravidade – Nível de Consciência / Respiração
+- Avaliar risco de gravidade – Nível de Consciência / Respiração
 
-o Paciente está desmaiado? (Inconsciente);
+  - Paciente está desmaiado? (Inconsciente);
 
-o Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios – cianose?)
+  - Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios – cianose?)
 
 Caso haja suspeita de PCR, iniciar PROTOCOLO DE PCR.
 
 Excluída gravidade maior:
 
-• Solicitar falar com o paciente:
+- Solicitar falar com o paciente:
 
-o Quando iniciou a dor?
+  - Quando iniciou a dor?
 
-o Como é a sua dor?
+  - Como é a sua dor?
 
-o Esta dor é recorrente?
+  - Esta dor é recorrente?
 
-o Teve abalo emocional?
+  - Teve abalo emocional?
 
-o Está com falta de ar?
+  - Está com falta de ar?
 
-o A dor piora com a palpação ou respiração profunda?
+  - A dor piora com a palpação ou respiração profunda?
 
-o Está com febre, dor no corpo ou vômitos?
+  - Está com febre, dor no corpo ou vômitos?
 
-o História anterior de angina e/ou IAM ou uso de medicamentos anti-anginosos?
+  - História anterior de angina e/ou IAM ou uso de medicamentos anti-anginosos?
 
-o Tem outras queixas?
+  - Tem outras queixas?
 
-o É portador de comorbidades como Hipertensão Arterial / Diabetes / Tabagismo / Dislipidemia?
+  - É portador de comorbidades como Hipertensão Arterial / Diabetes / Tabagismo / Dislipidemia?
 
-o É usuário de drogas (principalmente cocaína)?
+  - É usuário de drogas (principalmente cocaína)?
 
 Considerar o envio de USA se houver:
 
-• Dor precordial;
+- Dor precordial;
 
-• Dispneia aguda;
+- Dispneia aguda;
 
-• História de overdose ou envenenamento;
+- História de overdose ou envenenamento;
 
-• Pulso anormal;
+- Pulso anormal;
 
-• Alteração súbita da consciência: orientar a lateralizar a cabeça e não oferecer líquidos. Se não estiver respirando iniciar as compressões torácicas.
+- Alteração súbita da consciência: orientar a lateralizar a cabeça e não oferecer líquidos. Se não estiver respirando iniciar as compressões torácicas.
 
 Considerar o envio de USB se houver:
 
-• Dor precordial atípica (dor no peito, em fincada, que piora com a respiração, tosse ou movimentação);
+- Dor precordial atípica (dor no peito, em fincada, que piora com a respiração, tosse ou movimentação);
 
-• Vômitos persistentes (vômitos contínuos ou que ocorrem sem alívio entre os episódios) ;
+- Vômitos persistentes (vômitos contínuos ou que ocorrem sem alívio entre os episódios) ;
 
-• História cardíaca importante (doença coronariana, arritmia);
+- História cardíaca importante (doença coronariana, arritmia);
 
-• Dor moderada (dor intensa, mas suportável);
+- Dor moderada (dor intensa, mas suportável);
 
-• História de hipertensão arterial;
+- História de hipertensão arterial;
 
-• História de Diabetes Mellitus.
+- História de Diabetes Mellitus.
 
 Realizar orientação médica se houver:
 
-• Dor atípica em paciente de risco cardiovascular leve, orientar remoção por meios próprios;
+- Dor atípica em paciente de risco cardiovascular leve, orientar remoção por meios próprios;
 
-• Dor de leve intensidade, orientar remoção por meios próprios.
+- Dor de leve intensidade, orientar remoção por meios próprios.
 
 #### 6.4. Conduta Preventiva
 
@@ -332,45 +333,45 @@ Não se aplica.
 
 Avaliação:
 
-• Realizar avaliação primária com ênfase para: manter o paciente com cabeceira elevada em torno de 45° e tranquilizá-lo;
+- Realizar avaliação primária com ênfase para: manter o paciente com cabeceira elevada em torno de 45° e tranquilizá-lo;
 
-• Realizar avaliação secundária com ênfase para:
+- Realizar avaliação secundária com ênfase para:
 
-o Monitorar sinais vitais, oximetria de pulso e glicemia capilar; entrevista SAMPLA (Sinais Vitais (S), Alergias (A), Medicamentos (M), Passado Médico (P), Ingestão de Líquidos (L) e Ambiente do Evento (A);
+  - Monitorar sinais vitais, oximetria de pulso e glicemia capilar; entrevista SAMPLA (Sinais Vitais (S), Alergias (A), Medicamentos (M), Passado Médico (P), Ingestão de Líquidos (L) e Ambiente do Evento (A);
 
-o Oferecer O2 por máscara não reinalante 10 a 15 l/mim se SatO2 < 94%.
+  - Oferecer O2 por máscara não reinalante 10 a 15 l/mim se SatO2 < 94%.
 
 Alta suspeita da Síndrome Coronariana Aguda (SCA):
 
-• USB:
+- USB:
 
-o Instalar acesso venoso periférico
+  - Instalar acesso venoso periférico
 
-• USA:
+- USA:
 
-o Realizar ECG (eletrocardiograma) de 12 derivações. ECG com alterações sugestivas de SCA – Síndrome coronariana aguda (elevação do segmento ST, bloqueio de ramo esquerdo novo ou supostamente novo, infradesnivelamento do segmento ST ou inversão dinâmica da onda T);
+  - Realizar ECG (eletrocardiograma) de 12 derivações. ECG com alterações sugestivas de SCA – Síndrome coronariana aguda (elevação do segmento ST, bloqueio de ramo esquerdo novo ou supostamente novo, infradesnivelamento do segmento ST ou inversão dinâmica da onda T);
 
-o Instalar acesso venoso periférico.
+  - Instalar acesso venoso periférico.
 
 #### 6.6. Tratamento Farmacológico
 
-• USB:
+- USB:
 
-o Orientar dupla antiagregação plaquetária (AAS 300mg + clopidogrel 300mg se <75anos ou 75mg se >75anos).
+  - Orientar dupla antiagregação plaquetária (AAS 300mg + clopidogrel 300mg se <75anos ou 75mg se >75anos).
 
-• USA:
+- USA:
 
-o Administrar dupla antiagregação plaquetária (AAS 300mg + clopidogrel 300mg se <75anos ou 75mg se >75anos) (Contraindicações: hipersensibilidade conhecida, úlcera péptica ativa, discrasia sanguínea ou hepatopatia grave, intolerância a galactose);
+  - Administrar dupla antiagregação plaquetária (AAS 300mg + clopidogrel 300mg se <75anos ou 75mg se >75anos) (Contraindicações: hipersensibilidade conhecida, úlcera péptica ativa, discrasia sanguínea ou hepatopatia grave, intolerância a galactose);
 
-o Se o paciente for usuário de anticoagulação oral (marevan, rivaroxabana, apixabana, endoxabana ou dabigatrana) realizar dupla antiagregação plaquetária apenas com AAS 200mg e clopidogrel 75mg;
+  - Se o paciente for usuário de anticoagulação oral (marevan, rivaroxabana, apixabana, endoxabana ou dabigatrana) realizar dupla antiagregação plaquetária apenas com AAS 200mg e clopidogrel 75mg;
 
-o Administrar dinitrato de isossorbida 5 mg SL. Se houver persistência da dor pode ser repetido até 2 vezes (15 mg no máximo), com intervalos de 3 a 5 minutos entre as doses. Limitar a redução da PA em 10% se paciente normotenso ou até 30% se hipertenso;
+  - Administrar dinitrato de isossorbida 5 mg SL. Se houver persistência da dor pode ser repetido até 2 vezes (15 mg no máximo), com intervalos de 3 a 5 minutos entre as doses. Limitar a redução da PA em 10% se paciente normotenso ou até 30% se hipertenso;
 
-o Controlar PA e FC; (Contraindicações: PAS < 90 mmHg, FC <50bpm, em pacientes com suspeita de infarto de ventrículo direito (VD) ou infarto de parede inferior com possibilidade de envolvimento do VD; se o paciente fez uso de inibidores da fosfodiesterase: sildenafila nas últimas 24 horas ou de tadalafila nas últimas 48 horas; ou ainda de outros medicamentos para disfunção erétil nas últimas 24 horas );
+  - Controlar PA e FC; (Contraindicações: PAS < 90 mmHg, FC <50bpm, em pacientes com suspeita de infarto de ventrículo direito (VD) ou infarto de parede inferior com possibilidade de envolvimento do VD; se o paciente fez uso de inibidores da fosfodiesterase: sildenafila nas últimas 24 horas ou de tadalafila nas últimas 48 horas; ou ainda de outros medicamentos para disfunção erétil nas últimas 24 horas );
 
-o Se a dor isquêmica não for aliviada pelo nitrato, administrar Sulfato de morfina de 2 a 4 mg IV (diluída em 9 mL de AD), se dor intensa, pode-se repetir a morfina em 15 minutos, na dose de 2mg. Observar a possibilidade de depressão respiratória. Na eventualidade de hipotensão severa (<90mm/Hg) e/ou bradicardia (FC<50bpm), considerar o uso de Atropina na dose de 0,5 mg a 1,5 mg;
+  - Se a dor isquêmica não for aliviada pelo nitrato, administrar Sulfato de morfina de 2 a 4 mg IV (diluída em 9 mL de AD), se dor intensa, pode-se repetir a morfina em 15 minutos, na dose de 2mg. Observar a possibilidade de depressão respiratória. Na eventualidade de hipotensão severa (<90mm/Hg) e/ou bradicardia (FC<50bpm), considerar o uso de Atropina na dose de 0,5 mg a 1,5 mg;
 
-o Fazer Check list para trombolítico, se o paciente não apresentar contra indicação ao trombolítico encaminhar ao serviço de saúde mais próximo (Unidade de Pronto Atendimento ou Serviço Hospitalar de Emergência) se o paciente tiver contra indicação ao uso de trombolítico é indicado encaminhar ao hospital com serviço de hemodinâmica (IHBDF ou ICDF).
+  - Fazer Check list para trombolítico, se o paciente não apresentar contra indicação ao trombolítico encaminhar ao serviço de saúde mais próximo (Unidade de Pronto Atendimento ou Serviço Hospitalar de Emergência) se o paciente tiver contra indicação ao uso de trombolítico é indicado encaminhar ao hospital com serviço de hemodinâmica (IHBDF ou ICDF).
 
 ##### 6.6.1. Fármacos
 
@@ -397,13 +398,13 @@ A crise hipertensiva é uma situação clínica comum, caracterizada pelo aument
 
 Pacientes geralmente hipertensos, que possuem aparelho de aferição da pressão arterial em casa. A crise hipertensiva caracteriza-se pelo aumento rápido da PAD (Pressão Arterial Diastólica) > 120mmhg. Devemos atentar para os casos de urgência e emergência hipertensiva:
 
-• Urgência Hipertensiva: Sem sintomas graves e sem risco imediato a vida. Ausência de lesão aguda de órgão alvo ou comprometimento vascular, mas que pode evoluir para complicações graves;
+- Urgência Hipertensiva: Sem sintomas graves e sem risco imediato a vida. Ausência de lesão aguda de órgão alvo ou comprometimento vascular, mas que pode evoluir para complicações graves;
 
-•
+- 
 
-• Emergência Hipertensiva: Quando existe evidente dano agudo e progressivo vascular e de órgão alvo, com rápida descompensação da função de órgãos vitais e com risco iminente a vida ou de lesão orgânica irreversível, demandando início imediato da redução dos níveis pressóricos. Inclui os quadros de: encefalopatia hipertensiva, AVE (hemorragia subaracnoidea), complicações cardiovasculares (IAM, angina instável, dissecção de aorta, edema agudo de pulmão), falência renal.
+- Emergência Hipertensiva: Quando existe evidente dano agudo e progressivo vascular e de órgão alvo, com rápida descompensação da função de órgãos vitais e com risco iminente a vida ou de lesão orgânica irreversível, demandando início imediato da redução dos níveis pressóricos. Inclui os quadros de: encefalopatia hipertensiva, AVE (hemorragia subaracnoidea), complicações cardiovasculares (IAM, angina instável, dissecção de aorta, edema agudo de pulmão), falência renal.
 
-•
+- 
 
 #### 7.2. Critérios de Exclusão
 
@@ -413,85 +414,85 @@ Ausência de informações coerentes ou verossímeis fornecidas pelo solicitante
 
 Avaliar os questionamentos:
 
-• Avaliar risco de gravidade – Nível de Consciência / Respiração
+- Avaliar risco de gravidade – Nível de Consciência / Respiração
 
-o Paciente está desmaiado? (Inconsciente);
+  - Paciente está desmaiado? (Inconsciente);
 
-o Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios – cianose?)
+  - Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios – cianose?)
 
 Caso haja suspeita de PCR, iniciar PROTOCOLO DE PCR.
 
 Excluída gravidade maior:
 
-• Solicitar falar com o paciente:
+- Solicitar falar com o paciente:
 
-o Tem diagnóstico de hipertensão arterial?
+  - Tem diagnóstico de hipertensão arterial?
 
-o Usou seu medicamento anti-hipertensivo hoje?
+  - Usou seu medicamento anti-hipertensivo hoje?
 
-o Tem dor torácica?
+  - Tem dor torácica?
 
-o Está com falta de ar?
+  - Está com falta de ar?
 
-o Perdeu os sentidos ou está desorientado?
+  - Perdeu os sentidos ou está desorientado?
 
-o Tem cefaleia?
+  - Tem cefaleia?
 
-o Tem outras queixas?
+  - Tem outras queixas?
 
-o Possui quais comorbidades? (sempre investigar se antecedente de Doença Renal Crônica e Doença Arterial Coronariana)?
+  - Possui quais comorbidades? (sempre investigar se antecedente de Doença Renal Crônica e Doença Arterial Coronariana)?
 
 Considerar o envio de USA se houver:
 
-• Dor precordial;
+- Dor precordial;
 
-• Dispneia aguda;
+- Dispneia aguda;
 
-• Alteração súbita da consciência (Orientar a lateralizar a cabeça, não oferecer líquidos, e se não estiver respirando iniciar as compressões torácicas);
+- Alteração súbita da consciência (Orientar a lateralizar a cabeça, não oferecer líquidos, e se não estiver respirando iniciar as compressões torácicas);
 
-• Cefaleia intensa;
+- Cefaleia intensa;
 
-• Sudorese fria.
+- Sudorese fria.
 
 Considerar o envio de USB se houver:
 
-• Cefaleia moderada;
+- Cefaleia moderada;
 
-• Dispneia leve;
+- Dispneia leve;
 
-• Tontura ou escotomas.
+- Tontura ou escotomas.
 
 Realizar orientação médica se houver:
 
-• Hipertensão arterial crônica descontrolada: paciente assintomático, sem lesão de órgão alvo, que tem descontrole crônico da pressão arterial, orientar tomar o medicamento anti-hipertensivo e remoção por meios próprios;
+- Hipertensão arterial crônica descontrolada: paciente assintomático, sem lesão de órgão alvo, que tem descontrole crônico da pressão arterial, orientar tomar o medicamento anti-hipertensivo e remoção por meios próprios;
 
-• Pseudocrise hipertensiva: paciente que aferiu a pressão arterial e está hipertenso, mas relata ansiedade, dor ou que esqueceu de usar o medicamento anti-hipertensivo, orientar tratamento da causa base, como acalmar o paciente, usar analgésico, tomar o medicamento anti-hipertensivo e remoção por meios próprios caso a pressão arterial não reduza nos próximos minutos.
+- Pseudocrise hipertensiva: paciente que aferiu a pressão arterial e está hipertenso, mas relata ansiedade, dor ou que esqueceu de usar o medicamento anti-hipertensivo, orientar tratamento da causa base, como acalmar o paciente, usar analgésico, tomar o medicamento anti-hipertensivo e remoção por meios próprios caso a pressão arterial não reduza nos próximos minutos.
 
 Avaliação:
 
-• Realizar avaliação primária com ênfase para:
+- Realizar avaliação primária com ênfase para:
 
-o Manter a permeabilidade das vias aéreas e ventilação adequadas;
+  - Manter a permeabilidade das vias aéreas e ventilação adequadas;
 
-o Manter decúbito elevado no paciente consciente e decúbito lateral se paciente inconsciente (aspirar orofaringe se necessário).
+  - Manter decúbito elevado no paciente consciente e decúbito lateral se paciente inconsciente (aspirar orofaringe se necessário).
 
-• Realizar avaliação secundária com ênfase para:
+- Realizar avaliação secundária com ênfase para:
 
-o Entrevista SAMPLA;
+  - Entrevista SAMPLA;
 
-o Checar os pulsos radiais e pediosos bilaterais;
+  - Checar os pulsos radiais e pediosos bilaterais;
 
-o Monitorizar oximetria de pulso, ritmo cardíaco e sinais vitais;
+  - Monitorizar oximetria de pulso, ritmo cardíaco e sinais vitais;
 
-o Instalar acesso venoso periférico;
+  - Instalar acesso venoso periférico;
 
-o Abordagem terapêutica:
+  - Abordagem terapêutica:
 
-▪ Oferecer O2 suplementar com reservatório, se SatO2 < 94%;
+    - Oferecer O2 suplementar com reservatório, se SatO2 < 94%;
 
-▪ Orientar a tranquilizar o paciente e repouso.
+    - Orientar a tranquilizar o paciente e repouso.
 
-o Repetir a mensuração dos níveis pressóricos.
+  - Repetir a mensuração dos níveis pressóricos.
 
 #### 7.4. Conduta Preventiva
 
@@ -501,49 +502,49 @@ Não se aplica.
 
 Avaliação:
 
-• Realizar avaliação primária com ênfase para:
+- Realizar avaliação primária com ênfase para:
 
-o Manter a permeabilidade das vias aéreas e ventilação adequadas;
+  - Manter a permeabilidade das vias aéreas e ventilação adequadas;
 
-o Manter decúbito elevado no paciente consciente e decúbito lateral se paciente inconsciente (aspirar orofaringe se necessário).
+  - Manter decúbito elevado no paciente consciente e decúbito lateral se paciente inconsciente (aspirar orofaringe se necessário).
 
-• Realizar avaliação secundária com ênfase para:
+- Realizar avaliação secundária com ênfase para:
 
-o Entrevista SAMPLA;
+  - Entrevista SAMPLA;
 
-o Checar os pulsos radiais e pediosos bilaterais;
+  - Checar os pulsos radiais e pediosos bilaterais;
 
-o Monitorizar oximetria de pulso, ritmo cardíaco e sinais vitais;
+  - Monitorizar oximetria de pulso, ritmo cardíaco e sinais vitais;
 
-o Instalar acesso venoso periférico;
+  - Instalar acesso venoso periférico;
 
-o Abordagem terapêutica:
+  - Abordagem terapêutica:
 
-▪ Oferecer O2 suplementar com reservatório, se SatO2 < 94%;
+    - Oferecer O2 suplementar com reservatório, se SatO2 < 94%;
 
-▪ Orientar a tranquilizar o paciente e repouso.
+    - Orientar a tranquilizar o paciente e repouso.
 
-o Repetir a mensuração dos níveis pressóricos .
+  - Repetir a mensuração dos níveis pressóricos .
 
 #### 7.6. Tratamento Farmacológico
 
-• Urgência Hipertensiva:
+- Urgência Hipertensiva:
 
-o Administrar captopril 25mg via oral (início de ação 20 a 30 minutos);
+  - Administrar captopril 25mg via oral (início de ação 20 a 30 minutos);
 
-o Encaminhar para a UPA mais próxima, exceto em caso de suspeita de AVC que devem ser encaminhados direto para o SHE dos hospitais de referência, exceto, Hospital do Guará, Hospital de Planaltina, Hospital de Brazlândia
+  - Encaminhar para a UPA mais próxima, exceto em caso de suspeita de AVC que devem ser encaminhados direto para o SHE dos hospitais de referência, exceto, Hospital do Guará, Hospital de Planaltina, Hospital de Brazlândia
 
-• Emergência Hipertensiva:
+- Emergência Hipertensiva:
 
-o USA
+  - USA
 
-▪ Administrar um anti-hipertensivo IV, isoladamente ou em associação, guiado de acordo com a fisiopatologia da urgência hipertensiva. Necessita de controle imediato da pressão arterial (PA), reduzindo a PA aproximadamente 25% em 1h;
+    - Administrar um anti-hipertensivo IV, isoladamente ou em associação, guiado de acordo com a fisiopatologia da urgência hipertensiva. Necessita de controle imediato da pressão arterial (PA), reduzindo a PA aproximadamente 25% em 1h;
 
-▪ Medicamentos Parenterais disponíveis na USA;
+    - Medicamentos Parenterais disponíveis na USA;
 
-▪ Metoprolol: indicado nos casos em que a maior preocupação for a redução da frequência cardíaca e não a da PA, na insuficiência coronária e no aneurisma dissecante de aorta. Dose: 5mg, IV, em 5 minutos (1 ampola = 5ml = 5mg). Inicio de ação: 5 a 10 minutos. Pode ser repetido a cada 10 minutos, até a dose máxima de 15mg. Contraindicação: ASMA, insuficiência ventricular descompensada, presença de bradicardia ou bloqueio cardíaco;
+    - Metoprolol: indicado nos casos em que a maior preocupação for a redução da frequência cardíaca e não a da PA, na insuficiência coronária e no aneurisma dissecante de aorta. Dose: 5mg, IV, em 5 minutos (1 ampola = 5ml = 5mg). Inicio de ação: 5 a 10 minutos. Pode ser repetido a cada 10 minutos, até a dose máxima de 15mg. Contraindicação: ASMA, insuficiência ventricular descompensada, presença de bradicardia ou bloqueio cardíaco;
 
-▪ Furosemida: 20 a 60mg IV (1 ampola = 20mg). Indicações: insuficiência cardíaca esquerda e nas situações de hipervolemia.
+    - Furosemida: 20 a 60mg IV (1 ampola = 20mg). Indicações: insuficiência cardíaca esquerda e nas situações de hipervolemia.
 
 ##### 7.6.1. Fármacos
 
@@ -580,63 +581,63 @@ Ausência de informações coerentes ou verossímeis fornecidas pelo solicitante
 
 Avaliar os questionamentos:
 
-• Avaliar risco de gravidade – Nível de Consciência / Respiração
+- Avaliar risco de gravidade – Nível de Consciência / Respiração
 
-o Paciente está desmaiado? (Inconsciente);
+  - Paciente está desmaiado? (Inconsciente);
 
-o Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios – cianose?)
+  - Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios – cianose?)
 
 Caso haja suspeita de PCR, iniciar PROTOCOLO DE PCR.
 
 Excluída gravidade maior:
 
-• Solicitar falar com o paciente:
+- Solicitar falar com o paciente:
 
-o Tem dor torácica?
+  - Tem dor torácica?
 
-o Teve abalo emocional?
+  - Teve abalo emocional?
 
-o Está com falta de ar?
+  - Está com falta de ar?
 
-o Usa drogas ou álcool?
+  - Usa drogas ou álcool?
 
-o Tem outras queixas?
+  - Tem outras queixas?
 
-o Está há quanto tempo sem ingerir drogas ou álcool?
+  - Está há quanto tempo sem ingerir drogas ou álcool?
 
-o Perdeu os sentidos?
+  - Perdeu os sentidos?
 
-o Tem diagnóstico de arritmia ou doença do coração?
+  - Tem diagnóstico de arritmia ou doença do coração?
 
-o Quais comorbidades?
+  - Quais comorbidades?
 
 Considerar o envio de USA se houver:
 
-• Dor precordial;
+- Dor precordial;
 
-• Dispneia aguda;
+- Dispneia aguda;
 
-• História de overdose ou envenenamento;
+- História de overdose ou envenenamento;
 
-• Pulso anormal;
+- Pulso anormal;
 
-• Alteração súbita da consciência: Orientar a lateralizar a cabeça e não oferecer líquidos. Se não estiver respirando iniciar as compressões torácicas.
+- Alteração súbita da consciência: Orientar a lateralizar a cabeça e não oferecer líquidos. Se não estiver respirando iniciar as compressões torácicas.
 
-• Dor precordial típica.
+- Dor precordial típica.
 
 Considerar o envio de USB se houver:
 
-• Palpitação incômoda;
+- Palpitação incômoda;
 
-• História de inconsciência;
+- História de inconsciência;
 
-• História cardíaca importante.
+- História cardíaca importante.
 
 Realizar orientação médica se houver:
 
-• Se paciente com febre, orientar uso de antitérmico e remoção por meios próprios;
+- Se paciente com febre, orientar uso de antitérmico e remoção por meios próprios;
 
-• Se paciente ansioso, sem fatores de risco cardíaco ou arritmia, tranquilizar o paciente e orientar que se os sintomas persistirem, ele deve procurar o hospital por meios próprios.
+- Se paciente ansioso, sem fatores de risco cardíaco ou arritmia, tranquilizar o paciente e orientar que se os sintomas persistirem, ele deve procurar o hospital por meios próprios.
 
 #### 8.4. Conduta Preventiva
 
@@ -646,27 +647,27 @@ Não se aplica.
 
 Avaliação:
 
-• Critérios de instabilidade:
+- Critérios de instabilidade:
 
-o Dor torácica isquêmica;
+  - Dor torácica isquêmica;
 
-o Alteração do nível de consciência aguda;
+  - Alteração do nível de consciência aguda;
 
-o Dispneia;
+  - Dispneia;
 
-o Hipotensão;
+  - Hipotensão;
 
-o Sinais de choque;
+  - Sinais de choque;
 
-o Insuficiência cardíaca aguda;
+  - Insuficiência cardíaca aguda;
 
-o Paciente taquicárdico (FC>100bpm).
+  - Paciente taquicárdico (FC>100bpm).
 
-•
+- 
 
-• USB - Paciente estável:
+- USB - Paciente estável:
 
-o Pensar em:
+  - Pensar em:
 
 1. Taquicardia sinusal;
 
@@ -678,123 +679,123 @@ o Pensar em:
 
 5. Taquicardia ventricular com pulso.
 
-o Conduta inicial:
+  - Conduta inicial:
 
-▪ Instalar acesso venoso periférico;
+    - Instalar acesso venoso periférico;
 
-▪ Ofertar oxigênio se satO2 < 94%;
+    - Ofertar oxigênio se satO2 < 94%;
 
-▪ Orientar manobra de Valsava;
+    - Orientar manobra de Valsava;
 
-▪ Não realizar massagem de seio carotídeo em pacientes com mais de 60 anos ou sopro carotídeo;
+    - Não realizar massagem de seio carotídeo em pacientes com mais de 60 anos ou sopro carotídeo;
 
-▪ Encaminhar para a UPA mais próxima, exceto em caso de suspeita de AVC que devem ser encaminhados direto para o SHE dos hospitais de referência , exceto, Hospital do Guará, Hospital de Planaltina, Hospital de Brazlândia.
+    - Encaminhar para a UPA mais próxima, exceto em caso de suspeita de AVC que devem ser encaminhados direto para o SHE dos hospitais de referência , exceto, Hospital do Guará, Hospital de Planaltina, Hospital de Brazlândia.
 
-• USB - Paciente instável:
+- USB - Paciente instável:
 
-o Instalar acesso venoso periférico;
+  - Instalar acesso venoso periférico;
 
-o Ofertar oxigênio se satO2 < 94%:
+  - Ofertar oxigênio se satO2 < 94%:
 
-▪ Encaminhar como SEVERA para a UPA mais próxima, exceto em caso de suspeita de AVC que devem ser encaminhados direto para o SHE dos hospitais de referência, exceto, Hospital do Guará, Hospital de Planaltina, Hospital de Brazlândia.
+    - Encaminhar como SEVERA para a UPA mais próxima, exceto em caso de suspeita de AVC que devem ser encaminhados direto para o SHE dos hospitais de referência, exceto, Hospital do Guará, Hospital de Planaltina, Hospital de Brazlândia.
 
-• USA:
+- USA:
 
-o Manter permeabilidade das vias aéreas; considerar ventilação assistida; ofertar oxigênio se saturação menor que 94%;
+  - Manter permeabilidade das vias aéreas; considerar ventilação assistida; ofertar oxigênio se saturação menor que 94%;
 
-o Monitorizar o ritmo (identificar o ritmo) a pressão arterial e a oximetria;
+  - Monitorizar o ritmo (identificar o ritmo) a pressão arterial e a oximetria;
 
-o Instalar acesso venoso periférico;
+  - Instalar acesso venoso periférico;
 
-o Identificar e tratar causas reversíveis, pensar nos 5H`s (Hipoxemia, Hipovolemia, Hipotermia, Hipo/Hipercalemia, H+ - acidose metabólica) e 5T`s (Tamponamento cardíaco, Trombose coronariana – Infarto Agudo do Miocárdio, Tromboembolismo pulmonar, Tensão no tórax – pneumotórax hipertensivo, Tóxicos – intoxicações);
+  - Identificar e tratar causas reversíveis, pensar nos 5H`s (Hipoxemia, Hipovolemia, Hipotermia, Hipo/Hipercalemia, H+ - acidose metabólica) e 5T`s (Tamponamento cardíaco, Trombose coronariana – Infarto Agudo do Miocárdio, Tromboembolismo pulmonar, Tensão no tórax – pneumotórax hipertensivo, Tóxicos – intoxicações);
 
-o Avaliar o grau de instabilidade e determinar se está relacionada à taquicardia.
+  - Avaliar o grau de instabilidade e determinar se está relacionada à taquicardia.
 
-• USA – Paciente estável:
+- USA – Paciente estável:
 
-o Realizar ECG (eletrocardiograma) de 12 derivações, se QRS estreito (<120ms), avaliar regularidade do ritmo. Se ritmo regular (provável taquicardia supraventricular): realizar manobras vagais (manobra de valsalva ou massagem do seio carotídeo se paciente menor que 60 anos e sem sopro carotídeo) e observar se há reversão.
+  - Realizar ECG (eletrocardiograma) de 12 derivações, se QRS estreito (<120ms), avaliar regularidade do ritmo. Se ritmo regular (provável taquicardia supraventricular): realizar manobras vagais (manobra de valsalva ou massagem do seio carotídeo se paciente menor que 60 anos e sem sopro carotídeo) e observar se há reversão.
 
-• USA - Paciente instável:
+- USA - Paciente instável:
 
-o Realizar cardioversão elétrica sincronizada (independente do ritmo) sob sedação (não atrasar o procedimento);
+  - Realizar cardioversão elétrica sincronizada (independente do ritmo) sob sedação (não atrasar o procedimento);
 
-o Cargas iniciais recomendadas:
+  - Cargas iniciais recomendadas:
 
-▪ QRS estreito e regular: 50 a 100 J;
+    - QRS estreito e regular: 50 a 100 J;
 
-▪ QRS estreito e irregular: 120 a 200 J;
+    - QRS estreito e irregular: 120 a 200 J;
 
-▪ QRS largo e regular: 100 J.
+    - QRS largo e regular: 100 J.
 
-▪ Caso o ritmo não seja revertido, aumentar gradativamente a carga.
+    - Caso o ritmo não seja revertido, aumentar gradativamente a carga.
 
-o Manter atenção para a ocorrência de PCR
+  - Manter atenção para a ocorrência de PCR
 
 Paciente Bradicárdico FC< 50bpm:
 
-• USB - Paciente estável:
+- USB - Paciente estável:
 
-o Instalar acesso venoso periférico;
+  - Instalar acesso venoso periférico;
 
-o Encaminhar para a UPA mais próxima, exceto em caso de suspeita de AVC que devem ser encaminhados direto para o SHE dos hospitais de referência, exceto, Hospital do Guará, Hospital de Planaltina, Hospital de Brazlândia.
+  - Encaminhar para a UPA mais próxima, exceto em caso de suspeita de AVC que devem ser encaminhados direto para o SHE dos hospitais de referência, exceto, Hospital do Guará, Hospital de Planaltina, Hospital de Brazlândia.
 
-• USB - Paciente instável:
+- USB - Paciente instável:
 
-o Ofertar oxigênio, manter via aérea pérvia;
+  - Ofertar oxigênio, manter via aérea pérvia;
 
-o Instalar acesso venoso periférico
+  - Instalar acesso venoso periférico
 
-• USA - Paciente estável:
+- USA - Paciente estável:
 
-o Ofertar oxigênio se saturação menor que 94%;
+  - Ofertar oxigênio se saturação menor que 94%;
 
-o Instalar acesso venoso periférico;
+  - Instalar acesso venoso periférico;
 
-o Monitorizar o ritmo (identificar o ritmo) a pressão arterial e a oximetria;
+  - Monitorizar o ritmo (identificar o ritmo) a pressão arterial e a oximetria;
 
-o Avaliar e tratar causas reversíveis;
+  - Avaliar e tratar causas reversíveis;
 
-o Encaminhar para a UPA mais próxima, exceto em caso de suspeita de AVC que devem ser encaminhados direto para o SHE dos hospitais de referência, exceto, Hospital do Guará, Hospital de Planaltina, Hospital de Brazlândia.
+  - Encaminhar para a UPA mais próxima, exceto em caso de suspeita de AVC que devem ser encaminhados direto para o SHE dos hospitais de referência, exceto, Hospital do Guará, Hospital de Planaltina, Hospital de Brazlândia.
 
-• USA - Paciente instável:
+- USA - Paciente instável:
 
-o Ofertar oxigênio, manter via aérea pérvia;
+  - Ofertar oxigênio, manter via aérea pérvia;
 
-o Instalar acesso venoso periférico.
+  - Instalar acesso venoso periférico.
 
 #### 8.6. Tratamento Farmacológico
 
 Paciente Taquicardico (FC>100bpm):
 
-• USA - Paciente estável
+- USA - Paciente estável
 
-o Se QRS estreito (<120ms), avaliar regularidade do ritmo;
+  - Se QRS estreito (<120ms), avaliar regularidade do ritmo;
 
-o Se não reverteu: administrar adenosina 6mg em bolus IV rápido, seguido de 20ml de cloreto de sódio solução injetável 0,9%, se não reverter em 1 a 2 minutos administrar 12mg em bolus IV seguida de 20mg de cloreto de sódio solução injetável 0,9%. Não utilizar adenosina em asmáticos;
+  - Se não reverteu: administrar adenosina 6mg em bolus IV rápido, seguido de 20ml de cloreto de sódio solução injetável 0,9%, se não reverter em 1 a 2 minutos administrar 12mg em bolus IV seguida de 20mg de cloreto de sódio solução injetável 0,9%. Não utilizar adenosina em asmáticos;
 
-o Se persistir com a arritmia, utilizar betabloqueador para controle da frequência, metoprolol 5mg IV a cada 5 minutos até 15mg. Não administrar betabloqueador em pacientes asmáticos e com disfunção ventricular grave.
+  - Se persistir com a arritmia, utilizar betabloqueador para controle da frequência, metoprolol 5mg IV a cada 5 minutos até 15mg. Não administrar betabloqueador em pacientes asmáticos e com disfunção ventricular grave.
 
-o Ritmo Irregular (provável fibrilação atrial): Controlar a frequência com betabloqueador. Metoprolol 5mg IV a cada 5 minutos até 15mg. Não administrar betabloqueador em pacientes asmáticos e com disfunção ventricular grave. Não administrar em caso de BAVT ou BAV do 2º grau ou bradicardia;
+  - Ritmo Irregular (provável fibrilação atrial): Controlar a frequência com betabloqueador. Metoprolol 5mg IV a cada 5 minutos até 15mg. Não administrar betabloqueador em pacientes asmáticos e com disfunção ventricular grave. Não administrar em caso de BAVT ou BAV do 2º grau ou bradicardia;
 
-o Se QRS largo (>120ms), avaliar a regularidade do ritmo;
+  - Se QRS largo (>120ms), avaliar a regularidade do ritmo;
 
-o Ritmo Regular: Controlar a frequência com amiodarona 150mg IV + SG 5% 200ml em 10 minutos e manter amiodarona de manutenção 900mg IV + S 5% 500ml correr a 20ml/h;
+  - Ritmo Regular: Controlar a frequência com amiodarona 150mg IV + SG 5% 200ml em 10 minutos e manter amiodarona de manutenção 900mg IV + S 5% 500ml correr a 20ml/h;
 
-o Na Torsades de Pointes: administrar sulfato de magnésio 1-2g em bolus IV seguido de 20ml de cloreto de sódio solução injetável 0,9%.
+  - Na Torsades de Pointes: administrar sulfato de magnésio 1-2g em bolus IV seguido de 20ml de cloreto de sódio solução injetável 0,9%.
 
 Paciente Bradicárdico FC< 50bpm
 
-• USB - Paciente instável:
+- USB - Paciente instável:
 
-o Atropina (0,5mg em bolus, repetir a cada 3 a 5 minutos. Máximo de 3mg).
+  - Atropina (0,5mg em bolus, repetir a cada 3 a 5 minutos. Máximo de 3mg).
 
-• USA – Paciente instável:
+- USA – Paciente instável:
 
-o Atropina (0,5mg em bolus, repetir a cada 3 a 5 minutos. Máximo de 3mg)
+  - Atropina (0,5mg em bolus, repetir a cada 3 a 5 minutos. Máximo de 3mg)
 
-o Se não houver resposta, considerar instalação de marcapasso transcutâneo (sempre se bloqueio de 20 grau mobitz tipo II ou BAVT) ou administrar epinefrina (cloreto de sódio solução injetável 0,9% 100ml + 6 ampolas / concentração 60mcg/ml) ou dopamina (cloreto de sódio solução injetável 0,9% 200ml + 5 ampolas / concentração 1.000mcg/ml).
+  - Se não houver resposta, considerar instalação de marcapasso transcutâneo (sempre se bloqueio de 20 grau mobitz tipo II ou BAVT) ou administrar epinefrina (cloreto de sódio solução injetável 0,9% 100ml + 6 ampolas / concentração 60mcg/ml) ou dopamina (cloreto de sódio solução injetável 0,9% 200ml + 5 ampolas / concentração 1.000mcg/ml).
 
-o Manter atenção para a ocorrência de PCR.
+  - Manter atenção para a ocorrência de PCR.
 
 ##### 8.6.1. Fármacos
 
@@ -840,31 +841,31 @@ Ausência de informações coerentes ou verossímeis fornecidas pelo solicitante
 
 Avaliar os questionamentos:
 
-• Verifique a responsividade do paciente: orientar tocar os ombros do paciente e chamá-lo em voz alta:
+- Verifique a responsividade do paciente: orientar tocar os ombros do paciente e chamá-lo em voz alta:
 
-o Se paciente não responsivo, perguntar ao solicitante: Ele respira? Tem pulso? Qual a coloração da sua pele?
+  - Se paciente não responsivo, perguntar ao solicitante: Ele respira? Tem pulso? Qual a coloração da sua pele?
 
-o Se não respira, orientar colocar paciente em decúbito dorsal em superfície rígida (deitá-lo no chão) e iniciar compressões torácicas com mãos entrelaçadas posicionadas entre os mamilos do paciente, com cotovelos estendidos até chegada da viatura;
+  - Se não respira, orientar colocar paciente em decúbito dorsal em superfície rígida (deitá-lo no chão) e iniciar compressões torácicas com mãos entrelaçadas posicionadas entre os mamilos do paciente, com cotovelos estendidos até chegada da viatura;
 
-o Quais comorbidades?
+  - Quais comorbidades?
 
-o Observações:
+  - Observações:
 
-▪ Caso tenha mais de uma pessoa para ajudar, é recomendado que fique com o solicitante na linha, orientando, até a chegada da equipe;
+    - Caso tenha mais de uma pessoa para ajudar, é recomendado que fique com o solicitante na linha, orientando, até a chegada da equipe;
 
-▪ O leigo não precisa realizar as ventilações;
+    - O leigo não precisa realizar as ventilações;
 
-▪ Oriente que é importante deixar que o tórax do paciente volte a posição normal entre cada compressão;
+    - Oriente que é importante deixar que o tórax do paciente volte a posição normal entre cada compressão;
 
-▪ Caso tenha mais de uma pessoa para ajudar, elas devem revezar entre elas a cada 2 minutos. Oriente que é de extrema importância que não se interrompa as compressões
+    - Caso tenha mais de uma pessoa para ajudar, elas devem revezar entre elas a cada 2 minutos. Oriente que é de extrema importância que não se interrompa as compressões
 
 Considerar o envio de USA se houver:
 
-• Sempre que se tratar de PCR.
+- Sempre que se tratar de PCR.
 
 Considerar o envio de USB se houver:
 
-• Enviar a equipe básica se estiver mais próxima, para que comecem o SBV (Suporte Básico de Vida), levem o DEA (Desfibrilador automático externo) e iniciem medicamentos conforme protocolo da instituição.
+- Enviar a equipe básica se estiver mais próxima, para que comecem o SBV (Suporte Básico de Vida), levem o DEA (Desfibrilador automático externo) e iniciem medicamentos conforme protocolo da instituição.
 
 #### 9.4. Conduta Preventiva
 
@@ -874,147 +875,147 @@ Não se aplica.
 
 Avaliação:
 
-• Checar a responsividade (tocar os ombros e chamar o paciente em voz alta). Se não responsivo, verificar a respiração e o pulso simultaneamente. ATENÇÃO: Checar pulso central (carotídeo) em até 10 segundos;
+- Checar a responsividade (tocar os ombros e chamar o paciente em voz alta). Se não responsivo, verificar a respiração e o pulso simultaneamente. ATENÇÃO: Checar pulso central (carotídeo) em até 10 segundos;
 
-• Posicionar o paciente em decúbito dorsal em superfície plana, rígida e seca;
+- Posicionar o paciente em decúbito dorsal em superfície plana, rígida e seca;
 
-• Providenciar maletas de drogas e de vias aéreas;
+- Providenciar maletas de drogas e de vias aéreas;
 
-• Se respiração ausente ou gasping e pulso AUSENTE: iniciar ciclos de ressuscitação cardiopulmonar (RCP);
+- Se respiração ausente ou gasping e pulso AUSENTE: iniciar ciclos de ressuscitação cardiopulmonar (RCP);
 
-• Iniciar RCP pelas compressões torácicas, mantendo ciclos de 30 compressões para 2 ventilações: compressões eficientes (deprimindo o tórax em 5 a 6 cm com completo retorno), minimize as interrupções nas compressões;
+- Iniciar RCP pelas compressões torácicas, mantendo ciclos de 30 compressões para 2 ventilações: compressões eficientes (deprimindo o tórax em 5 a 6 cm com completo retorno), minimize as interrupções nas compressões;
 
-• Ventilações eficientes (Insuflação de 1 segundo cada e com visível elevação do tórax), inicialmente com bolsa valva máscara com reservatório e oxigênio adicional;
+- Ventilações eficientes (Insuflação de 1 segundo cada e com visível elevação do tórax), inicialmente com bolsa valva máscara com reservatório e oxigênio adicional;
 
-• Se USA: obter uma via aérea avançada e após realizar compressões na frequência de 100 a 120 por minuto e ventilações não sincronizadas na frequência de 1 ventilação a cada 6 segundos;
+- Se USA: obter uma via aérea avançada e após realizar compressões na frequência de 100 a 120 por minuto e ventilações não sincronizadas na frequência de 1 ventilação a cada 6 segundos;
 
-• Assim que o desfibrilador estiver disponível, posicionar as pás de adulto do desfibrilador no tórax desnudo e seco do paciente;
+- Assim que o desfibrilador estiver disponível, posicionar as pás de adulto do desfibrilador no tórax desnudo e seco do paciente;
 
-• Interromper as compressões torácicas para a análise do ritmo.
+- Interromper as compressões torácicas para a análise do ritmo.
 
 Se ritmo CHOCÁVEL [fibrilação ventricular (FV)/ taquicardia ventricular sem pulso (TVSP)]:
 
-• Solicitar que todos se afastem do contato com o paciente;
+- Solicitar que todos se afastem do contato com o paciente;
 
-• Desfibrilar: choque único na potência máxima do aparelho (360 J no monofásico e 200 J no bifásico);
+- Desfibrilar: choque único na potência máxima do aparelho (360 J no monofásico e 200 J no bifásico);
 
-• Reiniciar imediatamente a RCP após o choque, com ciclos de 100 a 120 compressões por minuto (ou 30 compressões para duas insuflações) por 2 minutos). Realizar simultaneamente acesso venoso (EV/IO);
+- Reiniciar imediatamente a RCP após o choque, com ciclos de 100 a 120 compressões por minuto (ou 30 compressões para duas insuflações) por 2 minutos). Realizar simultaneamente acesso venoso (EV/IO);
 
-• Realizar simultaneamente os seguintes procedimentos:
+- Realizar simultaneamente os seguintes procedimentos:
 
-o Instalar dispositivo de via aérea avançada, preferencialmente a intubação orotraqueal. Considerar uso de máscara laríngea no caso de intubação difícil, para não retardar a realização das compressões de boa qualidade;
+  - Instalar dispositivo de via aérea avançada, preferencialmente a intubação orotraqueal. Considerar uso de máscara laríngea no caso de intubação difícil, para não retardar a realização das compressões de boa qualidade;
 
-o Confirmar efetiva ventilação e fixar o dispositivo escolhido;
+  - Confirmar efetiva ventilação e fixar o dispositivo escolhido;
 
-o Após instalação da via aérea avançada, manter compressões torácicas contínuas na frequência de 100 a 120/min sem pausas para as insuflações, oferecer 10 insuflações/min (uma a cada 6 segundos não sincronizadas) e checar o ritmo a cada 2 minutos;
+  - Após instalação da via aérea avançada, manter compressões torácicas contínuas na frequência de 100 a 120/min sem pausas para as insuflações, oferecer 10 insuflações/min (uma a cada 6 segundos não sincronizadas) e checar o ritmo a cada 2 minutos;
 
-o Instalar eletrodos do monitor;
+  - Instalar eletrodos do monitor;
 
-o Realizar o diagnóstico diferencial e procurar tratar as causas reversíveis identificadas.
+  - Realizar o diagnóstico diferencial e procurar tratar as causas reversíveis identificadas.
 
 Se ritmo não chocável [AESP (atividade elétrica sem pulso) / ASSISTOLIA]:
 
-• Realizar rapidamente (em menos de 10 segundos) o protocolo da linha reta para confirmar assistolia e descartar uma fibrilação ventricular fina:
+- Realizar rapidamente (em menos de 10 segundos) o protocolo da linha reta para confirmar assistolia e descartar uma fibrilação ventricular fina:
 
-o Verificar adequada conexão dos cabos e eletrodos;
+  - Verificar adequada conexão dos cabos e eletrodos;
 
-o Aumentar ganho de sinal no monitor cardíaco (amplitude/potência de sinal); e
+  - Aumentar ganho de sinal no monitor cardíaco (amplitude/potência de sinal); e
 
-o Checar ritmo em outra derivação.
+  - Checar ritmo em outra derivação.
 
-• Se assistolia ou AESP confirmadas, iniciar imediatamente a ressuscita ção cardiopulmonar (RCP), começando pelas compressões torácicas, 100 a 120 compressões por minuto (ou 30 compressões para duas insuflações) por 2 minutos;
+- Se assistolia ou AESP confirmadas, iniciar imediatamente a ressuscita ção cardiopulmonar (RCP), começando pelas compressões torácicas, 100 a 120 compressões por minuto (ou 30 compressões para duas insuflações) por 2 minutos;
 
-• Realizar simultaneamente os seguintes procedimentos:
+- Realizar simultaneamente os seguintes procedimentos:
 
-o Instalar dispositivo de via aérea avançada, preferencialmente a intubação orotraqueal. Considerar uso de máscara laríngea no caso de intubação difícil, para não retardar a realização das compressões de boa qualidade;
+  - Instalar dispositivo de via aérea avançada, preferencialmente a intubação orotraqueal. Considerar uso de máscara laríngea no caso de intubação difícil, para não retardar a realização das compressões de boa qualidade;
 
-o Confirmar efetiva ventilação e fixar o dispositivo escolhido;
+  - Confirmar efetiva ventilação e fixar o dispositivo escolhido;
 
-o Após instalação da via aérea avançada, manter compressões torácicas contínuas (100 a 120/min) sem pausas para as insuflações, oferecer 10 insuflações/min (uma a cada 6 segundos não sincronizadas) e checar o ritmo a cada 2 minutos;
+  - Após instalação da via aérea avançada, manter compressões torácicas contínuas (100 a 120/min) sem pausas para as insuflações, oferecer 10 insuflações/min (uma a cada 6 segundos não sincronizadas) e checar o ritmo a cada 2 minutos;
 
-o Instalar eletrodos do monitor; e tentar realizar o diagnóstico diferencial e procurar tratar as causas reversíveis identificadas.
+  - Instalar eletrodos do monitor; e tentar realizar o diagnóstico diferencial e procurar tratar as causas reversíveis identificadas.
 
 Observação:
 
-• Considerar segurança da cena;
+- Considerar segurança da cena;
 
-• Ênfase na compressão torácica de boa qualidade e na desfibrilação precoce;
+- Ênfase na compressão torácica de boa qualidade e na desfibrilação precoce;
 
-• Compressões torácicas de boa qualidade compreendem: Mãos entrelaçadas; deprimir o tórax em no mínimo 5 cm e no máximo 6 cm e permitir o completo retorno entre as compressões;
+- Compressões torácicas de boa qualidade compreendem: Mãos entrelaçadas; deprimir o tórax em no mínimo 5 cm e no máximo 6 cm e permitir o completo retorno entre as compressões;
 
-• Manter frequência de compressões de 100 a 120/min;
+- Manter frequência de compressões de 100 a 120/min;
 
-• Alternar os profissionais que aplicam as compressões a cada 2 minutos;
+- Alternar os profissionais que aplicam as compressões a cada 2 minutos;
 
-• Minimizar as interrupções das compressões
+- Minimizar as interrupções das compressões
 
 Insuflações de boa qualidade compreendem:
 
-• Insuflação de 1 segundo cada;
+- Insuflação de 1 segundo cada;
 
-• Visível elevação do tórax;
+- Visível elevação do tórax;
 
-• Utilizar o desfibrilador assim que disponível, mantendo as manobras de reanimação até a efetiva instalação e disponibilidade do equipamento;
+- Utilizar o desfibrilador assim que disponível, mantendo as manobras de reanimação até a efetiva instalação e disponibilidade do equipamento;
 
-• Não interromper manobras de RCP para administrar drogas no manejo específico);
+- Não interromper manobras de RCP para administrar drogas no manejo específico);
 
-• Manter os ciclos de RCP ininterruptamente até chegar apoio, chegar ao hospital, ou a vítima apresentar sinais de circulação (respiração, tosse e/ou movimento);
+- Manter os ciclos de RCP ininterruptamente até chegar apoio, chegar ao hospital, ou a vítima apresentar sinais de circulação (respiração, tosse e/ou movimento);
 
-• Capnografia quantitativa com forma de onda, se ETCO2 < 10mmHg, tente melhorar a qualidade da RCP;
+- Capnografia quantitativa com forma de onda, se ETCO2 < 10mmHg, tente melhorar a qualidade da RCP;
 
-• Causas associadas potencialmente reversíveis de PCR: o 5H: hipovolemia, hidrogênio (acidose), hipóxia, hipo ou hipercalemia, hipotermia; o 5T: trombose coronariana (infarto agudo do miocárdio), trombose pulmonar, tamponamento pericárdico, tensão no tórax, tóxicos.
+- Causas associadas potencialmente reversíveis de PCR: o 5H: hipovolemia, hidrogênio (acidose), hipóxia, hipo ou hipercalemia, hipotermia; o 5T: trombose coronariana (infarto agudo do miocárdio), trombose pulmonar, tamponamento pericárdico, tensão no tórax, tóxicos.
 
 Retorno da circulação espontânea após manobras de RCP:
 
-• Otimizar a ventilação e oxigenação com ênfase para:
+- Otimizar a ventilação e oxigenação com ênfase para:
 
-o Manter ou considerar via aérea avançada;
+  - Manter ou considerar via aérea avançada;
 
-o Manter a saturação de oxigênio 94%;
+  - Manter a saturação de oxigênio 94%;
 
-o Se ocorrer parada respiratória, manter com 10 a 12 insuflações/min (não hiperventilar);
+  - Se ocorrer parada respiratória, manter com 10 a 12 insuflações/min (não hiperventilar);
 
-o Considerar capnografia;
+  - Considerar capnografia;
 
-o Avaliar sinais vitais;
+  - Avaliar sinais vitais;
 
-o Realizar eletrocardiograma (ECG) de 12 derivações e, se necessário, ECG de 2ª opinião/telecárdio;
+  - Realizar eletrocardiograma (ECG) de 12 derivações e, se necessário, ECG de 2ª opinião/telecárdio;
 
-o Controlar glicemia e tratar, se necessário;
+  - Controlar glicemia e tratar, se necessário;
 
-o Tratar hipotensão se pressão sistólica < 90mmHg: iniciar infusão de 1 a 2L de Solução de ringer + lactato ou Cloreto de Sódio 0,9 % EV/IO. Se mantiver hipotensão, iniciar norepinefrina na dose de 0,01 a 2mcg/Kg/min (diluir 2 ampolas em 242ml de Glicose 5 %= 32mcg/mL);
+  - Tratar hipotensão se pressão sistólica < 90mmHg: iniciar infusão de 1 a 2L de Solução de ringer + lactato ou Cloreto de Sódio 0,9 % EV/IO. Se mantiver hipotensão, iniciar norepinefrina na dose de 0,01 a 2mcg/Kg/min (diluir 2 ampolas em 242ml de Glicose 5 %= 32mcg/mL);
 
-o Manter droga antiarrítmica (lidocaína), se indicado (fibrilação ventricular, taquicardia ventricular sem pulso);
+  - Manter droga antiarrítmica (lidocaína), se indicado (fibrilação ventricular, taquicardia ventricular sem pulso);
 
-o Tratar possíveis causas reversíveis de PCR;
+  - Tratar possíveis causas reversíveis de PCR;
 
-o Atentar para a recorrência de PCR e a necessidade de reiniciar RCP;
+  - Atentar para a recorrência de PCR e a necessidade de reiniciar RCP;
 
-o Preparar para o transporte;
+  - Preparar para o transporte;
 
-o Realizar contato com a Regulação Médica para definição do encaminhamento e/ou unidade de saúde de destino.
+  - Realizar contato com a Regulação Médica para definição do encaminhamento e/ou unidade de saúde de destino.
 
 #### 9.6. Tratamento Farmacológico
 
-• Se ritmo CHOCÁVEL [fibrilação ventricular (FV)/ taquicardia ventricular sem pulso (TVSP)]:
+- Se ritmo CHOCÁVEL [fibrilação ventricular (FV)/ taquicardia ventricular sem pulso (TVSP)]:
 
-o Administrar epinefrina: 1 mg intravenoso (IV)/IO em bolus seguido de 20 mL de cloreto de sódio solução injetável 0,9% e elevação do membro (repetir a cada 3 a 5 minutos);
+  - Administrar epinefrina: 1 mg intravenoso (IV)/IO em bolus seguido de 20 mL de cloreto de sódio solução injetável 0,9% e elevação do membro (repetir a cada 3 a 5 minutos);
 
-o Após 2 minutos ou 5 ciclos de compressões e insuflações, checarnovamente o ritmo.
+  - Após 2 minutos ou 5 ciclos de compressões e insuflações, checarnovamente o ritmo.
 
 Se persistir a FV/TV, desfibrilar e reiniciar a RCP;
 
-o Administrar antiarrítmico: Amiodarona 300 mg EV (1a dose) em bolus, seguido de 20 ml de cloreto de sódio solução injetável 0,9% e elevação do membro;
+  - Administrar antiarrítmico: Amiodarona 300 mg EV (1a dose) em bolus, seguido de 20 ml de cloreto de sódio solução injetável 0,9% e elevação do membro;
 
-o Pode ser repetida após 3 a 5 minutos na dose de 150 mg (2a dose); ou administrar lidocaína (1 a 1,5 mg/Kg IV/IO), pode ser repetida após 5 a 10 minutos na dose de 0,5 a 0,75 mg/kg); no caso de PCR em taquicardia ventricular polimórfica (Torsades de Pointes), administrar sulfato de magnésio (1 a 2g IV/IO diluído em 10 a 20 ml de glicose a 5%);
+  - Pode ser repetida após 3 a 5 minutos na dose de 150 mg (2a dose); ou administrar lidocaína (1 a 1,5 mg/Kg IV/IO), pode ser repetida após 5 a 10 minutos na dose de 0,5 a 0,75 mg/kg); no caso de PCR em taquicardia ventricular polimórfica (Torsades de Pointes), administrar sulfato de magnésio (1 a 2g IV/IO diluído em 10 a 20 ml de glicose a 5%);
 
-o Após 2 minutos de compressões e insuflações, checar novamente o ritmo. Se persistir a FV/TVSP, reinicie a partir do primeiro tópico.
+  - Após 2 minutos de compressões e insuflações, checar novamente o ritmo. Se persistir a FV/TVSP, reinicie a partir do primeiro tópico.
 
-• Se ritmo não chocável (AESP/ASSISTOLIA):
+- Se ritmo não chocável (AESP/ASSISTOLIA):
 
-o Administrar epinefrina o mais rápido possível: 1 mg intravenosa/intraóssea (IV/IO) em bolus seguido de 20 mL de cloreto de sódio solução injetável 0,9% e elevação do membro (repetir a cada 3 a 5 minutos);
+  - Administrar epinefrina o mais rápido possível: 1 mg intravenosa/intraóssea (IV/IO) em bolus seguido de 20 mL de cloreto de sódio solução injetável 0,9% e elevação do membro (repetir a cada 3 a 5 minutos);
 
-o Após 2 minutos de ciclos de compressões e insuflações, checar novamente o ritmo.
+  - Após 2 minutos de ciclos de compressões e insuflações, checar novamente o ritmo.
 
 ##### 9.6.1. Fármacos
 
@@ -1054,83 +1055,83 @@ Ausência de informações coerentes ou verossímeis fornecidas pelo solicitante
 
 Avaliar os questionamentos:
 
-• Avaliar risco de gravidade – Nível de Consciência / Respiração
+- Avaliar risco de gravidade – Nível de Consciência / Respiração
 
-o Paciente está desmaiado? (Inconsciente);
+  - Paciente está desmaiado? (Inconsciente);
 
-o Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios – cianose?)
+  - Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios – cianose?)
 
 Caso haja suspeita de PCR, iniciar PROTOCOLO DE PCR.
 
 Excluída gravidade maior:
 
-• Solicitar falar com o paciente:
+- Solicitar falar com o paciente:
 
-o Tem dor torácica?
+  - Tem dor torácica?
 
-o Teve abalo emocional?
+  - Teve abalo emocional?
 
-o Quando começou a falta de ar?
+  - Quando começou a falta de ar?
 
-o Perdeu a consciência?
+  - Perdeu a consciência?
 
-o Está orientado?
+  - Está orientado?
 
-o Qual a coloração da pele?
+  - Qual a coloração da pele?
 
-o Tem edema?
+  - Tem edema?
 
-o Tem outras queixas?
+  - Tem outras queixas?
 
-o Tem alguma comorbidade??
+  - Tem alguma comorbidade??
 
 Considerar o envio de USA se houver:
 
-• Extremidades frias, sudorese, cianose;
+- Extremidades frias, sudorese, cianose;
 
-• Estridor;
+- Estridor;
 
-• Dor precordial;
+- Dor precordial;
 
-• Não consegue falar frases completas;
+- Não consegue falar frases completas;
 
-• Início agudo após trauma;
+- Início agudo após trauma;
 
-• Alteração súbita da consciência;
+- Alteração súbita da consciência;
 
-• Exaustão;
+- Exaustão;
 
-• Pulso anormal (bradicardia, taquicardia).
+- Pulso anormal (bradicardia, taquicardia).
 
 Considerar o envio de USB se houver:
 
-• História de insuficiência cardíaca;
+- História de insuficiência cardíaca;
 
-• Sibilância audível ou chiado no peito;
+- Sibilância audível ou chiado no peito;
 
-• Hemoptise;
+- Hemoptise;
 
-• Dor pleurítica (dor no peito em pontada, que piora com a respiração ou tosse);
+- Dor pleurítica (dor no peito em pontada, que piora com a respiração ou tosse);
 
-• História respiratória significativa (doença pulmonar obstrutiva crônica – DPOC, asma, uso de O2 domiciliar);
+- História respiratória significativa (doença pulmonar obstrutiva crônica – DPOC, asma, uso de O2 domiciliar);
 
-• Hipertensão arterial.
+- Hipertensão arterial.
 
-• História de arritmia ou doença arterial coronariana.
+- História de arritmia ou doença arterial coronariana.
 
 Realizar orientação médica se houver:
 
-• •Dispneia decorrente de obstrução de vias aéreas altas (obstrução nasal,
+- Dispneia decorrente de obstrução de vias aéreas altas (obstrução nasal,
 
-• rinorreia)
+- rinorreia)
 
-• Orientar remoção por meios próprios:
+- Orientar remoção por meios próprios:
 
-• •Tosse produtiva, orientar remoção por meios próprios
+- Tosse produtiva, orientar remoção por meios próprios
 
-• •Dispneia surgiu após abalo emocional, acalmar o paciente e remoção por meios
+- Dispneia surgiu após abalo emocional, acalmar o paciente e remoção por meios
 
-• próprios caso o sintoma persista nos próximos minutos.
+- próprios caso o sintoma persista nos próximos minutos.
 
 #### 10.4. Conduta Preventiva
 
@@ -1140,93 +1141,93 @@ Não se aplica.
 
 Avaliação:
 
-• Avaliação primária e secundária com ênfase para o enquadramento do paciente: Sinais de Insuficiência Cardíaca;
+- Avaliação primária e secundária com ênfase para o enquadramento do paciente: Sinais de Insuficiência Cardíaca;
 
-• Identificar o perfil do paciente:
+- Identificar o perfil do paciente:
 
-o Perfil A (quente e seco): perfusão adequada e sem congestão;
+  - Perfil A (quente e seco): perfusão adequada e sem congestão;
 
-o Perfil B (quente e úmido): Perfusão adequada e congestão (edema de membros inferiores, crepitação na ausculta);
+  - Perfil B (quente e úmido): Perfusão adequada e congestão (edema de membros inferiores, crepitação na ausculta);
 
-o Perfil C (frio e úmido): Hipoperfusão e congestão (extremidades frias, pulso filiforme, velocidade de enchimento capilar lentificada)
+  - Perfil C (frio e úmido): Hipoperfusão e congestão (extremidades frias, pulso filiforme, velocidade de enchimento capilar lentificada)
 
-o Perfil L (frio e seco): Hipoperfusão e sem congestão
+  - Perfil L (frio e seco): Hipoperfusão e sem congestão
 
-• Abordagem terapêutica:
+- Abordagem terapêutica:
 
-o USB
+  - USB
 
-▪ Orientar manter o paciente com decúbito elevado e em repouso;
+    - Orientar manter o paciente com decúbito elevado e em repouso;
 
-▪ Ofertar oxigênio suplementar (máscara reinalante) se SatO2 < 94%;
+    - Ofertar oxigênio suplementar (máscara reinalante) se SatO2 < 94%;
 
-▪ Instalar acesso venoso periférico;
+    - Instalar acesso venoso periférico;
 
-▪ Monitorar sinais vitais;
+    - Monitorar sinais vitais;
 
-o USA
+  - USA
 
-▪ Manter o paciente com decúbito elevado e em repouso;
+    - Manter o paciente com decúbito elevado e em repouso;
 
-▪ Ofertar oxigênio suplementar (máscara reinalante) se SatO2 < 94%;
+    - Ofertar oxigênio suplementar (máscara reinalante) se SatO2 < 94%;
 
-▪ Instalar acesso venoso periférico;
+    - Instalar acesso venoso periférico;
 
-▪ Monitorar sinais vitais, monitorização cardíaca e anamnese sobre a história patológica cardíaca pregressa;
+    - Monitorar sinais vitais, monitorização cardíaca e anamnese sobre a história patológica cardíaca pregressa;
 
-▪ Realizar ECG de 12 derivações (Tratar eventual isquemia / arritmia);
+    - Realizar ECG de 12 derivações (Tratar eventual isquemia / arritmia);
 
-o Edema Agudo de Pulmão;
+  - Edema Agudo de Pulmão;
 
-▪ Orientar manter decúbito elevado;
+    - Orientar manter decúbito elevado;
 
-▪ Ofertar oxigênio suplementar (MV reinalante) se USA de acordo com a necessidade: ventilação assistida por bolsa-valva-máscara ou intubação orotraqueal;
+    - Ofertar oxigênio suplementar (MV reinalante) se USA de acordo com a necessidade: ventilação assistida por bolsa-valva-máscara ou intubação orotraqueal;
 
-▪ Instalar acesso venoso periférico.
+    - Instalar acesso venoso periférico.
 
 #### 10.6. Tratamento Farmacológico
 
-• USB – orientar condutas:
+- USB – orientar condutas:
 
-o Perfil A (quente e seco): se hipertenso, administrar captopril 25mg VO;
+  - Perfil A (quente e seco): se hipertenso, administrar captopril 25mg VO;
 
-o Perfil B (quente e úmido): Furosemida 0,5 a 1mg/kg IV;
+  - Perfil B (quente e úmido): Furosemida 0,5 a 1mg/kg IV;
 
-o Perfil C (frio e úmido): Furosemida 0,5 a 1mg/kg IV;
+  - Perfil C (frio e úmido): Furosemida 0,5 a 1mg/kg IV;
 
-o Perfil L (frio e seco): Pensar nas causas reversíveis.
+  - Perfil L (frio e seco): Pensar nas causas reversíveis.
 
-• USA – realizar abordagem medicamentosa:
+- USA – realizar abordagem medicamentosa:
 
-o Perfil A (quente e seco): se hipertenso, administrar captopril 25mg VO;
+  - Perfil A (quente e seco): se hipertenso, administrar captopril 25mg VO;
 
-o Perfil B (quente e húmido): Furosemida 0,5 a 1mg/kg IV + isossorbida (dinidrato) 5mg, se hipertenso (pode repetir até 15mg);
+  - Perfil B (quente e húmido): Furosemida 0,5 a 1mg/kg IV + isossorbida (dinidrato) 5mg, se hipertenso (pode repetir até 15mg);
 
-o Perfil C (frio e húmido): Furosemida 0,5 a 1mg/kg IV - Perfil L (frio e seco): Tratar causas reversíveis:
+  - Perfil C (frio e húmido): Furosemida 0,5 a 1mg/kg IV - Perfil L (frio e seco): Tratar causas reversíveis:
 
-▪ Isquemia miocárdica;
+    - Isquemia miocárdica;
 
-▪ Hipertensão arterial;
+    - Hipertensão arterial;
 
-▪ Arritmias;
+    - Arritmias;
 
-▪ Hipertermia;
+    - Hipertermia;
 
-▪ Choque hipovolêmico;
+    - Choque hipovolêmico;
 
-▪ Hiperglicemia.
+    - Hiperglicemia.
 
-• Edema Agudo de Pulmão:
+- Edema Agudo de Pulmão:
 
-o Se PAS> 90mmHg, administrar isossorbida (dinidrato) 5mg sublingual, a cada 5 a 10 minutos;
+  - Se PAS> 90mmHg, administrar isossorbida (dinidrato) 5mg sublingual, a cada 5 a 10 minutos;
 
-o USA:
+  - USA:
 
-▪ Morfina - de 2 a 4 mg IV (diluída em 9ml de AD), USB (não disponível);
+    - Morfina - de 2 a 4 mg IV (diluída em 9ml de AD), USB (não disponível);
 
-▪ Furosemida 0,5 a 1mg/Kg IV.
+    - Furosemida 0,5 a 1mg/Kg IV.
 
-o Encaminhar para a UPA mais próxima, exceto em caso de suspeita de AVC que devem ser encaminhados direto para o SHE dos hospitais de referência, exceto, Hospital do Guará, Hospital de Planaltina, Hospital de Brazlândia.
+  - Encaminhar para a UPA mais próxima, exceto em caso de suspeita de AVC que devem ser encaminhados direto para o SHE dos hospitais de referência, exceto, Hospital do Guará, Hospital de Planaltina, Hospital de Brazlândia.
 
 ##### 10.6.1. Fármacos
 

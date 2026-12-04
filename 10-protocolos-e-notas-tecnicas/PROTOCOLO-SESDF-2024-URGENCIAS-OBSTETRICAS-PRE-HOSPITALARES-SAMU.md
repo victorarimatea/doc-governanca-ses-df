@@ -11,7 +11,7 @@ status_documental: "Vigente segundo a CPPAS — listado em \"Protocolos assisten
 arquivo_original: "PROTOCOLO-SESDF-2024-URGENCIAS-OBSTETRICAS-PRE-HOSPITALARES-SAMU.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/fbddd7b0-1533-4cc5-2540-411bf5224d1e"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [urgencia-e-emergencia, atencao-materna-e-infantil, regulacao-do-acesso]
 subtemas: [samu-192]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 27 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2024-URGENCIAS-OBSTETRICAS-PRE-HOSPITALARES-SAMU.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/fbddd7b0-1533-4cc5-2540-411bf5224d1e |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -61,6 +61,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista de abreviaturas separada em uma sigla por linha ("PCR" aparece duas vezes no original); lista do CID-10 separada em um código por linha; itens de lista com marcador "•" que o extrator juntou num parágrafo separados; frase "Caso haja suspeita de PCR, iniciar PROTOCOLO DE PCR." separada do item anterior, como no original; parágrafos e itens partidos na quebra de página reunidos; itens "d.", "f.", "c." e "ii." colados ao item anterior separados; referência 11, partida entre linhas, reunida.
 - **Figuras:** nenhuma imagem guardada. A única imagem do PDF é o brasão do GDF no topo da capa.
 - **Conferência palavra a palavra:** 6.157 palavras na cópia de trabalho do PDF (sem o rodapé) e na transcrição, nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 135 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 135 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 6.251 palavras antes e 6.251 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -203,9 +204,9 @@ Bem como nas ocorrências em geral, configuram-se com critérios de urgência ob
 
 GO1 - Doença Hipertensiva da Gestação / Eclâmpsia / Pré-eclampsia: Gestante com idade gestacional a partir de 20 semanas (ausência dessa informação, altura do fundo uterino em nível acima da cicatriz umbilical) associado a:
 
-• Pressão arterial sistólica maior ou igual a 140 mmHg; e/ou
+- Pressão arterial sistólica maior ou igual a 140 mmHg; e/ou
 
-• Pressão arterial diastólica maior ou igual a 90 mmHg.
+- Pressão arterial diastólica maior ou igual a 90 mmHg.
 
 GO2 – Parto Consumado: Expulsão completa do recém-nascido com idade gestacional maior ou igual a 22 semanas. Gestante com idade gestacional a partir de 22 semanas (ausência dessa informação, altura do fundo uterino em nível acima da cicatriz umbilical) associado a saída do recém-nascido.
 
@@ -229,59 +230,59 @@ GO1Doença Hipertensiva da Gestação / Eclâmpsia / Pré-eclampsia:
 
 Avaliar risco de gravidade - Nível de Consciência / Respiração:
 
-• Paciente está desmaiado? (Inconsciente)
+- Paciente está desmaiado? (Inconsciente)
 
-• Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios - cianose?)
+- Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios - cianose?)
 
 Caso haja suspeita de PCR, iniciar PROTOCOLO DE PCR.
 
 Excluída gravidade maior:
 
-• Qual a idade gestacional?
+- Qual a idade gestacional?
 
-• É a primeira gestação? Se teve outras gestações, teve aborto ou complicações em outras gestações?
+- É a primeira gestação? Se teve outras gestações, teve aborto ou complicações em outras gestações?
 
-• Faz pré-natal de alto risco? (Pode-se perguntar se faz Pré-natal no Posto – baixo risco, ou hospital – alto risco)
+- Faz pré-natal de alto risco? (Pode-se perguntar se faz Pré-natal no Posto – baixo risco, ou hospital – alto risco)
 
-• Tem alguma comorbidade? Faz uso de algum medicamento, em especial anti- hipertensivo?
+- Tem alguma comorbidade? Faz uso de algum medicamento, em especial anti- hipertensivo?
 
-• Teve pressão alta antes durante a gestação? Mediu a pressão hoje?
+- Teve pressão alta antes durante a gestação? Mediu a pressão hoje?
 
-• O que está sentindo no momento? (Sempre pedir para falar com a paciente para melhor caracterização dos sintomas). Avaliar: dor de cabeça, desmaio, tontura, dor no estômago, alterações visuais, náuseas ou vômitos, perda de sangue ou líquido pela vagina, percepção de movimentação fetal, contrações.
+- O que está sentindo no momento? (Sempre pedir para falar com a paciente para melhor caracterização dos sintomas). Avaliar: dor de cabeça, desmaio, tontura, dor no estômago, alterações visuais, náuseas ou vômitos, perda de sangue ou líquido pela vagina, percepção de movimentação fetal, contrações.
 
-• Paciente se alimentou recentemente?
+- Paciente se alimentou recentemente?
 
-• O bebê está mexendo?
+- O bebê está mexendo?
 
 Considerar o envio de USA se houver:
 
-• Cefaleia intensa
+- Cefaleia intensa
 
-• Escotomas visuais, diplopia, turvação visual;
+- Escotomas visuais, diplopia, turvação visual;
 
-• Pressão diastólica > 100mmHg;
+- Pressão diastólica > 100mmHg;
 
-• Perda de consciência;
+- Perda de consciência;
 
-• Crise convulsiva;
+- Crise convulsiva;
 
-• Dor abdominal intensa, principalmente epigastralgia ou dor em hipocôndrio direito;
+- Dor abdominal intensa, principalmente epigastralgia ou dor em hipocôndrio direito;
 
-• Sangramento vaginal intenso.
+- Sangramento vaginal intenso.
 
 Considerar o envio de USB se houver:
 
-• Alteração da movimentação fetal;
+- Alteração da movimentação fetal;
 
-• Dor abdominal moderada.
+- Dor abdominal moderada.
 
 Realizar orientação médica se houver:
 
-• Sangramento transvaginal de pequena monta ou perda de tampão mucoso;
+- Sangramento transvaginal de pequena monta ou perda de tampão mucoso;
 
-• Pequenas alterações da pressão arterial sem outros sintomas associados;
+- Pequenas alterações da pressão arterial sem outros sintomas associados;
 
-• Outras queixas
+- Outras queixas
 
 Recomendamos que gestantes com queixa de alterações de níveis pressóricos sejam encaminhadas ao serviço de urgência para avaliação obstétrica e de vitalidade fetal.
 
@@ -291,23 +292,23 @@ GO2 Parto Consumado:
 
 Avaliar risco de gravidade - Nível de Consciência / Respiração
 
-• Paciente está desmaiado? (Inconsciente)
+- Paciente está desmaiado? (Inconsciente)
 
-• Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios - cianose?)
+- Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios - cianose?)
 
 Caso haja suspeita de PCR, iniciar PROTOCOLO DE PCR.
 
 Excluída gravidade maior:
 
-• O recém-nascido chora? (Orientar atendimento do RN conforme protocolo PED8 Nascimento no Domicílio ou na viatura);
+- O recém-nascido chora? (Orientar atendimento do RN conforme protocolo PED8 Nascimento no Domicílio ou na viatura);
 
-• Houve saída da placenta?
+- Houve saída da placenta?
 
-• Qual a idade gestacional?
+- Qual a idade gestacional?
 
-• É a primeira gestação?
+- É a primeira gestação?
 
-• Paciente tem algum problema de saúde?
+- Paciente tem algum problema de saúde?
 
 Orientar acompanhante a secar e enrolar o RN em panos limpos. Se RN estiver chorando, orientar secar e deixar em contato com a pele da mãe para mantê-lo aquecido e cobrir com um pano limpo corpo e cabeça para evitar hipotermia. Se RN não estiver chorando, orientar secar e passar o pano nas costas do RN para estimulá-lo. Mantê-lo aquecido próximo da mãe. Se puérpera inconsciente, lateralizar a cabeça e avaliar presença de respiração. Se ausente iniciar PROTOCOLO DE PCR. Respiração presente - manter deitada em decúbito dorsal até chegada da equipe.
 
@@ -329,21 +330,21 @@ GO3 Parto Iminente:
 
 Avaliar risco de gravidade - Nível de Consciência / Respiração
 
-• Paciente está desmaiado? (Inconsciente)
+- Paciente está desmaiado? (Inconsciente)
 
-• Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios - cianose?)
+- Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios - cianose?)
 
 Caso haja suspeita de PCR, iniciar PROTOCOLO DE PCR.
 
 Excluída gravidade maior:
 
-• Qual a idade gestacional?
+- Qual a idade gestacional?
 
-• É a primeira gestação? Já teve parto normal anteriormente?
+- É a primeira gestação? Já teve parto normal anteriormente?
 
-• Realizou pré-natal? Alto ou baixo risco? (Pode-se perguntar se fez pré-natal no centro de saúde, baixo risco, ou no hospital, alto risco)
+- Realizou pré-natal? Alto ou baixo risco? (Pode-se perguntar se fez pré-natal no centro de saúde, baixo risco, ou no hospital, alto risco)
 
-• Paciente tem algum problema de saúde?
+- Paciente tem algum problema de saúde?
 
 Orientações ao solicitante:
 
@@ -375,73 +376,73 @@ GO4 Trabalho de Parto:
 
 Avaliar risco de gravidade - Nível de Consciência / Respiração
 
-• Paciente está desmaiado? (Inconsciente)
+- Paciente está desmaiado? (Inconsciente)
 
-• Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios - cianose?)
+- Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios - cianose?)
 
 Caso haja suspeita de PCR, iniciar PROTOCOLO DE PCR.
 
 Excluída gravidade maior:
 
-• Sempre pedir para falar com a paciente.
+- Sempre pedir para falar com a paciente.
 
-• Qual a idade gestacional?
+- Qual a idade gestacional?
 
-• É a primeira gestação? Já teve parto normal anteriormente? Quantos partos? Realizou pré-natal? Alto ou baixo risco? (Pode-se perguntar se fez pré-natal no centro de saúde, baixo risco, ou no hospital, alto risco)
+- É a primeira gestação? Já teve parto normal anteriormente? Quantos partos? Realizou pré-natal? Alto ou baixo risco? (Pode-se perguntar se fez pré-natal no centro de saúde, baixo risco, ou no hospital, alto risco)
 
-• Paciente tem algum problema de saúde?
+- Paciente tem algum problema de saúde?
 
-• Quanto tempo rompeu a bolsa?
+- Quanto tempo rompeu a bolsa?
 
-• Sente contração? Há quanto tempo você sente contração?
+- Sente contração? Há quanto tempo você sente contração?
 
-• Em 10 minutos teve quantas contrações?
+- Em 10 minutos teve quantas contrações?
 
-• Tem perda de sangue? (Suja a calcinha, enche um absorvente, enche uma toalha?)
+- Tem perda de sangue? (Suja a calcinha, enche um absorvente, enche uma toalha?)
 
-• Tem perda de líquido transvaginal? Se sim, esse líquido escorre pela perna? (tentar diferenciar perda do tampão mucoso de bolsa rota). Qual a cor do líquido? Há quanto tempo?
+- Tem perda de líquido transvaginal? Se sim, esse líquido escorre pela perna? (tentar diferenciar perda do tampão mucoso de bolsa rota). Qual a cor do líquido? Há quanto tempo?
 
-• Tem movimentação fetal? Caso haja suspeita de parto iminente e saída de partes fetais, seguir PROTOCOLO GO3-Parto Iminente.
+- Tem movimentação fetal? Caso haja suspeita de parto iminente e saída de partes fetais, seguir PROTOCOLO GO3-Parto Iminente.
 
 Considerar o envio de USA se:
 
-• Desejo de evacuar/suspeita de parto iminente;
+- Desejo de evacuar/suspeita de parto iminente;
 
-• Trabalho de parto prematuro e avançado;
+- Trabalho de parto prematuro e avançado;
 
-• Perda sanguínea acentuada;
+- Perda sanguínea acentuada;
 
-• Multípara (a partir de 4 gestações) com contrações a cada 3 minutos;
+- Multípara (a partir de 4 gestações) com contrações a cada 3 minutos;
 
-• Contração rítmica, dolorosa e frequente – a cada 3 a 5 minutos;
+- Contração rítmica, dolorosa e frequente – a cada 3 a 5 minutos;
 
-• Escore de Malinas > 7 (Tabela 1).
+- Escore de Malinas > 7 (Tabela 1).
 
 Considerar o envio de USB se:
 
-• Perda de sangue transvaginal em moderado/pequeno volume;
+- Perda de sangue transvaginal em moderado/pequeno volume;
 
-• Bolsa rota em gestação menor que 37 semanas, sem contrações e sem exteriorização de partes fetais ou do cordão umbilical.
+- Bolsa rota em gestação menor que 37 semanas, sem contrações e sem exteriorização de partes fetais ou do cordão umbilical.
 
-• Escore de Malinas entre 5 e 7(Tabela 1).
+- Escore de Malinas entre 5 e 7(Tabela 1).
 
 Realizar orientação médica se:
 
 Seguir as orientações conforme cartão do pré-natal;
 
-• Contração uterina sem ritmo ou com frequência maior que 5 minutos
+- Contração uterina sem ritmo ou com frequência maior que 5 minutos
 
-• Perda de tampão mucoso
+- Perda de tampão mucoso
 
-• Dor lombar/dor em baixo ventre (pé da barriga) não associada a contração rítmica;
+- Dor lombar/dor em baixo ventre (pé da barriga) não associada a contração rítmica;
 
-• Parada da movimentação fetal, sendo a única queixa;
+- Parada da movimentação fetal, sendo a única queixa;
 
-• Rotura da bolsa sem pródromos de trabalho de parto em maiores de 37 semanas;
+- Rotura da bolsa sem pródromos de trabalho de parto em maiores de 37 semanas;
 
-• Escore de Malinas < 5 (Tabela 1)
+- Escore de Malinas < 5 (Tabela 1)
 
-• Nestes casos o transporte pode ser feito por meios próprios.
+- Nestes casos o transporte pode ser feito por meios próprios.
 
 Tabela 1: Escore de Malinas.
 
@@ -457,57 +458,57 @@ GO5 Hemorragia da Primeira Metade da Gestação:
 
 Avaliar risco de gravidade - Nível de Consciência / Respiração
 
-• Paciente está desmaiado? (Inconsciente)
+- Paciente está desmaiado? (Inconsciente)
 
-• Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios - cianose?)
+- Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios - cianose?)
 
 Caso haja suspeita de PCR, iniciar PROTOCOLO DE PCR.
 
 Excluída gravidade maior:
 
-• Sempre pedir para falar com a paciente.
+- Sempre pedir para falar com a paciente.
 
-• Qual a idade gestacional?
+- Qual a idade gestacional?
 
-• É a primeira gestação? Já teve aborto prévio?
+- É a primeira gestação? Já teve aborto prévio?
 
-• Faz pré-natal? Alto ou baixo risco? (Pode-se perguntar se fez pré-natal no centro de saúde, baixo risco, ou no hospital, alto risco)
+- Faz pré-natal? Alto ou baixo risco? (Pode-se perguntar se fez pré-natal no centro de saúde, baixo risco, ou no hospital, alto risco)
 
-• Paciente tem algum problema de saúde?
+- Paciente tem algum problema de saúde?
 
-• Sente dor? Se sim, qual a intensidade e há quanto tempo?
+- Sente dor? Se sim, qual a intensidade e há quanto tempo?
 
-• Tem história de trauma recente?
+- Tem história de trauma recente?
 
-• Qual a intensidade da perda de sangue? (Suja a calcinha, enche um absorvente, enche uma toalha?)
+- Qual a intensidade da perda de sangue? (Suja a calcinha, enche um absorvente, enche uma toalha?)
 
-• O sangue é vermelho vivo ou borra de café?
+- O sangue é vermelho vivo ou borra de café?
 
 Considerar o envio de USA se houver:
 
-• Paciente inconsciente;
+- Paciente inconsciente;
 
-• Dispneia aguda.
+- Dispneia aguda.
 
 Considerar o envio de USB se houver:
 
-• Dor abdominal intensa;
+- Dor abdominal intensa;
 
-• Sangramento transvaginal vermelho vivo significativo;
+- Sangramento transvaginal vermelho vivo significativo;
 
-• Suspeita de agressão física;
+- Suspeita de agressão física;
 
-• Valência Social Importante.
+- Valência Social Importante.
 
 Realizar orientação médica se:
 
-• Sangramento em borra de café;
+- Sangramento em borra de café;
 
-• Sangramento de pequena monta;
+- Sangramento de pequena monta;
 
-• Dor abdominal leve a moderada;
+- Dor abdominal leve a moderada;
 
-• Nestes casos o transporte pode ser feito por meios próprios. Orientar a procurar unidade de saúde PS ou Centro de Saúde imediatamente.
+- Nestes casos o transporte pode ser feito por meios próprios. Orientar a procurar unidade de saúde PS ou Centro de Saúde imediatamente.
 
 GO6 Hemorragia da Segunda Metade da Gestação:
 
@@ -515,67 +516,67 @@ GO6 Hemorragia da Segunda Metade da Gestação:
 
 Avaliar risco de gravidade - Nível de Consciência / Respiração
 
-• Paciente está desmaiado? (Inconsciente)
+- Paciente está desmaiado? (Inconsciente)
 
-• Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios - cianose?)
+- Paciente respira? (Tórax se movimenta? Sente fluxo de ar saindo pelo nariz? Coloração azul dos lábios - cianose?)
 
 Caso haja suspeita de PCR, iniciar PROTOCOLO DE PCR.
 
 Excluída gravidade maior:
 
-• Sempre pedir para falar com a paciente.
+- Sempre pedir para falar com a paciente.
 
-• Qual a idade gestacional?
+- Qual a idade gestacional?
 
-• É a primeira gestação? Já teve aborto prévio?
+- É a primeira gestação? Já teve aborto prévio?
 
-• Faz pré-natal? Alto ou baixo risco? (Pode-se perguntar se fez pré-natal no centro de saúde, baixo risco, ou no hospital, alto risco)
+- Faz pré-natal? Alto ou baixo risco? (Pode-se perguntar se fez pré-natal no centro de saúde, baixo risco, ou no hospital, alto risco)
 
-• Paciente tem algum problema de saúde? Sente dor? Se sim, qual a intensidade e há quanto tempo?
+- Paciente tem algum problema de saúde? Sente dor? Se sim, qual a intensidade e há quanto tempo?
 
-• A barriga está muito endurecida continuamente? (hipertonia uterina)
+- A barriga está muito endurecida continuamente? (hipertonia uterina)
 
-• Sente o bebê se movimentar?
+- Sente o bebê se movimentar?
 
-• Sente contração?
+- Sente contração?
 
-• Tem história de trauma recente?
+- Tem história de trauma recente?
 
-• Qual a intensidade da perda de sangue? (Suja a calcinha, enche um absorvente, enche uma toalha?)
+- Qual a intensidade da perda de sangue? (Suja a calcinha, enche um absorvente, enche uma toalha?)
 
-• O sangue é vermelho vivo ou borra de café?
+- O sangue é vermelho vivo ou borra de café?
 
-• Tem relato de desmaio, convulsão, dificuldade respiratória ou outras intercorrências recentes?
+- Tem relato de desmaio, convulsão, dificuldade respiratória ou outras intercorrências recentes?
 
 Considerar o envio de USA se houver:
 
-• Paciente inconsciente;
+- Paciente inconsciente;
 
-• Dispneia aguda;
+- Dispneia aguda;
 
-• Sangramento transvaginal intenso;
+- Sangramento transvaginal intenso;
 
-• Suspeita de hipertonia uterina.
+- Suspeita de hipertonia uterina.
 
 Considerar o envio de USB se houver:
 
-• Dor abdominal moderada a intensa;
+- Dor abdominal moderada a intensa;
 
-• Sangramento transvaginal moderado;
+- Sangramento transvaginal moderado;
 
-• Redução da movimentação fetal;
+- Redução da movimentação fetal;
 
-• Suspeita de agressão física;
+- Suspeita de agressão física;
 
-• Valência Social Importante.
+- Valência Social Importante.
 
 Realizar orientação médica se:
 
-• Sangramento em borra de café;
+- Sangramento em borra de café;
 
-• Sangramento de pequena monta;
+- Sangramento de pequena monta;
 
-• Dor abdominal leve;
+- Dor abdominal leve;
 
 Nestes casos o transporte pode ser feito por meios próprios. Orientar a procurar unidade de saúde PS ou Centro de Saúde imediatamente.
 
@@ -763,27 +764,27 @@ c. Desaconselhar a realização de toque vaginal, pois poderá agravar o quadro;
 
 GO1Doença Hipertensiva da Gestação / Eclâmpsia / Pré-eclampsia:
 
-• Obter acesso venoso periférico e iniciar solução salina 0,9% para manutenção do acesso, caso história de crise convulsiva;
+- Obter acesso venoso periférico e iniciar solução salina 0,9% para manutenção do acesso, caso história de crise convulsiva;
 
-• Oferecer O2 sob máscara com reservatório (não-reinalante), se saturação < 94%;
+- Oferecer O2 sob máscara com reservatório (não-reinalante), se saturação < 94%;
 
 Tratamento agudo da hipertensão arterial grave na gestação caracterizada por PAS >160mmHg ou PAD > 110mmHg, e/ou sinais de gravidade:
 
-• Hidralazina: 20mg/ampola. Diluir 1 ampola em 9 mL de água destilada ou solução salina 0,9% e administrar 2,5mL da solução (5mg) EV. Caso a pressão não seja controlada, repita a dose recomendada em intervalos de 20 minutos até dose máxima de 20 mg.
+- Hidralazina: 20mg/ampola. Diluir 1 ampola em 9 mL de água destilada ou solução salina 0,9% e administrar 2,5mL da solução (5mg) EV. Caso a pressão não seja controlada, repita a dose recomendada em intervalos de 20 minutos até dose máxima de 20 mg.
 
 Se USA e se eclâmpsia ou sinais de iminência de eclâmpsia:
 
-• Sulfato de Magnésio EV: 4g (se ampola 10 mL a 50% = 5g, dose de ataque = 8mL; se ampola 10 mL a 10% = 1 g, dose de ataque = 40 mL), via intravenosa diluída em água destilada ou SF 0,9% 100 mL com tempo de infusão rigoroso de 15 minutos.
+- Sulfato de Magnésio EV: 4g (se ampola 10 mL a 50% = 5g, dose de ataque = 8mL; se ampola 10 mL a 10% = 1 g, dose de ataque = 40 mL), via intravenosa diluída em água destilada ou SF 0,9% 100 mL com tempo de infusão rigoroso de 15 minutos.
 
-• Deve-se priorizar o tempo resposta para chegada no hospital em detrimento a passagem de sonda vesical de demora na viatura. Considerar em situações de deslocamento superior a 20 minutos.
+- Deve-se priorizar o tempo resposta para chegada no hospital em detrimento a passagem de sonda vesical de demora na viatura. Considerar em situações de deslocamento superior a 20 minutos.
 
-• Na presença de sinais de intoxicação pelo sulfato de magnésio: considerar antídoto – gliconato de cálcio a 10% 1 ampola + 10 ml de água destilada, infusão lenta em 3 minutos.
+- Na presença de sinais de intoxicação pelo sulfato de magnésio: considerar antídoto – gliconato de cálcio a 10% 1 ampola + 10 ml de água destilada, infusão lenta em 3 minutos.
 
-• Se não for possível obter acesso venoso: Sulfato de Magnésio IM: fazer 1 ampola a 50% (5g), administrada via IM profunda, em cada glúteo, perfazendo dose total de 10g.
+- Se não for possível obter acesso venoso: Sulfato de Magnésio IM: fazer 1 ampola a 50% (5g), administrada via IM profunda, em cada glúteo, perfazendo dose total de 10g.
 
 Conduta nos casos de convulsão (eclâmpsia) recorrente ou refratária à terapêutica inicial:
 
-• Fenitoína (somente para casos refratários). Intravenosa ou intraóssea: ataque 20mg/kg/dose (0,4ml/kg) diluída em solução salina 250 a 500mL. Infundir em 10 minutos, com velocidade máxima de infusão de 50mg/min.
+- Fenitoína (somente para casos refratários). Intravenosa ou intraóssea: ataque 20mg/kg/dose (0,4ml/kg) diluída em solução salina 250 a 500mL. Infundir em 10 minutos, com velocidade máxima de infusão de 50mg/min.
 
 GO2 Parto Consumado:
 
@@ -797,19 +798,19 @@ GO4 Trabalho de Parto: Administrar medicamentos conforme o Protocolo GO2.
 
 GO5 Hemorragia da primeira metade da gestação:
 
-• Instalar O2 sob máscara com reservatório (não-reinalante), se saturação< 94%.
+- Instalar O2 sob máscara com reservatório (não-reinalante), se saturação< 94%.
 
-• Obter acesso venoso e iniciar SF 0,9% para manter acesso, se necessário.
+- Obter acesso venoso e iniciar SF 0,9% para manter acesso, se necessário.
 
-• Se hipotensão, pele fria ou sinais de choque, infundir solução salina 0,9%, com o objetivo de manter a pressão sistólica > 80 mmHg.
+- Se hipotensão, pele fria ou sinais de choque, infundir solução salina 0,9%, com o objetivo de manter a pressão sistólica > 80 mmHg.
 
 GO6 Hemorragia da segunda metade da gestação:
 
-• Instalar O2 sob máscara com reservatório (não-reinalante), se saturação< 94%;
+- Instalar O2 sob máscara com reservatório (não-reinalante), se saturação< 94%;
 
-• Obter acesso venoso e iniciar SF 0,9% para manter acesso, se necessário;
+- Obter acesso venoso e iniciar SF 0,9% para manter acesso, se necessário;
 
-• Se hipotensão, pele fria ou sinais de choque, infundir solução salina 0,9%, com o objetivo de manter a pressão sistólica > 80 mmHg.
+- Se hipotensão, pele fria ou sinais de choque, infundir solução salina 0,9%, com o objetivo de manter a pressão sistólica > 80 mmHg.
 
 ##### 8.3.1. Fármaco(s)
 
@@ -830,33 +831,33 @@ Fonte: Conferir lista completa no link: http://www.saude.df.gov.br/reme-df/.
 
 GO1Doença Hipertensiva da Gestação / Eclâmpsia / Pré-eclampsia:
 
-• Hidralazina Solução Injetável 20 mg/ml Ampola 1 ml
+- Hidralazina Solução Injetável 20 mg/ml Ampola 1 ml
 
-• Sulfato de magnésio Solução Injetável 50% (4 mEq/ml) Ampola 10 ml
+- Sulfato de magnésio Solução Injetável 50% (4 mEq/ml) Ampola 10 ml
 
-• Fenitoína 50 mg/ml Solução Injetável Ampola 5 ml
+- Fenitoína 50 mg/ml Solução Injetável Ampola 5 ml
 
 GO2 Parto Consumado:
 
-• Ocitocina 5 Unidades/ml Solução Injetável Ampola 1 ml
+- Ocitocina 5 Unidades/ml Solução Injetável Ampola 1 ml
 
-• Ácido tranexâmico 50mg/ml solução injetável ampola 5 ml
+- Ácido tranexâmico 50mg/ml solução injetável ampola 5 ml
 
 GO3 Parto iminente:
 
-• Ocitocina (conforme protocolo GO2)
+- Ocitocina (conforme protocolo GO2)
 
 GO4 Trabalho de Parto:
 
-• Ocitocina (conforme protocolo GO2)
+- Ocitocina (conforme protocolo GO2)
 
 GO5 Hemorragia da primeira metade da gestação:
 
-• Cloreto de sódio 0,9% 500 ml
+- Cloreto de sódio 0,9% 500 ml
 
 GO Hemorragia da segunda metade da gestação:
 
-• Cloreto de sódio 0,9% 500 ml
+- Cloreto de sódio 0,9% 500 ml
 
 ##### 8.3.2. Esquema de Administração
 

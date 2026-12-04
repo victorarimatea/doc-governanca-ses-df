@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — listado pela CPPAS na página \
 arquivo_original: "MANUAL-SESDF-2021-ACOLHIMENTO-CLASSIFICACAO-DE-RISCO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/cc24e3ac-2a43-ee88-6685-fbc4c6fd849e"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [classificacao-de-risco, urgencia-e-emergencia, atencao-materna-e-infantil, saude-da-crianca-e-do-adolescente]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 141 |
 | Nome do Arquivo Original | MANUAL-SESDF-2021-ACOLHIMENTO-CLASSIFICACAO-DE-RISCO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/cc24e3ac-2a43-ee88-6685-fbc4c6fd849e |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -65,6 +65,7 @@ acesso: publico
 - **Correções manuais depois dos extratores:** continuações de itens de lista e de referências reunidas; itens de lista colados na mesma linha separados (ex.: "Avaliação da dor" e "Adultos e Idosos:"); critérios de inclusão e exclusão dos três protocolos separados do texto seguinte; título da Nota Técnica nº 10/2021 separado do endereço que o precede; título "FLUXO CLASSIFICAÇÃO DE RISCO CASOS SUSPEITOS DE COVID-19" separado do primeiro fluxograma da COVID-19.
 - **Fidelidade:** grafias do original mantidas, como "E vetado", "unidades assistências", "deste que", "P ARADA" (espaçamento do título na p. 42), "NAÚSEAS", "REPIRATÓRIOS", "REFERNCIAMENTO", "LTERAÇÕES" (texto lateral da p. 50), "Disfução", "cosnciência", "obsturção", "sagramento", "imunossupremidos", "((uidado", "BRADICARDÍA", "CLASGOW" e a referência 1 iniciada por "- Cadernos".
 - **Conferência palavra a palavra:** 26.191 palavras no PDF (sem o cabeçalho de página) e na transcrição (com os textos laterais dos fluxogramas); nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 46 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 25 "•", 21 "❖". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 26.656 palavras antes e 26.656 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -495,53 +496,53 @@ ATENÇÃO: E vetado o classificador realizar encaminhamentos para outras unidade
 
 I. Classificação Vermelho:
 
-❖ Atendimento nas salas de emergência, bloco de emergência, sala vermelha;
+- Atendimento nas salas de emergência, bloco de emergência, sala vermelha;
 
-❖ São pacientes com risco iminente de morte necessitando de atendimento médico imediato;
+- São pacientes com risco iminente de morte necessitando de atendimento médico imediato;
 
-❖ As medidas de manutenção da vida deverão ser iniciadas em qualquer ponto de atenção da rede;
+- As medidas de manutenção da vida deverão ser iniciadas em qualquer ponto de atenção da rede;
 
-❖ Tempo de atendimento alvo: imediato.
+- Tempo de atendimento alvo: imediato.
 
 II. Classificação Laranja:
 
-❖ Atendimento em consultório médico se condições e/ou sala de emergência, se necessário;
+- Atendimento em consultório médico se condições e/ou sala de emergência, se necessário;
 
-❖ São pacientes com potencial risco de agravo necessitando de atendimento médico e assistência de enfermagem contínua;
+- São pacientes com potencial risco de agravo necessitando de atendimento médico e assistência de enfermagem contínua;
 
-❖ As medidas de manutenção da vida deverão ser iniciadas em qualquer ponto de atenção da rede;
+- As medidas de manutenção da vida deverão ser iniciadas em qualquer ponto de atenção da rede;
 
-❖ Tempo de atendimento alvo: 10 minutos III. Classificação Amarelo:
+- Tempo de atendimento alvo: 10 minutos III. Classificação Amarelo:
 
-❖ São pacientes que necessitam de atendimento médico mediato podendo ser atendidos nos consultórios médicos do pronto atendimento por ordem de chegada;
+- São pacientes que necessitam de atendimento médico mediato podendo ser atendidos nos consultórios médicos do pronto atendimento por ordem de chegada;
 
-❖ As medidas de promoção em saúde e prevenção de agravos deverão ser iniciadas em qualquer ponto de atenção da Rede;
+- As medidas de promoção em saúde e prevenção de agravos deverão ser iniciadas em qualquer ponto de atenção da Rede;
 
-❖ Tempo de atendimento alvo: 60 minutos, exceto obstetrícia tempo alvo 30 minutos.
+- Tempo de atendimento alvo: 60 minutos, exceto obstetrícia tempo alvo 30 minutos.
 
 IV. Classificação Verde:
 
-❖ Por definição, são pacientes sem risco de agravo e serão atendidos por ordem de chegada;
+- Por definição, são pacientes sem risco de agravo e serão atendidos por ordem de chegada;
 
-❖ Necessidade de atendimento por profissional de saúde em até 48 horas, ou mediante agendamento na mesma semana em UBS de referência;
+- Necessidade de atendimento por profissional de saúde em até 48 horas, ou mediante agendamento na mesma semana em UBS de referência;
 
-❖ O Classificador deverá orientar quanto à carteira/relação de serviços disponibilizados pelas Unidades Básicas de Saúde;
+- O Classificador deverá orientar quanto à carteira/relação de serviços disponibilizados pelas Unidades Básicas de Saúde;
 
-❖ Tempo de atendimento alvo: 06 horas nos casos de atendimento no Hospital ou UPA, exceto em obstetrícia tempo alvo 02 horas.
+- Tempo de atendimento alvo: 06 horas nos casos de atendimento no Hospital ou UPA, exceto em obstetrícia tempo alvo 02 horas.
 
 V. Classificação Azul:
 
-❖ Necessidade de atendimento por profissional de saúde em até 48 horas, ou mediante agendamento na mesma semana em UBS de referência;
+- Necessidade de atendimento por profissional de saúde em até 48 horas, ou mediante agendamento na mesma semana em UBS de referência;
 
-❖ Serão referenciados para as UBS para atendimento ou agendamento, exceto em condições que demandem atendimento mediato em horários de não funcionamento da UBS;
+- Serão referenciados para as UBS para atendimento ou agendamento, exceto em condições que demandem atendimento mediato em horários de não funcionamento da UBS;
 
-❖ Se gestante, caso não haja pactuação com a atenção primária e/ou a usuária se recusar a procurar o serviço de referência, deverá ser garantido o atendimento na maternidade;
+- Se gestante, caso não haja pactuação com a atenção primária e/ou a usuária se recusar a procurar o serviço de referência, deverá ser garantido o atendimento na maternidade;
 
-❖ Podem ser atendidos em consultórios do pronto atendimento por ordem de chegada;
+- Podem ser atendidos em consultórios do pronto atendimento por ordem de chegada;
 
-❖ O Classificador deverá orientar quanto à carteira/relação de serviços disponibilizados pelas Unidades Básicas de Saúde;
+- O Classificador deverá orientar quanto à carteira/relação de serviços disponibilizados pelas Unidades Básicas de Saúde;
 
-❖ Tempo de atendimento alvo: 12 horas nos casos de atendimento no hospital ou UPA. Se gestante, atendimento não prioritário ou encaminhamento conforme pactuação.
+- Tempo de atendimento alvo: 12 horas nos casos de atendimento no hospital ou UPA. Se gestante, atendimento não prioritário ou encaminhamento conforme pactuação.
 
 ### OBSERVAR E AVALIAR
 
@@ -563,21 +564,21 @@ Análise primária - O risco de morte estará presente na ausência ou instabili
 
 3. Circulação:
 
-• Ausência de pulso durante a palpação por 5 segundos do pulso central indica PCR.
+- Ausência de pulso durante a palpação por 5 segundos do pulso central indica PCR.
 
-• Observar sinais de choque (ausência de pulso periférico ou pulso periférico fino associado à sudorese, palidez, taquicardia, hipotensão e alteração do estado de consciência).
+- Observar sinais de choque (ausência de pulso periférico ou pulso periférico fino associado à sudorese, palidez, taquicardia, hipotensão e alteração do estado de consciência).
 
-• Presença de hemorragia: na hemorragia grave, a morte ocorrerá rapidamente se ela não for interrompida.
+- Presença de hemorragia: na hemorragia grave, a morte ocorrerá rapidamente se ela não for interrompida.
 
 Em gestantes e puérperas considerar:
 
-• A hemorragia exanguinante é aquela cujo sangramento se mantém sustentado com perda abrupta de mais de 1500 ml;
+- A hemorragia exanguinante é aquela cujo sangramento se mantém sustentado com perda abrupta de mais de 1500 ml;
 
-• Sangramento intenso é a perda brusca ≥ 150 ml ou mais em 20 minutos (dois absorventes noturnos);
+- Sangramento intenso é a perda brusca ≥ 150 ml ou mais em 20 minutos (dois absorventes noturnos);
 
-• Sangramento moderado é a perda entre 60 a 150 ml em 20 minutos (um absorvente noturno);
+- Sangramento moderado é a perda entre 60 a 150 ml em 20 minutos (um absorvente noturno);
 
-• Sangramento leve é a perda ≥ 60 ml em 6 horas (um absorvente normal).
+- Sangramento leve é a perda ≥ 60 ml em 6 horas (um absorvente normal).
 
 4. Avaliação da dor: esta avaliação é realizada através de Escalas Visuais Analógicas (EVA) associada a pelo menos uma alteração de sinais vitais.
 
@@ -587,43 +588,43 @@ Você tem dor?
 
 Em uma escala de 0 a 10, como você classifica sua dor, considerando como 0 nenhuma dor e 10 a pior dor que você pode imaginar?
 
-•Se não tiver dor, a classificação é zero;
+- Se não tiver dor, a classificação é zero;
 
-•Se a dor for leve, seu nível de referência é de 1 a 3;
+- Se a dor for leve, seu nível de referência é de 1 a 3;
 
-•Se a dor for moderada, seu nível de referência é de 4 a 6;
+- Se a dor for moderada, seu nível de referência é de 4 a 6;
 
-•Se for intensa, seu nível de referência é de 7 a 10.
+- Se for intensa, seu nível de referência é de 7 a 10.
 
 5. Sinais vitais de mensuração obrigatória na Classificação de Risco (CR) por público-alvo:
 
 Gestantes e Puérperas:
 
-• Pressão arterial
+- Pressão arterial
 
-• Glicemia Capilar.
+- Glicemia Capilar.
 
-• Frequência cardíaca
+- Frequência cardíaca
 
-• Avaliação da dor Adultos e Idosos:
+- Avaliação da dor Adultos e Idosos:
 
-• Pressão arterial: idosos, hipertensos, diabéticos, obesos e usuários com queixas de cefaleia, vertigem e relato desmaios;
+- Pressão arterial: idosos, hipertensos, diabéticos, obesos e usuários com queixas de cefaleia, vertigem e relato desmaios;
 
-• Glicemia capilar: usuários com história de diabetes, queixas de vertigem ou relato desmaio;
+- Glicemia capilar: usuários com história de diabetes, queixas de vertigem ou relato desmaio;
 
-• Frequência cardíaca: usuários cardiopatas ou com queixas de dor torácica, relato de intoxicação exógena e convulsão.
+- Frequência cardíaca: usuários cardiopatas ou com queixas de dor torácica, relato de intoxicação exógena e convulsão.
 
-• Temperatura corporal: Aferição no fluxo onde a mensuração da temperatura é pedida e a critério do classificador.
+- Temperatura corporal: Aferição no fluxo onde a mensuração da temperatura é pedida e a critério do classificador.
 
 Crianças e Adolescentes
 
-• Frequência cardíaca;
+- Frequência cardíaca;
 
-• Glicemia capilar e Pressão arterial: Conforme o fluxo;
+- Glicemia capilar e Pressão arterial: Conforme o fluxo;
 
-• Oximetria de pulso;
+- Oximetria de pulso;
 
-• Temperatura corporal
+- Temperatura corporal
 
 ### SITUAÇÕES ESPECIAIS:
 
@@ -5072,9 +5073,9 @@ Fonte: sgas.saude.ms.gov.br
 
 ### DICAS DE COMO ABORDAR O PACIENTE:
 
-• Você tem dor?
+- Você tem dor?
 
-• Como você classifica sua dor? (Deixe o paciente falar livremente, faça observações na ficha de CR sobre o que ele falar)
+- Como você classifica sua dor? (Deixe o paciente falar livremente, faça observações na ficha de CR sobre o que ele falar)
 
 Observação:
 

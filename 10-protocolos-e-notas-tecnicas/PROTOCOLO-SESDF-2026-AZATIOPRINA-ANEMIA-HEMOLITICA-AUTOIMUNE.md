@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 24/02/2026 a 24/02/2028 na lista de
 arquivo_original: "PROTOCOLO-SESDF-2026-AZATIOPRINA-ANEMIA-HEMOLITICA-AUTOIMUNE.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo_de_uso_da_azatioprina_na_anemia_hemolitica_autoimune-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [assistencia-farmaceutica]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 15 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2026-AZATIOPRINA-ANEMIA-HEMOLITICA-AUTOIMUNE.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo_de_uso_da_azatioprina_na_anemia_hemolitica_autoimune-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** linhas da capa separadas (portaria e atualização de 2026) e título e rótulo da área em negrito, como no original; "SUMÁRIO", colado à última abreviatura, separado como título; os dois códigos CID-10 em linhas próprias; subtítulos do item 8.3 separados do parágrafo seguinte; tabela 8.3.1 remontada; títulos dos elaboradores e do Anexo I ajustados; no Anexo I, as linhas de preenchimento desenhadas (sublinhados que não são texto no PDF) foram representadas por `______`, e o parágrafo "Assim, declaro…" foi separado do anterior.
 - **Fidelidade:** erros do original mantidos, como "HEMOLITICA" sem acento no título, "Câmara de Regulação do Mercado de Medicamentos -", "http://www.uptodateonline.com.Palavra(s) chaves(s)" (o nome do subitem seguinte repetido no fim do parágrafo 1.1), "nmedicmento", "hemoglobiona", "bioquimica", "Azatiorpina", "Farmaco(s)", "O TER encontra-se no Anexo I", "Oliveirae", "Hematologiae", "RTDcolaborador", "ANEXOS I", o item "Testes para comprovação de hemólise" sem o traço de lista dos demais e o colchete solto no fim da referência 10.
 - **Conferência palavra a palavra:** 3.055 palavras no PDF (sem o rodapé retirado) e na transcrição (sem marcadores, link da imagem, texto da figura e destinos das âncoras do Sumário), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra, e sem contar os `______` das linhas de preenchimento; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 2 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 2 "●". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.196 palavras antes e 3.196 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -347,11 +348,11 @@ Comissão
 
 #### ELABORADORES(AS):
 
-● Nina de Oliveirae Oliveira Dantonio– RTD de Hematologiae Hemoterapia
+- Nina de Oliveirae Oliveira Dantonio– RTD de Hematologiae Hemoterapia
 
 #### REVISORES(AS):
 
-● Luiz Guilherme Cruz Azevedo– RTDcolaborador de Hematologiae Hemoterapia
+- Luiz Guilherme Cruz Azevedo– RTDcolaborador de Hematologiae Hemoterapia
 
 ### ANEXOS
 
