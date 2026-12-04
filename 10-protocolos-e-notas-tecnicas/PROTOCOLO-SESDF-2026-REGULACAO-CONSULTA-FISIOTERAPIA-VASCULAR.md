@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência declarada pela CPPAS de 23/09/2026 a 2
 arquivo_original: "PROTOCOLO-SESDF-2026-REGULACAO-CONSULTA-FISIOTERAPIA-VASCULAR.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-regulacao-para-acesso-a-consulta-em-fisioterapia-vascular-sesdf-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, reabilitacao-e-fisioterapia]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 18 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2026-REGULACAO-CONSULTA-FISIOTERAPIA-VASCULAR.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-regulacao-para-acesso-a-consulta-em-fisioterapia-vascular-sesdf-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista de abreviaturas separada em uma linha por sigla; itens de lista partidos na quebra de linha reunidos; "Nomenclatura", "Código interno SISREG" e o parágrafo seguinte do item 7.1 separados em parágrafos, como no PDF; lista de elaboradoras separada em um item por pessoa; referências 2 e 10, quebradas em vários parágrafos, reunidas.
 - **Fidelidade:** erros do original mantidos, como "Muti", "longitodinal", "Elaborara PTS" e "contra referênica" no fluxograma, "VERDE PRIORIDADEIII", "T15% de absenteísmo/mês", "nº de de vagas", "ESTÁGIO 5" no Anexo III (sem estágio 4), as chamadas de nota ¹² e ¹³ dos Anexos II e III (a lista tem 12 referências) e a fonte do Anexo IV atribuída a "De Maeseneer et al.¹", que não é a referência 1.
 - **Conferência palavra a palavra:** 2.875 palavras no PDF (sem o cabeçalho e o rodapé retirados) e na transcrição (sem marcadores, links de imagem e texto de figura), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 38 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 38 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.143 palavras antes e 3.143 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -173,13 +174,13 @@ I73 - Outras doenças vasculares periféricas.
 
 Serão atendidos pacientes com doenças vasculares periféricas ou linfedema confirmado, estáveis sob ponto de vista clínico, auto-suficientes ou parcialmente dependentes nas necessidades humanas básicas, que apresentem:
 
-• Incapacidade funcional (afastado do trabalho e/ou dificuldade na realização das atividades de vida diária - AVD);
+- Incapacidade funcional (afastado do trabalho e/ou dificuldade na realização das atividades de vida diária - AVD);
 
-• Dificuldade de deambulação;
+- Dificuldade de deambulação;
 
-• Pacientes que apresentem persistência dos sintomas ou limitação funcional apesar da adoção das medidas terapêuticas iniciais no âmbito da Atenção Primária à Saúde (APS);
+- Pacientes que apresentem persistência dos sintomas ou limitação funcional apesar da adoção das medidas terapêuticas iniciais no âmbito da Atenção Primária à Saúde (APS);
 
-• Pacientes com úlceras venosa, desde que esteja em tratamento e fechada por curativo.
+- Pacientes com úlceras venosa, desde que esteja em tratamento e fechada por curativo.
 
 #### 4.1 Critérios de inclusão em fila de OCI
 
@@ -191,15 +192,15 @@ Não se aplica a este protocolo.
 
 ### 5. CRITÉRIOS DE EXCLUSÃO
 
-• Pacientes com condições clínicas agudas ou descompensadas que contraindiquem temporariamente a realização da fisioterapia, até estabilização clínica;
+- Pacientes com condições clínicas agudas ou descompensadas que contraindiquem temporariamente a realização da fisioterapia, até estabilização clínica;
 
-• Pacientes oncológicos devem seguir o fluxo dos serviços de oncologia;
+- Pacientes oncológicos devem seguir o fluxo dos serviços de oncologia;
 
-• Úlceras infectadas ou sem tratamento pela equipe de enfermagem;
+- Úlceras infectadas ou sem tratamento pela equipe de enfermagem;
 
-• Úlceras que não sejam por patologia venosa;
+- Úlceras que não sejam por patologia venosa;
 
-• Pacientes que apresentem controle adequado da dor e dos sintomas, sem descompensação ou exacerbações, sendo capaz de realizar as atividades diárias.
+- Pacientes que apresentem controle adequado da dor e dos sintomas, sem descompensação ou exacerbações, sendo capaz de realizar as atividades diárias.
 
 ### 6. CONDUTA
 
@@ -207,9 +208,9 @@ O primeiro passo será fazer uma avaliação, que consiste em uma consulta reali
 
 Após o estabelecimento do Plano Terapêutico Singular (PTS) e caso haja a necessidade, pode haver o compartilhamento do cuidado com o ambulatório de Fisioterapia Vascular, via SISREG, com regulação para o ambulatório da Fisioterapia em Vascular e o usuário será estratificado de acordo com os critérios estabelecidos no item “7.3 Priorização de Risco”.
 
-• Ao término do acompanhamento fisioterapêutico, o profissional deverá emitir Relatório de Alta e Contrarreferência, contendo a evolução clínica do paciente, os resultados alcançados, as orientações para continuidade do cuidado e as recomendações para o Plano Terapêutico Singular (PTS), a ser desenvolvido pela equipe Multiprofissional (eMulti) e equipe de Saúde da Família (eSF) da Atenção Primária à Saúde com vistas à manutenção dos ganhos funcionais, ao acompanhamento longitudinal do usuário e à prevenção de recidivas;
+- Ao término do acompanhamento fisioterapêutico, o profissional deverá emitir Relatório de Alta e Contrarreferência, contendo a evolução clínica do paciente, os resultados alcançados, as orientações para continuidade do cuidado e as recomendações para o Plano Terapêutico Singular (PTS), a ser desenvolvido pela equipe Multiprofissional (eMulti) e equipe de Saúde da Família (eSF) da Atenção Primária à Saúde com vistas à manutenção dos ganhos funcionais, ao acompanhamento longitudinal do usuário e à prevenção de recidivas;
 
-• Caso sejam observadas perdas funcionais ou novos quadros clínicos, que não possam ser acompanhados pela APS, poderá ocorrer nova solicitação via SISREG para o ambulatório de Fisioterapia Vascular.
+- Caso sejam observadas perdas funcionais ou novos quadros clínicos, que não possam ser acompanhados pela APS, poderá ocorrer nova solicitação via SISREG para o ambulatório de Fisioterapia Vascular.
 
 Quadro 1. Definição dos profissionais que podem solicitar e executar cada um dos procedimentos elencados no protocolo.
 
@@ -264,37 +265,37 @@ Quadro 2. Critérios de Prioridades.
 
 Os centros executores serão os Ambulatórios regionais e Policlínicas (Anexo 1). Respeitando uma escala de 20 horas semanais, os fisioterapeutas realizarão:
 
-• 2 admissões por semana;
+- 2 admissões por semana;
 
-• 8 atendimentos durante o período de 5 horas;
+- 8 atendimentos durante o período de 5 horas;
 
-• Avaliação com duração de 1 hora;
+- Avaliação com duração de 1 hora;
 
-• Atendimentos com duração de 40 minutos;
+- Atendimentos com duração de 40 minutos;
 
-• Atendimentos com 1 ou 2 pacientes;
+- Atendimentos com 1 ou 2 pacientes;
 
-• Há possibilidade de horários para realização de grupos conforme a organização do serviço;
+- Há possibilidade de horários para realização de grupos conforme a organização do serviço;
 
-• Reserva de horário para matriciamento de 1 período quinzenal.
+- Reserva de horário para matriciamento de 1 período quinzenal.
 
 Obs.: Proposta de agenda no Quadro 3.
 
 Respeitando uma escala de 40 horas semanais, os fisioterapeutas realizarão:
 
-• 4 admissões por semana;
+- 4 admissões por semana;
 
-• 8 atendimentos no período de 5 horas;
+- 8 atendimentos no período de 5 horas;
 
-• Avaliação com duração de 1 hora;
+- Avaliação com duração de 1 hora;
 
-• Atendimentos com duração de 40 minutos;
+- Atendimentos com duração de 40 minutos;
 
-• Atendimentos com 1 ou 2 pacientes;
+- Atendimentos com 1 ou 2 pacientes;
 
-• Há possibilidade de horários para realização de grupos conforme a organização do serviço;
+- Há possibilidade de horários para realização de grupos conforme a organização do serviço;
 
-• Reserva de horário para matriciamento de 1 período quinzenal.
+- Reserva de horário para matriciamento de 1 período quinzenal.
 
 Obs.: Proposta de agenda no Quadro 3.
 
@@ -327,23 +328,23 @@ Quadro 3. Proposta de Agenda.
 
 Solicita-se que todas as informações consideradas relevantes sejam relatadas na solicitação. Conteúdo descritivo relevante ao encaminhamento¹¹,¹²:
 
-• Sinais e sintomas;
+- Sinais e sintomas;
 
-• Tempo de evolução da doença;
+- Tempo de evolução da doença;
 
-• Tratamento conservador já realizado;
+- Tratamento conservador já realizado;
 
-• Classificação de Mowlem (Anexo II );
+- Classificação de Mowlem (Anexo II );
 
-• Classificação de Fontaine (Anexo III ) para Doença Arterial Obstrutiva Periférica;
+- Classificação de Fontaine (Anexo III ) para Doença Arterial Obstrutiva Periférica;
 
-• Classificação clínica da insuficiência venosa crônica;
+- Classificação clínica da insuficiência venosa crônica;
 
-• Tratamentos já realizados, data da cirurgia (se houver);
+- Tratamentos já realizados, data da cirurgia (se houver);
 
-• Nível de limitação funcional (atividades de vida diária, atividades laborais);
+- Nível de limitação funcional (atividades de vida diária, atividades laborais);
 
-• Em caso da necessidade de APAC, confirmar se o usuário já a possui.
+- Em caso da necessidade de APAC, confirmar se o usuário já a possui.
 
 ### 9. CONTROLE, MONITORAMENTO E AVALIAÇÃO PELO GESTOR
 
@@ -423,13 +424,13 @@ Solicita-se que todas as informações consideradas relevantes sejam relatadas n
 
 #### ELABORADORES(AS):
 
-• CLARISSE DONÁ SOL ARAUJO - MATRÍCULA 01796410
+- CLARISSE DONÁ SOL ARAUJO - MATRÍCULA 01796410
 
-• LÍVIA CRISTINA BARBOSA FRANCA – MATRÍCULA 16580478
+- LÍVIA CRISTINA BARBOSA FRANCA – MATRÍCULA 16580478
 
-• MARIANA FRANCO PALHARES - MATRÍCULA 14437082
+- MARIANA FRANCO PALHARES - MATRÍCULA 14437082
 
-• RAQUEL ANDRADE SOUSA - MATRÍCULA 14384949
+- RAQUEL ANDRADE SOUSA - MATRÍCULA 14384949
 
 ### ANEXO I
 

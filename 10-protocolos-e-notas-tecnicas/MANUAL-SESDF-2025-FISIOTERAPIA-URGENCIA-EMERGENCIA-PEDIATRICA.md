@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 18/02/2025 a 18/02/2029 informada p
 arquivo_original: "MANUAL-SESDF-2025-FISIOTERAPIA-URGENCIA-EMERGENCIA-PEDIATRICA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/e6520381-7865-40a7-168d-28d68270b5fa"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [reabilitacao-e-fisioterapia, urgencia-e-emergencia, saude-da-crianca-e-do-adolescente, jornada-e-escalas]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 30 |
 | Nome do Arquivo Original | MANUAL-SESDF-2025-FISIOTERAPIA-URGENCIA-EMERGENCIA-PEDIATRICA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/e6520381-7865-40a7-168d-28d68270b5fa |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** título da capa reunido numa linha; Lista de Abreviaturas separada em um item por linha; subtítulo "2.1- Das Atribuições" separado do parágrafo seguinte e marcado com `####`; continuações de itens de lista reunidas ao item (o espaço entre as linhas dos itens é maior que o do texto corrido); "Recrutamento alveolar" e "Titulação da PEEP", na mesma linha do PDF, separados em dois itens; "Principais vantagens dos Indicadores para a Gestão" separado do item 5; título do Quadro 4 reunido numa linha; chamada de nota "13,14" (p. 15) recolocada depois de "saúde"; referências 3, 8, 9 e 12 separadas das anteriores e referências 15 e 23 reunidas depois da quebra de linha.
 - **Fidelidade:** erros do original mantidos, como "COFF0 ITO", "Acórdão no 472, de 20 de maio de 472", "a tabela 01" (referência ao Quadro 3), "Meta < 70%" no indicador de sucesso de VNI, "ROSJOD" na referência 29 e o endereço da referência 22, que no PDF tem espaços nas quebras de linha.
 - **Conferência palavra a palavra:** 5.144 palavras no PDF (sem o rodapé repetido e sua variante da p. 26) e na transcrição (sem os textos das figuras); nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 42 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 35 "●", 7 "○". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 5.891 palavras antes e 5.891 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -166,45 +167,45 @@ Para melhor funcionamento do serviço sugere-se:
 
 2.1.1 Designar um Fisioterapeuta Responsável Técnico Assistencial (RTA), indicado pela Chefia do Núcleo de Saúde Funcional ou Gerência de Assistência Multidisciplinar (GEAM), com as seguintes atribuições:
 
-● Desempenhar suas funções assistenciais e gerenciais;
+- Desempenhar suas funções assistenciais e gerenciais;
 
-● Fazer cumprir as Normas, Rotinas e Procedimento deste Protocolo;
+- Fazer cumprir as Normas, Rotinas e Procedimento deste Protocolo;
 
-● Auxiliar a equipe com o objetivo de garantir assistência integral e de qualidade aos pacientes internados na unidade;
+- Auxiliar a equipe com o objetivo de garantir assistência integral e de qualidade aos pacientes internados na unidade;
 
-● Auxiliar o preenchimento de indicadores de qualidade e produtividade relacionados com a assistência de fisioterapia;
+- Auxiliar o preenchimento de indicadores de qualidade e produtividade relacionados com a assistência de fisioterapia;
 
-● Mensurar e acompanhar os resultados assistenciais através de Indicadores de qualidade e produtividade relacionados com a assistência de fisioterapia (Anexo 1) ;
+- Mensurar e acompanhar os resultados assistenciais através de Indicadores de qualidade e produtividade relacionados com a assistência de fisioterapia (Anexo 1) ;
 
-● Auxiliar a confecção das escalas juntamente com a chefia do Serviço ou do Núcleo, respeitando a particularidade de cada Regional. A escala será confeccionada exclusivamente pela chefia;
+- Auxiliar a confecção das escalas juntamente com a chefia do Serviço ou do Núcleo, respeitando a particularidade de cada Regional. A escala será confeccionada exclusivamente pela chefia;
 
-● Representar a equipe de fisioterapia nas discussões com as outras equipes multidisciplinares;
+- Representar a equipe de fisioterapia nas discussões com as outras equipes multidisciplinares;
 
-● Incentivar atualizações científicas e educação continuada;
+- Incentivar atualizações científicas e educação continuada;
 
-● Gerar feedback para a chefia do Núcleo ou do Serviço de Saúde Funcional a respeito deste documento e outros assuntos.
+- Gerar feedback para a chefia do Núcleo ou do Serviço de Saúde Funcional a respeito deste documento e outros assuntos.
 
-● Auxiliar na organização e condução de treinamentos regulares da atuação do fisioterapeuta na segurança do paciente.
+- Auxiliar na organização e condução de treinamentos regulares da atuação do fisioterapeuta na segurança do paciente.
 
-● Auxiliar na elaboração e implementação de protocolos de segurança do paciente em unidades de urgência e emergência pediátrica.
+- Auxiliar na elaboração e implementação de protocolos de segurança do paciente em unidades de urgência e emergência pediátrica.
 
-● Promover a cultura de segurança, encorajando ativamente a notificação de eventos adversos em segurança do paciente e participar de discussões abertas sobre melhorias nos processos.
+- Promover a cultura de segurança, encorajando ativamente a notificação de eventos adversos em segurança do paciente e participar de discussões abertas sobre melhorias nos processos.
 
 2.1.2 Designar um Fisioterapeuta Rotineiro por unidade, indicado pelo chefe e RTA, e suas atribuições são:
 
-● Realizar plantões diários em forma de escala horizontal;
+- Realizar plantões diários em forma de escala horizontal;
 
-● Desempenhar suas funções assistenciais e de coleta de dados para indicadores de qualidade e produtividade;
+- Desempenhar suas funções assistenciais e de coleta de dados para indicadores de qualidade e produtividade;
 
-● Receber e passar o plantão, assim como discutir e definir juntamente com a equipe multidisciplinar o plano terapêutico para cada paciente;
+- Receber e passar o plantão, assim como discutir e definir juntamente com a equipe multidisciplinar o plano terapêutico para cada paciente;
 
-● Realizar os atendimentos de fisioterapia nos pacientes internados de acordo com as prioridades por meio de avaliação física-cinesiofuncional;
+- Realizar os atendimentos de fisioterapia nos pacientes internados de acordo com as prioridades por meio de avaliação física-cinesiofuncional;
 
-● Reportar-se ao Coordenador sobre eventuais intercorrências, problemas assistenciais ou administrativos;
+- Reportar-se ao Coordenador sobre eventuais intercorrências, problemas assistenciais ou administrativos;
 
-● Auxiliar o coordenador com o preenchimento das fichas de monitorização de indicadores; (ANEXO 2 e 3)
+- Auxiliar o coordenador com o preenchimento das fichas de monitorização de indicadores; (ANEXO 2 e 3)
 
-● Guiar os demais fisioterapeutas da unidade quanto às condutas diárias para com os pacientes.
+- Guiar os demais fisioterapeutas da unidade quanto às condutas diárias para com os pacientes.
 
 Pode haver acúmulo dos cargos de Coordenador do PS e de Rotineiro ou de Chefe de Núcleo de Saúde Funcional e Coordenador do PS dependendo da realidade,dimensionamento e característica de cada Regional.
 
@@ -326,41 +327,41 @@ As atribuições e competências dos Fisioterapeutas no Pronto Atendimento são 
 
 Para auxílio na execução das condutas fisioterapêuticas, as Unidades Hospitalares deverão ter em sua documentação interna os Procedimentos Operacionais Padrão (POP) que consistem em instruções escritas que documentam uma rotina ou atividade repetitiva dentro de uma organização.
 
-● Avaliação Fisioterapêutica
+- Avaliação Fisioterapêutica
 
-● Admissão
+- Admissão
 
-● Atuação do Fisioterapeuta no Transporte Intra hospitalar
+- Atuação do Fisioterapeuta no Transporte Intra hospitalar
 
-● Fisioterapia Motora
+- Fisioterapia Motora
 
-○ Posicionamento Funcional
+  - Posicionamento Funcional
 
-○ Transferência passiva ou ativa
+  - Transferência passiva ou ativa
 
-○ Cinesioterapia no leito, beira leito / ativo livre ou com resistência.
+  - Cinesioterapia no leito, beira leito / ativo livre ou com resistência.
 
-● Fisioterapia Respiratória:
+- Fisioterapia Respiratória:
 
-○ Terapia de Higiene Brônquica
+  - Terapia de Higiene Brônquica
 
-○ Terapia de Reexpansão Pulmonar
+  - Terapia de Reexpansão Pulmonar
 
-○ Recrutamento alveolar
+  - Recrutamento alveolar
 
-○ Titulação da PEEP
+  - Titulação da PEEP
 
-● Oxigenoterapia
+- Oxigenoterapia
 
-● Cateter Nasal de alto fluxo (CNAF)
+- Cateter Nasal de alto fluxo (CNAF)
 
-● Ventilação Não Invasiva (VNI)
+- Ventilação Não Invasiva (VNI)
 
-● Ventilação Invasiva
+- Ventilação Invasiva
 
-● Posição prona
+- Posição prona
 
-● Atuação Do Fisioterapeuta No Time De Resposta Rápida ;
+- Atuação Do Fisioterapeuta No Time De Resposta Rápida ;
 
 Ao ser transferido do Pronto Socorro ou receber alta hospitalar, os pacientes terão continuidade do tratamento fisioterapêutico nas Unidades de Terapia Intensiva, Enfermarias e ambulatórios de referência da Secretaria de Estado de Saúde do Distrito Federal ou ainda na Atenção Primária à Saúde (APS) nos Núcleos de Apoio a Saúde da Família (NASF), em consonância com os protocolos de cada um dos serviços citados.
 
@@ -386,15 +387,15 @@ Os itens abaixo relacionados são utilizados para a avaliar e classificar os ind
 
 Principais vantagens dos Indicadores para a Gestão
 
-● Obter informações que auxiliam as tomadas de decisão;
+- Obter informações que auxiliam as tomadas de decisão;
 
-● Contribuir com planejamentos estratégicos;
+- Contribuir com planejamentos estratégicos;
 
-● Distribuir e fazer um melhor uso dos recursos;
+- Distribuir e fazer um melhor uso dos recursos;
 
-● Evitar e eliminar erros;
+- Evitar e eliminar erros;
 
-● Melhoria contínua no processo de trabalho.
+- Melhoria contínua no processo de trabalho.
 
 ### INDICADORES DE QUALIDADE/ PRODUTIVIDADE
 

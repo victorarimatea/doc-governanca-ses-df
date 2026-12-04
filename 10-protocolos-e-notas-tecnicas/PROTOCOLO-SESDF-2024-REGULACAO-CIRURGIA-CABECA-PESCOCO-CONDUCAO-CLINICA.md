@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — a CPPAS o lista em \"Protocolos
 arquivo_original: "PROTOCOLO-SESDF-2024-REGULACAO-CIRURGIA-CABECA-PESCOCO-CONDUCAO-CLINICA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/464bf9e2-ddfd-062d-c461-089e366119be"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-oncologica, atencao-hospitalar]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 10 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2024-REGULACAO-CIRURGIA-CABECA-PESCOCO-CONDUCAO-CLINICA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/464bf9e2-ddfd-062d-c461-089e366119be |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -60,6 +60,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista do CID-10 separada em um código por linha; lista de hospitais da seção 5 separada em uma linha por hospital; itens "a." e "b." do Anexo 1 separados.
 - **Figuras:** 1 imagem guardada — `assets/PROTOCOLO-SESDF-2024-REGULACAO-CIRURGIA-CABECA-PESCOCO-CONDUCAO-CLINICA/p005-figura-1.jpeg` (Quadro 1, critérios de classificação da Cirurgia de Cabeça e Pescoço por cor, página 5), com o texto transcrito por leitura visual em tabela abaixo da imagem. Ficaram de fora o brasão do GDF na capa e a faixa do rodapé.
 - **Conferência palavra a palavra:** 1.911 palavras na cópia de trabalho do PDF (sem o rodapé) e na transcrição, nenhuma faltando e nenhuma sobrando. O texto lido do Quadro 1 fica fora da conferência.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 5 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 5 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 2.099 palavras antes e 2.099 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -283,9 +284,9 @@ Não se aplica
 
 ### 9- Benefícios Esperados
 
-• Equidade no atendimento baseada na classificação de risco;
+- Equidade no atendimento baseada na classificação de risco;
 
-• Redução da fila de espera para cirurgias eletivas de cabeça e pescoço.
+- Redução da fila de espera para cirurgias eletivas de cabeça e pescoço.
 
 ### 10- Monitorização
 
@@ -305,13 +306,13 @@ A escolha de indicadores para o monitoramento e acompanhamento do fluxo é uma e
 
 Os Indicadores propostos para avaliação do Protocolo de Regulação de Cirurgia de Cabeça e Pescoço na rede SES/DF – Condução Clínica do Paciente são:
 
-• Percentual de consultas em cirurgia de cabeça e pescoço reguladas realizadas, provenientes das unidades de saúde: Esse indicador corresponde ao percentual de consultas realizadas previstas em relação ao quantitativo de consultas autorizadas em um determinado período, com periodicidade mensal.
+- Percentual de consultas em cirurgia de cabeça e pescoço reguladas realizadas, provenientes das unidades de saúde: Esse indicador corresponde ao percentual de consultas realizadas previstas em relação ao quantitativo de consultas autorizadas em um determinado período, com periodicidade mensal.
 
 Para obtermos o mesmo necessitamos que o Complexo Regulador do Distrito Federal (CRDF) nos repassem os dados:
 
-• Número de pacientes autorizados para realização de consultas por unidade/mês e o número de consultas que foram realizadas por unidade/mês;
+- Número de pacientes autorizados para realização de consultas por unidade/mês e o número de consultas que foram realizadas por unidade/mês;
 
-• Número de profissionais treinados na utilização do protocolo de Cirurgias reguladas em cabeça e pescoço em relação ao número total de profissionais previstos para a utilização do protocolo.
+- Número de profissionais treinados na utilização do protocolo de Cirurgias reguladas em cabeça e pescoço em relação ao número total de profissionais previstos para a utilização do protocolo.
 
 Para obtermos o dado, será necessário que a Referência Técnica Distrital informe o número de profissionais que necessitam ter conhecimento do protocolo e o quantitativo de profissionais que receberam este treinamento, seja em um único momento ou em momentos diversos.
 

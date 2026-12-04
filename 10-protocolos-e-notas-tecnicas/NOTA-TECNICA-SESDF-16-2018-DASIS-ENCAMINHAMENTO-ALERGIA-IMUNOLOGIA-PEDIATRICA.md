@@ -11,7 +11,7 @@ status_documental: "Vigente — sem prazo de validade declarado; assinaturas de 
 arquivo_original: "NOTA-TECNICA-SESDF-16-2018-DASIS-ENCAMINHAMENTO-ALERGIA-IMUNOLOGIA-PEDIATRICA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/25eb6aa7-efb7-a352-8e5b-b7544271f2d1"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, saude-da-crianca-e-do-adolescente]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 6 |
 | Nome do Arquivo Original | NOTA-TECNICA-SESDF-16-2018-DASIS-ENCAMINHAMENTO-ALERGIA-IMUNOLOGIA-PEDIATRICA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/25eb6aa7-efb7-a352-8e5b-b7544271f2d1 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** número da nota e data, que ficam na mesma linha no PDF (e que o extrator juntou na ordem inversa), separados na ordem da página; linha "Assunto:" reunida (estava partida antes de "Imunologia Pediátrica"); títulos dos motivos 5 a 11 marcados como o do motivo 4.
 - **Fidelidade:** grafias do original mantidas, como "Periátrica", "instestinais", "clinico", "o medicamentos", "pelo paciente,." e as ligaduras trocadas pela fonte do SEI ("autenƟcidade", "hƩp", "Oﬁcial", "veriﬁcador").
 - **Conferência palavra a palavra:** 1.842 palavras no PDF (sem o cabeçalho e o rodapé de impressão) e na transcrição; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 13 caracteres de ligadura da fonte do SEI desfeitos em 13 palavras (11 "ﬁ" = "fi", 1 "Ɵ" = "ti", 1 "Ʃ" = "tt"; ex.: "diagnósƟco" → "diagnóstico", "hƩp" → "http", "diİcil" → "difícil"), conferidos no contexto. Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 1.845 palavras antes e 1.845 depois; as 13 palavras com ligadura foram trocadas pelas mesmas palavras escritas com as letras. Conferida também contra o PDF (baixado da `00-entrada` em 04/12/2026, SHA-256 igual ao registrado acima), com cabeçalho e rodapé de impressão descontados e ligaduras desfeitas dos dois lados: 1.842 palavras no PDF e na transcrição, nenhuma faltando e nenhuma sobrando.
 
 ---
 
@@ -277,29 +278,29 @@ Marcus Vinicius Quito
 
 Secretário Adjunto de Assistência à Saúde
 
-Documento assinado eletronicamente por CLAUDIO JOSE FERREIRA LIMA JUNIOR - Matr.0192786-8, Assessor(a), em 16/10/2018, às 11:27, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por CLAUDIO JOSE FERREIRA LIMA JUNIOR - Matr.0192786-8, Assessor(a), em 16/10/2018, às 11:27, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por CARMEN LIVIA FARIA DA SILVA MARTINS - Matr.0172073-3, Médico(a) Pediatra, em 16/10/2018, às 14:30, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por CARMEN LIVIA FARIA DA SILVA MARTINS - Matr.0172073-3, Médico(a) Pediatra, em 16/10/2018, às 14:30, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por FERNANDA VIEIRA DE SOUZA CANUTO - Matr.0190549-X, Médico(a) Pediatra, em 16/10/2018, às 15:40, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por FERNANDA VIEIRA DE SOUZA CANUTO - Matr.0190549-X, Médico(a) Pediatra, em 16/10/2018, às 15:40, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por CELINA MARCIA PASSOS DE CERQUEIRA E SILVA - Matr.0190345-4, Médico(a) Pediatra, em 16/10/2018, às 16:00, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por CELINA MARCIA PASSOS DE CERQUEIRA E SILVA - Matr.0190345-4, Médico(a) Pediatra, em 16/10/2018, às 16:00, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por IVANA RIBEIRO NOVAES - Matr.0129871-2, Referência Técnica Distrital (RTD) Pediatria, em 17/10/2018, às 13:17, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por IVANA RIBEIRO NOVAES - Matr.0129871-2, Referência Técnica Distrital (RTD) Pediatria, em 17/10/2018, às 13:17, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por ACLAIR ALVES FERREIRA DALLAGRANNA - Matr.1440474-5, Médico(a) da Família e Comunidade, em 17/10/2018, às 19:48, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por ACLAIR ALVES FERREIRA DALLAGRANNA - Matr.1440474-5, Médico(a) da Família e Comunidade, em 17/10/2018, às 19:48, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por BRUNO DE ALMEIDA PESSANHA GUEDES - Matr.1433116-0, Diretor(a) de Atenção Secundária e Integração de Serviços, em 23/10/2018, às 18:52, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por BRUNO DE ALMEIDA PESSANHA GUEDES - Matr.1433116-0, Diretor(a) de Atenção Secundária e Integração de Serviços, em 23/10/2018, às 18:52, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por FABIO VINICIUS PIRES MICAS DA SILVA - Matr.0189161-8, Coordenador(a) de Atenção Secundária e Integração de Serviços, em 23/10/2018, às 19:35, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por FABIO VINICIUS PIRES MICAS DA SILVA - Matr.0189161-8, Coordenador(a) de Atenção Secundária e Integração de Serviços, em 23/10/2018, às 19:35, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por ALEXANDRA GOUVEIA DE OLIVEIRA MIRANDA MOURA - Matr.0140659-0, Coordenador(a) de Atenção Primária à Saúde, em 23/10/2018, às 19:47, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por ALEXANDRA GOUVEIA DE OLIVEIRA MIRANDA MOURA - Matr.0140659-0, Coordenador(a) de Atenção Primária à Saúde, em 23/10/2018, às 19:47, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por MARCUS VINICIUS QUITO - Matr.0142678-8, Secretário(a) Adjunto(a) de Assistência à Saúde, em 24/10/2018, às 10:35, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oﬁcial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por MARCUS VINICIUS QUITO - Matr.0142678-8, Secretário(a) Adjunto(a) de Assistência à Saúde, em 24/10/2018, às 10:35, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-A autenƟcidade do documento pode ser conferida no site:
+A autenticidade do documento pode ser conferida no site:
 
-hƩp://sei.df.gov.br/sei/controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0 veriﬁcador= 13891288 código CRC= D60FB855.
+http://sei.df.gov.br/sei/controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0 verificador= 13891288 código CRC= D60FB855.
 
 "Brasília - Patrimônio Cultural da Humanidade"
 

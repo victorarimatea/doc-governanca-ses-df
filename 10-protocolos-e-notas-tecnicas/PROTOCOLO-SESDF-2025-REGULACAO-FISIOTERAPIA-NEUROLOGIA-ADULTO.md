@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 10/12/2025 a 10/12/2027 informada p
 arquivo_original: "PROTOCOLO-SESDF-2025-REGULACAO-FISIOTERAPIA-NEUROLOGIA-ADULTO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-regulacao-para-acesso-a-consulta-de-fisioterapia-em-neurologia-adulto-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, reabilitacao-e-fisioterapia]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 23 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-REGULACAO-FISIOTERAPIA-NEUROLOGIA-ADULTO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-de-regulacao-para-acesso-a-consulta-de-fisioterapia-em-neurologia-adulto-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** título da capa reunido; Lista de Abreviaturas separada em um item por linha e título "SUMÁRIO" (início da p. 3) separado dela; parágrafo "Pacientes com doenças do sistema nervoso periférico…" separado do último item da lista anterior; "É recomendado…" separado do item "Código interno SISREG"; "Quadro 2. Critérios de prioridades:" separado do parágrafo anterior; referência 10 separada da 9.
 - **Fidelidade:** grafias do original mantidas, como "fisi oterapeuta", "sa úde", "capaci dade", "Classi fication", "fol lowing", "strat egies" e outras palavras com espaço no meio nas referências e no Anexo I, a referência numerada "2." no lugar de "12.", o marcador antes de "do cuidado;" (p. 14) e "admissões realizadas realizados".
 - **Conferência palavra a palavra:** 4.015 palavras no PDF (sem o rodapé repetido) e 4.007 na transcrição (sem os textos das figuras); 14 faltando e 6 sobrando, todas por palavras partidas pela largura da coluna e reunidas (§WORD, regra 13): "monitoramen" + "to" (3 vezes) → "monitoramento"; "VERMELH" + "O" → "VERMELHO"; "AMAREL" + "O" → "AMARELO"; "G", "R", "A", "U" → "GRAU".
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 39 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 33 "●", 6 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 4.324 palavras antes e 4.324 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -224,17 +225,17 @@ O uso do CID como critério de inclusão ou exclusão não será adotado, consid
 
 Pacientes com doenças do sistema nervoso central , miopatias, distrofias musculares e outras condições neuromusculares que apresentem as seguintes características:
 
-• Indivíduos a partir de 15 anos;
+- Indivíduos a partir de 15 anos;
 
-• Discinesia (alteração nos movimentos, como movimentos involuntários);
+- Discinesia (alteração nos movimentos, como movimentos involuntários);
 
-• Alteração do tônus muscular (hipertonia ou hipotonia);
+- Alteração do tônus muscular (hipertonia ou hipotonia);
 
-• Déficit de força muscular;
+- Déficit de força muscular;
 
-• Dificuldade de deambulação (como claudicação ou necessidade do uso de muletas, bengala, andador, ou cadeira de rodas);
+- Dificuldade de deambulação (como claudicação ou necessidade do uso de muletas, bengala, andador, ou cadeira de rodas);
 
-• Incapacidade funcional (com afastamento do trabalho e/ou dificuldades na realização de AVD)
+- Incapacidade funcional (com afastamento do trabalho e/ou dificuldades na realização de AVD)
 
 Pacientes com doenças do sistema nervoso periférico, relacionadas a desmielinização, doenças auto-imunes ou outras condições sistêmicas. Exemplo: Síndrome de Guillain-Barré, polineuropatia desmielinizante inflamatória crônica, polineuropatia por déficit de B12.
 
@@ -248,13 +249,13 @@ Não se aplica a este protocolo.
 
 ### 6. CRITÉRIOS DE EXCLUSÃO
 
-● Pacientes com doenças neurológicas SEM limitações funcionais e sem impacto na realização das atividades da vida diária ou na capacidade de locomoção, transferências e atividades laborais;
+- Pacientes com doenças neurológicas SEM limitações funcionais e sem impacto na realização das atividades da vida diária ou na capacidade de locomoção, transferências e atividades laborais;
 
-● Pacientes com doenças neurológicas considerados inelegíveis para reabilitação fisioterapêutica, por não apresentarem possibilidade de melhora com o tratamento, ou quando todas as alternativas terapêuticas já tiverem sido esgotadas;
+- Pacientes com doenças neurológicas considerados inelegíveis para reabilitação fisioterapêutica, por não apresentarem possibilidade de melhora com o tratamento, ou quando todas as alternativas terapêuticas já tiverem sido esgotadas;
 
-● Não serão atendidos pacientes com condições clínicas instáveis, com risco para a segurança do atendimento fisioterapêutico ambulatorial, como pacientes cardiopatas, hipertensos, pneumopatas ou com outra comorbidade descompensada.
+- Não serão atendidos pacientes com condições clínicas instáveis, com risco para a segurança do atendimento fisioterapêutico ambulatorial, como pacientes cardiopatas, hipertensos, pneumopatas ou com outra comorbidade descompensada.
 
-● Pacientes acompanhados pelo NRAD que estejam classificados como AD2 e AD3.
+- Pacientes acompanhados pelo NRAD que estejam classificados como AD2 e AD3.
 
 ### 7. CONDUTA
 
@@ -308,9 +309,9 @@ O Sistema de Regulação – SISREG é um sistema web, criado para o gerenciamen
 
 Orientações:
 
-● Nomenclatura: CONSULTA EM FISIOTERAPIA DE NEURO- ADULTO
+- Nomenclatura: CONSULTA EM FISIOTERAPIA DE NEURO- ADULTO
 
-● Código interno SISREG: 1804997
+- Código interno SISREG: 1804997
 
 É recomendado que o atendimento Consulta em Fisioterapia em Neurologia Adulto seja realizado em panorama 1 e que todas as regiões se organizem para ofertar vagas nesta especialidade.
 
@@ -341,45 +342,45 @@ Quadro 2. Critérios de prioridades:
 
 Os centros executores serão os Ambulatórios regionais e Policlínicas. Respeitando uma escala de 20 horas semanais, os fisioterapeutas realizarão:
 
-● 2 admissões por semana;
+- 2 admissões por semana;
 
-● Avaliação de pacientes novos, com duração máxima de 40 minutos;
+- Avaliação de pacientes novos, com duração máxima de 40 minutos;
 
-● 6 a 8 atendimentos no período de 5 horas, número variável conforme o perfil dos pacientes atendidos.
+- 6 a 8 atendimentos no período de 5 horas, número variável conforme o perfil dos pacientes atendidos.
 
 Nos casos em que houver possibilidade clínica, poderão ser realizados atendimentos em dupla (2 pacientes por sessão), otimizando o tempo disponível sem comprometer a qualidade
 
-● do cuidado;
+- do cuidado;
 
-● Atendimentos com duração máxima de 40 minutos;
+- Atendimentos com duração máxima de 40 minutos;
 
-● Atendimentos individuais ou em dupla, conforme a necessidade clínica;
+- Atendimentos individuais ou em dupla, conforme a necessidade clínica;
 
-● Possibilidade de inclusão de horários para atendimentos em grupo, de acordo com a organização do serviço;
+- Possibilidade de inclusão de horários para atendimentos em grupo, de acordo com a organização do serviço;
 
-● Reserva de um período quinzenal para atividades de matriciamento;
+- Reserva de um período quinzenal para atividades de matriciamento;
 
-● Proposta de agenda disponível no Anexo 3.
+- Proposta de agenda disponível no Anexo 3.
 
 Respeitando uma escala de 40 horas semanais, os fisioterapeutas realizarão:
 
-● 4 admissões por semana;
+- 4 admissões por semana;
 
-● Avaliação de pacientes novos, com duração máxima de 40 minutos;
+- Avaliação de pacientes novos, com duração máxima de 40 minutos;
 
-● 6 a 8 atendimentos no período de 5 horas, número variável conforme o perfil dos pacientes atendidos.
+- 6 a 8 atendimentos no período de 5 horas, número variável conforme o perfil dos pacientes atendidos.
 
 Nos casos em que houver possibilidade clínica, poderão ser realizados atendimentos em dupla (2 pacientes por sessão), otimizando o tempo disponível sem comprometer a qualidade do cuidado;
 
-● Atendimentos com duração máxima de 40 minutos;
+- Atendimentos com duração máxima de 40 minutos;
 
-● Atendimentos individuais ou em dupla, conforme a necessidade clínica;
+- Atendimentos individuais ou em dupla, conforme a necessidade clínica;
 
-● Possibilidade de inclusão de horários para atendimentos em grupo, de acordo com a organização do serviço;
+- Possibilidade de inclusão de horários para atendimentos em grupo, de acordo com a organização do serviço;
 
-● Reserva de um período quinzenal para atividades de matriciamento;
+- Reserva de um período quinzenal para atividades de matriciamento;
 
-● Proposta de agenda disponível no Quadro 3.
+- Proposta de agenda disponível no Quadro 3.
 
 Quadro 3 – Proposta de agenda
 
@@ -422,13 +423,13 @@ O paciente deve apresentar documento de identificação, número do Cartão Naci
 
 Todas as informações relevantes devem estar claramente descritas no encaminhamento, incluindo os seguintes itens:
 
-● Sinais e sintomas apresentados;
+- Sinais e sintomas apresentados;
 
-● Tempo de diagnóstico;
+- Tempo de diagnóstico;
 
-● Tratamentos previamente realizados;
+- Tratamentos previamente realizados;
 
-● Nível de limitação funcional, incluindo atividades de vida diária e laborais.
+- Nível de limitação funcional, incluindo atividades de vida diária e laborais.
 
 ### 10. CONTROLE, MONITORAMENTO E AVALIAÇÃO DO GESTOR
 
@@ -522,17 +523,17 @@ Os procedimentos de admissão podem ser acompanhados pelo sistema InfoSaúde (in
 
 #### ELABORADORES(AS):
 
-● Daniella Silva Castro - Matrícula 0198618x
+- Daniella Silva Castro - Matrícula 0198618x
 
-● Elza Maria Bentes Santana - Matrícula 14439514
+- Elza Maria Bentes Santana - Matrícula 14439514
 
-● Mariana Franco Palhares - Matrícula 14437082
+- Mariana Franco Palhares - Matrícula 14437082
 
-● Raquel Andrade Sousa - Matrícula 14384949
+- Raquel Andrade Sousa - Matrícula 14384949
 
-● Tannara Alencar Silva - Matrícula 1439569x
+- Tannara Alencar Silva - Matrícula 1439569x
 
-● Thais Gontijo Ribeiro - Matrícula 14440172
+- Thais Gontijo Ribeiro - Matrícula 14440172
 
 ### ANEXOS
 

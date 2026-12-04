@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 30/05/2025 a 30/05/2029 informada p
 arquivo_original: "MANUAL-SESDF-2025-FISIOTERAPIA-UTI-ADULTO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/f502b69a-1537-f7c8-df06-48bcabda9d5a"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [reabilitacao-e-fisioterapia, terapia-intensiva, etica-e-exercicio-profissional]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 22 |
 | Nome do Arquivo Original | MANUAL-SESDF-2025-FISIOTERAPIA-UTI-ADULTO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/f502b69a-1537-f7c8-df06-48bcabda9d5a |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -60,6 +60,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista de abreviaturas separada em uma sigla por linha (o extrator a juntou num parágrafo); itens de lista partidos na quebra de linha reunidos; parágrafo partido na quebra das páginas 5 e 6 reunido; "Passagem de plantão" separado da frase seguinte; referência 6, partida entre páginas, reunida; Quadro 2 separado do Quadro 1 (o extrator juntou as duas tabelas por terem três colunas) e colocado depois da frase e da legenda que o apresentam; as 11 fichas de indicadores montadas de novo a partir das páginas, porque o extrator misturou linhas de fichas vizinhas e deixou parte delas como texto corrido; rótulos partidos pela largura da coluna reunidos ("implementaç"/"ão" e "Implementaçã"/"o" → "implementação"/"Implementação", regra 13 do §WORD).
 - **Figuras:** 1 imagem guardada — o formulário "Monitorização - Fisioterapia" do Anexo 1 (página 21), em `assets/MANUAL-SESDF-2025-FISIOTERAPIA-UTI-ADULTO/p021-figura-1.png` (10 KB). É um formulário inteiro em imagem; o texto foi transcrito por leitura visual na Trilha I, em 01/12/2026, abaixo da imagem (lido da página renderizada em 220 dpi, porque a imagem tem fundo transparente; campos em branco indicados entre colchetes; fora da conferência). 1 leitura visual feita, nenhuma pendente. Ficou de fora o brasão do GDF no topo da capa.
 - **Conferência palavra a palavra:** 4.597 palavras no PDF (sem o rodapé), nenhuma palavra do PDF ausente da transcrição salvo as partes de "implementação" partidas pela largura da coluna nas fichas de indicadores ("implementaçã" ×9, "o" ×9, "implementaç" ×1 e "ão" ×1 faltando), que aparecem reunidas como "implementação" (×10 sobrando). Nenhuma outra diferença.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 46 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 38 "●", 4 "◦", 4 "○". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 4.785 palavras antes e 4.785 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -163,39 +164,39 @@ A especialidade Fisioterapia em Terapia Intensiva é reconhecida e disciplinada 
 
 Designa-se um Fisioterapeuta RTA indicado pela Chefia do Núcleo de Saúde Funcional e suas atribuições são:
 
-● Desempenhar suas funções assistenciais e administrativas;
+- Desempenhar suas funções assistenciais e administrativas;
 
-● Fazer cumprir as Normas, Rotinas e Procedimento deste Protocolo;
+- Fazer cumprir as Normas, Rotinas e Procedimento deste Protocolo;
 
-● Desenvolver a sua equipe com o objetivo de garantir assistência integral e de qualidade aos pacientes internados na unidade;
+- Desenvolver a sua equipe com o objetivo de garantir assistência integral e de qualidade aos pacientes internados na unidade;
 
-● Mensurar e acompanhar os resultados assistenciais através de indicadores de qualidade e produtividade relacionados com a assistência de fisioterapia;
+- Mensurar e acompanhar os resultados assistenciais através de indicadores de qualidade e produtividade relacionados com a assistência de fisioterapia;
 
-● Opinar, direcionar a confecção das escalas juntamente com a chefia do serviço ou do Núcleo de Saúde Funcional, respeitando a particularidade de cada Regional.
+- Opinar, direcionar a confecção das escalas juntamente com a chefia do serviço ou do Núcleo de Saúde Funcional, respeitando a particularidade de cada Regional.
 
-● Representar a equipe de fisioterapia nas discussões com as outras equipes multidisciplinares;
+- Representar a equipe de fisioterapia nas discussões com as outras equipes multidisciplinares;
 
-● Incentivar atualizações científicas e educação continuada;
+- Incentivar atualizações científicas e educação continuada;
 
-● Gerar feedback para a chefia do Núcleo ou do serviço a respeito deste documento e outros assuntos.
+- Gerar feedback para a chefia do Núcleo ou do serviço a respeito deste documento e outros assuntos.
 
 ##### 2.1.2 – Fisioterapeuta Rotineiro:
 
 Designa-se um Fisioterapeuta Rotineiro por unidade, indicado pelo chefe Fisioterapeuta, e suas atribuições são:
 
-● Desempenhar suas funções assistenciais;
+- Desempenhar suas funções assistenciais;
 
-● Realizar plantões diários em forma de escala horizontal;
+- Realizar plantões diários em forma de escala horizontal;
 
-● Receber o plantão, discutir e definir juntamente com a equipe multidisciplinar o plano terapêutico para cada paciente;
+- Receber o plantão, discutir e definir juntamente com a equipe multidisciplinar o plano terapêutico para cada paciente;
 
-● Realizar os atendimentos de fisioterapia nos pacientes internados de acordo com as prioridades por meio de avaliação física-cinesio-funcional;
+- Realizar os atendimentos de fisioterapia nos pacientes internados de acordo com as prioridades por meio de avaliação física-cinesio-funcional;
 
-● Reportar-se ao Coordenador eventuais intercorrências, problemas assistenciais ou administrativos;
+- Reportar-se ao Coordenador eventuais intercorrências, problemas assistenciais ou administrativos;
 
-● Auxiliar o Coordenador com o preenchimento das fichas de monitorização e indicadores;
+- Auxiliar o Coordenador com o preenchimento das fichas de monitorização e indicadores;
 
-● Guiar os demais fisioterapeutas da unidade quanto às condutas diárias para com os pacientes.
+- Guiar os demais fisioterapeutas da unidade quanto às condutas diárias para com os pacientes.
 
 ##### 2.1.3 - Fisioterapeuta Plantonista:
 
@@ -209,25 +210,25 @@ A passagem de plantão realizar-se-á entre os períodos:
 
 O fisioterapeuta plantonista seguirá a seguinte rotina:
 
-● Recebimento do plantão ;
+- Recebimento do plantão ;
 
-● Divisão dos fisioterapeutas entre as unidades e divisão dos pacientes;
+- Divisão dos fisioterapeutas entre as unidades e divisão dos pacientes;
 
-● Interar-se dos casos dos pacientes, checando admissão, óbito, número de pacientes internados e número de pacientes em ventilação mecânica;
+- Interar-se dos casos dos pacientes, checando admissão, óbito, número de pacientes internados e número de pacientes em ventilação mecânica;
 
-● Checar exames complementares (gasometria arterial, hemograma, raios-X, tomografia, ressonância, entre outros);
+- Checar exames complementares (gasometria arterial, hemograma, raios-X, tomografia, ressonância, entre outros);
 
-● Realizar o atendimento fisioterapêutico considerando as prioridades e condutas planejadas;
+- Realizar o atendimento fisioterapêutico considerando as prioridades e condutas planejadas;
 
-● Monitorização respiratória em Ventilação Mecânica Invasiva e Ventilação espontânea;
+- Monitorização respiratória em Ventilação Mecânica Invasiva e Ventilação espontânea;
 
-● Visita Multidisciplinar;
+- Visita Multidisciplinar;
 
-● Evolução em prontuário dos pacientes atendidos, lançar os procedimentos e executar itens da prescrição;
+- Evolução em prontuário dos pacientes atendidos, lançar os procedimentos e executar itens da prescrição;
 
-● Discussão de caso clínico;
+- Discussão de caso clínico;
 
-● Passagem de plantão
+- Passagem de plantão
 
 O fisioterapeuta plantonista deve sempre comunicar a equipe de plantão sua ausência justificada da unidade.
 
@@ -241,47 +242,47 @@ Para auxílio na execução das condutas fisioterapêuticas, as Unidades Hospita
 
 Esse documento deve conter ações programáticas e técnicas sendo eles específicos para cada organização, sendo eles minimamente:
 
-● Avaliação Fisioterapêutica
+- Avaliação Fisioterapêutica
 
-● Admissão UTI Adulto
+- Admissão UTI Adulto
 
-● Atuação do Fisioterapeuta no Transporte Intra hospitalar
+- Atuação do Fisioterapeuta no Transporte Intra hospitalar
 
-● Fisioterapia Motora
+- Fisioterapia Motora
 
-◦ Posicionamento Funcional
+  - Posicionamento Funcional
 
-◦ Sedestação – transferência passiva ou ativa
+  - Sedestação – transferência passiva ou ativa
 
-◦ Ortostatismo e deambulação
+  - Ortostatismo e deambulação
 
-◦ Cinesioterapia no leito, beira leito / ativo livre ou com resistência.
+  - Cinesioterapia no leito, beira leito / ativo livre ou com resistência.
 
-● Fisioterapia Respiratória
+- Fisioterapia Respiratória
 
-○ Terapia de Higiene Brônquica
+  - Terapia de Higiene Brônquica
 
-○ Terapia de Reexpansão Pulmonar
+  - Terapia de Reexpansão Pulmonar
 
-○ Recrutamento alveolar
+  - Recrutamento alveolar
 
-○ Titulação da PEEP
+  - Titulação da PEEP
 
-● Desmame em Ventilação Mecânica
+- Desmame em Ventilação Mecânica
 
-● Preditores de extubação
+- Preditores de extubação
 
-● Processo de Decanulação
+- Processo de Decanulação
 
-● Oxigenoterapia
+- Oxigenoterapia
 
-● Cateter Nasal de alto fluxo (CNAF)
+- Cateter Nasal de alto fluxo (CNAF)
 
-● Ventilação Não Invasiva (VNI)
+- Ventilação Não Invasiva (VNI)
 
-● Posicionamento Funcional
+- Posicionamento Funcional
 
-● Posição prona
+- Posição prona
 
 Abaixo segue definição das principais atribuições do fisioterapeuta intensivista. Foram divididas entre “exclusiva”, “compartilhada” ou “não é atribuição” do fisioterapeuta:
 

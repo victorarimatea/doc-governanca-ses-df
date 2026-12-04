@@ -11,7 +11,7 @@ status_documental: "Vigente (em atualização) — listado pela CPPAS na página
 arquivo_original: "PROTOCOLO-SESDF-2018-CONDUTA-FISIOTERAPEUTICA-URGENCIA-EMERGENCIA-ADULTO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/ecf99c75-7517-e112-fecf-aa4c317aaa90"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [reabilitacao-e-fisioterapia, urgencia-e-emergencia, atencao-hospitalar, etica-e-exercicio-profissional]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 38 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2018-CONDUTA-FISIOTERAPEUTICA-URGENCIA-EMERGENCIA-ADULTO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/ecf99c75-7517-e112-fecf-aa4c317aaa90 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** título da capa reunido; itens de lista e citações partidos reunidos; lista da CID-10 separada em itens; título "12- Regulação/Controle/Avaliação pelo Gestor" separado do texto; referências 1 a 18, que o extrator juntou em blocos, separadas uma por item; dois parágrafos que continuavam na linha da margem (p. 8 e 13) reunidos.
 - **Fidelidade:** grafias do original mantidas, como "não e aplica", "infuenzae", "avalição", "toss.", "reveber", "meia da fala", "artrosplastia", "de do desempenho", "intertegumentar", "extendida", "DASVIAS", "HIGIÊNE BRONQUICA", "ASPIRAÇAÕ", "Taxa de sucesso de VNI" com meta "< 70%", a repetição do Acórdão nº 477 com dois textos e as datas "Seção 1Edição nr 170de 02/09/2016Pág." das referências 10 e 11.
 - **Conferência palavra a palavra:** 7.605 palavras no PDF (sem o rodapé, inclusive o da p. 1, e sem os sublinhados) e 7.604 na transcrição (sem os textos lidos das imagens); 3 faltando e 2 sobrando, explicadas: a chamada de nota "14" colada a "Traduzido" na fonte do Anexo F ("6-22.¹⁴Traduzido de:"), que conta como "14traduzido"; e "oxigenação" (Justificativa do item 05 do POP III), que o texto do PDF tem inteira mas a página corta na borda da célula ("oxigenaç").
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 61 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 61 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 10.558 palavras antes e 10.558 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -284,63 +285,63 @@ Sugere-se a avaliação das seguintes características de funcionalidade:
 
 Funções do Corpo:
 
-• b110 Funções da consciência: nível de consciência para os pacientes sedados ou não
+- b110 Funções da consciência: nível de consciência para os pacientes sedados ou não
 
-• b280 Sensação de dor: se há relata dor generalizada / localizada / dor em um dermátomo
+- b280 Sensação de dor: se há relata dor generalizada / localizada / dor em um dermátomo
 
-• b410 Funções cardíacas: frequência cardíaca e ritmo cardíaco
+- b410 Funções cardíacas: frequência cardíaca e ritmo cardíaco
 
-• b415 Funções dos vasos sanguíneos: perfusão periférica e retorno venoso normal
+- b415 Funções dos vasos sanguíneos: perfusão periférica e retorno venoso normal
 
-• b420 Funções da pressão arterial: pressão arterial diastólica, sistólica e média
+- b420 Funções da pressão arterial: pressão arterial diastólica, sistólica e média
 
-• b430 Funções do sistema hematológico: concentrações de gases arteriais (PaO2, PaCO2), saturação arterial de oxigênio, pH sanguíneo, concentração de bicarbonato sanguíneo, conteúdo arterial de oxigênio.
+- b430 Funções do sistema hematológico: concentrações de gases arteriais (PaO2, PaCO2), saturação arterial de oxigênio, pH sanguíneo, concentração de bicarbonato sanguíneo, conteúdo arterial de oxigênio.
 
-• b440 Funções da respiração: frequência respiratória, saturação periférica de oxigênio, padrão respiratório, expansibilidade torácica, ausculta pulmonar, função de troca gasosa (PaO2/FiO2, G(A-a)O2, Shunt, Relação a/A de O2) e a mecânica pulmonar (complacência estática, resistência das vias aéreas, driving pressure e a constante de tempo).
+- b440 Funções da respiração: frequência respiratória, saturação periférica de oxigênio, padrão respiratório, expansibilidade torácica, ausculta pulmonar, função de troca gasosa (PaO2/FiO2, G(A-a)O2, Shunt, Relação a/A de O2) e a mecânica pulmonar (complacência estática, resistência das vias aéreas, driving pressure e a constante de tempo).
 
-• b445 Funções dos músculos respiratórios: uso de musculatura acessória
+- b445 Funções dos músculos respiratórios: uso de musculatura acessória
 
-• b450 Funções respiratórias adicionais: reflexo de tosse e caracterização da toss.
+- b450 Funções respiratórias adicionais: reflexo de tosse e caracterização da toss.
 
-• b460 Funções associadas às funções cardiovasculares e respiratórias: sensação de dispneia.
+- b460 Funções associadas às funções cardiovasculares e respiratórias: sensação de dispneia.
 
-• b710 Funções da mobilidade das articulações: mobilidade articular passiva e ativa.
+- b710 Funções da mobilidade das articulações: mobilidade articular passiva e ativa.
 
-• b730 Funções da força muscular: força muscular periférica.
+- b730 Funções da força muscular: força muscular periférica.
 
-• b735 Funções do tônus muscular: caracterização do tônus muscular dos membros superiores e inferiores.
+- b735 Funções do tônus muscular: caracterização do tônus muscular dos membros superiores e inferiores.
 
-• b755 Funções de reações motora involuntárias: se houver decorticação ou descerebração.
+- b755 Funções de reações motora involuntárias: se houver decorticação ou descerebração.
 
-• b810 Funções protetoras da pele: capacidade de cicatrização e proteção da pele
+- b810 Funções protetoras da pele: capacidade de cicatrização e proteção da pele
 
 Estruturas do corpo:
 
-• s110 Estrutura do encéfalo: cérebro, cerebelo, tronco encefálico e anexos.
+- s110 Estrutura do encéfalo: cérebro, cerebelo, tronco encefálico e anexos.
 
-• s120 Estrutura da medula: medula espinhal e anexos.
+- s120 Estrutura da medula: medula espinhal e anexos.
 
-• s410 Estrutura do sistema cardiovascular: coração e vasos sanguíneos.
+- s410 Estrutura do sistema cardiovascular: coração e vasos sanguíneos.
 
-• s430 Estrutura do sistema respiratório: vias aéreas, pulmões, pleuras, cavidade pleural e caixa torácica
+- s430 Estrutura do sistema respiratório: vias aéreas, pulmões, pleuras, cavidade pleural e caixa torácica
 
-• s710-760 Estruturas relacionadas com o movimento: presença de edema, trofismo muscular, deformidade, amputação
+- s710-760 Estruturas relacionadas com o movimento: presença de edema, trofismo muscular, deformidade, amputação
 
-• s810 Estrutura de áreas da pele: integridade e/ou a ocorrência de úlcera por pressão/queimadura
+- s810 Estrutura de áreas da pele: integridade e/ou a ocorrência de úlcera por pressão/queimadura
 
 Atividade e Participação:
 
-• d310-319 comunicar e receber mensagens: capacidade de reveber e entender a comunicação verbal/não-verbal/gestual.
+- d310-319 comunicar e receber mensagens: capacidade de reveber e entender a comunicação verbal/não-verbal/gestual.
 
-• d330-340 comunicar e produzir mensagens: capacidade de produzir a comunicação verbal/não-verbal/gestual.
+- d330-340 comunicar e produzir mensagens: capacidade de produzir a comunicação verbal/não-verbal/gestual.
 
-• d410-415 mudar e manter a posição básica do corpo: capacidade de mudança de decúbito, sedestação, ortostatismo, bem como o nível de dependência para estas atividades (parcial/total).
+- d410-415 mudar e manter a posição básica do corpo: capacidade de mudança de decúbito, sedestação, ortostatismo, bem como o nível de dependência para estas atividades (parcial/total).
 
-• d420 Auto transferência: capacidade bem como o nível de dependência para esta tarefa (parcial/total).
+- d420 Auto transferência: capacidade bem como o nível de dependência para esta tarefa (parcial/total).
 
-• d450 Andar: capacidade bem como o nível de dependência para esta tarefa (parcial/total).
+- d450 Andar: capacidade bem como o nível de dependência para esta tarefa (parcial/total).
 
-• Uso da escala IMS (ICU Mobility Scale – Anexo B) para caracterização da capacidade de mobilidade no ambiente de internação hospitalar.
+- Uso da escala IMS (ICU Mobility Scale – Anexo B) para caracterização da capacidade de mobilidade no ambiente de internação hospitalar.
 
 Diagnóstico Fisioterapêutico:
 
@@ -348,79 +349,79 @@ A avaliação fisioterapêutica quando adequadamente focada nos determinantes da
 
 Sistema Musculoesquelético
 
-• Prevenção primária / Risco de redução da densidade mineral óssea.
+- Prevenção primária / Risco de redução da densidade mineral óssea.
 
-• Deficiência postural.
+- Deficiência postural.
 
-• Deficiência do desempenho muscular.
+- Deficiência do desempenho muscular.
 
-• Deficiência da mobilidade articular, função motora, desempenho muscular e amplitude de movimento articular associada à disfunção do tecido conectivo.
+- Deficiência da mobilidade articular, função motora, desempenho muscular e amplitude de movimento articular associada à disfunção do tecido conectivo.
 
-• Deficiência da mobilidade articular, função motora, desempenho muscular e amplitude de movimento articular associada à inflamação localizada.
+- Deficiência da mobilidade articular, função motora, desempenho muscular e amplitude de movimento articular associada à inflamação localizada.
 
-• Deficiência da mobilidade articular, função motora, desempenho muscular, amplitude de movimento articular e integridade reflexa associada à lesão/disfunção da medula espinhal.
+- Deficiência da mobilidade articular, função motora, desempenho muscular, amplitude de movimento articular e integridade reflexa associada à lesão/disfunção da medula espinhal.
 
-• Deficiência da mobilidade articular, desempenho muscular e amplitude do movimento articular associada à fratura.
+- Deficiência da mobilidade articular, desempenho muscular e amplitude do movimento articular associada à fratura.
 
-• Deficiência da mobilidade articular, desempenho muscular e amplitude do movimento articular associada à artrosplastia.
+- Deficiência da mobilidade articular, desempenho muscular e amplitude do movimento articular associada à artrosplastia.
 
-• Deficiência da mobilidade articular, desempenho muscular e amplitude do movimento articular associada à cirurgia óssea ou dos tecidos moles.
+- Deficiência da mobilidade articular, desempenho muscular e amplitude do movimento articular associada à cirurgia óssea ou dos tecidos moles.
 
-• Deficiência função motora, desempenho muscular, amplitude de movimento articular, marcha, locomoção e equilíbrio associado à amputação.
+- Deficiência função motora, desempenho muscular, amplitude de movimento articular, marcha, locomoção e equilíbrio associado à amputação.
 
 Sistema Neuromuscular
 
-• Prevenção primária / Risco de redução do equilíbrio e risco de quedas.
+- Prevenção primária / Risco de redução do equilíbrio e risco de quedas.
 
-• Deficiência de desenvolvimento neuromotor.
+- Deficiência de desenvolvimento neuromotor.
 
-• Deficiência da função motora e integridade sensitiva associada a lesões/disfunções não-progressivas do sistema nervoso central – de origem congênita ou adquirida na infância.
+- Deficiência da função motora e integridade sensitiva associada a lesões/disfunções não-progressivas do sistema nervoso central – de origem congênita ou adquirida na infância.
 
-• Deficiência da função motora e integridade sensitiva associada a lesões/disfunções não-progressivas do sistema nervoso central – adquiridas na adolescência ou idade adulta.
+- Deficiência da função motora e integridade sensitiva associada a lesões/disfunções não-progressivas do sistema nervoso central – adquiridas na adolescência ou idade adulta.
 
-• Deficiência da função motora e integridade sensitiva com lesões/disfunções progressivas/degenerativas do sistema nervoso central.
+- Deficiência da função motora e integridade sensitiva com lesões/disfunções progressivas/degenerativas do sistema nervoso central.
 
-• Deficiência da integridade do nervo periférico de do desempenho muscular associada à lesão do nervo periférico.
+- Deficiência da integridade do nervo periférico de do desempenho muscular associada à lesão do nervo periférico.
 
-• Deficiência da função motora e da integridade sensitiva associada à polineuropatia aguda ou crônica.
+- Deficiência da função motora e da integridade sensitiva associada à polineuropatia aguda ou crônica.
 
-• Deficiência da função motora, integridade do nervo periférico e integridade sensitiva com lesão/disfunção não-progressiva da medula espinhal.
+- Deficiência da função motora, integridade do nervo periférico e integridade sensitiva com lesão/disfunção não-progressiva da medula espinhal.
 
-• Deficiência do estado de alerta, amplitude de movimento, função motora associada à redução do nível de consciência/coma.
+- Deficiência do estado de alerta, amplitude de movimento, função motora associada à redução do nível de consciência/coma.
 
 Sistemas Cardiovascular e Respiratório
 
-• Prevenção primária/ Risco de redução das funções/lesões cardiovasculares pulmonares.
+- Prevenção primária/ Risco de redução das funções/lesões cardiovasculares pulmonares.
 
-• Deficiência da endurance/capacidade aeróbia associado ao descondicionamento.
+- Deficiência da endurance/capacidade aeróbia associado ao descondicionamento.
 
-• Deficiência de ventilação, troca gasosa, endurance/capacidade aeróbia associada com a disfunção da proteção das vias aéreas.
+- Deficiência de ventilação, troca gasosa, endurance/capacidade aeróbia associada com a disfunção da proteção das vias aéreas.
 
-• Deficiência da endurance/capacidade aeróbia associada com a disfunção de bomba cardíaca/insuficiência cardíaca.
+- Deficiência da endurance/capacidade aeróbia associada com a disfunção de bomba cardíaca/insuficiência cardíaca.
 
-• Deficiência da ventilação e troca gasosa associada com a disfunção de bomba respiratória/insuficiência respiratória.
+- Deficiência da ventilação e troca gasosa associada com a disfunção de bomba respiratória/insuficiência respiratória.
 
-• Deficiência de ventilação e troca gasosa associada a insuficiência respiratória.
+- Deficiência de ventilação e troca gasosa associada a insuficiência respiratória.
 
-• Deficiência de ventilação, troca gasosa, endurance/capacidade aeróbia associada à insuficiência respiratória no neonato.
+- Deficiência de ventilação, troca gasosa, endurance/capacidade aeróbia associada à insuficiência respiratória no neonato.
 
-• Deficiência da circulação e formação do edema associada à disfunção linfática.
+- Deficiência da circulação e formação do edema associada à disfunção linfática.
 
-• Deficiência da capacidade aeróbia, desempenho muscular, integridade intertegumentar e mobilidade associada à disfunção venosa periférica.
+- Deficiência da capacidade aeróbia, desempenho muscular, integridade intertegumentar e mobilidade associada à disfunção venosa periférica.
 
-• Deficiência da capacidade aeróbia, desempenho muscular, fluxo de sangue nos membros inferiores, integridade intertegumentar e mobilidade à disfunção arterial periférica.
+- Deficiência da capacidade aeróbia, desempenho muscular, fluxo de sangue nos membros inferiores, integridade intertegumentar e mobilidade à disfunção arterial periférica.
 
 Sistema Intertegumentar
 
-• Prevenção primária/ risco de redução da função/lesão do sistema intertegumentar.
+- Prevenção primária/ risco de redução da função/lesão do sistema intertegumentar.
 
-• Deficiência da integridade intertegumentar associada à lesão superficial da pele.
+- Deficiência da integridade intertegumentar associada à lesão superficial da pele.
 
-• Deficiência da integridade intertegumentar associada à lesão parcial da pele e formação de úlcera por pressão.
+- Deficiência da integridade intertegumentar associada à lesão parcial da pele e formação de úlcera por pressão.
 
-• Deficiência da integridade intertegumentar associada à lesão total da pele e formação de úlcera por pressão.
+- Deficiência da integridade intertegumentar associada à lesão total da pele e formação de úlcera por pressão.
 
-• Deficiência da integridade intertegumentar associada à lesão total da pele extendida até a fáscia, músculo ou osso e formação de úlcera por pressão.
+- Deficiência da integridade intertegumentar associada à lesão total da pele extendida até a fáscia, músculo ou osso e formação de úlcera por pressão.
 
 ### 8- Conduta
 

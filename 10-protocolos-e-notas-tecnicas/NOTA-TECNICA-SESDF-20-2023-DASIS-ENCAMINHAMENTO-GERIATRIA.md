@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — vigência declarada de 2 anos (
 arquivo_original: "NOTA-TECNICA-SESDF-20-2023-DASIS-ENCAMINHAMENTO-GERIATRIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/c0679b12-5a7c-c92c-2eb6-fedf8820378e"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, carteira-de-servicos]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 5 |
 | Nome do Arquivo Original | NOTA-TECNICA-SESDF-20-2023-DASIS-ENCAMINHAMENTO-GERIATRIA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/c0679b12-5a7c-c92c-2eb6-fedf8820378e |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -59,6 +59,7 @@ acesso: publico
 - **Tabela de classificação de risco (item 3):** quadro de duas colunas que atravessa as páginas 2 a 4, transcrito como tabela Markdown com uma linha por cor; os parágrafos de cada célula ficam unidos por ` <br> `. Correção manual: as duas primeiras linhas da célula Verde ("Polifarmácia (sem CID específico)" e o item seguinte) ficam acima do rótulo "Verde", centralizado na vertical, e o extrator as tinha posto na linha Amarelo; foram devolvidas à linha Verde, conforme a grade da página 4. Os asteriscos do original ("** Para avaliação…", "**Os casos…") foram escapados para não virarem negrito.
 - **Imagens:** 4 imagens, nenhuma guardada (critério da Trilha I): brasão do GDF no topo da página 1 e selos de assinatura eletrônica e código QR de conferência nas páginas 4 e 5.
 - **Conferência palavra a palavra:** 1.761 palavras no PDF (sem o cabeçalho e o rodapé de impressão) e na transcrição, nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 1 parágrafo partido no meio da frase (quebra de página, de coluna ou recuo pendente) unido ao anterior, cada um conferido no contexto. Feita com edição à mão. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 1.807 palavras antes e 1.807 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). Conferida também contra o PDF (baixado da `00-entrada` em 04/12/2026, SHA-256 igual ao registrado acima), com cabeçalho e rodapé de impressão descontados e ligaduras desfeitas dos dois lados: 1.761 palavras no PDF e na transcrição, nenhuma faltando e nenhuma sobrando.
 
 ---
 
@@ -217,9 +218,7 @@ Documento assinado eletronicamente por JULIANA BENTO DA CUNHA - Matr.1688398-5, 
 
 Documento assinado eletronicamente por JULIANA QUEIROZ ARAUJO - Matr.0158988-1, Diretor(a) de Atenção Secundária e Integração de Serviços, em 14/08/2023, às 17:35, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
-Documento assinado eletronicamente por LARA NUNES DE FREITAS CORREA - Matr.1675286-4, Coordenador(a) de Atenção Secundária e Integração de Serviços, em 14/08/2023, às 18:12,
-
-conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
+Documento assinado eletronicamente por LARA NUNES DE FREITAS CORREA - Matr.1675286-4, Coordenador(a) de Atenção Secundária e Integração de Serviços, em 14/08/2023, às 18:12, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 
 Documento assinado eletronicamente por MAURICIO GOMES FIORENZA - Matr.0172201-8, Subsecretário(a) de Atenção Integral à Saúde, em 15/08/2023, às 11:53, conforme art. 6º do Decreto n° 36.756, de 16 de setembro de 2015, publicado no Diário Oficial do Distrito Federal nº 180, quinta-feira, 17 de setembro de 2015.
 

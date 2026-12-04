@@ -2,6 +2,95 @@
 
 ---
 
+## v1.66.0 — 2026-12-04
+
+**Tipo de alteração:** Ferramentas da Onda 6 (normalização de listas, ligaduras e parágrafos partidos; rastro dos ajustes de extrator) e revisão 1.1 de 65 transcrições da pasta 10
+**Autorizado por:** victorarimatea — decisões EXTRATOR-ONDA6-L2 e RASTRO-ONDA6-L3, caixa de decisões, 04/12/2026
+**Status:** ativo
+**Exposição de motivos:** três defeitos se repetiam nas transcrições da Onda 6 e passavam pela conferência palavra a palavra, porque ela comparava com o mesmo texto extraído: marcadores de lista deixados como texto ("•", "●", "◦", "o"), ligaduras da fonte do SEI com caractere errado ("objeƟvo", "hƩp", "diİcil") e parágrafos partidos no meio da frase. E o método de 11 obras de 03/12 ficava só numa referência ao "relatório do grupo" ou a `/tmp/`, que não entraram no acervo. O Victor quer poder revisar o processo exato dos agentes, com decisões, erros e inconsistências.
+
+### Alterações
+- **`ferramentas/onda6_sei.py`:** ligaduras desfeitas (Ɵ = ti, Ʃ = tt, İ = fí, ﬁ = fi, ﬂ = fl, e ﬀ, ﬃ, ﬄ); marcador escrito como caractere no começo da linha (•, ●, ▪, ■, ❖, ➢, ✓, ►, Symbol/Wingdings) vira "- ", e ◦, ○ e o "o" em Courier viram "  - "; linha que começa por minúscula depois de parágrafo sem pontuação final continua o parágrafo na quebra de página e, na mesma página, quando está na mesma margem (listas com entrelinha dupla); a conferência desfaz as ligaduras também no PDF e desconta os "o" de marcador.
+- **`ferramentas/onda6_word.py`:** os mesmos marcadores e ligaduras (a v1.64.0 já convertia Symbol/Wingdings, •, ●, ▪, o "o" em Courier e U+200B); a conferência passa a descontar do PDF os "o" de segundo nível retirados (antes apareciam como "o" faltando) e a desfazer as ligaduras dos dois lados; linha que começa por minúscula continua o parágrafo sem pontuação final na quebra de página (mesmo com recuo) e no recuo pendente do item numerado (sem espaço maior e no mesmo tamanho de fonte). Figura entre as duas partes (logotipo repetido em objetos diferentes) ainda impede a junção.
+- **`ferramentas/onda6_consolidar.py`:** (1) a validação reprova, no Conteúdo Integral Transcrito (do documento reintegrado, se dividido), linha que começa por marcador como texto (inclusive repetido depois de "- ") ou por "o ", e os caracteres Ɵ, Ʃ, İ, ﬁ, ﬂ; (2) o parágrafo sem pontuação final seguido de parágrafo que começa por minúscula só gera **aviso**: depois de excluir alíneas, listas, tabelas, títulos, citações, imagens, legendas, endereços e listas de siglas, a auditoria da pasta 10 deu 24 candidatos em 8 documentos, dos quais 15 eram defeito e 9 não (texto de fluxograma, campo de formulário, linha "obs:", "arquivo …" depois de e-mail, rótulo de fluxograma); (3) modo `--auditar [pasta ou arquivos]`, que roda essas checagens (e a do rastro) em todos os .md da pasta 10 e sai com código 1 se houver erro; (4) reprova Observações que digam "relatório do grupo", "relatório do lote" ou "/tmp/" sem citar `revisoes/onda6-lotes/`; reprova `ajustes_extrator` que aponte para cópia inexistente; avisa quando o relatório não traz `decisoes`, `erros` e `inconsistencias`; (5) com `--aplicar`, copia os relatórios para `revisoes/onda6-lotes/<data>/relatorio-<grupo>.json`, as cópias ajustadas para `extratores/<grupo>/`, grava o diff de cada uma contra o `base` do repositório e escreve `AJUSTES.md`. Testado com um relatório fictício num diretório temporário (aprovação, reprovação por cópia inexistente e por Observações com "/tmp/", cópia, diff e `AJUSTES.md`).
+- **`ferramentas/onda6_normalizar.py`** (novo): aplica num .md já publicado a conversão dos marcadores (nível pela ordem dos símbolos na sequência; ▪ como terceiro nível depois de um item de segundo) e o desfazer das ligaduras (fora das Observações), e imprime a contagem de palavras do Conteúdo antes e depois. Não une parágrafos: isso é feito à mão, caso a caso.
+- **`ferramentas/ONDA6-INSTRUCOES-AGENTE.md`:** regra de normalização (lista "- " / "  - ", nunca "•", "◦" ou "o" como texto; ligaduras desfeitas; parágrafo partido unido; conferência depois da normalização, dos dois lados; `--auditar` antes de entregar); cópia ajustada do extrator em `/home/claude/onda6/extratores/<grupo>/` (não mais `/tmp/`); campos novos do relatório (`ajustes_extrator`, `decisoes`, `erros`, `inconsistencias`); Observações listam cada ajuste em uma frase e citam `revisoes/onda6-lotes/<data>/`.
+- **`revisoes/onda6-lotes/`** (novo): `README.md` com a convenção (uma subpasta por lote com relatórios, cópias, diffs e `AJUSTES.md`) e `2026-12-03/AJUSTES.md`, reconstituição dos ajustes do lote de 03/12 a partir da v1.64.0 e das Observações, dizendo que os relatórios e as cópias desse lote não foram guardados e que a composição dos grupos 1, 3, 4 (em parte) e 5 é dedução.
+- **Revisão 1.1 de 54 transcrições (EXTRATOR-ONDA6-L2)**, com a linha "Revisão 1.1 (04/12/2026)" nas Observações, a versão na Ficha e no cabeçalho, e a linha do `REVISAO-CONTROLE.md`; o texto não muda. No total, 3.078 marcadores viraram lista Markdown, 14 marcadores repetidos saíram, 311 caracteres de ligadura foram desfeitos em 302 palavras, 15 parágrafos partidos foram unidos e 2 itens colados foram separados:
+  - `DIRETRIZ-SESDF-2018-CUIDADOS-PALIATIVOS-UTI-ADULTO` (R6-0112): 67 marcadores, 2 itens separados
+  - `MANUAL-SESDF-2021-ACOLHIMENTO-CLASSIFICACAO-DE-RISCO` (R6-0132): 46 marcadores
+  - `MANUAL-SESDF-2024-FISIOTERAPIA-UTI-PEDIATRICA-E-NEONATAL` (R6-0036): 47 marcadores
+  - `MANUAL-SESDF-2025-ACOMPANHAMENTO-PSICOEDUCATIVO-APS-PRIVADOS-DE-LIBERDADE` (R6-0027): 33 marcadores
+  - `MANUAL-SESDF-2025-FISIOTERAPIA-URGENCIA-EMERGENCIA-PEDIATRICA` (R6-0037): 42 marcadores
+  - `MANUAL-SESDF-2025-FISIOTERAPIA-UTI-ADULTO` (R6-0038): 46 marcadores
+  - `MANUAL-SESDF-2026-ENFERMAGEM-DO-TRABALHO` (R6-0031): 72 marcadores
+  - `MANUAL-SESDF-2026-FLUXO-ATENDIMENTO-FARMACEUTICO-PREP-PEP-TARV` (R6-0034): 15 marcadores
+  - `MANUAL-SESDF-2026-PREP-PESSOAS-PRIVADAS-DE-LIBERDADE` (R6-0026): 63 marcadores
+  - `NOTA-TECNICA-SESDF-16-2018-DASIS-ENCAMINHAMENTO-ALERGIA-IMUNOLOGIA-PEDIATRICA` (R6-0261): 13 ligaduras em 13 palavras
+  - `NOTA-TECNICA-SESDF-2-2021-GESNUT-ENCAMINHAMENTO-NUTRICAO-ATENCAO-SECUNDARIA` (R6-0591): 152 ligaduras em 149 palavras
+  - `NOTA-TECNICA-SESDF-2-2021-GSS-DESOSPITALIZACAO-ASSISTENTES-SOCIAIS` (R6-0657): 136 ligaduras em 130 palavras
+  - `NOTA-TECNICA-SESDF-20-2023-DASIS-ENCAMINHAMENTO-GERIATRIA` (R6-0349): 1 parágrafo unido
+  - `NOTA-TECNICA-SESDF-33-2019-GESAMB-ENCAMINHAMENTO-ACUPUNTURIATRIA-ADULTO` (R6-0260): 10 ligaduras em 10 palavras
+  - `NOTA-TECNICA-SESDF-5-2020-GESTI-CRITERIOS-ADMISSAO-UTI-E-UCI` (R6-0467): 3 parágrafos unidos
+  - `NOTA-TECNICA-SESDF-5-2025-GESTI-SRAG-BRONQUIOLITE-NEONATAL` (R6-0466): 4 marcadores
+  - `PROTOCOLO-SESDF-2006-URGENCIA-E-EMERGENCIA` (R6-0231): 37 marcadores, 10 repetidos, 1 parágrafo unido
+  - `PROTOCOLO-SESDF-2018-CONDUTA-FISIOTERAPEUTICA-URGENCIA-EMERGENCIA-ADULTO` (R6-0136): 61 marcadores
+  - `PROTOCOLO-SESDF-2019-ENCAMINHAMENTO-CRIANCAS-ADOLESCENTES-ESPECIALIDADES` (R6-0222): 7 marcadores
+  - `PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIA-ELETIVA-UROLOGIA` (R6-0235): 7 marcadores
+  - `PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIA-PLASTICA-OCULAR` (R6-0206): 4 marcadores
+  - `PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-DE-CATARATA` (R6-0202): 10 marcadores
+  - `PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-DE-RETINA` (R6-0205): 5 marcadores
+  - `PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-GLAUCOMA` (R6-0203): 1 marcador
+  - `PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-PTERIGIO-E-CALAZIO` (R6-0204): 9 marcadores
+  - `PROTOCOLO-SESDF-2019-REGULACAO-CONSULTAS-COLOPROCTOLOGIA` (R6-0110): 82 marcadores
+  - `PROTOCOLO-SESDF-2019-REGULACAO-CONSULTAS-UROLOGICAS` (R6-0234): 22 marcadores
+  - `PROTOCOLO-SESDF-2019-REGULACAO-ENDOSCOPIA-DIGESTIVA-BAIXA-COLONOSCOPIA` (R6-0109): 77 marcadores
+  - `PROTOCOLO-SESDF-2019-REGULACAO-GINECOLOGIA-ONCOLOGICA-E-COLPOSCOPIAS` (R6-0217): 8 marcadores
+  - `PROTOCOLO-SESDF-2019-REGULACAO-MEDICA-SAMU-CLINICA-MEDICA` (R6-0440): 654 marcadores, 10 parágrafos unidos
+  - `PROTOCOLO-SESDF-2021-REGULACAO-MEDICA-SAMU-OBSTETRICIA` (R6-0442): 13 marcadores
+  - `PROTOCOLO-SESDF-2023-ASSISTENCIA-NUTRICIONAL-ADULTO-UTI` (R6-0191): 65 marcadores
+  - `PROTOCOLO-SESDF-2023-ATENDIMENTO-ODONTOLOGICO-EM-UTI` (R6-0198): 52 marcadores
+  - `PROTOCOLO-SESDF-2023-DESOSPITALIZACAO-HOSPITAIS-E-UPAS` (R6-0085): 107 marcadores
+  - `PROTOCOLO-SESDF-2023-REGULACAO-CIRURGIA-METABOLICA-DM2` (R6-0106): 28 marcadores
+  - `PROTOCOLO-SESDF-2024-REGULACAO-CIRURGIA-CABECA-PESCOCO-CONDUCAO-CIRURGICA` (R6-0104): 3 marcadores
+  - `PROTOCOLO-SESDF-2024-REGULACAO-CIRURGIA-CABECA-PESCOCO-CONDUCAO-CLINICA` (R6-0103): 5 marcadores
+  - `PROTOCOLO-SESDF-2024-URGENCIAS-OBSTETRICAS-PRE-HOSPITALARES-SAMU` (R6-0061): 135 marcadores
+  - `PROTOCOLO-SESDF-2025-ACESSO-EXAMES-PET-CT` (R6-0073): 8 marcadores
+  - `PROTOCOLO-SESDF-2025-REGULACAO-ACESSO-EXAMES-CINTILOGRAFIA` (R6-0074): 456 marcadores
+  - `PROTOCOLO-SESDF-2025-REGULACAO-ACESSO-VASCULAR-HEMODIALISE` (R6-0065): 64 marcadores, 1 repetido
+  - `PROTOCOLO-SESDF-2025-REGULACAO-CIRURGIA-DA-COLUNA` (R6-0077): 28 marcadores
+  - `PROTOCOLO-SESDF-2025-REGULACAO-EXAME-DE-OLFATOMETRIA` (R6-0078): 44 marcadores
+  - `PROTOCOLO-SESDF-2025-REGULACAO-FISIOTERAPIA-NEUROLOGIA-ADULTO` (R6-0071): 39 marcadores
+  - `PROTOCOLO-SESDF-2025-SUGAMADEX-REVERSOR-BLOQUEADOR-NEUROMUSCULAR` (R6-0024): 9 marcadores
+  - `PROTOCOLO-SESDF-2025-URGENCIAS-CARDIOLOGICAS-SAMU` (R6-0062): 347 marcadores, 3 repetidos
+  - `PROTOCOLO-SESDF-2026-ATENDIMENTO-SEPSE-PRIMEIRAS-6-HORAS` (R6-0060): 28 marcadores
+  - `PROTOCOLO-SESDF-2026-AZATIOPRINA-ANEMIA-HEMOLITICA-AUTOIMUNE` (R6-0039): 2 marcadores
+  - `PROTOCOLO-SESDF-2026-FARMACOLOGICO-AFIRMACAO-GENERO-PESSOAS-TRANS-ADULTAS` (R6-0022): 28 marcadores
+  - `PROTOCOLO-SESDF-2026-REGULACAO-CIRURGIA-VASCULAR-URGENCIA-TERAPIA-RENAL-SUBSTITUTIVA` (R6-0064): 46 marcadores
+  - `PROTOCOLO-SESDF-2026-REGULACAO-CIRURGIAS-ELETIVAS-CIRURGIA-GERAL` (R6-0066): 5 marcadores
+  - `PROTOCOLO-SESDF-2026-REGULACAO-CONSULTA-FISIOTERAPIA-VASCULAR` (R6-0070): 38 marcadores
+  - `PROTOCOLO-SESDF-2026-REGULACAO-CONSULTAS-CIRURGIA-GERAL-E-PEQUENA-CIRURGIA` (R6-0067): 49 marcadores
+  - `PROTOCOLO-SESDF-2026-URGENCIAS-ODONTOLOGICAS` (R6-0052): 60 marcadores
+- **Revisão 1.1 de 11 transcrições de 03/12 (RASTRO-ONDA6-L3)**, só nas Observações: `MANUAL-SESDF-2025-ENFERMAGEM-PARTO-E-NASCIMENTO`, `MANUAL-SESDF-2026-ORGANIZACAO-ATENCAO-PRIMARIA`, `PROTOCOLO-SESDF-2014-ATENCAO-SAUDE-DO-IDOSO`, `PROTOCOLO-SESDF-2018-ANFOTERICINA-B`, `PROTOCOLO-SESDF-2019-ASCITE-NAO-COMPLICADA-CIRROTICO`, `PROTOCOLO-SESDF-2022-FORNECIMENTO-FRALDAS-DESCARTAVEIS-INCONTINENCIA`, `PROTOCOLO-SESDF-2023-CASA-DE-PARTO-SAO-SEBASTIAO`, `PROTOCOLO-SESDF-2023-GESTACAO-ECTOPICA`, `PROTOCOLO-SESDF-2023-INFECCAO-TRATO-URINARIO-GESTACAO`, `PROTOCOLO-SESDF-2023-REPRODUCAO-HUMANA-ASSISTIDA-ALTA-COMPLEXIDADE-IIU-FIV` e `PROTOCOLO-SESDF-2024-DOENCA-INFLAMATORIA-PELVICA-AGUDA`. Cada uma ganhou a lista dos ajustes que valeram para ela, a citação de `revisoes/onda6-lotes/2026-12-03/AJUSTES.md` e a declaração de que o relatório do grupo não foi guardado. Critério de versão, o mesmo nos dois itens: uma revisão no dia sobe a versão de 1.0 para 1.1, com uma linha "Revisão 1.1"; nenhum documento teve as duas correções.
+- **Correção achada na checagem:** os 7 documentos divididos (Portarias de Consolidação GM/MS nº 1 a 6/2017 e SAES/MS nº 1/2022) não passavam em `reintegrar.py --verificar-todos` desde a v1.62.0, que mudou o cabeçalho do índice (órgão emissor) sem atualizar o SHA-256. Conferido que, com o índice da v1.59.0 (versão `ee78771`), a reintegração com as partes atuais dá o SHA registrado (as partes estão intactas); `sha256_integral` e `bytes_integral` foram atualizados para o texto atual. `reintegrar.py --verificar-todos` também passou a olhar as pastas `10-` e `11-` (antes só `0*`).
+
+### Checagens
+- Teste dos extratores com os PDFs da `00-entrada`, baixados do Drive para `/tmp/pdfs-teste/` com o SHA-256 conferido contra as Observações (13 obras, todas iguais). Conferência palavra a palavra (faltando/sobrando), antes → depois:
+  - `onda6_sei.py`: NT 16/2018 DASIS (R6-0261) 1.842 palavras, 0/0 → 0/0, 13 ligaduras desfeitas; NT 2/2021 GESNUT (R6-0591) 2.864 → 2.852 palavras (o "İ" partia a palavra em duas na contagem), 0/0 → 0/0, 152 ligaduras desfeitas; NT 2/2021 GSS (R6-0657) 3.896 → 3.891, 0/0 → 0/0, 136 ligaduras; NT 33/2019 GESAMB (R6-0260) 1/2 → 1/2 ("73m2" com sobrescrito, já explicado), 10 ligaduras; NT 20/2023 DASIS (R6-0349) 0/0 → 0/0, com o parágrafo da assinatura partido na quebra de página unido; NT 5/2020 GESTI (R6-0467) 0/0 → 0/0, com os 3 parágrafos partidos unidos; NT 11/2025 COASIS (wkhtmltopdf) com saída idêntica.
+  - `onda6_word.py`: R6-0440 (SAMU, clínica médica) 9/0 → 0/0 (os 9 "o" de marcador descontados), 14 parágrafos a menos (recuo pendente dos itens numerados unido; os 2 casos com logotipo entre as partes continuam para a revisão manual); R6-0112 (cuidados paliativos em UTI) 62/6 → 12/6 (50 "o" descontados), 123 continuações de item unidas; R6-0062 (urgências cardiológicas) 173/0 → 0/0; R6-0442 (SAMU, obstetrícia; PDF do Ghostscript) 227/1.006 → 214/1.006; R6-0036 (fisioterapia em UTI pediátrica) 8/4 → 8/4, com os 7 "○" agora em lista; R6-0065 (acesso vascular) 4/2 → 4/2, com 25 itens a mais em lista. Nenhuma conferência piorou.
+- Conferência das 54 obras corrigidas: contagem de palavras do Conteúdo antes e depois, que só difere pelos "o" de marcador retirados (278 no total) e pelas palavras com ligadura trocadas; nas 7 obras com PDF de conferência limpa (as 6 do SEI e o R6-0440), conferência refeita também contra o PDF e registrada nas Observações. `onda6_normalizar.py` rodado de novo sobre a versão anterior reproduz o Conteúdo de todas, salvo as 5 com edição à mão (uniões e separações).
+- `python3 ferramentas/onda6_consolidar.py --auditar`: nenhum marcador como texto nem ligadura na pasta 10; restam 14 erros de rastro (obras de 01/12, abaixo) e 5 avisos de parágrafo que não são defeito (texto de fluxograma do R6-0231, "obs:" do R6-0508, formulário da cirurgia bariátrica, "arquivo" depois de e-mail na oxigenoterapia, rótulo de fluxograma na sepse).
+- YAML de todos os .md alterados lido sem erro; `temas` e `subtemas` intocados; `python3 ferramentas/reintegrar.py --verificar-todos`: 7 documentos reintegrados com SHA-256 conferido; `python3 ferramentas/hierarquia.py` roda sem erro (333 documentos); totais do `INDICE.md` e do `REVISAO-CONTROLE.md` inalterados; nenhum arquivo apagado.
+
+### Pendências
+- 14 obras do lote de 01/12 ainda citam "relatório do grupo" ou `/tmp/` nas Observações (o `--auditar` as aponta): `MANUAL-SESDF-2026-ENFERMAGEM-DO-TRABALHO`, `NOTA-INFORMATIVA-SESDF-1-2024-GD-QUESTIONAMENTOS-TERMO-REFERENCIA-SAMU`, `NOTA-TECNICA-SESDF-1-2022-DISSAM-REGULACAO-INTERNACAO-TRANSTORNOS-MENTAIS`, `NOTA-TECNICA-SESDF-1-2026-GEO-AVALIACAO-ORTODONTIA-PRE-CIRURGICA`, `NOTA-TECNICA-SESDF-11-2025-COASIS-REGULACAO-ACESSO-OFTALMOLOGIA`, `NOTA-TECNICA-SESDF-12-2023-DASIS-ENCAMINHAMENTO-HOMEOPATIA`, `NOTA-TECNICA-SESDF-2-2019-DISSAM-ENCAMINHAMENTO-ADULTOS-SAUDE-MENTAL-ATENCAO-SECUNDARIA`, `NOTA-TECNICA-SESDF-20-2023-DASIS-ENCAMINHAMENTO-GERIATRIA`, `NOTA-TECNICA-SESDF-21-2023-GESCIR-ENCAMINHAMENTO-ORTOPEDIA-TRAUMATOLOGIA`, `NOTA-TECNICA-SESDF-4-2022-GESTI-EXTUBACAO-PALIATIVA`, `NOTA-TECNICA-SESDF-5-2025-GESTI-SRAG-BRONQUIOLITE-NEONATAL`, `PROTOCOLO-SESDF-2019-REGULACAO-MEDICA-SAMU-PEDIATRIA`, `PROTOCOLO-SESDF-2021-REGULACAO-MEDICA-SAMU-OBSTETRICIA` e `PROTOCOLO-SESDF-2025-SUGAMADEX-REVERSOR-BLOQUEADOR-NEUROMUSCULAR`. A decisão RASTRO-ONDA6-L3 pediu as 11 de 03/12; completar estas exige reconstituir o lote de 01/12 (`revisoes/onda6-lotes/2026-12-01/AJUSTES.md`) a partir das v1.55.0 e v1.56.0.
+- Marcadores no meio da linha continuam como texto onde estão assim no próprio PDF (ex.: "VMI): ○ Desmame … ○ Preditivos" no R6-0036; "•" entre itens nos fluxogramas do R6-0231), e itens que o PDF quebra com um marcador por linha visual (R6-0062: "(obstrução nasal," / "rinorreia)") ficaram como no original. "☐" de formulário, setas "↓"/"→" de fluxograma e "–" no começo da linha não foram tratados como marcador.
+- Ao mesclar a reclassificação de temas, os 7 documentos divididos terão o cabeçalho do índice mudado de novo: rodar `reintegrar.py --verificar-todos` e atualizar `sha256_integral`/`bytes_integral` (ou dividir de novo).
+- Teste com PDF feito em 13 obras; nas outras 42 obras corrigidas, a conferência é a contagem de palavras do texto publicado antes e depois (os PDFs estão na `00-entrada` e não foram baixados).
+- Os ajustes de extrator do lote de 03/12 (backlog v1.64.0, "Pendências") seguem não incorporados, salvo o que a v1.66.0 cobriu (continuação por minúscula na quebra de página e recuo pendente do item numerado).
+
+---
+
 ## v1.64.0 — 2026-12-03
 
 **Tipo de alteração:** Onda 6 — terceiro lote noturno (25 protocolos e manuais da SES-DF, entre eles as quatro obras longas devolvidas duas vezes)

@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — aprovado pela Portaria SES-DF n
 arquivo_original: "PROTOCOLO-SESDF-2019-ASCITE-NAO-COMPLICADA-CIRROTICO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/ba97d359-da3e-ee38-e588-aa09132c8a10"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [atencao-hospitalar, assistencia-farmaceutica]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 7 (protocolo) + 3 (Anexo 1, fluxograma, publicado em PDF separado) |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-ASCITE-NAO-COMPLICADA-CIRROTICO.pdf (o Anexo 1 é o arquivo `R6-0139.pdf` da `00-entrada/onda-6-ses-df/`) |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/ba97d359-da3e-ee38-e588-aa09132c8a10 (Anexo 1: https://www.saude.df.gov.br/documents/37101/d029cbdc-cedc-882a-902a-fe9a97a4e23c) |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -60,6 +60,8 @@ acesso: publico
 - **Figuras:** as duas páginas do fluxograma do Anexo 1 (texto e caixas desenhados, com setas em imagem) foram recortadas em 200 dpi e guardadas em `assets/PROTOCOLO-SESDF-2019-ASCITE-NAO-COMPLICADA-CIRROTICO/` (485 KB); o texto de cada caixa foi transcrito abaixo de cada imagem, na ordem do fluxo, conferido com o texto do PDF do anexo (387 palavras, sem diferença). Nenhuma figura no protocolo; nenhuma leitura visual pendente.
 - **Fidelidade ao original:** mantidos como no PDF "Ascite; cirrose hepática..", "diagnósitco", "hepatoenal", "Pactice", "patientswith", "uevara" (referência 17) e, no fluxograma, a grafia sem acento das caixas em maiúsculas ("SINDROME", "FIGADO", "PANCREATICA").
 - **Conferência palavra a palavra:** 2.076 palavras no PDF do protocolo (sem o cabeçalho de página) e na transcrição, nenhuma faltando e nenhuma sobrando. Texto do Anexo 1: 387 palavras no PDF e no texto das figuras, sem diferença.
+- **Revisão 1.1 (04/12/2026):** só as Observações mudam (decisão RASTRO-ONDA6-L3, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): o método acima remetia ao "relatório do grupo 2", fora do acervo. O relatório JSON do grupo e a cópia ajustada do extrator usadas em 03/12/2026 não foram guardados (ficavam em `/home/claude/onda6/` e `/tmp/`, apagados no fim da sessão); os ajustes foram reconstituídos a partir do `backlog-versoes.md` (v1.64.0, "Pendências") e das Observações das obras do mesmo grupo, e estão em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`. O texto transcrito e a conferência palavra a palavra não mudam.
+- **Ajustes de extrator usados (grupo 2 de 03/12/2026, reconstituídos em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`):** (1) margem do texto pelo menor x0 frequente, e não pela moda, para o recuo das alíneas não esconder o recuo de primeira linha dos parágrafos; (2) continuação de item com recuo pendente, alinhada ao texto do item, não abre parágrafo novo; (3) marcadores Symbol (U+F0B7), Wingdings (U+F0A7) e "o" em Courier New, e os rótulos "a." e "i.", reconhecidos como início de item. Quais desses ajustes mudaram o resultado nesta obra não ficou registrado.
 
 ---
 

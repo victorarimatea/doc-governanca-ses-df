@@ -18,8 +18,8 @@ divisao:
   dividido: true
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 5
-  bytes_integral: 3165068
-  sha256_integral: 783a5f9fd504a1c93b65d0090283ac2098e598ac4b61f54ec25b177879882e93
+  bytes_integral: 3165543
+  sha256_integral: 37e31f3a3d7ae78ad129e31ba1ea46017cf206194727f20e3ef5af5a924bad4a
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS--PARTE-01-DE-05.md

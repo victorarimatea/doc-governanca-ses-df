@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — a CPPAS o lista em \"Protocolos
 arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-DE-RETINA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/1e2a6e44-7da0-854c-7c3d-9e7f1c6f9bd7"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-hospitalar]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 6 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-DE-RETINA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/1e2a6e44-7da0-854c-7c3d-9e7f1c6f9bd7 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -61,6 +61,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista do CID-10 separada em um código por linha.
 - **Figuras:** 3 imagens guardadas em `assets/PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-DE-RETINA/`: p003-figura-1.png (Fluxo 1), p004-figura-2.png (Fluxo 2) e p005-figura-3.png (Quadro 1, critérios de classificação de cirurgia de retina), com o texto de cada uma transcrito por leitura visual abaixo da imagem. Ficou de fora o brasão do GDF na capa.
 - **Conferência palavra a palavra:** 936 palavras na cópia de trabalho do PDF (sem o rodapé) e na transcrição, nenhuma faltando e nenhuma sobrando. O texto lido das figuras fica fora da conferência.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 5 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 3 "•", 2 "➢". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 1.261 palavras antes e 1.261 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -154,13 +155,13 @@ Atualmente a demanda por Cirurgia Oftalmológica tem aumentado, gerando grandes 
 
 Os pacientes diagnosticados com lesões de retina, quando necessário, serão encaminhados para fila Cirúrgica Eletiva da Retina e após serão inseridos na Fila Eletiva de Cirurgia de acordo com os seguintes critérios:
 
-➢ Vermelho:
+- Vermelho:
 
 - Pacientes com complicação de Cirurgia Ocular, como restos cristalinianos no vítreo decorrentes de cirurgia de catarata e endoftalmites;
 
 - Pacientes com descolamento de retina com mácula colada;
 
-➢ Amarelo:
+- Amarelo:
 
 - Pacientes com indicação de cirurgia por retinólogo.
 
@@ -250,11 +251,11 @@ Não se aplica.
 
 ### 9- Benefícios Esperados
 
-• Equidade no atendimento baseada na classificação de risco;
+- Equidade no atendimento baseada na classificação de risco;
 
-• Redução da fila de espera para cirurgias eletivas de retina;
+- Redução da fila de espera para cirurgias eletivas de retina;
 
-• Instrumentalizar os médicos reguladores quanto às solicitações de cirurgias eletivas de retina.
+- Instrumentalizar os médicos reguladores quanto às solicitações de cirurgias eletivas de retina.
 
 ### 10- Monitorização
 

@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — aprovado pela Portaria SES-DF n
 arquivo_original: "PROTOCOLO-SESDF-2023-INFECCAO-TRATO-URINARIO-GESTACAO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-infeccao-do-trato-urinario-na-gestacao-1-pdf"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [atencao-materna-e-infantil, assistencia-farmaceutica]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 12 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2023-INFECCAO-TRATO-URINARIO-GESTACAO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-de-infeccao-do-trato-urinario-na-gestacao-1-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -60,6 +60,8 @@ acesso: publico
 - **Outras correções manuais:** o parágrafo "Na pielonefrite não complicada… Entretanto, se a paciente…", partido na quebra da página 7 para a 8, foi unido.
 - **Fidelidade ao original:** no texto corrido, "≥ 105 UFC/ml" e "≥ 103 UFC/ml" estão sem sobrescrito no PDF e ficaram assim; também mantidos "023.4" (com zero em vez da letra O), "asculturas", "trimetroprima"/"trimetropima", "sulbatam", "n0 32", "Peri natal", "ULTRASSSOM", "ANTBIÓTICOS" e "ANTIBIOTICO-PROXILAXIA" (fluxograma).
 - **Conferência palavra a palavra:** 3.601 palavras no PDF (sem o rodapé e sem o texto do fluxograma) e na transcrição, nenhuma faltando e nenhuma sobrando; texto do fluxograma conferido à parte (220 palavras, sem diferença).
+- **Revisão 1.1 (04/12/2026):** só as Observações mudam (decisão RASTRO-ONDA6-L3, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): o método acima remetia ao "relatório do grupo 2", fora do acervo. O relatório JSON do grupo e a cópia ajustada do extrator usadas em 03/12/2026 não foram guardados (ficavam em `/home/claude/onda6/` e `/tmp/`, apagados no fim da sessão); os ajustes foram reconstituídos a partir do `backlog-versoes.md` (v1.64.0, "Pendências") e das Observações das obras do mesmo grupo, e estão em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`. O texto transcrito e a conferência palavra a palavra não mudam.
+- **Ajustes de extrator usados (grupo 2 de 03/12/2026, reconstituídos em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`):** (1) margem do texto pelo menor x0 frequente, e não pela moda, para o recuo das alíneas não esconder o recuo de primeira linha dos parágrafos; (2) continuação de item com recuo pendente, alinhada ao texto do item, não abre parágrafo novo; (3) marcadores Symbol (U+F0B7), Wingdings (U+F0A7) e "o" em Courier New, e os rótulos "a." e "i.", reconhecidos como início de item. Quais desses ajustes mudaram o resultado nesta obra não ficou registrado.
 
 ---
 

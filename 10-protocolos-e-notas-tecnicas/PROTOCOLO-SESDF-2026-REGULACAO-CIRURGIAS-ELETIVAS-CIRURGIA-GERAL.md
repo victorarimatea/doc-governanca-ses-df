@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência declarada pela CPPAS de 12/02/2026 a 1
 arquivo_original: "PROTOCOLO-SESDF-2026-REGULACAO-CIRURGIAS-ELETIVAS-CIRURGIA-GERAL.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-regulacao-de-cirurgias-eletivas-da-cirurgia-geral-2-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-hospitalar]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 20 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2026-REGULACAO-CIRURGIAS-ELETIVAS-CIRURGIA-GERAL.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-de-regulacao-de-cirurgias-eletivas-da-cirurgia-geral-2-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -64,6 +64,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista de abreviaturas (CID-10 e CPPAS coladas) e lista de códigos CID-10 do item 3 separadas em uma linha por item; "K56.4–K56.6", partido pela largura da célula, reunido (regra 13); células "Descrição da Meta Ano" e "Tempo de espera … – Cirurgia Geral" reunidas; referência 10, quebrada em dois parágrafos, reunida.
 - **Fidelidade:** erros e lacunas do original mantidos, como "Possui doença cirurgica?" e "NAO" no fluxograma, "numero de dias", "Verde 180 até dias", a meta em dias com unidade de medida "Percentual", "VIDEOLAPAROSCÓPIA" e a lista de revisores com um marcador vazio.
 - **Conferência palavra a palavra:** 3.977 palavras no PDF (sem o cabeçalho e o rodapé retirados) e na transcrição (sem marcadores, links de imagem e texto de figura), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 5 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 5 "●". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 4.007 palavras antes e 4.007 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -354,11 +355,11 @@ Conforme normativas do Complexo Regulador em Saúde do Distrito Federal (CRDF), 
 
 A priorização de risco em cirurgias eletivas na Cirurgia Geral é fundamental para garantir que pacientes mais graves ou com maior risco de complicações sejam atendidos em tempo hábil. O modelo SWALLIS é utilizado para classificar e para desempatar pacientes com mesma classificação de prioridade, com base em critérios como:
 
-● Progressão da doença: Doenças com evolução rápida ou que podem comprometer o resultado final do tratamento devido à demora no atendimento.
+- Progressão da doença: Doenças com evolução rápida ou que podem comprometer o resultado final do tratamento devido à demora no atendimento.
 
-● Nível de dor: Intensidade da dor relatada pelo paciente.
+- Nível de dor: Intensidade da dor relatada pelo paciente.
 
-● Disfunção ou incapacidade: Impacto da condição na capacidade funcional do paciente.
+- Disfunção ou incapacidade: Impacto da condição na capacidade funcional do paciente.
 
 Considerando esses quesitos, foi elaborada a Tabela 1 contendo a lista de procedimentos realizados pela cirurgia geral, com os CIDs das patologias relacionadas e a prioridade definida para procedimento.
 
@@ -576,11 +577,11 @@ Inserção detalhada do quadro clínico com descrição dos exames complementare
 
 #### ELABORADORES(AS):
 
-● Diego Viegas Barbosa e Caroline Neiva Mendes
+- Diego Viegas Barbosa e Caroline Neiva Mendes
 
 #### REVISORES(AS):
 
-●
+- 
 
 ---
 

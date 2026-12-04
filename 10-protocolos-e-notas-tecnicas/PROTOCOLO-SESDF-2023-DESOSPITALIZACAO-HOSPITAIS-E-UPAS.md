@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — vigência declarada pela CPPAS 
 arquivo_original: "PROTOCOLO-SESDF-2023-DESOSPITALIZACAO-HOSPITAIS-E-UPAS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/cd05be8d-f65c-2802-40b5-c1c740e5f463"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [atencao-domiciliar, atencao-hospitalar, transferencias-e-capacidade]
 subtemas: [gestao-de-leitos-e-fluxo-interno]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 45 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2023-DESOSPITALIZACAO-HOSPITAIS-E-UPAS.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/cd05be8d-f65c-2802-40b5-c1c740e5f463 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** título da capa reunido; itens de lista e frases partidos na quebra de linha reunidos (o PDF usa tabulação e recuo pendente nas listas); a lista do ANEXO (I a XII), os itens da Escala IMS (4, 8 e 10) e as alíneas do Anexo XI separados; "II - Atenção Domiciliar 2 (AD2); III - …" separados; chamada de nota ⁵⁰ do item 10 reposta depois de "agravo"; referências bibliográficas reunidas em um parágrafo por referência, com a 2 e a 3 separadas.
 - **Fidelidade:** erros do original mantidos, como palavras coladas ("criançascom", "RASé", "daintegralidade", "recebero", "declaroque" etc.), "Comissão Permanente de Protocolos de Assistência em Saúde" no Glossário, as referências "2. ." e "3. ." sem autor, "48. 49. BRASIL", "TABELADE", "respeitadoo" e a referência ao Instrumento de Elegibilidade como "ANEXO VII" no item 6.5 (é o Anexo VIII).
 - **Conferência palavra a palavra:** 11.635 palavras no PDF (sem o cabeçalho e o rodapé retirados) e na transcrição (sem marcadores, links de imagem e texto de figura), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; 8 faltando e 7 sobrando: o item "8.3 Tratamento FarmacológicoNão se aplica." vem colado no texto do PDF e foi separado em título e texto ("farmacológiconão" faltando; "farmacológico" e "não" sobrando); chamadas de nota sobrescritas de dois algarismos que o texto do PDF separa ("1" e "8", "3" e "7", "3" e "9") ou cola ao número anterior ("2016" e "18" em "201618") foram escritas como ¹⁸, ³⁷, ³⁹.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 107 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 83 "●", 12 "o" (segundo nível do Word, em Courier), 12 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 12.732 palavras antes e 12.720 depois; a diferença são os 12 "o" de marcador retirados, que não são palavra. O resultado da conferência contra o PDF registrado acima continua valendo para o texto, que não mudou; os 12 "o" de marcador, que já eram explicados ali ou contados como palavra dos dois lados, passam a ser descontados do PDF, como manda a regra da v1.66.0.
 
 ---
 
@@ -213,35 +214,35 @@ Além da avaliação do perfil do paciente, com base nas modalidades AD1 a AD3, 
 
 #### 6.1. Critérios clínicos:¹⁸, ²⁴,³³,⁴²
 
-● Apresentar condição clínica comprometida, porém estável, com diagnóstico firmado ou hipótese diagnóstica e tratamento estabelecido/programado pelo médico assistente.
+- Apresentar condição clínica comprometida, porém estável, com diagnóstico firmado ou hipótese diagnóstica e tratamento estabelecido/programado pelo médico assistente.
 
-● Apresentar elegibilidade de acordo com a Tipificação da Portaria 825/2016, conforme instrumento regulatório apresentado (ANEXO VIII);
+- Apresentar elegibilidade de acordo com a Tipificação da Portaria 825/2016, conforme instrumento regulatório apresentado (ANEXO VIII);
 
 #### 6.2 Critérios Administrativos
 
-● Residir na área de abrangência da equipe de acordo com o território sanitário constante no Plano Diretor de Regionalização (PDR) 2005 doDF.
+- Residir na área de abrangência da equipe de acordo com o território sanitário constante no Plano Diretor de Regionalização (PDR) 2005 doDF.
 
-● Ter consentimento formal do paciente ou de familiares/cuidador por meio da assinatura do Termo de Esclarecimento e Responsabilidade padronizado (ANEXO IX).
+- Ter consentimento formal do paciente ou de familiares/cuidador por meio da assinatura do Termo de Esclarecimento e Responsabilidade padronizado (ANEXO IX).
 
-● Encaminhamento do médico assistente, com relatório padronizado(FAAD), contendo dados relevantes para avaliação do quadro clínico do paciente.
+- Encaminhamento do médico assistente, com relatório padronizado(FAAD), contendo dados relevantes para avaliação do quadro clínico do paciente.
 
-● Realização de visita pré – admissional, para pacientes residentes no DF.
+- Realização de visita pré – admissional, para pacientes residentes no DF.
 
-● Tempo necessário para a desospitalização (considera-se o tempo exigido para se montar a estrutura assistencial necessária para recebero paciente no domicílio).
+- Tempo necessário para a desospitalização (considera-se o tempo exigido para se montar a estrutura assistencial necessária para recebero paciente no domicílio).
 
-● Não há restrição quanto à idade.
+- Não há restrição quanto à idade.
 
 Possuir sistema de comunicação que garanta o acionamento da equipe, serviço de retaguarda ou apoio ou suporte logístico em caso de intercorrências.
 
 #### 6.3. Critérios assistenciais:²¹,⁴⁰
 
-● Possuir um responsável que exerça a função de cuidador. O mesmo não precisa ser necessariamente uma pessoa da família e escolhido por essa, mas precisa ser capacitado, com perfil adequado para essa atividade.
+- Possuir um responsável que exerça a função de cuidador. O mesmo não precisa ser necessariamente uma pessoa da família e escolhido por essa, mas precisa ser capacitado, com perfil adequado para essa atividade.
 
-● Apresentar condições seguras de acesso ao domicílio do paciente.
+- Apresentar condições seguras de acesso ao domicílio do paciente.
 
-● Contextos familiar, domiciliar, comunitário e ambiental adequados, a serem constatados pela Equipe Multidisciplinar de Atenção Domiciliar (EMAD): condições mínimas de higiene e espaço; pessoas que se responsabilizam pelos cuidados com o paciente; saneamento; segurança para os membros da EAD e outros.
+- Contextos familiar, domiciliar, comunitário e ambiental adequados, a serem constatados pela Equipe Multidisciplinar de Atenção Domiciliar (EMAD): condições mínimas de higiene e espaço; pessoas que se responsabilizam pelos cuidados com o paciente; saneamento; segurança para os membros da EAD e outros.
 
-● Ter um médico que se responsabilize pela sua indicação.
+- Ter um médico que se responsabilize pela sua indicação.
 
 #### 6.4. Fluxo para Admissão no SAD
 
@@ -269,17 +270,17 @@ Se classificado em AD2 ou AD3, a DIRAPS encaminha via SEI ao NRAD da região de 
 
 Será inelegível para a AD o usuário que apresentar pelo menos uma das seguintes situações:
 
-● necessidade de monitorização contínua;
+- necessidade de monitorização contínua;
 
-● necessidade de assistência contínua de enfermagem;
+- necessidade de assistência contínua de enfermagem;
 
-● necessidade de propedêutica complementar, com demanda potencialpara a realização de vários procedimentos diagnósticos, em sequência, com urgência;
+- necessidade de propedêutica complementar, com demanda potencialpara a realização de vários procedimentos diagnósticos, em sequência, com urgência;
 
-● necessidade de tratamento cirúrgico em caráter de urgência;
+- necessidade de tratamento cirúrgico em caráter de urgência;
 
-● necessidade de uso de ventilação mecânica invasiva, nos casos emque a equipe não estiver apta a realizar tal procedimento; (fluxo C);
+- necessidade de uso de ventilação mecânica invasiva, nos casos emque a equipe não estiver apta a realizar tal procedimento; (fluxo C);
 
-● administração EV de antibioticoterapia 3X dia ou mais (respeitado ocritério de estabilidade clínica).
+- administração EV de antibioticoterapia 3X dia ou mais (respeitado ocritério de estabilidade clínica).
 
 #### 6.7 Serviço de Atenção Domiciliar de Alta Complexidade - SAD-AC
 
@@ -291,29 +292,29 @@ O SAD-AC é indicado para pessoas clinicamente estáveis que preenchemtodos os s
 
 Clínicos:
 
-o Estabilidade clínica - estabilidade respiratória e hemodinâmica sem o uso de drogas vasopressoras e sem intercorrências agudas que necessitem de intervenções médicas diárias;
+  - Estabilidade clínica - estabilidade respiratória e hemodinâmica sem o uso de drogas vasopressoras e sem intercorrências agudas que necessitem de intervenções médicas diárias;
 
-o Com traqueostomia e gastrostomia instaladas e funcionantes de formaa garantir a desospitalização segura;
+  - Com traqueostomia e gastrostomia instaladas e funcionantes de formaa garantir a desospitalização segura;
 
-o Cronicamente dependentes de ventilação mecânica invasiva;
+  - Cronicamente dependentes de ventilação mecânica invasiva;
 
-o Com necessidade de assistência contínua de enfermagem;
+  - Com necessidade de assistência contínua de enfermagem;
 
-o Classificados como Alta Complexidade de acordo com a Tabela da Associação Brasileira de Empresas de Medicina Domiciliar – ABEMID(ANEXO XII);
+  - Classificados como Alta Complexidade de acordo com a Tabela da Associação Brasileira de Empresas de Medicina Domiciliar – ABEMID(ANEXO XII);
 
-o Adequadamente adaptados ao ventilador pulmonar portátilmicroprocessado, fornecido pela empresa;
+  - Adequadamente adaptados ao ventilador pulmonar portátilmicroprocessado, fornecido pela empresa;
 
-● Administrativos:
+- Administrativos:
 
-o Residência e domicílio no Distrito Federal;
+  - Residência e domicílio no Distrito Federal;
 
-o Consentimento formal do paciente, familiar ou representante legal, por meio da assinatura de Termo de Adesão à Modalidade de SAD-AC;
+  - Consentimento formal do paciente, familiar ou representante legal, por meio da assinatura de Termo de Adesão à Modalidade de SAD-AC;
 
-o Preenchimento dos seguintes formulários pela equipe assistente da SES/DF:
+  - Preenchimento dos seguintes formulários pela equipe assistente da SES/DF:
 
 Termo de Adesão à Modalidade de SAD-AC, Ficha de Solicitação do SAD-AC, Tabela de Avaliação de Complexidade Assistencial da ABEMID, cadastro aprovado no Programa de Terapia Nutricional Enteral Domiciliar – PTNED da SES/DF;
 
-o Presença ininterrupta no domicílio de cuidador e/ou responsável legal, maior que 18 anos, providenciado pela família ou responsável, durantea prestação do serviço.
+  - Presença ininterrupta no domicílio de cuidador e/ou responsável legal, maior que 18 anos, providenciado pela família ou responsável, durantea prestação do serviço.
 
 #### 6.9 Funcionamento do SAD-AC
 
@@ -333,13 +334,13 @@ O paciente que preencher os critérios de inclusão é encaminhado pelo Complexo
 
 A gestão de leitos recebe a solicitação da UTI dos pacientes AD3 classificadoscomo de alta complexidade com indicação de admissão e assistência pelo SAD- AC os quais deverão ter a solicitação do serviço encaminhada ao Complexo Regulador pelo SEI, por meio do preenchimento dos seguintes formulários:
 
-● Termo de Adesão à Modalidade de Serviço de Atenção Domiciliar de Alta Complexidade (ANEXO X),
+- Termo de Adesão à Modalidade de Serviço de Atenção Domiciliar de Alta Complexidade (ANEXO X),
 
-● Solicitação do Serviço de Atenção Domiciliar de Alta Complexidade – SAD-AC (ANEXO XI),
+- Solicitação do Serviço de Atenção Domiciliar de Alta Complexidade – SAD-AC (ANEXO XI),
 
-● Tabela de Avaliação de Complexidade Assistencial (ABEMID) (ANEXOXII),
+- Tabela de Avaliação de Complexidade Assistencial (ABEMID) (ANEXOXII),
 
-● Cadastro no Programa de Terapia Nutricional Enteral Domiciliar (PTNED).
+- Cadastro no Programa de Terapia Nutricional Enteral Domiciliar (PTNED).
 
 (PORTARIA Nº 478, DE 06 DE SETEMBRO DE 2017)⁴⁸.
 
@@ -355,41 +356,41 @@ As solicitações para admissão no SAD-AC procedentes de demandas externas (Def
 
 Caso o paciente não tenha critérios para o SAD-AC, o Complexo Regulador encaminha o caso solicitando avaliação para o NRAD que realiza avaliação clínicado paciente e o classifica quanto a sua modalidade assistencial (AD1, AD2 ou AD3), assim como definirá as necessidades dos mesmos (atendimento multiprofissional, equipamentos e/ou materiais) e encaminhará para o atendimentoadequado, dando a devolutiva para o órgão solicitante.
 
-o Os pacientes classificados como AD1 serão encaminhados, via Gestãode Leitos às UBS;
+  - Os pacientes classificados como AD1 serão encaminhados, via Gestãode Leitos às UBS;
 
-o Os pacientes classificados como AD2 e AD3, excluídos os inelegíveis pela Portaria nº 825, serão admitidos pelo PID e assistidos pelasequipes do NRAD;
+  - Os pacientes classificados como AD2 e AD3, excluídos os inelegíveis pela Portaria nº 825, serão admitidos pelo PID e assistidos pelasequipes do NRAD;
 
 Os pacientes AD3 inelegíveis para assistência pelo PID conforme critérios daPortaria nº 825 e elegíveis para o SAD-AC, conforme critérios de inclusão previstos, serão encaminhados para admissão, condicionada à disponibilidade de vagas. Quando da impossibilidade de admissão imediata, os pacientes terão seusnomes incluídos em lista de espera.
 
 ##### 6.9.4 Diretrizes para dispensação de medicamentos dos Núcleos de Farmácia Hospitalar-NFHs para o SAD-AC
 
-• Os antimicrobianos devem ser fornecidos em quantidade suficiente para o tratamento completo. Os demais medicamentos devem ser fornecidos na quantidade exata para um mês de tratamento (observara quantidade de dias no mês);
+- Os antimicrobianos devem ser fornecidos em quantidade suficiente para o tratamento completo. Os demais medicamentos devem ser fornecidos na quantidade exata para um mês de tratamento (observara quantidade de dias no mês);
 
-• Para os medicamentos que se encontram desabastecidos, os NFHs deverão emitir o Nada Consta desses itens. O Nada Consta deverá ser emitido pelo farmacêutico hospitalar e poderá ser emitido pelo sistema ou de forma manual. O farmacêutico hospitalar deverá assinar e dataro Nada Consta;
+- Para os medicamentos que se encontram desabastecidos, os NFHs deverão emitir o Nada Consta desses itens. O Nada Consta deverá ser emitido pelo farmacêutico hospitalar e poderá ser emitido pelo sistema ou de forma manual. O farmacêutico hospitalar deverá assinar e dataro Nada Consta;
 
-• O Nada Consta poderá ser entregue diretamente ao funcionário da empresa contratada no momento da entrega dos medicamentos ou poderá ser encaminhado via e-mail;
+- O Nada Consta poderá ser entregue diretamente ao funcionário da empresa contratada no momento da entrega dos medicamentos ou poderá ser encaminhado via e-mail;
 
-• O Nada Consta terá validade para o mês corrente;
+- O Nada Consta terá validade para o mês corrente;
 
-• Quando houver acréscimos de medicamentos, inclusive nos finais de semana, os NFHs deverão disponibilizar o medicamento à empresa contratada. O paciente que se encontra em home care deveser visto como um paciente internado. A demora em iniciar o tratamento pode comprometer o seu estado de saúde;
+- Quando houver acréscimos de medicamentos, inclusive nos finais de semana, os NFHs deverão disponibilizar o medicamento à empresa contratada. O paciente que se encontra em home care deveser visto como um paciente internado. A demora em iniciar o tratamento pode comprometer o seu estado de saúde;
 
-• Os NFHs deverão se organizar de modo que os inventários e as contagens de estoque não causem desassistência aos pacientes em home care;
+- Os NFHs deverão se organizar de modo que os inventários e as contagens de estoque não causem desassistência aos pacientes em home care;
 
-• A principal forma de comunicação entre a empresa contratada e os NFHs regionais é o e-mail, portanto, os farmacêuticos devem estar atentos para evitar falhas de comunicação que possam comprometer a qualidade na assistência prestada aos pacientes;
+- A principal forma de comunicação entre a empresa contratada e os NFHs regionais é o e-mail, portanto, os farmacêuticos devem estar atentos para evitar falhas de comunicação que possam comprometer a qualidade na assistência prestada aos pacientes;
 
-• É obrigação da contratada realizar a devolução de medicamentos nãoutilizados pelos pacientes e os NFHs deverão receber estes medicamentos e darem a destinação final de acordo com o Plano de Gerenciamento de Resíduos de cada unidade hospitalar;
+- É obrigação da contratada realizar a devolução de medicamentos nãoutilizados pelos pacientes e os NFHs deverão receber estes medicamentos e darem a destinação final de acordo com o Plano de Gerenciamento de Resíduos de cada unidade hospitalar;
 
-• Para melhor adequação da rotina, fica estabelecido os seguintesprazos:
+- Para melhor adequação da rotina, fica estabelecido os seguintesprazos:
 
 - 01 a 03 de cada mês - a empresa contratada encaminha, via e-mail,a solicitação de medicamentos às Farmácias Regionais;
 
 - 04 a 10 de cada mês - os NFHS analisam os pedidos;
 
-• verificam a disponibilidade dos medicamentos;
+- verificam a disponibilidade dos medicamentos;
 
-• informam à empresa, via e-mail, sobre os medicamentos que não estão disponíveis juntamente com a Declaração de Nada Consta datada e assinada; e
+- informam à empresa, via e-mail, sobre os medicamentos que não estão disponíveis juntamente com a Declaração de Nada Consta datada e assinada; e
 
-• realizam a confecção dos kits contendo medicamentos na quantidade exata para um mês de tratamento.
+- realizam a confecção dos kits contendo medicamentos na quantidade exata para um mês de tratamento.
 
 ##### 6.9.5 Descontinuidade da Assistência no SAD-AC
 
@@ -403,35 +404,35 @@ O serviço será descontinuado em caso de reinternação hospitalar para estabil
 
 Será inelegível para a AD o usuário que apresentar pelo menos uma dasseguintes situações:
 
-● necessidade de monitorização contínua;
+- necessidade de monitorização contínua;
 
-● necessidade de assistência contínua de enfermagem;
+- necessidade de assistência contínua de enfermagem;
 
-● necessidade de propedêutica complementar, com demanda potencial para a realização de vários procedimentos diagnósticos, em sequência, com urgência;
+- necessidade de propedêutica complementar, com demanda potencial para a realização de vários procedimentos diagnósticos, em sequência, com urgência;
 
-● necessidade de tratamento cirúrgico em caráter de urgência;
+- necessidade de tratamento cirúrgico em caráter de urgência;
 
-● necessidade de uso de ventilação mecânica invasiva, nos casos emque a equipe não estiver apta a realizar tal procedimento; (fluxo C);
+- necessidade de uso de ventilação mecânica invasiva, nos casos emque a equipe não estiver apta a realizar tal procedimento; (fluxo C);
 
 administração EV de antibioticoterapia 3X dia ou mais (respeitadoo critério de estabilidade clínica).
 
-●
+- 
 
 #### 7.2 Serviço de Atenção Domiciliar de Alta complexidade - SAD-AC
 
-● Melhora clínica caracterizada pela descontinuidade danecessidade da assistência de alta complexidade;
+- Melhora clínica caracterizada pela descontinuidade danecessidade da assistência de alta complexidade;
 
-● Classificação como média ou baixa complexidade de acordo coma Tabela ABEMID;
+- Classificação como média ou baixa complexidade de acordo coma Tabela ABEMID;
 
-● Solicitação da interrupção do serviço por iniciativa própria dopaciente ou de seu responsável legal;
+- Solicitação da interrupção do serviço por iniciativa própria dopaciente ou de seu responsável legal;
 
-● Óbito durante o período de assistência no SAD-AC;
+- Óbito durante o período de assistência no SAD-AC;
 
-● Descumprimento pelos familiares e/ou responsáveis legais dostermos estabelecidos no Contrato vigente e/ou legislações específicas;
+- Descumprimento pelos familiares e/ou responsáveis legais dostermos estabelecidos no Contrato vigente e/ou legislações específicas;
 
-● Dinâmica familiar que prejudique a assistência prestada no domicílio, colocando em risco a vida do paciente, equipe de assistência, familiares e outros atores envolvidos no processo decuidado;
+- Dinâmica familiar que prejudique a assistência prestada no domicílio, colocando em risco a vida do paciente, equipe de assistência, familiares e outros atores envolvidos no processo decuidado;
 
-● Mudança da residência e/ou domicílio para fora do DistritoFederal.
+- Mudança da residência e/ou domicílio para fora do DistritoFederal.
 
 ### 8- Conduta
 
@@ -463,17 +464,17 @@ Não se aplica.
 
 ### 9- Benefícios Esperados
 
-● Redução da demanda por atendimento hospitalar;
+- Redução da demanda por atendimento hospitalar;
 
-● Redução do período de permanência de usuários internados;
+- Redução do período de permanência de usuários internados;
 
-● Humanização da atenção à saúde, com a ampliação da autonomia dos usuários;
+- Humanização da atenção à saúde, com a ampliação da autonomia dos usuários;
 
-● Desinstitucionalização e otimização dos recursos financeiros e estruturais da RAS;
+- Desinstitucionalização e otimização dos recursos financeiros e estruturais da RAS;
 
-● Redução de re-infecções e re-internações;
+- Redução de re-infecções e re-internações;
 
-● Participação ativa e colaborativa da família e do cuidador no planoterapêutico do paciente.
+- Participação ativa e colaborativa da família e do cuidador no planoterapêutico do paciente.
 
 ### 10- Monitorização
 
@@ -497,9 +498,9 @@ A escolha de indicadores para o monitoramento e acompanhamento do fluxo é uma e
 
 Os Indicadores propostos para avaliação do fluxo de desospitalização são:
 
-● Percentual de admissão no SAD provenientes de unidades de internação (UPA’s e Internação Hospitalar): Esse indicador corresponde ao percentualde usuários admitidos no SAD em relação à capacidade total de atendimento do serviço em determinado período, com periodicidade mensal.
+- Percentual de admissão no SAD provenientes de unidades de internação (UPA’s e Internação Hospitalar): Esse indicador corresponde ao percentualde usuários admitidos no SAD em relação à capacidade total de atendimento do serviço em determinado período, com periodicidade mensal.
 
-● Percentual mensal de alta do SAD: Esse indicador corresponde ao percentual de usuários do SAD que tiveram alta em relação ao total de usuários em atendimento no mesmo período, com periodicidade mensal.
+- Percentual mensal de alta do SAD: Esse indicador corresponde ao percentual de usuários do SAD que tiveram alta em relação ao total de usuários em atendimento no mesmo período, com periodicidade mensal.
 
 ### 14- Referências Bibliográficas
 
@@ -637,59 +638,59 @@ COORDENAÇÃO DE ATENÇÃO ESPECIALIZADA DIRETORIA DE SERVIÇOS DE INTERNAÇÃO 
 
 ### GLOSSÁRIO
 
-● AD1: Atenção Domiciliar modalidade 1
+- AD1: Atenção Domiciliar modalidade 1
 
-● AD2: Atenção Domiciliar modalidade 2
+- AD2: Atenção Domiciliar modalidade 2
 
-● AD3: Atenção Domiciliar modalidade 3
+- AD3: Atenção Domiciliar modalidade 3
 
-● CPPAS: Comissão Permanente de Protocolos de Assistência em Saúde
+- CPPAS: Comissão Permanente de Protocolos de Assistência em Saúde
 
-● CS: Centro de Saúde
+- CS: Centro de Saúde
 
-● COAPS: Coordenação de Atenção Primária à Saúde
+- COAPS: Coordenação de Atenção Primária à Saúde
 
-● CATES: Coordenação de Atenção Especializada à Saúde
+- CATES: Coordenação de Atenção Especializada à Saúde
 
-● DSINT: Diretoria de Serviço de Internação
+- DSINT: Diretoria de Serviço de Internação
 
-● FAAD: Formulário de Avaliação para Atenção Domiciliar
+- FAAD: Formulário de Avaliação para Atenção Domiciliar
 
-● DFAAD: Devolutiva do FAD
+- DFAAD: Devolutiva do FAD
 
-● DIRAPS: Diretoria de Atenção Primária à Saúde
+- DIRAPS: Diretoria de Atenção Primária à Saúde
 
-● DODF: Diário Oficial do Distrito Federal
+- DODF: Diário Oficial do Distrito Federal
 
-● EMAD: Equipe Multiprofissional de Atenção Domiciliar
+- EMAD: Equipe Multiprofissional de Atenção Domiciliar
 
-● ESF: Equipe da Estratégia de Saúde da Família
+- ESF: Equipe da Estratégia de Saúde da Família
 
-● GESAD: Gerência de Serviços de Atenção Domiciliar
+- GESAD: Gerência de Serviços de Atenção Domiciliar
 
-● NARP: Núcleo de apoio para remoção de pacientes
+- NARP: Núcleo de apoio para remoção de pacientes
 
-● NASF: Núcleo de Apoio à Saúde da Família
+- NASF: Núcleo de Apoio à Saúde da Família
 
-● NIA: Núcleo de Internações e Altas
+- NIA: Núcleo de Internações e Altas
 
-● POD: Programa de Oxigenoterapia Domiciliar
+- POD: Programa de Oxigenoterapia Domiciliar
 
-● RAS: Rede de Atenção à Saúde
+- RAS: Rede de Atenção à Saúde
 
-● SAIS: Subsecretaria de Atenção Integral à Saúde
+- SAIS: Subsecretaria de Atenção Integral à Saúde
 
-● SES-DF: Secretaria de Estado de Saúde do Distrito Federal
+- SES-DF: Secretaria de Estado de Saúde do Distrito Federal
 
-● SIS: Sistema de Informática em Saúde (Prontuário Eletrônico)
+- SIS: Sistema de Informática em Saúde (Prontuário Eletrônico)
 
-● SNE: Sonda nasoenteral
+- SNE: Sonda nasoenteral
 
-● SVD: Sonda vesical de demora
+- SVD: Sonda vesical de demora
 
-● TQT: Traqueostomia
+- TQT: Traqueostomia
 
-● UBS: Unidade Básica de Saúde
+- UBS: Unidade Básica de Saúde
 
 ### ANEXO II
 
@@ -1079,35 +1080,35 @@ residente nº RA
 
 Este serviço destina-se a ser prestado àqueles pacientes que preencham os critérios de inclusão estabelecidos no Programa, dentre os quais:
 
-● Morar em área de cobertura e estar cadastrado no Programa.
+- Morar em área de cobertura e estar cadastrado no Programa.
 
-● Co – responsabilidade da família e do paciente nos cuidados e cumprimento do plano terapêutico estabelecido e seguir as orientações da Equipe de Saúde.
+- Co – responsabilidade da família e do paciente nos cuidados e cumprimento do plano terapêutico estabelecido e seguir as orientações da Equipe de Saúde.
 
-● Ser portador de doença crônica com comorbidade e com grau de incapacidade funcional e dependência para as Atividades de Vida Diária estabelecido pela Escala de Incapacidade Funcional da Cruz Vermelha Espanhola.
+- Ser portador de doença crônica com comorbidade e com grau de incapacidade funcional e dependência para as Atividades de Vida Diária estabelecido pela Escala de Incapacidade Funcional da Cruz Vermelha Espanhola.
 
-● Compromisso de comunicar alterações do estado de saúde do paciente, seja por motivo de reinternação hospitalar ou óbito, bem como mudança de endereço.
+- Compromisso de comunicar alterações do estado de saúde do paciente, seja por motivo de reinternação hospitalar ou óbito, bem como mudança de endereço.
 
-● Existência de cuidador e de infraestrutura domiciliar que permita a prestação de atenção domiciliar.
+- Existência de cuidador e de infraestrutura domiciliar que permita a prestação de atenção domiciliar.
 
-● Condições clínicas da pessoa enferma que permitam seu cuidado em casa.
+- Condições clínicas da pessoa enferma que permitam seu cuidado em casa.
 
 Para que a família possa utilizar a melhor maneira este serviço, solicitamos que tome conhecimento e caso concorde siga as orientações a seguir:
 
-● Ao ser incluído no Programa de Internação Domiciliar, o paciente passará a ter um
+- Ao ser incluído no Programa de Internação Domiciliar, o paciente passará a ter um
 
 CARTÃO DE ACOMPANHAMENTO que será entregue pelo Núcleo Regional de Atenção Domiciliar no ato do cadastramento.
 
-● Este cartão servirá para que sejam anotados a identificação do paciente, Diagnóstico e
+- Este cartão servirá para que sejam anotados a identificação do paciente, Diagnóstico e
 
 CIDs principais, história clínica, medicamentos em uso e intercorrências.
 
-● Caso haja necessidade de atendimento fora da data agendada, solicitamos que seja feito contato com a Equipe, para avaliação da situação e seja providenciado atendimento.
+- Caso haja necessidade de atendimento fora da data agendada, solicitamos que seja feito contato com a Equipe, para avaliação da situação e seja providenciado atendimento.
 
-● O NRAD NÃO atende às emergências, somente o SAMU tem infraestrutura para esse tipo de atendimento.
+- O NRAD NÃO atende às emergências, somente o SAMU tem infraestrutura para esse tipo de atendimento.
 
-● O horário de funcionamento para atendimento externo é de 08h:30min às 11h:30min e de 13h:30min às 17h:00min.
+- O horário de funcionamento para atendimento externo é de 08h:30min às 11h:30min e de 13h:30min às 17h:00min.
 
-● Os insumos, equipamentos e materiais permanentes cedidos e/ou emprestados aos pacientes admitidos ao Programa estarão sempre na dependência dos estoques existentes na SES-DF por ocasião de sua utilização e a família comprometer-se-á a adquiri-los nessa circunstância.
+- Os insumos, equipamentos e materiais permanentes cedidos e/ou emprestados aos pacientes admitidos ao Programa estarão sempre na dependência dos estoques existentes na SES-DF por ocasião de sua utilização e a família comprometer-se-á a adquiri-los nessa circunstância.
 
 Eu, (parentesco/responsável) RG , estou ciente e concordo com as normas deste Termo, responsabilizando-me como cuidador(a) do(a) paciente.
 

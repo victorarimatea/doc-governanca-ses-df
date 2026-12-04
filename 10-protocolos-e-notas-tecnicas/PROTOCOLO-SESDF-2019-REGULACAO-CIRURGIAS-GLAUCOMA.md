@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — a CPPAS lista o protocolo entre
 arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-GLAUCOMA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/efc70ef8-f5eb-7010-0c64-d7f6a8145959"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-hospitalar]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 6 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-REGULACAO-CIRURGIAS-GLAUCOMA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/efc70ef8-f5eb-7010-0c64-d7f6a8145959 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -61,6 +61,7 @@ acesso: publico
 - **Critérios de inclusão por cor:** os quadros coloridos F.1, F.2 e F.3 (cor da prioridade à esquerda, critérios à direita) viraram tabelas de duas colunas, sem linha de cabeçalho no original (a primeira faixa ocupa a linha de cabeçalho do Markdown); os critérios de cada faixa ficaram separados por `<br>`, com o traço inicial do original.
 - **Figuras:** 1 imagem guardada (Fluxo 1, página 4), JPEG no formato original, como `p004-figura-1.jpeg`, feita no Bizagi Modeler. Leitura visual feita: fluxo em lista aninhada, com as decisões Sim/Não; as caixas trazem "Avaliação do Padente" e "Avisar o padente", grafias do original. O texto da figura não entra na conferência. Nenhuma leitura pendente.
 - **Conferência palavra a palavra:** 1.198 palavras no PDF (sem o rodapé e os números de página) e 1.198 na transcrição, nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 1 marcador de lista que estava como texto no começo da linha virou lista Markdown ("- " no primeiro nível e "  - " no segundo): 1 "➢". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 1.345 palavras antes e 1.345 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -174,7 +175,7 @@ F.3- TRATAMENTO CIRURGICO DE GLAUCOMA CONGENITO
 | VERMELHO | - glaucoma congênito |
 |---|---|
 
-➢ Exames Pré Operatórios Oftalmológicos com validade de 01 ano:
+- Exames Pré Operatórios Oftalmológicos com validade de 01 ano:
 
 - Medida da AV com melhor correção;
 

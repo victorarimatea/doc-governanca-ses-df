@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — a CPPAS o lista em \"Protocolos
 arquivo_original: "PROTOCOLO-SESDF-2023-REGULACAO-CIRURGIA-METABOLICA-DM2.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/ef42546c-b773-dda7-6dd8-f81544cca61c"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-hospitalar]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 17 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2023-REGULACAO-CIRURGIA-METABOLICA-DM2.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/ef42546c-b773-dda7-6dd8-f81544cca61c |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -60,6 +60,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** linhas da seção 1.1 e das referências, partidas na quebra de linha, reunidas (inclusive as continuações que começam por número, como "13. PMID" da referência 3, "2020. Banting" da 7 e "2,3 (2017)" da 15); lista do CID-10 separada em um código por linha; itens de lista com "•" colados separados; subtítulos "Clínico" e "Cirurgião" do item D da seção 8.2 separados do texto; notas "*Avaliado pela…" do escore separadas; legenda da Figura 2 separada da lista de códigos SIGTAP; campos de preenchimento do Anexo 1 separados linha a linha; complemento "- HRAN/SES-DF." reunido ao título do Anexo 2.
 - **Figuras:** 2 imagens guardadas em `assets/PROTOCOLO-SESDF-2023-REGULACAO-CIRURGIA-METABOLICA-DM2/` (0,5 MB): p005-figura-1.png (Figura 1, fluxograma de regulação de consulta) e p009-figura-2.png (Figura 2, fluxograma de regulação da cirurgia). As imagens embutidas no PDF têm fundo transparente e perdiam os rótulos das raias quando extraídas; por isso as duas foram recortadas da página renderizada em 200 dpi. O texto das duas foi transcrito por leitura visual abaixo de cada imagem. Ficou de fora o brasão do GDF na capa.
 - **Conferência palavra a palavra:** 5.296 palavras na cópia de trabalho do PDF (sem o rodapé) e na transcrição, nenhuma faltando e nenhuma sobrando. O texto lido das figuras fica fora da conferência.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 28 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 28 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 5.636 palavras antes e 5.636 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -157,15 +158,15 @@ Em caso de contraindicação, o paciente retorna para o tratamento clínico na A
 
 São considerados critérios essenciais para indicação de cirurgia metabólica para tratamento de diabetes mellitus tipo 2 (o paciente deverá preencher todos os critérios abaixo)¹⁷:
 
-• Pacientes com IMC entre 30 kg/m² e 34,9 kg/m²;
+- Pacientes com IMC entre 30 kg/m² e 34,9 kg/m²;
 
-• Idade mínima de 30 anos e máxima de 70 anos;
+- Idade mínima de 30 anos e máxima de 70 anos;
 
-• Pacientes com diabetes mellitus tipo 2 (DM2) com menos de 10 anos de história da doença;
+- Pacientes com diabetes mellitus tipo 2 (DM2) com menos de 10 anos de história da doença;
 
-• Refratariedade ao tratamento clínico (comprovado por relatório profissional) caracterizada pela não obtenção do controle metabólico após acompanhamento regular com endocrinologista por no mínimo dois anos, abrangendo mudanças no estilo de vida, com dieta e exercícios físicos, além do tratamento clínico com antidiabéticos orais e/ou injetáveis;
+- Refratariedade ao tratamento clínico (comprovado por relatório profissional) caracterizada pela não obtenção do controle metabólico após acompanhamento regular com endocrinologista por no mínimo dois anos, abrangendo mudanças no estilo de vida, com dieta e exercícios físicos, além do tratamento clínico com antidiabéticos orais e/ou injetáveis;
 
-• pacientes que não tenham contraindicações para o procedimento cirúrgico proposto.
+- pacientes que não tenham contraindicações para o procedimento cirúrgico proposto.
 
 Os pacientes com indicação cirúrgica que estiverem com todos os exames pré-operatórios e as avaliações necessárias, serão inseridos na fila de procedimento cirúrgico de acordo com os critérios de classificação de risco previsto no Protocolo de Regulação, pelo Médico, do Serviço de Cirurgia Metabólica para o DM2, no SISREG de acordo com o fluxograma a seguir.
 
@@ -229,43 +230,43 @@ ESCORE DE RISCO METABÓLICO
 
 1. Idade
 
-• ≥ 40 anos: 0
+- ≥ 40 anos: 0
 
-• < 40 anos : +1 ponto
+- < 40 anos : +1 ponto
 
 2. IMC
 
-• 30-30,9 kg/m²: 0 pontos
+- 30-30,9 kg/m²: 0 pontos
 
-• 31-31,9 kg/m²: + 1 ponto
+- 31-31,9 kg/m²: + 1 ponto
 
-• 32-32,9 kg/m²: + 2 pontos
+- 32-32,9 kg/m²: + 2 pontos
 
-• 33-33,9 kg/m²: + 3 pontos
+- 33-33,9 kg/m²: + 3 pontos
 
-• 34-34,9 kg/m2: + 4 pontos
+- 34-34,9 kg/m2: + 4 pontos
 
 3. Peptídio-C
 
-• < 2,0: 0 ponto
+- < 2,0: 0 ponto
 
-• 2,0 - 2.9: +1 ponto
+- 2,0 - 2.9: +1 ponto
 
-• 3,0 - 4.9: + 2 pontos
+- 3,0 - 4.9: + 2 pontos
 
-• >5,0: + 3 pontos
+- >5,0: + 3 pontos
 
 4. Duração do Diabetes
 
-• 2 - 4 anos 11 meses e 29 dias: + 2 pontos
+- 2 - 4 anos 11 meses e 29 dias: + 2 pontos
 
-• 5 - 7 anos 11 meses e 29 dias: +1 ponto
+- 5 - 7 anos 11 meses e 29 dias: +1 ponto
 
-• 8 - 9 anos 11meses e 29 dias: 0
+- 8 - 9 anos 11meses e 29 dias: 0
 
 5. Albuminúria
 
-• > 30mg/g de creatinina em amostra isolada: + 1 ponto
+- > 30mg/g de creatinina em amostra isolada: + 1 ponto
 
 6. Doença Hepática Gordurosa não Alcóolica: + 1 ponto
 
@@ -290,9 +291,9 @@ A disponibilização de sala cirúrgica será com a priorização dos critérios
 
 Para a Regulação Relação das Cirurgias realizadas pelo Serviço de Cirurgia Metabólica para o DM2, com os códigos SIGTAP dos procedimentos:
 
-• 04.07.01.017-3 - GASTROPLASTIA C/ DERIVACAO INTESTINAL
+- 04.07.01.017-3 - GASTROPLASTIA C/ DERIVACAO INTESTINAL
 
-• 04.07.01.036-0 - GASTRECTOMIA VERTICAL EM MANGA (SLEEVE)
+- 04.07.01.036-0 - GASTRECTOMIA VERTICAL EM MANGA (SLEEVE)
 
 Figura 2. Fluxograma para regulação de marcação para Cirurgia Metabólica para o diabetes mellitus tipo 2.
 
@@ -336,9 +337,9 @@ Cabe ao cirurgião responsável durante a consulta analisar fatores que possam c
 
 E) Acompanhamento com as especialidades complementares:
 
-• Avaliação do cardiologista: para realização do risco cirúrgico.
+- Avaliação do cardiologista: para realização do risco cirúrgico.
 
-• Avaliação do pneumologista: pacientes em investigação da síndrome da apnéia do sono deverão ser avaliados para tratamento prévio ( indicação de uso do suporte ventilatório antes do procedimento cirúrgico).
+- Avaliação do pneumologista: pacientes em investigação da síndrome da apnéia do sono deverão ser avaliados para tratamento prévio ( indicação de uso do suporte ventilatório antes do procedimento cirúrgico).
 
 #### 8.3 Tratamento Farmacológico
 
@@ -358,13 +359,13 @@ Não se aplica.
 
 ### 9- Benefícios Esperados
 
-• Transparência no atendimento baseada na classificação de risco;
+- Transparência no atendimento baseada na classificação de risco;
 
-• Transparência da fila de cirurgias eletivas do Serviço de Cirurgia Metabólica;
+- Transparência da fila de cirurgias eletivas do Serviço de Cirurgia Metabólica;
 
-• Informação aos médicos reguladores quanto às solicitações de cirurgias eletivas da Cirurgia Metabólica.
+- Informação aos médicos reguladores quanto às solicitações de cirurgias eletivas da Cirurgia Metabólica.
 
-• Remissão do DM2( HBA1C< 6,5% ,sem uso de medicações e controle das comorbidades)
+- Remissão do DM2( HBA1C< 6,5% ,sem uso de medicações e controle das comorbidades)
 
 ### 10- Monitorização
 

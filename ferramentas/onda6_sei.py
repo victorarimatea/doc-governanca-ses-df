@@ -32,13 +32,37 @@ Família: documentos do SEI-GDF abertos no visualizador do SEI e impressos pelo 
   linha isolada em negrito começando por "Anexo" vira ###;
 - quebra de página: a primeira linha continua o parágrafo anterior, salvo numeração,
   marcador, título ou parágrafo anterior terminado em . : ;
-- brasão do topo e selos de assinatura (imagens) não são transcritos.
+- brasão do topo e selos de assinatura (imagens) não são transcritos;
+- (v1.66.0, decisão EXTRATOR-ONDA6-L2) ligaduras que a fonte Calibri do SEI exporta como
+  caractere errado são desfeitas: Ɵ = ti, Ʃ = tt, İ = fí ("diİcil" = difícil), ﬁ = fi, ﬂ = fl
+  (e ﬀ, ﬃ, ﬄ); a conferência palavra a palavra desfaz as ligaduras também no texto do PDF;
+- (v1.66.0) marcador de lista escrito como caractere no começo da linha (•, ●, ▪, ■, ❖, ➢, ✓,
+  ►, marcadores Symbol/Wingdings U+F0B7, U+F0A7, U+F0D8, U+F0FC, U+F076, U+F0D7, U+F0A8) vira
+  item "- "; ◦, ○ e o "o" em Courier (segundo nível do Word colado no SEI) viram "  - ". O "o"
+  marcador sai do texto e é descontado do PDF na conferência (não é palavra);
+- (v1.66.0) linha que começa por minúscula, depois de parágrafo sem pontuação final (. : ; ! ?),
+  continua o parágrafo quando não é numeração, marcador nem título: na quebra de página (antes
+  a linha recuada, como a do bloco de assinaturas, abria parágrafo) e, na mesma página, quando
+  começa na mesma margem da linha anterior (listas com entrelinha dupla).
 """
 import re, sys, unicodedata
 from collections import Counter
 import pymupdf
 
 NUM = re.compile(r'^(\d+(?:\.\d+)*\.)\s')
+# ligaduras sem caractere próprio na fonte do SEI (v1.66.0, EXTRATOR-ONDA6-L2)
+LIGADURAS = str.maketrans({'Ɵ': 'ti', 'Ʃ': 'tt', 'İ': 'fí', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl'})
+# marcadores de lista escritos como caractere (v1.66.0)
+MARC1 = re.compile('^[•●▪■❖➢✓►\uf0b7\uf0a7\uf0d8\uf0fc\uf076\uf0d7\uf0a8]\\s*')
+MARC2 = re.compile('^[◦○]\\s*')
+MARCADORES_O = [0]  # "o" de segundo nível retirados do texto (descontados do PDF na conferência)
+
+
+def continua(paras, t, num, is_bullet, heading):
+    """Linha que começa por minúscula e continua parágrafo sem pontuação final (v1.66.0)."""
+    if not paras or num or is_bullet or heading or paras[-1]['kind'] == 'h':
+        return False
+    return t[:1].islower() and re.search(r'[.:;!?]$', paras[-1]['text'].rstrip()) is None
 
 
 def same_row_num(paras, prev, ln, t):
@@ -75,9 +99,11 @@ def visual_lines(page):
             txt += t
             prev = s
         txt = txt.replace('\xa0', ' ')
-        txt = re.sub(r' {2,}', ' ', txt).strip()
+        txt = re.sub(r' {2,}', ' ', txt).strip().translate(LIGADURAS)
         if not txt:
             continue
+        fs = [s for s in r['spans'] if s['text'].strip()]
+        r['o_courier'] = len(fs) > 1 and fs[0]['text'].strip() == 'o' and 'Courier' in fs[0]['font']
         bold = [('Bold' in s['font'] or s['flags'] & 16) for s in r['spans'] if s['text'].strip()]
         r['text'] = txt
         r['bold_tail'] = all(bold[1:]) if len(bold) > 1 else all(bold)
@@ -130,7 +156,15 @@ def extract(pdf):
         prev = None
         for ln in lines:
             t = ln['text']
-            is_bullet = any(ln['y0'] - 1 <= (b.y0 + b.y1) / 2 <= ln['y1'] + 1 and b.x1 <= ln['x0'] + 1 and ln['x0'] - b.x1 < 120
+            nivel = 0  # marcador escrito como caractere: 1 = "- ", 2 = "  - "
+            if MARC1.match(t):
+                t, nivel = MARC1.sub('', t), 1
+            elif MARC2.match(t):
+                t, nivel = MARC2.sub('', t), 2
+            elif ln.get('o_courier'):
+                t, nivel = t[1:].lstrip(), 2
+                MARCADORES_O[0] += 1
+            is_bullet = nivel > 0 or any(ln['y0'] - 1 <= (b.y0 + b.y1) / 2 <= ln['y1'] + 1 and b.x1 <= ln['x0'] + 1 and ln['x0'] - b.x1 < 120
                             for b in bys)
             num = NUM.match(t + ' ')
             centered = ln['x0'] > left + 80 and (ln['x1'] < right - 40)
@@ -146,6 +180,8 @@ def extract(pdf):
                 else:
                     last = paras[-1]['text']
                     new = bool(num or is_bullet or heading or centered or re.search(r'[.:;]$', last) or paras[-1]['kind'] == 'h')
+                    if continua(paras, t, num, is_bullet, heading):
+                        new = False  # parágrafo partido na quebra de página (v1.66.0)
             else:
                 gap = ln['y0'] - prev['y1']
                 same_row = ln['y0'] < prev['y1'] - 1 and ln['x0'] > prev['x1']
@@ -154,10 +190,12 @@ def extract(pdf):
                 short_end = prev['x1'] < right - 60 and re.search(r'[:.;]$', prev['text'])
                 new = (gap > 3 or same_row or short_end or bool(num) or is_bullet or centered_break or heading is not None
                        or paras[-1]['kind'] == 'h' or (paras[-1].get('centered') and not same_block))
+                if new and not same_row and same_block and continua(paras, t, num, is_bullet, heading):
+                    new = False  # mesma margem, começa por minúscula e o anterior não fechou a frase (v1.66.0)
             if new and same_row_num(paras, prev, ln, t):
                 paras[-1]['text'] += ' ' + t; prev = ln; continue
             if new:
-                kind = 'h' if heading else ('li' if is_bullet else 'p')
+                kind = 'h' if heading else ('li2' if nivel == 2 else ('li' if is_bullet else 'p'))
                 paras.append({'kind': kind, 'level': heading, 'text': t, 'centered': centered})
             else:
                 cur = paras[-1]
@@ -173,6 +211,8 @@ def extract(pdf):
             md.append(f"{p['level']} {t}")
         elif p['kind'] == 'li':
             md.append(f"- {t}")
+        elif p['kind'] == 'li2':
+            md.append(f"  - {t}")
         else:
             md.append(t)
     return '\n\n'.join(md) + '\n', doc
@@ -184,9 +224,12 @@ def words(s):
 
 
 def conferir(doc, md):
-    pdf_txt = ' '.join(p.get_text() for p in doc)
-    plain = re.sub(r'^#+ |^- ', '', md, flags=re.M)
-    a, b = words(pdf_txt) - words(' '.join(REMOVED)), words(plain)
+    # normalização dos dois lados (v1.66.0): ligaduras desfeitas e "o" marcador descontado
+    pdf_txt = ' '.join(p.get_text() for p in doc).translate(LIGADURAS)
+    plain = re.sub(r'^#+ |^\s*- ', '', md, flags=re.M)
+    a, b = words(pdf_txt) - words(' '.join(REMOVED).translate(LIGADURAS)), words(plain)
+    a['o'] -= MARCADORES_O[0]
+    a = +a
     falta = a - b
     sobra = b - a
     return sum(a.values()), falta, sobra

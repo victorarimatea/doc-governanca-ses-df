@@ -18,8 +18,8 @@ divisao:
   dividido: true
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 3
-  bytes_integral: 2071265
-  sha256_integral: 7b0d4729a5eb64fa69507a5b56897178b137214c26d2d1beb9928b457db4145b
+  bytes_integral: 2071735
+  sha256_integral: d4a00d8ad56920cf76329fc01eef2916b11c487e7a38a62cac335d44cc3bffc8
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS--PARTE-01-DE-03.md

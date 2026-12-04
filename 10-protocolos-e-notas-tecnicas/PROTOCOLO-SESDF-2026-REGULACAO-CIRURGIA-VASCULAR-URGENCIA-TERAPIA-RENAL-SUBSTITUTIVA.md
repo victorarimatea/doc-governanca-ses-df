@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 15/06/2026 a 15/06/2028 informada p
 arquivo_original: "PROTOCOLO-SESDF-2026-REGULACAO-CIRURGIA-VASCULAR-URGENCIA-TERAPIA-RENAL-SUBSTITUTIVA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/formatado-acesso-ao-servico-de-cirurgia-vascular-urg-emerg-terapia-renal_17-06-2026-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, urgencia-e-emergencia, transferencias-e-capacidade]
 subtemas: [acesso-em-urgencia-e-internacao]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 13 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2026-REGULACAO-CIRURGIA-VASCULAR-URGENCIA-TERAPIA-RENAL-SUBSTITUTIVA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/formatado-acesso-ao-servico-de-cirurgia-vascular-urg-emerg-terapia-renal_17-06-2026-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -64,6 +64,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** título da capa reunido numa linha; Lista de Abreviaturas separada em um item por linha; itens "I77.2" e "T82.4" da lista de CID separados; "hematoma por punção no pescoço" separado do parágrafo seguinte; continuações de itens de lista, de itens numerados e de referências bibliográficas reunidas ao item.
 - **Fidelidade:** erros e grafias do original mantidos, como "Síndrome do rouco" e "Acesso Vacular" (Figura 1), "Aceso" (Figura 3), "inercorrência" (legenda da Figura 3), a linha "Embolia e trombose de outras veias especificadas — I82.8" repetida no grupo VERMELHO do Quadro 2 e "Ruptura de artéria" sem ponto e vírgula na lista de CID.
 - **Conferência palavra a palavra:** 3.078 palavras no PDF (sem o rodapé repetido) e na transcrição (sem os textos das figuras); nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 46 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 40 "•", 6 "o" (segundo nível do Word, em Courier). Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.607 palavras antes e 3.601 depois; a diferença são os 6 "o" de marcador retirados, que não são palavra. O resultado da conferência contra o PDF registrado acima continua valendo para o texto, que não mudou; os 6 "o" de marcador, que já eram explicados ali ou contados como palavra dos dois lados, passam a ser descontados do PDF, como manda a regra da v1.66.0.
 
 ---
 
@@ -164,47 +165,47 @@ O presente protocolo normatiza o fluxo de atendimento ao paciente com DRC em nec
 
 ### 3. CLASSIFICAÇÃO ESTATÍSTICA INTERNACIONAL DE DOENÇAS E PROBLEMAS RELACIONADOS À SAÚDE (CID-10)
 
-• N17 - Insuficiência Renal Aguda;
+- N17 - Insuficiência Renal Aguda;
 
-• N18.0 - Doença Renal em Estágio final;
+- N18.0 - Doença Renal em Estágio final;
 
-• I77.0 - Fístula Arteriovenosa adquirida;
+- I77.0 - Fístula Arteriovenosa adquirida;
 
-• I77.1 - Estenose de artéria;
+- I77.1 - Estenose de artéria;
 
-• I77.2 - Ruptura de artéria
+- I77.2 - Ruptura de artéria
 
-• T82.4 - Complicação mecânica de cateter vascular de diálise;
+- T82.4 - Complicação mecânica de cateter vascular de diálise;
 
-• T82.7 - Infecção e reação inflamatórias devido a outros dispositivos, implantes e enxertos cardíacos e vasculares;
+- T82.7 - Infecção e reação inflamatórias devido a outros dispositivos, implantes e enxertos cardíacos e vasculares;
 
-• T82 - Outras complicações de dispositivos, implantes e enxertos cardíacos e vasculares;
+- T82 - Outras complicações de dispositivos, implantes e enxertos cardíacos e vasculares;
 
-• T82.8 - Complicações não especificadas de dispositivos, implantes e enxertos cardíacos e vasculares;
+- T82.8 - Complicações não especificadas de dispositivos, implantes e enxertos cardíacos e vasculares;
 
-• I82.8 - Embolia e trombose de outras veias especificadas;
+- I82.8 - Embolia e trombose de outras veias especificadas;
 
-• I82.9 - Embolia e trombose venosa de veia não especificada;
+- I82.9 - Embolia e trombose venosa de veia não especificada;
 
-• T861 - Falência ou rejeição de transplante de rim.
+- T861 - Falência ou rejeição de transplante de rim.
 
 ### 4. CRITÉRIOS DE INCLUSÃO
 
 Serão elegíveis para este protocolo todos os pacientes em terapia renal substitutiva que:
 
-• Necessitem de acesso vascular para continuidade do tratamento, seja por disfunção de acesso previamente existente , perda ou necessidade de troca do mesmo por infecção;
+- Necessitem de acesso vascular para continuidade do tratamento, seja por disfunção de acesso previamente existente , perda ou necessidade de troca do mesmo por infecção;
 
-• Sejam admitidos em caráter de urgência/emergência;
+- Sejam admitidos em caráter de urgência/emergência;
 
-• Entende-se como disfunção do acesso:
+- Entende-se como disfunção do acesso:
 
-o Fluxo sanguíneo < 300 mL/min;
+  - Fluxo sanguíneo < 300 mL/min;
 
-o Pressão arterial negativa (< 250 mmHg);
+  - Pressão arterial negativa (< 250 mmHg);
 
-o Pressão venosa elevada (> 250 mmHg);
+  - Pressão venosa elevada (> 250 mmHg);
 
-o Ktv < 1,3.
+  - Ktv < 1,3.
 
 #### 4.1. Critérios de inclusão em fila de OCI
 
@@ -218,7 +219,7 @@ Não se aplica.
 
 Pacientes que não são elegíveis para seguir este protocolo incluem:
 
-• Pacientes tratados por diálise peritoneal ou outra modalidade que não envolva hemodiálise (KDOQI 2019) sem necessidade de troca de método de terapia renal substitutiva.
+- Pacientes tratados por diálise peritoneal ou outra modalidade que não envolva hemodiálise (KDOQI 2019) sem necessidade de troca de método de terapia renal substitutiva.
 
 ### 6. CONDUTA
 
@@ -226,13 +227,13 @@ Local de Referência: O atendimento será direcionado à cirurgia vascular do Ho
 
 Responsáveis pelo Direcionamento: Os profissionais que já assistem a essa população de pacientes dialíticos serão os responsáveis por fazer esse encaminhamento:
 
-• O nefrologista do Hospital Regional;
+- O nefrologista do Hospital Regional;
 
-• O cirurgião vascular do Hospital Regional;
+- O cirurgião vascular do Hospital Regional;
 
-• Médicos emergencistas dos Hospitais Regionais, caso não haja tempo hábil para avaliação do nefrologista ou cirurgião vascular;
+- Médicos emergencistas dos Hospitais Regionais, caso não haja tempo hábil para avaliação do nefrologista ou cirurgião vascular;
 
-• SAMU/CORPO DE BOMBEIROS em caso de emergência por rotura de FAV.
+- SAMU/CORPO DE BOMBEIROS em caso de emergência por rotura de FAV.
 
 Quadro 1. Definição dos profissionais que podem solicitar e executar cada um dos procedimentos elencados no protocolo.
 
@@ -249,29 +250,29 @@ Resposta em até 24 horas: na impossibilidade da resolução do quadro pelo Hosp
 
 As principais causas são as abaixo:
 
-• Síndrome do roubo com sinais de isquemia;
+- Síndrome do roubo com sinais de isquemia;
 
-• Falha de acesso sem urgência dialítica (não necessita encaminhar com acesso patente);
+- Falha de acesso sem urgência dialítica (não necessita encaminhar com acesso patente);
 
-• Estenose de Veia Cava Superior.
+- Estenose de Veia Cava Superior.
 
 #### 6.2. Emergência em acesso vascular para hemodiálise (Classificação de risco vermelho)
 
 Encaminhamento imediato ao Hospital de Base, com comunicação ao CTR/Chefia de equipe, por meio eletrônico (email) e/ou telefone situações abaixo:
 
-• Infecção de FAV com necessidade cirúrgica com sinais de sepse;
+- Infecção de FAV com necessidade cirúrgica com sinais de sepse;
 
-• Exposição de prótese de PTFE;
+- Exposição de prótese de PTFE;
 
-• Aneurisma ou Pseudoaneurisma com sinais de ruptura iminentes;
+- Aneurisma ou Pseudoaneurisma com sinais de ruptura iminentes;
 
-• Punção arterial inadvertida com pseudoaneurisma ou implante do cateter intra-arterial;
+- Punção arterial inadvertida com pseudoaneurisma ou implante do cateter intra-arterial;
 
-• Complicação de punção venosa central para acesso vascular para hemodiálise;
+- Complicação de punção venosa central para acesso vascular para hemodiálise;
 
-• FAV rota;
+- FAV rota;
 
-• Falha de acesso com urgência dialítica*
+- Falha de acesso com urgência dialítica*
 
 *Potássio sérico ≥ 6,5 mEq/L, especialmente quando associado a alterações eletrocardiográficas ou refratariedade ao tratamento clínico;
 
@@ -287,27 +288,27 @@ Tentativa em veia jugular interna direita, veia jugular interna esquerda, veia f
 
 O insucesso da tentativa poderá ser em decorrência de (basta a presença de uma das hipóteses):
 
-• não localização da veia com a agulha de punção;
+- não localização da veia com a agulha de punção;
 
-• falha de progressão do fio-guia;
+- falha de progressão do fio-guia;
 
-• falha de progressão do cateter;
+- falha de progressão do cateter;
 
-• hematoma por punção no pescoço
+- hematoma por punção no pescoço
 
 A exigência de tentativa de punção de determinada veia (jugular D/E ou femoral D/E) poderá ser desconsiderada nos seguintes casos (basta a presença de uma das hipóteses):
 
-• Evidência de oclusão desta veia por exame de imagem (Ex: ultrassonografia, ecodoppler, tomografia computadorizada, ressonância nuclear magnética, flebografia);
+- Evidência de oclusão desta veia por exame de imagem (Ex: ultrassonografia, ecodoppler, tomografia computadorizada, ressonância nuclear magnética, flebografia);
 
-• No caso de patência desta veia, exame de imagem com evidência oclusão de veia central em território proximal:
+- No caso de patência desta veia, exame de imagem com evidência oclusão de veia central em território proximal:
 
-o no caso de veia femoral D/E: veia ilíaca externa ou veia ilíaca comum ipsilateral ou oclusão de veia cava inferior.
+  - no caso de veia femoral D/E: veia ilíaca externa ou veia ilíaca comum ipsilateral ou oclusão de veia cava inferior.
 
-o No caso de veia jugular interna D/E, veia inominada ipsilateral ou veia cava superior.
+  - No caso de veia jugular interna D/E, veia inominada ipsilateral ou veia cava superior.
 
-• Presença de cateter infectado ou presença/antecedente de cateter disfuncional (baixo fluxo ou ocluído) na veia;
+- Presença de cateter infectado ou presença/antecedente de cateter disfuncional (baixo fluxo ou ocluído) na veia;
 
-• Histórico de oclusão central crônica em eixo venoso.
+- Histórico de oclusão central crônica em eixo venoso.
 
 ### 7. FLUXO DE ACESSO
 
@@ -327,9 +328,9 @@ c. Hospitais geridos pelo IGESDF (Instituto de Gestão Estratégica de Saúde do
 
 Clínicas contratadas:
 
-• Em situações classificadas como urgência, o paciente deverá ser direcionado à rede de urgência e emergência.
+- Em situações classificadas como urgência, o paciente deverá ser direcionado à rede de urgência e emergência.
 
-• Em situações classificadas como emergência previstas neste protocolo, o paciente deverá ser encaminhado ao Hospital de Base do Distrito Federal (HBDF) após contato com a chefia de equipe responsável. Excetuam-se dessa situação os pacientes com falha de acesso vascular, os quais também deverão ser inicialmente direcionados à rede de urgência e emergência, para realização de exames e avaliação clínica, com definição posterior quanto ao enquadramento do caso como urgência dialítica, conforme critérios estabelecidos no protocolo.
+- Em situações classificadas como emergência previstas neste protocolo, o paciente deverá ser encaminhado ao Hospital de Base do Distrito Federal (HBDF) após contato com a chefia de equipe responsável. Excetuam-se dessa situação os pacientes com falha de acesso vascular, os quais também deverão ser inicialmente direcionados à rede de urgência e emergência, para realização de exames e avaliação clínica, com definição posterior quanto ao enquadramento do caso como urgência dialítica, conforme critérios estabelecidos no protocolo.
 
 #### 7.1 Fluxograma
 

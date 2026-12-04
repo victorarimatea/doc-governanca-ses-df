@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — vigência de 24/03/2023 a 24/03
 arquivo_original: "PROTOCOLO-SESDF-2023-CASA-DE-PARTO-SAO-SEBASTIAO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/428b8f55-9889-1f66-37fc-f5806e0aeb9c"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [atencao-materna-e-infantil]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 78 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2023-CASA-DE-PARTO-SAO-SEBASTIAO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/428b8f55-9889-1f66-37fc-f5806e0aeb9c |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,8 @@ acesso: publico
 - **Correções manuais depois do extrator:** separados o item 14 dos critérios de admissão e o parágrafo "Após o diagnóstico…", "Quadro 4:" do parágrafo anterior e "Quadro 14:" do item "8-Aferir SVR…"; unidos "comunique a" / "EQUIPE;" no Anexo 1 (o extrator tomou "EQUIPE;" por título), o endereço da referência 10 e os anos "2011." e "2012." das referências 36 e 37, que o extrator abriu como itens.
 - **Fidelidade:** grafias e repetições do original mantidas, como "Palavra(s) chaves(s)", "profundaou", "outrasinfecções", "nacavidade", "precoceé", "pararealização", "omomento", "orientaro", "presençade", "esteriliza-la", "clico menstrual", "equiparasse", "Dimenidrato", "35 semans", "IGl", "Vericar", "Rn", "alínea c34" e "3 meses9" (números sem sobrescrito no PDF), "clampeamento do cordão umbilical..", o texto do item J-4 repetido no parágrafo seguinte, o parágrafo da dinâmica uterina terminado em vírgula, as remissões aos itens "8.11.2.1", "8.11.2" e "8.11.8", que não existem nesta versão do protocolo, e o "]" solto no fim da página 72.
 - **Conferência palavra a palavra:** 26.339 palavras no PDF (sem o rodapé) e na transcrição (sem marcadores, linhas das imagens e textos das figuras), nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** só as Observações mudam (decisão RASTRO-ONDA6-L3, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): o método acima remetia ao "relatório do grupo" e à cópia `/tmp/grupo4/onda6_word_g4.py`, fora do acervo. O relatório JSON do grupo e a cópia ajustada do extrator usadas em 03/12/2026 não foram guardados (ficavam em `/home/claude/onda6/` e `/tmp/`, apagados no fim da sessão); os ajustes foram reconstituídos a partir do `backlog-versoes.md` (v1.64.0, "Pendências") e das Observações das obras do mesmo grupo, e estão em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`. O texto transcrito e a conferência palavra a palavra não mudam.
+- **Ajustes de extrator usados (grupo 4 de 03/12/2026, reconstituídos em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`):** os descritos no Método acima, um por frase: (1) marcador Symbol U+F0B7 e "•" convertidos em "- " e reconhecidos como início de item; (2) espaço Symbol U+F020 tratado como espaço; (3) continuação de item de lista com recuo pendente unida ao item, e linha recuada à esquerda do item aberta como parágrafo novo; (4) itens numerados no formato "1-" e "3-Texto" reconhecidos; (5) rótulos "Indicação:", "Prescrição:", "Orientações:" e legendas "Quadro N:", "Figura N:", "Fonte:" sempre em parágrafo novo; (6) linha comum depois de linha toda em negrito em parágrafo novo; (7) chamada de nota sobrescrita não negrita ignorada no teste de negrito do título; (8) títulos com letra ("A - Admissão", "a. Título") e com letra e número ("A-1", "I-3.1") reconhecidos.
 
 ---
 

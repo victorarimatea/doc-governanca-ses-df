@@ -11,7 +11,7 @@ status_documental: "Vigente — publicado no site da SES-DF (seção SAMU DF 192
 arquivo_original: "PROTOCOLO-SESDF-2021-REGULACAO-MEDICA-SAMU-OBSTETRICIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/19ab064d-19dd-093a-f90b-64fe00dbef91"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [urgencia-e-emergencia, atencao-materna-e-infantil, regulacao-do-acesso]
 subtemas: [samu-192, acesso-em-urgencia-e-internacao]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 18 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2021-REGULACAO-MEDICA-SAMU-OBSTETRICIA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/19ab064d-19dd-093a-f90b-64fe00dbef91 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -61,6 +61,7 @@ acesso: publico
 - **Correções manuais:** no Protocolo 03 (páginas 7 a 9), as listas com caixas de seleção (desenhadas, sem caractere no texto) foram refeitas item a item a partir das linhas visuais e da imagem das páginas, com marcador `- `; as referências de cada protocolo foram reunidas em um parágrafo cada (a numeração do original recomeça ou continua de um protocolo para outro, como no PDF: no Protocolo 04, de 7 a 11); "pré- hospitalar" virou "pré-hospitalar"; foram separados trechos colados ("associado a • Pressão…", "cianose?) Caso haja suspeita…", "Sinais de choque Considerar o envio…", "Abordagem terapêutica Posicionar…"). Os marcadores "•" viraram `- `; os marcadores "o" das listas de encaminhamento, que são texto no PDF, ficaram como estão.
 - **Imagens:** 36 imagens (brasão do GDF e logotipo do SAMU 192 no cabeçalho de cada página), nenhuma guardada (logotipos).
 - **Conferência palavra a palavra:** 5.390 palavras no PDF (texto sem as cópias repetidas e sem o cabeçalho); faltam 6 e sobram 3, todas na referência 5 do Protocolo 01, em que os acentos estão desenhados fora do lugar no PDF ("Ministeŕ io da Saud e, Secretaria de Atencã o"): a transcrição traz "Ministério da Saúde, Secretaria de Atenção à Saúde", como se lê na página.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 13 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 13 "o" (segundo nível do Word, em Courier). Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 5.390 palavras antes e 5.377 depois; a diferença são os 13 "o" de marcador retirados, que não são palavra. O resultado da conferência contra o PDF registrado acima continua valendo para o texto, que não mudou; os 13 "o" de marcador, que já eram explicados ali ou contados como palavra dos dois lados, passam a ser descontados do PDF, como manda a regra da v1.66.0.
 
 ---
 
@@ -224,9 +225,9 @@ Se USA e sinais de eclampsia ou pré-eclâmpsia:
 
 Encaminhamento:
 
-o Decisão gestora de acordo com a rede de referência e situação do paciente.
+  - Decisão gestora de acordo com a rede de referência e situação do paciente.
 
-o Portaria 1321/2018. Institui o Mapa de Vinculação do Componente Parto e Nascimento da Rede Cegonha e normatiza os critérios de admissão hospitalar, encaminhamento e remoção das gestantes no âmbito da SES-DF, lembrando que esta Portaria, pelo artigo 4º §1º, serve para divulgação no SAMU e no CBMDF, não impondo obrigatoriedade no seu cumprimento por essas duas instituições.
+  - Portaria 1321/2018. Institui o Mapa de Vinculação do Componente Parto e Nascimento da Rede Cegonha e normatiza os critérios de admissão hospitalar, encaminhamento e remoção das gestantes no âmbito da SES-DF, lembrando que esta Portaria, pelo artigo 4º §1º, serve para divulgação no SAMU e no CBMDF, não impondo obrigatoriedade no seu cumprimento por essas duas instituições.
 
 Referências:
 
@@ -344,9 +345,9 @@ Abordagem terapêutica:
 
 Encaminhamento
 
-o Decisão gestora de acordo com a rede de referência e situação do paciente.
+  - Decisão gestora de acordo com a rede de referência e situação do paciente.
 
-o Portaria 1321/2018. Institui o Mapa de Vinculação do Componente Parto e Nascimento da Rede Cegonha e normatiza os critérios de admissão hospitalar, encaminhamento e remoção das gestantes no âmbito da SES-DF, lembrando que esta Portaria, pelo artigo 4º §1º, serve para divulgação no SAMU e no CBMDF, não impondo obrigatoriedade no seu cumprimento por essas duas instituições.
+  - Portaria 1321/2018. Institui o Mapa de Vinculação do Componente Parto e Nascimento da Rede Cegonha e normatiza os critérios de admissão hospitalar, encaminhamento e remoção das gestantes no âmbito da SES-DF, lembrando que esta Portaria, pelo artigo 4º §1º, serve para divulgação no SAMU e no CBMDF, não impondo obrigatoriedade no seu cumprimento por essas duas instituições.
 
 - Referências:
 
@@ -440,9 +441,9 @@ Abordagem terapêutica:
 
 Encaminhamento
 
-o Decisão gestora de acordo com a rede de referência e situação do paciente.
+  - Decisão gestora de acordo com a rede de referência e situação do paciente.
 
-o Portaria 1321/2018. Institui o Mapa de Vinculação do Componente Parto e Nascimento da Rede Cegonha e normatiza os critérios de admissão hospitalar, encaminhamento e remoção das gestantes no âmbito da SES-DF, lembrando que esta Portaria, pelo artigo 4º §1º, serve para divulgação no SAMU e no CBMDF, não impondo obrigatoriedade no seu cumprimento por essas duas instituições.
+  - Portaria 1321/2018. Institui o Mapa de Vinculação do Componente Parto e Nascimento da Rede Cegonha e normatiza os critérios de admissão hospitalar, encaminhamento e remoção das gestantes no âmbito da SES-DF, lembrando que esta Portaria, pelo artigo 4º §1º, serve para divulgação no SAMU e no CBMDF, não impondo obrigatoriedade no seu cumprimento por essas duas instituições.
 
 Referências:
 
@@ -574,9 +575,9 @@ Assistência ao Trabalho de Parto:
 
 Encaminhamento
 
-o Decisão gestora de acordo com a rede de referência e situação do paciente.
+  - Decisão gestora de acordo com a rede de referência e situação do paciente.
 
-o Portaria 1321/2018. Institui o Mapa de Vinculação do Componente Parto e Nascimento da Rede Cegonha e normatiza os critérios de admissão hospitalar, encaminhamento e remoção das gestantes no âmbito da SES-DF, lembrando que esta Portaria, pelo artigo 4º §1º, serve para divulgação no SAMU e no CBMDF, não impondo obrigatoriedade no seu cumprimento por essas duas instituições.
+  - Portaria 1321/2018. Institui o Mapa de Vinculação do Componente Parto e Nascimento da Rede Cegonha e normatiza os critérios de admissão hospitalar, encaminhamento e remoção das gestantes no âmbito da SES-DF, lembrando que esta Portaria, pelo artigo 4º §1º, serve para divulgação no SAMU e no CBMDF, não impondo obrigatoriedade no seu cumprimento por essas duas instituições.
 
 - Referências:
 
@@ -692,9 +693,9 @@ Observações:
 
 Encaminhamento
 
-o Realizar contato com a regulação médica para definição do encaminhamento do binômio. Decisão gestora de acordo com a rede de referência e situação do paciente.
+  - Realizar contato com a regulação médica para definição do encaminhamento do binômio. Decisão gestora de acordo com a rede de referência e situação do paciente.
 
-o Portaria 1321/2018. Institui o Mapa de Vinculação do Componente Parto e Nascimento da Rede Cegonha e normatiza os critérios de admissão hospitalar, encaminhamento e remoção das gestantes no âmbito da SES-DF, lembrando que esta Portaria, pelo artigo 4º §1º, serve para divulgação no SAMU e no CBMDF, não impondo obrigatoriedade no seu cumprimento por essas duas instituições.
+  - Portaria 1321/2018. Institui o Mapa de Vinculação do Componente Parto e Nascimento da Rede Cegonha e normatiza os critérios de admissão hospitalar, encaminhamento e remoção das gestantes no âmbito da SES-DF, lembrando que esta Portaria, pelo artigo 4º §1º, serve para divulgação no SAMU e no CBMDF, não impondo obrigatoriedade no seu cumprimento por essas duas instituições.
 
 - Referências:
 
@@ -802,11 +803,11 @@ Observações:
 
 Encaminhamento
 
-o Realizar contato com a regulação médica para definição do encaminhamento do binômio. Decisão gestora de acordo com a rede de referência e situação do paciente.
+  - Realizar contato com a regulação médica para definição do encaminhamento do binômio. Decisão gestora de acordo com a rede de referência e situação do paciente.
 
-o Portaria 1321/2018. Institui o Mapa de Vinculação do Componente Parto e Nascimento da Rede Cegonha e normatiza os critérios de admissão hospitalar, encaminhamento e remoção das gestantes no âmbito da SES-DF, lembrando que esta Portaria, pelo artigo 4º §1º, serve para divulgação no SAMU e no CBMDF, não impondo obrigatoriedade no seu cumprimento por essas duas instituições.
+  - Portaria 1321/2018. Institui o Mapa de Vinculação do Componente Parto e Nascimento da Rede Cegonha e normatiza os critérios de admissão hospitalar, encaminhamento e remoção das gestantes no âmbito da SES-DF, lembrando que esta Portaria, pelo artigo 4º §1º, serve para divulgação no SAMU e no CBMDF, não impondo obrigatoriedade no seu cumprimento por essas duas instituições.
 
-o Paciente pode ser encaminhada para atendimento inicial na unidade mais próxima do local da ocorrência, independentemente do local em que a paciente porventura tenha realizado pré-natal.
+  - Paciente pode ser encaminhada para atendimento inicial na unidade mais próxima do local da ocorrência, independentemente do local em que a paciente porventura tenha realizado pré-natal.
 
 - Referências:
 

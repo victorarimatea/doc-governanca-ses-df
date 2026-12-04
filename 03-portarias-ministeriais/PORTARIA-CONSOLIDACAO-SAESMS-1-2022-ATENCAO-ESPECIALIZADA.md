@@ -18,8 +18,8 @@ divisao:
   dividido: true
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 2
-  bytes_integral: 1159306
-  sha256_integral: 63434501ffec96ebfd5a790e0b80efcfbd78dd6ee482e92b32480490827f4b17
+  bytes_integral: 1159713
+  sha256_integral: 66a651a6d32ed90be16ce69d5fe9a46e1cc07182ab2e13b6ec1dc36bb164a5f9
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA--PARTE-01-DE-02.md

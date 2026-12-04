@@ -11,7 +11,7 @@ status_documental: "Vigente (em atualização) — listada pela CPPAS na página
 arquivo_original: "DIRETRIZ-SESDF-2018-CUIDADOS-PALIATIVOS-UTI-ADULTO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/b0db4a00-199e-66f7-4242-29c4b962fd0b"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [cuidados-paliativos, terapia-intensiva, etica-e-exercicio-profissional, direitos-dos-usuarios-e-equidade]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 61 |
 | Nome do Arquivo Original | DIRETRIZ-SESDF-2018-CUIDADOS-PALIATIVOS-UTI-ADULTO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/b0db4a00-199e-66f7-4242-29c4b962fd0b |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** área da capa reunida; chamadas de nota que o extrator deixou soltas em linha própria ("⁷⁻¹⁵", "²¹,⁷⁴,⁷⁶⁻⁷⁸,⁸⁰⁻⁸⁶", "⁷⁶,⁷⁷,⁸⁷,⁸⁹", "¹⁰³,¹⁰⁵⁻¹⁰⁷") recolocadas em sobrescrito; parágrafos e itens de lista partidos reunidos; título "Estatuto do Idoso, 2017: autonomia do paciente" separado do parágrafo anterior; título "6- Critérios de Inclusão" separado do texto; referências bibliográficas (formato "N - …") com as linhas de continuação reunidas, inclusive "- First of two parts", "- Second of two parts" e "- United States, 2016" das referências 55, 56 e 84; linhas "#" da Figura 6 escapadas (`\#`) para não virarem título.
 - **Fidelidade:** grafias do original mantidas, como "paraceramol" (Figura 6), "insufciente", "Reversivilidade", "minimanente", "situaç̧ões", "Fase 1" ao lado de "Fase II" e "Fase III" na Tabela 2, "As DVA", o parágrafo que começa por ". Nesta fase" (p. 43) e a referência "Critically III".
 - **Conferência palavra a palavra:** 24.011 palavras no PDF (sem o rodapé) e 23.983 na transcrição (sem os textos lidos das imagens; o texto da Figura 6, que é texto do PDF, entra na contagem); 42 faltando e 14 sobrando, todas explicadas: o rótulo vertical "T I P O D E C U I D A D O" das Tabelas 2 e 3 reunido em "TIPO DE CUIDADO" (26 letras faltando, 6 palavras sobrando) e 8 chamadas de nota que o PDF separa da palavra por espaço e a transcrição cola em sobrescrito ("paciente³⁰", "comportamentos⁵²", "Scale²¹", "adequados⁷⁶", "opioides⁷⁴", "dispositivo⁵", "indesejáveis⁹⁰", "analgésicos⁷⁴": 16 partes faltando, 8 palavras sobrando).
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 67 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 48 "o" (segundo nível do Word, em Courier), 19 "•"; 2 itens de segundo nível que estavam juntos na linha de outro item ("identificar o médico responsável pelas decisões, o identificar Diretrizes…" e "rediscussão de estratégias de implantação e o discussão…") foram separados, como no PDF, cada um com o seu marcador "o" (contados acima). Feita com `ferramentas/onda6_normalizar.py` e edição à mão. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 25.607 palavras antes e 25.557 depois; a diferença são os 50 "o" de marcador retirados, que não são palavra. O resultado da conferência contra o PDF registrado acima continua valendo para o texto, que não mudou; os 50 "o" de marcador, que já eram explicados ali ou contados como palavra dos dois lados, passam a ser descontados do PDF, como manda a regra da v1.66.0.
 
 ---
 
@@ -591,11 +592,11 @@ Alguns aspectos devem ser considerados na toma da de decisão sobre as prioridad
 
 - proporcionalidade entre:
 
-o eficácia do tratamento proposto: conhecimento médico técnico sobre a diferença que o tratamento faria em termos de prognóstico, incluindo morbidade, mortalidade ou funcionalidade, segundo as melhores evidências disponíveis (sugere-se que o Índice de prognóstico SOFA - Sepsis-related Organ Failure Assessment – seja monitorado);
+  - eficácia do tratamento proposto: conhecimento médico técnico sobre a diferença que o tratamento faria em termos de prognóstico, incluindo morbidade, mortalidade ou funcionalidade, segundo as melhores evidências disponíveis (sugere-se que o Índice de prognóstico SOFA - Sepsis-related Organ Failure Assessment – seja monitorado);
 
-o benefício: determinação subjetiva do que o paciente ou seu representante legal percebem como sendo de valor para seu próprio bem, segundo seus objetivos ligados ao tratamento proposto;
+  - benefício: determinação subjetiva do que o paciente ou seu representante legal percebem como sendo de valor para seu próprio bem, segundo seus objetivos ligados ao tratamento proposto;
 
-o onerosidade da intervenção: custos físicos, emocionais, econômicos ou sociais impostos ao paciente pelo tratamento. No âmbito médico é factual, no âmbito do paciente é subjetiva.
+  - onerosidade da intervenção: custos físicos, emocionais, econômicos ou sociais impostos ao paciente pelo tratamento. No âmbito médico é factual, no âmbito do paciente é subjetiva.
 
 Tabela 1: Escala de Performance Paliativa (Palliative Performance Scale) – PPS.
 
@@ -773,23 +774,23 @@ Assim que o paciente manifesta qualquer tipo de comportamento reproduzível, ind
 
 A acurácia do diagnóstico de um paciente com síndrome minimanente consciente é um dos maiores desafios da prática clínica, em particular sua diferenciação de estado vegetativo persistente⁴⁹,⁵⁸. Para o diagnóstico de síndrome minimanente consciente, evidência de consciência limitada, mas claramente discernível, de si ou do ambiente deve ser demonstrada, de maneira reproduzível ou sustentada, por um ou mais dos seguintes comportamentos⁵²,⁵⁹:
 
-• Obedecer comandos simples.
+- Obedecer comandos simples.
 
-• Respostas sim ou não, com gestos ou verbalmente (independentemente da exatidão).
+- Respostas sim ou não, com gestos ou verbalmente (independentemente da exatidão).
 
-• Verbalização compreensível.
+- Verbalização compreensível.
 
-• Comportamento intencional, incluindo movimentos ou comportamentos afetivos que ocorrem acidentalmente em resposta a estímulos ambientais relevantes e que não se devem a atividade reflexiva. Exemplos de comportamento intencional incluem:
+- Comportamento intencional, incluindo movimentos ou comportamentos afetivos que ocorrem acidentalmente em resposta a estímulos ambientais relevantes e que não se devem a atividade reflexiva. Exemplos de comportamento intencional incluem:
 
-o sorriso ou choro apropriados, em resposta a conteúdo emocional, linguístico ou visual;
+  - sorriso ou choro apropriados, em resposta a conteúdo emocional, linguístico ou visual;
 
-o resposta ao conteúdo linguístico de perguntas por meio de vocalizações ou gestos;
+  - resposta ao conteúdo linguístico de perguntas por meio de vocalizações ou gestos;
 
-o alcançar objetos com apropriada direção e localização;
+  - alcançar objetos com apropriada direção e localização;
 
-o tocar ou segurar objetos de forma adequada ao tamanho e a forma do objeto;
+  - tocar ou segurar objetos de forma adequada ao tamanho e a forma do objeto;
 
-o fixação visual sustentada ou movimentação ocular como resposta a estímulos em movimento.
+  - fixação visual sustentada ou movimentação ocular como resposta a estímulos em movimento.
 
 Fatores prognósticos
 
@@ -1054,33 +1055,33 @@ A avaliação da dor deve incluir: localização, duração, intensidade, tipo d
 
 As causas mais comuns de dor nos pacientes de UTI são⁸²:
 
-• Aspiração traqueal
+- Aspiração traqueal
 
-• Mudança de decúbito
+- Mudança de decúbito
 
-• Curativo
+- Curativo
 
-• Tubo traqueal
+- Tubo traqueal
 
-• Trauma
+- Trauma
 
-• Lesão cirúrgica
+- Lesão cirúrgica
 
-• Queimadura
+- Queimadura
 
 - Sonda nasogástrica ou nasoentérica
 
-• Cateter central
+- Cateter central
 
-• Cateter arterial
+- Cateter arterial
 
-• Drenos
+- Drenos
 
-• Lesão por pressão
+- Lesão por pressão
 
-• Punção venosa ou arterial
+- Punção venosa ou arterial
 
-• Faixas para restrição dos membros
+- Faixas para restrição dos membros
 
 - Escada analgésica da OMS
 
@@ -1149,39 +1150,39 @@ Antecipar-se a efeitos colaterais mais comuns dos opioides⁷⁴,⁷⁶,⁷⁷,�
 
 - Constipação intestinal:
 
-o Principal efeito colateral.
+  - Principal efeito colateral.
 
-o Diferentemente dos outros efeitos adversos dos opioides, a constipação não melhora com o tempo.
+  - Diferentemente dos outros efeitos adversos dos opioides, a constipação não melhora com o tempo.
 
-o Sempre considerar o início de laxante junto com o opioide.
+  - Sempre considerar o início de laxante junto com o opioide.
 
 - Náuseas e vômitos:
 
-o Efeito esperado, mas que melhora em cerca de 7 dias.
+  - Efeito esperado, mas que melhora em cerca de 7 dias.
 
-o Deixar antiemético para uso se necessário.
+  - Deixar antiemético para uso se necessário.
 
 - Sedação ou Delirium:
 
 Efeitos possíveis, mas costumam desaparecer, e o doente desenvolve tolerância, melhoram em 2 a 3 dias.
 
-o Não justificam redução de dose, se o aumento foi necessário para controle de dor.
+  - Não justificam redução de dose, se o aumento foi necessário para controle de dor.
 
 AGUARDAR!
 
-o Manejar delirium com dose baixa de haloperidol, se necessário.
+  - Manejar delirium com dose baixa de haloperidol, se necessário.
 
 - Depressão respiratória:
 
-o Raríssima! Não ocorre se o aumento da dose for feito cautelosamente.
+  - Raríssima! Não ocorre se o aumento da dose for feito cautelosamente.
 
 - Rotação de opioides
 
 A rotação (troca ou substituição) de opioides deve ser preferencialmente orientada por especialista e está indicada quando o paciente apresenta⁸⁷,⁹³:
 
-• Analgesia insuficiente, apesar do aumento de doses.
+- Analgesia insuficiente, apesar do aumento de doses.
 
-• Efeitos adversos intoleráveis (mesmo com dor controlada).
+- Efeitos adversos intoleráveis (mesmo com dor controlada).
 
 Recomendações para a rotação⁸⁷,⁹³:
 
@@ -1351,11 +1352,11 @@ O ronco final (death rattle) ou “sororoca” caracteriza-se por uma respiraç�
 
 - Podem ser usadas medicações com efeito anti-colinérgico:
 
-o Escopolamina (dose máxima 120mg/dia);
+  - Escopolamina (dose máxima 120mg/dia);
 
-o Nebulização com Ipratrópio;
+  - Nebulização com Ipratrópio;
 
-o Atropina colírio NA BOCA (na boca mesmo: 1 a 2 gotas em cada canto da boca 3 a 4x/dia), em caso de hipersecreção traqueal ou hipersalivação.
+  - Atropina colírio NA BOCA (na boca mesmo: 1 a 2 gotas em cada canto da boca 3 a 4x/dia), em caso de hipersecreção traqueal ou hipersalivação.
 
 - Reduzir hidratação venosa.
 
@@ -1367,21 +1368,21 @@ Podem estar presentes¹⁰⁹:
 
 - Náuseas e vômitos:
 
-o A abordagem deve ser baseada no mecanismo associado.
+  - A abordagem deve ser baseada no mecanismo associado.
 
-o Se for devido a mecanismos não específicos no final da vida, pode-se utilizar haloperidol em doses baixas: 0.25 a 0.5mg via SC ou EV a cada 6 a 8 horas.
+  - Se for devido a mecanismos não específicos no final da vida, pode-se utilizar haloperidol em doses baixas: 0.25 a 0.5mg via SC ou EV a cada 6 a 8 horas.
 
 - Perda de controle esfincteriano, com consequente incontinência urinária e fecal.
 
 - Ansiedade:
 
-o Pode ser necessário o tratamento com benzodiazepínicos (como Midazolam).
+  - Pode ser necessário o tratamento com benzodiazepínicos (como Midazolam).
 
 - Incapacidade de fechar os olhos:
 
-o A caquexia leva à perda da camada de gordura retroorbitária, fazendo a órbita cair posteriormente dentro de sua cova. Devido a isso, as pálpebras não podem se fechar completamente, deixando alguma conjuntiva exposta mesmo quando o paciente está dormindo.
+  - A caquexia leva à perda da camada de gordura retroorbitária, fazendo a órbita cair posteriormente dentro de sua cova. Devido a isso, as pálpebras não podem se fechar completamente, deixando alguma conjuntiva exposta mesmo quando o paciente está dormindo.
 
-o Utilizar lubrificantes oftálmicos ou soro fisiológico.
+  - Utilizar lubrificantes oftálmicos ou soro fisiológico.
 
 - Sedação paliativa
 
@@ -1413,21 +1414,21 @@ Classificação da sedação paliativa¹¹⁴:
 
 - Quanto ao objetivo:
 
-o sedação primária: a finalidade da intervenção terapêutica é a diminuição do nível de consciência;
+  - sedação primária: a finalidade da intervenção terapêutica é a diminuição do nível de consciência;
 
-o sedação secundária: o rebaixamento do nível de consciência é consequência do efeito farmacológico da medicação usada para controlar um sintoma específico. Por exemplo, como ocorre no tratamento da dor (uso de opioides) e no tratamento do delírio (uso de neurolépticos).
+  - sedação secundária: o rebaixamento do nível de consciência é consequência do efeito farmacológico da medicação usada para controlar um sintoma específico. Por exemplo, como ocorre no tratamento da dor (uso de opioides) e no tratamento do delírio (uso de neurolépticos).
 
 - Temporalidade:
 
-o sedação intermitente: é aquela que permite períodos de alerta do paciente;
+  - sedação intermitente: é aquela que permite períodos de alerta do paciente;
 
-o sedação contínua: a diminuição do nível de consciência ocorre de forma permanente.
+  - sedação contínua: a diminuição do nível de consciência ocorre de forma permanente.
 
 - Intensidade:
 
-o sedação superficial: mantém um nível de consciência no qual o paciente ainda pode comunicar-se (verbal ou não verbal);
+  - sedação superficial: mantém um nível de consciência no qual o paciente ainda pode comunicar-se (verbal ou não verbal);
 
-o sedação profunda: a que mantém o paciente em estado de inconsciência.
+  - sedação profunda: a que mantém o paciente em estado de inconsciência.
 
 Morfina ou fentanil em bomba de infusão NÃO é sedação paliativa: é analgesia⁷⁴. Devem ser usadas medicações sedativas e não analgésicas¹¹⁴⁻¹¹⁶:
 
@@ -1495,9 +1496,9 @@ Opioide forte – nenhum tem dose máxima ou dose teto, tomar o cuidado de inici
 
 - Morfina VO 5-10mg 4/4h OU Morfina EV 2 a 5mg 4/4h ou em infusão contínua:
 
-o Os metabólitos se acumulam em pacientes com insuficiência renal.
+  - Os metabólitos se acumulam em pacientes com insuficiência renal.
 
-o É bem tolerada em pacientes com hepatopatias, sendo que, nestes pacientes, a sua meia-vida pode aumentar e a dose deve ser espaçada para três a quatro vezes ao dia.
+  - É bem tolerada em pacientes com hepatopatias, sendo que, nestes pacientes, a sua meia-vida pode aumentar e a dose deve ser espaçada para três a quatro vezes ao dia.
 
 ou
 
@@ -1507,17 +1508,17 @@ ou
 
 - Fentanil TD – reservado ao especialista:
 
-o alto custo: reservar aos pacientes com intolerância / impossibilidade de VO ou difícil manejo com os demais opioides;
+  - alto custo: reservar aos pacientes com intolerância / impossibilidade de VO ou difícil manejo com os demais opioides;
 
-o alternativa em caso de insuficiência renal.
+  - alternativa em caso de insuficiência renal.
 
 - Fentanil EV - em manejo de paciente crítico, preferencialmente em ambiente de UTI:
 
-o Fentanil é 100 vezes mais potente do que a Morfina;
+  - Fentanil é 100 vezes mais potente do que a Morfina;
 
-o dose de ataque 0.5-2 µg/kg via EV, seguida de infusão EV contínua de 0.5-2 mcg/kg/h (meia-vida curta, depende de infusão contínua para manutenção de seu efeito analgésico);
+  - dose de ataque 0.5-2 µg/kg via EV, seguida de infusão EV contínua de 0.5-2 mcg/kg/h (meia-vida curta, depende de infusão contínua para manutenção de seu efeito analgésico);
 
-o alternativa em caso de insuficiência renal.
+  - alternativa em caso de insuficiência renal.
 
 É importante lembrar que o Fentanil é droga analgésica e seu uso como agente sedativo é INADEQUADO⁷⁴.
 
@@ -1583,19 +1584,21 @@ Sendo assim, conforme adaptação dos indicadores do processo de Cuidados Paliat
 
 - Em até 24h da admissão:
 
-o identificar o médico responsável pelas decisões, o identificar Diretrizes Antecipadas de Vontade;
+  - identificar o médico responsável pelas decisões,
 
-o avaliar a dor;
+  - identificar Diretrizes Antecipadas de Vontade;
 
-o controlar adequadamente a dor;
+  - avaliar a dor;
+
+  - controlar adequadamente a dor;
 
 - Em até 72h da admissão:
 
-o comunicação empática sobre Adequação de Medidas com paciente e familiares, quando indicado;
+  - comunicação empática sobre Adequação de Medidas com paciente e familiares, quando indicado;
 
 - Em até 5 dias da admissão:
 
-o realizar reunião familiar com equipe multidisciplinar, quando indicado.
+  - realizar reunião familiar com equipe multidisciplinar, quando indicado.
 
 ### 11- Acompanhamento Pós-tratamento
 
@@ -1615,21 +1618,23 @@ Não se aplica.
 
 - Relatório mensal realizado pelas chefias das UTIs adulto de cada regional contendo:
 
-o os indicadores citados no item 10;
+  - os indicadores citados no item 10;
 
-o número de pacientes em que os cuidados paliativos foram estabelecidos como prioridade de cuidado;
+  - número de pacientes em que os cuidados paliativos foram estabelecidos como prioridade de cuidado;
 
-o desfecho desses casos: alta da UTI (e destino) ou morte digna (ortotanásia), preferencialmente com presença de familiares;
+  - desfecho desses casos: alta da UTI (e destino) ou morte digna (ortotanásia), preferencialmente com presença de familiares;
 
-o número de pacientes reinternados em UTI após alta com estabelecimento de cuidados paliativos como prioridade.
+  - número de pacientes reinternados em UTI após alta com estabelecimento de cuidados paliativos como prioridade.
 
 - Compilação mensal dos dados dos relatórios das chefias pela Coordenação de UTI adulto.
 
 - Reuniões trimestrais para:
 
-o apresentação dos dados compilados pela Coordenação da UTI adulto;
+  - apresentação dos dados compilados pela Coordenação da UTI adulto;
 
-o rediscussão de estratégias de implantação e o discussão dos casos clínicos mais difíceis com médico paliativista.
+  - rediscussão de estratégias de implantação e
+
+  - discussão dos casos clínicos mais difíceis com médico paliativista.
 
 ### 14- Referências Bibliográficas
 

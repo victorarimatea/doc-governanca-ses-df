@@ -11,7 +11,7 @@ status_documental: "Vigente — aprovado pela Portaria SES-DF nº 950, de 17/11/
 arquivo_original: "MANUAL-SESDF-2026-PREP-PESSOAS-PRIVADAS-DE-LIBERDADE.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-de-ampliacao-do-acesso-a-prpe-para-pessoas-privadas-de-liberdade-no-distrito-federal-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [vigilancia-em-saude, direitos-dos-usuarios-e-equidade, assistencia-farmaceutica]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 39 |
 | Nome do Arquivo Original | MANUAL-SESDF-2026-PREP-PESSOAS-PRIVADAS-DE-LIBERDADE.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/manual-de-ampliacao-do-acesso-a-prpe-para-pessoas-privadas-de-liberdade-no-distrito-federal-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -60,6 +60,7 @@ acesso: publico
 - **Figuras:** 4 guardadas em `assets/MANUAL-SESDF-2026-PREP-PESSOAS-PRIVADAS-DE-LIBERDADE/` (0,3 MB): a Figura 1 (mandala da prevenção combinada, página 12), os calendários da PrEP diária e da PrEP sob demanda (páginas 16 e 17, imagens sem legenda no original, nomeadas pelo assunto do texto) e o diagrama de três quadros do item 2.5.3 (página 24), desenhado em vetor e recortado em 200 dpi; este é, ao que tudo indica, a "Figura 2. Acompanhamento clínico da PrEP" da lista de figuras, mas não tem legenda no corpo. O texto da mandala e dos calendários foi transcrito por leitura visual abaixo de cada imagem; o texto do diagrama da página 24 é texto do PDF e foi transcrito em tabela de três colunas (o extrator o tinha embaralhado). Brasão da capa e elementos decorativos ficaram de fora.
 - **Outras correções manuais:** parágrafos partidos na quebra de página foram unidos (itens 1, 2.1 e 2.3); o fluxo de transferência entre unidades (item 2.5.1, c) ficou com uma etapa por parágrafo e as setas "↓" em linha própria, como no original; nas referências, os endereços e anos partidos foram reunidos às suas referências, e três referências coladas à anterior (Painel de monitoramento da PrEP, Silvestre et al. e Tripathy et al.) foram separadas.
 - **Conferência palavra a palavra:** 12.222 palavras no PDF (sem o rodapé) e na transcrição (sem marcadores, linhas de imagem e textos de figura), nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 63 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 63 "●". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 12.503 palavras antes e 12.503 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -249,19 +250,19 @@ No contexto do sistema prisional, a equipe multiprofissional deve incorporar ess
 
 Dentre as estratégias de prevenção combinada destacam-se:
 
-● Uso de preservativos interno e externo, gel lubrificante;
+- Uso de preservativos interno e externo, gel lubrificante;
 
-● Testagem regular para o HIV e outras IST e a prevenção da transmissão vertical;
+- Testagem regular para o HIV e outras IST e a prevenção da transmissão vertical;
 
-● Tratamento para todas as pessoas que já vivem com HIV, partindo do conceito de Indetectável = Risco zero de transmissão sexual do HIV;
+- Tratamento para todas as pessoas que já vivem com HIV, partindo do conceito de Indetectável = Risco zero de transmissão sexual do HIV;
 
-● Diagnóstico e o tratamento das IST e das hepatites virais;
+- Diagnóstico e o tratamento das IST e das hepatites virais;
 
-● Imunização para as hepatites A e B e o Papilomavírus Humano (HPV);
+- Imunização para as hepatites A e B e o Papilomavírus Humano (HPV);
 
-● Estratégias de redução de danos para pessoas que usam álcool e outras drogas;
+- Estratégias de redução de danos para pessoas que usam álcool e outras drogas;
 
-● PrEP e a PEP.
+- PrEP e a PEP.
 
 A saúde prisional deve assegurar a oferta dos insumos, medicamentos, imunizantes, testes e exames previstos no âmbito da APS do DF, observadas as especificidades da organização da assistência no sistema prisional e os fluxos institucionais estabelecidos.
 
@@ -329,11 +330,11 @@ Fonte: Brasil, 2025b.
 
 A PrEP sob demanda, também denominada “PrEP 2+1+1”, consiste no uso intermitente dos medicamentos em torno da exposição sexual, seguindo esquema específico:
 
-● 2 comprimidos entre 2 e 24 horas antes da relação sexual;
+- 2 comprimidos entre 2 e 24 horas antes da relação sexual;
 
-● 1 comprimido após 24 horas da primeira dose;
+- 1 comprimido após 24 horas da primeira dose;
 
-● 1 comprimido após 48 horas da primeira dose.
+- 1 comprimido após 48 horas da primeira dose.
 
 Conforme o PCDT vigente do Ministério da Saúde, a PrEP sob demanda possui indicação restrita, sendo recomendada apenas para homens cisgênero que fazem sexo com homens (HSH), pessoas não binárias designadas como do sexo masculino ao nascer, travestis e mulheres transexuais
 
@@ -351,19 +352,19 @@ Fonte: Brasil, 2025b.
 
 A definição da modalidade de PrEP deve ocorrer mediante avaliação clínica individualizada, contemplando:
 
-● perfil de exposição ao HIV;
+- perfil de exposição ao HIV;
 
-● frequência e previsibilidade das relações sexuais;
+- frequência e previsibilidade das relações sexuais;
 
-● capacidade de adesão;
+- capacidade de adesão;
 
-● condições clínicas associadas;
+- condições clínicas associadas;
 
-● presença de hepatite B;
+- presença de hepatite B;
 
-● função renal;
+- função renal;
 
-● contexto institucional e possibilidade de seguimento.
+- contexto institucional e possibilidade de seguimento.
 
 O teste para HIV com resultado não reagente é indispensável para o início da PrEP. Deve ser realizado preferencialmente por teste rápido, conforme as orientações do Manual Técnico para o Diagnóstico da Infecção pelo HIV do Ministério da Saúde e os protocolos vigentes (Brasil, 2023).
 
@@ -395,21 +396,21 @@ A gestão do cuidado deve ser coordenada prioritariamente pelas equipes das UBSP
 
 O escopo deste item compreende:
 
-● organização dos fluxos assistenciais para acesso à PrEP;
+- organização dos fluxos assistenciais para acesso à PrEP;
 
-● definição das atribuições das equipes de saúde prisional;
+- definição das atribuições das equipes de saúde prisional;
 
-● articulação entre atenção primária prisional e serviços especializados;
+- articulação entre atenção primária prisional e serviços especializados;
 
-● estratégias para continuidade do cuidado em situações de transferência, progressão de regime, saída temporária ou liberdade;
+- estratégias para continuidade do cuidado em situações de transferência, progressão de regime, saída temporária ou liberdade;
 
-● monitoramento clínico e laboratorial;
+- monitoramento clínico e laboratorial;
 
-● gestão logística da dispensação dos medicamentos;
+- gestão logística da dispensação dos medicamentos;
 
-● registro das informações nos sistemas oficiais;
+- registro das informações nos sistemas oficiais;
 
-● garantia de sigilo, confidencialidade e cuidado livre de estigma e discriminação.
+- garantia de sigilo, confidencialidade e cuidado livre de estigma e discriminação.
 
 As unidades prisionais consideradas “porta de entrada” devem priorizar a identificação precoce de vulnerabilidades e situações de risco para infecção pelo HIV, com oferta de testagem e avaliação de elegibilidade para PrEP já nos momentos iniciais do ingresso no sistema prisional. Nas demais unidades penais, as equipes devem desenvolver estratégias de busca ativa e acompanhamento contínuo das pessoas em uso da profilaxia, reduzindo o risco de interrupção do cuidado.
 
@@ -425,19 +426,19 @@ Considerando que muitas PPL procuram os serviços de saúde por demandas distint
 
 Além disso, o fluxograma orienta a abordagem de diferentes situações assistenciais no contexto prisional, incluindo:
 
-● atendimentos clínicos gerais;
+- atendimentos clínicos gerais;
 
-● busca espontânea por testagem;
+- busca espontânea por testagem;
 
-● presença de sinais e sintomas sugestivos de IST;
+- presença de sinais e sintomas sugestivos de IST;
 
-● histórico de múltiplas exposições sexuais;
+- histórico de múltiplas exposições sexuais;
 
-● situações de violência sexual;
+- situações de violência sexual;
 
-● uso de álcool e outras drogas associado à vulnerabilidade sexual; e
+- uso de álcool e outras drogas associado à vulnerabilidade sexual; e
 
-● pertencimento a populações-chave com maior vulnerabilidade à infecção pelo HIV.
+- pertencimento a populações-chave com maior vulnerabilidade à infecção pelo HIV.
 
 A adoção do fluxograma visa fortalecer a organização do cuidado, qualificar a atuação das equipes e padronizar os fluxos assistenciais relacionados à prevenção do HIV no sistema prisional. Dessa forma, o instrumento deve ser utilizado de forma integrada às demais ações de prevenção combinada, considerando as características e necessidades individuais de cada pessoa atendida.
 
@@ -477,17 +478,17 @@ d) Saída do sistema prisional e transição do cuidado:
 
 Na saída da PPL em uso de PrEP, a equipe de saúde deverá, sempre que possível, organizar a transição do cuidado para a rede de saúde do território, com o objetivo de evitar a interrupção da profilaxia e assegurar a continuidade do acompanhamento. Sempre que a data de saída for conhecida previamente, recomenda-se que a equipe de saúde:
 
-● verifique a situação do acompanhamento e a data prevista para o próximo retorno;
+- verifique a situação do acompanhamento e a data prevista para o próximo retorno;
 
-● avalie a disponibilidade de medicamento necessária para evitar interrupção da profilaxia até a vinculação ao serviço de destino;
+- avalie a disponibilidade de medicamento necessária para evitar interrupção da profilaxia até a vinculação ao serviço de destino;
 
-● forneça orientações sobre a continuidade da PrEP e sobre o serviço de saúde de referência no território de residência
+- forneça orientações sobre a continuidade da PrEP e sobre o serviço de saúde de referência no território de residência
 
-● disponibilize, conforme os instrumentos institucionais vigentes, registro das informações necessárias à continuidade do cuidado, incluindo esquema utilizado, acompanhamento realizado e exames pertinentes;
+- disponibilize, conforme os instrumentos institucionais vigentes, registro das informações necessárias à continuidade do cuidado, incluindo esquema utilizado, acompanhamento realizado e exames pertinentes;
 
-● articule, quando possível, com a Secretaria de Estado de Administração Penitenciária do Distrito Federal (SEAPE/DF) e com a rede de saúde do território, visando favorecer a continuidade do cuidado; e
+- articule, quando possível, com a Secretaria de Estado de Administração Penitenciária do Distrito Federal (SEAPE/DF) e com a rede de saúde do território, visando favorecer a continuidade do cuidado; e
 
-● registre a saída e as medidas adotadas para a continuidade da PrEP no prontuário e nos instrumentos ou sistemas institucionais pertinentes.
+- registre a saída e as medidas adotadas para a continuidade da PrEP no prontuário e nos instrumentos ou sistemas institucionais pertinentes.
 
 Quando a saída ocorrer sem planejamento prévio, deverão ser adotadas, dentro das possibilidades da equipe e da organização do serviço, as medidas disponíveis para orientar a pessoa quanto à continuidade da PrEP e à vinculação à rede de saúde.
 
@@ -758,57 +759,57 @@ Grupo de Trabalho Interinstitucional (GTI) - Portaria Conjunta nº 042, de 29 de
 
 #### 1.2. ELABORADORES(AS):
 
-● Afonso Abreu Mendes Júnior
+- Afonso Abreu Mendes Júnior
 
-● Amilton Gustavo da Silva Passos
+- Amilton Gustavo da Silva Passos
 
-● Ana Paula Vieira Ramos
+- Ana Paula Vieira Ramos
 
-● Aranaí Sampaio Diniz Guarabyra
+- Aranaí Sampaio Diniz Guarabyra
 
-● Bárbara Maria Silva Costa
+- Bárbara Maria Silva Costa
 
-● Beatriz Maciel Luz
+- Beatriz Maciel Luz
 
-● Carolina Dalmaso Marques
+- Carolina Dalmaso Marques
 
-● Eveline Fernandes Nascimento Vale
+- Eveline Fernandes Nascimento Vale
 
-● Flávio Furtado Perlmutter
+- Flávio Furtado Perlmutter
 
-● Fernanda Duarte de Andrade
+- Fernanda Duarte de Andrade
 
-● Lívia Vasco Mota
+- Lívia Vasco Mota
 
-● Sérgio André D'avila da Silva
+- Sérgio André D'avila da Silva
 
-● Simone Kathia de Souza
+- Simone Kathia de Souza
 
-● Thiago Cherem Morelli
+- Thiago Cherem Morelli
 
-● Valter Luna da Silva
+- Valter Luna da Silva
 
 #### 1.3. REVISORES(AS):
 
-● Amilton Gustavo da Silva Passos
+- Amilton Gustavo da Silva Passos
 
-● Bárbara Maria Silva Costa
+- Bárbara Maria Silva Costa
 
-● Beatriz Maciel Luz
+- Beatriz Maciel Luz
 
-● Fabiana Borges dos Santos
+- Fabiana Borges dos Santos
 
-● Fernanda Duarte de Andrade
+- Fernanda Duarte de Andrade
 
-● Jefferson de Sousa Santos
+- Jefferson de Sousa Santos
 
-● Juliana Romano Troncoso
+- Juliana Romano Troncoso
 
-● Lívia Vasco Mota
+- Lívia Vasco Mota
 
-● Marina Azevedo de Oliveira
+- Marina Azevedo de Oliveira
 
-● Renata Costa Dias
+- Renata Costa Dias
 
 ---
 

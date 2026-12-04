@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — listado pela CPPAS na página \
 arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-ENDOSCOPIA-DIGESTIVA-BAIXA-COLONOSCOPIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/c0ee272f-ceb0-3e52-ffb0-730fd1721b4d"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, apoio-diagnostico]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 26 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-REGULACAO-ENDOSCOPIA-DIGESTIVA-BAIXA-COLONOSCOPIA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/c0ee272f-ceb0-3e52-ffb0-730fd1721b4d |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** linhas da capa e da seção 1 (p. 1), que o extrator deixou uma por parágrafo, reunidas em parágrafos; títulos "N- Título" marcados; título "12- Termo de Esclarecimento e Responsabilidade – TER" separado de ".Não se aplica"; item 19 do Anexo 3, que o extrator marcou como título, devolvido à lista; lista de CID-10 separada em um código por linha; itens de lista colados na mesma linha separados (ex.: "Gestantes", "Região de Saúde Norte"); legendas "Fluxo 1" e "Quadro 1" separadas do parágrafo anterior; "Para a Regulação" e "Códigos SIGTAP relacionados" separados do texto seguinte e os códigos SIGTAP em um por linha; continuações de itens de lista e da referência 6 reunidas ao item.
 - **Fidelidade:** erros do original mantidos, como "metodologia científica..", o "." isolado depois do item 1.3, ".Não se aplica" (itens 8.3 e 11), "Amarelho" e "Verdde" nas legendas dos quadros, "Endoscpia" (Fluxo 1), "Coloprocologia", "necesário" e "Confimar" (Fluxo 2), "risco elevando a mesma" (Quadro 3), "K.60", "de de reinserir", "suspenção", "orietações", "consições" e "posssibilidade".
 - **Conferência palavra a palavra:** 5.295 palavras no PDF (sem o rodapé repetido) e na transcrição (sem os textos das figuras); nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 77 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 71 "•", 6 "➢". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 6.480 palavras antes e 6.480 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -196,19 +197,19 @@ Sendo a Unidade de Coloproctologia do IHBDF o maior serviço, tanto em recursos 
 
 Considerando-se as regiões de saúde determinadas de acordo com a territorialização do DF e definidas de acordo com o Decreto nº 38.982, de 10 de abril de 2018, a saber:
 
-• Região de Saúde Central: Asa Norte, Lago Norte, Varjão, Cruzeiro, Sudoeste, Octogonal, Asa Sul, Lago Sul;
+- Região de Saúde Central: Asa Norte, Lago Norte, Varjão, Cruzeiro, Sudoeste, Octogonal, Asa Sul, Lago Sul;
 
-• Região de Saúde Centro-Sul: Núcleo Bandeirante, Riacho Fundo I e II, Park Way, Candangolândia, Guará, Setor de Indústria e Abastecimento (SIA), Setor Complementar de Indústria e Abastecimento (SCIA) e Estrutural;
+- Região de Saúde Centro-Sul: Núcleo Bandeirante, Riacho Fundo I e II, Park Way, Candangolândia, Guará, Setor de Indústria e Abastecimento (SIA), Setor Complementar de Indústria e Abastecimento (SCIA) e Estrutural;
 
-• Região de Saúde Norte: Planaltina, Sobradinho, Sobradinho II e Fercal;
+- Região de Saúde Norte: Planaltina, Sobradinho, Sobradinho II e Fercal;
 
-• Região de Saúde Sul: Gama e Santa Maria;
+- Região de Saúde Sul: Gama e Santa Maria;
 
-• Região de Saúde Leste: Paranoá, Itapoã, Jardim Botânico e São Sebastião;
+- Região de Saúde Leste: Paranoá, Itapoã, Jardim Botânico e São Sebastião;
 
-• Região de Saúde Oeste: Ceilândia e Brazlândia;
+- Região de Saúde Oeste: Ceilândia e Brazlândia;
 
-• Região de Saúde Sudoeste: Taguatinga, Vicente Pires, Águas Claras, Recanto das Emas e Samambaia;
+- Região de Saúde Sudoeste: Taguatinga, Vicente Pires, Águas Claras, Recanto das Emas e Samambaia;
 
 Observa-se vazio assistencial em oferta de colonoscopias e retossigmoidoscopia nas Regiões de Saúde Centro-Sul, Leste e Oeste, isto é vazio assistencial a aproximadamente 40% da população do DF (fonte: IBGE e Codeplan).
 
@@ -262,51 +263,51 @@ _Texto da figura:_ "Regulação de Exames de Endoscopia Digestiva Baixa Colonosc
 
 ### 7- Critérios de Exclusão
 
-➢ Para colonoscopia
+- Para colonoscopia
 
 São critérios de exclusão à exame eletivo de colonoscopia:
 
-• Diverticulite aguda (aguardar 60 dias após o tratamento para a realização do exame);
+- Diverticulite aguda (aguardar 60 dias após o tratamento para a realização do exame);
 
-• Gestantes;
+- Gestantes;
 
-• Colite fulminante ou megacólon tóxico (em paciente portadores de Doença Inflamatória Intestinal);
+- Colite fulminante ou megacólon tóxico (em paciente portadores de Doença Inflamatória Intestinal);
 
-• Pacientes graves, hemodinamicamente instáveis;
+- Pacientes graves, hemodinamicamente instáveis;
 
 Necessitam passar por consulta ambulatorial prévia com Coloproctologista pacientes com indicação de colonoscopia, mas que apresentam comorbidades que elevam muito o risco de preparo de cólon, da sedação e do procedimento endoscópico em si, tais como:
 
-• índice de massa corporal acima de 50 kg/m²;
+- índice de massa corporal acima de 50 kg/m²;
 
-• infarto agudo do miocárdio ou angina instável nos últimos 6 meses;
+- infarto agudo do miocárdio ou angina instável nos últimos 6 meses;
 
-• uso terapêutico de anti-coagulantes ou anti-agregantes plaquetários;
+- uso terapêutico de anti-coagulantes ou anti-agregantes plaquetários;
 
-• insuficiência renal crônica com necessidade de diálise;
+- insuficiência renal crônica com necessidade de diálise;
 
-• doença pulmonar obstrutiva crônica grave;
+- doença pulmonar obstrutiva crônica grave;
 
-• pacientes com histórico de arritmias cardíacas;
+- pacientes com histórico de arritmias cardíacas;
 
-• pacientes com histórico de acidente vascular encefálico;
+- pacientes com histórico de acidente vascular encefálico;
 
-• pacientes com histórico de cirurgia cardíaca com colocação de prótese valvar;
+- pacientes com histórico de cirurgia cardíaca com colocação de prótese valvar;
 
-• pacientes portadores de necessidades especiais;
+- pacientes portadores de necessidades especiais;
 
 Observação: encaminhar pacientes segundo Protocolo de Regulação de Consultas Ambulatoriais em Coloproctologia.
 
-➢ Para Retossigmoidoscopia Flexível
+- Para Retossigmoidoscopia Flexível
 
 São critérios de exclusão à exame eletivo:
 
-• Diverticulite aguda (aguardar 60 dias após o tratamento para a realização do exame);
+- Diverticulite aguda (aguardar 60 dias após o tratamento para a realização do exame);
 
-• Colite fulminante ou megacólon tóxico (em paciente portadores de Doença Inflamatória Intestinal);
+- Colite fulminante ou megacólon tóxico (em paciente portadores de Doença Inflamatória Intestinal);
 
 ### 8- Conduta
 
-➢ Para classificação de prioridades
+- Para classificação de prioridades
 
 O Sistema Nacional de Regulação – SISREG, é um software disponibilizado pelo Ministério da Saúde para o gerenciamento de todo Complexo Regulatório, indo da rede básica à internação hospitalar, visando à humanização dos serviços, maior controle do fluxo e a otimização na utilização dos recursos, além de integrar a regulação com as áreas de avaliação, controle e auditoria.
 
@@ -366,9 +367,9 @@ Enquadram-se como prioridade 3 (azul) os pacientes que apresentem as seguintes s
 
 Observações:
 
-• Todos os pacientes > 75 anos, cujo médico assistente julgar necessário exame de colonoscopia, deverão passar por consulta ambulatorial prévia para avaliação de caso e estado clínico (encaminhar segundo Protocolo de Regulação de Consultas Ambulatoriais em Coloproctologia).
+- Todos os pacientes > 75 anos, cujo médico assistente julgar necessário exame de colonoscopia, deverão passar por consulta ambulatorial prévia para avaliação de caso e estado clínico (encaminhar segundo Protocolo de Regulação de Consultas Ambulatoriais em Coloproctologia).
 
-• Podem existir situações eventuais em que o paciente não se enquadre nas indicações acima descritas, devendo o paciente ser encaminhado à consulta ambulatorial em coloproctologia (segundo Protocolo de Regulação de Consultas Ambulatoriais em Coloproctologia). Caso o coloproctologista julgue necessário exame de colonoscopia, deverá solicitá-lo e classificar sua prioridade, fornecendo descrição detalhada da história clínica (explanação de motivos ao médico regulador) Quadro 1. Critérios Vermelho e Amarelho de Classificação de Exames Eletivos de Endoscopia Digestiva Baixa - Colonoscopia
+- Podem existir situações eventuais em que o paciente não se enquadre nas indicações acima descritas, devendo o paciente ser encaminhado à consulta ambulatorial em coloproctologia (segundo Protocolo de Regulação de Consultas Ambulatoriais em Coloproctologia). Caso o coloproctologista julgue necessário exame de colonoscopia, deverá solicitá-lo e classificar sua prioridade, fornecendo descrição detalhada da história clínica (explanação de motivos ao médico regulador) Quadro 1. Critérios Vermelho e Amarelho de Classificação de Exames Eletivos de Endoscopia Digestiva Baixa - Colonoscopia
 
 > [Imagem identificada na página 11]
 
@@ -398,39 +399,39 @@ Retossigmoidoscopia Flexível
 
 Enquadram-se como prioridade zero (vermelho) os pacientes que apresentem as seguintes situações clínicas:
 
-• Exame radiológico recente apresentando área de espessamento em cólon esquerdo ou reto sugestiva de neoplasia;
+- Exame radiológico recente apresentando área de espessamento em cólon esquerdo ou reto sugestiva de neoplasia;
 
-• Sangramento retal em pacientes submetidos à radioterapia pélvica recente;
+- Sangramento retal em pacientes submetidos à radioterapia pélvica recente;
 
-• Neoplasia de próstata em tratamento (avaliação de invasão retal);
+- Neoplasia de próstata em tratamento (avaliação de invasão retal);
 
-• Neoplasia de colo de útero em tratamento (avaliação de invasão retal e septo retovaginal);
+- Neoplasia de colo de útero em tratamento (avaliação de invasão retal e septo retovaginal);
 
-• Tumoração ulcerada e/ou vegetante em margem anal (exclui hemorróidas e plicomas);
+- Tumoração ulcerada e/ou vegetante em margem anal (exclui hemorróidas e plicomas);
 
-• Paciente internados na rede SES (após avaliação prévia pela Coloproctologia via parecer);
+- Paciente internados na rede SES (após avaliação prévia pela Coloproctologia via parecer);
 
-• Pacientes com enquadramento para colonoscopia em prioridade zero, mas que possuam risco elevado a mesma;
+- Pacientes com enquadramento para colonoscopia em prioridade zero, mas que possuam risco elevado a mesma;
 
 Enquadram-se como prioridade 1 (amarelo) os pacientes que apresentem as seguintes situações clínicas:
 
-• Condilomas anais;
+- Condilomas anais;
 
-• Pré-operatório para reconstrução de trânsito intestinal em pacientes colostomizados ou ileostomizados;
+- Pré-operatório para reconstrução de trânsito intestinal em pacientes colostomizados ou ileostomizados;
 
-• Pacientes com enquadramento para colonoscopia em prioridade 1, mas que possuam risco elevado a mesma;
+- Pacientes com enquadramento para colonoscopia em prioridade 1, mas que possuam risco elevado a mesma;
 
 Enquadram-se como prioridade 2 (verde) os pacientes que apresentem as seguintes situações clínicas:
 
-• Paciente <50 anos com sangramento retal (excluída doença orificial aparente) ou pesquisa de sangue oculto positiva;
+- Paciente <50 anos com sangramento retal (excluída doença orificial aparente) ou pesquisa de sangue oculto positiva;
 
-• Fístula retovaginal (diagnosticada ou suspeita);
+- Fístula retovaginal (diagnosticada ou suspeita);
 
-• Pacientes com enquadramento para colonoscopia em prioridade 2, mas que possuam risco elevado a mesma;
+- Pacientes com enquadramento para colonoscopia em prioridade 2, mas que possuam risco elevado a mesma;
 
 Enquadram-se como prioridade 3 (azul) os pacientes que apresentem as seguintes situações clínicas:
 
-• Exame para complementação do exame proctológico;
+- Exame para complementação do exame proctológico;
 
 Quadro 3. Critérios Vermelho e Amarelho de Classificação de Exames Eletivos de Endoscopia Digestiva Baixa – Retossigmoidoscopia Flexível
 
@@ -458,7 +459,7 @@ _Texto da figura:_ "Critérios de Classificação de Exames Eletivos de Endoscop
 | - Paciente <50 anos com sangramento retal (excluída doença orificial aparente) ou pesquisa de sangue oculto positiva; <br> - Fístula retovaginal (diagnosticada ou suspeita); <br> - Pacientes com enquadramento para colonoscopia em prioridade 2, mas que possuam risco elevado a mesma; | Verde |
 | - Exame para complementação do exame proctológico; | Azul |
 
-➢ Para a Regulação
+- Para a Regulação
 
 Devido ao diagnóstico situacional crítico da rede SESDF no que tange aos exames eletivos de endoscopia digestiva baixa – colonoscopia e retossigmoidoscopia flexível – o processo de regulação se dará em panorama 3, ou seja, coordenado de forma central pelo Complexo Regulador de Saúde do Distrito Federal.
 
@@ -468,13 +469,13 @@ Observação: Pacientes internados na rede SESDF (vide fluxo 2), mesmo sendo pri
 
 De acordo com o previsto nos fluxos 1 e 2, o Complexo regulador fará a gestão a lista de espera de acordo com os critérios de classificação, tendo ação finalística na marcação de atendimento em “ambulatório de pré-exame”. Para fins de parametrização de agendas, fica estabelecido:
 
-• Colonoscopia: 40 minutos (tempo médio)
+- Colonoscopia: 40 minutos (tempo médio)
 
-• Retossigmoidoscopia flexível: 20 minutos (tempo médio)
+- Retossigmoidoscopia flexível: 20 minutos (tempo médio)
 
 Observação: As unidades hospitalares executantes apresentam suas limitações de recursos humanos (equipe de enfermagem) e materiais (quantidade de colonoscópio, tipo de saneante...), o que consome tempo de trabalho interno entre os exames. Assim, as unidades executantes devem informar ao Complexo Regulador quantas horas efetivas de exames é possível por turno de atendimento.
 
-➢ Códigos SIGTAP relacionados
+- Códigos SIGTAP relacionados
 
 02.09.01.002-9 - COLONOSCOPIA (COLOSCOPIA)
 
@@ -488,7 +489,7 @@ Observação: As unidades hospitalares executantes apresentam suas limitações 
 
 04.07.02.039-0 - RETIRADA DE CORPO ESTRANHO / POLIPOS DO RETO / COLO SIGMOIDE
 
-➢ Para procedimento operacional dos exames de endoscopia digestiva baixa – Colonoscopia e Retossigmoidoscopia flexível.
+- Para procedimento operacional dos exames de endoscopia digestiva baixa – Colonoscopia e Retossigmoidoscopia flexível.
 
 O processo de exame - nas unidades hospitalares executantes - envolve a Gerência Interna de Regulação (GIR), equipe de enfermagem e setor de exame (colonoscopia / retossigmoidoscopia flexível).
 
@@ -496,13 +497,13 @@ Gerência Interna de Regulação (ou seu equivalente)
 
 Ações realizadas pela Gerência Interna de Regulação:
 
-• informar ao Complexo Regulador do Distrito Federal (CRDF) o número de horas de efetivo trabalho (já subtraindo o tempo consumido em trabalho interno) por turno de exame disponibilizado;
+- informar ao Complexo Regulador do Distrito Federal (CRDF) o número de horas de efetivo trabalho (já subtraindo o tempo consumido em trabalho interno) por turno de exame disponibilizado;
 
-• extrair a agenda mensal de pacientes regulados oriunda do SISREG e gerida pelo CRDF;
+- extrair a agenda mensal de pacientes regulados oriunda do SISREG e gerida pelo CRDF;
 
-• agendar os pacientes nas vagas de ambulatório de pré-exame e avisar aos pacientes do agendamento;
+- agendar os pacientes nas vagas de ambulatório de pré-exame e avisar aos pacientes do agendamento;
 
-• notificar ao CRDF interrupção extraordinária do serviço (déficit de pessoal, de material ou de estrutura física).
+- notificar ao CRDF interrupção extraordinária do serviço (déficit de pessoal, de material ou de estrutura física).
 
 Ambulatório de pré-exame
 
@@ -510,17 +511,17 @@ Trata-se de ambulatório não-médico destinado a receber os pacientes agendados
 
 Ações realizada no ambulatório de pré-exame:
 
-• conferir dados do pedido médico (identificação, exame solicitado e indicação);
+- conferir dados do pedido médico (identificação, exame solicitado e indicação);
 
-• verificar se há critérios de exclusão que impossibilitem a realização do exame;
+- verificar se há critérios de exclusão que impossibilitem a realização do exame;
 
-• fornecer e explicar o Termo de Esclarecimento e Responsabilidade (vide Anexo 3);
+- fornecer e explicar o Termo de Esclarecimento e Responsabilidade (vide Anexo 3);
 
-• marcar a data do exame no Trakcare;
+- marcar a data do exame no Trakcare;
 
-• orientar o preparo de cólon a ser realizado;
+- orientar o preparo de cólon a ser realizado;
 
-• entregar as medicações necessárias ao preparo de cólon indicado.
+- entregar as medicações necessárias ao preparo de cólon indicado.
 
 Observação: É recomendável que pacientes idosos ou com dificuldade de compreensão compareçam ao ambulatório de pré-exame acompanhados por pessoas que possam ajudá-lo na execução do preparo de cólon. Vale lembrar que preparo de cólon inadequado pode comprometer a acurácia do exame solicitado ou até mesmo impedir a sua realização.
 
@@ -528,15 +529,15 @@ Setor de exames de Colonoscopia e Retossigmoidoscopia flexível
 
 As unidades executantes dos exames eletivos de endoscopia digestiva baixa - colonoscopia e retossigmoidoscopia deverão observar à legislação sanitária e de segurança vigente: leis, decretos, decretos-leis, medidas provisórias, resoluções do CFM e portarias da Anvisa e do Ministério da Saúde. Além disso devem observar também os seguintes pontos:
 
-• informar a Gerência Interna de Regulação o número de horas de efetivo trabalho por turno de exame, considerando as limitações locais que acarretam gasto de tempo com fluxo interno;
+- informar a Gerência Interna de Regulação o número de horas de efetivo trabalho por turno de exame, considerando as limitações locais que acarretam gasto de tempo com fluxo interno;
 
-• seguir atentamente o fluxo de atendimento aos pacientes internados (fluxo 2);
+- seguir atentamente o fluxo de atendimento aos pacientes internados (fluxo 2);
 
-• adequar a oferta semanal de vagas no ambulatório de pré-exame à capacidade instalada de exames do serviço;
+- adequar a oferta semanal de vagas no ambulatório de pré-exame à capacidade instalada de exames do serviço;
 
-• executar o exame, fornecer laudo físico descritivo ao paciente e incluir laudo no prontuário eletrônico do paciente e fechar a chave do procedimento regulado no SISREGIII;
+- executar o exame, fornecer laudo físico descritivo ao paciente e incluir laudo no prontuário eletrônico do paciente e fechar a chave do procedimento regulado no SISREGIII;
 
-• notificar à Gerência Interna de Regulação interrupção extraordinária do serviço ofertado (déficit de pessoal, de material ou de estrutura física).
+- notificar à Gerência Interna de Regulação interrupção extraordinária do serviço ofertado (déficit de pessoal, de material ou de estrutura física).
 
 Observação: Vale lembrar que as Unidades Básicas de Saúde (UBS), no momento, não utilizam o mesmo sistema de prontuário eletrônico das unidades hospitalares (Trakcare), portanto o laudo por via física é de grande valia.
 
@@ -566,15 +567,15 @@ Não se aplica
 
 ### 9- Benefícios Esperados
 
-• Garantir o acesso aos serviços de saúde de forma adequada baseada na classificação de prioridades;
+- Garantir o acesso aos serviços de saúde de forma adequada baseada na classificação de prioridades;
 
-• Garantir os princípios da eqüidade e da integralidade;
+- Garantir os princípios da eqüidade e da integralidade;
 
-• Diagnosticar, adequar e orientar os fluxos da assistência;
+- Diagnosticar, adequar e orientar os fluxos da assistência;
 
-• Produzir dados para subsidiar as ações de planejamento, controle, avaliação e auditoria em saúde;
+- Produzir dados para subsidiar as ações de planejamento, controle, avaliação e auditoria em saúde;
 
-• Instrumentalizar os médicos reguladores quanto às solicitações de exames eletivos de endoscopia digestiva baixa (colonoscopia e retossigmoidoscopia);
+- Instrumentalizar os médicos reguladores quanto às solicitações de exames eletivos de endoscopia digestiva baixa (colonoscopia e retossigmoidoscopia);
 
 ### 10- Monitorização
 
@@ -622,25 +623,25 @@ Pacientes com parentes de primeiro grau acometidos por CCR ou com suspeita para 
 
 Solicitar colonoscopia aos 40 anos ou 10 anos antes da idade de acometimento do familiar mais jovem, se:
 
-• câncer colorretal ou pólipo adenomatoso avançado ocorreu em familiar de primeiro grau antes dos 60 anos;
+- câncer colorretal ou pólipo adenomatoso avançado ocorreu em familiar de primeiro grau antes dos 60 anos;
 
-• câncer colorretal ou pólipo adenomatoso avançado ocorreu em dois familiares de primeiro grau em qualquer idade;
+- câncer colorretal ou pólipo adenomatoso avançado ocorreu em dois familiares de primeiro grau em qualquer idade;
 
 Solicitar colonoscopia aos 50 anos, se:
 
-• câncer colorretal ou pólipo adenomatoso avançado que ocorreu em familiar de primeiro grau com idade maior que 60 anos;
+- câncer colorretal ou pólipo adenomatoso avançado que ocorreu em familiar de primeiro grau com idade maior que 60 anos;
 
 Suspeita de HNPCC - Critérios de Amsterdam II (presença de todos os critérios):
 
-• três ou mais familiares com neoplasias associadas ao HNPCC (adenocarcinoma colorretal, de endométrio, de intestino delgado ou carcinoma de células uroepitelial);
+- três ou mais familiares com neoplasias associadas ao HNPCC (adenocarcinoma colorretal, de endométrio, de intestino delgado ou carcinoma de células uroepitelial);
 
-• um dos familiares deve ser de primeiro grau;
+- um dos familiares deve ser de primeiro grau;
 
-• dois ou mais gerações sucessivas acometidas;
+- dois ou mais gerações sucessivas acometidas;
 
-• um ou mais familiares foram diagnosticados com câncer colorretal antes dos 50 anos;
+- um ou mais familiares foram diagnosticados com câncer colorretal antes dos 50 anos;
 
-• exclusão de polipose adenomatosa familiar.
+- exclusão de polipose adenomatosa familiar.
 
 ### ANEXO 2 (1,3)
 
@@ -664,7 +665,7 @@ Fonte: AHNEN; MACRAE (2015) (in: PROTOCOLOS DE ENCAMINHAMENTO DA ATENÇÃO BASIC
 
 Os fatores relacionados com maior risco de câncer colorretal (pólipo adenomatoso avançado) são: tamanho do pólipo > 1 cm; padrão histológico viloso e presença de displasia de alto grau.
 
-• ≥ 5 pólipos serráteis proximais ao sigmoide com pelo menos 2 ≥ 10mm; qualquer pólipo serrátil proximal ao sigmoide com história familiar de síndrome de polipose serrátil; > 20 pólipos serráteis de qualquer tamanho no cólon.
+- ≥ 5 pólipos serráteis proximais ao sigmoide com pelo menos 2 ≥ 10mm; qualquer pólipo serrátil proximal ao sigmoide com história familiar de síndrome de polipose serrátil; > 20 pólipos serráteis de qualquer tamanho no cólon.
 
 ### ANEXO 3 -Termo de Esclarecimento e Responsabilidade
 
@@ -686,9 +687,9 @@ Eu entendo que serei submetido a um exame de endoscopia digestiva baixa - COLONO
 
 8. Durante a colonoscopia é utilizada medicação sedativa que pode produzir sonolência pós-exame, reduzir o nível de atenção e os reflexos do paciente por um período de até 12h após a sua administração. Logo, em função desses efeitos, alguns cuidados deverão ser tomados nas 12h seguintes à realização do exame:
 
-• Não de ingerir qualquer tipo de bebida alcoólica (incluindo cerveja), pois poderão potencializar os efeitos dos sedativos administrados durante o exame.
+- Não de ingerir qualquer tipo de bebida alcoólica (incluindo cerveja), pois poderão potencializar os efeitos dos sedativos administrados durante o exame.
 
-• Não realizar tarefas que necessitem atenção ou reflexos como dirigir veículos, praticar atividades físicas, operar máquinas ou ferramentas motorizadas ou perigosas, manipular materiais perfuro-cortantes como tesouras, agulhas, facas e etc.
+- Não realizar tarefas que necessitem atenção ou reflexos como dirigir veículos, praticar atividades físicas, operar máquinas ou ferramentas motorizadas ou perigosas, manipular materiais perfuro-cortantes como tesouras, agulhas, facas e etc.
 
 9. Será fornecido, mediante solicitação, atestado médico ao paciente e ao acompanhante (presente e identificado).
 

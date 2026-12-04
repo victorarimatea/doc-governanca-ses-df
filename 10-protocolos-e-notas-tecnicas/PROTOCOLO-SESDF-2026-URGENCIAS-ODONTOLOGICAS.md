@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 24/07/2026 a 24/07/2028 informada p
 arquivo_original: "PROTOCOLO-SESDF-2026-URGENCIAS-ODONTOLOGICAS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-assistencial-de-urgencias-odontologicas-1-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [saude-bucal, urgencia-e-emergencia, classificacao-de-risco, assistencia-farmaceutica]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 41 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2026-URGENCIAS-ODONTOLOGICAS.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-assistencial-de-urgencias-odontologicas-1-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista do CID-10 separada em um código por linha; itens de lista partidos na quebra de linha ou de página reunidos; subtítulos em negrito itálico separados do texto que os segue; legenda da Figura 1 separada da legenda do Quadro 3; Quadros 3 e 4 (de conduta), que o extrator uniu por terem duas colunas, separados e colocados depois das respectivas legendas, com as fontes no lugar; última linha do Quadro 5 de profilaxia ("Falha na administração prévia"), que passou para a página 18, devolvida à tabela; as duas fichas de indicadores da seção 13 separadas pelo título 13.2; referências partidas na quebra de página reunidas e a referência 3, colada à 2, separada; "cápsu"/"la" (palavra partida pela coluna) e "saud"/"e" (endereço partido na linha) reunidos.
 - **Figuras:** 3 imagens guardadas em `assets/PROTOCOLO-SESDF-2026-URGENCIAS-ODONTOLOGICAS/` (0,2 MB): p010-figura-1.jpeg (Figura 1, fluxograma de conduta por nível de atendimento, em três raias), p017-figura-2.png (Figura 2, diagrama de indicação de antibioticoprofilaxia) e p032-figura-3.png (fórmula da metodologia de cálculo do indicador de educação permanente, que o extrator não guardou por ser pequena e foi guardada à mão). O texto das três foi transcrito por leitura visual logo abaixo de cada imagem. Ficou de fora o brasão do GDF no topo da capa; os quadrados vermelhos com o número da página são desenho, não imagem.
 - **Conferência palavra a palavra:** 11.236 palavras na cópia de trabalho do PDF (sem o rodapé), 38 faltando e 2 sobrando, todas explicadas: 34 são as palavras dos cabeçalhos de tabela repetidos no topo das páginas de continuação, retirados ao unir as tabelas (Quadro 1: "Condição", "Etiologia e Características", "Achados Radiográficos e Exames"; Quadro 2: "Tipo de Lesão", "Evidência Clínica", "Evidência Radiográfica"; Quadro 3: "Condição de Urgência", "Conduta Clínica Recomendada"; Quadro 4: "Tipo de Lesão", "Conduta Clínica"; ficha do indicador: "Indicador", "Taxa de Resolutividade por Tipo de Urgência"); as outras 4 faltando ("cápsu", "la", "saud", "e") correspondem às 2 sobrando ("cápsula", "saude"), palavras partidas reunidas. O texto lido das figuras fica fora da conferência.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 60 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 53 "•", 4 "o" (segundo nível do Word, em Courier), 3 "●". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 11.759 palavras antes e 11.755 depois; a diferença são os 4 "o" de marcador retirados, que não são palavra. O resultado da conferência contra o PDF registrado acima continua valendo para o texto, que não mudou; os 4 "o" de marcador, que já eram explicados ali ou contados como palavra dos dois lados, passam a ser descontados do PDF, como manda a regra da v1.66.0.
 
 ---
 
@@ -252,33 +253,33 @@ Fonte: INTERNATIONAL ASSOCIATION OF DENTAL TRAUMATOLOGY. Guidelines for the mana
 
 ### 6. CRITÉRIOS DE INCLUSÃO
 
-• Alveolite (seca ou úmida): Complicação pós-exodontia caracterizada por dor intensa no alvéolo dental, geralmente manifestada entre o 3º e 4º dia após a extração, com ausência ou perda do coágulo sanguíneo e odor fétido, necessitando intervenção imediata para alívio da dor.
+- Alveolite (seca ou úmida): Complicação pós-exodontia caracterizada por dor intensa no alvéolo dental, geralmente manifestada entre o 3º e 4º dia após a extração, com ausência ou perda do coágulo sanguíneo e odor fétido, necessitando intervenção imediata para alívio da dor.
 
-• Doenças infecciosas/agudas de origem dentária: Condições como abscessos periapicais, pericoronarites (SCHIOCHET et al., 2022; ALVES et al., 2024).
+- Doenças infecciosas/agudas de origem dentária: Condições como abscessos periapicais, pericoronarites (SCHIOCHET et al., 2022; ALVES et al., 2024).
 
-• Deslocamento/luxação de mandíbula da articulação temporomandibular (ATM): Deslocamento da articulação temporomandibular que resulte em impossibilidade de fechamento bucal (boca travada aberta), exigindo redução manual imediata para reposicionamento do côndilo na fossa mandibular.
+- Deslocamento/luxação de mandíbula da articulação temporomandibular (ATM): Deslocamento da articulação temporomandibular que resulte em impossibilidade de fechamento bucal (boca travada aberta), exigindo redução manual imediata para reposicionamento do côndilo na fossa mandibular.
 
-• Dor aguda de origem dentária: Quadros de dor intensa, espontânea e persistente que não respondem a analgésicos sistêmicos, frequentemente associados a pulpites irreversíveis ou abscessos em estágio inicial (LIMA et al., 2023);
+- Dor aguda de origem dentária: Quadros de dor intensa, espontânea e persistente que não respondem a analgésicos sistêmicos, frequentemente associados a pulpites irreversíveis ou abscessos em estágio inicial (LIMA et al., 2023);
 
-• Fratura de dente anterior com comprometimento estético: Situações de fratura em dentes da zona estética que, embora possam não apresentar dor aguda imediata, causam impacto psicossocial significativo e requerem estabilização ou restauração provisória urgente. (PERELMAN et al., 2021).
+- Fratura de dente anterior com comprometimento estético: Situações de fratura em dentes da zona estética que, embora possam não apresentar dor aguda imediata, causam impacto psicossocial significativo e requerem estabilização ou restauração provisória urgente. (PERELMAN et al., 2021).
 
-• Hemorragia: Sangramento pós-operatório ou traumático de intensidade leve a moderada que não comprometa as vias aéreas ou estado hemodinâmico do paciente, mas que necessite de intervenção profissional para controle através de medidas hemostáticas locais (compressão, sutura, agentes hemostáticos).
+- Hemorragia: Sangramento pós-operatório ou traumático de intensidade leve a moderada que não comprometa as vias aéreas ou estado hemodinâmico do paciente, mas que necessite de intervenção profissional para controle através de medidas hemostáticas locais (compressão, sutura, agentes hemostáticos).
 
-• Infecções virais bucais agudas: Gengivoestomatite herpética primária (múltiplas úlceras dolorosas, febre, disfagia, desidratação), herpes labial recorrente extenso com dor incapacitante, herpes zoster bucal com dor neuropática intensa.
+- Infecções virais bucais agudas: Gengivoestomatite herpética primária (múltiplas úlceras dolorosas, febre, disfagia, desidratação), herpes labial recorrente extenso com dor incapacitante, herpes zoster bucal com dor neuropática intensa.
 
-• Traumatismo dentário: Lesões decorrentes de impacto físico que resultem em fraturas coronárias, radiculares, luxações, avulsões ou danos aos tecidos moles peribucais, exigindo manejo imediato para preservação do elemento dental (SILVA LIMA, 2021).
+- Traumatismo dentário: Lesões decorrentes de impacto físico que resultem em fraturas coronárias, radiculares, luxações, avulsões ou danos aos tecidos moles peribucais, exigindo manejo imediato para preservação do elemento dental (SILVA LIMA, 2021).
 
-• Outras urgências odontológicas: Demais condições agudas de origem odontológica que, mediante avaliação profissional, necessitem de atendimento imediato para alívio de sintomas, controle de infecção ou prevenção de agravamento do quadro clínico, não se enquadrando como emergência médica.
+- Outras urgências odontológicas: Demais condições agudas de origem odontológica que, mediante avaliação profissional, necessitem de atendimento imediato para alívio de sintomas, controle de infecção ou prevenção de agravamento do quadro clínico, não se enquadrando como emergência médica.
 
 ### 7. CRITÉRIOS DE EXCLUSÃO
 
-• Lesões de cárie assintomáticas: Presença de cavidades cariosas que não apresentam sintomatologia dolorosa aguda ou sinais de infecção ativa que exijam tratamento imediato.
+- Lesões de cárie assintomáticas: Presença de cavidades cariosas que não apresentam sintomatologia dolorosa aguda ou sinais de infecção ativa que exijam tratamento imediato.
 
-• Processos crônicos não agudizados: Condições odontogênicas ou não (ex: gengivite crônica, periodontite estável, necessidades protéticas eletivas) que não caracterizem urgência ou emergência conforme os protocolos de triagem vigentes. (LIMA et al., 2023).
+- Processos crônicos não agudizados: Condições odontogênicas ou não (ex: gengivite crônica, periodontite estável, necessidades protéticas eletivas) que não caracterizem urgência ou emergência conforme os protocolos de triagem vigentes. (LIMA et al., 2023).
 
-• Procedimentos estéticos puramente eletivos: Tratamentos odontológicos programáveis sem caráter de urgência clínica ou repercussão funcional/psicossocial imediata.
+- Procedimentos estéticos puramente eletivos: Tratamentos odontológicos programáveis sem caráter de urgência clínica ou repercussão funcional/psicossocial imediata.
 
-• Condutas de emergência odontológica
+- Condutas de emergência odontológica
 
 ### 8. CONDUTA
 
@@ -354,35 +355,35 @@ As condutas preventivas em urgências odontológicas referem-se a orientações 
 
 Prevenção Primária (Educação em Saúde Bucal)
 
-• A prevenção primária visa evitar o surgimento de urgências odontológicas através da promoção de saúde bucal e educação da população. As principais orientações incluem (AKSHAYA et al., 2024):
+- A prevenção primária visa evitar o surgimento de urgências odontológicas através da promoção de saúde bucal e educação da população. As principais orientações incluem (AKSHAYA et al., 2024):
 
-• Higiene bucal adequada: Escovar os dentes ao menos duas vezes ao dia com pasta fluoretada, utilizar fio dental diariamente e realizar limpeza da língua. Maior detalhamento poderá consultar as Recomendações para Higiene Bucal na Infância do Ministério da Saúde (https://www.gov.br/saude/pt-br/composicao/saps/brasil-sorridente/diretrizes-clinicas-para-a-aps/diretrizes-abordadas/diretriz-clinica-para-pratica-odontologica-na-atencao-primaria-a-saude-2013-recomendacoes-para-higiene-bucal-na-infancia-versao-estendida/view).
+- Higiene bucal adequada: Escovar os dentes ao menos duas vezes ao dia com pasta fluoretada, utilizar fio dental diariamente e realizar limpeza da língua. Maior detalhamento poderá consultar as Recomendações para Higiene Bucal na Infância do Ministério da Saúde (https://www.gov.br/saude/pt-br/composicao/saps/brasil-sorridente/diretrizes-clinicas-para-a-aps/diretrizes-abordadas/diretriz-clinica-para-pratica-odontologica-na-atencao-primaria-a-saude-2013-recomendacoes-para-higiene-bucal-na-infancia-versao-estendida/view).
 
-• Controle da dieta: Reduzir o consumo de açúcares e alimentos ácidos; evitar alimentos muito duros que possam causar fraturas dentárias.
+- Controle da dieta: Reduzir o consumo de açúcares e alimentos ácidos; evitar alimentos muito duros que possam causar fraturas dentárias.
 
-• Consultas regulares ao dentista: Realizar avaliações odontológicas preventivas para detecção precoce de cáries, doenças periodontais e outras alterações.
+- Consultas regulares ao dentista: Realizar avaliações odontológicas preventivas para detecção precoce de cáries, doenças periodontais e outras alterações.
 
-• Orientação sobre primeiros socorros em trauma dental: Educar pais, professores e cuidadores sobre o manejo imediato de dentes avulsionados (manter em leite ou soro fisiológico e procurar atendimento em até 1 hora). Para maiores informações consultar a Diretriz para Prática Clínica Odontológica na Atenção Primária à Saúde para dentes decíduos (https://bvsms.saude.gov.br/bvs/publicacoes/diretrizes_odontologica_traumatismo_alveolodentarios.p df) e permanentes (https://bvsms.saude.gov.br/bvs/publicacoes/diretriz_pratica_odontologica_aps_traumatismo.pdf)
+- Orientação sobre primeiros socorros em trauma dental: Educar pais, professores e cuidadores sobre o manejo imediato de dentes avulsionados (manter em leite ou soro fisiológico e procurar atendimento em até 1 hora). Para maiores informações consultar a Diretriz para Prática Clínica Odontológica na Atenção Primária à Saúde para dentes decíduos (https://bvsms.saude.gov.br/bvs/publicacoes/diretrizes_odontologica_traumatismo_alveolodentarios.p df) e permanentes (https://bvsms.saude.gov.br/bvs/publicacoes/diretriz_pratica_odontologica_aps_traumatismo.pdf)
 
-• Cessação do tabagismo e uso moderado de álcool: Orientar sobre os riscos aumentados de doenças periodontais, câncer bucal e complicações pós-operatórias. Informações detalhadas no Protocolo Assistencial de Estomatologia Odontológica (https://www.saude.df.gov.br/documents/d/saude/protocolo-assistencial-de-estomatologia-odontologica-pdf) e Diretriz para prática clínica odontológica na APS: Condutas para diagnóstico das desordens potencialmente malignas e do Câncer de boca do Ministério da Saúde (https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/consultas-publicas/2022/consulta-publica-diretriz-para-pratica-clinica-odontologica-na-aps-condutas-para-diagnostico-das-desordens-potencialmente-malignas-e-do-cancer-de-boca/diretrizes-painel-cancer-bucal_08-06-22.pdf)
+- Cessação do tabagismo e uso moderado de álcool: Orientar sobre os riscos aumentados de doenças periodontais, câncer bucal e complicações pós-operatórias. Informações detalhadas no Protocolo Assistencial de Estomatologia Odontológica (https://www.saude.df.gov.br/documents/d/saude/protocolo-assistencial-de-estomatologia-odontologica-pdf) e Diretriz para prática clínica odontológica na APS: Condutas para diagnóstico das desordens potencialmente malignas e do Câncer de boca do Ministério da Saúde (https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/consultas-publicas/2022/consulta-publica-diretriz-para-pratica-clinica-odontologica-na-aps-condutas-para-diagnostico-das-desordens-potencialmente-malignas-e-do-cancer-de-boca/diretrizes-painel-cancer-bucal_08-06-22.pdf)
 
 Prevenção Secundária (Medidas Antecipatórias no Manejo de Urgências)
 
 Nos pacientes que já apresentam urgências odontológicas, as medidas preventivas visam evitar o agravamento do quadro, prevenir complicações sistêmicas e preparar o paciente para o tratamento definitivo. Essas medidas incluem:
 
-• Antibioticoprofilaxia em pacientes de risco: Administrar dose única de antibiótico antes de procedimentos invasivos em pacientes com histórico de endocardite infecciosa, portadores de próteses valvares cardíacas, imunocomprometidos, diabéticos descompensados ou pacientes em diálise (ver Figura 2 e Quadro 5 de Profilaxia Antibiótica).
+- Antibioticoprofilaxia em pacientes de risco: Administrar dose única de antibiótico antes de procedimentos invasivos em pacientes com histórico de endocardite infecciosa, portadores de próteses valvares cardíacas, imunocomprometidos, diabéticos descompensados ou pacientes em diálise (ver Figura 2 e Quadro 5 de Profilaxia Antibiótica).
 
-• Analgesia preventiva: Administrar analgésico via oral antes do atendimento (ex.: dipirona 500-1000 mg, ibuprofeno 400-600 mg ou paracetamol 500-750 mg) para melhor controle da dor pós-procedimento.
+- Analgesia preventiva: Administrar analgésico via oral antes do atendimento (ex.: dipirona 500-1000 mg, ibuprofeno 400-600 mg ou paracetamol 500-750 mg) para melhor controle da dor pós-procedimento.
 
-• Orientação para uso de compressas frias: Instruir o paciente a aplicar bolsa de gelo envolta em pano sobre a face (15-20 minutos a cada 2-3 horas) nas primeiras 24-48 horas após trauma ou cirurgia para reduzir edema.
+- Orientação para uso de compressas frias: Instruir o paciente a aplicar bolsa de gelo envolta em pano sobre a face (15-20 minutos a cada 2-3 horas) nas primeiras 24-48 horas após trauma ou cirurgia para reduzir edema.
 
-• Recomendações dietéticas: Orientar dieta pastosa ou líquida (fria ou morna) nas primeiras 24-48 horas após procedimentos, evitando alimentos duros, quentes ou irritantes; manter hidratação adequada.
+- Recomendações dietéticas: Orientar dieta pastosa ou líquida (fria ou morna) nas primeiras 24-48 horas após procedimentos, evitando alimentos duros, quentes ou irritantes; manter hidratação adequada.
 
-• Instrução de higiene local cuidadosa: Demonstrar técnica de escovação suave com escova de cerdas macias, uso cauteloso de fio dental na área afetada e limpeza da língua.
+- Instrução de higiene local cuidadosa: Demonstrar técnica de escovação suave com escova de cerdas macias, uso cauteloso de fio dental na área afetada e limpeza da língua.
 
-• Orientação sobre sinais de alerta: Informar o paciente sobre sintomas que exigem retorno imediato (febre persistente, edema progressivo, dificuldade de deglutição ou respiração, sangramento excessivo).
+- Orientação sobre sinais de alerta: Informar o paciente sobre sintomas que exigem retorno imediato (febre persistente, edema progressivo, dificuldade de deglutição ou respiração, sangramento excessivo).
 
-• Repouso e limitação de esforço mastigatório: Orientar repouso adequado, evitando esforço mastigatório intenso e atividades físicas vigorosas nas primeiras 48 horas.
+- Repouso e limitação de esforço mastigatório: Orientar repouso adequado, evitando esforço mastigatório intenso e atividades físicas vigorosas nas primeiras 48 horas.
 
 > [Imagem identificada na página 17]
 
@@ -476,21 +477,21 @@ Analgésicos e Anti-inflamatórios (AINEs e Corticosteroides)
 
 Esta classe é a base para o controle da dor e edema nas urgências
 
-• Medicamentos: Incluem Dipirona, Paracetamol, Ibuprofeno, Diclofenaco, Tenoxicam (AINEs) e os corticosteroides Dexametasona e Prednisona. O Tramadol é listado para uso hospitalar em dores mais severas.
+- Medicamentos: Incluem Dipirona, Paracetamol, Ibuprofeno, Diclofenaco, Tenoxicam (AINEs) e os corticosteroides Dexametasona e Prednisona. O Tramadol é listado para uso hospitalar em dores mais severas.
 
-• Particularidade em Dores Refratárias: Em quadros de pulpite, os analgésicos e anti-inflamatórios têm capacidade reduzida e podem não cessar a dor contínua, exigindo intervenção clínica imediata (pulpectomia). No caso de pericoronarite com infecção instalada, a orientação é não utilizar anti-inflamatórios. O uso indiscriminado de AINEs (como Diclofenaco e Tenoxicam) e corticosteroides (Prednisona) além do prazo recomendado aumenta o risco de complicações gástricas e renais.
+- Particularidade em Dores Refratárias: Em quadros de pulpite, os analgésicos e anti-inflamatórios têm capacidade reduzida e podem não cessar a dor contínua, exigindo intervenção clínica imediata (pulpectomia). No caso de pericoronarite com infecção instalada, a orientação é não utilizar anti-inflamatórios. O uso indiscriminado de AINEs (como Diclofenaco e Tenoxicam) e corticosteroides (Prednisona) além do prazo recomendado aumenta o risco de complicações gástricas e renais.
 
-• Eficácia: O tempo médio de uso para controle de sintomas é de 3 a 5 dias (DELBET-DUPAS et al., 2021).
+- Eficácia: O tempo médio de uso para controle de sintomas é de 3 a 5 dias (DELBET-DUPAS et al., 2021).
 
 Antibióticos (Antimicrobianos)
 
 Utilizados quando há disseminação da infecção ou condições sistêmicas associadas.
 
-• Medicamentos: Amoxicilina, Clindamicina, Azitromicina, Cefalexina, Metronidazol e Ampicilina.
+- Medicamentos: Amoxicilina, Clindamicina, Azitromicina, Cefalexina, Metronidazol e Ampicilina.
 
-• Efeitos Sinérgicos e Associações: O protocolo lista as associações de Amoxicilina + Clavulanato de potássio e Ampicilina + Sulbactam. Essas associações são utilizadas para ampliar o espectro de ação contra bactérias produtoras de beta-lactamase.
+- Efeitos Sinérgicos e Associações: O protocolo lista as associações de Amoxicilina + Clavulanato de potássio e Ampicilina + Sulbactam. Essas associações são utilizadas para ampliar o espectro de ação contra bactérias produtoras de beta-lactamase.
 
-• Eficácia: O tratamento dura em média de 3 a 10 dias ou até a remissão total dos sinais e sintomas (WU et al., 2025).
+- Eficácia: O tratamento dura em média de 3 a 10 dias ou até a remissão total dos sinais e sintomas (WU et al., 2025).
 
 ##### 8.3.1. Fármaco(s)
 
@@ -627,9 +628,9 @@ Em urgências odontológicas típicas (pós-exodontias simples, pulpites após i
 
 Critérios de Interrupção
 
-• Ausência de dor espontânea ou à função por 24 horas
+- Ausência de dor espontânea ou à função por 24 horas
 
-• Redução significativa do edema e recuperação da função mastigatória/abertura bucal
+- Redução significativa do edema e recuperação da função mastigatória/abertura bucal
 
 Terapia com Corticosteroides
 
@@ -645,13 +646,13 @@ Sinais de Alerta para Manutenção ou Alteração da Terapia
 
 A interrupção não deve ocorrer se houver (SOARES et al., 2025; SANTOS, 2025):
 
-o Manutenção ou aumento do edema após 48 horas de tratamento
+  - Manutenção ou aumento do edema após 48 horas de tratamento
 
-o Persistência de febre ou surgimento de novos sinais sistêmicos
+  - Persistência de febre ou surgimento de novos sinais sistêmicos
 
-o Dificuldade progressiva de deglutição ou respiração (encaminhamento imediato para nível hospitalar)
+  - Dificuldade progressiva de deglutição ou respiração (encaminhamento imediato para nível hospitalar)
 
-o Persistência de dor intensa que não cede com o protocolo analgésico estabelecido (reavaliar diagnóstico e intervenção clínica)
+  - Persistência de dor intensa que não cede com o protocolo analgésico estabelecido (reavaliar diagnóstico e intervenção clínica)
 
 Terapia Antimicrobiana (Antibióticos)
 
@@ -695,31 +696,31 @@ A restauração da função mastigatória e da estética essencial permite que o
 
 O monitoramento pós-atendimento é uma etapa crítica para garantir a resolução completa do quadro e identificar precocemente possíveis falhas terapêuticas ou recidivas (SCHIOCHET et al., 2022; LIN et al., 2025).
 
-• Integração dos Sistemas de Informação
+- Integração dos Sistemas de Informação
 
 É obrigatório o registro de todos os atendimentos, diagnósticos, procedimentos realizados, prescrições, orientações, encaminhamentos e contrarreferências no prontuário eletrônico institucional. O adequado preenchimento e consulta do prontuário eletrônico visam assegurar a continuidade da informação clínica, a integração entre os diferentes níveis de atenção e a segurança do paciente ao longo da linha de cuidado.
 
-• Orientação para Retorno Imediato
+- Orientação para Retorno Imediato
 
 O paciente deve ser instruído, de forma clara e preferencialmente por escrito, a retornar ao serviço de urgência caso os sintomas (dor, edema, febre) não regridam no prazo esperado ou apresentem agravamento (SCHIOCHET et al., 2022).
 
-• Acompanhamento de Sinais de Alerta
+- Acompanhamento de Sinais de Alerta
 
 Monitorar a evolução de sinais sistêmicos, como trismo persistente, dificuldade de deglutição ou respiração, e prostração, que indicam a necessidade de suporte hospitalar (ALVES et al., 2024).
 
-• Continuidade do Cuidado (Contrarreferência)
+- Continuidade do Cuidado (Contrarreferência)
 
 Após o atendimento de urgência, o paciente deve ser encaminhado para o tratamento na APS ou especialidade correspondente, para que a causa base seja resolvida e evitando novos episódios agudos (THOMPSON et al., 2022; LIN et al., 2025).
 
 ### 11. ACOMPANHAMENTO PÓS-TRATAMENTO
 
-• Após o atendimento de urgência, o paciente deverá ser encaminhado à APS para tratamento da causa de base. O encaminhamento deverá conter, no mínimo, o diagnóstico ou hipótese diagnóstica, os procedimentos realizados, os medicamentos prescritos e a conduta recomendada, assegurando a continuidade do cuidado e a integralidade da assistência. (THOMPSON et al., 2022; LIN et al., 2025).
+- Após o atendimento de urgência, o paciente deverá ser encaminhado à APS para tratamento da causa de base. O encaminhamento deverá conter, no mínimo, o diagnóstico ou hipótese diagnóstica, os procedimentos realizados, os medicamentos prescritos e a conduta recomendada, assegurando a continuidade do cuidado e a integralidade da assistência. (THOMPSON et al., 2022; LIN et al., 2025).
 
-• Consulta de Manutenção/Retorno: Agendamento da primeira consulta programada na UBS deverá ocorrer após o atendimento de urgência para avaliação da cicatrização e início do plano de tratamento integral (ABBOTT, 2021; BOURGUIGNON et al., 2020; INTERNATIONAL ASSOCIATION OF DENTAL TRAUMATOLOGY, 2020)
+- Consulta de Manutenção/Retorno: Agendamento da primeira consulta programada na UBS deverá ocorrer após o atendimento de urgência para avaliação da cicatrização e início do plano de tratamento integral (ABBOTT, 2021; BOURGUIGNON et al., 2020; INTERNATIONAL ASSOCIATION OF DENTAL TRAUMATOLOGY, 2020)
 
-• O acompanhamento de traumas exige um cronograma rigoroso de avaliações clínicas e radiográficas para detectar complicações tardias, como necrose pulpar ou reabsorções radiculares (INTERNATIONAL ASSOCIATION OF DENTAL TRAUMATOLOGY, 2020).
+- O acompanhamento de traumas exige um cronograma rigoroso de avaliações clínicas e radiográficas para detectar complicações tardias, como necrose pulpar ou reabsorções radiculares (INTERNATIONAL ASSOCIATION OF DENTAL TRAUMATOLOGY, 2020).
 
-• Recomenda-se o fortalecimento da Teleodontologia como recurso de apoio matricial na Atenção Primária à Saúde. Reconhece-se que, na urgência odontológica, a resolução imediata é imperativa e nem sempre há disponibilidade de suporte remoto em tempo real. Contudo, o cirurgião-dentista da UBS poderá utilizar canais de Telessaúde para esclarecimento de dúvidas clínicas de forma síncrona ou assíncrona, em momento oportuno, contribuindo para a qualificação do cuidado e o aprimoramento das condutas.
+- Recomenda-se o fortalecimento da Teleodontologia como recurso de apoio matricial na Atenção Primária à Saúde. Reconhece-se que, na urgência odontológica, a resolução imediata é imperativa e nem sempre há disponibilidade de suporte remoto em tempo real. Contudo, o cirurgião-dentista da UBS poderá utilizar canais de Telessaúde para esclarecimento de dúvidas clínicas de forma síncrona ou assíncrona, em momento oportuno, contribuindo para a qualificação do cuidado e o aprimoramento das condutas.
 
 Quadro 6: Acompanhamento de Pós-Trauma Dentário
 
@@ -733,11 +734,11 @@ Fonte: INTERNATIONAL ASSOCIATION OF DENTAL TRAUMATOLOGY, 2020)
 
 Acompanhamento Clínico
 
-• Pós-Drenagem de Abscessos: Reavaliação em 48 a 72 horas para verificar a regressão do edema e decidir sobre a manutenção ou suspensão da antibioticoterapia (ALHUDAITHI et al., 2025).
+- Pós-Drenagem de Abscessos: Reavaliação em 48 a 72 horas para verificar a regressão do edema e decidir sobre a manutenção ou suspensão da antibioticoterapia (ALHUDAITHI et al., 2025).
 
-• Pós-Exodontias e Cirurgias Menores: Retorno em 7 dias para remoção de suturas e avalia-ção da reparação tecidual (ALHUDAITHI et al., 2025).
+- Pós-Exodontias e Cirurgias Menores: Retorno em 7 dias para remoção de suturas e avalia-ção da reparação tecidual (ALHUDAITHI et al., 2025).
 
-• Alveolites: Acompanhamento a cada 48 horas até a remissão total da sintomatologia do-lorosa e início da formação de tecido de granulação no alvéolo (ALHUDAITHI et al., 2025).
+- Alveolites: Acompanhamento a cada 48 horas até a remissão total da sintomatologia do-lorosa e início da formação de tecido de granulação no alvéolo (ALHUDAITHI et al., 2025).
 
 ### 12. TERMO DE CONSENTIMENTO INFORMADO – TCI
 
@@ -875,13 +876,13 @@ _Texto da figura:_ (Npc / Npt) × 100
 
 #### ELABORADORES(AS):
 
-● Conrado Alvares do Nascimento
+- Conrado Alvares do Nascimento
 
-● Rafaela Gallerani
+- Rafaela Gallerani
 
 #### REVISORES(AS):
 
-● Viviane Mendes Pereira Machado
+- Viviane Mendes Pereira Machado
 
 ### APÊNDICE I — CONSENTIMENTO INFORMADO LIVRE E ESCLARECIDO PARA REALIZAÇÃO DE PROCEDIMENTOS DE URGÊNCIAS ODONTOLÓGICAS
 
@@ -895,21 +896,21 @@ Fui informado(a) de que o objetivo do atendimento de urgência é aliviar a dor,
 
 Também fui informado(a) de que todo procedimento odontológico pode apresentar riscos e intercorrências, ainda que sejam pouco frequentes, tais como:
 
-• Dor, inchaço ou desconforto após o procedimento;
+- Dor, inchaço ou desconforto após o procedimento;
 
-• Sangramento;
+- Sangramento;
 
-• Infecção;
+- Infecção;
 
-• Reações alérgicas a medicamentos ou materiais utilizados;
+- Reações alérgicas a medicamentos ou materiais utilizados;
 
-• Fratura de dentes, restaurações ou instrumentos;
+- Fratura de dentes, restaurações ou instrumentos;
 
-• Dormência temporária ou prolongada;
+- Dormência temporária ou prolongada;
 
-• Deglutição ou aspiração acidental de materiais ou instrumentos;
+- Deglutição ou aspiração acidental de materiais ou instrumentos;
 
-• Necessidade de tratamento adicional ou encaminhamento para outro serviço.
+- Necessidade de tratamento adicional ou encaminhamento para outro serviço.
 
 Recebi orientações sobre os cuidados necessários após o atendimento e comprometo-me a segui-las corretamente.
 

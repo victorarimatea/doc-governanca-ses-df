@@ -11,7 +11,7 @@ status_documental: "Vigente — aprovado pela Portaria SES-DF nº 950, de 17/11/
 arquivo_original: "MANUAL-SESDF-2026-FLUXO-ATENDIMENTO-FARMACEUTICO-PREP-PEP-TARV.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-para-o-fluxo-de-atendimento-farmaceutico-nas-profilaxias-pre-exposicao-prep-profilaxia-pos-exp-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [assistencia-farmaceutica, prescricao-e-receituario]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 18 |
 | Nome do Arquivo Original | MANUAL-SESDF-2026-FLUXO-ATENDIMENTO-FARMACEUTICO-PREP-PEP-TARV.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/manual-para-o-fluxo-de-atendimento-farmaceutico-nas-profilaxias-pre-exposicao-prep-profilaxia-pos-exp-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** chamadas de nota dos parágrafos 4 e 5 da Introdução e do parágrafo 3 do item 2, que o extrator deslocou para o começo da linha ou embaralhou com o texto vizinho (o "PEP⁵,⁶,⁷,⁸", o "²⁰" da Nota Técnica nº 3/2023 e o "⁹" da Nota Informativa nº 7/2025, o "¹².¹³,¹⁴" e o "¹⁰˒¹¹˒¹²˒¹³"), recolocadas na posição da página; itens de lista e parágrafos partidos na quebra de linha, reunidos; listas de elaboradores e revisores separadas em um item por pessoa; referências bibliográficas reunidas pela numeração (1 a 20).
 - **Fidelidade:** erros do original mantidos, como "PEPE", "TAV", "FARMACÊUTIC0" (com zero), "TRANSITO", "SISMATERIAIS ;" e a frase final do item 2.8 sem ponto.
 - **Conferência palavra a palavra:** 4.607 palavras no PDF (sem o rodapé retirado), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; o texto do Quadro 1, lido da imagem, fica fora da conferência. Nenhuma faltando e 3 sobrando: o cabeçalho editorial "Item | Página (PDF)" do Sumário.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 15 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 15 "●". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 4.951 palavras antes e 4.951 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -246,19 +247,19 @@ A UBS deve dispor de uma estrutura física mínima compatível com a execução 
 
 A consulta farmacêutica, enquanto componente essencial do cuidado em HIV, deve ser ofertada visando ao acompanhamento clínico e farmacoterapêutico. Assim, recomenda-se nos seguintes casos:
 
-● Início de PrEP;
+- Início de PrEP;
 
-● Início da TARV em Pessoas Vivendo com HIV/AIDS (PVHA), bem como situações de mudança de tratamento, abandono ou retorno ao uso da terapia, com foco no acompanhamento farmacoterapêutico, na avaliação integral da farmacoterapia, na identificação de problemas relacionados ao uso de medicamentos e no apoio qualificado à adesão, observadas as atribuições profissionais e os fluxos assistenciais estabelecidos;
+- Início da TARV em Pessoas Vivendo com HIV/AIDS (PVHA), bem como situações de mudança de tratamento, abandono ou retorno ao uso da terapia, com foco no acompanhamento farmacoterapêutico, na avaliação integral da farmacoterapia, na identificação de problemas relacionados ao uso de medicamentos e no apoio qualificado à adesão, observadas as atribuições profissionais e os fluxos assistenciais estabelecidos;
 
-● Situações em que forem identificadas dificuldades de adesão e compreensão do tratamento, ocorrência de reações adversas ou risco de interações medicamentosas clinicamente relevantes;
+- Situações em que forem identificadas dificuldades de adesão e compreensão do tratamento, ocorrência de reações adversas ou risco de interações medicamentosas clinicamente relevantes;
 
-● Quando o usuário manifestar necessidade e solicitar atendimento farmacêutico, como forma de apoio, esclarecimento de dúvidas ou acompanhamento complementar no cuidado em saúde;
+- Quando o usuário manifestar necessidade e solicitar atendimento farmacêutico, como forma de apoio, esclarecimento de dúvidas ou acompanhamento complementar no cuidado em saúde;
 
-● Apresentação de formulários de solicitação de medicamentos para PEP e TARV e das fichas de atendimento para PrEP que não estejam devidamente preenchidos;
+- Apresentação de formulários de solicitação de medicamentos para PEP e TARV e das fichas de atendimento para PrEP que não estejam devidamente preenchidos;
 
-● Contextos de maior vulnerabilidade social;
+- Contextos de maior vulnerabilidade social;
 
-● Casos de prescrição da PEP e da PrEP pelo farmacêutico.
+- Casos de prescrição da PEP e da PrEP pelo farmacêutico.
 
 Caso seja identificada a necessidade de abordagem clínica complementar, atualização dos formulários de solicitação de medicamentos/fichas de atendimento, realização de testes rápidos, dentre outras ações de intervenção, o usuário poderá ser encaminhado para atendimento em consultório, conforme disponibilidade da equipe de saúde.
 
@@ -282,13 +283,13 @@ O atendimento das prescrições da PEP, PrEP e TARV na APS deve seguir os protoc
 
 Para retirar os medicamentos nas UBS dispensadoras (UDM) e MAT/URE, o usuário precisa apresentar:
 
-● Documento de Identificação original com foto, em formato físico ou nato-digital ou cópia autenticada, salvo para menor de idade ao qual será permitido apresentação de Certidão de Nascimento original;
+- Documento de Identificação original com foto, em formato físico ou nato-digital ou cópia autenticada, salvo para menor de idade ao qual será permitido apresentação de Certidão de Nascimento original;
 
-● Número do Cartão Nacional de Saúde (CNS) e/ou número SES-DF do usuário;
+- Número do Cartão Nacional de Saúde (CNS) e/ou número SES-DF do usuário;
 
-● Para Pessoas privadas de liberdade, pessoas em situação de rua e indígenas que não possuírem documento de identificação terão acesso garantido mediante apresentação do CNS e/ou número SES-DF do usuário.
+- Para Pessoas privadas de liberdade, pessoas em situação de rua e indígenas que não possuírem documento de identificação terão acesso garantido mediante apresentação do CNS e/ou número SES-DF do usuário.
 
-● Formulário de solicitação de medicamentos para PEP e TARV e ficha de atendimento de PrEP, disponível no sistema SICLOM, devidamente preenchido, assinado e carimbado pelo prescritor. Na falta do carimbo, este poderá ser substituído pelo nome legível do profissional por extenso, número de inscrição no Conselho Regional de Classe e sua assinatura.
+- Formulário de solicitação de medicamentos para PEP e TARV e ficha de atendimento de PrEP, disponível no sistema SICLOM, devidamente preenchido, assinado e carimbado pelo prescritor. Na falta do carimbo, este poderá ser substituído pelo nome legível do profissional por extenso, número de inscrição no Conselho Regional de Classe e sua assinatura.
 
 Nos casos de formulário eletrônico, este será válido somente se contiver assinatura eletrônica com Certificado Digital ICP-Brasil, de acordo com a Lei Distrital n° 6.927, de 02 de agosto de 2021.
 
@@ -296,15 +297,15 @@ Tendo em vista que a PEP é uma situação de urgência, a ausência de document
 
 A dispensação/fornecimento dos medicamentos para PEP, PrEP e TARV deverá obedecer às seguintes disposições:
 
-● O registro deve ser efetuado no SICLOM e no SISMATERIAIS ;
+- O registro deve ser efetuado no SICLOM e no SISMATERIAIS ;
 
-● O formulário de solicitação de medicamentos para PEP e TARV e a ficha de atendimento para
+- O formulário de solicitação de medicamentos para PEP e TARV e a ficha de atendimento para
 
 PrEP deverão ser conferidos e permanecer sob guarda da UDM e da URE, para fins de registro e acompanhamento do usuário, durante todo o período de sua validade, que poderá ser de até 180 (cento e oitenta) dias, de acordo com as orientações estabelecidas na Nota Informativa nº 75/2016 – DDAHV/SVS/MS.
 
-● O usuário deve proceder com a assinatura dos formulários ou recibo, para fins de comprovação do recebimento dos medicamentos.
+- O usuário deve proceder com a assinatura dos formulários ou recibo, para fins de comprovação do recebimento dos medicamentos.
 
-● A dispensação da PrEP e TARV deverá ser realizada pelo farmacêutico.
+- A dispensação da PrEP e TARV deverá ser realizada pelo farmacêutico.
 
 A necessidade de realização de consulta prévia à dispensação poderá ser avaliada pelo farmacêutico, considerando as demandas do usuário, a disponibilidade de estrutura no momento da dispensação e a organização da unidade de saúde.
 

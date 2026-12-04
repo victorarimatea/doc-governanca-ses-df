@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência declarada pela CPPAS de 12/02/2026 a 1
 arquivo_original: "PROTOCOLO-SESDF-2026-ATENDIMENTO-SEPSE-PRIMEIRAS-6-HORAS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-do-atendimento-da-sepse-nas-primeiras-6-horas-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [urgencia-e-emergencia, atencao-hospitalar, assistencia-farmaceutica]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 29 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2026-ATENDIMENTO-SEPSE-PRIMEIRAS-6-HORAS.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-do-atendimento-da-sepse-nas-primeiras-6-horas-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** título da capa reunido numa linha; listas de abreviaturas e de códigos CID-10 separadas em uma linha por item; os itens "Hipotensão" e "Oligúria", colados na quebra de página, separados; legendas e fontes de quadros e figuras separadas dos parágrafos vizinhos; lista de elaboradoras separada em um item por pessoa; "Fatores de risco:" do Anexo separado do item anterior; referências bibliográficas reunidas e redivididas pela numeração sequencial (1 a 38), com espaço depois do número, como no PDF.
 - **Fidelidade:** erros do original mantidos, como "Pressão Arterial Médica", "mililítros", "adrenalida", "débito cardíado", "IVde", "frasco-ampla", "fraco 100ml", "tazobactan", "penumococo", "elevaro", "presença de ator de risco", a numeração repetida "8.3.1.2" e a referência 20 com trecho de outra obra colado ("Callejo-Torre F, Eiros Bouza JM, Olaechea.").
 - **Conferência palavra a palavra:** 7.815 palavras no PDF (sem o cabeçalho e o rodapé retirados) e na transcrição (sem marcadores, links de imagem e texto de figura), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; 2 faltando e 1 sobrando: o código "90645/90644" do Quadro 6 está partido em duas linhas na célula do PDF ("90645/9064" e "4") e foi reunido (regra 13 do §WORD), o que conta "9064" e "4" como faltando e "90644" como sobrando. Saem também da contagem do PDF as palavras desenhadas dentro das Figuras 4 e 5 (áreas recortadas das páginas 17 e 19), transcritas como texto da figura.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 28 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 28 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 8.355 palavras antes e 8.355 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -208,19 +209,19 @@ A identificação de pacientes com potencial para sepse será feita inicialmente
 
 O diagnóstico de sepse deve ser estabelecido diante de um dos critérios abaixo:
 
-• Hipotensão (PAS < 90 mmHg ou PAM < 65 mmHg ou queda de PA > 40 mmHg)
+- Hipotensão (PAS < 90 mmHg ou PAM < 65 mmHg ou queda de PA > 40 mmHg)
 
-• Oligúria (≤0,5mL/Kg/h) ou elevação da creatinina (>2mg/dL);
+- Oligúria (≤0,5mL/Kg/h) ou elevação da creatinina (>2mg/dL);
 
-• Relação PaO2/FiO2 < 300 ou necessidade de O2 para manter SpO2 > 90%;
+- Relação PaO2/FiO2 < 300 ou necessidade de O2 para manter SpO2 > 90%;
 
-• Contagem de plaquetas < 100.000/mm³ ou redução de 50% no número de plaquetas em relação ao maior valor registrado nos últimos 3 dias;
+- Contagem de plaquetas < 100.000/mm³ ou redução de 50% no número de plaquetas em relação ao maior valor registrado nos últimos 3 dias;
 
-• Lactato sérico acima de 18 mg/dL ou ≥ 2 mmol/L (valor de referência);
+- Lactato sérico acima de 18 mg/dL ou ≥ 2 mmol/L (valor de referência);
 
-• Rebaixamento do nível de consciência, agitação, delirium;
+- Rebaixamento do nível de consciência, agitação, delirium;
 
-• Aumento significativo de bilirrubinas (>2x o valor de referência)
+- Aumento significativo de bilirrubinas (>2x o valor de referência)
 
 Quadro 1: Escore SOFA (Sequential Organ Failure Assessment).
 
@@ -257,17 +258,17 @@ Fonte: Singer M, Deutschman CS, Seymour CW, Shankar-Hari M, Annane D, Bauer M, e
 
 Pacientes com idade maior ou igual a 14 anos com:
 
-• Presença de disfunção orgânica ou dois critérios de SRIS em pacientes que não se encontram em cuidados paliativos⁶;
+- Presença de disfunção orgânica ou dois critérios de SRIS em pacientes que não se encontram em cuidados paliativos⁶;
 
-• Presença de foco infeccioso suspeito ou confirmado (doenças sem protocolos específicos, como dengue, covid)⁶.
+- Presença de foco infeccioso suspeito ou confirmado (doenças sem protocolos específicos, como dengue, covid)⁶.
 
 ### 7. CRITÉRIOS DE EXCLUSÃO
 
-• Não ter preenchido os critérios de inclusão de sepse ou choque séptico;
+- Não ter preenchido os critérios de inclusão de sepse ou choque séptico;
 
-• Ter menos de 14 anos;
+- Ter menos de 14 anos;
 
-• Pacientes em cuidados paliativos ou com directivas antecipadas contra tratamento invasivo.
+- Pacientes em cuidados paliativos ou com directivas antecipadas contra tratamento invasivo.
 
 ### 8. CONDUTA
 
@@ -330,9 +331,9 @@ Há diversos dispositivos de suplementação de oxigênio, sendo eles de baixo e
 
 Para adultos com choque séptico e necessidade contínua de vasopressores, sugerimos o uso de corticosteroides endovenosos:
 
-• Corticosteroide → Hidrocortisona
+- Corticosteroide → Hidrocortisona
 
-• Dose de Ataque → 50mg, EV, a cada 6h
+- Dose de Ataque → 50mg, EV, a cada 6h
 
 **Metas de transfusão de hemoderivados**
 
@@ -361,17 +362,17 @@ Interpretar com cautela baixos níveis de glicose obtidos por glicemia capilar. 
 
 Recomenda-se:
 
-• Interrogar diabetes em todas as admissões, com relatos do tipo, tratamento, controle e risco para hipoglicemias;
+- Interrogar diabetes em todas as admissões, com relatos do tipo, tratamento, controle e risco para hipoglicemias;
 
-• Dosar a glicemia em todos os pacientes hospitalizados e HbA1c ( hemoglobina glicada);
+- Dosar a glicemia em todos os pacientes hospitalizados e HbA1c ( hemoglobina glicada);
 
-• Hiperglicemia é reconhecida por glicemia de jejum > 140 mg/dL ou aleatoriamente >180 mg/dL; e a hipoglicemia quando há valores <70mg/dL;
+- Hiperglicemia é reconhecida por glicemia de jejum > 140 mg/dL ou aleatoriamente >180 mg/dL; e a hipoglicemia quando há valores <70mg/dL;
 
-• Metas de controle glicêmico intra-hospitalar individualizadas, em geral, glicemia de jejum e pré prandial de 100 a 140 mg/dL, evitando-se glicemias < 110 e > 180 mg/dL;
+- Metas de controle glicêmico intra-hospitalar individualizadas, em geral, glicemia de jejum e pré prandial de 100 a 140 mg/dL, evitando-se glicemias < 110 e > 180 mg/dL;
 
-• No paciente crítico, iniciar insulina EV se glicemia > 180 mg/dL. As metas são de glicemias entre 140 e 180 mg/dL, evitando-se glicemia < 100 mg/dL;
+- No paciente crítico, iniciar insulina EV se glicemia > 180 mg/dL. As metas são de glicemias entre 140 e 180 mg/dL, evitando-se glicemia < 100 mg/dL;
 
-• Sempre observar as condições clínicas para decidir se mantém ou não a insulina³⁵.
+- Sempre observar as condições clínicas para decidir se mantém ou não a insulina³⁵.
 
 **Nutrição**
 
@@ -530,11 +531,11 @@ A terapia inotrópica pode ser usada em pacientes com hipoperfusão persistente 
 
 ###### 8.3.1.3.1 Profilaxia de trombose venosa profunda (TVP)
 
-• Caso não existam contraindicações, como sangramento ativo ou plaquetopenia, iniciar a profilaxia de forma farmacológica com heparina não fracionada (5.000 UI SC a cada 8 horas) ou heparina de baixo peso molecular, como a enoxaparina (40 mg SC uma vez ao dia)⁷.
+- Caso não existam contraindicações, como sangramento ativo ou plaquetopenia, iniciar a profilaxia de forma farmacológica com heparina não fracionada (5.000 UI SC a cada 8 horas) ou heparina de baixo peso molecular, como a enoxaparina (40 mg SC uma vez ao dia)⁷.
 
 ###### 8.3.1.3.2 Profilaxia de úlcera de estresse
 
-• Indicada para pacientes críticos sob ventilação mecânica prolongada (>48h) ou com coagulopatia, sendo realizada com inibidores de bomba de prótons (ex: omeprazol ou pantoprazol) ou bloqueadores H2, preferencialmente por via enteral. Os medicamentos devem ser suspensos assim que os fatores de risco não estiverem mais presentes⁷.
+- Indicada para pacientes críticos sob ventilação mecânica prolongada (>48h) ou com coagulopatia, sendo realizada com inibidores de bomba de prótons (ex: omeprazol ou pantoprazol) ou bloqueadores H2, preferencialmente por via enteral. Os medicamentos devem ser suspensos assim que os fatores de risco não estiverem mais presentes⁷.
 
 ###### 8.3.1.2. Agentes vasoativos
 
@@ -783,17 +784,17 @@ A efetividade do referido protocolo será avaliada pelos índices de sobrevida, 
 
 #### ELABORADORES(AS):
 
-• Denise Peres de Mendonça - RTD Titular de Clínica Médica
+- Denise Peres de Mendonça - RTD Titular de Clínica Médica
 
-• Fernanda Paglia Duran - RTD Colaboradora de Clínica Médica
+- Fernanda Paglia Duran - RTD Colaboradora de Clínica Médica
 
-• Marcella Gomes Lopes Cruz – RTD Colaboradora de Clínica Médica
+- Marcella Gomes Lopes Cruz – RTD Colaboradora de Clínica Médica
 
-• Mariane Pires Vaz de Mello – RTD titular de Emergência
+- Mariane Pires Vaz de Mello – RTD titular de Emergência
 
-• Emanuelle Ferreira Pereira Lustosa – Gerente de Serviços de Internação
+- Emanuelle Ferreira Pereira Lustosa – Gerente de Serviços de Internação
 
-• Raquel Mesquita Henriques da Silva Ferrugem Alves - Diretora de Serviços de Internação
+- Raquel Mesquita Henriques da Silva Ferrugem Alves - Diretora de Serviços de Internação
 
 ### ANEXOS
 

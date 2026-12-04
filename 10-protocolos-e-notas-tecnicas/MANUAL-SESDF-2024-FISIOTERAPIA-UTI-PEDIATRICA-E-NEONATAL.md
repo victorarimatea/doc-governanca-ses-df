@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência declarada pela CPPAS de 07/11/2024 a 0
 arquivo_original: "MANUAL-SESDF-2024-FISIOTERAPIA-UTI-PEDIATRICA-E-NEONATAL.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/f5f58cf9-4174-6b32-eb31-2b4c4a6ccf10"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [reabilitacao-e-fisioterapia, terapia-intensiva, saude-da-crianca-e-do-adolescente, atencao-materna-e-infantil]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 24 |
 | Nome do Arquivo Original | MANUAL-SESDF-2024-FISIOTERAPIA-UTI-PEDIATRICA-E-NEONATAL.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/f5f58cf9-4174-6b32-eb31-2b4c4a6ccf10 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista de abreviaturas separada em uma linha por sigla; título 2.1.3 marcado (em negrito no PDF, com hífen colado ao número); legenda do Quadro 1 separada do parágrafo seguinte; chamada de nota "20-29" da legenda da Tabela 1 posta em sobrescrito; referências bibliográficas quebradas em várias linhas reunidas em um parágrafo por referência; rodapé da página 21 separado do título do Anexo 2.
 - **Fidelidade:** erros do original mantidos, como "CONTEXTO PRETENTIDO", "Núcelo de Saúde Funcional", "Unidade de medica", "multidiciplinar", "expanção" e "UIT Pediátrica"; a capa diz "Manual Assistencial" e o título do site, "Normas e Rotinas Fisioterapêuticas nas UTI Pediátrica e Neonatal".
 - **Conferência palavra a palavra:** 4.357 palavras no PDF (sem o cabeçalho e o rodapé retirados) e na transcrição (sem marcadores, links de imagem e texto de figura), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 47 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo, "    - " no terceiro): 29 "●", 11 "▪", 7 "○". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 5.357 palavras antes e 5.357 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -182,45 +183,45 @@ Da mesma maneira como acontece no centros mais desenvolvidos, no Brasil, os avan
 
 Serão seguidas as resoluções normativas relacionadas à atuação da fisioterapia em UTI: Resolução RDC nº 07, de 24 de fevereiro de 2010 – ANVISA, Ministério da Saúde e Portaria nº 930, de 10 de maio de 2012.⁶,¹⁰
 
-● Quantitativo de 01 fisioterapeuta para cada 10 leitos ou fração em UTI Pediátrica e UTI Neonatal e 1 fisioterapeuta para cada 15 leitos ou fração em Unidades de Cuidados Intermediários Neonatal – UCI Neonatal.
+- Quantitativo de 01 fisioterapeuta para cada 10 leitos ou fração em UTI Pediátrica e UTI Neonatal e 1 fisioterapeuta para cada 15 leitos ou fração em Unidades de Cuidados Intermediários Neonatal – UCI Neonatal.
 
-● Horário de cobertura da equipe de fisioterapia de 24 horas/dia.
+- Horário de cobertura da equipe de fisioterapia de 24 horas/dia.
 
 ##### 2.1.1 – Referência Técnica Assistencial (RTA) Fisioterapeuta :
 
 Designa-se um Fisioterapeuta RTA indicado pela Chefia do Núcleo ou do serviço de Saúde Funcional (NSF) e suas atribuições são:
 
-● Desempenhar suas funções assistenciais e gerenciais;
+- Desempenhar suas funções assistenciais e gerenciais;
 
-● Fazer cumprir este Manual de Normas, Rotinas, Procedimento e Protocolos;
+- Fazer cumprir este Manual de Normas, Rotinas, Procedimento e Protocolos;
 
-● Desenvolver a sua equipe com o objetivo de garantir assistência integral e de qualidade aos pacientes internados na unidade;
+- Desenvolver a sua equipe com o objetivo de garantir assistência integral e de qualidade aos pacientes internados na unidade;
 
-● Mensurar e acompanhar os resultados assistenciais através de Indicadores de qualidade e produtividade relacionados com a assistência de fisioterapia; Opinar, direcionar a confecção das escalas juntamente com a chefia do Serviço ou do Núcleo. Respeitando a particularidade de cada regional podendo ser feita somente pela Chefia;
+- Mensurar e acompanhar os resultados assistenciais através de Indicadores de qualidade e produtividade relacionados com a assistência de fisioterapia; Opinar, direcionar a confecção das escalas juntamente com a chefia do Serviço ou do Núcleo. Respeitando a particularidade de cada regional podendo ser feita somente pela Chefia;
 
-● Representar a equipe de fisioterapia nas discussões com as outras equipes multidisciplinares;
+- Representar a equipe de fisioterapia nas discussões com as outras equipes multidisciplinares;
 
-● Incentivar atualizações científicas e educação continuada;
+- Incentivar atualizações científicas e educação continuada;
 
-● Gerar feedback para a chefia do Núcleo ou do Serviço de Saúde Funcional a respeito deste documento e outros assuntos.
+- Gerar feedback para a chefia do Núcleo ou do Serviço de Saúde Funcional a respeito deste documento e outros assuntos.
 
 ##### 2.1.2 – Fisioterapeuta Rotineiro:
 
 Designa-se um Fisioterapeuta Rotineiro por unidade, indicado pelo RTA Fisioterapeuta, e suas atribuições são:
 
-● Desempenhar suas funções assistenciais e de coleta de dados para indicadores de qualidade e produtividade;
+- Desempenhar suas funções assistenciais e de coleta de dados para indicadores de qualidade e produtividade;
 
-● Realizar plantões diários em forma de escala horizontal;
+- Realizar plantões diários em forma de escala horizontal;
 
-● Receber o plantão, discutir e definir juntamente com a equipe multidisciplinar o plano terapêutico para cada paciente;
+- Receber o plantão, discutir e definir juntamente com a equipe multidisciplinar o plano terapêutico para cada paciente;
 
-● Realizar os atendimentos de fisioterapia nos pacientes internados de acordo com as prioridades;
+- Realizar os atendimentos de fisioterapia nos pacientes internados de acordo com as prioridades;
 
-● Reportar-se ao Coordenador sobre eventuais intercorrências, problemas assistenciais ou administrativos;
+- Reportar-se ao Coordenador sobre eventuais intercorrências, problemas assistenciais ou administrativos;
 
-● Auxiliar o coordenador com o preenchimento das fichas de monitorização e indicadores;
+- Auxiliar o coordenador com o preenchimento das fichas de monitorização e indicadores;
 
-● Guiar os demais fisioterapeutas da unidade quanto às condutas diárias para com os pacientes.
+- Guiar os demais fisioterapeutas da unidade quanto às condutas diárias para com os pacientes.
 
 * Pode haver acúmulo de RTA e de Rotineiro dependendo da realidade, dimensionamento e característica de cada Regional. A Chefia da Fisioterapia e a Direção da Regional discutirão a liberação de vinte (20) horas assistenciais para o RTA realizar, no hospital, suas funções.
 
@@ -236,27 +237,27 @@ A passagem de plantão realizar-se-á entre os períodos:
 
 O fisioterapeuta plantonista seguirá a seguinte rotina:
 
-▪ Recebimento do plantão;
+- Recebimento do plantão;
 
-▪ Divisão dos fisioterapeutas entre as unidades e divisão dos pacientes;
+- Divisão dos fisioterapeutas entre as unidades e divisão dos pacientes;
 
-▪ Interar-se dos casos dos pacientes, checando admissão, óbito, número de pacientes internados e número de pacientes em ventilação mecânica;
+- Interar-se dos casos dos pacientes, checando admissão, óbito, número de pacientes internados e número de pacientes em ventilação mecânica;
 
-▪ Checar exames complementares (gasometria arterial, hemograma, raios-X, tomografia, ressonância, entre outros);
+- Checar exames complementares (gasometria arterial, hemograma, raios-X, tomografia, ressonância, entre outros);
 
-▪ Realizar o atendimento fisioterapêutico considerando as prioridades e condutas planejadas;
+- Realizar o atendimento fisioterapêutico considerando as prioridades e condutas planejadas;
 
-▪ Monitorização respiratória em Ventilação Mecânica Invasiva e Ventilação espontânea;
+- Monitorização respiratória em Ventilação Mecânica Invasiva e Ventilação espontânea;
 
-▪ Verificar juntamente com a equipe de enfermagem a necessidade de realização de atividades compartilhadas (montagem de ventilador, troca de filtro HME, verificação de cuff, etc);
+- Verificar juntamente com a equipe de enfermagem a necessidade de realização de atividades compartilhadas (montagem de ventilador, troca de filtro HME, verificação de cuff, etc);
 
-▪ Visita Multidisciplinar, quando houver;
+- Visita Multidisciplinar, quando houver;
 
-▪ Evolução dos pacientes atendidos, prescrever e executar procedimentos no Trackcare;
+- Evolução dos pacientes atendidos, prescrever e executar procedimentos no Trackcare;
 
-▪ Discussão de caso clínico;
+- Discussão de caso clínico;
 
-▪ Passagem de plantão.
+- Passagem de plantão.
 
 A Fisioterapia consiste em um conjunto de ações realizadas pelo fisioterapeuta que estimulam funções motoras, maximizando a força muscular, potencializando os sistemas cardiopulmonar, neuromuscular e osteomioarticular, minimizando a perda de habilidades funcionais e, assim, reduzindo o tempo de internação na UTI¹¹,¹²,¹³. É iniciada no momento da internação, dentro dos limites fisiopatológicos.
 
@@ -287,45 +288,45 @@ Quadro 1 – Functional Status Scale
 
 Para auxílio na execução das condutas fisioterapêuticas, as unidades hospitalares deverão ter em sua documentação interna os Procedimentos Operacionais Padrão (POP) que consistem em um conjunto de instruções escritas que documentam uma rotina ou atividade repetitiva dentro de uma organização. Esse documento deve conter ações programáticas e técnicas sendo específicos para cada organização, são eles, minimamente:
 
-● Admissão RN na Uti Neonatal
+- Admissão RN na Uti Neonatal
 
-● Admissão Uti Pediátrica
+- Admissão Uti Pediátrica
 
-● Fisioterapia Motora
+- Fisioterapia Motora
 
-○ Posicionamento Funcional
+  - Posicionamento Funcional
 
-○ Estimulação Precoce
+  - Estimulação Precoce
 
-○ Mobilização Precoce
+  - Mobilização Precoce
 
-● Fisioterapia Respiratória
+- Fisioterapia Respiratória
 
-○ Terapia de Higiene Brônquica
+  - Terapia de Higiene Brônquica
 
-○ Terapia de expanção pulmonar
+  - Terapia de expanção pulmonar
 
-● Oxigenoterapia
+- Oxigenoterapia
 
-● Ventilação Mecânica Invasiva (VMI): ○ Desmame da Ventilação Mecânica ○ Preditivos de extubação
+- Ventilação Mecânica Invasiva (VMI): ○ Desmame da Ventilação Mecânica ○ Preditivos de extubação
 
-● Ventilação Mecânica Não Invasiva (VNI)
+- Ventilação Mecânica Não Invasiva (VNI)
 
-○ CPAP
+  - CPAP
 
-○ BIPAP
+  - BIPAP
 
-● Cpap Nasal Em Selo D’agua
+- Cpap Nasal Em Selo D’agua
 
-● Manejo Dor No RN
+- Manejo Dor No RN
 
-● Transporte Intra-Hospitalar
+- Transporte Intra-Hospitalar
 
-● Óxido Nítrico (NO)
+- Óxido Nítrico (NO)
 
-● Ventilação de alta frequência (VAOF)
+- Ventilação de alta frequência (VAOF)
 
-● Cateter Nasal De Alto Fluxo (CNAF)
+- Cateter Nasal De Alto Fluxo (CNAF)
 
 Será realizado colóquio anual com os RTA e representantes das Unidades envolvidas, para apresentação de dados e compartilhar experiências.
 

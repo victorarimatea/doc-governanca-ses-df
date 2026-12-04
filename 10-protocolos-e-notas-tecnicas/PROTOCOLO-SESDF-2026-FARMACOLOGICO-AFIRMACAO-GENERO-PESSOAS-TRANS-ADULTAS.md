@@ -11,7 +11,7 @@ status_documental: "Vigente — aprovado pela Portaria SES-DF nº 784, de 22/09/
 arquivo_original: "PROTOCOLO-SESDF-2026-FARMACOLOGICO-AFIRMACAO-GENERO-PESSOAS-TRANS-ADULTAS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-assistencial-farmacologico-para-afirmacao-de-genero-de-pessoas-trans-adultas-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [direitos-dos-usuarios-e-equidade, assistencia-farmaceutica, prescricao-e-receituario]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 34 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2026-FARMACOLOGICO-AFIRMACAO-GENERO-PESSOAS-TRANS-ADULTAS.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-assistencial-farmacologico-para-afirmacao-de-genero-de-pessoas-trans-adultas-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -64,6 +64,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** itens de lista e parágrafos partidos na quebra de linha reunidos; o critério de exclusão sobre testosterona, colado ao anterior, separado; as alíneas "a." e "b." dos critérios de suspensão nos Anexos, coladas, separadas; no Anexo II, "Estou ciente, ainda, … arbitrário." e "Entendo que…" em parágrafos próprios, como na p. 33; o título do Anexo II separado do "Eu, nome social"; a referência 28, partida em dois parágrafos, reunida.
 - **Fidelidade:** erros e inconsistências do original mantidos, como "Condificação", "atendimetno", "libedade", "Atenção Primaria", "Health Health", "trocater via", "Monitorar potência", "Pele final", "atenção especializadas", "Trackare", "Harmonização em Homens Trans" (e "Hormonização" no subtítulo b), a referência 25 truncada em "Fundam", a metodologia que anuncia 30 referências para uma lista de 29 e as chamadas ²⁹ e ³⁰ que não correspondem à numeração da lista (CIAP-2 é a 28 e o Caderno LGBTQIA+ é a 29).
 - **Conferência palavra a palavra:** 10.431 palavras no PDF (sem o rodapé retirado), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; 28 faltando e 3 sobrando. As 28 faltando são os cabeçalhos de tabela repetidos nas páginas de continuação (Quadro 5: "Composição Apresentação Dose Posologia Via Indicação"; Quadro 6: "Uso de Estrogênio" e "Uso de Testosterona"; Quadro 7: "Fase/Momento", "Avaliação Clínica e Física" e "Avaliação Laboratorial e Complementar"; Quadro 8: "Achado/intercorrência" e "Conduta a ser prevista"); as 3 sobrando são o cabeçalho editorial "Item | Página (PDF)" do Sumário.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 28 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo, "    - " no terceiro): 23 "▪", 5 "●". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 12.960 palavras antes e 12.960 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -306,21 +307,21 @@ Quanto aos pacientes em situação prisional que desejarem iniciar o tratamento,
 
 ### 6. CRITÉRIOS DE INCLUSÃO
 
-▪ Pessoa com idade igual ou superior a 18 anos com demanda expressa para início de hormonização como parte de seu projeto de vida e identidade de gênero;
+- Pessoa com idade igual ou superior a 18 anos com demanda expressa para início de hormonização como parte de seu projeto de vida e identidade de gênero;
 
-▪ Comprovação de acompanhamento psiquiátrico e endocrinológico por, no mínimo, um ano antes do início do tratamento, mediante apresentação de relatório circunstanciado, conforme estabelecido na Resolução CFM nº 2.427/2025¹⁴;
+- Comprovação de acompanhamento psiquiátrico e endocrinológico por, no mínimo, um ano antes do início do tratamento, mediante apresentação de relatório circunstanciado, conforme estabelecido na Resolução CFM nº 2.427/2025¹⁴;
 
-▪ Comprovação de avaliação cardiovascular e metabólica com parecer médico favorável antes do início do tratamento conforme Resolução CFM nº 2.427/2025¹⁴.
+- Comprovação de avaliação cardiovascular e metabólica com parecer médico favorável antes do início do tratamento conforme Resolução CFM nº 2.427/2025¹⁴.
 
 ### 7. CRITÉRIOS DE EXCLUSÃO
 
-▪ Pessoa com idade inferior a 18 anos;
+- Pessoa com idade inferior a 18 anos;
 
-▪ Presença de doença intercorrente, prévia e/ou que se desenvolveu em decorrência da hormonização e que contraindique o uso de estrogênio, tais como: doença cardiovascular isquêmica instável, tromboembolismo (para as formulações orais), doença cerebrovascular, tumores estrogênio sensíveis, doença hepática crônica em estágio final ou hipersensibilidade a qualquer componente da formulação; ▪ Presença de doença intercorrente, prévia e/ou que se desenvolveu em decorrência da hormonização e que contraindique o uso de testosterona, tais como: tumores androgênio sensíveis, doença cardiovascular isquêmica instável, câncer endometrial ativo ou hipersensibilidade a qualquer componente da formulação⁸,¹⁷;
+- Presença de doença intercorrente, prévia e/ou que se desenvolveu em decorrência da hormonização e que contraindique o uso de estrogênio, tais como: doença cardiovascular isquêmica instável, tromboembolismo (para as formulações orais), doença cerebrovascular, tumores estrogênio sensíveis, doença hepática crônica em estágio final ou hipersensibilidade a qualquer componente da formulação; ▪ Presença de doença intercorrente, prévia e/ou que se desenvolveu em decorrência da hormonização e que contraindique o uso de testosterona, tais como: tumores androgênio sensíveis, doença cardiovascular isquêmica instável, câncer endometrial ativo ou hipersensibilidade a qualquer componente da formulação⁸,¹⁷;
 
-▪ Gravidez e lactação devido ao risco de androgenização fetal (contraindicação temporária);
+- Gravidez e lactação devido ao risco de androgenização fetal (contraindicação temporária);
 
-▪ Pessoas em crise de saúde mental ou risco de suicídio sem acompanhamento por equipe de saúde (contraindicação temporária).
+- Pessoas em crise de saúde mental ou risco de suicídio sem acompanhamento por equipe de saúde (contraindicação temporária).
 
 Observação: As crianças serão acompanhadas pelo serviço de endocrinologia do Hospital de Base do Distrito Federal (HBDF) e os adolescentes (12 a 17 anos, 11 meses e 29 dias) serão atendidos no Adolescentro, em preparação para seguimento no Ambulatório, ao completarem 18 anos de idade.
 
@@ -385,33 +386,33 @@ Contraindicações por Fármaco⁹,¹⁵,¹⁷,¹⁹:
 
 Esquemas com Estrogênios:
 
-▪ Doença cardiovascular isquêmica instável ou cerebrovascular aguda.
+- Doença cardiovascular isquêmica instável ou cerebrovascular aguda.
 
-▪ Tumores estrogênio-sensíveis.
+- Tumores estrogênio-sensíveis.
 
-▪ Doença hepática crônica em estágio terminal.
+- Doença hepática crônica em estágio terminal.
 
-▪ Hipersensibilidade a qualquer componente da formulação.
+- Hipersensibilidade a qualquer componente da formulação.
 
-▪ Tromboembolismo venoso ou arterial ativo/agudo, trombofilia grave não tratada ou coagulopatia descompensada, contraindicação absoluta;
+- Tromboembolismo venoso ou arterial ativo/agudo, trombofilia grave não tratada ou coagulopatia descompensada, contraindicação absoluta;
 
-▪ Histórico pessoal de tromboembolismo venoso (TEV prévio), contraindicação relativa, tal condição exige avaliação hematológica especializada e restrição mandatória à via transdérmica em baixas doses.
+- Histórico pessoal de tromboembolismo venoso (TEV prévio), contraindicação relativa, tal condição exige avaliação hematológica especializada e restrição mandatória à via transdérmica em baixas doses.
 
 Esquemas com Testosterona:
 
-▪ Tumores androgênio-sensíveis.
+- Tumores androgênio-sensíveis.
 
-▪ Risco de aromatização periférica de testosterona em estrogênio.
+- Risco de aromatização periférica de testosterona em estrogênio.
 
-▪ Doença cardiovascular isquêmica instável.
+- Doença cardiovascular isquêmica instável.
 
-▪ Eritrocitose não investigada ou não controlada (hematócrito basal > 50% antes da introdução da terapia).
+- Eritrocitose não investigada ou não controlada (hematócrito basal > 50% antes da introdução da terapia).
 
-▪ Hipersensibilidade a qualquer componente da formulação (ex: óleo de amendoim ou rícino usados no veículo).
+- Hipersensibilidade a qualquer componente da formulação (ex: óleo de amendoim ou rícino usados no veículo).
 
 Antiandrógenos:
 
-▪ Disfunção hepática severa ou meningioma (especificamente para acetato de ciproterona).
+- Disfunção hepática severa ou meningioma (especificamente para acetato de ciproterona).
 
 Tabela 1: Medicamentos relacionados no protocolo, conforme Relação de Medicamentos padronizados na SES-DF (REME).
 
@@ -482,13 +483,13 @@ a. Continuidade e Segurança: A manutenção da TH fundamenta-se na análise ind
 
 b. Manejo de Ausências e Perda de Seguimento (Não Punitivo): Diferente da lógica de suspensão automática por faltas, o protocolo adota a estratégia de Redução de Danos:
 
-▪ Busca Ativa: A ausência a consultas ou a não realização de exames não configura, por si só, descumprimento passível de alta ou interrupção do cuidado. Nessas situações, deve ser realizada busca ativa pela equipe de referência, com participação da Atenção Primária à Saúde (APS), considerando seu papel como porta de entrada e ponto de vinculação e coordenação do cuidado na Rede de Atenção à Saúde. A busca ativa deve ter como objetivo identificar possíveis barreiras de acesso e permanência no cuidado, incluindo aspectos econômicos, sociais, geográficos, organizacionais ou relacionados à discriminação, bem como avaliar a necessidade de adequação do plano de cuidado e reorganização do seguimento. A abordagem deve ser pautada pelo acolhimento, respeito à autonomia e às necessidades da pessoa, de modo a favorecer a continuidade e a integralidade do cuidado.
+- Busca Ativa: A ausência a consultas ou a não realização de exames não configura, por si só, descumprimento passível de alta ou interrupção do cuidado. Nessas situações, deve ser realizada busca ativa pela equipe de referência, com participação da Atenção Primária à Saúde (APS), considerando seu papel como porta de entrada e ponto de vinculação e coordenação do cuidado na Rede de Atenção à Saúde. A busca ativa deve ter como objetivo identificar possíveis barreiras de acesso e permanência no cuidado, incluindo aspectos econômicos, sociais, geográficos, organizacionais ou relacionados à discriminação, bem como avaliar a necessidade de adequação do plano de cuidado e reorganização do seguimento. A abordagem deve ser pautada pelo acolhimento, respeito à autonomia e às necessidades da pessoa, de modo a favorecer a continuidade e a integralidade do cuidado.
 
-▪ Avaliação de Risco: A interrupção da terapia não deverá ocorrer automaticamente. O médico assistente deve avaliar o risco da manutenção sem monitorização versus o risco da suspensão abrupta (que pode gerar sofrimento psíquico intenso e sintomas de hipogonadismo).
+- Avaliação de Risco: A interrupção da terapia não deverá ocorrer automaticamente. O médico assistente deve avaliar o risco da manutenção sem monitorização versus o risco da suspensão abrupta (que pode gerar sofrimento psíquico intenso e sintomas de hipogonadismo).
 
-▪ Plano de Transição: Caso a suspensão seja clinicamente inevitável, deve-se elaborar um plano de transição e segurança para a retirada dos medicamentos, minimizando danos físicos e emocionais.
+- Plano de Transição: Caso a suspensão seja clinicamente inevitável, deve-se elaborar um plano de transição e segurança para a retirada dos medicamentos, minimizando danos físicos e emocionais.
 
-▪ Atenção Especial Pós-Gonadectomia: Em pessoas submetidas à gonadectomia (orquiectomia ou ooforectomia), a suspensão da terapia hormonal exige cautela extrema, pois a ausência de hormônios sexuais exógenos levará ao hipogonadismo, com risco imediato de perda de densidade mineral óssea e sintomas climatéricos. Nestes casos, a manutenção de doses mínimas de reposição deve ser priorizada para preservação da saúde óssea e metabólica².
+- Atenção Especial Pós-Gonadectomia: Em pessoas submetidas à gonadectomia (orquiectomia ou ooforectomia), a suspensão da terapia hormonal exige cautela extrema, pois a ausência de hormônios sexuais exógenos levará ao hipogonadismo, com risco imediato de perda de densidade mineral óssea e sintomas climatéricos. Nestes casos, a manutenção de doses mínimas de reposição deve ser priorizada para preservação da saúde óssea e metabólica².
 
 Quadro 6 - Riscos associados à hormonização
 
@@ -695,17 +696,17 @@ A regulação, o controle e a avaliação deste protocolo são de responsabilida
 
 #### ELABORADORES(AS):
 
-● Giani Silvana Schwengber Cezimbra - Médica Ginecologista
+- Giani Silvana Schwengber Cezimbra - Médica Ginecologista
 
-● Luiz Fernando Severo Marques - Médico de Família e Comunidade
+- Luiz Fernando Severo Marques - Médico de Família e Comunidade
 
-● Márcio Garrison Dytz - Médico Endocrinologista - SES/ SRSCE/ DIRASE/ CEDIN / NAMB
+- Márcio Garrison Dytz - Médico Endocrinologista - SES/ SRSCE/ DIRASE/ CEDIN / NAMB
 
-● Tatiana Nardoni Aragão - Psicóloga
+- Tatiana Nardoni Aragão - Psicóloga
 
 #### REVISORES(AS):
 
-● Diretoria de Atenção Secundária e Integração dos Serviços - DASIS.
+- Diretoria de Atenção Secundária e Integração dos Serviços - DASIS.
 
 ### ANEXO I
 

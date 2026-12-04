@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência declarada pela CPPAS de 19/11/2025 a 1
 arquivo_original: "PROTOCOLO-SESDF-2025-REGULACAO-ACESSO-EXAMES-CINTILOGRAFIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-acesso-ao-exame-de-cintilografia-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, apoio-diagnostico]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 40 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-REGULACAO-ACESSO-EXAMES-CINTILOGRAFIA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-de-acesso-ao-exame-de-cintilografia-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -64,6 +64,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** lista de abreviaturas separada em uma linha por sigla; frases e itens partidos na quebra de linha ou de página reunidos (ex.: "(mínimo 3 projeções):", "átrio-ventricular", "IAM recente"); "Fonte: Elaboração própria" separada do item seguinte; numerador e denominador do indicador 10.2 separados por ` <br> `; referências 1, 3, 4 e 6, quebradas em vários parágrafos, reunidas.
 - **Fidelidade:** erros do original mantidos, como "Coronaria", "200 mHg", "Vasodiladores", "revasularização", "situação e repouso", "localizacao", "extracardiaco", "solicitaçõesaprovadas", "ralizados", "monitrar", "equantidade deartigosrelevantes", "Guidelinepara cintilografia deperfusãomiocárdica", o código SIGTAP "02.08.02.002-6" da cintilografia de tireoide (no grupo do sistema digestivo) e a remissão ao "item 8.2" para a classificação de prioridade, que está no item 8.3.
 - **Conferência palavra a palavra:** 7.993 palavras no PDF (sem o cabeçalho e o rodapé retirados) e na transcrição (sem marcadores, links de imagem e texto de figura), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 456 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo, "    - " no terceiro): 449 "•", 4 "▪", 3 "✓". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 7.861 palavras antes e 7.861 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -185,971 +186,971 @@ A criação de um protocolo de acesso bem definido, com base em critérios clín
 
 ***Cintilografia de coração c/ gálio-67***
 
-• I40.0: Miocardite infecciosa
+- I40.0: Miocardite infecciosa
 
-• I40.1: Miocardite isolada
+- I40.1: Miocardite isolada
 
-• I40.8: Outras miocardites agudas
+- I40.8: Outras miocardites agudas
 
-• I40.9: Miocardite aguda não especificada
+- I40.9: Miocardite aguda não especificada
 
-• I41.0: Miocardite em doenças bacterianas classificadas em outra parte
+- I41.0: Miocardite em doenças bacterianas classificadas em outra parte
 
-• I41.1: Miocardite em doenças virais classificadas em outra parte
+- I41.1: Miocardite em doenças virais classificadas em outra parte
 
-• I41.2: Miocardite em outras doenças infecciosas e parasitárias classificadas em outra parte
+- I41.2: Miocardite em outras doenças infecciosas e parasitárias classificadas em outra parte
 
-• I41.8: Miocardite em outras doenças classificadas em outra parte
+- I41.8: Miocardite em outras doenças classificadas em outra parte
 
-• I33.0: Endocardite infecciosa aguda e subaguda
+- I33.0: Endocardite infecciosa aguda e subaguda
 
-• I33.9: Endocardite aguda não especificada
+- I33.9: Endocardite aguda não especificada
 
-• I38: Endocardite de valva não especificada
+- I38: Endocardite de valva não especificada
 
-• I39.8: Endocardite, de valva não especificada, em doenças classificadas em outra parte
+- I39.8: Endocardite, de valva não especificada, em doenças classificadas em outra parte
 
-• I30.0: Pericardite aguda idiopática não específica
+- I30.0: Pericardite aguda idiopática não específica
 
-• I30.1: Pericardite infecciosa
+- I30.1: Pericardite infecciosa
 
-• I30.8: Outras formas de pericardite aguda
+- I30.8: Outras formas de pericardite aguda
 
-• I30.9: Pericardite aguda não especificada
+- I30.9: Pericardite aguda não especificada
 
 ***Cintilografia de miocárdio p/ avaliação da perfusão em situação de estresse (mínimo 3 projeções)***
 
 ***Cintilografia de miocárdio p/ avaliação da perfusão em situação de repouso (mínimo 3 projeções)***
 
-• I20: Angina pectoris
+- I20: Angina pectoris
 
-• I20.0: Angina instável
+- I20.0: Angina instável
 
-• I20.1: Angina pectoris com espasmo documentado
+- I20.1: Angina pectoris com espasmo documentado
 
-• I20.8: Outras formas de angina pectoris
+- I20.8: Outras formas de angina pectoris
 
-• I20.9: Angina pectoris, não especificada
+- I20.9: Angina pectoris, não especificada
 
-• I21: Infarto agudo do miocárdio
+- I21: Infarto agudo do miocárdio
 
-• I21.0: Infarto agudo transmural da parede anterior do miocárdio
+- I21.0: Infarto agudo transmural da parede anterior do miocárdio
 
-• I21.1: Infarto agudo transmural da parede inferior do miocárdio
+- I21.1: Infarto agudo transmural da parede inferior do miocárdio
 
-• I21.2: Infarto agudo transmural do miocárdio de outras localizações
+- I21.2: Infarto agudo transmural do miocárdio de outras localizações
 
-• I21.3: Infarto agudo transmural do miocárdio, de localização não especificada
+- I21.3: Infarto agudo transmural do miocárdio, de localização não especificada
 
-• I21.4: Infarto agudo subendocárdico do miocárdio
+- I21.4: Infarto agudo subendocárdico do miocárdio
 
-• I21.9: Infarto agudo do miocárdio não especificado
+- I21.9: Infarto agudo do miocárdio não especificado
 
-• I22: Infarto do miocárdio recorrente
+- I22: Infarto do miocárdio recorrente
 
-• I22.0: Infarto do miocárdio recorrente da parede anterior
+- I22.0: Infarto do miocárdio recorrente da parede anterior
 
-• I22.1: Infarto do miocárdio recorrente da parede inferior
+- I22.1: Infarto do miocárdio recorrente da parede inferior
 
-• I22.8: Infarto do miocárdio recorrente de outras localizações
+- I22.8: Infarto do miocárdio recorrente de outras localizações
 
-• I22.9: Infarto do miocárdio recorrente de localização não especificada
+- I22.9: Infarto do miocárdio recorrente de localização não especificada
 
-• I24.8: Outras formas de doença isquêmica aguda do coração
+- I24.8: Outras formas de doença isquêmica aguda do coração
 
-• I24.9: Doença isquêmica aguda do coração não especificadas
+- I24.9: Doença isquêmica aguda do coração não especificadas
 
-• I25: Doença isquêmica crônica do coração
+- I25: Doença isquêmica crônica do coração
 
-• I25.0: Doença cardiovascular aterosclerótica
+- I25.0: Doença cardiovascular aterosclerótica
 
-• I25.1: Doença aterosclerótica do coração
+- I25.1: Doença aterosclerótica do coração
 
-• I25.2: Infarto antigo do miocárdio
+- I25.2: Infarto antigo do miocárdio
 
-• I25.5: Miocardiopatia isquêmica
+- I25.5: Miocardiopatia isquêmica
 
-• I25.6: Isquemia miocárdica silenciosa
+- I25.6: Isquemia miocárdica silenciosa
 
-• I25.8: Outras formas de doença isquêmica crônica do coração
+- I25.8: Outras formas de doença isquêmica crônica do coração
 
-• I25.9: Doença isquêmica crônica do coração não especificada
+- I25.9: Doença isquêmica crônica do coração não especificada
 
 ***Cintilografia de miocárdio p/ localização de necrose (mínimo 3 projeções)***
 
-• E850: Amiloidose heredofamiliar não-neuropática
+- E850: Amiloidose heredofamiliar não-neuropática
 
-• E851: Amiloidose heredofamiliar neuropática
+- E851: Amiloidose heredofamiliar neuropática
 
-• E852: Amiloidose heredofamiliar não especificada
+- E852: Amiloidose heredofamiliar não especificada
 
-• E853: Amiloidose sistêmica secundária
+- E853: Amiloidose sistêmica secundária
 
-• E854: Amiloidose limitada a órgãos
+- E854: Amiloidose limitada a órgãos
 
-• E858: Outras amiloidoses
+- E858: Outras amiloidoses
 
-• E859: Amiloidose não especificada
+- E859: Amiloidose não especificada
 
-• I210: Infarto agudo transmural da parede anterior do miocárdio
+- I210: Infarto agudo transmural da parede anterior do miocárdio
 
-• I211: Infarto agudo transmural da parede inferior do miocárdio
+- I211: Infarto agudo transmural da parede inferior do miocárdio
 
-• I212: Infarto agudo transmural do miocárdio de outras localizações
+- I212: Infarto agudo transmural do miocárdio de outras localizações
 
-• I213: Infarto agudo transmural do miocárdio, de localização não especificada
+- I213: Infarto agudo transmural do miocárdio, de localização não especificada
 
-• I214: Infarto agudo subendocárdico do miocárdio
+- I214: Infarto agudo subendocárdico do miocárdio
 
-• I219: Infarto agudo do miocárdio não especificado
+- I219: Infarto agudo do miocárdio não especificado
 
 ***Cintilografia p/ quantificação de shunt extracardíaco***
 
-• Q218: Outras malformações congênitas dos septos cardíacos
+- Q218: Outras malformações congênitas dos septos cardíacos
 
-• Q219: Malformação congênita não especificada de septo cardíaco
+- Q219: Malformação congênita não especificada de septo cardíaco
 
 ***Cintilografia sincronizada de câmaras cardíacas em situação de repouso (Ventriculografia)***
 
-• I500: Insuficiência cardíaca congestiva
+- I500: Insuficiência cardíaca congestiva
 
-• I501: Insuficiência ventricular esquerda
+- I501: Insuficiência ventricular esquerda
 
-• I509: Insuficiência cardíaca não especificada
+- I509: Insuficiência cardíaca não especificada
 
-• Y578: Efeitos adversos de outras drogas e medicamentos
+- Y578: Efeitos adversos de outras drogas e medicamentos
 
-• Y579: Efeitos adversos de droga e medicamento não especificados
+- Y579: Efeitos adversos de droga e medicamento não especificados
 
 #### Grupo 02- CINTILOGRAFIA DO SISTEMA DIGESTIVO
 
 ***Cintilografia de fígado e baço (mínimo 5 imagens)***
 
-• K76.6: Ascite não especificada.
+- K76.6: Ascite não especificada.
 
-• K85: Pancreatite aguda
+- K85: Pancreatite aguda
 
-• K74: Fibrose e cirrose hepáticas
+- K74: Fibrose e cirrose hepáticas
 
-• K76.8: Outras doenças especificadas do fígado
+- K76.8: Outras doenças especificadas do fígado
 
-• K76.9: Doença hepática, sem outra especificação
+- K76.9: Doença hepática, sem outra especificação
 
-• K72: Insuficiência hepática não classificada em outra parte
+- K72: Insuficiência hepática não classificada em outra parte
 
-• D73.8: Outras doenças do baço
+- D73.8: Outras doenças do baço
 
 ***Cintilografia de fígado e vias biliares***
 
-• K80: Colelitíase
+- K80: Colelitíase
 
-• K82: Outras doenças especificadas da vesícula biliar
+- K82: Outras doenças especificadas da vesícula biliar
 
-• K82.9: Doença não especificada da vesícula biliar
+- K82.9: Doença não especificada da vesícula biliar
 
-• K80.2: Cálculo do ducto biliar com colangite
+- K80.2: Cálculo do ducto biliar com colangite
 
-• K81.0: Colecistite aguda
+- K81.0: Colecistite aguda
 
-• K83: Outras doenças das vias biliares
+- K83: Outras doenças das vias biliares
 
-• K87: Doenças das vias biliares em doenças classificadas em outra parte
+- K87: Doenças das vias biliares em doenças classificadas em outra parte
 
-• Q44.2: Atresia das vias biliares
+- Q44.2: Atresia das vias biliares
 
-• Q443: Estenose e estreitamento congênitos das vias biliares
+- Q443: Estenose e estreitamento congênitos das vias biliares
 
-• Q44.5: Outras malformações congênitas das vias biliares
+- Q44.5: Outras malformações congênitas das vias biliares
 
-• Q44.7: Outras malformações congênitas do fígado
+- Q44.7: Outras malformações congênitas do fígado
 
-• C25: Neoplasia maligna do pâncreas
+- C25: Neoplasia maligna do pâncreas
 
-• P59: Icterícia neonatal devida a outras causas e às não especificadas
+- P59: Icterícia neonatal devida a outras causas e às não especificadas
 
 ***Cintilografia de Glândulas Salivares com ou sem Estímulo***
 
-• M35.0: Síndrome seca [Sjögren]
+- M35.0: Síndrome seca [Sjögren]
 
-• K11: Doenças das glândulas salivares
+- K11: Doenças das glândulas salivares
 
 ***Cintilografia para estudo de trânsito esofágico (líquido)***
 
 ***Cintilografia para estudo de trânsito esofágico (semi-sólido)***
 
-• K22.0: Acalásia do cárdia
+- K22.0: Acalásia do cárdia
 
-• K22.2: Obstrução do esôfago
+- K22.2: Obstrução do esôfago
 
-• K22.4: Discinesia do esôfago
+- K22.4: Discinesia do esôfago
 
-• K22.5: Divertículo do esôfago adquirido
+- K22.5: Divertículo do esôfago adquirido
 
-• K22.8: Outras doenças especificadas do esôfago
+- K22.8: Outras doenças especificadas do esôfago
 
-• K22.9: Doença não especificada do esôfago
+- K22.9: Doença não especificada do esôfago
 
 ***Cintilografia para estudo de trânsito gástrico - esvaziamento gástrico (líquido ou sólido/semi-sólido)***
 
-• K31.0: Dilatação aguda do estômago
+- K31.0: Dilatação aguda do estômago
 
-• K31.1: Estenose pilórica hipertrófica do adulto
+- K31.1: Estenose pilórica hipertrófica do adulto
 
-• K31.2: Estenose e estreitamento em ampulheta do estômago
+- K31.2: Estenose e estreitamento em ampulheta do estômago
 
-• K31.3: Espasmo do piloro não classificado em outra parte
+- K31.3: Espasmo do piloro não classificado em outra parte
 
-• K31.8: Outras doenças especificadas do estômago e do duodeno
+- K31.8: Outras doenças especificadas do estômago e do duodeno
 
-• K31.9: Doença funcional do estômago e duodeno não especificada
+- K31.9: Doença funcional do estômago e duodeno não especificada
 
-• K30: Dispepsia.
+- K30: Dispepsia.
 
-• K 91: Transtornos do aparelho digestivo pós-procedimentos, não classificados em outra parte.
+- K 91: Transtornos do aparelho digestivo pós-procedimentos, não classificados em outra parte.
 
 ***Cintilografia para pesquisa de diverticulose de Meckel***
 
-• Q43.0: Divertículo de Meckel
+- Q43.0: Divertículo de Meckel
 
 ***Cintilografia para pesquisa de hemorragia digestiva ativa***
 
-• K92.0: Hematêmese.
+- K92.0: Hematêmese.
 
-• K92.1: Melena
+- K92.1: Melena
 
-• K92.2: Hemorragia gastrointestinal não especificada
+- K92.2: Hemorragia gastrointestinal não especificada
 
-• K92.8: Outras doenças especificadas do aparelho digestivo
+- K92.8: Outras doenças especificadas do aparelho digestivo
 
-• K92.9: Doença não especificada do aparelho digestivo
+- K92.9: Doença não especificada do aparelho digestivo
 
-• D648 - Outras anemias especificadas
+- D648 - Outras anemias especificadas
 
-• D649 - Anemia não especificada
+- D649 - Anemia não especificada
 
 ***Cintilografia para pesquisa de hemorragia digestiva não ativa***
 
-• K92.0: Hematêmese
+- K92.0: Hematêmese
 
-• K92.1: Melena
+- K92.1: Melena
 
-• K92.2: Hemorragia gastrointestinal não especificada
+- K92.2: Hemorragia gastrointestinal não especificada
 
-• K92.8: Outras doenças especificadas do aparelho digestivo
+- K92.8: Outras doenças especificadas do aparelho digestivo
 
-• K92.9: Doença não especificada do aparelho digestivo
+- K92.9: Doença não especificada do aparelho digestivo
 
-• D648 - Outras anemias especificadas
+- D648 - Outras anemias especificadas
 
-• D649 - Anemia não especificada
+- D649 - Anemia não especificada
 
 ***Cintilografia para pesquisa de refluxo gastroesofágico***
 
-• K21.0: Doença do refluxo gastroesofágico com esofagite
+- K21.0: Doença do refluxo gastroesofágico com esofagite
 
-• K21.9: Doença do refluxo gastroesofágico sem esofagite
+- K21.9: Doença do refluxo gastroesofágico sem esofagite
 
 #### Grupo 03- CINTILOGRAFIA DO SISTEMA ENDÓCRINO
 
 ***Cintilografia de paratireoides***
 
-• E21: Hiperparatireoidismo e outros transtornos da glândula paratireóide
+- E21: Hiperparatireoidismo e outros transtornos da glândula paratireóide
 
-• E210: Hiperparatireoidismo primário
+- E210: Hiperparatireoidismo primário
 
-• E211: Hiperparatireoidismo secundário não classificado em outra parte
+- E211: Hiperparatireoidismo secundário não classificado em outra parte
 
-• E212: Outro hiperparatireoidismo
+- E212: Outro hiperparatireoidismo
 
-• E213: Hiperparatireoidismo não especificado
+- E213: Hiperparatireoidismo não especificado
 
 ***Cintilografia de tireoide com ou sem captação***
 
-• E04: Outros bócios não-tóxicos
+- E04: Outros bócios não-tóxicos
 
-• E04.0: Bócio não-tóxico difuso
+- E04.0: Bócio não-tóxico difuso
 
-• E04.1: Bócio não-tóxico uninodular
+- E04.1: Bócio não-tóxico uninodular
 
-• E04.2: Bócio não-tóxico multinodular
+- E04.2: Bócio não-tóxico multinodular
 
-• E04.8: Outro bócio não-tóxico especificado
+- E04.8: Outro bócio não-tóxico especificado
 
-• E04.9: Bócio não-tóxico, não especificado
+- E04.9: Bócio não-tóxico, não especificado
 
-• E05: Tireotoxicose (hipertireoidismo)
+- E05: Tireotoxicose (hipertireoidismo)
 
-• E05.0: Tireotoxicose com bócio difuso
+- E05.0: Tireotoxicose com bócio difuso
 
-• E05.1: Tireotoxicose com bócio tóxico uninodular
+- E05.1: Tireotoxicose com bócio tóxico uninodular
 
-• E05.2: Tireotoxicose com bócio tóxico multinodular
+- E05.2: Tireotoxicose com bócio tóxico multinodular
 
-• E05.3: Tireotoxicose causada por tecido tireoidiano ectópico
+- E05.3: Tireotoxicose causada por tecido tireoidiano ectópico
 
-• E05.5: Crise ou "tempestade" tireotóxica
+- E05.5: Crise ou "tempestade" tireotóxica
 
-• E05.8: Outras tireotoxicoses
+- E05.8: Outras tireotoxicoses
 
-• E05.9: Tireotoxicose não especificada
+- E05.9: Tireotoxicose não especificada
 
-• E06: Tireoidite
+- E06: Tireoidite
 
-• E06.0: Tireoidite aguda
+- E06.0: Tireoidite aguda
 
-• E06.1: Tireoidite subaguda
+- E06.1: Tireoidite subaguda
 
-• E06.2: Tireoidite crônica com tireotoxicose transitória
+- E06.2: Tireoidite crônica com tireotoxicose transitória
 
-• E06.3: Tireoidite auto-imune
+- E06.3: Tireoidite auto-imune
 
-• E06.4: Tireoidite induzida por droga
+- E06.4: Tireoidite induzida por droga
 
-• E06.5: Outras tireoidites crônicas
+- E06.5: Outras tireoidites crônicas
 
-• E06.9: Tireoidite não especificada
+- E06.9: Tireoidite não especificada
 
-• E07.8: Outros transtornos especificados da tireóide
+- E07.8: Outros transtornos especificados da tireóide
 
-• E07.9: Transtorno não especificado da tireóide
+- E07.9: Transtorno não especificado da tireóide
 
 ***Cintilografia para pesquisa de corpo inteiro***
 
-• C73: Neoplasia maligna da glândula tireoide
+- C73: Neoplasia maligna da glândula tireoide
 
 #### Grupo 04 - CINTILOGRAFIA DO APARELHO GÊNITO-URINÁRIO
 
 ***Cintilografia de testículo e bolsa escrotal***
 
-• N44: Torção do testículo
+- N44: Torção do testículo
 
-• N45: Orquite e epididimite
+- N45: Orquite e epididimite
 
-• I86.1: Varizes da pelve
+- I86.1: Varizes da pelve
 
-• N43: Hidrocele e espermatocele
+- N43: Hidrocele e espermatocele
 
 ***Cintilografia renal (qualitativa e/ou quantitativa)-DMSA***
 
-• N39.0: Infecção do trato urinário, sítio não especificado
+- N39.0: Infecção do trato urinário, sítio não especificado
 
-• Q63: Outras malformações congênitas dos rins
+- Q63: Outras malformações congênitas dos rins
 
-• Q63.2: Rim em ferradura
+- Q63.2: Rim em ferradura
 
-• Q60: Agenesia renal e outras reduções do rim
+- Q60: Agenesia renal e outras reduções do rim
 
-• Q60.3: Hipoplasia renal bilateral
+- Q60.3: Hipoplasia renal bilateral
 
-• Q63.9: Malformação congênita não especificada do rim
+- Q63.9: Malformação congênita não especificada do rim
 
-• N18.0: Doença renal crônica estágio 1
+- N18.0: Doença renal crônica estágio 1
 
-• N18.2: Doença renal crônica estágio 2 (leve)
+- N18.2: Doença renal crônica estágio 2 (leve)
 
-• N18.3: Doença renal crônica estágio 3 (moderada)
+- N18.3: Doença renal crônica estágio 3 (moderada)
 
-• N18.4: Doença renal crônica estágio 4 (grave)
+- N18.4: Doença renal crônica estágio 4 (grave)
 
-• N18.5: Doença renal crônica estágio 5
+- N18.5: Doença renal crônica estágio 5
 
 ***Cistocintilografia direta***
 
-• N13.7: Outras alterações obstrutivas do ureter
+- N13.7: Outras alterações obstrutivas do ureter
 
-• N39.0: Infecção do trato urinário, sítio não especificado
+- N39.0: Infecção do trato urinário, sítio não especificado
 
-• N13: Uropatia obstrutiva e por refluxo
+- N13: Uropatia obstrutiva e por refluxo
 
-• N13.3: Hidronefrose devido a refluxo vesicoureteral
+- N13.3: Hidronefrose devido a refluxo vesicoureteral
 
-• N13.7: Outras alterações obstrutivas do ureter
+- N13.7: Outras alterações obstrutivas do ureter
 
 ***Cistocintilografia indireta***
 
-• N13.7: Outras alterações obstrutivas do ureter
+- N13.7: Outras alterações obstrutivas do ureter
 
-• N13: Uropatia obstrutiva e por refluxo
+- N13: Uropatia obstrutiva e por refluxo
 
-• N13.3: Hidronefrose devido a refluxo vesicoureteral
+- N13.3: Hidronefrose devido a refluxo vesicoureteral
 
-• N13.7: Outras alterações obstrutivas do ureter
+- N13.7: Outras alterações obstrutivas do ureter
 
 ***Determinação da filtração glomerular***
 
-• N13.0: Hidronefrose obstrutiva devido a cálculo
+- N13.0: Hidronefrose obstrutiva devido a cálculo
 
-• N13.1: Hidronefrose com estenose da junção pieloureteral
+- N13.1: Hidronefrose com estenose da junção pieloureteral
 
-• N13.2: Hidronefrose com ureterocele
+- N13.2: Hidronefrose com ureterocele
 
-• N13.3: Hidronefrose devido a refluxo vesicoureteral
+- N13.3: Hidronefrose devido a refluxo vesicoureteral
 
-• N13.7: Outras alterações obstrutivas do ureter
+- N13.7: Outras alterações obstrutivas do ureter
 
-• N13.8: Outras obstruções especificadas do ureter
+- N13.8: Outras obstruções especificadas do ureter
 
-• N13.9: Obstrução não especificada do ureter
+- N13.9: Obstrução não especificada do ureter
 
-• N18.0: Doença renal crônica estágio 1
+- N18.0: Doença renal crônica estágio 1
 
-• N18.2: Doença renal crônica estágio 2 (leve)
+- N18.2: Doença renal crônica estágio 2 (leve)
 
-• N18.3: Doença renal crônica estágio3 (moderada)
+- N18.3: Doença renal crônica estágio3 (moderada)
 
-• N18.4: Doença renal crônica estágio 4 (grave)
+- N18.4: Doença renal crônica estágio 4 (grave)
 
-• N18.5: Doença renal crônica estágio 5
+- N18.5: Doença renal crônica estágio 5
 
 ***Determinação de fluxo plasmático renal***
 
-• N39.0: Infecção do trato urinário, sítio não especificado
+- N39.0: Infecção do trato urinário, sítio não especificado
 
-• Q63: Outras malformações congênitas dos rins
+- Q63: Outras malformações congênitas dos rins
 
-• Q63.2: Rim em ferradura
+- Q63.2: Rim em ferradura
 
-• Q60: Agenesia renal e outras reduções do rim
+- Q60: Agenesia renal e outras reduções do rim
 
-• Q60.3: Hipoplasia renal bilateral
+- Q60.3: Hipoplasia renal bilateral
 
-• Q63.9: Malformação congênita não especificada do rim
+- Q63.9: Malformação congênita não especificada do rim
 
-• N18.0: Doença renal crônica estágio 1
+- N18.0: Doença renal crônica estágio 1
 
-• N18.2: Doença renal crônica estágio 2 (leve)
+- N18.2: Doença renal crônica estágio 2 (leve)
 
-• N18.3: Doença renal crônica estágio3 (moderada)
+- N18.3: Doença renal crônica estágio3 (moderada)
 
-• N18.4: Doença renal crônica estágio 4 (grave)
+- N18.4: Doença renal crônica estágio 4 (grave)
 
-• N18.5: Doença renal crônica estágio 5
+- N18.5: Doença renal crônica estágio 5
 
-• Z94.0: Transplante de rim
+- Z94.0: Transplante de rim
 
 ***Estudo renal dinâmico c/ ou s/ diurético-DTPA***
 
-• N13.0: Hidronefrose obstrutiva devido a cálculo
+- N13.0: Hidronefrose obstrutiva devido a cálculo
 
-• N13.1: Hidronefrose com estenose da junção pieloureteral
+- N13.1: Hidronefrose com estenose da junção pieloureteral
 
-• N13.2: Hidronefrose com ureterocele
+- N13.2: Hidronefrose com ureterocele
 
-• N13.3: Hidronefrose devido a refluxo vesicoureteral
+- N13.3: Hidronefrose devido a refluxo vesicoureteral
 
-• N13.7: Outras alterações obstrutivas do ureter
+- N13.7: Outras alterações obstrutivas do ureter
 
-• N13.8: Outras obstruções especificadas do ureter
+- N13.8: Outras obstruções especificadas do ureter
 
-• N13.9: Obstrução não especificada do ureter
+- N13.9: Obstrução não especificada do ureter
 
-• N18.0: Doença renal crônica estágio 1
+- N18.0: Doença renal crônica estágio 1
 
-• N18.2: Doença renal crônica estágio 2 (leve)
+- N18.2: Doença renal crônica estágio 2 (leve)
 
-• N18.3: Doença renal crônica estágio3 (moderada)
+- N18.3: Doença renal crônica estágio3 (moderada)
 
-• N18.4: Doença renal crônica estágio 4 (grave)
+- N18.4: Doença renal crônica estágio 4 (grave)
 
-• N18.5: Doença renal crônica estágio 5
+- N18.5: Doença renal crônica estágio 5
 
 #### Grupo 05 - CINTILOGRAFIA DO SISTEMA ÓSSEO E ESQUELÉTICO
 
 ***Cintilografia de ossos com ou sem fluxo sanguíneo (corpo inteiro)***
 
-• C50: Neoplasia maligna da mama
+- C50: Neoplasia maligna da mama
 
-• C50.0: Neoplasia maligna do mamilo e aréola
+- C50.0: Neoplasia maligna do mamilo e aréola
 
-• C50.1: Neoplasia maligna da porção central da mama
+- C50.1: Neoplasia maligna da porção central da mama
 
-• C50.2: Neoplasia maligna do quadrante superior interno da mama
+- C50.2: Neoplasia maligna do quadrante superior interno da mama
 
-• C50.3: Neoplasia maligna do quadrante inferior interno da mama
+- C50.3: Neoplasia maligna do quadrante inferior interno da mama
 
-• C50.4: Neoplasia maligna do quadrantesuperior externo da mama
+- C50.4: Neoplasia maligna do quadrantesuperior externo da mama
 
-• C50.5: Neoplasia maligna do quadrante inferior externo da mama
+- C50.5: Neoplasia maligna do quadrante inferior externo da mama
 
-• C50.6: Neoplasia maligna da porção axilar da mama
+- C50.6: Neoplasia maligna da porção axilar da mama
 
-• C50.8: Neoplasia maligna da mama com lesão invasiva
+- C50.8: Neoplasia maligna da mama com lesão invasiva
 
-• C50.9: Neoplasia maligna da mama, não especificada
+- C50.9: Neoplasia maligna da mama, não especificada
 
-• C61: Neoplasia maligna da próstata
+- C61: Neoplasia maligna da próstata
 
-• C34: Neoplasia maligna dos brônquios e dos pulmões
+- C34: Neoplasia maligna dos brônquios e dos pulmões
 
-• C34.0: Neoplasia maligna do brônquio principal
+- C34.0: Neoplasia maligna do brônquio principal
 
-• C34.1: Neoplasia maligna do lobo superior, brônquio ou pulmão
+- C34.1: Neoplasia maligna do lobo superior, brônquio ou pulmão
 
-• C34.2: Neoplasia maligna do lobo médio, brônquio ou pulmão
+- C34.2: Neoplasia maligna do lobo médio, brônquio ou pulmão
 
-• C34.3: Neoplasia maligna do lobo inferior, brônquio ou pulmão
+- C34.3: Neoplasia maligna do lobo inferior, brônquio ou pulmão
 
-• C34.8: Neoplasia maligna dos brônquios e dos pulmões com lesão invasiva
+- C34.8: Neoplasia maligna dos brônquios e dos pulmões com lesão invasiva
 
-• C34.9: Neoplasia maligna dos brônquios ou pulmões, não especificada
+- C34.9: Neoplasia maligna dos brônquios ou pulmões, não especificada
 
-• C64: Neoplasia maligna do rim, exceto pelve renal
+- C64: Neoplasia maligna do rim, exceto pelve renal
 
-• C73: Neoplasia maligna da glândula tireóide
+- C73: Neoplasia maligna da glândula tireóide
 
-• C90.0: Mieloma múltiplo
+- C90.0: Mieloma múltiplo
 
-• R50: Febre de origem desconhecida
+- R50: Febre de origem desconhecida
 
-• R50.2: Febre induzida por drogas
+- R50.2: Febre induzida por drogas
 
-• R50.8: Outra febre especificada
+- R50.8: Outra febre especificada
 
-• R50.9: Febre não especificada
+- R50.9: Febre não especificada
 
-• M86: Osteomielites
+- M86: Osteomielites
 
-• M86.0: Osteomielite aguda hematogênica
+- M86.0: Osteomielite aguda hematogênica
 
-• M86.1: Outra osteomielite aguda
+- M86.1: Outra osteomielite aguda
 
-• M86.2: Osteomielite subaguda
+- M86.2: Osteomielite subaguda
 
-• M86.3: Osteomielite crônica multifocal
+- M86.3: Osteomielite crônica multifocal
 
-• M86.4: Osteomielite crônica com seio drenante
+- M86.4: Osteomielite crônica com seio drenante
 
-• M86.5: Outra osteomielite crônica hematogênica
+- M86.5: Outra osteomielite crônica hematogênica
 
-• M86.6: Outra osteomielite crônica
+- M86.6: Outra osteomielite crônica
 
-• M86.7: Outra osteomielite
+- M86.7: Outra osteomielite
 
-• M86.9: Osteomielite não especificada
+- M86.9: Osteomielite não especificada
 
-• M88: Doença de Paget do osso (osteíte deformante)
+- M88: Doença de Paget do osso (osteíte deformante)
 
-• M88.0: Doença de Paget do crânio
+- M88.0: Doença de Paget do crânio
 
-• M88.8: Doença de Paget de outros ossos
+- M88.8: Doença de Paget de outros ossos
 
-• M88.9: Doença de Paget de osso não especificado
+- M88.9: Doença de Paget de osso não especificado
 
-• M89.0: Algoneurodistrofia
+- M89.0: Algoneurodistrofia
 
-• M85.0: Displasia fibrosa (monostótica)
+- M85.0: Displasia fibrosa (monostótica)
 
-• M85.1: Fluorose esquelética
+- M85.1: Fluorose esquelética
 
-• M85.2: Hiperostose do crânio
+- M85.2: Hiperostose do crânio
 
-• M85.3: Osteíte condensante
+- M85.3: Osteíte condensante
 
-• M85.4: Cisto ósseo solitário
+- M85.4: Cisto ósseo solitário
 
-• M85.5: Cisto ósseo aneurismático
+- M85.5: Cisto ósseo aneurismático
 
-• M85.6: Outro cisto ósseo
+- M85.6: Outro cisto ósseo
 
-• M85.8: Outros transtornos especificados da densidade e das estrutura ósseas
+- M85.8: Outros transtornos especificados da densidade e das estrutura ósseas
 
-• M85.9: Transtorno não especificado da densidade e da estrutura ósseas
+- M85.9: Transtorno não especificado da densidade e da estrutura ósseas
 
-• M61.0: Miosite ossificante traumática
+- M61.0: Miosite ossificante traumática
 
-• M61.1: Miosite ossificante progressiva
+- M61.1: Miosite ossificante progressiva
 
-• M61.2: Calcificação e ossificação paralítica de músculo
+- M61.2: Calcificação e ossificação paralítica de músculo
 
-• M61.3: Calcificação e ossificação de músculo associadas com queimaduras
+- M61.3: Calcificação e ossificação de músculo associadas com queimaduras
 
-• M61.4: Outra calcificação de músculo
+- M61.4: Outra calcificação de músculo
 
-• M61.5: Outra ossificação de músculo
+- M61.5: Outra ossificação de músculo
 
-• M61.9: Calcificação e ossificação de músculo não especificada
+- M61.9: Calcificação e ossificação de músculo não especificada
 
-• M35.1: Outras síndromes superpostas
+- M35.1: Outras síndromes superpostas
 
-• M35.2: Doença de Behçet
+- M35.2: Doença de Behçet
 
-• M35.3: Polimialgia reumática
+- M35.3: Polimialgia reumática
 
-• T84.5: Infecção e reação inflamatória devidas à prótese articular interna
+- T84.5: Infecção e reação inflamatória devidas à prótese articular interna
 
-• T84.6: Infecção e reação inflamatória devidas a dispositivo de fixação interna
+- T84.6: Infecção e reação inflamatória devidas a dispositivo de fixação interna
 
-• T84.7: Infecção e reação inflamatória devidas a outros dispositivos protéticos, implantes e enxertos ortopédicos internos
+- T84.7: Infecção e reação inflamatória devidas a outros dispositivos protéticos, implantes e enxertos ortopédicos internos
 
-• D16: Neoplasia benigna de osso e de cartilagem articular
+- D16: Neoplasia benigna de osso e de cartilagem articular
 
-• D16.0: Neoplasia benigna da omoplata (escápula) e ossos longos dos membros superiores
+- D16.0: Neoplasia benigna da omoplata (escápula) e ossos longos dos membros superiores
 
-• D16.1: Neoplasia benigna dos ossos curtos dos membros superiores
+- D16.1: Neoplasia benigna dos ossos curtos dos membros superiores
 
-• D16.2: Neoplasia benigna dos ossos longos dos membros inferiores
+- D16.2: Neoplasia benigna dos ossos longos dos membros inferiores
 
-• D16.3: Neoplasia benigna dos ossos curtos dos membros inferiores
+- D16.3: Neoplasia benigna dos ossos curtos dos membros inferiores
 
-• D16.4: Neoplasia benigna dos ossos do crânio e da face
+- D16.4: Neoplasia benigna dos ossos do crânio e da face
 
-• D16.5: Neoplasia benigna do osso da mandíbula
+- D16.5: Neoplasia benigna do osso da mandíbula
 
-• D16.6: Neoplasia benigna da coluna vertebral
+- D16.6: Neoplasia benigna da coluna vertebral
 
-• D16.7: Neoplasia benigna das costelas, do esterno e da clavícula
+- D16.7: Neoplasia benigna das costelas, do esterno e da clavícula
 
-• D16.8: Neoplasia benigna dos ossos pélvicos, sacro e cóccix
+- D16.8: Neoplasia benigna dos ossos pélvicos, sacro e cóccix
 
-• D16.9: Neoplasia benigna do osso e cartilagem articular, não especificado
+- D16.9: Neoplasia benigna do osso e cartilagem articular, não especificado
 
-• C41: Neoplasia Maligna dos Ossos e das Cartilagens Articulares de Outras Localizações e de Localizações Não Especificadas
+- C41: Neoplasia Maligna dos Ossos e das Cartilagens Articulares de Outras Localizações e de Localizações Não Especificadas
 
-• C41.0: Neoplasia maligna dos ossos do crânio e da face
+- C41.0: Neoplasia maligna dos ossos do crânio e da face
 
-• C41.1: Neoplasia maligna da mandíbula
+- C41.1: Neoplasia maligna da mandíbula
 
-• C41.2: Neoplasia maligna da coluna vertebral
+- C41.2: Neoplasia maligna da coluna vertebral
 
-• C41.3: Neoplasia maligna das costelas, esterno e clavícula
+- C41.3: Neoplasia maligna das costelas, esterno e clavícula
 
-• C41.4: Neoplasia maligna dos ossos da pelve, sacro e cóccix
+- C41.4: Neoplasia maligna dos ossos da pelve, sacro e cóccix
 
-• C41.8: Neoplasia maligna dos ossos e das cartilagens articulares com lesão invasiva
+- C41.8: Neoplasia maligna dos ossos e das cartilagens articulares com lesão invasiva
 
-• C41.9: Neoplasia maligna dos ossos e cartilagens articulares, não especificadas
+- C41.9: Neoplasia maligna dos ossos e cartilagens articulares, não especificadas
 
-• M87: Osteonecrose
+- M87: Osteonecrose
 
-• M87.0: Necrose asséptica idiopática do osso
+- M87.0: Necrose asséptica idiopática do osso
 
-• M87.1: Osteonecrose devida a drogas
+- M87.1: Osteonecrose devida a drogas
 
-• M87.2: Osteonecrose devida a traumatismo anterior
+- M87.2: Osteonecrose devida a traumatismo anterior
 
-• M87.3: Outras osteonecroses secundárias
+- M87.3: Outras osteonecroses secundárias
 
-• M87.8: Outras osteonecroses
+- M87.8: Outras osteonecroses
 
-• M87.9: Osteonecrose não especificada
+- M87.9: Osteonecrose não especificada
 
 ***Cintilografia de segmento ósseo com gálio-67***
 
-• M86.0: Osteomielite aguda hematogênica
+- M86.0: Osteomielite aguda hematogênica
 
-• M86.1: Outra osteomielite aguda
+- M86.1: Outra osteomielite aguda
 
-• M86.2: Osteomielite subaguda
+- M86.2: Osteomielite subaguda
 
-• M86.3: Osteomielite crônica multifocal
+- M86.3: Osteomielite crônica multifocal
 
-• M86.4 : Osteomielite crônica com seio drenante
+- M86.4 : Osteomielite crônica com seio drenante
 
-• M86.5: Outra osteomielite crônica hematogênica
+- M86.5: Outra osteomielite crônica hematogênica
 
-• M86.6: Outra osteomielite crônica
+- M86.6: Outra osteomielite crônica
 
-• M86.7: Outra osteomielite
+- M86.7: Outra osteomielite
 
-• M86.9: Osteomielite não especificada
+- M86.9: Osteomielite não especificada
 
-• R50.0: Febre de origem desconhecida
+- R50.0: Febre de origem desconhecida
 
-• R50.8: Outra febre especificada
+- R50.8: Outra febre especificada
 
-• R50.9: Febre não especificada
+- R50.9: Febre não especificada
 
-• C41: Neoplasia maligna dos ossos e das cartilagens articulares de outras localizações e de localizações não especificadas
+- C41: Neoplasia maligna dos ossos e das cartilagens articulares de outras localizações e de localizações não especificadas
 
 #### Grupo 06- CINTILOGRAFIA DO SISTEMA NERVOSO (NEUROLÓGICO)
 
 ***Cisternocintilografia (incluindo pesquisa e/ou avaliação do trânsito liquórico)***
 
-• G96.0: Fístula liquórica
+- G96.0: Fístula liquórica
 
-• G91.0: Hidrocefalia comunicante
+- G91.0: Hidrocefalia comunicante
 
-• G91.2: Hidrocefalia de pressão normal
+- G91.2: Hidrocefalia de pressão normal
 
-• G97.0: Perda de líquor resultante de punção espinhal
+- G97.0: Perda de líquor resultante de punção espinhal
 
-• G97.1: Outra reação à punção espinhal e lombar
+- G97.1: Outra reação à punção espinhal e lombar
 
-• G97.2: Hipotensão intracraniana consequente à derivação ventricular
+- G97.2: Hipotensão intracraniana consequente à derivação ventricular
 
-• G97.8: Outros transtornos pós-procedimento do sistema nervoso
+- G97.8: Outros transtornos pós-procedimento do sistema nervoso
 
-• G97.9: Transtorno pós-procedimento do sistema nervoso, não especificado
+- G97.9: Transtorno pós-procedimento do sistema nervoso, não especificado
 
 ***Estudo de fluxo sanguíneo cerebral***
 
-• G40.0: Epilepsia e síndromes epilépticas idiopáticas definidas por sua localização (focal) (parcial) com crises de início focal
+- G40.0: Epilepsia e síndromes epilépticas idiopáticas definidas por sua localização (focal) (parcial) com crises de início focal
 
-• G40.1: Epilepsia e síndromes epilépticas sintomáticas definidas por sua localização (focal) (parcial) com crises parciais simples
+- G40.1: Epilepsia e síndromes epilépticas sintomáticas definidas por sua localização (focal) (parcial) com crises parciais simples
 
-• G40.2: Epilepsia e síndromes epilépticas sintomáticas definidas por sua localização (focal) (parcial) com crises parciais complexas
+- G40.2: Epilepsia e síndromes epilépticas sintomáticas definidas por sua localização (focal) (parcial) com crises parciais complexas
 
-• G40.3: Epilepsia e síndromes epilépticas generalizadas idiopáticas
+- G40.3: Epilepsia e síndromes epilépticas generalizadas idiopáticas
 
-• G40.4: Outras epilepsias e síndromes epilépticas generalizadas
+- G40.4: Outras epilepsias e síndromes epilépticas generalizadas
 
-• G40.5: Síndromes epilépticas especiais
+- G40.5: Síndromes epilépticas especiais
 
-• G40.6: Crise de grande mal, não especificada (com ou sem pequeno mal)
+- G40.6: Crise de grande mal, não especificada (com ou sem pequeno mal)
 
-• G40.7: Pequeno mal não especificado, sem crises de grande mal
+- G40.7: Pequeno mal não especificado, sem crises de grande mal
 
-• G40.8: Outras epilepsias
+- G40.8: Outras epilepsias
 
-• F00: Demência na doença de Alzheimer
+- F00: Demência na doença de Alzheimer
 
-• F00.0: Demência na doença de Alzheimer de início precoce
+- F00.0: Demência na doença de Alzheimer de início precoce
 
-• F00.1: Demência na doença de Alzheimer de início tardio
+- F00.1: Demência na doença de Alzheimer de início tardio
 
-• F00.2: Demência na doença de Alzheimer, forma atípica ou mista
+- F00.2: Demência na doença de Alzheimer, forma atípica ou mista
 
-• F00.9: Demência não especificada na doença de Alzheimer
+- F00.9: Demência não especificada na doença de Alzheimer
 
-• F01: Demência vascular
+- F01: Demência vascular
 
-• F01.0: Demência vascular de início agudo
+- F01.0: Demência vascular de início agudo
 
-• F01.1: Demência por infartos múltiplos
+- F01.1: Demência por infartos múltiplos
 
-• F01.2: Demência vascular subcortical
+- F01.2: Demência vascular subcortical
 
-• F01.3: Demência vascular mista, cortical e subcortical
+- F01.3: Demência vascular mista, cortical e subcortical
 
-• F01.8: Outra demência vascular
+- F01.8: Outra demência vascular
 
-• F01.9: Demência vascular não especificada
+- F01.9: Demência vascular não especificada
 
-• F02: Demência em outras doenças classificadas em outra parte
+- F02: Demência em outras doenças classificadas em outra parte
 
-• F02.0: Demência da doença de Pick
+- F02.0: Demência da doença de Pick
 
-• F02.1: Demência na doença de Creutzfeldt-Jakob
+- F02.1: Demência na doença de Creutzfeldt-Jakob
 
-• F02.2: Demência na doença de Huntington
+- F02.2: Demência na doença de Huntington
 
-• F02.3: Demência na doença de Parkinson
+- F02.3: Demência na doença de Parkinson
 
-• F02.4: Demência na doença pelo vírus da imunodeficiência humana [HIV]
+- F02.4: Demência na doença pelo vírus da imunodeficiência humana [HIV]
 
-• F02.8: Demência em outras doenças especificadas classificadas em outra parte
+- F02.8: Demência em outras doenças especificadas classificadas em outra parte
 
 #### Grupo 07 - CINTILOGRAFIA DO SISTEMA RESPIRATÓRIO
 
 ***Cintilografia de pulmão com gálio-67***
 
-• C34.0: Neoplasia maligna do brônquio principal
+- C34.0: Neoplasia maligna do brônquio principal
 
-• C34.1: Neoplasia maligna do lobo superior, brônquio ou pulmão
+- C34.1: Neoplasia maligna do lobo superior, brônquio ou pulmão
 
-• C34.2: Neoplasia maligna do lobo médio, brônquio ou pulmão
+- C34.2: Neoplasia maligna do lobo médio, brônquio ou pulmão
 
-• C34.3: Neoplasia maligna do lobo inferior, brônquio ou pulmão
+- C34.3: Neoplasia maligna do lobo inferior, brônquio ou pulmão
 
-• C34.8: Neoplasia maligna dos brônquios e dos pulmões com lesão invasiva
+- C34.8: Neoplasia maligna dos brônquios e dos pulmões com lesão invasiva
 
-• C34.9: Neoplasia maligna dos brônquios ou pulmões, não especificado
+- C34.9: Neoplasia maligna dos brônquios ou pulmões, não especificado
 
-• A15.0: Tuberculose pulmonar, com confirmação por exame microscópico da expectoração, com ou sem cultura
+- A15.0: Tuberculose pulmonar, com confirmação por exame microscópico da expectoração, com ou sem cultura
 
-• A15.1: Tuberculose pulmonar, com confirmação somente por cultura
+- A15.1: Tuberculose pulmonar, com confirmação somente por cultura
 
-• A15.2: Tuberculose pulmonar, com confirmação histológica
+- A15.2: Tuberculose pulmonar, com confirmação histológica
 
-• A15.3: Tuberculose pulmonar, com confirmação por meio não especificado
+- A15.3: Tuberculose pulmonar, com confirmação por meio não especificado
 
-• A15.4: Tuberculose dos gânglios intratorácicos, com confirmação bacteriológica e histológica
+- A15.4: Tuberculose dos gânglios intratorácicos, com confirmação bacteriológica e histológica
 
-• A15.5: Tuberculose da laringe, da traquéia e dos brônquios, com confirmação bacteriológica e histológica
+- A15.5: Tuberculose da laringe, da traquéia e dos brônquios, com confirmação bacteriológica e histológica
 
-• A15.6: Pleuris tuberculoso, com confirmação bacteriológica e histológica
+- A15.6: Pleuris tuberculoso, com confirmação bacteriológica e histológica
 
-• A15.7: Tuberculose primária das vias respiratórias, com confirmação bacteriológica e histológica
+- A15.7: Tuberculose primária das vias respiratórias, com confirmação bacteriológica e histológica
 
-• A15.8: Outras formas de tuberculose das vias respiratórias, com confirmação bacteriológica e histológica
+- A15.8: Outras formas de tuberculose das vias respiratórias, com confirmação bacteriológica e histológica
 
-• A15.9: Tuberculose não especificada das vias respiratórias, com confirmação bacteriológica e histológica
+- A15.9: Tuberculose não especificada das vias respiratórias, com confirmação bacteriológica e histológica
 
-• D86.0: Sarcoidose do pulmão
+- D86.0: Sarcoidose do pulmão
 
-• D86.1: Sarcoidose dos gânglios linfáticos
+- D86.1: Sarcoidose dos gânglios linfáticos
 
-• D86.2: Sarcoidose do pulmão com sarcoidose dos gânglios linfáticos
+- D86.2: Sarcoidose do pulmão com sarcoidose dos gânglios linfáticos
 
-• D86.3: Sarcoidose da pele
+- D86.3: Sarcoidose da pele
 
-• D86.8: Sarcoidose de outros locais especificadose locais combinados
+- D86.8: Sarcoidose de outros locais especificadose locais combinados
 
-• D86.9 - Sarcoidose não especificada
+- D86.9 - Sarcoidose não especificada
 
 ***Cintilografia de pulmão para pesquisa de aspiração***
 
-• K21.0: Doença do refluxo gastroesofágico com esofagite
+- K21.0: Doença do refluxo gastroesofágico com esofagite
 
-• K21.9: Doença do refluxo gastroesofágico sem esofagite
+- K21.9: Doença do refluxo gastroesofágico sem esofagite
 
-• J69: Pneumonite devida a sólidos e líquidos
+- J69: Pneumonite devida a sólidos e líquidos
 
-• J69.0: Pneumonite devida a alimento ou vômito
+- J69.0: Pneumonite devida a alimento ou vômito
 
-• J69.1: Pneumonite devida a óleos e essências
+- J69.1: Pneumonite devida a óleos e essências
 
-• J69.8: Pneumonite devida a outros sólidos e líquidos
+- J69.8: Pneumonite devida a outros sólidos e líquidos
 
 ***Cintilografia de pulmão por perfusão (mínimo 4 projeções)***
 
-• I26: Embolia Pulmonar
+- I26: Embolia Pulmonar
 
-• Z48: Outro seguimento cirúrgico
+- Z48: Outro seguimento cirúrgico
 
-• J44: Doenças Pulmonares Obstrutivas Crônicas (DPOC)
+- J44: Doenças Pulmonares Obstrutivas Crônicas (DPOC)
 
-• I27: Hipertensão Pulmonar
+- I27: Hipertensão Pulmonar
 
-• J93.1: Avaliação de Fístulas Broncopleurais
+- J93.1: Avaliação de Fístulas Broncopleurais
 
 #### Grupo 08 - CINTILOGRAFIA DO SISTEMA HEMATOLÓGICO
 
 ***Cintilografia do sistema retículo-endotelial (medula óssea)***
 
-• M86.0: Osteomielite aguda hematogênica
+- M86.0: Osteomielite aguda hematogênica
 
-• M86.1: Outra osteomielite aguda
+- M86.1: Outra osteomielite aguda
 
-• M86.2: Osteomielite subaguda
+- M86.2: Osteomielite subaguda
 
-• M86.3: Osteomielite crônica multifocal
+- M86.3: Osteomielite crônica multifocal
 
-• M86.4: Osteomielite crônica com seio drenante
+- M86.4: Osteomielite crônica com seio drenante
 
-• M86.5: Outra osteomielite crônica hematogênica
+- M86.5: Outra osteomielite crônica hematogênica
 
-• M86.6: Outra osteomielite crônica
+- M86.6: Outra osteomielite crônica
 
-• M86.7: Outra osteomielite
+- M86.7: Outra osteomielite
 
-• M86.9: Osteomielite não especificada
+- M86.9: Osteomielite não especificada
 
-• R50.0: Febre de origem desconhecida
+- R50.0: Febre de origem desconhecida
 
-• R50.8: Outra febre especificada
+- R50.8: Outra febre especificada
 
-• R50.9: Febre não especificada
+- R50.9: Febre não especificada
 
 ***Linfocintilografia***
 
-• I88: Linfadenite inespecífica
+- I88: Linfadenite inespecífica
 
-• I88.0: Linfadenite mesentérica não específica
+- I88.0: Linfadenite mesentérica não específica
 
-• I88.1: Linfadenite crônica, exceto a mesentérica
+- I88.1: Linfadenite crônica, exceto a mesentérica
 
-• I88.8: Outras linfadenites inespecíficas
+- I88.8: Outras linfadenites inespecíficas
 
-• I88.9: Linfadenite não especificada
+- I88.9: Linfadenite não especificada
 
-• I89.0: Linfedema não classificado em outra parte
+- I89.0: Linfedema não classificado em outra parte
 
-• I89.1: Linfangite
+- I89.1: Linfangite
 
-• I89.8: Outros transtornos não-infecciosos, especificados, dos vasos linfáticos e dos gânglios linfáticos
+- I89.8: Outros transtornos não-infecciosos, especificados, dos vasos linfáticos e dos gânglios linfáticos
 
-• I89.9: Transtornos não-infecciosos dos vasos linfáticos e dos gânglios linfáticos, não especificados R59: Aumento de volume dos gânglios linfáticos
+- I89.9: Transtornos não-infecciosos dos vasos linfáticos e dos gânglios linfáticos, não especificados R59: Aumento de volume dos gânglios linfáticos
 
-• R59.0: Aumento de volume localizado de gânglios linfáticos
+- R59.0: Aumento de volume localizado de gânglios linfáticos
 
-• R59.1: Aumento de volume generalizado de gânglios linfáticos
+- R59.1: Aumento de volume generalizado de gânglios linfáticos
 
-• C77: Neoplasia maligna secundária e não especificada dos gânglios linfáticos
+- C77: Neoplasia maligna secundária e não especificada dos gânglios linfáticos
 
-• C77.0: Neoplasia maligna secundária e não especificada dos gânglios linfáticos da cabeça, face e pescoço
+- C77.0: Neoplasia maligna secundária e não especificada dos gânglios linfáticos da cabeça, face e pescoço
 
-• C77.1: Neoplasia maligna secundária e não especificada dos gânglios linfáticos intratorácicos
+- C77.1: Neoplasia maligna secundária e não especificada dos gânglios linfáticos intratorácicos
 
-• C77.2: Neoplasia maligna secundária e não especificada dos gânglios linfáticos intra-abdominais
+- C77.2: Neoplasia maligna secundária e não especificada dos gânglios linfáticos intra-abdominais
 
-• C77.3: Neoplasia maligna secundária e não especificada dos gânglios linfáticos axilares e dos membros superiores
+- C77.3: Neoplasia maligna secundária e não especificada dos gânglios linfáticos axilares e dos membros superiores
 
-• C77.4: Neoplasia maligna secundária e não especificada dos gânglios linfáticos inguinais e dos membros inferiores
+- C77.4: Neoplasia maligna secundária e não especificada dos gânglios linfáticos inguinais e dos membros inferiores
 
-• C77.5: Neoplasia maligna secundária e não especificada dos gânglios linfáticos intrapélvicos
+- C77.5: Neoplasia maligna secundária e não especificada dos gânglios linfáticos intrapélvicos
 
-• C77.8: Neoplasia maligna secundária e não especificada dos gânglios linfáticos de múltiplas regiões
+- C77.8: Neoplasia maligna secundária e não especificada dos gânglios linfáticos de múltiplas regiões
 
-• C77.9: Neoplasia maligna secundária e não especificada de gânglio linfático, não especificado
+- C77.9: Neoplasia maligna secundária e não especificada de gânglio linfático, não especificado
 
-• R59.9: Adenomegalia ou aumento de volume dos gânglios linfáticos, não especificado
+- R59.9: Adenomegalia ou aumento de volume dos gânglios linfáticos, não especificado
 
-• C50: Neoplasia maligna da mama
+- C50: Neoplasia maligna da mama
 
-• C50.0: Neoplasia maligna do mamilo e aréola
+- C50.0: Neoplasia maligna do mamilo e aréola
 
-• C50.1: Neoplasia maligna da porção central da mama
+- C50.1: Neoplasia maligna da porção central da mama
 
-• C50.2: Neoplasia maligna do quadrante superior interno da mama
+- C50.2: Neoplasia maligna do quadrante superior interno da mama
 
-• C50.3: Neoplasia maligna do quadrante inferior interno da mama
+- C50.3: Neoplasia maligna do quadrante inferior interno da mama
 
-• C50.4: Neoplasia maligna do quadrante superior externo da mama
+- C50.4: Neoplasia maligna do quadrante superior externo da mama
 
-• C50.5: Neoplasia maligna do quadrante inferior externo da mama
+- C50.5: Neoplasia maligna do quadrante inferior externo da mama
 
-• C50.6: Neoplasia maligna da porção axilar da mama
+- C50.6: Neoplasia maligna da porção axilar da mama
 
-• C50.8: Neoplasia maligna da mama com lesão invasiva
+- C50.8: Neoplasia maligna da mama com lesão invasiva
 
-• C50.9: Neoplasia maligna da mama, não especificada
+- C50.9: Neoplasia maligna da mama, não especificada
 
-• C77: Neoplasia maligna secundária e não especificada dos gânglios linfáticos
+- C77: Neoplasia maligna secundária e não especificada dos gânglios linfáticos
 
-• C77.3: Neoplasia maligna secundária e não especificada dos gânglios linfáticos axilares e dos membros superiores
+- C77.3: Neoplasia maligna secundária e não especificada dos gânglios linfáticos axilares e dos membros superiores
 
-• C77.9: Neoplasia maligna secundária e não especificada de gânglio linfático, não especificado
+- C77.9: Neoplasia maligna secundária e não especificada de gânglio linfático, não especificado
 
-• I89: Outros transtornos não-infecciosos dos vasos linfáticos e dos gânglios linfáticos
+- I89: Outros transtornos não-infecciosos dos vasos linfáticos e dos gânglios linfáticos
 
-• I89.0: Linfedema não classificado em outra parte
+- I89.0: Linfedema não classificado em outra parte
 
-• I89.1: Linfangite
+- I89.1: Linfangite
 
-• I89.8: Outros transtornos não-infecciosos, especificados, dos vasos linfáticos e dos gânglios linfáticos
+- I89.8: Outros transtornos não-infecciosos, especificados, dos vasos linfáticos e dos gânglios linfáticos
 
-• I89.9: Transtornos não-infecciosos dos vasos linfáticos e dos gânglios linfáticos, não especificados
+- I89.9: Transtornos não-infecciosos dos vasos linfáticos e dos gânglios linfáticos, não especificados
 
 #### Grupo 09 - OUTROS MÉTODOS DE DIAGNÓSTICO EM MEDICINA NUCLEAR IN VIVO
 
 ***Cintilografia de glândula lacrimal (Dacriocintilografia)***
 
-• H04 - Transtornos do aparelho lacrimal
+- H04 - Transtornos do aparelho lacrimal
 
 ***Cintilografia de mama (Bilateral)***
 
-• C50: Neoplasia maligna da mama
+- C50: Neoplasia maligna da mama
 
-• C50.0: Neoplasia maligna do mamilo e aréola
+- C50.0: Neoplasia maligna do mamilo e aréola
 
-• C50.1: Neoplasia maligna da porção central da mama
+- C50.1: Neoplasia maligna da porção central da mama
 
-• C50.2: Neoplasia maligna do quadrante superior interno da mama
+- C50.2: Neoplasia maligna do quadrante superior interno da mama
 
-• C50.3: Neoplasia maligna do quadrante inferior interno da mama
+- C50.3: Neoplasia maligna do quadrante inferior interno da mama
 
-• C50.4: Neoplasia maligna do quadrante superior externo da mama
+- C50.4: Neoplasia maligna do quadrante superior externo da mama
 
-• C50.5: Neoplasia maligna do quadrante inferior externo da mama
+- C50.5: Neoplasia maligna do quadrante inferior externo da mama
 
-• C50.6: Neoplasia maligna da porção axilar da mama
+- C50.6: Neoplasia maligna da porção axilar da mama
 
-• C50.8: Neoplasia maligna da mama com lesão invasiva
+- C50.8: Neoplasia maligna da mama com lesão invasiva
 
-• C50.9: Neoplasia maligna da mama, não especificada
+- C50.9: Neoplasia maligna da mama, não especificada
 
-• N63: Nódulo mamário não especificado
+- N63: Nódulo mamário não especificado
 
 ### 5. CRITÉRIOS DE INCLUSÃO
 
@@ -1171,7 +1172,7 @@ e) Pacientes que se enquadrem nas contraindicações específicas para os seguin
 
 **CONTRAINDICAÇÕES ÀS PROVAS DE ESTRESSE¹:**
 
-• Teste Ergométrico:
+- Teste Ergométrico:
 
 Contraindicações absolutas ao estresse físico:
 
@@ -1209,7 +1210,7 @@ Contraindicações relativas ao estresse físico:
 
 5) Miocardiopatia hipertrófica obstrutiva.
 
-• Teste Farmacológico com Vasodiladores (dipiridamol, adenosina):
+- Teste Farmacológico com Vasodiladores (dipiridamol, adenosina):
 
 Contraindicações:
 
@@ -1227,15 +1228,15 @@ Contraindicações:
 
 7) História de alergia a estes fármacos.
 
-• Teste Farmacológico com agente Ino/Cronotrópico (dobutamina)
+- Teste Farmacológico com agente Ino/Cronotrópico (dobutamina)
 
 Contraindicações:
 
-▪ Taquiarritmia ventricular;
+- Taquiarritmia ventricular;
 
-▪ Hipertensão arterial não controlada;
+- Hipertensão arterial não controlada;
 
-▪ Relativas: deve ser usado com cautela em pacientes com angina instável, IAM recente (<90 dias), cardiomiopatia hipertrófica ou obstrutiva;
+- Relativas: deve ser usado com cautela em pacientes com angina instável, IAM recente (<90 dias), cardiomiopatia hipertrófica ou obstrutiva;
 
 Observação: as provas de estresse devem ser realizadas por médico treinado na realização de estresse cardíaco. Devem estar disponíveis todas as condições para realização de manobras de reanimação cardiovascular no ambiente de realização do estresse cardíaco.
 
@@ -1243,13 +1244,13 @@ Observação: as provas de estresse devem ser realizadas por médico treinado na
 
 **CONTRAINDICAÇÕES⁶:**
 
-▪ Contraindicações relativas: ritmo cardíaco irregular, por exemplo, ritmo de fibrilação atrial e arritmias ventriculares frequentes (ciclos cardíacos aberrantes em pequeno número são tolerados: <10%); gravidez e amamentação.
+- Contraindicações relativas: ritmo cardíaco irregular, por exemplo, ritmo de fibrilação atrial e arritmias ventriculares frequentes (ciclos cardíacos aberrantes em pequeno número são tolerados: <10%); gravidez e amamentação.
 
 ### 7. CONDUTA
 
-• Unidade Solicitante: Médicos das Unidades Básicas de Saúde da SES/DF; das Unidades de Atendimento Especializadas; dos Hospitais da rede SES/DF, das Unidades Hospitalares do IGES/DF e do Hospital Universitário de Brasília devem realizar o pedido de cintilografia, justificando a necessidade clínica (motivo da solicitação do exame e suspeita clínica).
+- Unidade Solicitante: Médicos das Unidades Básicas de Saúde da SES/DF; das Unidades de Atendimento Especializadas; dos Hospitais da rede SES/DF, das Unidades Hospitalares do IGES/DF e do Hospital Universitário de Brasília devem realizar o pedido de cintilografia, justificando a necessidade clínica (motivo da solicitação do exame e suspeita clínica).
 
-✓ A solicitação deve ser inserida no SISREG, preferencialmente com exames complementares (de triagem inicial ou que auxiliem na interpretação do exame solicitado).
+  - A solicitação deve ser inserida no SISREG, preferencialmente com exames complementares (de triagem inicial ou que auxiliem na interpretação do exame solicitado).
 
 Quadro 1. Definição dos profissionais que podem solicitar exames de cintilografia na SES-DF.
 
@@ -1269,13 +1270,13 @@ Quadro 1. Definição dos profissionais que podem solicitar exames de cintilogra
 
 Fonte: Elaboração própria
 
-• Complexo Regulador do Distrito Federal: A Central de Regulação Ambulatorial (CERA) avalia a indicação, classifica a prioridade e autoriza o procedimento
+- Complexo Regulador do Distrito Federal: A Central de Regulação Ambulatorial (CERA) avalia a indicação, classifica a prioridade e autoriza o procedimento
 
-• Unidade Executante:
+- Unidade Executante:
 
-✓ O HUB realizará os exames com base nas solicitaçõesaprovadas pela regulação.
+  - O HUB realizará os exames com base nas solicitaçõesaprovadas pela regulação.
 
-✓ Qualquer outra instituição contratada ou conveniada à SES/DF para realizar exames de cintilografia deverá seguir as normas e fluxos estabelecidos neste Protocolo.
+  - Qualquer outra instituição contratada ou conveniada à SES/DF para realizar exames de cintilografia deverá seguir as normas e fluxos estabelecidos neste Protocolo.
 
 ### 8. FLUXO DE ACESSO
 
@@ -1320,13 +1321,13 @@ SISREG III: O Sistema de Regulação atualmente utilizado pela SES/DF – SISREG
 
 Como classificação, foram definidas as prioridades:
 
-• Vermelha: pacientes internados e com alterações agudas cujo exame é realizado em caráter de urgência; estadiamento oncológico; pacientes em Ofertas de Cuidados Integrados (OCI) que não estejam contemplados em pacotes.
+- Vermelha: pacientes internados e com alterações agudas cujo exame é realizado em caráter de urgência; estadiamento oncológico; pacientes em Ofertas de Cuidados Integrados (OCI) que não estejam contemplados em pacotes.
 
-• Amarela: sobretudo pacientes oncológicos (inclusive de OCIs) ou com risco de evolução desfavorável em curto prazo;
+- Amarela: sobretudo pacientes oncológicos (inclusive de OCIs) ou com risco de evolução desfavorável em curto prazo;
 
-• Verde: casos não urgentes, contemplados pelo protocolo ou exames de controle;
+- Verde: casos não urgentes, contemplados pelo protocolo ou exames de controle;
 
-• Azul: demais casos - os quais podem se beneficiar de outros métodos.
+- Azul: demais casos - os quais podem se beneficiar de outros métodos.
 
 Assim, sugerimos como Classificação de Risco para os exames a seguir:
 

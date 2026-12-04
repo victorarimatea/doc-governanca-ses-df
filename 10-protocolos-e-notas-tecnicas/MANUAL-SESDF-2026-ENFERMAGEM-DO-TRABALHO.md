@@ -11,7 +11,7 @@ status_documental: "Vigente — aprovado pela Portaria SES-DF nº 632, de 27/07/
 arquivo_original: "MANUAL-SESDF-2026-ENFERMAGEM-DO-TRABALHO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-de-enfermagem-do-trabalho-da-ses-df-1-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [etica-e-exercicio-profissional, vigilancia-em-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 44 |
 | Nome do Arquivo Original | MANUAL-SESDF-2026-ENFERMAGEM-DO-TRABALHO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/manual-de-enfermagem-do-trabalho-da-ses-df-1-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -60,6 +60,7 @@ acesso: publico
 - **Outras correções manuais:** os links das fichas de notificação do SINAN (item 2.2.1.6), em que cada endereço tinha ficado colado ao nome do agravo seguinte, foram reorganizados um por agravo (o item "CÂNCER RELACIONADO AO TRABALHO: Disponível em:" não traz endereço no PDF); o endereço do Protocolo Linha de Cuidados ATMB (item 2.2.1.7), partido em três pedaços fora de ordem, foi reconstituído; foram separados trechos colados ("(COFEN, 2024). Avaliação de Enfermagem:", "… Consulta de Enfermagem do Trabalho e Imunização:", "h. SIPAT/ABRIL VERDE", "(CRPIAS) De acordo…", "Prescrição da Profilaxia Pós - Exposição – PEP"); "líquidos de serosas" / "- peritoneal…", que tinha virado item de lista, foi unido; nas referências, uma referência colada à anterior foi separada e duas partidas foram unidas.
 - **Figuras:** 1 guardada em `assets/MANUAL-SESDF-2026-ENFERMAGEM-DO-TRABALHO/` (Figura 1: Fluxo Administrativo em caso de Acidente em Serviço, página 29, fluxograma em raias; 59 KB), com o texto transcrito por leitura visual abaixo dela, na ordem do fluxo. O logotipo do rodapé, repetido em todas as páginas, e os elementos da capa ficaram de fora.
 - **Conferência palavra a palavra:** 13.834 palavras no PDF (sem o rodapé) e na transcrição (sem marcadores, linhas de imagem e texto da figura), nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 72 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 68 "●", 4 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 14.193 palavras antes e 14.193 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
 
 ---
 
@@ -259,7 +260,7 @@ Nota: Entretanto, na SES-DF o exame médico periódico não é obrigatório, ou 
 
 A periodicidade do exame obedece os critérios:
 
-● Para empregados expostos a riscos ocupacionais identificados e classificados no PGR e para portadores de doenças crônicas que aumentem a susceptibilidade a tais riscos poderá ser a cada ano ou a intervalos menores, a critério do médico responsável (GOVERNO DO DISTRITO FEDERAL, 2016).
+- Para empregados expostos a riscos ocupacionais identificados e classificados no PGR e para portadores de doenças crônicas que aumentem a susceptibilidade a tais riscos poderá ser a cada ano ou a intervalos menores, a critério do médico responsável (GOVERNO DO DISTRITO FEDERAL, 2016).
 
 Imunização do Trabalhador: ação preventiva com contribuições para a preservação da saúde. Os benefícios se estendem à redução da ocorrência de absenteísmo por adoecimento, manutenção da produtividade no trabalho e proteção da coletividade. É uma ação que precede os exames ocupacionais, sendo uma intervenção específica para os fatores de risco biológico imunopreveníveis (BRASIL, 2024).
 
@@ -325,11 +326,11 @@ IX - executar outras atividades que lhe forem atribuídas.
 
 O CEREST também é composto por equipe multiprofissional, cujas atribuições são comuns a todos os membros da equipe:
 
-● Prestar assistência especializada aos trabalhadores acometidos por doenças e/ou agravos relacionados ao trabalho;
+- Prestar assistência especializada aos trabalhadores acometidos por doenças e/ou agravos relacionados ao trabalho;
 
-● Realizar promoção, proteção, recuperação da saúde dos trabalhadores;
+- Realizar promoção, proteção, recuperação da saúde dos trabalhadores;
 
-● Investigar as condições do ambiente de trabalho utilizando dados epidemiológicos em conjunto com a Vigilância Sanitária (MINISTÉRIO DA SAÚDE, 2025).
+- Investigar as condições do ambiente de trabalho utilizando dados epidemiológicos em conjunto com a Vigilância Sanitária (MINISTÉRIO DA SAÚDE, 2025).
 
 ###### 2.2.1.2 ATRIBUIÇÕES DO ENFERMEIRO DO TRABALHO
 
@@ -437,11 +438,11 @@ VII. Manter a organização da sala/consultório utilizado para a realização d
 
 Avaliação de Enfermagem:
 
-● Coleta de dados subjetivos (entrevista e anamnese ocupacional) e objetivos (exame físico) inicial e contínua, pertinentes à saúde da pessoa, da família, coletividade e grupos especiais, realizada mediante auxílio de técnicas (resultados de exames laboratorial, de imagem e sorologias, caderneta de vacinação do trabalhador, testes clínicos, escalas de avaliação validadas, protocolos institucionais e outros) para a obtenção de informações sobre as necessidades do cuidado de Enfermagem e saúde relevantes para a prática;
+- Coleta de dados subjetivos (entrevista e anamnese ocupacional) e objetivos (exame físico) inicial e contínua, pertinentes à saúde da pessoa, da família, coletividade e grupos especiais, realizada mediante auxílio de técnicas (resultados de exames laboratorial, de imagem e sorologias, caderneta de vacinação do trabalhador, testes clínicos, escalas de avaliação validadas, protocolos institucionais e outros) para a obtenção de informações sobre as necessidades do cuidado de Enfermagem e saúde relevantes para a prática;
 
-● Queixas atuais ou motivo da consulta;
+- Queixas atuais ou motivo da consulta;
 
-● Coleta de informações adicionais.
+- Coleta de informações adicionais.
 
 Quadro 1 - Exemplo de escala que pode ser utilizada na etapa de avaliação de enfermagem no contexto da Enfermagem do Trabalho. Brasília-DF, 2025.
 
@@ -451,37 +452,37 @@ Quadro 1 - Exemplo de escala que pode ser utilizada na etapa de avaliação de e
 
 Diagnóstico de Enfermagem:
 
-● Identificação de problemas existentes, condições de vulnerabilidades ou disposições para melhorar comportamentos de saúde;
+- Identificação de problemas existentes, condições de vulnerabilidades ou disposições para melhorar comportamentos de saúde;
 
-● Representação do julgamento clínico das informações obtidas sobre as necessidades do cuidado de Enfermagem e saúde da pessoa, família, coletividade ou grupos especiais;
+- Representação do julgamento clínico das informações obtidas sobre as necessidades do cuidado de Enfermagem e saúde da pessoa, família, coletividade ou grupos especiais;
 
-● Uso de arcabouço teórico aplicado à prática da Enfermagem do Trabalho e Sistema de Linguagem Padronizada em Enfermagem para denominação dos fenômenos de enfermagem identificados, como a Classificação Internacional para a Prática de Enfermagem (CIPE®), Diagnósticos de Enfermagem da NANDA-I, dentre outros sistemas de classificações em Saúde e Enfermagem.
+- Uso de arcabouço teórico aplicado à prática da Enfermagem do Trabalho e Sistema de Linguagem Padronizada em Enfermagem para denominação dos fenômenos de enfermagem identificados, como a Classificação Internacional para a Prática de Enfermagem (CIPE®), Diagnósticos de Enfermagem da NANDA-I, dentre outros sistemas de classificações em Saúde e Enfermagem.
 
 Planejamento de Enfermagem:
 
 Desenvolvimento de um Plano de Cuidados, contendo o suporte teórico e Sistema de Linguagem Padronizada em Enfermagem para denominação dos fenômenos e ações de enfermagem (como a Classificação Internacional para a Prática de Enfermagem (CIPE®), Diagnósticos de Enfermagem da NANDA-I, NIC - Classificação das Intervenções de Enfermagem, NOC - Classificação dos Resultados de Enfermagem,dentre outros sistemas de classificações em Saúde e Enfermagem), partindo da:
 
-● Priorização de Diagnósticos de Enfermagem;
+- Priorização de Diagnósticos de Enfermagem;
 
-● Determinação de resultados (quantitativos e/ou qualitativos) esperados e exequíveis de enfermagem ocupacional e de saúde do trabalhador; e
+- Determinação de resultados (quantitativos e/ou qualitativos) esperados e exequíveis de enfermagem ocupacional e de saúde do trabalhador; e
 
-● Tomada de decisão terapêutica, declarada pela prescrição de enfermagem das intervenções, ações/atividades e protocolos assistenciais.
+- Tomada de decisão terapêutica, declarada pela prescrição de enfermagem das intervenções, ações/atividades e protocolos assistenciais.
 
 Implementação de Enfermagem:
 
 Realização das intervenções, ações e atividades previstas no planejamento assistencial, pela equipe de enfermagem, respeitando as resoluções/pareceres do Conselho Federal e Conselhos Regionais de Enfermagem quanto a competência técnica de cada profissional, por meio da servidores/ trabalhadores e comunicação contínua, inclusive com a checagem quanto à execução da prescrição de enfermagem, e apoiados nos seguintes padrões:
 
-● Padrões de cuidados de Enfermagem do Trabalho: cuidados autônomos do Enfermeiro do Trabalho, ou seja, prescritos de forma independente, e realizados pelo Enfermeiro do Trabalho, por Técnico de enfermagem ou por Auxiliar de Enfermagem, observadas as competências técnicas de cada profissional e os preceitos legais da profissão;
+- Padrões de cuidados de Enfermagem do Trabalho: cuidados autônomos do Enfermeiro do Trabalho, ou seja, prescritos de forma independente, e realizados pelo Enfermeiro do Trabalho, por Técnico de enfermagem ou por Auxiliar de Enfermagem, observadas as competências técnicas de cada profissional e os preceitos legais da profissão;
 
-● Padrões de cuidados Interprofissionais: cuidados colaborativos com as demais profissões de saúde envolvidas nas áreas de segurança e saúde no trabalho;
+- Padrões de cuidados Interprofissionais: cuidados colaborativos com as demais profissões de saúde envolvidas nas áreas de segurança e saúde no trabalho;
 
-● Padrões de cuidados em Programas de Saúde Ocupacional: cuidados advindos de protocolos da SES-DF, do MS e protocolos da área, tais como prescrição de medicamentos padronizados nos programas de saúde pública e em rotina aprovada pela instituição, bem como a solicitação de exames ocupacionais de rotina e complementares (COFEN, 2024).
+- Padrões de cuidados em Programas de Saúde Ocupacional: cuidados advindos de protocolos da SES-DF, do MS e protocolos da área, tais como prescrição de medicamentos padronizados nos programas de saúde pública e em rotina aprovada pela instituição, bem como a solicitação de exames ocupacionais de rotina e complementares (COFEN, 2024).
 
 Evolução de Enfermagem:
 
-● Avaliação dos resultados alcançados de enfermagem ocupacional e saúde, permitindo a análise e a revisão de todo o Processo de Enfermagem;
+- Avaliação dos resultados alcançados de enfermagem ocupacional e saúde, permitindo a análise e a revisão de todo o Processo de Enfermagem;
 
-● A evolução dos resultados alcançados podem ser identificados pelo Enfermeiro do Trabalho na consulta inicial e nas subsequentes (COFEN, 2024). Todas as etapas devem ser registradas no prontuário ocupacional da SES-DF.
+- A evolução dos resultados alcançados podem ser identificados pelo Enfermeiro do Trabalho na consulta inicial e nas subsequentes (COFEN, 2024). Todas as etapas devem ser registradas no prontuário ocupacional da SES-DF.
 
 ###### 2.2.1.5 ATRIBUIÇÕES DO TÉCNICO DE ENFERMAGEM NO NSHMT
 
@@ -533,23 +534,23 @@ VI. Investigação de agravo relacionados a saúde do trabalhador.
 
 Recomendações:
 
-● Solicitar à Gerência de Informação e Análise de Situação em Saúde (GIASS) SES-DF a senha de acesso ao SINAN, via e-mail: svs.giass@saude.df.gov.br;
+- Solicitar à Gerência de Informação e Análise de Situação em Saúde (GIASS) SES-DF a senha de acesso ao SINAN, via e-mail: svs.giass@saude.df.gov.br;
 
-● Acessar o SINAN: www.saude.gov.br/sinan;
+- Acessar o SINAN: www.saude.gov.br/sinan;
 
-● Clicar no atalho/ícone SINANNET ou SINAN WEB na área de trabalho do computador;
+- Clicar no atalho/ícone SINANNET ou SINAN WEB na área de trabalho do computador;
 
-● Preencher os campos obrigatórios;
+- Preencher os campos obrigatórios;
 
-● A notificação de agravo relacionado ao trabalho no primeiro atendimento ao servidor, em até 24 (vinte e quatro) horas, por meio do Sistema de Informação de Agravos de Notificação (SINAN). Caso não haja acesso ao sistema, a notificação deverá ser realizada por meio de ficha impressa, devendo esta ser posteriormente inserida no SINAN;
+- A notificação de agravo relacionado ao trabalho no primeiro atendimento ao servidor, em até 24 (vinte e quatro) horas, por meio do Sistema de Informação de Agravos de Notificação (SINAN). Caso não haja acesso ao sistema, a notificação deverá ser realizada por meio de ficha impressa, devendo esta ser posteriormente inserida no SINAN;
 
-● Manter fichas impressas de notificação de agravos relacionados ao trabalho disponíveis para utilização em casos de instabilidade da internet;
+- Manter fichas impressas de notificação de agravos relacionados ao trabalho disponíveis para utilização em casos de instabilidade da internet;
 
-● A investigação epidemiológica das doenças e dos agravos relacionados ao trabalho constitui atividade obrigatória, devendo ser realizada a partir da suspeita de caso ou da identificação de outros trabalhadores expostos aos mesmos fatores de risco. Os profissionais de saúde e segurança do trabalho devem atuar na identificação e mitigação dos riscos existentes, com o objetivo de prevenir a ocorrência de novos agravos ou acidentes de trabalho;
+- A investigação epidemiológica das doenças e dos agravos relacionados ao trabalho constitui atividade obrigatória, devendo ser realizada a partir da suspeita de caso ou da identificação de outros trabalhadores expostos aos mesmos fatores de risco. Os profissionais de saúde e segurança do trabalho devem atuar na identificação e mitigação dos riscos existentes, com o objetivo de prevenir a ocorrência de novos agravos ou acidentes de trabalho;
 
-● Os casos de doenças e de agravos relacionados ao trabalho, são de notificação compulsória e devem ser notificados no Sistema de Informação de Agravos de Notificação após a confirmação da relação com o trabalho, por meio da investigação epidemiológica;
+- Os casos de doenças e de agravos relacionados ao trabalho, são de notificação compulsória e devem ser notificados no Sistema de Informação de Agravos de Notificação após a confirmação da relação com o trabalho, por meio da investigação epidemiológica;
 
-● Ressalta-se que a notificação compulsória é obrigatória para todos os profissionais de saúde, responsáveis por serviços de saúde ou autoridades de saúde pública.
+- Ressalta-se que a notificação compulsória é obrigatória para todos os profissionais de saúde, responsáveis por serviços de saúde ou autoridades de saúde pública.
 
 Seguem os links das fichas de notificação dos Agravos Relacionados à Saúde do Trabalhador:
 
@@ -593,19 +594,19 @@ III. Realizar a notificação compulsória para Acidente de Trabalho com Materia
 
 IV. Avaliar os seguintes aspectos antes da indicação de antirretrovirais:
 
-● Tempo decorrido desde a exposição: a PEP deve ser iniciada o mais rápido possível, preferencialmente nas primeiras duas horas após o evento. O início dentro desse período é considerado o padrão ouro. O limite máximo para início é de até 72 horas após a exposição;
+- Tempo decorrido desde a exposição: a PEP deve ser iniciada o mais rápido possível, preferencialmente nas primeiras duas horas após o evento. O início dentro desse período é considerado o padrão ouro. O limite máximo para início é de até 72 horas após a exposição;
 
-● O tipo de material biológico envolvido na exposição: sangue, sêmen, fluidos vaginais, líquidos de serosas (peritoneal, pleural, pericárdico, líquido amniótico, líquor, líquido articular e leite materno);
+- O tipo de material biológico envolvido na exposição: sangue, sêmen, fluidos vaginais, líquidos de serosas (peritoneal, pleural, pericárdico, líquido amniótico, líquor, líquido articular e leite materno);
 
-● A via de exposição: percutânea, membrana mucosa, cutânea em pele não íntegra ou mordedura com presença de sangue;
+- A via de exposição: percutânea, membrana mucosa, cutânea em pele não íntegra ou mordedura com presença de sangue;
 
-● Status sorológico da pessoa exposta e, quando possível, da fonte: deve-se investigar, por meio de testes rápidos (HIV, sífilis, hepatites B e C e para gravidez, quando pertinente), a condição sorológica da pessoa exposta e, sempre que possível, da pessoa fonte. A realização desses testes não deve atrasar o início da profilaxia;
+- Status sorológico da pessoa exposta e, quando possível, da fonte: deve-se investigar, por meio de testes rápidos (HIV, sífilis, hepatites B e C e para gravidez, quando pertinente), a condição sorológica da pessoa exposta e, sempre que possível, da pessoa fonte. A realização desses testes não deve atrasar o início da profilaxia;
 
-● Avaliar os resultados de exames conforme Protocolo: Linha de Cuidados -ATMB/SES. Disponível em: https://www.saude.df.gov.br/documents/37101/0/Protocolo_Linha_de_Cuidados_ATMB_SES_NOVO.pdf/da9eb727-0965-73a4-cbc7-84b4cc3441cd?t=1718804697499.
+- Avaliar os resultados de exames conforme Protocolo: Linha de Cuidados -ATMB/SES. Disponível em: https://www.saude.df.gov.br/documents/37101/0/Protocolo_Linha_de_Cuidados_ATMB_SES_NOVO.pdf/da9eb727-0965-73a4-cbc7-84b4cc3441cd?t=1718804697499.
 
 Nota: Em caso de resultado reagente para o HIV da pessoa exposta, os antirretrovirais não estão indicados como profilaxia, uma vez que a infecção ocorreu antes da exposição.
 
-● Status vacinal de HBV e dT.
+- Status vacinal de HBV e dT.
 
 V. Prescrever profilaxia pós-exposição (PEP) ao HIV, às hepatites virais, à sífilis e a outras infecções sexualmente transmissíveis (ISTs) de acordo com o protocolo do Ministério da Saúde e portaria da SES-DF.
 
@@ -649,91 +650,91 @@ XII. Caso haja necessidade, o enfermeiro do trabalho deverá acompanhar o servid
 
 Código: POP-GSHMT-001 Acidente em serviço Servidor
 
-● O servidor acidentado deverá procurar assistência médica imediatamente e solicitar um documento comprobatório do primeiro atendimento, contendo descrição detalhada da lesão, podendo ser, por exemplo, GAE, relatório ou laudo médico;
+- O servidor acidentado deverá procurar assistência médica imediatamente e solicitar um documento comprobatório do primeiro atendimento, contendo descrição detalhada da lesão, podendo ser, por exemplo, GAE, relatório ou laudo médico;
 
-● Comunicar o acidente à chefia imediata,
+- Comunicar o acidente à chefia imediata,
 
-● Autuar processo de Investigação de Acidente em Serviço, NÍVEL RESTRITO, em até 48h;
+- Autuar processo de Investigação de Acidente em Serviço, NÍVEL RESTRITO, em até 48h;
 
 Anexar documentação:
 
-● ESCALA DE SERVIÇO (assinada pela chefia imediata);
+- ESCALA DE SERVIÇO (assinada pela chefia imediata);
 
-● FOLHA DE PONTO (assinada pela chefia imediata);
+- FOLHA DE PONTO (assinada pela chefia imediata);
 
-● BOLETIM DE OCORRÊNCIA, nos casos que se aplica;
+- BOLETIM DE OCORRÊNCIA, nos casos que se aplica;
 
 Obs: NÃO anexar laudos médicos sigilosos, os laudos deverão ser entregues ao médico do trabalho na avaliação presencial.
 
 Nos casos de acidente em serviço SEM NECESSIDADE DE AFASTAMENTO:
 
-● O servidor deverá preencher a Comunicação de Acidente em Serviço - CAS (disponível no SEI);
+- O servidor deverá preencher a Comunicação de Acidente em Serviço - CAS (disponível no SEI);
 
-● Encaminhar o processo para o Núcleo de Segurança, Higiene e Medicina do Trabalho.
+- Encaminhar o processo para o Núcleo de Segurança, Higiene e Medicina do Trabalho.
 
 Nos casos de acidente em serviço COM NECESSIDADE DE AFASTAMENTO:
 
-● O servidor deverá preencher o Requerimento de Investigação de Acidente em Serviço (disponível processo SEI) e atribuir o processo à chefia imediata ou ao responsável pela unidade para ciência no processo.
+- O servidor deverá preencher o Requerimento de Investigação de Acidente em Serviço (disponível processo SEI) e atribuir o processo à chefia imediata ou ao responsável pela unidade para ciência no processo.
 
-● Independente do número de dias de licença médica, o servidor deverá agendar atendimento por meio do SIAPMED https://siapmed.df.gov.br/login.html. Ao comparecer à perícia médica deverá informar que o atestado médico foi devido a acidente ocorrido no ambiente de trabalho.
+- Independente do número de dias de licença médica, o servidor deverá agendar atendimento por meio do SIAPMED https://siapmed.df.gov.br/login.html. Ao comparecer à perícia médica deverá informar que o atestado médico foi devido a acidente ocorrido no ambiente de trabalho.
 
-● Em caso de impossibilidade do acidentado comparecer à Unidade de Perícia Médica, poderá utilizar-se de terceiros ou da chefia imediata munidos de relatório médico que justifique sua ausência.
+- Em caso de impossibilidade do acidentado comparecer à Unidade de Perícia Médica, poderá utilizar-se de terceiros ou da chefia imediata munidos de relatório médico que justifique sua ausência.
 
-● Encaminhar o processo para a Gerência de Pessoas ou unidade equivalente para anexar ficha cadastral.
+- Encaminhar o processo para a Gerência de Pessoas ou unidade equivalente para anexar ficha cadastral.
 
 Chefia imediata
 
-● Dar ciência no formulário de Comunicação de Acidente em Serviço (CAS) ou Requerimento de Investigação de Acidente em serviço;
+- Dar ciência no formulário de Comunicação de Acidente em Serviço (CAS) ou Requerimento de Investigação de Acidente em serviço;
 
-● Se necessário, auxiliar o servidor na abertura de processo dentro do prazo;
+- Se necessário, auxiliar o servidor na abertura de processo dentro do prazo;
 
-● Encaminhar o processo para a Gerência de Pessoas ou unidade equivalente para anexar a ficha cadastral.
+- Encaminhar o processo para a Gerência de Pessoas ou unidade equivalente para anexar a ficha cadastral.
 
 Gerência de Pessoas (GP) OU UNIDADE EQUIVALENTE:
 
-● Anexar ficha cadastral;
+- Anexar ficha cadastral;
 
-● Encaminhar o processo para o NSHMT;
+- Encaminhar o processo para o NSHMT;
 
-● Encaminhar para publicação os processos de acidente de trabalho.
+- Encaminhar para publicação os processos de acidente de trabalho.
 
 Núcleos de Segurança, Higiene e Medicina do Trabalho (NSHMT)
 
-● Realizar as convocações para avaliação médica;
+- Realizar as convocações para avaliação médica;
 
-● Orientar o servidor;
+- Orientar o servidor;
 
-● Registrar e notificar no SINAN o acidente de trabalho;
+- Registrar e notificar no SINAN o acidente de trabalho;
 
-● Encaminhar os autos para a Comissão de Investigação de Acidente em Serviço - CRPIAS.
+- Encaminhar os autos para a Comissão de Investigação de Acidente em Serviço - CRPIAS.
 
 Comissão Regional Permanente de Investigação de Acidente em Serviço (CRPIAS)
 
 De acordo com o Decreto Nº 34.023, de 10 de dezembro de 2012 que regulamenta os Procedimentos Médico-Periciais e de Saúde Ocupacional da Secretaria de Estado de Administração Pública, no âmbito da Administração Direta, Autárquica e Fundacional do Distrito Federal, e dá outras providências e do Manual de Saúde e Segurança do Trabalho do GDF, a Comissão de Investigação de Acidente em Serviço deverá conduzir a investigação do acidente de trabalho/acidente em serviço, conforme descrito a seguir:
 
-● Apurar o acidente em serviço de acordo com as orientações do Manual de Segurança do Trabalho do GDF;
+- Apurar o acidente em serviço de acordo com as orientações do Manual de Segurança do Trabalho do GDF;
 
-● Elaborar a ata conclusiva da Investigação de Acidente em Serviço e demais documentos necessários;
+- Elaborar a ata conclusiva da Investigação de Acidente em Serviço e demais documentos necessários;
 
-● Encaminhar os autos para a Junta de Acidente em Serviço - JAS/GPSS/COPS/SUBSAUDE
+- Encaminhar os autos para a Junta de Acidente em Serviço - JAS/GPSS/COPS/SUBSAUDE
 
-● Após retorno dos autos por parte da JAS/GPSS/COPS/SUBSAUDE, independente do tipo de conclusão, a gestão de pessoas deve proceder com a publicação em diário oficial do Distrito Federal, em seguida, arquivar o processo.
+- Após retorno dos autos por parte da JAS/GPSS/COPS/SUBSAUDE, independente do tipo de conclusão, a gestão de pessoas deve proceder com a publicação em diário oficial do Distrito Federal, em seguida, arquivar o processo.
 
 Junta de Acidente em Serviço (JAS/SUBSAÚDE):
 
-● Definir o nexo causal, positivo ou negativo.
+- Definir o nexo causal, positivo ou negativo.
 
-● Restituir os autos para a Comissão de Investigação de Acidente em Serviço.
+- Restituir os autos para a Comissão de Investigação de Acidente em Serviço.
 
 ATUAÇÃO DA EQUIPE DO NSHMT nos Casos de Acidente de Trabalho com Exposição À Material Biológico-ATMB.
 
-● Acolher a pessoa exposta em local adequado, em que seja garantido o direito à privacidade;
+- Acolher a pessoa exposta em local adequado, em que seja garantido o direito à privacidade;
 
-● Identificar as atitudes de risco para planejar o aumento de proteção da pessoa exposta (excesso de carga de trabalho, disponibilidade e o uso de equipamento de proteção individual (EPI) e de instrumentos perfurocortantes com dispositivos de segurança);
+- Identificar as atitudes de risco para planejar o aumento de proteção da pessoa exposta (excesso de carga de trabalho, disponibilidade e o uso de equipamento de proteção individual (EPI) e de instrumentos perfurocortantes com dispositivos de segurança);
 
-● Realizar a notificação compulsória para Acidente de Trabalho com exposição à Material Biológico no SINAN;
+- Realizar a notificação compulsória para Acidente de Trabalho com exposição à Material Biológico no SINAN;
 
-● Agendar avaliações médicas.
+- Agendar avaliações médicas.
 
 A periodicidade das avaliações médicas nos casos de acidente com exposição à material biológico deverão ocorrer em conformidade com as recomendações do MS:
 
@@ -844,11 +845,11 @@ VI. Apresentar-se ao chefe/supervisor da unidade, instruí-lo quanto ao propósi
 
 VII. Percorrer o ambiente inspecionado com atenção, identificando possíveis não conformidades e analisando os riscos aos quais os trabalhadores/servidores estão expostos em cada espaço, com atenção aos itens abaixo:
 
-● Verificar os postos de trabalho, identificando fatores que possam contribuir para o adoecimento dos servidores, acidentes de trabalho ou doenças ocupacionais;
+- Verificar os postos de trabalho, identificando fatores que possam contribuir para o adoecimento dos servidores, acidentes de trabalho ou doenças ocupacionais;
 
-● Avaliar as condições do ambiente, incluindo iluminação, ventilação, ergonomia, riscos de incêndio, estrutura física e demais fatores de natureza física, química, biológica, ergonômica ou psicossocial;
+- Avaliar as condições do ambiente, incluindo iluminação, ventilação, ergonomia, riscos de incêndio, estrutura física e demais fatores de natureza física, química, biológica, ergonômica ou psicossocial;
 
-● Verificar o uso adequado dos Equipamentos de Proteção Individual (EPIs), observando sua disponibilidade, estado de conservação, adequação aos riscos existentes e o treinamento dos trabalhadores para sua correta utilização.
+- Verificar o uso adequado dos Equipamentos de Proteção Individual (EPIs), observando sua disponibilidade, estado de conservação, adequação aos riscos existentes e o treinamento dos trabalhadores para sua correta utilização.
 
 VIII. Registrar as não conformidades identificadas de forma escrita e fotográfica, incluindo a denominação do local inspecionado e a data da verificação;
 
@@ -944,13 +945,13 @@ Profilaxia Pré-Exposição da Raiva:
 
 Conforme o Ministério da Saúde, a profilaxia pré-exposição da raiva é indicada para pessoas com risco de exposição permanente ao vírus da raiva, durante atividades ocupacionais, como os grupos descritos abaixo:
 
-• Profissionais e auxiliares de laboratórios de virologia e anatomopatologia para a raiva;
+- Profissionais e auxiliares de laboratórios de virologia e anatomopatologia para a raiva;
 
-• Profissionais que atuam na captura de quirópteros (morcegos);
+- Profissionais que atuam na captura de quirópteros (morcegos);
 
-• Médicos veterinários e outros profissionais que atuam constantemente sob risco de exposição ao vírus rábico (zootecnistas, agrônomos, biólogos, funcionários de zoológicos/parques ambientais, espeleólogos);
+- Médicos veterinários e outros profissionais que atuam constantemente sob risco de exposição ao vírus rábico (zootecnistas, agrônomos, biólogos, funcionários de zoológicos/parques ambientais, espeleólogos);
 
-• Profissionais que atuam em área epidêmica para raiva canina de variantes 1 e 2, com registro de casos nos últimos cinco anos, na captura, contenção, manejo, coleta de amostras, vacinação de cães, que podem ser vítimas de ataques por cães.
+- Profissionais que atuam em área epidêmica para raiva canina de variantes 1 e 2, com registro de casos nos últimos cinco anos, na captura, contenção, manejo, coleta de amostras, vacinação de cães, que podem ser vítimas de ataques por cães.
 
 Considerando as atividades desenvolvidas pelos servidores da Diretoria de Vigilância em Saúde Ambiental (DIVAL) como a captura de quirópteros (morcegos) e análises de amostras no laboratório de raiva.
 
