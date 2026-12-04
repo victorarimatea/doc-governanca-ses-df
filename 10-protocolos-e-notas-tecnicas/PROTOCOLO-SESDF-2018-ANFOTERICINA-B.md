@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — vigência de 17/12/2018 a 17/12
 arquivo_original: "PROTOCOLO-SESDF-2018-ANFOTERICINA-B.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/f863efb9-bc1e-45d2-bb14-f72be18e626f"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [assistencia-farmaceutica, atencao-hospitalar]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 13 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2018-ANFOTERICINA-B.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/f863efb9-bc1e-45d2-bb14-f72be18e626f |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -59,6 +59,8 @@ acesso: publico
 - **Correções manuais depois do extrator:** a lista da CID-10 ficou um item por linha, como no PDF (os quatro últimos códigos tinham sido juntados num parágrafo); os subtítulos "Criptococose do SNC", "Histoplasmose disseminada" e "Leishmaniose", em linha própria no PDF, foram separados dos parágrafos seguintes; nas referências 7 e 13, a continuação que começa por número ("1 March 2016", "2016 UPDATE") voltou à referência.
 - **Fidelidade:** grafias do original mantidas, como "infeccções", "Aspergillus terréus", "Ministério da Saude", "3 to 5 mg/kg", "Deerfiled", "Sequuspharmaceuticals", "0,1 mg/k g", "CARALHO", "Ver. C. Med", "Micoses. 2017", "Moen MD 1", "Kleinberg M1", a letra grega "Β" (beta) no lugar do "B" latino em dez ocorrências de "Anfotericina Β" (texto da Introdução tirado do livro da Fiocruz), o item "Em pacientes imunocomprometidos…" do item 8.3.2 terminado sem ponto ("…como profilaxia secundária") e a referência 13 interrompida em "Luis Ostrosky".
 - **Conferência palavra a palavra:** 4.451 palavras no PDF (sem o rodapé) e na transcrição (sem marcadores), nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** só as Observações mudam (decisão RASTRO-ONDA6-L3, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): o método acima remetia ao "relatório do grupo", fora do acervo. O relatório JSON do grupo e a cópia ajustada do extrator usadas em 03/12/2026 não foram guardados (ficavam em `/home/claude/onda6/` e `/tmp/`, apagados no fim da sessão); os ajustes foram reconstituídos a partir do `backlog-versoes.md` (v1.64.0, "Pendências") e das Observações das obras do mesmo grupo, e estão em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`. O texto transcrito e a conferência palavra a palavra não mudam.
+- **Ajustes de extrator usados (grupo 4 de 03/12/2026, reconstituídos em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`):** nesta obra, pelo Método acima: (1) marcadores Symbol convertidos em "- "; (2) continuação de item com recuo pendente unida ao item. O Método registra que a conferência do extrator do repositório e a da cópia deram o mesmo resultado. O grupo é dedução: as Observações desta obra têm a mesma redação das da Casa de Parto São Sebastião (R6-0130), que cita a cópia `/tmp/grupo4/onda6_word_g4.py`.
 
 ---
 

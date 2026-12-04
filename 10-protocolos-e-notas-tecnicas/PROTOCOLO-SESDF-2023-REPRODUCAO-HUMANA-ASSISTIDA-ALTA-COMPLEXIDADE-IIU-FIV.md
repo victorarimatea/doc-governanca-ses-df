@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — vigência de 18/12/2023 a 18/12
 arquivo_original: "PROTOCOLO-SESDF-2023-REPRODUCAO-HUMANA-ASSISTIDA-ALTA-COMPLEXIDADE-IIU-FIV.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-tratamento-de-reproducao-humana-assistida-de-alta-complexidade-iiu-e-fiv-1-pdf"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [atencao-materna-e-infantil, regulacao-do-acesso]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 16 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2023-REPRODUCAO-HUMANA-ASSISTIDA-ALTA-COMPLEXIDADE-IIU-FIV.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-tratamento-de-reproducao-humana-assistida-de-alta-complexidade-iiu-e-fiv-1-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,8 @@ acesso: publico
 - **Figura:** 1 imagem guardada em `assets/PROTOCOLO-SESDF-2023-REPRODUCAO-HUMANA-ASSISTIDA-ALTA-COMPLEXIDADE-IIU-FIV/p016-figura-1.png` (página 16, "FLUXOGRAMA CASAL INFÉRTIL SES DF III", 1.192 px de largura, 0,43 MB). O fluxograma tem quatro faixas (APS, atenção secundária, ambulatório do HMIB e CEPRA), dezenas de caixas, legendas de siglas e quatro notas de rodapé (bem mais de 200 palavras); a leitura visual ficou como pendência da Trilha I (`[LEITURA VISUAL PENDENTE — Trilha I]`).
 - **Fidelidade:** grafias do original mantidas, como "Secretária de Saúde do Estado do Rio Grande do Sul", "associada à fatores do parceiro", os códigos N97.7 e N97.8 com o mesmo nome ("Infertilidade feminina de outra origem"), "a cerca da importância", "avalição basal", "15 mm quinto ou no máximo sétimo dia", "ICSI “in vida”", "todos as vezes", "pré- natal", "Brasília- DF", "infertidade" no endereço da referência 17 e a chamada "14" sem sobrescrito depois de "DF.”" na seção 8.
 - **Conferência palavra a palavra:** 5.338 palavras no PDF (sem o rodapé) e na transcrição (sem marcadores), nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** só as Observações mudam (decisão RASTRO-ONDA6-L3, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): o método acima remetia ao "relatório do grupo", fora do acervo. O relatório JSON do grupo e a cópia ajustada do extrator usadas em 03/12/2026 não foram guardados (ficavam em `/home/claude/onda6/` e `/tmp/`, apagados no fim da sessão); os ajustes foram reconstituídos a partir do `backlog-versoes.md` (v1.64.0, "Pendências") e das Observações das obras do mesmo grupo, e estão em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`. O texto transcrito e a conferência palavra a palavra não mudam.
+- **Ajustes de extrator usados (grupo 4 de 03/12/2026, reconstituídos em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`):** a obra não registra quais ajustes da cópia mudaram o resultado; a cópia do grupo trazia: (1) marcador Symbol U+F0B7 e "•" convertidos em "- " e reconhecidos como início de item; (2) espaço Symbol U+F020 tratado como espaço; (3) continuação de item de lista com recuo pendente unida ao item, e linha recuada à esquerda do item aberta como parágrafo novo; (4) itens numerados no formato "1-" e "3-Texto" reconhecidos; (5) rótulos "Indicação:", "Prescrição:", "Orientações:" e legendas "Quadro N:", "Figura N:", "Fonte:" sempre em parágrafo novo; (6) linha comum depois de linha toda em negrito em parágrafo novo; (7) chamada de nota sobrescrita não negrita ignorada no teste de negrito do título; (8) títulos com letra ("A - Admissão", "a. Título") e com letra e número ("A-1", "I-3.1") reconhecidos. O Método registra que a conferência do extrator do repositório e a da cópia deram o mesmo resultado. O grupo é dedução: as Observações desta obra têm a mesma redação das da Casa de Parto São Sebastião (R6-0130), que cita a cópia `/tmp/grupo4/onda6_word_g4.py`.
 
 ---
 

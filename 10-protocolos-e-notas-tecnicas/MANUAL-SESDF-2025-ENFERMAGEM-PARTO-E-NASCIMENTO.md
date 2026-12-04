@@ -11,7 +11,7 @@ status_documental: "Vigente — aprovado pela Portaria SES-DF nº 453, de outubr
 arquivo_original: "MANUAL-SESDF-2025-ENFERMAGEM-PARTO-E-NASCIMENTO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-de-assistencia-de-enfermagem-na-atencao-ao-parto-e-nascimento"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [atencao-materna-e-infantil, atencao-hospitalar, saude-da-crianca-e-do-adolescente]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 111 |
 | Nome do Arquivo Original | MANUAL-SESDF-2025-ENFERMAGEM-PARTO-E-NASCIMENTO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/manual-de-assistencia-de-enfermagem-na-atencao-ao-parto-e-nascimento |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,8 @@ acesso: publico
 - **Outras correções manuais:** itens colados separados ("l) … m) Esparadrapo para fixar;", "5.1 Indicação" / "A inserção…", "vii. Comunicar o pediatra" / "OBS: …", as citações do protocolo de identificação no item 2.3); quatro referências partidas na quebra de página unidas (22, 67, 71 e 78).
 - **Fidelidade ao original:** mantidos como no PDF os erros de digitação ("AssItência", "Assstência", "adminissão", "Veriicação", "cirurga", "So de anticoagulantes", "índica de Apgar", "reanimalçao", "neonata l", "PERIFÉRIA", "apôs", "turnoA" e palavras coladas como "éreforçar" e "cuidadocorreto"); os itens de lista automática do Word que partem uma frase em dois itens ("c) … como" / "d) enrolamento…"; "b) … na" / "c) limpeza do oto;"; "d) … ou" / "e) cobertura sobre o coto;") e a sequência "d)" seguida de "i)" no banho do recém-nascido; ">36.1 ou >37.6" na Tabela 2, como na imagem.
 - **Conferência palavra a palavra:** 28.970 palavras no PDF (sem o rodapé e sem o texto das quatro figuras em vetor) contra a transcrição (sem marcadores, linhas de imagem e texto das figuras): 19 faltando, todas "o" (o marcador de lista em Courier New, convertido em "- "), e nenhuma sobrando. O texto das Figuras 1 a 4 (198 palavras no PDF) foi conferido à parte, sem diferença. O texto lido das imagens (Figuras 5, 7 e 8, Quadro 7 e Tabela 2) fica fora da conferência.
+- **Revisão 1.1 (04/12/2026):** só as Observações mudam (decisão RASTRO-ONDA6-L3, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): o método acima remetia ao "relatório do grupo 2", fora do acervo. O relatório JSON do grupo e a cópia ajustada do extrator usadas em 03/12/2026 não foram guardados (ficavam em `/home/claude/onda6/` e `/tmp/`, apagados no fim da sessão); os ajustes foram reconstituídos a partir do `backlog-versoes.md` (v1.64.0, "Pendências") e das Observações das obras do mesmo grupo, e estão em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`. O texto transcrito e a conferência palavra a palavra não mudam.
+- **Ajustes de extrator usados (grupo 2 de 03/12/2026, reconstituídos em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`):** os três descritos no Método acima, um por frase: (1) margem do texto pelo menor x0 frequente; (2) continuação de item com recuo pendente sem parágrafo novo; (3) marcadores Symbol, Wingdings e "o" em Courier New, e os rótulos "a." e "i.", como início de item.
 
 ---
 

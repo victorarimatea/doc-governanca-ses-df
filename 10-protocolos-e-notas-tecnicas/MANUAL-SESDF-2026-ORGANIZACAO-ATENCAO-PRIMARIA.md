@@ -11,7 +11,7 @@ status_documental: "Vigente — aprovado pela Portaria SES-DF nº 594, de 03/07/
 arquivo_original: "MANUAL-SESDF-2026-ORGANIZACAO-ATENCAO-PRIMARIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-de-organizacao-da-atencao-primaria-a-saude-1-pdf"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, classificacao-de-risco, direitos-dos-usuarios-e-equidade, cadastros-e-sistemas-de-informacao]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -47,7 +47,7 @@ acesso: publico
 | Número de Páginas | 122 |
 | Nome do Arquivo Original | MANUAL-SESDF-2026-ORGANIZACAO-ATENCAO-PRIMARIA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/manual-de-organizacao-da-atencao-primaria-a-saude-1-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,8 @@ acesso: publico
 - **Tabelas:** a ficha do indicador 18.1 (Índice de Acesso à APS, páginas 97 a 101), que o extrator desmontou, foi refeita à mão a partir da página: tabela Dimensão | Indicador específico | Peso, com as linhas de largura total (governabilidade, ponderação dos escores) na primeira coluna, a tabela "Observações importantes" e, abaixo, a tabela Avaliação | Escore, que no original fica dentro da célula "Descrição da meta"; quebras de linha dentro das células com ` <br> `; itálico e negrito do original mantidos. As fichas 18.2 e 18.3 vieram do extrator, com ` <br> ` entre as limitações.
 - **Figuras:** 68 imagens guardadas em `assets/MANUAL-SESDF-2026-ORGANIZACAO-ATENCAO-PRIMARIA/` (PNG, 20,0 MB, com a máscara de transparência aplicada em 15 delas, que sem ela ficavam com fundo preto): as 34 figuras numeradas, os 8 quadros em imagem, 22 caixas de destaque com texto ("Saiba mais", "Mas atenção!", "É necessário", "Atenção" e chamadas com link), o fluxograma das entradas da PPL no sistema prisional (página 73) e as 3 páginas de apêndices. Ficaram de fora a capa (imagem de página inteira, só com marcador e a descrição dos textos legíveis), o fundo decorativo das páginas e, sem repetição, a mesma imagem quando continua na página seguinte (Quadro 03 nas páginas 43 e 44, Quadro 04 desenhado duas vezes na página 47, Quadro 08 nas páginas 85 e 86, com marcador de continuação). O texto das figuras foi transcrito por leitura visual abaixo de cada imagem em 59 delas (OCR Tesseract `por` como rascunho, conferido linha a linha contra a imagem); ficaram com `[LEITURA VISUAL PENDENTE — Trilha I]`, por terem mais de ~200 palavras, os Quadros 03, 05, 06, 07 e 08, a Figura 26 e os Apêndices 01 e 02 (páginas 120 a 122).
 - **Conferência palavra a palavra:** 32.242 palavras no PDF (sem o rodapé) e na transcrição (sem marcadores, linhas de imagem, texto das figuras e âncoras do Sumário), nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** só as Observações mudam (decisão RASTRO-ONDA6-L3, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): o método acima remetia ao "relatório do lote" e à cópia em `/tmp/grupo1/`, fora do acervo. O relatório JSON do grupo e a cópia ajustada do extrator usadas em 03/12/2026 não foram guardados (ficavam em `/home/claude/onda6/` e `/tmp/`, apagados no fim da sessão); os ajustes foram reconstituídos a partir do `backlog-versoes.md` (v1.64.0, "Pendências") e das Observações das obras do mesmo grupo, e estão em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`. O texto transcrito e a conferência palavra a palavra não mudam.
+- **Ajustes de extrator usados (grupo 1 de 03/12/2026, reconstituídos em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`):** os sete descritos no Método acima, numerados de (1) a (7); o (1), espaço U+200B como espaço, entrou no extrator do repositório na v1.64.0, e o (5) entrou em parte na v1.66.0 (linha que começa por minúscula continua o parágrafo na quebra de página).
 
 ---
 

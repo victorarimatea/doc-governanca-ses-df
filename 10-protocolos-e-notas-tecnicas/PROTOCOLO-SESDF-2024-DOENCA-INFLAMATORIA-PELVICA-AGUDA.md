@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — aprovado pela Portaria SES-DF n
 arquivo_original: "PROTOCOLO-SESDF-2024-DOENCA-INFLAMATORIA-PELVICA-AGUDA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/1df7afab-44e8-61bb-9e11-026dd8db1563"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [urgencia-e-emergencia, atencao-hospitalar, assistencia-farmaceutica]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 16 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2024-DOENCA-INFLAMATORIA-PELVICA-AGUDA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/1df7afab-44e8-61bb-9e11-026dd8db1563 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -60,6 +60,8 @@ acesso: publico
 - **Outras correções manuais:** a linha "Área(s)" da capa, com espaçamento de caracteres que o PDF registra como letras soltas ("Sa úde d a M ulher, Ginec ologia e Obst et r í ci a"), foi escrita como se lê na página ("Saúde da Mulher, Ginecologia e Obstetrícia"); um parágrafo partido na referência 4 foi unido.
 - **Fidelidade ao original:** mantidos como no PDF "Ureaplasma urealiticum", "Hemophilus influenzae", "Sulbactan", "37,8 C˚", "dissulfiran (antabuse) símile" e "Loeper N1, Graspeuntner S1, Rupp J2" (referência 5).
 - **Conferência palavra a palavra:** 3.615 palavras no PDF (sem o rodapé e o número de página) e 3.606 na transcrição: 14 faltando e 5 sobrando, todas da linha "Área(s)" da capa (os 14 pedaços de letras soltas no PDF formam as 5 palavras escritas na transcrição).
+- **Revisão 1.1 (04/12/2026):** só as Observações mudam (decisão RASTRO-ONDA6-L3, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): o método acima remetia ao "relatório do grupo 2", fora do acervo. O relatório JSON do grupo e a cópia ajustada do extrator usadas em 03/12/2026 não foram guardados (ficavam em `/home/claude/onda6/` e `/tmp/`, apagados no fim da sessão); os ajustes foram reconstituídos a partir do `backlog-versoes.md` (v1.64.0, "Pendências") e das Observações das obras do mesmo grupo, e estão em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`. O texto transcrito e a conferência palavra a palavra não mudam.
+- **Ajustes de extrator usados (grupo 2 de 03/12/2026, reconstituídos em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`):** (1) margem do texto pelo menor x0 frequente, e não pela moda, para o recuo das alíneas não esconder o recuo de primeira linha dos parágrafos; (2) continuação de item com recuo pendente, alinhada ao texto do item, não abre parágrafo novo; (3) marcadores Symbol (U+F0B7), Wingdings (U+F0A7) e "o" em Courier New, e os rótulos "a." e "i.", reconhecidos como início de item. Quais desses ajustes mudaram o resultado nesta obra não ficou registrado.
 
 ---
 

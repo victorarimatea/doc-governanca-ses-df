@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — vigência de 18/12/2023 a 18/12
 arquivo_original: "PROTOCOLO-SESDF-2023-GESTACAO-ECTOPICA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-gestacao-ectopica-2-pdf"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [atencao-materna-e-infantil, atencao-hospitalar]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 14 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2023-GESTACAO-ECTOPICA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-de-gestacao-ectopica-2-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -60,6 +60,8 @@ acesso: publico
 - **Correções manuais depois do extrator:** separados "São fatores de risco…:²,³" da legenda do Quadro 1; a lista da CID-10 ficou um código por linha, como no PDF; a chamada de nota "6,7." depois de "pós-operatório", que o extrator não converteu por causa do ponto, virou "⁶,⁷."; no esquema de dose múltipla, os dias "2,4,6,8", que o PDF traz em fonte de 7 pt elevada no começo da linha (como se fossem chamada de nota), voltaram ao parágrafo como "nos dias 2,4,6,8.".
 - **Fidelidade:** grafias do original mantidas, como os textos sem acento do Quadro 2 ("hemodinamica", "Ausencia de contraindicacao", "Embriao", "irritacao" etc.), "mUl/ml" (com "l") no Quadro 2, "metotretaxo", "MTX.6 Por isso" (número sem sobrescrito no PDF), "prégravídicos", "betahCG", "Junios, JE" e "ACPG" nas fontes dos Quadros 1 e 2, "ectopicpregnancy", "ciclo14", "Lus SH" e a frase "Monitorização e Suporte Hemodinamico⁹". Na seção 10, o item "Relações sexuais até os títulos do beta-hCG ficarem negativos;" não tem marcador no PDF e ficou como parágrafo.
 - **Conferência palavra a palavra:** 4.623 palavras no PDF (sem o rodapé) e na transcrição (sem marcadores), nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (04/12/2026):** só as Observações mudam (decisão RASTRO-ONDA6-L3, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): o método acima remetia ao "relatório do grupo", fora do acervo. O relatório JSON do grupo e a cópia ajustada do extrator usadas em 03/12/2026 não foram guardados (ficavam em `/home/claude/onda6/` e `/tmp/`, apagados no fim da sessão); os ajustes foram reconstituídos a partir do `backlog-versoes.md` (v1.64.0, "Pendências") e das Observações das obras do mesmo grupo, e estão em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`. O texto transcrito e a conferência palavra a palavra não mudam.
+- **Ajustes de extrator usados (grupo 4 de 03/12/2026, reconstituídos em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`):** a obra não registra quais ajustes da cópia mudaram o resultado; a cópia do grupo trazia: (1) marcador Symbol U+F0B7 e "•" convertidos em "- " e reconhecidos como início de item; (2) espaço Symbol U+F020 tratado como espaço; (3) continuação de item de lista com recuo pendente unida ao item, e linha recuada à esquerda do item aberta como parágrafo novo; (4) itens numerados no formato "1-" e "3-Texto" reconhecidos; (5) rótulos "Indicação:", "Prescrição:", "Orientações:" e legendas "Quadro N:", "Figura N:", "Fonte:" sempre em parágrafo novo; (6) linha comum depois de linha toda em negrito em parágrafo novo; (7) chamada de nota sobrescrita não negrita ignorada no teste de negrito do título; (8) títulos com letra ("A - Admissão", "a. Título") e com letra e número ("A-1", "I-3.1") reconhecidos. O Método registra que a conferência do extrator do repositório e a da cópia deram o mesmo resultado. O grupo é dedução: as Observações desta obra têm a mesma redação das da Casa de Parto São Sebastião (R6-0130), que cita a cópia `/tmp/grupo4/onda6_word_g4.py`.
 
 ---
 

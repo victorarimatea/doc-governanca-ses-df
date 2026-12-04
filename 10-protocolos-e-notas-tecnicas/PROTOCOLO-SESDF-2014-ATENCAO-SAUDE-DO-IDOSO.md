@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — a CPPAS não informa período d
 arquivo_original: "PROTOCOLO-SESDF-2014-ATENCAO-SAUDE-DO-IDOSO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/e602089b-30e6-022d-5202-8dcbcf8bb6e2"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, classificacao-de-risco, atencao-domiciliar]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 13 (protocolo) + 1 (fluxograma, PDF separado) |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2014-ATENCAO-SAUDE-DO-IDOSO.pdf (protocolo; o fluxograma é o item R6-0172 do manifesto) |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/e602089b-30e6-022d-5202-8dcbcf8bb6e2 (protocolo); https://www.saude.df.gov.br/documents/37101/12803839-d8ae-7544-f557-c10a6426dc58 (fluxograma) |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,8 @@ acesso: publico
 - **Anexo em PDF separado:** o fluxograma (R6-0172, "11. Fluxograma", citado no protocolo como "Anexo 2") está no fim, sob `### Anexo — Atenção à Saúde do Idoso — Fluxograma` (título editorial, tirado do manifesto; fica fora da conferência). A página foi renderizada em 200 dpi e guardada em `assets/PROTOCOLO-SESDF-2014-ATENCAO-SAUDE-DO-IDOSO/anexo-fluxograma-p001-figura-1.png` (0,33 MB); o texto das caixas foi transcrito abaixo da imagem, na ordem do fluxo, por leitura visual conferida com o texto do PDF. Nenhuma leitura pendente.
 - **Fidelidade:** grafias do original mantidas, como "AVALIAÇÃO MULDIMENSIONAL", "requistadas", "avalição", "Colonocopia", "caracteriza- se", "impacto- fêmur", "I60 a 169", "M15 a M19:Osteoartrose", "artigo 3ª", "Nesse sentindo", "seguirão protocolos", a remissão ao "Anexo 2" para o fluxograma, que se intitula "11. Fluxograma", a referência 1 com data de 2015 e a referência 11 só com os nomes dos autores entre parênteses.
 - **Conferência palavra a palavra:** protocolo — 4.242 palavras no PDF (sem o rodapé) e na transcrição (sem marcadores), 9 faltando (os 9 marcadores "o" de segundo nível, convertidos em "  - ") e nenhuma sobrando. Fluxograma — as 188 palavras do PDF estão todas no título e no texto da figura; sobram 33 na transcrição, que são as caixas que o fluxo percorre mais de uma vez (repetidas ao seguir cada ramo: "Encaminha para seguimento na APS", "Consulta com enfermeiro ou médico para Avaliação Multidimensional do Idoso", "Agendar acompanhamento de rotina" e "Encaminha para profissional adequado ou pede avaliação do NASF").
+- **Revisão 1.1 (04/12/2026):** só as Observações mudam (decisão RASTRO-ONDA6-L3, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): o método acima remetia ao "relatório do grupo", fora do acervo. O relatório JSON do grupo e a cópia ajustada do extrator usadas em 03/12/2026 não foram guardados (ficavam em `/home/claude/onda6/` e `/tmp/`, apagados no fim da sessão); os ajustes foram reconstituídos a partir do `backlog-versoes.md` (v1.64.0, "Pendências") e das Observações das obras do mesmo grupo, e estão em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`. O texto transcrito e a conferência palavra a palavra não mudam.
+- **Ajustes de extrator usados (grupo 4 de 03/12/2026, reconstituídos em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`):** nesta obra, pelo Método acima: (1) marcador Symbol U+F0B7 e "✓" da Wingdings (U+F0FC) convertidos em "- "; (2) "o" de segundo nível em Courier New convertido em "  - "; (3) negrito do título conferido sem o glifo do marcador; (4) linha de título em negrito precedida de marcador (seção sem número) marcada como título. A cópia do grupo trazia também os demais ajustes listados na página citada. O grupo é dedução: as Observações desta obra têm a mesma redação das da Casa de Parto São Sebastião (R6-0130), que cita a cópia `/tmp/grupo4/onda6_word_g4.py`.
 
 ---
 
