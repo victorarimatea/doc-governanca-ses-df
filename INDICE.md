@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-03 (primeiro ato ordinatório: Memorando Circular nº 27/2026 - SES/SETIS na pasta 11)
-**Total de arquivos:** 351 (307 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-03 (Onda 6: 25 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 376 (332 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -259,7 +259,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (134 documentos)
+## 10-protocolos-e-notas-tecnicas/ (159 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -399,6 +399,31 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `PROTOCOLO-SESDF-2026-FIBROSE-PULMONAR-IDIOPATICA.md` | Diagnóstico e tratamento da fibrose pulmonar idiopática (FPI) | ~724 |
 | `PROTOCOLO-SESDF-2026-ORTODONTIA-DEFORMIDADE-DENTOFACIAL-APNEIA-OBSTRUTIVA-SONO.md` | Ortodontia para Pacientes com Deformidade Dentofacial e Síndrome da Apneia Obstrutiva do Sono | ~596 |
 | `PROTOCOLO-SESDF-2026-PROTESE-DENTARIA.md` | Protocolo Assistencial de Prótese Dentária (Portaria SES-DF nº 118/2026) | ~1080 |
+| `MANUAL-SESDF-2025-ENFERMAGEM-PARTO-E-NASCIMENTO.md` | Manual de Assistência de Enfermagem na Atenção ao Parto e Nascimento | ~4262 |
+| `MANUAL-SESDF-2026-ORGANIZACAO-ATENCAO-PRIMARIA.md` | Manual de Organização da Atenção Primária à Saúde | ~2675 |
+| `PROTOCOLO-SESDF-2014-ATENCAO-SAUDE-DO-IDOSO.md` | Protocolo de Atenção à Saúde do Idoso (Portaria SES-DF nº 41/2014), com o fluxograma (R6-0172) anexado | ~502 |
+| `PROTOCOLO-SESDF-2014-AVALIACAO-FUNCIONAL-IDOSO.md` | Atenção à Saúde do Idoso — Avaliação Funcional (formulário) | ~106 |
+| `PROTOCOLO-SESDF-2018-ANFOTERICINA-B.md` | Protocolo Clínico para Uso de Anfotericina B (Portaria SES-DF nº 1356/2018) | ~348 |
+| `PROTOCOLO-SESDF-2018-FETO-PEQUENO-IDADE-GESTACIONAL-RESTRICAO-CRESCIMENTO.md` | Fetos PIG e Restrição de Crescimento Fetal | ~336 |
+| `PROTOCOLO-SESDF-2018-LIMITE-DE-VIABILIDADE-NEONATOLOGIA.md` | Limite de Viabilidade em Neonatologia | ~442 |
+| `PROTOCOLO-SESDF-2018-RASTREAMENTO-CANCER-COLO-UTERO-APS.md` | Condutas para o rastreamento do câncer do colo do útero na APS (sem portaria de aprovação) | ~419 |
+| `PROTOCOLO-SESDF-2018-ROTURA-PREMATURA-DE-MEMBRANAS.md` | Rotura prematura de membranas (Portaria SES-DF nº 1356/2018) | ~400 |
+| `PROTOCOLO-SESDF-2018-TRABALHO-DE-PARTO-PREMATURO.md` | Trabalho de parto prematuro (Portaria SES-DF nº 1356/2018), com fluxograma anexo (R6-0170) | ~430 |
+| `PROTOCOLO-SESDF-2019-ASCITE-NAO-COMPLICADA-CIRROTICO.md` | Ascite não complicada no paciente cirrótico | ~295 |
+| `PROTOCOLO-SESDF-2019-HIPERTENSAO-PULMONAR-PERSISTENTE-NEONATAL.md` | Hipertensão Pulmonar Persistente Neonatal | ~318 |
+| `PROTOCOLO-SESDF-2019-SINDROMES-HIPERTENSIVAS-GESTACAO-MANEJO-EMERGENCIA.md` | Síndromes Hipertensivas na Gestação – Manejo na Emergência (Portaria SES-DF nº 27/2019) | ~546 |
+| `PROTOCOLO-SESDF-2019-TRANSFUSAO-HEMOCOMPONENTES-UNIDADES-SEM-AGENCIA-TRANSFUSIONAL.md` | Transfusão de Hemocomponentes em Unidades da SES/DF sem Agência Transfusional, com os Anexos I a III (Portaria SES-DF nº 807/2019) | ~731 |
+| `PROTOCOLO-SESDF-2022-FORNECIMENTO-FRALDAS-DESCARTAVEIS-INCONTINENCIA.md` | Fornecimento de fraldas descartáveis para uso domiciliar (incontinência urinária e anal) | ~539 |
+| `PROTOCOLO-SESDF-2023-CASA-DE-PARTO-SAO-SEBASTIAO.md` | Protocolo Assistencial da Casa de Parto de São Sebastião (Portaria SES-DF nº 109/2023) | ~2413 |
+| `PROTOCOLO-SESDF-2023-DISTOCIA-DE-OMBRO.md` | Distocia de ombro (Portaria SES-DF nº 488/2023) | ~393 |
+| `PROTOCOLO-SESDF-2023-GESTACAO-ECTOPICA.md` | Protocolo de Gestação Ectópica (Portaria SES-DF nº 488/2023) | ~434 |
+| `PROTOCOLO-SESDF-2023-INFECCAO-TRATO-URINARIO-GESTACAO.md` | Infecção do Trato Urinário na Gestação | ~387 |
+| `PROTOCOLO-SESDF-2023-REPRODUCAO-HUMANA-ASSISTIDA-ALTA-COMPLEXIDADE-IIU-FIV.md` | Protocolo de Reprodução Humana Assistida de Alta Complexidade — IIU e FIV (Portaria SES-DF nº 488/2023) | ~495 |
+| `PROTOCOLO-SESDF-2023-SANGRAMENTO-UTERINO-ANORMAL.md` | Sangramento Uterino Anormal (Portaria SES-DF nº 488/2023) | ~491 |
+| `PROTOCOLO-SESDF-2024-DOENCA-INFLAMATORIA-PELVICA-AGUDA.md` | Doença Inflamatória Pélvica Aguda | ~430 |
+| `PROTOCOLO-SESDF-2024-ENCEFALOPATIA-HEPATICA.md` | Tratamento da Encefalopatia Hepática | ~386 |
+| `PROTOCOLO-SESDF-2024-MANEJO-DIABETES-MELLITUS.md` | Protocolo de Manejo da Diabetes Mellitus na SES-DF (Portaria SES-DF nº 279/2024) | ~1863 |
+| `PROTOCOLO-SESDF-2025-ASSISTENCIA-NUTRICIONAL-CUIDADOS-PALIATIVOS-ADULTOS-IDOSOS.md` | Protocolo da Assistência Nutricional em Cuidados Paliativos Adultos e Idosos (Portaria SES-DF nº 453/2025) | ~1693 |
 
 ---
 
