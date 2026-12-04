@@ -29,6 +29,7 @@ governanca-ses-df/
 ├── ROADMAP-ACERVO.md                  Objetivo do acervo, definição de completo, fila de normas por onda, trilhas permanentes e pendências abertas (v1.5)
 ├── TAXONOMIA.md                       Taxonomia de gestão em saúde: temas, regras de classificação e de evolução, propostas e histórico (v2.1, 49 temas e 11 subtemas)
 ├── taxonomia-temas.yml                Taxonomia em formato de dados (eixos, códigos, slugs e descrições)
+├── CONCEITOS.md                       Conceitos de classificação do acervo: vigência, natureza e publicação oficial (v1.0)
 ├── HIERARQUIA.md                      Árvore da força normativa: camadas, ramos, regras de leitura e fundamentos (v1.0)
 ├── hierarquia.yml                     Árvore em formato de dados, lida pela Biblioteca e pelos agentes
 ├── AGENTS.md                          Instruções para agentes: como ler o acervo e os documentos divididos em partes (v1.0)

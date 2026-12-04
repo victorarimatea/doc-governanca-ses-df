@@ -2,7 +2,7 @@
 
 **Tipo:** Documento (D01)
 **Última atualização:** 2026-12-03 (Onda 6: 25 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 376 (332 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Total de arquivos:** 377 (332 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -15,6 +15,7 @@
 | [`INDICE.md`](./INDICE.md) | Este arquivo | Navegação rápida |
 | [`WORKFLOW-ESPECIFICACAO.md`](./WORKFLOW-ESPECIFICACAO.md) | Especificação técnica completa do pipeline de transcrição — 10 problemas documentados, protocolo de exceção, critérios de auto-verificação | Para entender ou reproduzir o processo de transcrição |
 | [`ROADMAP-ACERVO.md`](./ROADMAP-ACERVO.md) | Objetivo do acervo, camadas que definem um tema completo e fila de 47 normas em quatro ondas | Para planejar o que pesquisar, baixar e transcrever |
+| [`CONCEITOS.md`](./CONCEITOS.md) | Conceitos de classificação do acervo: situação de vigência (vigente, exaurida, não verificada, vigente com o vencimento anotado e outras), natureza e publicação oficial | Quando tiver dúvida sobre um termo; fonte das explicações da Biblioteca |
 | [`TAXONOMIA.md`](./TAXONOMIA.md) | Temas da taxonomia de gestão em saúde, com a distribuição do acervo, regras de classificação e de evolução, propostas e histórico | Para classificar documentos e propor temas |
 | [`taxonomia-temas.yml`](./taxonomia-temas.yml) | A mesma taxonomia em formato de dados, lida pela ferramenta da biblioteca | Para scripts e para a ferramenta |
 | [`REVISAO-CONTROLE.md`](./REVISAO-CONTROLE.md) | Uma linha por documento: versão, data da transcrição, versão da skill, PDF-fonte com SHA-256, data da última conferência de vigência e próxima revisão | Para saber o que está em dia e o que revisar |

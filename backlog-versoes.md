@@ -2,6 +2,23 @@
 
 ---
 
+## v1.68.0 — 2026-12-04
+
+**Tipo de alteração:** Conceitos de classificação do acervo (`CONCEITOS.md`) e pedidos novos para a Biblioteca
+**Autorizado por:** victorarimatea — conversa de 04/12/2026 sobre a caixa de decisões (itens VIG-ONDA6-L2 e PUB-LEVE-2612-04)
+**Status:** ativo
+**Exposição de motivos:** o Victor aprovou a classificação das notas técnicas em exaurida, não verificada e vigente com o vencimento anotado e observou que a ferramenta não explica esses conceitos, que são decisões de classificação do acervo e não categorias de uma norma oficial. Pediu também um campo de relatórios na Biblioteca, para dar visão da cronologia das entradas e levar as normas que pedem ação às áreas técnicas pelo SEI.
+
+### Alterações
+- `CONCEITOS.md` v1.0: situação de vigência (vigente, vigente em atualização, vigente com o vencimento anotado, parcialmente revogada, revogada, exaurida, não verificada — inclusive a revogação tácita, que só é registrada com confirmação da área —, sem vigência normativa), natureza e publicação oficial, com o que cada situação pede de ação. Fonte das explicações e do relatório de ação da Biblioteca.
+- `ROADMAP-ACERVO.md`: pendência P-26 (menu Relatórios com a cronologia de entradas e o relatório de documentos que pedem ação; explicação dos conceitos na Biblioteca; `color-scheme` por tema na página leve, caminho b do PUB-LEVE-2612-04). Depende de uma sessão com acesso ao repositório `victorarimatea/biblioteca`.
+- `AGENTS.md`, `INDICE.md` (raiz e total de arquivos) e `README.md`: referência a `CONCEITOS.md`.
+
+### Checagens
+- Nenhum documento do acervo alterado; nenhum arquivo apagado; total de arquivos do `INDICE.md` atualizado (377).
+
+---
+
 ## v1.67.0 — 2026-12-04
 
 **Tipo de alteração:** Taxonomia v2.1 — nove temas novos e reclassificação das obras afetadas
