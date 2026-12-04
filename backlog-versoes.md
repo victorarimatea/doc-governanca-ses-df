@@ -2,6 +2,50 @@
 
 ---
 
+## v1.64.0 — 2026-12-03
+
+**Tipo de alteração:** Onda 6 — terceiro lote noturno (25 protocolos e manuais da SES-DF, entre eles as quatro obras longas devolvidas duas vezes)
+**Autorizado por:** `AUTONOMIA.md` §1 (transcrição nova com conferência palavra a palavra; correção de ferramentas e metadados); tarefa agendada noturna da Onda 6
+**Status:** ativo
+**Exposição de motivos:** seguir a fila do R6-02 aplicando a lição da v1.60.0: grupos com teto de ~45 mil palavras e uma obra longa (acima de ~25 mil palavras) por agente, feita primeiro.
+
+### Alterações
+- 25 transcrições novas em `10-protocolos-e-notas-tecnicas/` (2 manuais e 23 protocolos), todas aprovadas por `ferramentas/onda6_consolidar.py`; 130 figuras em 16 pastas de `assets/` (24,6 MB). Cerca de 210 mil palavras de PDF.
+  - As cinco obras longas da fila, todas concluídas: R6-0028 Manual de Organização da Atenção Primária à Saúde (122 p.), R6-0033 Manual de Enfermagem no Parto e Nascimento (111 p.), R6-0115 Manejo da Diabetes Mellitus (94 p., 51 quadros com as doses relidas na imagem), R6-0130 Casa de Parto São Sebastião (78 p.) e R6-0041 Assistência Nutricional em Cuidados Paliativos de Adultos e Idosos (78 p.; a capa diz "Adultos e Idosos", o manifesto dizia "Adulto e Infantil").
+  - Obstetrícia e ginecologia (lote 3): rotura prematura de membranas, trabalho de parto prematuro (com o fluxograma R6-0170 como anexo), distócia de ombro, gestação ectópica, síndromes hipertensivas na gestação (manejo na emergência), infecção urinária na gestação, feto pequeno para a idade gestacional, sangramento uterino anormal, doença inflamatória pélvica, reprodução humana assistida e rastreamento do câncer do colo do útero na APS.
+  - Neonatologia: limite de viabilidade e hipertensão pulmonar persistente neonatal.
+  - Outros: encefalopatia hepática, ascite no cirrótico (com o fluxograma R6-0139), anfotericina B, transfusão em unidades sem agência transfusional (com os formulários R6-0178 a R6-0180), fraldas descartáveis, atenção à saúde do idoso (com o fluxograma R6-0172) e avaliação funcional do idoso (R6-0173, página única, provavelmente o anexo 1 citado no Quadro 1 do protocolo do idoso; transcrita como obra própria por ser publicada à parte).
+- Fila sem repetição: `ferramentas/onda6_fila.py` marcou R6-0165 (outra cópia do Protocolo de Analgesia de Parto Vaginal) como "ja-no-acervo"; os agentes não acharam outra repetição.
+- 24 obras das 50 da fila não foram distribuídas (o peso da fila, 608 mil palavras, é mais que o dobro do que cabe numa noite) e seguem "pendente" no manifesto, entre elas as devolvidas R6-0029, R6-0032, R6-0035, R6-0042, R6-0047, R6-0048 e R6-0087.
+- `ferramentas/onda6_word.py`: espaço de largura zero U+200B (Google Docs) e U+F020 viram espaço; marcadores Symbol/Wingdings e •, ●, ▪ no começo da linha viram "- "; "o" de segundo nível em Courier vira "  - ". Testado em três obras publicadas (R6-0043, R6-0051, R6-0057): conferência palavra a palavra idêntica (7/10, 16/8, 12/6); itens de lista reconhecidos 62, 8 e 78 (antes 0, 0 e 1). Atende à parte (b) do item EXTRATOR-ONDA6-L2 da caixa de decisões para o `onda6_word.py`.
+- `ferramentas/ONDA6-INSTRUCOES-AGENTE.md`: critério único para o ano no nome do arquivo (ano da portaria; sem portaria, início da vigência; sem nenhum, criação do PDF), datas do lote em vez de 01/12 fixo e nota sobre as listas já convertidas pelo extrator.
+- PDFs copiados para a `00-entrada` com o nome-base de cada Markdown (25).
+- `TAXONOMIA.md`: distribuição atualizada para 333 arquivos; propostas em aberto atualizadas e levadas à caixa de decisões (item TEMAS-ONDA6-L3, reservado).
+- `INDICE.md`, `README.md`, `REVISAO-CONTROLE.md` e `revisoes/ONDA-6-MANIFESTO.tsv` atualizados por `onda6_consolidar.py --aplicar`.
+
+### Checagens
+- `onda6_consolidar.py`: 25 aprovadas, 0 reprovadas.
+- Conferência da coordenadora nos 25 .md: nenhum "•", "◦", "o" de lista, marcador U+F0xx, ligadura sem caractere (Ɵ, Ʃ, İ) nem U+200B no corpo; os candidatos a parágrafo partido são alíneas "a) / b)" e legendas "Fonte:", não defeitos.
+- `python3 ferramentas/hierarquia.py`: 333 documentos, todos com camada (E: 158).
+- YAML lido sem erro; temas e subtemas da taxonomia; `alvo` das relações novas todos `null` (nenhuma portaria de aprovação no acervo). Nenhum arquivo apagado.
+
+### Lições do lote
+- O teto de ~45 mil palavras por agente, com a obra longa primeiro, funcionou: os cinco agentes concluíram tudo (25 de 25), com 464 mil a 544 mil tokens cada (2,60 milhões no lote) e 20 a 24 minutos por agente. Manter: uma obra longa por agente e o resto em obras curtas até o teto.
+- PNG de documento do Google Docs pesa: as 68 figuras da R6-0028 somam 18 MB depois de otimizadas sem perda (PNG para manter a transparência, sem a qual 15 ficavam com fundo preto). Falta ao extrator aplicar a máscara de transparência ao salvar.
+- Capa com espaçamento de caracteres ("Sa úde d a M ulher", R6-0143 e R6-0131) sai em letras soltas e gera as diferenças da conferência; escrever como se lê e explicar nas Observações.
+- Fluxograma que repete caixas por onde o fluxo passa mais de uma vez (R6-0171) gera palavras sobrando na conferência; explicado.
+- R6-0164 (colo do útero) tem "Nº 0000" na capa, sem portaria: `publicado: false`, `inicio: null`, ano do PDF (2018) no nome; R6-0140 e R6-0169 citam DODF nº 238 e nº 239 para a mesma Portaria nº 1.356/2018 (mantido como está em cada capa).
+- Data de verificação: as Observações dizem que a página da CPPAS foi vista em 01/12/2026; `verificada_em` ficou com a data do lote (03/12).
+- `unidade_emissora` gravado quando a capa traz a sigla (6 das 25); nas demais a capa não traz unidade.
+
+### Pendências
+- Leitura visual (Trilha I), 20 imagens: R6-0028 (Quadros 03, 05, 06, 07 e 08, Figura 26 e Apêndices 01 e 02, 9 imagens com mais de ~200 palavras); R6-0115 (formulário FINDRISC, p. 68, e formulários do Anexo X, p. 90–94); R6-0041 (formulário ASG-PPPvr do Anexo 5, p. 74–77); R6-0163 (fluxograma do casal infértil, p. 16).
+- Ajustes de extrator propostos e não incorporados (sem teste em 3 obras publicadas): grupo 1 (`/tmp/grupo1/onda6_word.py`: posição da imagem com margem branca, título em duas linhas, referências com entrelinha menor, recuo sozinho não abre parágrafo na quebra de página); grupo 2 (margem pelo menor x0 frequente em vez da moda, alíneas "a." e "i." como item, continuação com recuo pendente); grupo 3 (opção `--pg` com marcas de página para revisar obra longa; `--grade` repetiu uma tabela entre p. 73 e 74 da R6-0115); grupo 4 (rótulos "Indicação:/Prescrição:/Orientações:" e legendas abrindo parágrafo, títulos "a. Título", "A - Título" e "A-1"); grupo 5 ("<" e ">" sublinhados como ≤ e ≥, continuação de tabela de uma linha só, chamada de nota sobrescrita em célula, marcador U+F02D). Somam-se aos da v1.56.0, da v1.60.0 e do item EXTRATOR-ONDA6-L2 (que segue pendente para o `onda6_sei.py` e o `onda6_consolidar.py`).
+- R6-0173: decidir na próxima revisão se a avaliação funcional passa a anexo do protocolo do idoso (R6-0171).
+- 24 obras da fila de hoje de volta para a próxima noite, a começar pelas sete devolvidas.
+
+---
+
 ## v1.63.0 — 2026-12-03
 
 **Tipo de alteração:** Primeiro ato ordinatório (etapa H6; pendência B082)

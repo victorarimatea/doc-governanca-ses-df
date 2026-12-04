@@ -56,13 +56,18 @@ Regras (validadas nos protocolos da CPPAS de 2023 a 2026):
 - figuras: imagens com mais de 8% da largura e da altura da página e que não se repetem em
   várias páginas (logotipos) são guardadas no formato original; as demais ficam de fora;
 - páginas com muitos traços vetoriais fora de tabelas (possível fluxograma desenhado) são
-  apontadas no relatório para recorte e leitura visual.
+  apontadas no relatório para recorte e leitura visual;
+- (v1.64.0) espaço de largura zero U+200B (PDFs do Google Docs) e espaço U+F020 da fonte
+  Symbol viram espaço; marcador no começo da linha das fontes Symbol/Wingdings (U+F0B7,
+  U+F0A7, U+F0D8, U+F0FC, U+F076, U+F0D7, U+F0A8) ou •, ●, ▪ vira "- " e o "o" de segundo
+  nível em Courier vira "  - " (testado em R6-0043, R6-0051 e R6-0057: conferência palavra a
+  palavra igual; 62, 8 e 78 itens de lista reconhecidos, antes 0, 0 e 1).
 """
 import re, sys, os, unicodedata, statistics
 from collections import Counter, defaultdict
 import pymupdf
 
-BUL = re.compile(r'^([•●▪■◦○\-–]\s|[a-z]\)\s|\d{1,2}\)\s|[IVXL]+\s*[-–—]\s|\d+(\.\d+)*\.?\s+[A-ZÀ-Ú])')
+BUL = re.compile(r'^\s*([•●▪■◦○\-–]\s|[a-z]\)\s|\d{1,2}\)\s|[IVXL]+\s*[-–—]\s|\d+(\.\d+)*\.?\s+[A-ZÀ-Ú])')
 NUMH = re.compile(r'^(\d+(?:\.\d+)*)(?:\.|\s?[-–])?\s+\S')
 SUM = re.compile(r'^(.*?\S)\s*\.{4,}\s*(\d+)\s*$')
 
@@ -124,7 +129,12 @@ def lines_of(page):
             if prev is not None and s['bbox'][0] - prev['bbox'][2] > 1.2 and not txt.endswith(' ') and not t.startswith(' '):
                 txt += ' '
             txt += t; prev = s
-        txt = re.sub(r'\s+', ' ', txt.replace('\xa0', ' ')).strip()
+        txt = re.sub(r'\s+', ' ', txt.replace('\xa0', ' ').replace('\u200b', ' ').replace('\uf020', ' ')).strip()
+        # marcadores das fontes Symbol/Wingdings e "o" de segundo nível em Courier viram item de lista (v1.64.0)
+        txt = re.sub(r'^[\uf0b7\uf0a7\uf0d8\uf0fc\uf076\uf0d7\uf0a8•●▪]\s*', '- ', txt)
+        _fs = [x for x in r['spans'] if x['text'].strip()]
+        if len(_fs) > 1 and _fs[0]['text'].strip() == 'o' and 'Courier' in _fs[0]['font']:
+            txt = '  - ' + txt[1:].lstrip()
         if not txt:
             continue
         sizes = [round(s['size']) for s in r['spans'] if not s.get('_sup')] or [round(r['spans'][0]['size'])]
