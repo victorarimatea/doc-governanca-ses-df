@@ -1,0 +1,44 @@
+--- ferramentas/onda6_word.py
++++ grupo2/onda6_word_g2_sombra.py
+@@ -1,5 +1,8 @@
+ #!/usr/bin/env python3
+-"""Extrator de protocolos e manuais da CPPAS/SES-DF gerados pelo Word (Onda 6, §WORD da skill).
++"""[Cópia ajustada do grupo 2, lote 04/12/2026: opção --sombra marca com " ■" as células de tabela
++com preenchimento colorido claro.]
++
++Extrator de protocolos e manuais da CPPAS/SES-DF gerados pelo Word (Onda 6, §WORD da skill).
+ 
+ Uso:
+     python3 ferramentas/onda6_word.py <arquivo.pdf> <saida_corpo.md> [--id ID_DOCUMENTO] [--assets DIR] [--grade]
+@@ -394,6 +397,22 @@
+         tabs = alltabs[i]
+         tboxes = [pymupdf.Rect(t.bbox) for t in tabs]
+         bars = hbars(page) if tabs else []
++        # (cópia g2, 04/12/2026) --sombra: células com preenchimento colorido claro (verde-azulado,
++        # "Não use o método" na legenda da tabela da OMS) recebem " ■" (regra 6 do §WORD)
++        sombra = []
++        if '--sombra' in sys.argv and tabs:
++            for dr in page.get_drawings():
++                f = dr.get('fill')
++                if f and len(f) >= 3 and f[1] - f[0] > 0.04 and min(f[:3]) > 0.6 and dr['rect'].width < 300:
++                    sombra.append(pymupdf.Rect(dr['rect']))
++
++        def _somb(txt, bb):
++            if not sombra or bb is None:
++                return txt
++            c = pymupdf.Point((bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2)
++            if any(r.contains(c) for r in sombra):
++                return (txt + ' ■').strip()
++            return txt
+         for t in tabs:
+             data = t.extract()
+             if any(re.search(r'\.{6,}', c or '') for row in data for c in row):
+@@ -408,7 +427,7 @@
+                 if any(c and any(cell_footer(x) for x in c.split('\n')) for c in row):
+                     removed.extend(x for c in row if c for x in c.split('\n') if cell_footer(x))
+                     row = ['\n'.join(x for x in c.split('\n') if not cell_footer(x)) if c else c for c in row]
+-                cells.append([cell_text(c, page, rc[ci] if ci < len(rc) else None, bars) for ci, c in enumerate(row)])
++                cells.append([_somb(cell_text(c, page, rc[ci] if ci < len(rc) else None, bars), rc[ci] if ci < len(rc) else None) for ci, c in enumerate(row)])
+             blocks.append((i, t.bbox[1], 'table', {'page': i, 'ncol': len(cells[0]), 'rows': cells}))
+         # figuras
+         for info in page.get_image_info(xrefs=True):

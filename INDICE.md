@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-03 (Onda 6: 25 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 377 (332 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-04 (Onda 6: 14 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 391 (346 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -260,7 +260,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (159 documentos)
+## 10-protocolos-e-notas-tecnicas/ (173 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -425,6 +425,20 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `PROTOCOLO-SESDF-2024-ENCEFALOPATIA-HEPATICA.md` | Tratamento da Encefalopatia Hepática | ~386 |
 | `PROTOCOLO-SESDF-2024-MANEJO-DIABETES-MELLITUS.md` | Protocolo de Manejo da Diabetes Mellitus na SES-DF (Portaria SES-DF nº 279/2024) | ~1863 |
 | `PROTOCOLO-SESDF-2025-ASSISTENCIA-NUTRICIONAL-CUIDADOS-PALIATIVOS-ADULTOS-IDOSOS.md` | Protocolo da Assistência Nutricional em Cuidados Paliativos Adultos e Idosos (Portaria SES-DF nº 453/2025) | ~1693 |
+| `PROTOCOLO-SESDF-2016-CONDUTA-FISIOTERAPEUTICA-AMBULATORIOS.md` | Conduta Fisioterapêutica nos Ambulatórios de Fisioterapia da SES-DF | ~1095 |
+| `PROTOCOLO-SESDF-2016-CONDUTA-FISIOTERAPEUTICA-ENFERMARIAS.md` | Conduta Fisioterapêutica nas Enfermarias da SES-DF | ~1195 |
+| `PROTOCOLO-SESDF-2019-ATENDIMENTO-DEMANDAS-ESPONTANEAS-APS.md` | Atendimento às Demandas Espontâneas na APS (com 13 fluxogramas anexos) | ~1022 |
+| `PROTOCOLO-SESDF-2023-CONDUTA-FISIOTERAPEUTICA-ATENCAO-DOMICILIAR.md` | Conduta Fisioterapêutica na Atenção Domiciliar do DF | ~1364 |
+| `PROTOCOLO-SESDF-2023-HEMORRAGIA-POS-PARTO.md` | Hemorragia Pós-Parto | ~791 |
+| `PROTOCOLO-SESDF-2023-QUEIXAS-GINECOLOGICAS-PLANEJAMENTO-REPRODUTIVO-DIU-APS.md` | Queixas ginecológicas e planejamento reprodutivo com inserção de DIU na APS (com 13 fluxogramas anexos) | ~3283 |
+| `PROTOCOLO-SESDF-2024-ATENCAO-SAUDE-MULHER-PRE-NATAL-PUERPERIO.md` | Atenção à Saúde da Mulher no Pré-Natal e Puerpério (com anexo de fluxogramas R6-0142) | ~2555 |
+| `PROTOCOLO-SESDF-2024-USO-RACIONAL-HEMOCOMPONENTES-PEDIATRIA-NEONATOLOGIA.md` | Protocolo Transfusional — Uso Racional de Hemocomponentes em Pediatria e Neonatologia | ~928 |
+| `PROTOCOLO-SESDF-2025-ASSISTENCIA-NUTRICIONAL-DRC-TERAPIA-RENAL-SUBSTITUTIVA.md` | Assistência nutricional a adultos e idosos com DRC em terapia renal substitutiva não hospitalizados | ~1649 |
+| `PROTOCOLO-SESDF-2025-ENFERMAGEM-CENTROS-PARTO-NORMAL-INTRA-HOSPITALAR.md` | Assistência de Enfermagem nos Centros de Parto Normal Intra-hospitalares | ~1803 |
+| `PROTOCOLO-SESDF-2026-CUIDADO-FARMACEUTICO-TUBERCULOSE.md` | Cuidado Farmacêutico à Pessoa com Tuberculose e ILTB | ~1605 |
+| `PROTOCOLO-SESDF-2026-ESTOMATOLOGIA-ODONTOLOGICA.md` | Protocolo Assistencial de Estomatologia Odontológica | ~1572 |
+| `PROTOCOLO-SESDF-2026-PERIODONTIA.md` | Protocolo Assistencial em Periodontia | ~1213 |
+| `PROTOCOLO-SESDF-2026-PREVENCAO-TRATAMENTO-COMPLICACOES-PES-DIABETES.md` | Prevenção e tratamento das complicações nos pés de pessoas com diabetes (pé diabético) | ~1671 |
 
 ---
 
