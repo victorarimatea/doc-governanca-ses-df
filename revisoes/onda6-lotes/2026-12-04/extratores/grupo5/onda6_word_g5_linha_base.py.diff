@@ -1,0 +1,31 @@
+--- ferramentas/onda6_word.py
++++ grupo5/onda6_word_g5_linha_base.py
+@@ -1,5 +1,6 @@
+ #!/usr/bin/env python3
+-"""Extrator de protocolos e manuais da CPPAS/SES-DF gerados pelo Word (Onda 6, §WORD da skill).
++"""[Cópia ajustada do grupo 5, lote 2026-12-04: trechos com linha de base até 4 pt de diferença ficam na mesma linha visual (antes 2 pt); sobrescrito com base até 8 pt acima do topo da linha é juntado à linha de baixo mais próxima.]
++Extrator de protocolos e manuais da CPPAS/SES-DF gerados pelo Word (Onda 6, §WORD da skill).
+ 
+ Uso:
+     python3 ferramentas/onda6_word.py <arquivo.pdf> <saida_corpo.md> [--id ID_DOCUMENTO] [--assets DIR] [--grade]
+@@ -111,7 +112,7 @@
+     for s in sorted(spans, key=lambda s: (round(s['origin'][1], 1), s['bbox'][0])):
+         base = s['origin'][1]
+         for r in rows:
+-            if abs(r['base'] - base) <= 2:
++            if abs(r['base'] - base) <= 4:  # (cópia g5, 04/12/2026) era 2: trechos da mesma linha com bases até 3,5 pt de diferença
+                 r['spans'].append(s); r['x1'] = max(r['x1'], s['bbox'][2]); r['y0'] = min(r['y0'], s['bbox'][1])
+                 break
+         else:
+@@ -121,6 +122,11 @@
+     main = [r for r in rows if not _row_sup(r)]
+     for r in [r for r in rows if _row_sup(r)]:
+         alvo = [m for m in main if m['y0'] - 2 <= r['base'] <= m['base'] + 1 and m['x0'] - 5 <= r['x0'] <= m['x1'] + 5]
++        if not alvo:
++            # (cópia g5, 04/12/2026) sobrescrito elevado (base até 8 pt acima do topo da linha): junta à
++            # linha de baixo mais próxima que o cobre na horizontal
++            alvo = sorted([m for m in main if m['y0'] - 8 <= r['base'] <= m['base'] + 1 and m['x0'] - 5 <= r['x0'] <= m['x1'] + 5],
++                          key=lambda m: m['y0'] - r['base'])
+         if alvo:
+             m = alvo[0]
+             for x in r['spans']:

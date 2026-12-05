@@ -1,0 +1,93 @@
+[
+ {
+  "id": "R6-0141",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2024-ATENCAO-SAUDE-MULHER-PRE-NATAL-PUERPERIO.md",
+  "titulo_curto": "Atenção à Saúde da Mulher no Pré-Natal e Puerpério (com anexo de fluxogramas R6-0142)",
+  "linhas": 2554,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "atencao-primaria-a-saude",
+   "ist-hiv-e-hepatites-virais",
+   "praticas-integrativas-e-complementares"
+  ],
+  "vigencia_fim_declarada": "2026-05-07",
+  "pdf_bytes": 1724857,
+  "pdf_sha256": "46620fdaded2ba85b38b334e1f3c6bca10df89dc9d3b086386dc34a20a595778",
+  "palavras_pdf": 34518,
+  "faltando": 92,
+  "sobrando": 62,
+  "explicacao_diferencas": "Protocolo (25.299 palavras): 46 faltando e 23 sobrando são chamadas de nota coladas à palavra; '20du' e 'ring' faltando e '20during' sobrando (endereço da referência 23 reunido); 'a' (3) e 'b' (1) sobrando, letras da Tabela 2 desenhadas como imagem pelo Word. Anexo R6-0142 (9.219 palavras, contando o texto das caixas, que vem da camada de texto do PDF): 34 faltando e 17 sobrando são chamadas de nota coladas; 8 faltando são texto coberto por outra caixa, retirado ('9', 'FLUXOGRAMA 6 – EDEMA' duplicado, 'ACOLHIMENTO COM ESCUTA QUALIFICADA'); '8' e '0' faltando e '80' sobrando (endereço reunido); 16 sobrando são o fim de dois endereços cortados pela borda do cartão, mantido. O Fluxograma 7 (página 11 do anexo, só imagem) foi lido da imagem e fica fora da conferência.",
+  "figuras_guardadas": 20,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Anexo R6-0142 (30 páginas de fluxogramas e notas) transcrito no fim do documento-mãe, sob '### Anexo — Fluxograma — Atenção à Saúde da Mulher no Pré-natal e Puerpério', cada fluxograma em '####'; não é documento independente.",
+   "Anexo extraído por script próprio desta obra (não é cópia ajustada de extrator do repositório): o texto de cada caixa é agrupado pela imagem da caixa que contém a linha; caixas em lista na ordem de leitura (Fluxograma 2 por coluna de trimestre); cartões de notas em parágrafos. Setas não reproduzidas; cada fluxograma tem o recorte de 200 dpi logo acima.",
+   "Fluxograma 7 (página 11 do anexo) é página só em imagem: título e caixas transcritos por leitura visual, em lista com setas (→); cerca de 150 palavras, feito na hora (não ficou pendente).",
+   "Texto da camada do PDF coberto por outras caixas (invisível na página) foi retirado; os títulos cobertos dos Fluxogramas 6 e 9 foram usados como título dos fluxogramas das páginas 10 e 15, que não têm título visível; o fim dos endereços cortado pela borda foi mantido para completar os links.",
+   "Seções do protocolo (itens de lista com marcador em negrito no original) marcadas com '###'; subseções a) a q) e 8.1 a 8.3 com '####'.",
+   "Quadro 4 e Tabela 2 montados à mão; notas a–g e A–D em <sup>; Quadro 5 (caixa de uma coluna) e Quadro 10 (EPDS) como texto.",
+   "Itens com '−' das atribuições profissionais convertidos em lista de segundo nível; o primeiro item das atribuições do Enfermeiro, sem marcador no original, entrou na lista.",
+   "Tema atencao-materna-e-infantil principal (gestação e puerpério); ist-hiv-e-hepatites-virais pelos fluxogramas de HIV, sífilis e hepatite B; praticas-integrativas-e-complementares pela seção de PIS."
+  ],
+  "erros": [
+   "Extrator: seções com marcador Symbol viraram itens de lista '- ' e alguns subtítulos colaram no texto seguinte — corrigido à mão.",
+   "Extrator: Quadro 4 com a coluna Trimestre deslocada, Tabela 2 partida e com o rodapé 'Página 29' dentro da tabela, notas a–g e A–D separadas da sua linha — tabelas refeitas à mão e notas reunidas; o registro de retirada do extrator não tinha 'Página 29' e a conferência foi refeita com ele.",
+   "Extrator: itens do Quadro 9 (3º trimestre) fora da tabela e dois itens do 1º trimestre colados na quebra de página — devolvidos à tabela.",
+   "Extrator: referências coladas (6, 10, 12, 13, 30, 32, 33, 34, 42) — separadas.",
+   "Anexo: recorte inicial do Fluxograma 16 cortava a caixa grande do ramo SIM — recortes refeitos incluindo as caixas grandes do fluxo e excluindo só os cartões de notas."
+  ],
+  "inconsistencias": [
+   "JSON do lote indica 105 páginas para R6-0141; o PDF do protocolo tem 75 páginas e o anexo R6-0142, 30 (105 no total).",
+   "O original numera dois quadros como 'Quadro 7' (dispensação da fórmula láctea e esquema vacinal); mantido.",
+   "Anexo: notas de rodapé dos fluxogramas repetem números (ex.: ⁵⁰–⁵² usados nos Fluxogramas 13, 15 e 16; ²¹ nos Fluxogramas 3 e 4) e uma caixa do Fluxograma 16 remete à nota ³; mantido como no PDF.",
+   "Anexo: títulos dos Fluxogramas 6 e 9 só existem como texto coberto nas páginas anteriores; o Fluxograma 7 só existe em imagem."
+  ]
+ },
+ {
+  "id": "R6-0160",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-HEMORRAGIA-POS-PARTO.md",
+  "titulo_curto": "Hemorragia Pós-Parto",
+  "linhas": 790,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "urgencia-e-emergencia",
+   "atencao-hospitalar",
+   "hematologia-e-hemoterapia"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 1307000,
+  "pdf_sha256": "1a10954455a4379e696d9a4663c93f214b6a35bf6ed69b7e3f4f2082b55cf36d",
+  "palavras_pdf": 8330,
+  "faltando": 0,
+  "sobrando": 108,
+  "explicacao_diferencas": "Nenhuma palavra do PDF faltando (contando o texto das caixas das Figuras 5 e 6, que é texto do PDF). As 108 sobrando são o texto lido das imagens (Figura 1 e rótulos da Figura 7) e as descrições curtas das Figuras 2 a 4, fora da conferência.",
+  "figuras_guardadas": 11,
+  "leituras_pendentes": [
+   "Anexo 1 — formulário 'Requisição de Transfusão' (frente e verso), páginas 29–30: assets/PROTOCOLO-SESDF-2023-HEMORRAGIA-POS-PARTO/p029-figura-8.png e p030-figura-9.png",
+   "Anexo 2 — o mesmo formulário (frente e verso), páginas 31–32: assets/PROTOCOLO-SESDF-2023-HEMORRAGIA-POS-PARTO/p031-figura-10.png e p032-figura-11.png"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Quadros 1 a 7 e 9 a 11 montados à mão (bordas duplas geravam colunas vazias; Quadros 5 e 11 não reconhecidos como tabela).",
+   "Figuras 5 e 6 (vetoriais) recortadas em 200 dpi; texto das caixas, que é texto do PDF, transcrito em lista na ordem do fluxo e mantido na conferência.",
+   "Anexos 1 e 2 (formulário de requisição de transfusão, ~300 palavras cada) guardados como recorte de página inteira e deixados como LEITURA VISUAL PENDENTE — Trilha I; o texto do PDF sobre a imagem (campos preenchidos e o 'x') transcrito abaixo. As nove partes em que o extrator dividira os formulários foram substituídas pelos recortes de página.",
+   "Passos 1 a 7 com '#####'; subtítulos A), B), C)… dos passos em negrito; Anexos com '###'.",
+   "Temas: atencao-materna-e-infantil (principal), urgencia-e-emergencia com subtema condutas-assistenciais-em-urgencia, atencao-hospitalar e hematologia-e-hemoterapia (transfusão)."
+  ],
+  "erros": [
+   "Extrator: tabelas com colunas vazias e células partidas em várias linhas; texto das Figuras 5 e 6 espalhado em parágrafos e títulos '###'; títulos dos passos 4 e 5 colados aos subtítulos — corrigidos à mão.",
+   "Aviso da auditoria (possível parágrafo partido na linha '02 UI' / 'x') é campo do formulário do Anexo 2 — mantido e registrado nas Observações."
+  ],
+  "inconsistencias": [
+   "O texto remete ao índice de choque 'ver Quadro 1', mas ele está no Quadro 3; o Quadro 3 remete à 'figura 4' para a estimativa visual, que é a Figura 1; mantido.",
+   "A mesma Portaria SES-DF nº 488/2023 aprovou também o protocolo de prevenção de deterioração clínica em serviços obstétricos, já no acervo."
+  ]
+ }
+]

@@ -12,7 +12,8 @@ transcrita no acervo por três sinais:
   2. o SHA-256 do PDF (ou os 16 primeiros caracteres) aparece num .md do acervo ou no
      REVISAO-CONTROLE.md;
   3. mesma espécie, número, ano e unidade (notas técnicas e informativas) ou título
-     quase igual (protocolos e manuais, semelhança >= 0,92) de um documento do acervo.
+     quase igual (protocolos e manuais, semelhança >= 0,92) de um documento do acervo. O título
+     não vale para edição anterior ("versão anterior") nem revogada (grupo PR): é outra obra (v1.69.0).
 Com --marcar, as obras puladas recebem na coluna transcricao "ja-no-acervo: <caminho>"
 (e os seus anexos também), e o manifesto é regravado.
 """
@@ -62,6 +63,11 @@ def ja_transcrita(r, docs, ctrl):
         for d in docs:
             if chave_nota(d['titulo']) == k:
                 return d['path'], 'mesma nota (espécie, número, ano e unidade)'
+    elif 'versão anterior' in r['titulo'].lower() or r.get('grupo') == 'PR':
+        # v1.69.0: edição anterior ou revogada é outra obra, mesmo com o título igual ao da vigente
+        # (R6-0218, "versão anterior" do câncer colorretal, foi pulada por engano em 04/12/2026);
+        # só o código R6 e o SHA-256 a dão como repetida.
+        pass
     else:
         a = norm(re.sub(r'\(.*?\)', '', r['titulo']))
         for d in docs:

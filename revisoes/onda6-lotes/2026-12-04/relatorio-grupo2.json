@@ -1,0 +1,146 @@
+[
+ {
+  "id": "R6-0144",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-QUEIXAS-GINECOLOGICAS-PLANEJAMENTO-REPRODUTIVO-DIU-APS.md",
+  "titulo_curto": "Queixas ginecológicas e planejamento reprodutivo com inserção de DIU na APS (com 13 fluxogramas anexos)",
+  "linhas": 3282,
+  "temas": [
+   "saude-da-mulher",
+   "atencao-primaria-a-saude",
+   "ist-hiv-e-hepatites-virais"
+  ],
+  "vigencia_fim_declarada": "2025-10-24",
+  "pdf_bytes": 695066,
+  "pdf_sha256": "f30541cb46c99b26d99b29d7c0ba06308c92e4a965c14494c45b990989ad7081",
+  "palavras_pdf": 23922,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença: 23.922 palavras (protocolo 3.636 + 13 anexos R6-0145 a R6-0157, 20.286), sem rodapé do protocolo e números de página do anexo XIII; texto das figuras, marcadores e títulos editoriais 'Anexo — Fluxograma …' fora da comparação.",
+  "figuras_guardadas": 26,
+  "leituras_pendentes": [
+   "Anexo 1 do protocolo (p. 13): formulário digitalizado 'Ata de Conferência Médica' — Trilha I",
+   "Anexo 2 do protocolo (p. 14): formulário digitalizado 'Termo de Consentimento Informado' (ligadura de trompas/vasectomia) — Trilha I"
+  ],
+  "dividido": false,
+  "propostas_tema": [
+   "Tema para atenção às pessoas em situação de violência (violência sexual, notificação, PEP): hoje sem slug na taxonomia; o anexo VIII deste protocolo caberia nele."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_word.py com a opção --sombra: acrescenta \" ■\" à célula de tabela com preenchimento colorido claro (regra 6 do §WORD), usada no anexo XIII (tabela-resumo da OMS, \"Não use o método\").",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_word_g2_sombra.py",
+    "base": "ferramentas/onda6_word.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): separa em parágrafo próprio o rótulo em negrito de linha inteira (\"1A) …\", \"a) …\") que o extrator colou ao texto seguinte; sem mudar palavra.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_g2_rotulos_negrito.py",
+    "base": ""
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): une ao item de lista a linha de continuação com recuo pendente que o extrator abriu como parágrafo novo, conferida na imagem da página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_g2_continuacao_item.py",
+    "base": ""
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista e une parágrafos partidos (anterior sem pontuação final e seguinte em minúscula, '(' ou número com ';').",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_g2_paragrafos_partidos.py",
+    "base": ""
+   },
+   {
+    "descricao": "Conferência palavra a palavra de vários PDFs (documento-mãe e anexos) contra o corpo, tirando marcadores, imagens, texto de figura e títulos editoriais de anexo, e tratando '\\_' como linha de preenchimento.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_g2_conferencia.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Os 13 fluxogramas anexos (R6-0145 a R6-0157) entraram no fim do documento-mãe, cada um sob '### Anexo — Fluxograma <nº> — <título> (publicado em PDF separado, item R6-0NNN)'; os títulos internos dos anexos foram rebaixados para ####.",
+   "Anexos 1 e 2 do protocolo (formulários inteiros digitalizados) ficaram como Trilha I, pela regra do formulário inteiro; os 24 fluxogramas/quadros dos anexos foram transcritos por leitura visual (convenção: '→' seta, Sim/Não, '(nota)' para caixa ligada por pontilhado, 'Fim').",
+   "Tabela-resumo da OMS (anexo XIII, p. 4–18): uma tabela por grupo de páginas com o mesmo desenho de colunas; continuações unidas; cabeçalho vazio onde o PDF não tem cabeçalho; subcolunas I/C mantidas; células sombreadas marcadas com '■' porque a cor não coincide sempre com as categorias 3/4 (ex.: 'Hiperplasia nodular focal' com 2 sombreado).",
+   "Legenda da tabela da OMS (imagem repetida 10 vezes) guardada e transcrita uma vez, antes da primeira tabela.",
+   "Legendas 'Fonte: Protocolos da Atenção Básica…' que o extrator tirou como rodapé repetido nos anexos I e IX foram devolvidas abaixo de cada fluxograma.",
+   "Listas do item 8 (13 fluxogramas) e de siglas do Apêndice (83) separadas; siglas em lista '- '. Linhas de preenchimento do Anexo 3 representadas por '\\_'.",
+   "Tabelas 'Métodos contraceptivos ofertados pela SESDF', 'Lista de verificação de gravidez' (anexo XIII) e 'Tratamento de ataque' (anexo II) refeitas à mão."
+  ],
+  "erros": [
+   "Extrator: rótulos em negrito colados ao parágrafo seguinte (56 casos) — separados por rotina própria.",
+   "Extrator: linhas de continuação de item com recuo pendente começando por maiúscula abertas como parágrafo (27 casos) — unidas e conferidas na imagem.",
+   "Extrator: legenda 'Fonte:' dos fluxogramas tirada como rodapé repetido nos anexos I e IX — devolvida.",
+   "Extrator (sem --grade): tabela da OMS com colunas deslocadas e células partidas; resolvido com --grade e revisão página a página contra a imagem; cabeçalho da página 4 deslocado uma coluna — corrigido.",
+   "Extrator: tabela 'Tratamento de ataque' (anexo II) com cinco colunas e a última célula repetida (14 palavras sobrando) — refeita com três.",
+   "Extrator: pergunta 5 da 'Lista de verificação de gravidez' colada à 4 na quebra de página — separada."
+  ],
+  "inconsistencias": [
+   "Vigência declarada 24/10/2023 a 24/10/2025, vencida; a CPPAS lista o protocolo como vigente em atualização.",
+   "Os anexos foram gerados antes do protocolo: I, III a XII em junho/novembro de 2021 (Word 2013); II e XIII em 21/09/2023 (WPS Writer); o protocolo em 24/10/2023.",
+   "Lista da CID-10 pula de 4.33 para 4.43 (original).",
+   "O fluxograma de esterilização (anexo XIII) cita 'Lei nº 9.623/96' (a Lei do Planejamento Familiar é a 9.263/96) e um 'Anexo XIV' inexistente.",
+   "O item 12 remete a 'Ata de Conferência Médica e Termos de Consentimento Informado (Anexos 1, 2 e 3)': os Anexos 1 e 2 tratam de esterilização cirúrgica (ligadura/vasectomia), não de DIU."
+  ]
+ },
+ {
+  "id": "R6-0029",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2026-PREVENCAO-TRATAMENTO-COMPLICACOES-PES-DIABETES.md",
+  "titulo_curto": "Prevenção e tratamento das complicações nos pés de pessoas com diabetes (pé diabético)",
+  "linhas": 1670,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "atencao-primaria-a-saude",
+   "atencao-ambulatorial-especializada",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": "2028-04-22",
+  "pdf_bytes": 2728140,
+  "pdf_sha256": "8ae7eeb3d68f98b070e0f5e2de980a58b4c48c3ca3987c73803a8fb1320a7da6",
+  "palavras_pdf": 15315,
+  "faltando": 0,
+  "sobrando": 3,
+  "explicacao_diferencas": "Sobram 'Item', 'Página' e 'PDF' do cabeçalho do Sumário (D3). O PDF é contado sem o rodapé e sem as 252 palavras do texto em vetor dos fluxogramas das páginas 42 e 45, transcritas como texto de figura.",
+  "figuras_guardadas": 10,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): separa em parágrafo próprio o rótulo em negrito de linha inteira (\"1A) …\", \"a) …\") que o extrator colou ao texto seguinte; sem mudar palavra.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_g2_rotulos_negrito.py",
+    "base": ""
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): une ao item de lista a linha de continuação com recuo pendente que o extrator abriu como parágrafo novo, conferida na imagem da página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_g2_continuacao_item.py",
+    "base": ""
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista e une parágrafos partidos (anterior sem pontuação final e seguinte em minúscula, '(' ou número com ';').",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_g2_paragrafos_partidos.py",
+    "base": ""
+   },
+   {
+    "descricao": "Conferência palavra a palavra de vários PDFs (documento-mãe e anexos) contra o corpo, tirando marcadores, imagens, texto de figura e títulos editoriais de anexo, e tratando '\\_' como linha de preenchimento.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_g2_conferencia.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Extração com --grade (as tabelas sem ela tinham colunas duplicadas).",
+   "Sete fluxogramas (Apêndices 4 a 10) recortados em 200 dpi e transcritos por leitura visual; nos de vetor (p. 42 e 45), o texto embaralhado que o extrator pôs no corpo foi retirado.",
+   "Apêndices 1, 3 e 11 (formulários) remontados à mão a partir da imagem da página, sem mudar palavra; Apêndice 2 ajustado; desenhos de deformidades (repetidos nas p. 35, 37 e 40) guardados uma vez.",
+   "Lista de abreviaturas (27) e final da lista da CID-10 separadas, uma por linha.",
+   "Títulos de apêndice com o nome depois de ' — '; itens dos apêndices com ####; 8.3.2 e 8.3.2.1 separados."
+  ],
+  "erros": [
+   "Extrator: fluxogramas vetoriais (p. 42 e 45) despejados no corpo como texto sem ordem — substituídos por figura recortada e texto de figura.",
+   "Extrator: fluxogramas montados com 5 a 21 imagens pequenas (p. 47, 50, 52, 54, 56) guardados em pedaços — substituídos por um recorte da área inteira.",
+   "Extrator: formulários de duas colunas misturados (Apêndices 1 e 3) e linhas '8. AMPUTAÇÃO' e '10. ÚLCERA ATIVA' perdidas no Apêndice 1 com --grade — remontados à mão; conferência zero.",
+   "Extrator: títulos de quadro colados ao parágrafo anterior ('… diabetes. Quadro. 1 - …') — separados."
+  ],
+  "inconsistencias": [
+   "A capa cita 'Portaria nº 237, de 31 de março de 2026' sem 'SES-DF'.",
+   "Referência 19 contém um segundo '19.' (ADA) e a 20 continua a mesma referência (original).",
+   "Quadro 6 em ordem não alfabética entre páginas (itraconazol…ácido acetilsalicílico na p. 22; amicacina…imipenem nas p. 23–24), mantida.",
+   "Fluxograma do Apêndice 4 remete a 'anexo 1 e 2', 'anexo 1', mas o documento chama esses formulários de apêndices."
+  ]
+ }
+]

@@ -2,6 +2,52 @@
 
 ---
 
+## v1.69.0 — 2026-12-04
+
+**Tipo de alteração:** Onda 6 — quarto lote noturno (14 protocolos da SES-DF, entre eles as sete obras devolvidas das noites anteriores) e correção da fila
+**Autorizado por:** `AUTONOMIA.md` §1 (transcrição nova com conferência palavra a palavra; correção de ferramentas e metadados); tarefa agendada noturna da Onda 6
+**Status:** ativo
+**Exposição de motivos:** seguir a fila do R6-02 com o teto de ~45–50 mil palavras por agente das v1.60.0 e v1.64.0, começando pelas sete obras devolvidas (R6-0029, R6-0032, R6-0035, R6-0042, R6-0047, R6-0048, R6-0087). A caixa de decisões não tinha resposta nova sobre a Onda 6 (EXTRATOR-ONDA6-L2, RASTRO-ONDA6-L3, TEMAS-ONDA6-L3 e VIG-ONDA6-L2 já feitos nas v1.66.0 a v1.68.0).
+
+### Alterações
+- 14 transcrições novas em `10-protocolos-e-notas-tecnicas/`, todas aprovadas por `ferramentas/onda6_consolidar.py`; 156 imagens em 14 pastas de `assets/` (20,3 MB). Cerca de 225 mil palavras de PDF.
+  - Devolvidas das noites anteriores, todas concluídas: R6-0029 pé diabético, R6-0032 enfermagem nos Centros de Parto Normal intra-hospitalares, R6-0035 cuidado farmacêutico na tuberculose, R6-0042 assistência nutricional na doença renal crônica e na terapia renal substitutiva, R6-0047 estomatologia odontológica, R6-0048 periodontia e R6-0087 demandas espontâneas na APS (com os 13 fluxogramas R6-0088 a R6-0100 como anexos).
+  - Obras longas: R6-0141 atenção à saúde da mulher no pré-natal e puerpério (75 p. com o anexo R6-0142, 30 p. de fluxogramas) e R6-0144 queixas ginecológicas e planejamento reprodutivo com DIU na APS (com os 13 fluxogramas R6-0145 a R6-0157 e a tabela de critérios de elegibilidade da OMS refeita página a página).
+  - Lote 3: hemorragia pós-parto (R6-0160), uso racional de hemocomponentes em pediatria e neonatologia (R6-0174) e condutas fisioterapêuticas na atenção domiciliar (R6-0133), nas enfermarias (R6-0134) e nos ambulatórios (R6-0135).
+  - O lote 2 (protocolos vigentes) fica concluído.
+- Quatro obras de reserva (dadas aos agentes só se sobrasse fôlego) não foram começadas e continuam "pendente": R6-0175 hemofilias, R6-0176 indicação de hemocomponentes, R6-0182 antimicrobianos contra Gram-negativos multirresistentes e R6-0185 epilepsia.
+- **`ferramentas/onda6_fila.py`:** a regra do título quase igual deixou de valer para edição anterior ("versão anterior" no título) e para protocolo revogado (grupo PR do manifesto). A fila desta noite marcou como "ja-no-acervo" o R6-0218 (versão anterior do protocolo de câncer colorretal, PDF e SHA-256 diferentes do R6-0055, que está no acervo) só pela semelhança do título; a marca foi desfeita ("pendente") e a obra volta à fila como obra própria. A fila desta noite ficou com o R6-0218 no lugar do R6-0262; só o código R6 e o SHA-256 dão como repetida uma edição anterior ou revogada.
+- Rastro do lote em `revisoes/onda6-lotes/2026-12-04/` (cinco relatórios, `AJUSTES.md`, cópias e diffs do grupo 2 e do grupo 5).
+- PDFs copiados para a `00-entrada` com o nome-base de cada Markdown (14).
+- `TAXONOMIA.md`: distribuição atualizada para 347 arquivos; duas propostas novas em aberto (tuberculose e doenças transmissíveis, que somada à de infectologia do R6-0181 chega a dois documentos; atenção às pessoas em situação de violência, com um documento), levadas à caixa de decisões no item TEMAS-ONDA6-L4 (reservado).
+- `INDICE.md`, `README.md`, `REVISAO-CONTROLE.md` e `revisoes/ONDA-6-MANIFESTO.tsv` atualizados por `onda6_consolidar.py --aplicar`; `ROADMAP-ACERVO.md` (R6-02: 172 de 621 obras).
+
+### Checagens
+- `onda6_consolidar.py`: 14 aprovadas, 0 reprovadas; `--auditar` nos 14 .md: nenhum erro (marcador como texto, ligadura ou rastro); 2 avisos de parágrafo partido conferidos no PDF pelos agentes e mantidos (campos do formulário do Anexo 2 do R6-0160; lista de abreviaturas do R6-0035).
+- YAML lido sem erro; `temas` só da taxonomia; `alvo` das relações novas todos `null`. `python3 ferramentas/hierarquia.py`: 347 documentos. `python3 ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos conferidos. Nenhum arquivo apagado.
+- SHA-256 dos 80 PDFs trazidos do computador (obras e anexos da fila) conferido contra o manifesto antes da distribuição.
+
+### Lições do lote
+- Capacidade confirmada: com 40 a 49 mil palavras por agente e a obra mais pesada primeiro, os cinco agentes concluíram tudo o que era obrigatório (14 de 14), com 517 mil a 704 mil tokens cada (3,00 milhões no lote) e 20 a 34 minutos por agente; nenhum teve fôlego para a reserva. O grupo de quatro obras médias do Word com tabelas refeitas à mão (grupo 5, 49 mil palavras) foi o mais caro (704 mil tokens, 34 min). Manter o teto de ~45 mil palavras; a reserva não adiantou e pode sair.
+- As obras devolvidas tinham em comum tabelas e formulários a refazer à mão, não o número de páginas: `--grade` resolveu as tabelas do R6-0047; as do R6-0048 não têm traço vertical entre colunas e foram montadas pela posição das palavras.
+- Hifenização automática do Word (R6-0035): palavras partidas no fim da linha com hífen comum; 69 divisões desfeitas à mão. O extrator não trata isso.
+- Chamadas de nota ora coladas à palavra, ora soltas (R6-0042, R6-0141) inflam a conferência; os agentes conferiram separando os números colados nos dois lados e explicaram a diferença.
+- Imagens: o R6-0133 guarda 46 imagens (7,6 MB), 44 delas de cartilhas e manuais anexados (Anexos 5 a 8) com leitura visual pendente; é o maior volume de imagem de uma obra só depois do R6-0028.
+- `"■"` foi usado no R6-0144 para marcar as 117 células sombreadas ("Não use o método") da tabela da OMS, porque a cor não coincide sempre com as categorias 3 e 4; explicado nas Observações.
+- Vigência: 6 das 14 têm a vigência declarada vencida e ficaram como "vigente em atualização", pela lista da CPPAS (R6-0087, R6-0133, R6-0144, R6-0160, R6-0174 e R6-0141); o R6-0087 tem portaria de 2019 e vigência de 21/01/2023 a 21/01/2024 na CPPAS.
+
+### Pendências
+- Leitura visual (Trilha I), formulários e cartilhas em imagem: R6-0160 (Requisição de Transfusão dos Anexos 1 e 2, p. 29–32); R6-0144 (Ata de Conferência Médica e Termo de Consentimento dos Anexos 1 e 2, p. 13–14); R6-0032 (termo de inserção do DIU no pós-parto, p. 65); R6-0174 (Anexos I e II, p. 33–35); R6-0133 (Anexos 5 a 8: oficina ortopédica, manual de exercícios, cartilha pós-COVID e manual de transferências, 44 imagens).
+- Ajustes de extrator propostos e não incorporados:
+  - grupo 5, `onda6_word_g5_linha_base.py` (linha de base até 4 pt na mesma linha; sobrescrito elevado juntado à linha de baixo): testado pela coordenadora em cinco obras deste lote; melhorou R6-0029 (8/7 → 4/2), não mudou R6-0135 e R6-0047, mas piorou R6-0134 (2/1 → 3/3). Fica de fora até se achar o caso que piora.
+  - grupo 2, `onda6_word_g2_sombra.py` (opção `--sombra`, marca células sombreadas): usado só no anexo XIII do R6-0144, sem teste em outras obras; e quatro rotinas de revisão do grupo 2 (rótulos em negrito, continuação de item, parágrafos partidos, conferência com vários PDFs), guardadas no rastro.
+  - Somam-se aos pendentes das v1.56.0, v1.60.0 e v1.64.0; novo: tratar hifenização automática do Word.
+- Inconsistências do original registradas nas Observações, para as áreas técnicas: "Lei nº 9.623/96" no lugar da Lei 9.263/96 e "Anexo XIV" inexistente no fluxograma de esterilização do R6-0144; remissões a quadros e itens errados no R6-0160, R6-0032 e R6-0047; "Portaria nº 868, de 11/11/2024" × 2020 no R6-0032.
+- Propostas de tema (TEMAS-ONDA6-L4, reservado): tuberculose e doenças transmissíveis; atenção às pessoas em situação de violência.
+- Quatro obras de reserva e o R6-0218 de volta para a próxima noite.
+
+---
+
 ## v1.68.0 — 2026-12-04
 
 **Tipo de alteração:** Conceitos de classificação do acervo (`CONCEITOS.md`) e pedidos novos para a Biblioteca

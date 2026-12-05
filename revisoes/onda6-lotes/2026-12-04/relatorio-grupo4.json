@@ -1,0 +1,157 @@
+[
+ {
+  "id": "R6-0047",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2026-ESTOMATOLOGIA-ODONTOLOGICA.md",
+  "titulo_curto": "Protocolo Assistencial de Estomatologia Odontológica",
+  "linhas": 1572,
+  "temas": [
+   "saude-bucal",
+   "atencao-ambulatorial-especializada",
+   "atencao-primaria-a-saude",
+   "atencao-oncologica"
+  ],
+  "vigencia_fim_declarada": "2028-02-12",
+  "pdf_bytes": 1635480,
+  "pdf_sha256": "12cf9dd90a5883fc616acc02b157cf25e7d9df1216079ba49cfa3620bb094452",
+  "palavras_pdf": 16336,
+  "faltando": 5,
+  "sobrando": 3,
+  "explicacao_diferencas": "\"Código\" e \"Procedimento\": cabeçalho do Anexo 2 repetido pelo Word no topo da página 70, retirado ao unir a tabela; \"Olho\"+\"s\" = \"Olhos\" (palavra partida pela coluna no Quadro 12, reunida); \"202423\" no PDF = \"2024\" + chamada de nota 23 colada, transcrita \"2024²³\".",
+  "figuras_guardadas": 4,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extração com ferramentas/onda6_word.py --grade (sem cópia ajustada): a grade dos traços resolveu as tabelas de linhas sombreadas (Quadro 8, Apêndice 3, ficha 13.2 e parte do Quadro 15 que saía fora da tabela); o diagnóstico de noites anteriores de ~35 tabelas com colunas partidas não se repetiu com --grade.",
+   "Apêndice 1 (diagrama montado no Word com 16 pedaços de imagem e texto do PDF): recortada a área do diagrama da página 61 em 200 dpi (p061-figura-4.png) em vez de guardar os pedaços; o texto das caixas, que é texto do PDF, foi organizado em lista e entra na conferência.",
+   "Figuras 1 a 3 (mapas mentais e linha do tempo dos níveis de prevenção) transcritas por leitura visual; a Figura 3 em tabela Faixa | Marcos e anotações.",
+   "Quadro 1 (CID-10, tabela de uma coluna não reconhecida pelo detector) montado à mão como tabela de 55 linhas.",
+   "Quadros 15 e 16: o nome da classe de medicamento (linha mesclada no topo de cada bloco) virou linha própria antes da tabela de cada bloco; colunas vazias do detector retiradas.",
+   "Quadros 12 e 14 e Anexo 1: itens de cada célula separados por <br>, um por linha como no original.",
+   "Listas de abreviaturas, de quadros e de figuras com um item por parágrafo; Sumário com âncoras para os títulos (Quadro 1 e Quadro 15 sem âncora, por não serem títulos).",
+   "Linhas de preenchimento dos Apêndices 2 e 4 (desenhadas no PDF) representadas por sublinhados escapados.",
+   "Temas: saude-bucal (principal), atencao-ambulatorial-especializada (CEO), atencao-primaria-a-saude (eSB) e atencao-oncologica (câncer de boca)."
+  ],
+  "erros": [
+   "Extrator deixou os subtítulos 5.6, 5.7, 5.11, 8.1, 8.2 e 8.3 colados ao número ou ao parágrafo seguinte; corrigidos à mão.",
+   "Extrator uniu as linhas \"Histórico familiar\" e \"Hábitos e vícios\" do Quadro 12 na quebra da página 34/35; separadas.",
+   "Extrator guardou o brasão da capa como figura; retirado.",
+   "Título 8.3.2 partido em duas linhas e colado à legenda do Quadro 15; reunido e separado.",
+   "Referências 13, 19, 31 e 36 e fonte do Apêndice 3 partidas na quebra; reunidas.",
+   "Marcadores Symbol (U+F0B7) dentro da célula da ficha 13.2 viraram \"- \"."
+  ],
+  "inconsistencias": [
+   "Lista de Figuras anuncia 4 figuras (Figura 3 Tratamento não Farmacológico; Figura 4 Níveis de Prevenção); o corpo tem 3 (Figura 3 - Níveis de Prevenção).",
+   "Sumário omite 5.11 e as seções 12, 13, 13.2, 14, apêndices e anexos.",
+   "Seção 8 remete o TCLE ao \"ANEXO4\"; o termo é o Apêndice 2 e não há Anexos 3 e 4.",
+   "Legenda do Quadro 15 cita a Relação de Medicamentos Padronizados do DF \"(2004)\"; a fonte do quadro e a referência 34 dizem 2024.",
+   "Metadados do PDF: criado em 13/02/2026 (depois da publicação no DODF de 12/02/2026)."
+  ]
+ },
+ {
+  "id": "R6-0035",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2026-CUIDADO-FARMACEUTICO-TUBERCULOSE.md",
+  "titulo_curto": "Cuidado Farmacêutico à Pessoa com Tuberculose e ILTB",
+  "linhas": 1605,
+  "temas": [
+   "assistencia-farmaceutica",
+   "atencao-primaria-a-saude",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "2028-09-23",
+  "pdf_bytes": 1731824,
+  "pdf_sha256": "017f2335a50d13d63bcf2e00b32e3cc6bba0044a3fc8e18f65983e5324d7be7c",
+  "palavras_pdf": 17131,
+  "faltando": 4,
+  "sobrando": 2,
+  "explicacao_diferencas": "Conferência com as 68 divisões silábicas da hifenização automática do Word desfeitas também no texto do PDF. \"20atua\"+\"cao\" = \"20atuacao\" (divisão silábica num endereço, que o programa não reconhece por começar com algarismos); \"htm\"+\"l\" = \"html\" (endereço partido na linha, reunido).",
+  "figuras_guardadas": 4,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Tema novo para tuberculose e demais doenças transmissíveis de acompanhamento prolongado (sugestão: \"tuberculose-e-doencas-transmissiveis\" ou \"doencas-infecciosas-e-transmissiveis\", no eixo assistencial, ao lado de ist-hiv-e-hepatites-virais); por ora usados assistencia-farmaceutica (principal), atencao-primaria-a-saude e vigilancia-em-saude (notificação no Sinan/IL-TB)."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extração com ferramentas/onda6_word.py --grade (sem cópia ajustada): sem --grade, o Quadro 3 e os Apêndices 1 e 2 saíam com colunas partidas.",
+   "PDF gerado com a hifenização automática do Word ligada (102 linhas terminam em hífen comum): 69 divisões silábicas desfeitas à mão, caso a caso; hífens reais no fim da linha mantidos (TRM-TB, SES-DF, recomenda-se, considera-se, pt-br e endereços). Decisão contrária à regra geral do extrator (\"o Word não hifeniza\"), registrada nas Observações.",
+   "\">\" sublinhado no original (= \"≥\") transcrito como \"≥\" nos 6 lugares em que o traço de sublinhado foi detectado (Quadros 4, 6 e 7 e prova tuberculínica do Apêndice 6).",
+   "Fluxogramas dos Apêndices 3 e 4 e escala do Apêndice 5 recortados da página em 200 dpi, porque as imagens embutidas têm setas e legenda pretas sobre fundo transparente; texto transcrito em lista numerada na ordem do fluxo.",
+   "Subtítulos sem número \"Fármaco(s)\", \"Esquema de Administração\" e \"Tempo de Tratamento – Critérios de Interrupção\" marcados com ##### sem número, como no corpo, e ligados às linhas 8.5.1 a 8.5.3 do Sumário.",
+   "Itens de terceiro nível (■) da seção 8.3.2 com quatro espaços.",
+   "Apêndices 5 (EQ-5D-3L) e 6 (ficha de anamnese) montados à mão a partir das linhas do PDF.",
+   "Tema: nenhum tema da taxonomia cobre tuberculose; ver propostas_tema.",
+   "Aviso do auditor (possível parágrafo partido, linha 114) conferido no PDF: é a lista de abreviaturas (\"E - Etambutol\" seguido de \"e-SUS APS - …\", uma sigla por linha no original); não é parágrafo partido e ficou como está."
+  ],
+  "erros": [
+   "Extrator tratou como hífen real as divisões silábicas da hifenização automática (\"trata-mento\", \"Tu-berculose\"); corrigido à mão.",
+   "Legenda do Quadro 4 colada ao parágrafo anterior na quebra da página 33/34, com linha de cabeçalho vazia na tabela; corrigido.",
+   "Legendas dos Quadros 6 e 10 coladas à fonte ou ao parágrafo anterior; separadas.",
+   "Título 8.1 partido e colado ao parágrafo seguinte; título 8.4.12 partido em duas linhas; reunidos.",
+   "\"HbA1c ≤ 7,0%;\" separado do item pela troca de fonte do sinal; reunido.",
+   "Lista de abreviaturas num só parágrafo; separada uma sigla por parágrafo.",
+   "Referências: endereços e continuações em parágrafos próprios reunidos; duas referências coladas separadas.",
+   "Imagens com transparência dos Apêndices 3 a 5 extraídas sem as setas e a legenda; substituídas por recorte da página."
+  ],
+  "inconsistencias": [
+   "Metadado de título do PDF \"TOPICOS:\" sem relação com o conteúdo; endereço do arquivo traz \"revisado_30-07-26\", anterior à portaria de 22/09/2026.",
+   "Sumário numera \"Fármaco(s)\", \"Esquema de Administração\" e \"Tempo de Tratamento\" como 8.5.1 a 8.5.3 (repetindo 8.5.1 e dentro da seção 8.6, sem número no corpo).",
+   "Numeração 13.1 repetida (\"13.1. Evolução\" e \"13.1 Indicador de Educação Permanente\").",
+   "Meta do indicador de resultado (13.2) repete a do indicador de educação permanente (\"Treinar no mínimo 20% dos profissionais a cada trimestre.\").",
+   "Unidade na capa \"DIASF/SULOG/SEGEA/SES\" (ordem inversa da sigla hierárquica); unidade_emissora gravada como \"SES/SEGEA/SULOG/DIASF\"."
+  ]
+ },
+ {
+  "id": "R6-0133",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-CONDUTA-FISIOTERAPEUTICA-ATENCAO-DOMICILIAR.md",
+  "titulo_curto": "Conduta Fisioterapêutica na Atenção Domiciliar do DF",
+  "linhas": 1364,
+  "temas": [
+   "reabilitacao-e-fisioterapia",
+   "atencao-domiciliar"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 9588792,
+  "pdf_sha256": "5773db3f154670e1b59fd52edeac6650bc56223821faeea0bd4bb3c139aabe30",
+  "palavras_pdf": 8793,
+  "faltando": 7,
+  "sobrando": 7,
+  "explicacao_diferencas": "\"201634\" (2x) no PDF = \"2016\" + chamada de nota 34 colada, transcrita \"2016³⁴\"; \"g\",\"r\",\"a\",\"u\" (cabeçalho vertical da Escala de Ashworth) = \"Grau\"; \"independentePostura\" (colado no PDF) = \"independente\" + \"Postura\".",
+  "figuras_guardadas": 46,
+  "leituras_pendentes": [
+   "Anexo 5 — fluxo de dispensação da Oficina Ortopédica (p033-figura-2 e 3): infográfico com texto extenso, [LEITURA VISUAL PENDENTE — Trilha I]",
+   "Anexo 6 — manual de exercícios (p034-figura-4 e 5, p035-figura-6): [LEITURA VISUAL PENDENTE — Trilha I]",
+   "Anexo 7 — cartilha de orientação pós-COVID (31 imagens, p036-figura-7 a p051-figura-37): [LEITURA VISUAL PENDENTE — Trilha I]",
+   "Anexo 8 — manual de transferências do paciente (8 imagens, p052-figura-38 a p059-figura-45): [LEITURA VISUAL PENDENTE — Trilha I]"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extração com ferramentas/onda6_word.py --grade (sem cópia ajustada).",
+   "Guardadas as 44 imagens dos Anexos 5 a 8 (materiais impressos reproduzidos, com texto: critério da Trilha I), no formato original, 7,6 MB no total; texto extenso deixado como leitura visual pendente da Trilha I. Ficaram de fora o brasão do Anexo 3 e uma imagem de máscara vazia da página 15.",
+   "Escala de Funcionalidade IMS (tabela em imagem, ~260 palavras, nítida) transcrita por leitura visual em tabela; fluxograma do Anexo 9 transcrito em lista.",
+   "Tabelas de descrição da técnica dos POPs I a IV montadas a partir das células do PDF, pareando ação e justificativa de mesmo número; textos cortados na borda da célula no próprio PDF mantidos como estão.",
+   "MIF: legenda dos níveis em lista e grade de categorias em tabela com colunas de escore 1 a 7; FSS-ICU em duas tabelas.",
+   "60 continuações de itens de lista e de referências (linhas que voltam à margem) reunidas ao item de origem; marcador repetido no topo da página 3 no meio do item AD1 retirado.",
+   "Status: listado pela CPPAS como \"vigente em atualização\" (grupo PU), vigência declarada vencida em 18/12/2025; situacao vigente."
+  ],
+  "erros": [
+   "Extrator deixou a linha \"Cinesioterapia\" do quadro de atribuições fora da tabela, misturada ao texto, e gerou um \"10 1010\" espúrio na quebra; corrigido.",
+   "Extrator misturou ações e justificativas numeradas dos POPs (duas colunas de listas numeradas lidas linha a linha); refeito à mão.",
+   "Extrator juntou as linhas 11 e 12 do POP II; separadas.",
+   "Campos de formulário colados (\"( )independentePostura…\", \"…Feminino Estado Civil:\", \"…desorientado Hábitos de vida:\") separados.",
+   "Extrator guardou como figuras o brasão do Anexo 3 e uma máscara vazia (p. 15); retiradas."
+  ],
+  "inconsistencias": [
+   "Capa: \"Conduta Fisioterapeutica na atenção Domiciliar\" e \"Domiciloiar\" (erros do original); título na lista da CPPAS: \"Conduta Fisioterapêutica na Atenção Domiciliar do DF\".",
+   "Metadados do PDF: criado em 19/12/2023, um dia depois da publicação no DODF (18/12/2023); autora do arquivo \"Cristiane Dezoti Vivanco\", sem lista de elaboradores no documento.",
+   "Texto declara \"2ª versão\"; período de elaboração dez/2021 a mar/2022, aprovado em 12/2023.",
+   "Referências 40 e 46 idênticas (RDC 11/2006)."
+  ]
+ }
+]

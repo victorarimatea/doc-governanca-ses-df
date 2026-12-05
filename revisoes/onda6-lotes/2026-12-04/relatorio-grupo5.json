@@ -1,0 +1,185 @@
+[
+ {
+  "id": "R6-0048",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2026-PERIODONTIA.md",
+  "titulo_curto": "Protocolo Assistencial em Periodontia",
+  "linhas": 1213,
+  "temas": [
+   "saude-bucal",
+   "atencao-ambulatorial-especializada",
+   "atencao-primaria-a-saude",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "2028-02-12",
+  "pdf_bytes": 2083495,
+  "pdf_sha256": "7ad92d4fdb50220cf3237372399f27d6dba79cfeefbb59b9690415e29332de7d",
+  "palavras_pdf": 11963,
+  "faltando": 94,
+  "sobrando": 37,
+  "explicacao_diferencas": "21 palavras do cabeçalho do Anexo IV repetido nas páginas 42 a 44 (não repetido na tabela unida); 37 junções da regra 13 nos Quadros 8 e 10 (partes faltando, palavra inteira sobrando); 'medicamentoapresentaç' colado no PDF no cabeçalho do Quadro 10.",
+  "figuras_guardadas": 6,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Quadros 1 a 3 e Anexo I refeitos pela grade (traços e palavras da página), porque o --grade juntava colunas sem traço vertical entre si.",
+   "Quadros 5 e 6 montados à mão a partir das palavras da página: não têm traços verticais internos; células mescladas escritas só na primeira linha.",
+   "Palavras e códigos partidos pela largura da coluna nos Quadros 8 e 10 reunidos (regra 13), declarados nas Observações.",
+   "Hifenização do Word mantida como está no PDF (reabilita-ção etc.), como na transcrição da Prótese Dentária.",
+   "Anexos com o rótulo unido ao nome por ' — ' (D11); Anexos V (A) e (B) como quadros de uma coluna; assinaturas do Anexo VI em tabela.",
+   "Texto das 6 figuras transcrito por leitura visual; fluxograma da Figura 6 resumido por raia na ordem do fluxo."
+  ],
+  "erros": [
+   "Extrator (--grade) trocava a ordem das letras perto da ligadura 'ti' em duas células do Quadro 10 (Cortciosterói, Anti nflamató, antrireu, mátcios): reescritas pelo texto da página.",
+   "Extrator colava legendas de quadros e figuras e linhas 'Fonte:' ao parágrafo anterior; separadas à mão.",
+   "Itens 9 e 10 da lista de quadros partidos em tabelas separadas; reunidos.",
+   "Chamada de nota '3-5' do item 2 partida ('5' em parágrafo próprio); reunida.",
+   "Referências 27, 28, 59, 66 e 69 partidas; reunidas.",
+   "Primeira tentativa de montar o Quadro 6 apagou o trecho entre a lista de quadros e o quadro (busca da legenda casou com a lista); corrigido antes de gravar, conferido pela contagem."
+  ],
+  "inconsistencias": [
+   "A lista de elaboradores escreve 'Rafaela Galleran' (no protocolo de Prótese Dentária a mesma revisora é 'Rafaela Gallerani').",
+   "O Anexo IV tem o título 'Códigos Exemplificativos SIGTAP', igual ao do Anexo III, mas lista instrumentais (códigos de produto do estoque).",
+   "Título 8.3.2 e Sumário com 'Atibióticos' e 'Endocartdite'; Figura 5 com 'Perioodontal'."
+  ]
+ },
+ {
+  "id": "R6-0042",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2025-ASSISTENCIA-NUTRICIONAL-DRC-TERAPIA-RENAL-SUBSTITUTIVA.md",
+  "titulo_curto": "Assistência nutricional a adultos e idosos com DRC em terapia renal substitutiva não hospitalizados",
+  "linhas": 1649,
+  "temas": [
+   "nutricao-clinica",
+   "doencas-cronicas-nao-transmissiveis",
+   "atencao-ambulatorial-especializada",
+   "saude-da-pessoa-idosa"
+  ],
+  "vigencia_fim_declarada": "2027-01-21",
+  "pdf_bytes": 1594021,
+  "pdf_sha256": "2a025cdf1d55905f2188fdd92869c47132bf21ca29b1eba7d287d59f86ded33f",
+  "palavras_pdf": 15527,
+  "faltando": 34,
+  "sobrando": 19,
+  "explicacao_diferencas": "Contagem com números finais colados a letras separados nos dois lados (no PDF umas chamadas de nota vêm coladas e outras soltas; contagem direta: 126 faltando, 64 sobrando, quase todas chamadas de nota): junções da regra 13 (Tem po x6, hidrossolúvei s, oligoelement os, AB R, JU L, FE V); sobrescritos depois de número (2018⁴⁰, 2023⁵⁴, 2018⁶⁶, 28⁵⁰, 100⁵¹, 1,73m²); ⁵⁵ e ⁵⁶ do item 9.5 repostos (o extrator os retirou como cabeçalho).",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Agrupa na mesma linha visual os trechos com até 4 pt de diferença de linha de base (antes 2 pt) e junta à linha de baixo o sobrescrito com base até 8 pt acima do topo dela.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_word_g5_linha_base.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Cópia ajustada do extrator usada como base (frases fora de ordem por trechos da mesma linha com bases diferentes e sobrescritos elevados).",
+   "Tabelas 2, 3 e 4 refeitas pelas palavras de cada coluna, com linhas pelos traços horizontais e, nas páginas sem traços (28 a 30), pela posição dos rótulos.",
+   "Anexo 3 (ficha de diagnósticos em nutrição, 5 páginas em duas colunas) lido coluna por coluna e subcoluna por subcoluna; código no fim do item depois de ' — ', casado pela posição vertical (alinhamento monótono) e conferido na imagem; níveis de recuo do grupo NC-4 não reproduzidos.",
+   "Anexo 4, linha 'Perda de peso': subcolunas % e Tempo de cada grupo na ordem em que aparecem, sem parear valores (o original não os alinha).",
+   "Anexo 1 (ASG 7 pontos) em tabela com um domínio por linha e as colunas 7 a 1; Anexo 5 com campos em parágrafos e grades mensais em tabela.",
+   "Referências 1 a 66 refeitas a partir das linhas do PDF.",
+   "Conferência feita também separando números finais colados a letras nos dois lados, por causa das chamadas de nota ora coladas, ora soltas no PDF."
+  ],
+  "erros": [
+   "Extrator do repositório: trechos da mesma linha com bases até 3,5 pt de diferença saíam em linhas separadas e fora de ordem (ex.: 'Em 2017, Gouveia et al.'); resolvido com a cópia ajustada.",
+   "Extrator retirou como cabeçalho a linha '55 56' (chamadas de nota) do alto da página 20; repostas no item 9.5.",
+   "Chamadas de nota soltas em linha própria (41,42; 53; 47; 48) reunidas à mão.",
+   "Na montagem do Anexo 3, recortes de subcoluna por caractere duplicavam letras; refeito pelas palavras (centro dentro da área).",
+   "Linha da fonte do Anexo 3 (p. 42) foi agrupada com o último item da coluna pela tolerância de 4 pt; refeita pelas palavras."
+  ],
+  "inconsistencias": [
+   "O cabeçalho do Anexo 4 repete 'Desnutrição relacionada à doença ou injúria aguda' nos três grupos (ASPEN distingue aguda, crônica e circunstâncias sociais).",
+   "Sumário: '1.2. Palavra(s) chaves(s)' x título '1.2 Palavras-chave'; '18.' e 'Anexos' em linhas separadas.",
+   "Manifesto: título 'Protocolo de Assistência Nutricional a Adultos e Idosos com Doença Renal Crônica…'; capa: 'Assistência nutricional a adultos e idosos portadores de doença renal crônica…'.",
+   "Referência 5 aponta caminho de rede interno (file://hctm-vpfs4/…)."
+  ]
+ },
+ {
+  "id": "R6-0134",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2016-CONDUTA-FISIOTERAPEUTICA-ENFERMARIAS.md",
+  "titulo_curto": "Conduta Fisioterapêutica nas Enfermarias da SES-DF",
+  "linhas": 1195,
+  "temas": [
+   "reabilitacao-e-fisioterapia",
+   "atencao-hospitalar",
+   "etica-e-exercicio-profissional",
+   "seguranca-do-paciente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 902477,
+  "pdf_sha256": "fbb3ebee18ad6b0120c271409754f91d92cdcc9231c0169894e0a9972d85b8aa",
+  "palavras_pdf": 11609,
+  "faltando": 27,
+  "sobrando": 3,
+  "explicacao_diferencas": "25 palavras do fluxograma da página 37 (no texto da figura, fora da contagem); 'enfermaria'+'50' contra 'enfermaria50' (sobrescrito no título 'OUTRAS ATRIBUIÇÕES…'); 'Código' e 'Descrição', cabeçalho editorial da tabela da CID-10.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Protocolo listado pela CPPAS como vigente em atualização (grupo PU do manifesto, sem vigência): situacao vigente, inicio = data do DODF da portaria.",
+   "CID-10 em tabela Código | Descrição (cabeçalho editorial); Glasgow em tabela de três colunas.",
+   "Itens 1 a 11 da ficha de avaliação com ####; campos do formulário um por linha do PDF.",
+   "Descrição da técnica da aspiração de vias aéreas (p. 18-21) refeita pela grade; linhas de tabela partidas na quebra de página reunidas.",
+   "Chamadas de referência dos procedimentos devolvidas ao fim do título, como no PDF.",
+   "Fluxograma vetorial da p. 37 recortado em 200 dpi e texto transcrito."
+  ],
+  "erros": [
+   "Extrator deixou marcadores da fonte Symbol (U+F02D, U+F0A7, U+F0B7, U+F0E0) como caractere; convertidos em '- '.",
+   "Extrator embaralhou as duas colunas da descrição da técnica da aspiração e deixou fora da tabela o início e as recomendações da bolsa de gelo; corrigido.",
+   "'8- Conduta' e '8.1.1' não marcados como título; corrigido."
+  ],
+  "inconsistencias": [
+   "Título da capa ('Conduta Fisioterapêutica nas Enfermarias da Secretaria de Estado de Saúde do DF') x manifesto/CPPAS ('Condutas Fisioterapêuticas nas Enfermarias da SES-DF').",
+   "Asterisco em 'Elaborador(es)*' sem nota correspondente.",
+   "Indicador de VNI descreve 'pacientes da UTI' num protocolo de enfermarias; procedimentos copiados de manuais de enfermagem citam 'o enfermeiro'."
+  ]
+ },
+ {
+  "id": "R6-0135",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2016-CONDUTA-FISIOTERAPEUTICA-AMBULATORIOS.md",
+  "titulo_curto": "Conduta Fisioterapêutica nos Ambulatórios de Fisioterapia da SES-DF",
+  "linhas": 1095,
+  "temas": [
+   "reabilitacao-e-fisioterapia",
+   "atencao-ambulatorial-especializada",
+   "saude-da-mulher"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 623604,
+  "pdf_sha256": "2555f6573df3ec78a18cec8613a62df914dc59b4b39e4fb875ab22f062377253",
+  "palavras_pdf": 9007,
+  "faltando": 74,
+  "sobrando": 3,
+  "explicacao_diferencas": "Contagem com números finais colados a letras separados (contagem direta: 106 faltando, 19 sobrando, pelas chamadas de nota coladas aos títulos dos POP): palavras do fluxograma da p. 27 e o rodapé da p. 27 colado a ele (no texto da figura ou saídos com ela); junções da regra 13 na tabela de TENS (convencion al, intens a, Hiperestimu lação).",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigente em atualização (grupo PU, sem vigência): situacao vigente, inicio = data do DODF.",
+   "Campos dos POP (1-FINALIDADE a 7- RECOMENDAÇÕES), que o extrator marcou como título, viraram parágrafos; onde o extrator reconheceu o quadro, ficaram como linha de tabela.",
+   "CID-10 um código por item; ficha de avaliação um campo por linha do PDF.",
+   "Tabelas de modulação da FES em imagem (p. 13-14) transcritas por leitura visual, números relidos; fluxograma vetorial da p. 27 recortado e transcrito.",
+   "Tema saude-da-mulher incluído pelos POP de uroginecologia (Kegel, cones vaginais, eletroestimulação, biofeedback)."
+  ],
+  "erros": [
+   "Extrator deixou a linha 'Tens Burst' fora da tabela e embaralhada com a fonte e o primeiro passo seguinte; refeita.",
+   "Rodapé da página 27 não saiu (colado à última caixa do fluxograma); saiu com o fluxograma.",
+   "Marcadores U+F0A7 deixados como caractere; convertidos."
+  ],
+  "inconsistencias": [
+   "Elaboradores: 'Equipe da GENF' (área: Gerência de Saúde Funcional; no protocolo das enfermarias, 'Equipe da GSF').",
+   "Título da capa ('…nos Ambulatórios de Fisioterapia na Secretaria de Estado de Saúde do DF') x manifesto/CPPAS ('Condutas Fisioterapêuticas nos Ambulatórios da SES-DF').",
+   "A ficha de avaliação traz 'Secretaria Estadual de Saúde do Distrito Federal'."
+  ]
+ }
+]

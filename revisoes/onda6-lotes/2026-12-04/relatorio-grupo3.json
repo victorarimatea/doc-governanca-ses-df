@@ -1,0 +1,138 @@
+[
+ {
+  "id": "R6-0087",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2019-ATENDIMENTO-DEMANDAS-ESPONTANEAS-APS.md",
+  "titulo_curto": "Atendimento às Demandas Espontâneas na APS (com 13 fluxogramas anexos)",
+  "linhas": 1021,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "classificacao-de-risco"
+  ],
+  "vigencia_fim_declarada": "2024-01-21",
+  "pdf_bytes": 407444,
+  "pdf_sha256": "1130b11a33f959dd4689d0791cd33f3285ba60ab14d6d950ec80c2c6ba1fa68c",
+  "palavras_pdf": 11758,
+  "faltando": 17,
+  "sobrando": 64,
+  "explicacao_diferencas": "Protocolo: 1.202 palavras (sem o rodapé), 0 faltando, 0 sobrando. Anexos R6-0088 a R6-0100: 10.556 palavras; sobrando 58 palavras dos títulos editoriais 'Anexo — … — Fluxograma', 5 da linha final do quadro de sinais de alerta de R6-0092 lida inteira da camada de texto (a linha está cortada pela borda do quadro, só pedaços de letras aparecem: 7 faltando) e 'amoxicilina1' de R6-0095 ('Amoxicilina 1' virou 'Amoxicilina¹'; faltam 'amoxicilina' e '1'); faltando também 6 letras 'o' de marcador e a palavra solta 'dose' na margem (R6-0091) e a palavra oculta 'leonor' atrás de uma caixa (R6-0095). Quadros lidos de imagem (Anexo I do protocolo, Figura 1 de R6-0098, tabela hemodinâmica de R6-0099) e notas editoriais entre colchetes fora da conferência.",
+  "figuras_guardadas": 17,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Os 13 anexos (R6-0088 a R6-0100) entram no fim do documento-mãe, na ordem do manifesto, sob '### Anexo — <título do manifesto>' (o PDF de cada anexo não traz título próprio além do nome do fluxograma).",
+   "Fluxogramas vetoriais: página recortada em 200 dpi na área do conteúdo (PNG de 64 cores, ~120–230 KB cada) em assets/<ID>/anexo-NN-pNNN-figura-1.png, com NN = ordem do anexo, para não colidir com p006-figura-1 do protocolo; 14 páginas de fluxograma (inclui a página 2 de R6-0091, fluxograma de crianças até 5 anos).",
+   "Texto dos fluxogramas montado a partir dos blocos de texto do PDF, em lista na ordem do fluxo (ramos S/N como subitens, '→' para setas); por vir da camada de texto, entra na conferência.",
+   "Notas editoriais entre colchetes ('[caixa vermelha]', '[→ …]' para seta que aponta caixa já transcrita, '[faixa …]' no Anexo I) para não repetir texto; ficam fora da conferência e estão explicadas nas Observações.",
+   "Quadros de medicamentos extraídos com --grade; chamadas '1'/'2' convertidas em ¹/²; quebras de linha dentro da célula com <br>; cor da célula (amarelo/verde) não marcada à parte por repetir a chamada.",
+   "Quadro 1 do anexo de asma (sem grade detectável) montado à mão em quatro tabelas.",
+   "Temas: atencao-primaria-a-saude (principal) e classificacao-de-risco (Anexo I e item 5 tratam da classificação da demanda espontânea).",
+   "vigencia.inicio pela publicação da portaria de 2019 (capa); a vigência da CPPAS (2023–2024) foi para o status_documental."
+  ],
+  "erros": [
+   "Extrator misturava o texto das caixas lado a lado nos fluxogramas: texto remontado pelos blocos, conferido contra a imagem.",
+   "Extrator sem --grade partia as linhas sombreadas dos quadros de medicamentos: usada a opção --grade.",
+   "R6-0092: última linha do quadro '*Sinais de alerta' cortada pela borda; recuperada da camada de texto lida sem o recorte da página (TEXT_MEDIABOX_CLIP desligado).",
+   "R6-0095: palavra 'leonor' escondida atrás de caixa na camada de texto; R6-0091: palavra 'dose' solta na margem; ambas fora da transcrição e explicadas.",
+   "Protocolo: CID-10 do item 4 e referências coladas pelo extrator, separadas à mão; título do item 4 reunido."
+  ],
+  "inconsistencias": [
+   "Capa: Portaria SES-DF nº 2, de 15/01/2019, DODF nº 17, de 24/01/2019; manifesto/CPPAS: vigência de 21/01/2023 a 21/01/2024; o PDF publicado é de 12/02/2019, sem nova portaria.",
+   "Anexos gerados entre 17/09/2018 e 08/11/2019 (alguns antes da portaria de aprovação)."
+  ]
+ },
+ {
+  "id": "R6-0032",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2025-ENFERMAGEM-CENTROS-PARTO-NORMAL-INTRA-HOSPITALAR.md",
+  "titulo_curto": "Assistência de Enfermagem nos Centros de Parto Normal Intra-hospitalares",
+  "linhas": 1802,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": "2027-12-10",
+  "pdf_bytes": 1547943,
+  "pdf_sha256": "d8b93f45e1727aa4adc45331593fe12a065e4d393d922062bb9351c6ebf16ee1",
+  "palavras_pdf": 18250,
+  "faltando": 15,
+  "sobrando": 5,
+  "explicacao_diferencas": "Faltando: 5 letras 'o' usadas como marcador de segundo nível e 10 partes de 5 palavras em que a chamada de nota, separada por espaço no PDF, ficou colada como sobrescrito; sobrando: essas 5 palavras coladas (nascimento6, farmacológico12, farmacológico27, seguro14, diu30). Texto lido das imagens das páginas 13 (Fluxo 1) e 67 (fluxograma SBP) fora da conferência; rodapé retirado nas 67 páginas.",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": [
+   "p. 65 — Termo de esclarecimento e responsabilidade para inserção do DIU no pós-parto (formulário inteiro em imagem, >300 palavras): assets/PROTOCOLO-SESDF-2025-ENFERMAGEM-CENTROS-PARTO-NORMAL-INTRA-HOSPITALAR/p065-figura-2.png"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Sumário reconstruído à mão como tabela Item | Página (PDF) com âncoras; divergências do Sumário mantidas e registradas.",
+   "Hierarquia de títulos: 1–14 ###; 8.1–8.4 ####; 8.4.1 e blocos A–F #####; C-1 a C4 ######; Apêndices/Anexos ### com rótulo e nome por travessão; subtítulos do Anexo II ####.",
+   "Nível das listas conferido pela posição x do marcador na página (script auxiliar de trabalho, não é cópia de extrator); casos ambíguos revistos na imagem.",
+   "21 indicadores do item 13 como tabelas de duas colunas, uma por indicador.",
+   "Quadros 3 a 6 (caixas de texto de prescrição) como tabelas de uma célula, uma linha do original por <br>.",
+   "Termo de inserção do DIU (formulário inteiro em imagem) deixado como leitura visual pendente — Trilha I, pela regra de texto extenso.",
+   "Temas: atencao-materna-e-infantil (parto) e atencao-hospitalar (CPN intra-hospitalar)."
+  ],
+  "erros": [
+   "Extrator: Sumário partido em várias tabelas com pontilhados e rodapé da página 3 no meio; refeito.",
+   "Extrator: títulos 8.2, 8.3 e 8.4.1 colados ao parágrafo seguinte; nome de cada medicamento colado a 'Indicação:'; separados.",
+   "Extrator: listas de segundo nível achatadas (páginas 11, 18 e 23) e itens partidos na quebra de página; corrigidos.",
+   "Extrator: tabelas de indicadores unidas duas a duas e linhas com três colunas; normalizadas.",
+   "Extrator: referências partidas em várias linhas ('- SUS…' lido como item de lista; '2012. Normatiza' lido como nova entrada); reunidas (37 entradas)."
+  ],
+  "inconsistencias": [
+   "Item 12 cita 'Portaria nº 868, de 11 de novembro de 2024'; os demais trechos citam 2020.",
+   "Zidovudina remete ao item '8.11.8', inexistente no protocolo.",
+   "Sumário não lista 8.2, 8.3, 8.4 nem o bloco E; numeração dos quadros salta do 1 para o 3.",
+   "Endereço do protocolo de Assistência de Enfermagem Obstétrica no Apêndice III cortado no próprio PDF ('https://w')."
+  ]
+ },
+ {
+  "id": "R6-0174",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2024-USO-RACIONAL-HEMOCOMPONENTES-PEDIATRIA-NEONATOLOGIA.md",
+  "titulo_curto": "Protocolo Transfusional — Uso Racional de Hemocomponentes em Pediatria e Neonatologia",
+  "linhas": 927,
+  "temas": [
+   "hematologia-e-hemoterapia",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": "2026-03-12",
+  "pdf_bytes": 1153446,
+  "pdf_sha256": "4161372cbd0ed7b7e8078e2fb2528734208540e15f1ac43e9b8203a1ccf1ea85",
+  "palavras_pdf": 9353,
+  "faltando": 2,
+  "sobrando": 1,
+  "explicacao_diferencas": "Chamada de nota '1' depois de 'várias semanas', separada no PDF, ficou colada como sobrescrito (faltam 'semanas' e '1', sobra 'semanas1'). Rodapé retirado (inclusive o duplicado das páginas 21, 25, 26 e 31).",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": [
+   "p. 33 — Anexo I, Termo de Responsabilidade Médica para Transfusão com Prova Cruzada Incompatível (formulário em imagem): assets/PROTOCOLO-SESDF-2024-USO-RACIONAL-HEMOCOMPONENTES-PEDIATRIA-NEONATOLOGIA/p033-figura-5.jpeg",
+   "p. 34 — Anexo II (frente), Requisição de Transfusão e Declaração de Responsabilidade Médica em Transfusão de Emergência (formulário em imagem): assets/PROTOCOLO-SESDF-2024-USO-RACIONAL-HEMOCOMPONENTES-PEDIATRIA-NEONATOLOGIA/p034-figura-6.jpeg",
+   "p. 35 — Anexo II (verso), Requisição de Transfusão (formulário em imagem): assets/PROTOCOLO-SESDF-2024-USO-RACIONAL-HEMOCOMPONENTES-PEDIATRIA-NEONATOLOGIA/p035-figura-7.jpeg"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome do arquivo com 'USO-RACIONAL-HEMOCOMPONENTES-PEDIATRIA-NEONATOLOGIA' (assunto do título) e ano da Portaria SES-DF nº 91/2024.",
+   "Quadros 'Figura I' e 'Figura II' da página 14 (caixas de texto) transcritos como texto com título em negrito; as 4 pequenas imagens de moldura guardadas pelo extrator foram descartadas.",
+   "Tabelas I e II de compatibilidade de plaquetas montadas à mão a partir da imagem; Tabelas IV a VI com 'positivo/negativo' na mesma célula.",
+   "PROCEDIMENTOS COMPLEMENTARES e SITUAÇÕES ESPECIAIS como ####, A) #####, A.1–A.6 ######; numeração repetida 8.1–8.3 do original mantida.",
+   "Anexos I e II (formulários inteiros em imagem) deixados como leitura visual pendente — Trilha I.",
+   "Temas: hematologia-e-hemoterapia (principal) e saude-da-crianca-e-do-adolescente."
+  ],
+  "erros": [
+   "Extrator: tabela de aférese partida em ~45 linhas e tabelas de compatibilidade com linhas vazias; refeitas.",
+   "Extrator: título do Anexo I colado à última referência; referências partidas; 'Contra-indicações' e 'A.2.2' colados ao texto; corrigidos.",
+   "Extrator: rodapé duplicado ('Página 21Página 21') nas páginas com duas camadas de rodapé; retirado."
+  ],
+  "inconsistencias": [
+   "Capa traz 'DODF Nº 4 9' (DODF nº 49, de 12/03/2024).",
+   "Vigência declarada pela CPPAS vencida em 12/03/2026; listado como vigente em atualização.",
+   "Referências: o número 11 é a continuação da referência 10 e o 15 é o DOI da referência 14; a referência 3 se repete como 13."
+  ]
+ }
+]
