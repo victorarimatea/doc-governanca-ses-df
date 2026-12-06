@@ -26,7 +26,7 @@
 - `py_compile` dos quatro scripts alterados; a função `nfc` testada em texto NFD, NFC e com "ı" sozinho (fica). Os PDFs da Onda 6 estão no computador do Victor, por isso os extratores não foram rodados de novo nesta sessão; o lote de 07/12 é o primeiro teste em PDF.
 
 ### Pendências
-- Skill de transcrição: a cópia da skill salva na conta, lida nesta sessão, é a v1.15 (02/12/2026), embora o backlog registre a v1.16 aprovada em 03/12/2026 (sessão S010). A próxima versão (NFC na ETAPA 5, par `edicao-anterior-de` / `edicao-posterior-de` na ETAPA 4 e os ajustes do item SKILL-1-13) espera o Victor dizer de qual versão partir.
+- Skill de transcrição: a cópia salva na conta era a v1.15 (02/12/2026); a v1.16 aprovada em 03/12/2026 (sessão S010) não tinha sido salva. Por escolha do Victor, a v1.17 (entregue na conversa de 06/12/2026) refaz a v1.16 pelo registro do acervo (`orgao_emissor`, `unidade_emissora`, espécies, natureza `ordinatoria`, `aprovado-por`, §SEI) e soma o NFC na ETAPA 5, o par `edicao-anterior-de` / `edicao-posterior-de` na ETAPA 4 e os ajustes do item SKILL-1-13. Falta o Victor salvá-la (item SKILL-1-17 da caixa de decisões).
 - Biblioteca SES-DF: conferir se a página mostra os tipos de relação novos com rótulo legível (`edicao-anterior-de` / `edicao-posterior-de`).
 
 ---
