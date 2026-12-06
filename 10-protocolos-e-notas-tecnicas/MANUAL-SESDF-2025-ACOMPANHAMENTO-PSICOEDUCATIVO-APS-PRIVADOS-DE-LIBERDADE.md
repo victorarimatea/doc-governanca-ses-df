@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 19/11/2025 a 19/11/2029 na lista de
 arquivo_original: "MANUAL-SESDF-2025-ACOMPANHAMENTO-PSICOEDUCATIVO-APS-PRIVADOS-DE-LIBERDADE.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-de-acompanhamento-psicoeducativo-violencia-sexual-1-"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [saude-prisional, atencao-primaria-a-saude, saude-mental, direitos-dos-usuarios-e-equidade]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 36 |
 | Nome do Arquivo Original | MANUAL-SESDF-2025-ACOMPANHAMENTO-PSICOEDUCATIVO-APS-PRIVADOS-DE-LIBERDADE.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/manual-de-acompanhamento-psicoeducativo-violencia-sexual-1- |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Fidelidade:** erros do original mantidos, como "Librany", "população- alvo", "uma uma abordagem", "concientização", "Simone kathia de Souza" (p. 2), "Maria Cristina Vidal Cardosol" e "Art. 225 Art. 228" sem o parêntese no Anexo II.
 - **Conferência palavra a palavra:** 8.106 palavras no PDF (sem o rodapé retirado) e 8.099 na transcrição (sem marcadores, links de imagem, texto de figura e destinos das âncoras), contadas separando letras de algarismos; 7 faltando e nenhuma sobrando: as 7 ocorrências de "o", marcador de lista de segundo nível em Courier New no PDF, escritas como "◦".
 - **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 33 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 26 "•", 7 "◦". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 8.829 palavras antes e 8.829 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
+- **Revisão 1.2 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 3 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 8.829 palavras antes e 8.829 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -429,9 +430,9 @@ O contato com os familiares requer recursos que devem ser disponibilizados por m
 
 a) Recomenda-se mapear os diversos serviços, desde a atenção primária, na qual se situa a saúde prisional, às ações da atenção mais especializada, como Centro de Atenção Psicossocial - CAPS, Centro de Especialidades para a Atenção às Pessoas em Situação de Violência Sexual, Familiar e Doméstica - CEPAV (Antigo PAV, reestruturados pela Portaria SES nº 942, de 18 de novembro de 2019), Ambulatórios de Especialidades, etc., em que esta rede poderá ser acionada pelas equipes das UBSP.
 
-b) Quando necessário, é importante que seja estendido aos familiares as possibilidades de acesso a serviços que ofereçam acompanhamento integral e continuado, contribuindo para a superação de situações de vulnerabilidade. No contexto das intervenções educativas com a família, considera-se estratégico trabalhar o fortalecimento das redes de apoio e proteção social, identificando a rede primária (familiares, vizinhos, membros da comunidade); e a rede secundária (serviços governamentais ou não, que atuam na garantia de direitos da população do território), com o propósito de sensibilização para a busca de ajuda em serviços de referência aos egressos do sistema prisional e suas famílias.
+b) Quando necessário, é importante que seja estendido aos familiares as possibilidades de acesso a serviços que ofereçam acompanhamento integral e continuado, contribuindo para a superação de situações de vulnerabilidade. No contexto das intervenções educativas com a família, considera-se estratégico trabalhar o fortalecimento das redes de apoio e proteção social, identificando a rede primária (familiares, vizinhos, membros da comunidade); e a rede secundária (serviços governamentais ou não, que atuam na garantia de direitos da população do território), com o propósito de sensibilização para a busca de ajuda em serviços de referência aos egressos do sistema prisional e suas famílias.
 
-c) Naqueles casos em que são identificados o rompimento dos vínculos afetivos e familiares ou quando o(a) custodiado(a) não apresenta local de moradia, ou ainda forem moradores de outras cidades, Estados e até de outros países, faz-se necessário maior articulação com a rede de apoio social (CRAS, CREAS, Defensoria Pública, Consulados e Embaixadas, etc.).
+c) Naqueles casos em que são identificados o rompimento dos vínculos afetivos e familiares ou quando o(a) custodiado(a) não apresenta local de moradia, ou ainda forem moradores de outras cidades, Estados e até de outros países, faz-se necessário maior articulação com a rede de apoio social (CRAS, CREAS, Defensoria Pública, Consulados e Embaixadas, etc.).
 
 d) Embora ainda existam visões e representações diversas que atuam como obstáculos à comunicação entre os profissionais e entre estes e a comunidade do sistema prisional, a intervenção biopsicossocial junto às famílias pode proporcionar uma abordagem mais adequada para enfrentar os desafios da complexidade do fenômeno da violência. Portanto, recomenda-se a adoção de práticas transversais, transdisciplinares e intersetoriais como estratégias para promover a saúde, a cultura de paz e modos de vida mais saudáveis (BRASIL, 2002).
 
@@ -523,7 +524,7 @@ BRASIL. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento d
 
 BRASIL. Ministério da Saúde. Secretaria de Políticas de Saúde. Violência intrafamiliar: Orientações para a prática em serviço. Cadernos de Atenção Básica Nº 8. Série A – Normas e Manuais Técnicos; nº 131. Brasília, DF, 2002. BRASIL. Ministério da Saúde. Gabinete do Ministro. Portaria Interministerial nº 1, de 2 de janeiro de 2014. Institui a Política Nacional de Atenção Integral à Saúde das Pessoas Privadas de Liberdade no Sistema Prisional (PNAISP) no âmbito do Sistema Único de Saúde (SUS). Diário Oficial da União, Brasília, DF, 03 jan. 2014. p. 18. BRASIL. Ministério da Saúde. Glossário temático: Saúde do homem. Brasília, DF. 2018 BRASIL. Lei nº 8.069, de 13 de julho de 1990. Dispõe sobre o Estatuto da Criança e do Adolescente e dá outras providências. Diário Oficial, Brasília, DF, 16 jul. 1990. P. 13563.
 
-BRASIL. Lei nº 13.827, de 13 de maio de 2019. Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para autorizar, nas hipóteses que especifica, a aplicação de medida protetiva de urgência, pela autoridade judicial ou policial, à mulher em situação de violência doméstica e familiar, ou a seus dependentes, e para determinar o registro da medida protetiva de urgência em banco de dados mantido pelo Conselho Nacional de Justiça. Diário Oficial da União, Brasília, DF, 14 mai. 2019. p. 3.
+BRASIL. Lei nº 13.827, de 13 de maio de 2019. Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para autorizar, nas hipóteses que especifica, a aplicação de medida protetiva de urgência, pela autoridade judicial ou policial, à mulher em situação de violência doméstica e familiar, ou a seus dependentes, e para determinar o registro da medida protetiva de urgência em banco de dados mantido pelo Conselho Nacional de Justiça. Diário Oficial da União, Brasília, DF, 14 mai. 2019. p. 3.
 
 BRASIL. Caderno de Atenção Básica (nº34 - Saúde Mental. Brasília: Ministério da Saúde, 2013.
 

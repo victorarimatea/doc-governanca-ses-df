@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — validade de 1 (um) ano a partir
 arquivo_original: "NOTA-TECNICA-SESDF-4-2022-GESTI-EXTUBACAO-PALIATIVA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/2766097f-44ca-62ba-7faf-a2832032b1ba"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [cuidados-paliativos, terapia-intensiva]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 14 |
 | Nome do Arquivo Original | NOTA-TECNICA-SESDF-4-2022-GESTI-EXTUBACAO-PALIATIVA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/2766097f-44ca-62ba-7faf-a2832032b1ba |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -59,6 +59,7 @@ acesso: publico
 - **Outras correções manuais:** os §§ 1º a 3º da Resolução CFM nº 1.805/2006 citados no item 4 foram separados um por parágrafo (o § 1º estava colado à frase anterior e partido em dois); as 28 referências, com recuo pendente, foram reunidas em um parágrafo cada; o endereço de conferência do SEI, partido depois de "?", foi unido; o número e a data da nota, a frase "Brasília - Patrimônio Cultural da Humanidade" e o endereço, e o número do processo e o número do documento SEI, lado a lado na mesma linha, foram separados.
 - **Imagens:** 3 imagens, nenhuma guardada (critério da Trilha I): brasão do GDF no topo da página 1 e selo de assinatura eletrônica e código QR nas páginas 13 e 14.
 - **Conferência palavra a palavra:** 6.338 palavras no PDF (texto com as ligaduras corrigidas) e na transcrição, nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 16 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 6.346 palavras antes e 6.346 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -274,7 +275,7 @@ Ao se preparar um protocolo de extubação paliativa, as considerações sobre u
 
 O processo de retirada e/ou não introdução de tratamento médico de suporte de vida pressupõe uma decisão compartilhada a partir da comunicação respeitosa e sincera entre os membros da equipe, o paciente e a família.¹⁹
 
-Experiências de centros avançados em cuidados paliativos neonatais, por exemplo, mostram que a família deve ser repetidamente orientada para que compreenda que o tratamento removido não mudará a evolução da doença e que a morte pode ocorrer imediatamente ou demorar minutos ou até dias, ficando garantidos os cuidados paliativos com a criança.²⁷
+Experiências de centros avançados em cuidados paliativos neonatais, por exemplo, mostram que a família deve ser repetidamente orientada para que compreenda que o tratamento removido não mudará a evolução da doença e que a morte pode ocorrer imediatamente ou demorar minutos ou até dias, ficando garantidos os cuidados paliativos com a criança.²⁷
 
 Além dos desejos dos pais e da criança, os profissionais de saúde têm a obrigação ética e legal de salvaguardar o "melhor interesse" do seu paciente, de acordo com sua idade e maturidade. Qualquer discussão relacionada aos cuidados à criança deve incluir os aspectos éticos, legais, sociais, contextuais, culturais e do desenvolvimento individual.
 
@@ -353,7 +354,7 @@ Ressalta-se que esta Nota Técnica tem validade de 1 (um) ano a partir da data d
 
 26. K. Donoho et al. Compassionate extubation protocol to improve team communication and support in the neonatal intensive care unit. Journal of Perinatology (2021) 41:2355–2362.
 
-27. Lago PM, Garros D, Piva JP. Participação da Família no Processo Decisório de Limitação de Suporte de Vida: Paternalismo, Beneficência e Omissão. Revista Brasileira de Terapia Intensiva Vol. 19 No 3, 2007.
+27. Lago PM, Garros D, Piva JP. Participação da Família no Processo Decisório de Limitação de Suporte de Vida: Paternalismo, Beneficência e Omissão. Revista Brasileira de Terapia Intensiva Vol. 19 No 3, 2007.
 
 28. Iglesias SBO, Zollner ACR, Constantino CF. Cuidados Paliativos Pediátricos. Artigo de Revisão. Vol 6 - Supl 1. 2016.
 

@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2026-ATENDIMENTO-SEPSE-PRIMEIRAS-6-HORAS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-do-atendimento-da-sepse-nas-primeiras-6-horas-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [urgencia-e-emergencia, atencao-hospitalar, assistencia-farmaceutica]
+temas: [urgencia-e-emergencia, atencao-hospitalar, assistencia-farmaceutica, doencas-infecciosas-e-transmissiveis]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
 orgao_emissor: sesdf-unidade

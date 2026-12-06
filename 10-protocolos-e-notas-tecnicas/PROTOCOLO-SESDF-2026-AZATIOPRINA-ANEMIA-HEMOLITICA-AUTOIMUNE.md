@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 24/02/2026 a 24/02/2028 na lista de
 arquivo_original: "PROTOCOLO-SESDF-2026-AZATIOPRINA-ANEMIA-HEMOLITICA-AUTOIMUNE.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo_de_uso_da_azatioprina_na_anemia_hemolitica_autoimune-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [assistencia-farmaceutica, hematologia-e-hemoterapia]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 15 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2026-AZATIOPRINA-ANEMIA-HEMOLITICA-AUTOIMUNE.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo_de_uso_da_azatioprina_na_anemia_hemolitica_autoimune-pdf |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Fidelidade:** erros do original mantidos, como "HEMOLITICA" sem acento no título, "Câmara de Regulação do Mercado de Medicamentos -", "http://www.uptodateonline.com.Palavra(s) chaves(s)" (o nome do subitem seguinte repetido no fim do parágrafo 1.1), "nmedicmento", "hemoglobiona", "bioquimica", "Azatiorpina", "Farmaco(s)", "O TER encontra-se no Anexo I", "Oliveirae", "Hematologiae", "RTDcolaborador", "ANEXOS I", o item "Testes para comprovação de hemólise" sem o traço de lista dos demais e o colchete solto no fim da referência 10.
 - **Conferência palavra a palavra:** 3.055 palavras no PDF (sem o rodapé retirado) e na transcrição (sem marcadores, link da imagem, texto da figura e destinos das âncoras do Sumário), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra, e sem contar os `______` das linhas de preenchimento; nenhuma faltando e nenhuma sobrando.
 - **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 2 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 2 "●". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.196 palavras antes e 3.196 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
+- **Revisão 1.2 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 47 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.196 palavras antes e 3.196 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -247,7 +248,7 @@ Seguir as mesmas recomendações dos adultos⁴.
 
 ##### 8.3.3. Tempo de Tratamento – Critérios de Interrupção
 
-Os principais determinantes do tempo de tratamento são a dosagem de hemoglobina e a dose utilizada.
+Os principais determinantes do tempo de tratamento são a dosagem de hemoglobina e a dose utilizada.
 
 A azatioprina deve ser utilizada por pelo menos 60 dias para avaliação de efetividade (fonte : UptoDate). Sendo necessário o aumento de dose, o mesmo deve ser feito respeitando-se a tolerância do paciente e toxicidades. Caso não apresente incremento de hemoglobina após este período, sua utilização pode ser suspensa (refratariedade).
 
@@ -265,9 +266,9 @@ Independência transfusional e do uso crônico de corticosteroides.
 
 ### 10. MONITORIZAÇÃO
 
-Os pacientes devem inicialmente ser monitorizados com hemograma completo pelo menos quinzenais enquanto houver anemia grave ou a critério médico. Deve ser mantida esta monitorização nos 2 primeiros meses do início do uso. Mensalmente deve ser feita avaliação das enzimas hepáticas e função renal. Nos pacientes com bom incremento de hemoglobiona no acompanhamento, a solicitação de exames futuros ficará a critério do médico assistente, sugerindo-se avaliação médica e hemograma com bioquimica a cada 3-4 meses para os pacientes com quadro estável e contagens seguras nos primeiros 2 anos de acompanhamento, podendo-se espaçar as avaliações após esse período nos pacientes com evolução favorável.
+Os pacientes devem inicialmente ser monitorizados com hemograma completo pelo menos quinzenais enquanto houver anemia grave ou a critério médico. Deve ser mantida esta monitorização nos 2 primeiros meses do início do uso. Mensalmente deve ser feita avaliação das enzimas hepáticas e função renal. Nos pacientes com bom incremento de hemoglobiona no acompanhamento, a solicitação de exames futuros ficará a critério do médico assistente, sugerindo-se avaliação médica e hemograma com bioquimica a cada 3-4 meses para os pacientes com quadro estável e contagens seguras nos primeiros 2 anos de acompanhamento, podendo-se espaçar as avaliações após esse período nos pacientes com evolução favorável.
 
-Se houver elevação de transaminases entre 3-5 vezes o valor de referência, recomenda-se redução da dose pela metade. Se houver elevação superior a 5 vezes o valor de referência, o medicamento deve ser suspenso. Também deve ser dada atenção para a ocorrência de leucopenia e neutropenia. Em pacientes com contagens de leucócitos entre 3.000- 4.000/mm3, sugere-se observação com hemogramas pelo menos a cada 2 semanas e, se houver persistência por 4 ou mais semanas, redução de 25% da dose. Se os leucócitos se situarem entre 2.000-3000/mm3 ou os neutrófilos entre 1.000-1.500/mm3, sugere-se redução de 50% da dose. Se as contagens de leucócitos forem < 2.000/mm3 ou as de neutrófilos forem < 1.000/mm3, sugere-se a interrupção do uso do medicamento. Nos casos de suspensão, pode ser tentado o reinício com redução da dose em 50% (se já não realizada previamente). Nos casos que necessitem de 2 ou mais suspensões por toxicidade, o medicamento deve ser interrompido de forma definitiva⁵.
+Se houver elevação de transaminases entre 3-5 vezes o valor de referência, recomenda-se redução da dose pela metade. Se houver elevação superior a 5 vezes o valor de referência, o medicamento deve ser suspenso. Também deve ser dada atenção para a ocorrência de leucopenia e neutropenia. Em pacientes com contagens de leucócitos entre 3.000- 4.000/mm3, sugere-se observação com hemogramas pelo menos a cada 2 semanas e, se houver persistência por 4 ou mais semanas, redução de 25% da dose. Se os leucócitos se situarem entre 2.000-3000/mm3 ou os neutrófilos entre 1.000-1.500/mm3, sugere-se redução de 50% da dose. Se as contagens de leucócitos forem < 2.000/mm3 ou as de neutrófilos forem < 1.000/mm3, sugere-se a interrupção do uso do medicamento. Nos casos de suspensão, pode ser tentado o reinício com redução da dose em 50% (se já não realizada previamente). Nos casos que necessitem de 2 ou mais suspensões por toxicidade, o medicamento deve ser interrompido de forma definitiva⁵.
 
 O regime posológico utilizado deve ser o da menor dose eficaz para manutenção da hemoglobina em níveis desejáveis, conforme clinicamente indicado⁶.
 
@@ -281,7 +282,7 @@ O TER encontra-se no Anexo I.
 
 ### 13. REGULAÇÃO/CONTROLE/AVALIAÇÃO PELO GESTOR
 
-Será feito por meio da análise do incremento da hemoglobina (pelo menos 1g/dl ou independência transfusional), da adesão ao tratamento e continuidade do uso e da diminuição de internações hospitalares. Devem ser observados os critérios de inclusão e exclusão de pacientes neste protocolo, a duração e a monitorização do tratamento, bem como a verificação periódica das doses prescritas e dispensadas e a adequação de uso dos medicamentos. Portadores de anemia hemolítica auto-imune devem ser atendidos em serviços de Hematologia, para seu adequado diagnóstico, inclusão no protocolo de tratamento e acompanhamento.
+Será feito por meio da análise do incremento da hemoglobina (pelo menos 1g/dl ou independência transfusional), da adesão ao tratamento e continuidade do uso e da diminuição de internações hospitalares. Devem ser observados os critérios de inclusão e exclusão de pacientes neste protocolo, a duração e a monitorização do tratamento, bem como a verificação periódica das doses prescritas e dispensadas e a adequação de uso dos medicamentos. Portadores de anemia hemolítica auto-imune devem ser atendidos em serviços de Hematologia, para seu adequado diagnóstico, inclusão no protocolo de tratamento e acompanhamento.
 
 #### 13.1 Indicador de Educação Permanente
 

@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 06/08/2025 a 06/08/2027 informada p
 arquivo_original: "PROTOCOLO-SESDF-2025-ETILEFRINA-HIPOTENSAO-TRANSOPERATORIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/b6c57a06-5871-8090-b2e9-4e9423ee34db"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [cuidado-perioperatorio, assistencia-farmaceutica, seguranca-do-paciente, atencao-hospitalar]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 10 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-ETILEFRINA-HIPOTENSAO-TRANSOPERATORIA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/b6c57a06-5871-8090-b2e9-4e9423ee34db |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -64,6 +64,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** separação das abreviaturas e do título "SUMÁRIO", dos dois códigos da CID-10, de "Posologia" e "Infusão Intravenosa:", de "Dose diária máxima:" e do parágrafo seguinte e de "Caso necessário…" da lista anterior; listas do item 8.3.2 refeitas, um marcador por item; linhas das referências partidas pelo Word reunidas; Quadro 1 refeito.
 - **Fidelidade:** grafias do original mantidas, como "hipotensão arterial intens³", "faz se mandatória", "vasocontricção", "noraepinefrina", "Palavra(s) chaves(s)", "exclusão.Avaliação" e "relacionados com à assistência".
 - **Conferência palavra a palavra:** 1.979 palavras no PDF (sem o rodapé e os números de página) e 1.977 na transcrição; faltam "o" (2) e "2" (2) e sobra "o2" (2): são as duas ocorrências de "O 2" que o PDF extrai com o subscrito separado ("demanda de O 2", "oferta de O 2") e que foram escritas "O2". Nenhuma outra diferença.
+- **Revisão 1.1 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 21 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 2.071 palavras antes e 2.071 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -132,7 +133,7 @@ Hipotensão, transoperatório, vasoconstritor.
 
 #### 1.3. Período referenciado e quantidade de artigos relevantes
 
-Foram considerados 04 livros de Referência editados pela Sociedade Brasileira de Anestesiologia, publicados no período de 2006 a 2022, 01 bula farmacológica e 01 legislação vigente sobre a especialidade.
+Foram considerados 04 livros de Referência editados pela Sociedade Brasileira de Anestesiologia, publicados no período de 2006 a 2022, 01 bula farmacológica e 01 legislação vigente sobre a especialidade.
 
 ### 2. INTRODUÇÃO
 
@@ -192,7 +193,7 @@ Não se aplica.
 
 #### 8.3. Tratamento Farmacológico
 
-Agonistas adrenérgicos⁴. Atuam intensificando a liberação de noradrenalina ou estimulando diretamente receptores adrenérgicos. Causam aumento da PA por estimular a frequência cardíaca e o débito cardíaco. Seu uso na prática anestésica se dá pelo aumento da PA durante simpatólise decorrente de anestesias de neuroeixo ou hipotensão por anestésicos inalatórios e venosos¹.
+Agonistas adrenérgicos⁴. Atuam intensificando a liberação de noradrenalina ou estimulando diretamente receptores adrenérgicos. Causam aumento da PA por estimular a frequência cardíaca e o débito cardíaco. Seu uso na prática anestésica se dá pelo aumento da PA durante simpatólise decorrente de anestesias de neuroeixo ou hipotensão por anestésicos inalatórios e venosos¹.
 
 Se a hipotensão for persistente, o anestesiologista deve considerar o uso de vasopressores/inotrópicos, com o intuito de elevar a PA sem promover vasoconstrição renal severa⁵.
 
@@ -277,7 +278,7 @@ A completa recuperação da anestesia ocorre sob monitorização contínua, em s
 
 ### 12. TERMO DE CONSENTIMENTO INFORMADO – TCI
 
-O TCI deste protocolo se insere no termo comum aos procedimentos anestésicos habituais realizados nesta Secretaria de Saúde. Por se tratar de medicação que objetiva minimizar os riscos, e por não apresentar efeitos colaterais diferenciados ou específicos de seu uso, não sugere necessidade de consentimento específico.
+O TCI deste protocolo se insere no termo comum aos procedimentos anestésicos habituais realizados nesta Secretaria de Saúde. Por se tratar de medicação que objetiva minimizar os riscos, e por não apresentar efeitos colaterais diferenciados ou específicos de seu uso, não sugere necessidade de consentimento específico.
 
 ### 13. REGULAÇÃO/CONTROLE/AVALIAÇÃO PELO GESTOR
 

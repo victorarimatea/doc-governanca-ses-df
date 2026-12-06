@@ -11,7 +11,7 @@ status_documental: "Vigente (em atualização) — listado pela CPPAS na página
 arquivo_original: "PROTOCOLO-SESDF-2018-CONDUTA-FISIOTERAPEUTICA-URGENCIA-EMERGENCIA-ADULTO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/ecf99c75-7517-e112-fecf-aa4c317aaa90"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [reabilitacao-e-fisioterapia, urgencia-e-emergencia, atencao-hospitalar, etica-e-exercicio-profissional]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 38 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2018-CONDUTA-FISIOTERAPEUTICA-URGENCIA-EMERGENCIA-ADULTO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/ecf99c75-7517-e112-fecf-aa4c317aaa90 |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -64,6 +64,7 @@ acesso: publico
 - **Fidelidade:** grafias do original mantidas, como "não e aplica", "infuenzae", "avalição", "toss.", "reveber", "meia da fala", "artrosplastia", "de do desempenho", "intertegumentar", "extendida", "DASVIAS", "HIGIÊNE BRONQUICA", "ASPIRAÇAÕ", "Taxa de sucesso de VNI" com meta "< 70%", a repetição do Acórdão nº 477 com dois textos e as datas "Seção 1Edição nr 170de 02/09/2016Pág." das referências 10 e 11.
 - **Conferência palavra a palavra:** 7.605 palavras no PDF (sem o rodapé, inclusive o da p. 1, e sem os sublinhados) e 7.604 na transcrição (sem os textos lidos das imagens); 3 faltando e 2 sobrando, explicadas: a chamada de nota "14" colada a "Traduzido" na fonte do Anexo F ("6-22.¹⁴Traduzido de:"), que conta como "14traduzido"; e "oxigenação" (Justificativa do item 05 do POP III), que o texto do PDF tem inteira mas a página corta na borda da célula ("oxigenaç").
 - **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 61 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 61 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 10.558 palavras antes e 10.558 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
+- **Revisão 1.2 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 4 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 10.558 palavras antes e 10.558 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -179,7 +180,7 @@ Compete ao Fisioterapeuta Plantonista:
 
 #### 2.2 – Das Atribuições:
 
-O papel desempenhado pelo fisioterapeuta, de acordo com o Acórdão nº 299, de 22 de janeiro de 2013, do Conselho Federal de Fisioterapia e Terapia Ocupacional⁹, “inclui a aplicação de técnicas e recursos relacionados à manutenção da permeabilidade de vias aéreas, a realização de procedimentos relacionado à via aérea artificial, a participação no processo de instituição e gerenciamento da ventilação mecânica (VM), melhora da interação entre o paciente e o suporte ventilatório, condução dos protocolos de desmame da VM, incluindo a extubação, implementação do suporte ventilatório não invasivo, gerenciamento da aerossolterapia e oxigenoterapia, mobilização do doente crítico, dentre outros”.
+O papel desempenhado pelo fisioterapeuta, de acordo com o Acórdão nº 299, de 22 de janeiro de 2013, do Conselho Federal de Fisioterapia e Terapia Ocupacional⁹, “inclui a aplicação de técnicas e recursos relacionados à manutenção da permeabilidade de vias aéreas, a realização de procedimentos relacionado à via aérea artificial, a participação no processo de instituição e gerenciamento da ventilação mecânica (VM), melhora da interação entre o paciente e o suporte ventilatório, condução dos protocolos de desmame da VM, incluindo a extubação, implementação do suporte ventilatório não invasivo, gerenciamento da aerossolterapia e oxigenoterapia, mobilização do doente crítico, dentre outros”.
 
 Além de suas atribuições individuais, a atuação do fisioterapeuta prevê, fundamentalmente, o trabalho interdisciplinar na busca por soluções, incluindo a instituição de protocolos para prevenção de complicações clínicas⁶,⁹.
 

@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2024-TRATAMENTO-ANTIMICROBIANO-GRAM-NEGATIVOS
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/9856a4e0-2d63-1662-9406-4fd18d86730e"
 data_transcricao: "2026-12-05"
 versao_transcricao: "1.0"
-temas: [atencao-hospitalar, assistencia-farmaceutica, seguranca-do-paciente]
+temas: [doencas-infecciosas-e-transmissiveis, atencao-hospitalar, assistencia-farmaceutica, seguranca-do-paciente]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

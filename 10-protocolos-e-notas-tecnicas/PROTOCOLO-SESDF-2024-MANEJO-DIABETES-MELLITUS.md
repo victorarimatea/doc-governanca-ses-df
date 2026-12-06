@@ -11,7 +11,7 @@ status_documental: "Vigente em atualização — vigência declarada de 18/06/20
 arquivo_original: "PROTOCOLO-SESDF-2024-MANEJO-DIABETES-MELLITUS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/f1c2f712-5cb1-0f8f-5e36-5a51b0be280a"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [doencas-cronicas-nao-transmissiveis, assistencia-farmaceutica, atencao-materna-e-infantil, nutricao-clinica]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 94 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2024-MANEJO-DIABETES-MELLITUS.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/f1c2f712-5cb1-0f8f-5e36-5a51b0be280a |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -65,6 +65,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** parágrafos e itens de lista partidos na quebra de linha ou de página reunidos (inclusive os itens numerados do item 5.1, as entradas das Referências Bibliográficas e o hífen real "1687-1696"); quadros 15 e 16, caixas da página 33 e Fonte do Quadro 11 reordenados conforme a página; "Fluxograma 1:", "Fluxograma 2: …" e "Quadro 15. …", que o extrator colava ao parágrafo anterior, separados; "### Conduta" separado de "Promoção de Educação em Diabetes"; o Quadro 10 e o formulário "INSULINOTERAPIA" (p. 74), que a versão com grade repetia, ficaram uma vez só; chamadas de nota que o extrator deixara em corpo normal convertidas em sobrescrito ("multifatorial²", "rápida⁵,¹⁸", "diagnóstico¹¹", "gravidez²¹", "DRC⁶", "imagem\*\*³¹").
 - **Fidelidade:** erros do original mantidos, como "desnvolvimento", "Glicosa", "Gilbenciamida", "Sulfonulureia", "medicamrnto", "\<aos de um comprimido", "Inibidos da SGLT2", "10 g" (dose máxima da dapagliflozina), "DOENÇA ATERPSCLERÓTICA SIGNIGICATIVA", "aplicativps", "renaç", "1,37m²", "tabeas", "cálcuro", "resisado", "Quando 21", "Ates do Jantar", "oou", "surpender sufonilureia", "NHP", ",ellitus", "Hagedom", "md/dL", "alteado", "Classifcação", "albuninúria", "KDGO", "ambylatório", "rico", "jádiagnosticado", "nãohaja", "porprofissionais", "dousuário" e outras palavras coladas na quebra de linha do PDF, "ACOMPANHANETE", "toa a área", "DOMIICLIAR", "Bata inglesa", "Biscoite", "Pao", "er al.", "conitec.gove.br", "Criatinina", "EAD", "033" e as duas pontuações finais ("..", "2012)..").
 - **Conferência palavra a palavra:** 24.210 palavras no PDF (sem o rodapé retirado pelo extrator) e 24.222 na transcrição (sem os marcadores, as linhas de imagem e as linhas "_Texto da figura:_" das imagens embutidas). Faltando 19, todas explicadas: as 5 letras "o" usadas como marcador de lista no quadro (5) da página 33 e as 14 palavras do rodapé duplicado da página 71 (comiissssão, perrmanentte, prrottoccolloss, attençção, à, saúde, da, ses, df, cppas, págiina, 6771 e dois "de"). Sobrando 31, todas explicadas: as 18 indicações de cor do Quadro 39 (verde 2, amarelo 3, laranja 5, vermelho 8), as 12 palavras da frase em imagem da página 33 (para 2, o, cálcuro, do, erg, framingham, resisado, necessário, a, estratificação, utilizar, as — a palavra "o" fica compensada na contagem) e o número "(3)" do quadro de hipercolesterolemia familiar da página 33, desenhado pela numeração automática do Word e ausente da camada de texto.
+- **Revisão 1.1 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 2 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 25.441 palavras antes e 25.441 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -1163,7 +1164,7 @@ O DM é uma das principais causas de falência da função renal em todo o mundo
 
 Atenção: o rastreio para DRC deve-se iniciar ao diagnóstico do DM2.
 
-A doença renal nefropática inicia com microalbuminúria e hipertensão, com aumento gradual da albuminúria e posteriormente redução progressiva da filtração glomerular²⁵.
+A doença renal nefropática inicia com microalbuminúria e hipertensão, com aumento gradual da albuminúria e posteriormente redução progressiva da filtração glomerular²⁵.
 
 Quadro 36. Rastreamento da DRC
 
@@ -1195,7 +1196,7 @@ Quadro 37. Investigações adicionais na DRC.
 
 Investigações adicionais
 
-- Se RAC ≥ 30mg/g, na ausência de proteinúria / ITU, repetir o teste duas vezes, 3 a 6 meses. Confirma-se proteinúria na presença de 3 resultados alterados.
+- Se RAC ≥ 30mg/g, na ausência de proteinúria / ITU, repetir o teste duas vezes, 3 a 6 meses. Confirma-se proteinúria na presença de 3 resultados alterados.
 - Se TFG<60ml/min/1,73m², repetir medida em 14 dias e, se novamente alterada, em 3 meses. Considerar alterado apenas se as 3 medidas estiverem alteradas.
 - Se hematúria, avaliar com dismorfismo eritrocitário, hematúria glomerular em mais de 70% e/ou presença cilindros hemáticos.
 

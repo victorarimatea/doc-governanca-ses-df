@@ -2,6 +2,35 @@
 
 ---
 
+## v1.71.0 — 2026-12-06
+
+**Tipo de alteração:** decisões do Victor sobre a Onda 6: acentos decompostos (UNICODE-ONDA6-L4), taxonomia v2.2 (TEMAS-ONDA6-L4 e TEMAS-ONDA6-L5) e relação entre edições do mesmo protocolo (SKILL-RELACAO-EDICAO-L5)
+**Autorizado por:** victorarimatea, na conversa de 06/12/2026 (relatório da manhã da Onda 6): "Vamos corrigir os acentos soltos dos documentos antigos; temas novos aprovados; atualização da skill aprovada"
+**Status:** ativo
+**Exposição de motivos:** executar no mesmo dia as quatro decisões pendentes da Onda 6, para que o lote noturno de 07/12 já trabalhe com o extrator corrigido, os dois temas novos e o par de relações entre edições.
+
+### Alterações
+- **Acentos decompostos (UNICODE-ONDA6-L4):**
+  - `ferramentas/onda6_word.py` e `ferramentas/onda6_sei.py`: função `nfc` (Unicode NFC e "ı" + acento → "í") aplicada ao corpo gravado e ao texto do PDF usado na conferência palavra a palavra;
+  - `ferramentas/onda6_normalizar.py`: passa a compor os acentos (NFC) no documento inteiro e a mostrar quantos acentos soltos corrigiu;
+  - `ferramentas/onda6_consolidar.py`: reprova (na validação do lote e no `--auditar`) texto fora das Observações que muda com a normalização NFC;
+  - revisão de 18 documentos (versão x.y seguinte em cada um, com a linha "Revisão" nas Observações e a versão no `REVISAO-CONTROLE.md`): 252 acentos compostos, 17 documentos da pasta 10 (75 na NT 5/2025 GESTI, SRAG e bronquiolite neonatal; 47 na azatioprina; 29 na diretriz de cuidados paliativos na UTI adulto; 21 na etilefrina; 16 na NT 4/2022 GESTI, extubação paliativa; 9 na prótese dentária; 7 na assistência nutricional domiciliar nas doenças inflamatórias intestinais; 6 no pé diabético, dois deles sobre "ı" sem ponto; 4 na fisioterapia de urgência; 3 no manual psicoeducativo da APS prisional; 2 em cada um de parto e nascimento, diabetes mellitus, urgências cardiológicas do SAMU e afirmação de gênero; 1 em cada um de regulação médica do SAMU em clínica médica, infecções congênitas e sugamadex) e o Plano de Ação Regional da RUE 2018 (24). As Observações não mudaram, porque duas delas citam de propósito grafias com acento solto;
+  - `ferramentas/ONDA6-INSTRUCOES-AGENTE.md`: regra do NFC na normalização do texto.
+- **Taxonomia v2.2 (TEMAS-ONDA6-L4 e L5):** B25 Saúde do homem e B26 Doenças infecciosas e transmissíveis (um tema só para as propostas de infectologia e antimicrobianos, tuberculose e controle de infecção; IST, HIV e hepatites continuam em B20) em `taxonomia-temas.yml` e `TAXONOMIA.md`; revisão da classificação no mesmo ato (regra 9): 10 documentos — R6-0023, R6-0233 (B25 como principal), R6-0035, R6-0181, R6-0182 (B26 como principal), R6-0210 (B25 como outro tema), R6-0060, R6-0161, R6-0466, R6-0273 (B26 como outro tema). Ficam sem mudança, pelo limite de quatro temas, R6-0279 (dengue) e R6-0068 (infecções congênitas). Distribuição recontada (393 arquivos, 51 temas); propostas abertas reduzidas a oito; orientação aos agentes em `ONDA6-INSTRUCOES-AGENTE.md`; `README.md` (v2.2, 51 temas).
+- **Edições do mesmo protocolo (SKILL-RELACAO-EDICAO-L5):** par de tipos `edicao-anterior-de` / `edicao-posterior-de` em `relacoes`, aceito também pela ficha da CPPAS, sem afirmar revogação (`CONCEITOS.md` v1.1, §4; `ONDA6-INSTRUCOES-AGENTE.md`). Gravado nos dois pares do acervo: câncer colorretal 2021 (R6-0218) × 2025 (R6-0055) e câncer de mama 2023 (R6-0213) × 2026 (Portaria SES-DF nº 840/2026). Os quatro documentos não mudam de versão (campo analítico, ETAPA 4 da skill). A skill de transcrição ganha o par na próxima versão (ver Pendências).
+
+### Checagens
+- `onda6_consolidar.py --auditar` nas pastas 10 e 08: nenhum erro de acento solto (antes, 18 arquivos); os 15 arquivos com erro antes desta versão continuam com os mesmos erros (marcadores e ligaduras de documentos fora da Onda 6 e avisos já conhecidos).
+- Contagem de palavras do Conteúdo Integral Transcrito (NFKC, minúsculas) igual antes e depois em 17 dos 18 documentos; no pé diabético, 17.414 → 17.412, porque o "ı" sem ponto partia "físico" e "proteína" em duas palavras cada.
+- YAML lido sem erro nos 393 documentos; `temas` só da taxonomia v2.2, no máximo quatro; subtemas dentro dos temas; os quatro `alvo` novos apontam para documentos existentes. `python3 ferramentas/hierarquia.py`: 393 documentos. `python3 ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos conferidos. Nenhum arquivo apagado.
+- `py_compile` dos quatro scripts alterados; a função `nfc` testada em texto NFD, NFC e com "ı" sozinho (fica). Os PDFs da Onda 6 estão no computador do Victor, por isso os extratores não foram rodados de novo nesta sessão; o lote de 07/12 é o primeiro teste em PDF.
+
+### Pendências
+- Skill de transcrição: a cópia da skill salva na conta, lida nesta sessão, é a v1.15 (02/12/2026), embora o backlog registre a v1.16 aprovada em 03/12/2026 (sessão S010). A próxima versão (NFC na ETAPA 5, par `edicao-anterior-de` / `edicao-posterior-de` na ETAPA 4 e os ajustes do item SKILL-1-13) espera o Victor dizer de qual versão partir.
+- Biblioteca SES-DF: conferir se a página mostra os tipos de relação novos com rótulo legível (`edicao-anterior-de` / `edicao-posterior-de`).
+
+---
+
 ## v1.70.0 — 2026-12-05
 
 **Tipo de alteração:** Onda 6 — quinto lote noturno (46 protocolos e notas técnicas da SES-DF, em duas levas de cinco agentes) e correção do manifesto

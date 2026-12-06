@@ -11,7 +11,7 @@ status_documental: Documento técnico de planejamento, versão de 2018 (ações 
 arquivo_original: PLANO-ACAO-REGIONAL-RUE-SESDF-2018.pdf
 fonte_externa: https://www.saude.df.gov.br/documents/37101/90810/Plano-de-Ac%CC%A7a%CC%83o-Regional-da-Rede-de-Atenc%CC%A7a%CC%83o-a%CC%80s-Urge%CC%82ncias-e-Emerge%CC%82ncias-do-Distrito-Federal.pdf
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.2'
+versao_transcricao: '1.3'
 temas: [urgencia-e-emergencia, planejamento-em-saude, transferencias-e-capacidade]
 subtemas: [organizacao-da-rede-de-urgencias]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 119 |
 | Nome do Arquivo Original | PLANO-ACAO-REGIONAL-RUE-SESDF-2018.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/90810/Plano-de-Ac%CC%A7a%CC%83o-Regional-da-Rede-de-Atenc%CC%A7a%CC%83o-a%CC%80s-Urge%CC%82ncias-e-Emerge%CC%82ncias-do-Distrito-Federal.pdf |
-| Versão da Transcrição | 1.2 |
+| Versão da Transcrição | 1.3 |
 
 ---
 
@@ -67,6 +67,7 @@ acesso: publico
 - **Método:** PyMuPDF (`get_text("dict")`), com as palavras de cada linha visual reunidas pela posição (o texto justificado vem palavra a palavra); parágrafo novo pelo recuo da primeira linha, por linha que começa com marcador ("•", "- ", "a)", algarismo romano) ou pelo espaço entre linhas; título pelo negrito e pela numeração. Na quebra de página, a primeira linha continua o parágrafo anterior quando está na margem.
 - **Conferência:** palavra a palavra (NFC, minúsculas), o texto do PDF sem número de página tem 29.185 palavras. A transcrição, sem marcadores e sem as duas tabelas lidas de imagem (368 palavras), tem todas elas, com estas diferenças explicadas: faltam os 27 valores das escalas dos eixos dos Gráficos 1 e 2 e a palavra colada "UPAsErro" da Lista de Tabelas, que virou "UPAs" + "Erro" ao separar a coluna de página; sobram "Item", "Página" e "PDF" dos cabeçalhos das quatro tabelas de listas e sumário.
 - **Versão 1.2 (29/11/2026):** endereço exato do arquivo no portal da SES-DF registrado em `fonte_externa` (pendência P-12); o arquivo baixado desse endereço tem o mesmo SHA-256 do PDF guardado (`7a1d6887…`). O texto não mudou.
+- **Revisão 1.3 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 24 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 30.714 palavras antes e 30.714 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -400,9 +401,9 @@ Quanto a assistência à Saúde no Distrito Federal, a execução de ações e s
 
 Observa-se que somente 34,59% da população do Distrito Federal possui Plano de Saúde, dos quais 27,42% possuem plano empresarial e 7,17%, plano individual. Como era de se esperar, as maiores proporções de Planos de Saúde encontram-se nos domicílios das regiões administrativas de maior renda.
 
-Em contrapartida, 65,36% da população do DF não possuem plano de saúde e, portanto, podem ser considerados usuários que em sua grande maioria dependem exclusivamente do SUS. Quanto à utilização de hospital público/Unidade de Pronto Atendimento - UPA, 72,37% da população declarou fazer uso desses serviços. Do total que os utilizam, 18,52% o fazem em Ceilândia, 15,86%, em Taguatinga e 12,35%, no Plano Piloto. Em relação à localização da Unidade Básica de Saúde (UBS) utilizado pela população, 80,95% declararam utilizar esse serviço público. Dos que o utilizam, aproximadamente 90% procuram a UBS da própria RA.
+Em contrapartida, 65,36% da população do DF não possuem plano de saúde e, portanto, podem ser considerados usuários que em sua grande maioria dependem exclusivamente do SUS. Quanto à utilização de hospital público/Unidade de Pronto Atendimento - UPA, 72,37% da população declarou fazer uso desses serviços. Do total que os utilizam, 18,52% o fazem em Ceilândia, 15,86%, em Taguatinga e 12,35%, no Plano Piloto. Em relação à localização da Unidade Básica de Saúde (UBS) utilizado pela população, 80,95% declararam utilizar esse serviço público. Dos que o utilizam, aproximadamente 90% procuram a UBS da própria RA.
 
-Atualmente, o sistema de saúde do Distrito Federal, caracteriza-se por estabelecimentos de saúde em administração direta, organizados em 7 (sete) Regiões de Saúde (Decreto 37.515, de 31 de julho de 2016), composto por unidades básicas de saúde, ambulatoriais especializadas, hospitalares e de apoio logístico, diagnóstico e terapêutico que, integrados, permitem uma variabilidade de ações e serviços que respondem tanto pelas necessidades em atenção primária até as de maior complexidade (serviços especializados de média e alta complexidade), o Serviço de Atendimento Móvel de Urgência - SAMU composto por 30 viaturas básicas SBV , 7 avançadas SAV, 22 Motolâncias.
+Atualmente, o sistema de saúde do Distrito Federal, caracteriza-se por estabelecimentos de saúde em administração direta, organizados em 7 (sete) Regiões de Saúde (Decreto 37.515, de 31 de julho de 2016), composto por unidades básicas de saúde, ambulatoriais especializadas, hospitalares e de apoio logístico, diagnóstico e terapêutico que, integrados, permitem uma variabilidade de ações e serviços que respondem tanto pelas necessidades em atenção primária até as de maior complexidade (serviços especializados de média e alta complexidade), o Serviço de Atendimento Móvel de Urgência - SAMU composto por 30 viaturas básicas SBV , 7 avançadas SAV, 22 Motolâncias.
 
 ### 2. Objetivos
 
@@ -1301,13 +1302,13 @@ Exames laboratoriais necessários ao atendimento dos pacientes das urgências e 
 
 #### 6.17 Central de Regulação de Urgência e Emergência
 
-Responsável por promover o acesso às Unidades de Urgência e Emergência, além das internações hospitalares em leitos gerais clínicos e cirúrgicos e leitos de Terapia Intensiva adulto, pediátrico e neonatal, baseado em critérios de classificação de risco, protocolos clínicos e de regulação, através do gerenciamento dos processos regulatórios relacionados ao acesso à internação hospitalar, funciona ininterruptamente, 24 horas por dia, sete dias por semana, com uma equipe composta por médicos reguladores, enfermeiros controladores e médicos supervisores, os quais desenvolvem atividades complementares e distintas para:
+Responsável por promover o acesso às Unidades de Urgência e Emergência, além das internações hospitalares em leitos gerais clínicos e cirúrgicos e leitos de Terapia Intensiva adulto, pediátrico e neonatal, baseado em critérios de classificação de risco, protocolos clínicos e de regulação, através do gerenciamento dos processos regulatórios relacionados ao acesso à internação hospitalar, funciona ininterruptamente, 24 horas por dia, sete dias por semana, com uma equipe composta por médicos reguladores, enfermeiros controladores e médicos supervisores, os quais desenvolvem atividades complementares e distintas para:
 
-1) Regulação de Leitos de UTI e UCIN.
+1) Regulação de Leitos de UTI e UCIN.
 
-2) Regulação de Leitos Gerais Clínicos e Cirúrgicos. Ainda em implantação.
+2) Regulação de Leitos Gerais Clínicos e Cirúrgicos. Ainda em implantação.
 
-**FLUXO DE SOLICITAÇÃO DE VAGA EM UTI NA REDE SES/DF**
+**FLUXO DE SOLICITAÇÃO DE VAGA EM UTI NA REDE SES/DF**
 
 > [Diagrama identificado na página 68 — o médico "SOLICITA VAGA EM UTI" e o hospital "INFORMA SOBRE VAGAS DISPONÍVEIS" à "CENTRAL DE REGULAÇÃO DE LEITOS DE UTI", que "CRUZA DADOS / CLASSIFICA RISCO" e chega à "VAGA"]
 

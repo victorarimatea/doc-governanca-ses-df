@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2023-INFECCAO-TRATO-URINARIO-GESTACAO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-infeccao-do-trato-urinario-na-gestacao-1-pdf"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.1"
-temas: [atencao-materna-e-infantil, assistencia-farmaceutica]
+temas: [atencao-materna-e-infantil, assistencia-farmaceutica, doencas-infecciosas-e-transmissiveis]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

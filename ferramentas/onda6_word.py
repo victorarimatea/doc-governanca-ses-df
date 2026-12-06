@@ -83,6 +83,10 @@ SUM = re.compile(r'^(.*?\S)\s*\.{4,}\s*(\d+)\s*$')
 # ligaduras sem caractere próprio (v1.66.0, EXTRATOR-ONDA6-L2)
 LIGADURAS = str.maketrans({'Ɵ': 'ti', 'Ʃ': 'tt', 'İ': 'fí', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl'})
 MARCADORES_O = [0]  # "o" de segundo nível retirados do texto (descontados do PDF na conferência)
+# acentos compostos (v1.71.0, decisão UNICODE-ONDA6-L4): o PDF às vezes grava a letra e o acento
+# separados (NFD: 'ça' + '̃o'; 'ı' sem ponto + '́'); o texto sai em NFC e 'ı' + acento vira 'í'
+def nfc(s):
+    return unicodedata.normalize('NFC', re.sub('\u0131(?=[\u0300-\u036f])', 'i', s))
 
 
 SUPTXT = re.compile(r'[\d,;\-–.\s*†‡]{1,16}')
@@ -567,15 +571,15 @@ def main():
             para = para + t if para.endswith('-') and not para.endswith(' -') else para + ' ' + t
         x['_pg'] = pg; prevl = x
     flush(); flush_sum()
-    body = '\n\n'.join(md) + '\n'
+    body = nfc('\n\n'.join(md) + '\n')
     open(out, 'w', encoding='utf-8').write(body)
     open(out + '.removidos', 'w', encoding='utf-8').write('\n'.join(removed) + '\n')
     # conferência
     def words(s):
         return Counter(re.findall(r'\w+', unicodedata.normalize('NFKC', s).lower()))
     # normalização dos dois lados (v1.66.0): ligaduras desfeitas e "o" marcador descontado
-    pdf_txt = ' '.join(p.get_text() for p in doc).translate(LIGADURAS)
-    a = words(pdf_txt) - words(' '.join(removed).translate(LIGADURAS))
+    pdf_txt = nfc(' '.join(p.get_text() for p in doc).translate(LIGADURAS))
+    a = words(pdf_txt) - words(nfc(' '.join(removed).translate(LIGADURAS)))
     a['o'] -= MARCADORES_O[0]
     a = +a
     plain = re.sub(r'^#+ |^> \[Imagem.*$|^!\[.*$|^_Texto da figura:_.*$', '', body, flags=re.M)

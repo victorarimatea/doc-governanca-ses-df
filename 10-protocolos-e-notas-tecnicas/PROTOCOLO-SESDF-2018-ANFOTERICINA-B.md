@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2018-ANFOTERICINA-B.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/f863efb9-bc1e-45d2-bb14-f72be18e626f"
 data_transcricao: "2026-12-03"
 versao_transcricao: "1.1"
-temas: [assistencia-farmaceutica, atencao-hospitalar]
+temas: [doencas-infecciosas-e-transmissiveis, assistencia-farmaceutica, atencao-hospitalar]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2024-TERAPIA-ORAL-DISFUNCAO-ERETIL.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/0f0bac9f-d640-e9e2-809c-c543335fe083"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [assistencia-farmaceutica, carteira-de-servicos]
+temas: [saude-do-homem, assistencia-farmaceutica, carteira-de-servicos]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

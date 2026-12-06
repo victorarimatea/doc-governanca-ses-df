@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 21/03/2025 a 21/03/2027 informada p
 arquivo_original: "PROTOCOLO-SESDF-2025-ASSISTENCIA-NUTRICIONAL-DOMICILIAR-DOENCAS-INFLAMATORIAS-INTESTINAIS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/21938dba-610a-1f86-d43b-6822cd27c0cc"
 data_transcricao: "2026-12-02"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [nutricao-clinica, atencao-domiciliar, saude-da-crianca-e-do-adolescente]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 23 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-ASSISTENCIA-NUTRICIONAL-DOMICILIAR-DOENCAS-INFLAMATORIAS-INTESTINAIS.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/21938dba-610a-1f86-d43b-6822cd27c0cc |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -66,6 +66,7 @@ acesso: publico
 - **Fidelidade:** grafias do original mantidas, como "Europeian Society", "evacuaçõ es" (Tabela 1), "Doença de Cronh" (Tabelas 7 e 8), "Colite Ulverativa" (Tabela 4), "défitics", "Sntomas gastrintestinais", "acompanhamento do tratamento" (com minúscula, início do item 11), "Portaria nº 374/202318" (número da nota em tamanho normal), "Vermeire S,et.al..", "Parenterla", "Ameriacan", "SECRETÁRIA DE ESTADO", a sigla DITEN repetida com dois significados na lista de abreviaturas e o "(a partir de 5 anos de idade 20)" em tamanho normal na p. 16.
 - **Revisão de qualidade (02/12/2026):** nenhuma lista com marcador deixado como texto, nenhuma ligadura sem caractere no PDF e nenhum parágrafo partido no meio da frase (busca no arquivo final). O texto da Tabela 1 que o extrator leu com os acentos separados das letras ("peś simo", "Uveit́ e", "fiś tula") foi reescrito a partir do texto da página ("péssimo", "Uveíte", "fístula", "líquidas", "Úlceras").
 - **Conferência palavra a palavra:** 6.409 palavras no PDF (sem o rodapé e sem os sublinhados do formulário) e 6.408 na transcrição (com o texto dos fluxogramas, que é texto do PDF); faltam "nutricional" e "15" e sobra "nutricional15": é a chamada de nota "¹⁵" que o PDF separa da palavra. Nenhuma outra diferença.
+- **Revisão 1.1 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 7 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 6.891 palavras antes e 6.891 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -231,7 +232,7 @@ Posterior à avaliação do paciente e determinação de suas necessidades nutri
 
 Para classificação do IHB, deverão ser avaliados os sintomas apresentados (para os itens “massa abdominal” e “complicações” deverão ser considerados os descritos em prontuário/relatório médico), marcando a pontuação conforme grau da sintomatologia apresentada e somando-as ao final:
 
-Tabela 1: Índice de Harvey-Bradshaw (IHB).
+Tabela 1: Índice de Harvey-Bradshaw (IHB).
 
 | Descrição |  | Escore |
 |---|---|---|
@@ -272,7 +273,7 @@ Legenda: \*VHS - velocidade de hemossedimentação; \*\*PCR, proteína C reativa
 
 Crianças e adolescentes portadores de Doença de Crohn deverão ter a atividade da doença classificada, por médico pediatra, pelo Pediatric Crohn’s Disease Activity Index (PCDAI) – Tabela 3. O Pediatric Ulcerative Colitis Activity Index (PUCAI) – Tabela 4 avalia a atividade da RCU em Pediatria. Ambos são escores validados para esta faixa etária.
 
-Tabela 3: Índice de Atividade de Doença de Crohn’s Pediátrica - PCDAI.
+Tabela 3: Índice de Atividade de Doença de Crohn’s Pediátrica - PCDAI.
 
 | Pediatric Crohn’s Disease Activity Index (PCDAI) |  |
 |---|---|
@@ -377,7 +378,7 @@ Tabela 4: Índice de Atividade de Colite Ulverativa Pediátrica - PUCAI.
 
 Fonte: Turner et al. Development, validation, and evaluation of a pediatric ulcerative colitis activity index: a prospective multicenter study Gastroenterology. 2007;133(2):423-432.
 
-O PUCAI avalia dor abdominal, sangramento retal, consistência das fezes na maioria das evacuações, número de evacuações por 24 horas, evacuações noturnas e nível de atividade. Escores ≥ 65 indicam atividade grave, de 35 a 64, atividade moderada, de 10 a 34, atividade leve e < 10, ausência de atividade.
+O PUCAI avalia dor abdominal, sangramento retal, consistência das fezes na maioria das evacuações, número de evacuações por 24 horas, evacuações noturnas e nível de atividade. Escores ≥ 65 indicam atividade grave, de 35 a 64, atividade moderada, de 10 a 34, atividade leve e < 10, ausência de atividade.
 
 Em ambas análises, para definição do grau de severidade atual da doença, deverão ser avaliados os sintomas apresentados pelo paciente, marcando as pontuações conforme grau da sintomatologia apresentada e somando-as ao final.
 
@@ -406,7 +407,7 @@ São considerados critérios de exclusão do fornecimento de fórmulas para TNED
 - Mudança de domicílio para fora do Distrito Federal;
 - Óbito.
 
-A Portaria nº 374/202318 prevê no item 10, alínea “j”, que o não comparecimento à Central de Nutrição Domiciliar para retirada dos produtos por mais de 06 (seis) meses consecutivos, ocasionará o descadastramento do paciente no PTNED. No entanto, para pacientes portadores de DII, este critério será desconsiderado devido ao caráter intermitente da doença, que oscila entre períodos ativos e de remissão, cuja suplementação nesta última fase é opcional na terapia nutricional, conforme avaliação e definição da conduta pelo nutricionista prescritor.
+A Portaria nº 374/202318 prevê no item 10, alínea “j”, que o não comparecimento à Central de Nutrição Domiciliar para retirada dos produtos por mais de 06 (seis) meses consecutivos, ocasionará o descadastramento do paciente no PTNED. No entanto, para pacientes portadores de DII, este critério será desconsiderado devido ao caráter intermitente da doença, que oscila entre períodos ativos e de remissão, cuja suplementação nesta última fase é opcional na terapia nutricional, conforme avaliação e definição da conduta pelo nutricionista prescritor.
 
 ### 8. CONDUTA
 
@@ -555,7 +556,7 @@ O monitoramento deste protocolo acontece através da aplicação de procedimento
 
 ### 11. ACOMPANHAMENTO PÓS-TRATAMENTO
 
-acompanhamento do tratamento será realizado através das informações prestadas semestralmente no Relatório de Reavaliação Nutricional, constante no Anexo III da Portaria nº 374/2023, no qual deverá conter no campo da “História Clínico-Nutricional”, a cada reavaliação, a atividade e evolução da DII.
+acompanhamento do tratamento será realizado através das informações prestadas semestralmente no Relatório de Reavaliação Nutricional, constante no Anexo III da Portaria nº 374/2023, no qual deverá conter no campo da “História Clínico-Nutricional”, a cada reavaliação, a atividade e evolução da DII.
 
 ### 12. TERMO DE CONSENTIMENTO INFORMADO – TCI
 
@@ -617,7 +618,7 @@ O controle e avaliação serão realizados através dos relatórios médicos e n
 
 17. MENDONÇA, M.S.F. Seguimento Clínico-laboratorial das Crianças e Adolescentes com Doença Inflamatória Intestinal no Ambulatório de Gastroenterologia do Hospital das Clínicas/UFMG. Monografia apresentada ao Curso de Especialização em Gastroenterologia Pediátrica do Centro de PósGraduação da Faculdade de Medicina da Universidade Federal de Minas Gerais – UFMG, como parte dos requisitos para a conclusão do curso. Universidade Federal De Minas Gerais - Belo Horizonte 2012.
 
-18. SECRETÁRIA DE ESTADO DE SAÚDE DO DISTRITO FEDERAL. Portaria nº 374, de 13 de setembro de 2023. Regulamento Técnico do programa de Terapia Nutricional Enteral Domiciliar – PTNED - no âmbito do Distrito Federal. https://www.saude.df.gov.br/documents/37101/0/Portaria+374_2023+DODF.pdf/4ca7abba-387a-0e2c-17d7-820072bcd5ff?t=1698317950471.
+18. SECRETÁRIA DE ESTADO DE SAÚDE DO DISTRITO FEDERAL. Portaria nº 374, de 13 de setembro de 2023. Regulamento Técnico do programa de Terapia Nutricional Enteral Domiciliar – PTNED - no âmbito do Distrito Federal. https://www.saude.df.gov.br/documents/37101/0/Portaria+374_2023+DODF.pdf/4ca7abba-387a-0e2c-17d7-820072bcd5ff?t=1698317950471.
 
 19. Avaliação nutricional da criança e do adolescente – Manual de orientação/ Sociedade Brasileira de Pediatria. Departamento de Nutrologia – São Paulo, 2009.
 

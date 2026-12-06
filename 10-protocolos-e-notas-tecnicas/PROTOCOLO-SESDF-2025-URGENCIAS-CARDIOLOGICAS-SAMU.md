@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 18/02/2025 a 18/02/2027 informada p
 arquivo_original: "PROTOCOLO-SESDF-2025-URGENCIAS-CARDIOLOGICAS-SAMU.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/e3454ac0-dee5-4c4e-b1e2-35d1d634aeb8"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [urgencia-e-emergencia, regulacao-do-acesso]
 subtemas: [samu-192]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 35 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-URGENCIAS-CARDIOLOGICAS-SAMU.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/e3454ac0-dee5-4c4e-b1e2-35d1d634aeb8 |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Figuras:** nenhuma imagem guardada. Além das molduras do número da página, a única imagem do PDF é o brasão do GDF no topo da capa.
 - **Conferência palavra a palavra:** 7.737 palavras na cópia de trabalho do PDF (sem o rodapé) e na transcrição, nenhuma faltando e nenhuma sobrando.
 - **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 347 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo, "    - " no terceiro): 171 "o" (segundo nível do Word, em Courier), 134 "•", 42 "▪"; 3 marcadores repetidos logo depois do primeiro ("- • texto", "● ➢ texto", "• •texto") saíram. Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 7.971 palavras antes e 7.800 depois; a diferença são os 171 "o" de marcador retirados, que não são palavra. O resultado da conferência contra o PDF registrado acima continua valendo para o texto, que não mudou; os 171 "o" de marcador, que já eram explicados ali ou contados como palavra dos dois lados, passam a ser descontados do PDF, como manda a regra da v1.66.0.
+- **Revisão 1.2 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 2 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 7.800 palavras antes e 7.800 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -1035,9 +1036,9 @@ Se persistir a FV/TV, desfibrilar e reiniciar a RCP;
 
 2) Amiodarona 300 mg EV (1a dose) em bolus, seguido de 20 ml de solução salina a 0,9% e elevação do membro.
 
-3) Lidocaína (1 a 1,5 mg/Kg IV/IO), pode ser repetida após 5 a 10 minutos na dose de 0,5 a 0,75 mg/kg);
+3) Lidocaína (1 a 1,5 mg/Kg IV/IO), pode ser repetida após 5 a 10 minutos na dose de 0,5 a 0,75 mg/kg);
 
-4) Sulfato de magnésio (1 a 2g IV/IO diluído em 10 a 20 ml de glicose a 5%)
+4) Sulfato de magnésio (1 a 2g IV/IO diluído em 10 a 20 ml de glicose a 5%)
 
 ### 10. C05 – DISPNEIA DE ORIGEM CARDÍACA
 

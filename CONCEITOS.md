@@ -1,7 +1,7 @@
 # Conceitos de classificação do acervo — governanca-ses-df
 
-**Versão:** v1.0 — 2026-12-04
-**Aprovado por:** victorarimatea (conversa de 04/12/2026, item VIG-ONDA6-L2 da caixa de decisões)
+**Versão:** v1.1 — 2026-12-06
+**Aprovado por:** victorarimatea (conversa de 04/12/2026, item VIG-ONDA6-L2 da caixa de decisões; v1.1 na conversa de 06/12/2026, item SKILL-RELACAO-EDICAO-L5)
 **Mantenedor:** victorarimatea
 
 Este arquivo explica, em poucas palavras, os termos que o acervo usa para classificar os documentos. **São decisões de classificação do acervo, não categorias de uma norma oficial.** A lei e os atos da SES-DF falam em revogação, vigência e publicação; termos como "exaurida", "não verificada" ou "vigente com o vencimento anotado" são a forma que este acervo adotou para registrar o que encontrou ao conferir cada documento, e dizem o que precisa de ação.
@@ -44,7 +44,13 @@ Os documentos **exauridos**, **não verificados** e **vigentes com o vencimento 
 - **Não publicado:** rascunho, documento interno ou publicação só institucional, sem portaria nem diário oficial citados. **Documento não publicado nunca vale como norma vigente** numa análise.
 - **Aprovado por:** quando um protocolo ou manual cita a portaria que o aprovou, essa portaria fica em `relacoes` com o tipo `aprovado-por`: o documento empresta dela a força normativa.
 
-## 4. Onde estão os outros conceitos
+## 4. Edições do mesmo protocolo (`edicao-anterior-de` / `edicao-posterior-de`)
+
+Quando o acervo tem duas edições do mesmo protocolo (mesmo assunto, outra portaria de aprovação ou outro ano) e nenhuma revoga a outra de forma expressa, as duas ficam ligadas em `relacoes` por um par de tipos: a edição antiga leva `edicao-anterior-de` apontando para a nova, e a nova leva `edicao-posterior-de` apontando para a antiga. A ligação pode vir do texto ou só da ficha da CPPAS, que muitas vezes lista as duas edições ao mesmo tempo.
+
+O par **não afirma revogação**. Sem ato expresso, a edição antiga fica com `situacao: nao-verificada` (provável revogação tácita, §1) até a área técnica ou a CPPAS confirmar. Exemplos: Câncer Colorretal, edições de 2021 e de 2025; Câncer de Mama, edições de 2023 e de 2026.
+
+## 5. Onde estão os outros conceitos
 
 - **Força normativa, camadas (A a H) e ramos:** `HIERARQUIA.md`.
 - **Temas e subtemas:** `TAXONOMIA.md`. Uma norma pode ter mais de um tema quando trata de assuntos relacionados.
@@ -55,3 +61,4 @@ Os documentos **exauridos**, **não verificados** e **vigentes com o vencimento 
 | Versão | Data | Alteração |
 |---|---|---|
 | v1.0 | 2026-12-04 | Primeira versão, a partir da decisão do Victor sobre o item VIG-ONDA6-L2: classificação em exaurida, não verificada e vigente com o vencimento anotado mantida, com explicação na Biblioteca e relatório para ações administrativas |
+| v1.1 | 2026-12-06 | §4, edições do mesmo protocolo: par de tipos `edicao-anterior-de` / `edicao-posterior-de` em `relacoes`, aceito também pela ficha da CPPAS, sem afirmar revogação (decisão do Victor sobre o item SKILL-RELACAO-EDICAO-L5). Gravado nos dois pares do acervo (câncer colorretal 2021 × 2025 e câncer de mama 2023 × 2026) |

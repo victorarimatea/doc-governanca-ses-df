@@ -1,5 +1,5 @@
-versao: '2.1'
-data: '2026-12-04'
+versao: '2.2'
+data: '2026-12-06'
 aprovada_por: victorarimatea
 eixos:
   - codigo: A
@@ -152,6 +152,14 @@ eixos:
         slug: hematologia-e-hemoterapia
         nome: Hematologia e hemoterapia
         descricao: Doenças do sangue, hemoterapia, transfusão de hemocomponentes e serviços de sangue
+      - codigo: B25
+        slug: saude-do-homem
+        nome: Saúde do homem
+        descricao: Atenção à saúde do homem, andrologia, hipogonadismo, disfunção sexual masculina e doenças da próstata (o câncer de próstata tem B10 como tema principal)
+      - codigo: B26
+        slug: doencas-infecciosas-e-transmissiveis
+        nome: Doenças infecciosas e transmissíveis
+        descricao: Tuberculose, arboviroses e demais doenças infecciosas e transmissíveis, infecções relacionadas à assistência, uso de antimicrobianos e antifúngicos e resistência antimicrobiana; IST, HIV e hepatites virais ficam em B20
   - codigo: C
     nome: Acesso e fluxo de pacientes
     temas:

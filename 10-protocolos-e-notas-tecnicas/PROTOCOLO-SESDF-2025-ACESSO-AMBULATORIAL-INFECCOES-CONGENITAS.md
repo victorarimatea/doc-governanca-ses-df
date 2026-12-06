@@ -11,7 +11,7 @@ status_documental: "Vigente — listado pela CPPAS entre os protocolos de acesso
 arquivo_original: "PROTOCOLO-SESDF-2025-ACESSO-AMBULATORIAL-INFECCOES-CONGENITAS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-acesso-ambulatorial-para-pacinetes-com-infecoes-congenitas-1-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [regulacao-do-acesso, atencao-materna-e-infantil, saude-da-crianca-e-do-adolescente, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 13 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-ACESSO-AMBULATORIAL-INFECCOES-CONGENITAS.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-de-acesso-ambulatorial-para-pacinetes-com-infecoes-congenitas-1-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Anexo 1 (ficha de encaminhamento):** formulário com texto no próprio PDF, transcrito como texto; as linhas de preenchimento só com sublinhados ficaram entre crases, para não virarem linha horizontal no Markdown, e a grade vazia das sorologias maternas virou tabela com três linhas vazias.
 - **Figuras:** nenhuma; o PDF só tem o brasão da capa.
 - **Conferência palavra a palavra:** 3.166 palavras no PDF (sem o rodapé e os números de página) e 3.164 na transcrição; faltando 4 e sobrando 2, todas explicadas: dois endereços das referências 7 e 9 partidos pela linha no PDF ("gestac" + "ional", "gu" + "ia") foram reunidos ("gestacional", "guia"). As linhas de sublinhado não entram na contagem.
+- **Revisão 1.1 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 1 acento que estava gravado separado da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foi composto com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.289 palavras antes e 3.289 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -301,7 +302,7 @@ Modelo:
 
 1. GRUPO TÉCNICO DA COMISSÃO INTERGESTORES TRIPARTITE. Diretrizes para organização das redes de atenção à saúde do SUS: versão dezembro de 2010. Proposta de documento (versão final para análise). Brasília: Ministério da Saúde; 2010.
 
-2. LANSKY SÔNIA. “Mortalidade Infantil Neonatal No Brasil: Situação, Tendências e Perspectivas.” Anais (2016): n. pag. Print.
+2. LANSKY SÔNIA. “Mortalidade Infantil Neonatal No Brasil: Situação, Tendências e Perspectivas.” Anais (2016): n. pag. Print.
 
 3. NOTA TÉCNICA PARA ORGANIZAÇÃO DA REDE DE ATENÇÃO À SAÚDE COM FOCO NA ATENÇÃO PRIMÁRIA À SAÚDE E NA ATENÇÃO AMBULATORIAL ESPECIALIZADA - SAÚDE DA CRIANÇA. Sociedade Beneficente Israelita Brasileira Albert Einstein. São Paulo: Hospital Israelita Albert Einstein: Ministério da Saúde, 2021. 72 p.: il.
 

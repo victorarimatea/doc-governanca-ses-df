@@ -11,7 +11,7 @@ status_documental: "Vigente (em atualização) — listada pela CPPAS na página
 arquivo_original: "DIRETRIZ-SESDF-2018-CUIDADOS-PALIATIVOS-UTI-ADULTO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/b0db4a00-199e-66f7-4242-29c4b962fd0b"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [cuidados-paliativos, terapia-intensiva, etica-e-exercicio-profissional, direitos-dos-usuarios-e-equidade]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 61 |
 | Nome do Arquivo Original | DIRETRIZ-SESDF-2018-CUIDADOS-PALIATIVOS-UTI-ADULTO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/b0db4a00-199e-66f7-4242-29c4b962fd0b |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Fidelidade:** grafias do original mantidas, como "paraceramol" (Figura 6), "insufciente", "Reversivilidade", "minimanente", "situaç̧ões", "Fase 1" ao lado de "Fase II" e "Fase III" na Tabela 2, "As DVA", o parágrafo que começa por ". Nesta fase" (p. 43) e a referência "Critically III".
 - **Conferência palavra a palavra:** 24.011 palavras no PDF (sem o rodapé) e 23.983 na transcrição (sem os textos lidos das imagens; o texto da Figura 6, que é texto do PDF, entra na contagem); 42 faltando e 14 sobrando, todas explicadas: o rótulo vertical "T I P O D E C U I D A D O" das Tabelas 2 e 3 reunido em "TIPO DE CUIDADO" (26 letras faltando, 6 palavras sobrando) e 8 chamadas de nota que o PDF separa da palavra por espaço e a transcrição cola em sobrescrito ("paciente³⁰", "comportamentos⁵²", "Scale²¹", "adequados⁷⁶", "opioides⁷⁴", "dispositivo⁵", "indesejáveis⁹⁰", "analgésicos⁷⁴": 16 partes faltando, 8 palavras sobrando).
 - **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 67 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 48 "o" (segundo nível do Word, em Courier), 19 "•"; 2 itens de segundo nível que estavam juntos na linha de outro item ("identificar o médico responsável pelas decisões, o identificar Diretrizes…" e "rediscussão de estratégias de implantação e o discussão…") foram separados, como no PDF, cada um com o seu marcador "o" (contados acima). Feita com `ferramentas/onda6_normalizar.py` e edição à mão. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 25.607 palavras antes e 25.557 depois; a diferença são os 50 "o" de marcador retirados, que não são palavra. O resultado da conferência contra o PDF registrado acima continua valendo para o texto, que não mudou; os 50 "o" de marcador, que já eram explicados ali ou contados como palavra dos dois lados, passam a ser descontados do PDF, como manda a regra da v1.66.0.
+- **Revisão 1.2 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 29 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 25.557 palavras antes e 25.557 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -228,7 +229,7 @@ Primeiramente, é preciso ressaltar que as resoluções do Conselho Federal de M
 
 Código de Ética Médica, 2010: eutanásia
 
-Artigo 41. “É vedado ao médico abreviar a vida do paciente, ainda que a pedido deste ou de seu representante legal³¹.”
+Artigo 41. “É vedado ao médico abreviar a vida do paciente, ainda que a pedido deste ou de seu representante legal³¹.”
 
 Quem pratica a eutanásia “mata alguém”, ou seja, realiza uma conduta de ação, que se tipifica no artigo 121 do Código Penal²⁸. O fato é típico: trata-se de homicídio. De acordo com o artigo 41 do Código de Ética Médica³¹, a eutanásia, exatamente por ser um homicídio sob o aspecto jurídico-penal, também é condenável no âmbito ético da Medicina. Apesar da diferença entre “eutanásia ativa” e “eutanásia passiva”, nos dois casos haverá crime de homicídio (homicídio por ação e homicídio por omissão); nos dois casos poderá ficar caracterizado o “homicídio privilegiado”, nos termos do artigo 121, parágrafo 1º do Código Penal²⁸; e nos dois casos o criminoso, sendo condenado, poderá ser beneficiado por uma diminuição de pena²³,²⁴.
 
@@ -236,7 +237,7 @@ Em alguns países a eutanásia é legalizada, o que, contudo, não acontece no B
 
 Código de Ética Médica, 2010: distanásia
 
-Artigo 41, Parágrafo único: “Nos casos de doença incurável e terminal, deve o médico oferecer todos os cuidados paliativos disponíveis sem empreender ações diagnósticas ou terapêuticas inúteis ou obstinadas, levando sempre em consideração a vontade expressa do paciente ou, na sua impossibilidade, a de seu representante legal³¹.”
+Artigo 41, Parágrafo único: “Nos casos de doença incurável e terminal, deve o médico oferecer todos os cuidados paliativos disponíveis sem empreender ações diagnósticas ou terapêuticas inúteis ou obstinadas, levando sempre em consideração a vontade expressa do paciente ou, na sua impossibilidade, a de seu representante legal³¹.”
 
 A obstinação terapêutica é estimulada pela prática de uma “medicina defensiva”, consistente na adoção de todos os recursos e procedimentos disponíveis, ainda que sabidamente inúteis e desnecessários, muitas vezes com o objetivo de fazer prova de uma boa atuação profissional²³,²⁴.
 
@@ -262,7 +263,7 @@ Artigo 1°: “É permitido ao médico limitar ou suspender procedimentos e trat
 
 Código de Ética Médica, 2010: ortotanásia
 
-PRINCÍPIOS FUNDAMENTAIS – XXII: “Nas situaç̧ões clínicas irreversíveis e terminais, o médico evitará a realização de procedimentos diagnósticos e terapêuticos desnecessários e propiciará aos pacientes sob sua atenção todos os cuidados paliativos apropriados³¹.”
+PRINCÍPIOS FUNDAMENTAIS – XXII: “Nas situaç̧ões clínicas irreversíveis e terminais, o médico evitará a realização de procedimentos diagnósticos e terapêuticos desnecessários e propiciará aos pacientes sob sua atenção todos os cuidados paliativos apropriados³¹.”
 
 Dando o primeiro passo no caminhar em busca de uma solução ética para o enfrentamento da postura médica diante da “terminalidade da vida”, a Resolução CFM n.º1.805/2006³³, que está atualmente em plena vigência, diz respeito à prática da ortotanásia, nada tem a ver com a eutanásia e constitui um alerta contra a distanásia. Além disso, é constitucional, não acarreta violação a nenhum dispositivo legal, não representa apologia ao homicídio nem incentiva a prática de qualquer conduta criminosa ou ilícita e está absolutamente de acordo com a nossa sistemática jurídico-penal. A ortotanásia é um “deixar morrer” atípico, ou seja, não criminoso, quando deixar morrer não é homicídio e não é crime, diante da impossibilidade de se evitar o resultado morte advindo de uma doença terminal e incurável²³,²⁴.
 
@@ -1738,7 +1739,7 @@ Não se aplica.
 
 50 - Herreros B, Palacios G, Pacho E. Limitación del esfuerzo terapéutico. Rev Clin Esp. 2012;212(3):134-40.
 
-51 - Noé-Sebastián E, Moliner-Muñoz B, O'Valle-Rodríguez M, Balmaseda-Serrano R, Colomer-Font C, Navarro-Pérez MD, et al. Del estado vegetativo al estado de vigilia sin respuesta: una revisión histórica. Rev Neurol 2012;55(5):306-13.
+51 - Noé-Sebastián E, Moliner-Muñoz B, O'Valle-Rodríguez M, Balmaseda-Serrano R, Colomer-Font C, Navarro-Pérez MD, et al. Del estado vegetativo al estado de vigilia sin respuesta: una revisión histórica. Rev Neurol 2012;55(5):306-13.
 
 52 - von Wild K, Laureys ST, Gerstenbrand F, Dolce G, Onose G. The Vegetative State – A Syndrome in Search of a Name. Journal of Medicine and Life. 2012;5(1):3‐15.
 
