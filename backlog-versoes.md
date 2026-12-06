@@ -2,6 +2,54 @@
 
 ---
 
+## v1.70.0 — 2026-12-05
+
+**Tipo de alteração:** Onda 6 — quinto lote noturno (46 protocolos e notas técnicas da SES-DF, em duas levas de cinco agentes) e correção do manifesto
+**Autorizado por:** `AUTONOMIA.md` §1 (transcrição nova com conferência palavra a palavra; correção de metadados); tarefa agendada noturna da Onda 6
+**Status:** ativo
+**Exposição de motivos:** seguir a fila do R6-02 (até 50 obras por noite). A caixa de decisões não tinha resposta nova sobre a Onda 6 (TEMAS-ONDA6-L4 e UNICODE-ONDA6-L4 seguem pendentes). A fila de 50 somava 383 mil palavras de PDF, perto do dobro do teto de ~45 mil palavras por agente da v1.69.0; em vez de cortar a fila, a coordenadora rodou duas levas de cinco agentes, cada uma dentro do teto (226 mil e 114 mil palavras).
+
+### Alterações
+- 46 transcrições novas em `10-protocolos-e-notas-tecnicas/` (pasta com 219 documentos), todas aprovadas por `ferramentas/onda6_consolidar.py`; 72 imagens em 24 pastas de `assets/` (10,5 MB). Cerca de 340 mil palavras de PDF.
+  - Primeira leva (22 obras, lote 3): as quatro obras de reserva da noite anterior (R6-0175 hemofilias A e B, R6-0176 indicação de hemocomponentes, R6-0182 antimicrobianos contra Gram-negativos multirresistentes, R6-0185 epilepsia, com o fluxograma R6-0186); nutrição (R6-0187 APLV, R6-0188 sobrepeso e obesidade, R6-0189 atenção domiciliar, R6-0190 desnutrição hospitalar GLIM); odontologia (R6-0192 pacientes oncológicos, R6-0193 laserterapia, R6-0194 hospitalar, R6-0195 odontopediatria, R6-0196 APS, R6-0197 DTM e dor orofacial, R6-0199 pessoas com deficiência, R6-0200 cirurgia oral menor); R6-0201 estrabismo; oncologia (R6-0208 melanoma, R6-0209 pulmão, R6-0210 próstata, R6-0211 sistema nervoso central, R6-0212 colo uterino).
+  - Segunda leva (24 obras): o resto do lote 3 (R6-0213 tratamento do câncer de mama, edição de 2023; R6-0214 detecção precoce do câncer de mama; R6-0215 sorafenibe no hepatocarcinoma; R6-0216 câncer renal; R6-0218 câncer colorretal, edição de 2021; R6-0220 enfisema por deficiência de alfa-1 antitripsina; R6-0221 omalizumabe na asma grave; R6-0223 saúde da criança; R6-0224 deficiência de G6PD; R6-0225 classificação funcional de idosos em uso de álcool e drogas pela CIF, com o fluxograma R6-0226; R6-0227 decanoato de zuclopentixol, com o fluxograma R6-0228; R6-0229 metilfenidato no TDAH; R6-0230 dissulfiram e naltrexona; R6-0233 déficit androgênico do envelhecimento) e as dez primeiras notas do lote 4, da atenção primária (R6-0262 agendamento online nas UBS; R6-0263 acesso aos dados do SISAB; R6-0264 e-SUS Vacinação; R6-0265 e-SUS Território; R6-0267 HIV na APS, com os quadros-resumo de PEP e PrEP R6-0268 e R6-0270; R6-0273 doenças respiratórias na infância; R6-0274 indicador sintético do Previne Brasil; R6-0276 migrantes e refugiados; R6-0278 população em situação de rua; R6-0279 dengue).
+  - O lote 3 (protocolos vigentes em atualização) fica concluído.
+- **Manifesto (`revisoes/ONDA-6-MANIFESTO.tsv`), metadados corrigidos na conferência dos PDFs:** R6-0269 e R6-0271 (PCDT resumidos de PEP e PrEP) e R6-0272 (PCDT do HIV em adultos, Relatório de Recomendação Conitec nº 853) são do Ministério da Saúde, republicados no site: origem trocada para MS e transcrição "fora-federal" (decisão de 01/12/2026). O link do R6-0266 baixou a página 62 do DODF nº 200, de 21/10/2025 (licitações), sem a nota: "fora-link-errado"; a NT 1/2024 DESF entrou pelo R6-0267. O quadro-resumo da PrEP (R6-0270), anexo do R6-0269 no manifesto, passou a anexo do R6-0267, porque cita como fonte a NT 1/2024 DESF.
+- Rastro do lote em `revisoes/onda6-lotes/2026-12-05/` (dez relatórios, `AJUSTES.md`, cópias e diffs dos grupos 3, 6 e 10 e as duas rotinas de revisão do grupo 9).
+- PDFs copiados para a `00-entrada` com o nome-base de cada Markdown (46).
+- Correção da coordenadora no R6-0218: o agente registrou a relação com a edição de 2025 com o tipo `edicao-posterior`, que a skill não prevê (só relações expressas no texto, com os sete tipos da ETAPA 4); a relação saiu de `relacoes` e ficou só nas Observações. A proposta de um tipo para edição posterior sem revogação expressa foi à caixa de decisões (SKILL-RELACAO-EDICAO-L5).
+- `TAXONOMIA.md`: distribuição atualizada para 393 arquivos; propostas novas em aberto (saúde da pessoa com deficiência, neurologia, oftalmologia, com um documento cada) e duas que passam a ter dois ou mais documentos (saúde do homem: R6-0023 e R6-0233; infectologia e antimicrobianos: R6-0181, R6-0035 e R6-0182), levadas à caixa no item TEMAS-ONDA6-L5 (reservado).
+- `INDICE.md`, `README.md`, `REVISAO-CONTROLE.md` e o manifesto atualizados por `onda6_consolidar.py --aplicar`; `ROADMAP-ACERVO.md` (R6-02: 218 de 621 obras).
+
+### Checagens
+- `onda6_consolidar.py`: 46 aprovadas, 0 reprovadas; `--auditar` nos 46 .md: nenhum erro; 4 avisos de parágrafo partido conferidos no PDF pelos agentes e mantidos (intertítulos seguidos de itens do TNM no R6-0213; duas quebras do original no R6-0215).
+- YAML lido sem erro; `temas` só da taxonomia; `alvo` das relações novas todos `null` ou documento existente; os 46 .md em Unicode NFC (pedido feito aos agentes por causa do item UNICODE-ONDA6-L4). `python3 ferramentas/hierarquia.py`: 393 documentos. `python3 ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos conferidos. Nenhum arquivo apagado.
+- SHA-256 dos 55 PDFs trazidos do computador (obras e anexos da fila) conferido contra o manifesto antes da distribuição.
+- Conferência palavra a palavra: 28 obras com zero diferença; nas outras 18, as diferenças estão explicadas nas Observações (chamadas de nota coladas à palavra, "o" de marcador do Word, letras gregas da fonte Symbol, endereços partidos reunidos, cabeçalho de tabela repetido na quebra de página, títulos de anexo que só existem na imagem).
+
+### Lições do lote
+- Duas levas cabem numa noite: a primeira (22 obras, 226 mil palavras) levou 13 a 23 minutos por agente e 2,59 milhões de tokens; a segunda (24 obras, 114 mil palavras, dez notas do SEI curtas) levou 11 a 18 minutos e 2,11 milhões. Total do lote: 4,70 milhões de tokens para 46 obras, contra 3,00 milhões para 14 na v1.69.0 (obras desta noite mais curtas e com menos tabelas refeitas à mão). Para as notas do lote 4, cinco a seis obras por agente parecem confortáveis.
+- O extrator do repositório apaga como número de página uma linha que só tem número e é texto: perdeu "563" (R6-0185), "40" (R6-0210), "1736" (R6-0230), "2001" (R6-0215) e o "2018" de uma fonte (R6-0196). Os agentes restituíram à mão. Vale corrigir na ferramenta (pendência abaixo).
+- Metadado errado no manifesto aparece mais nas notas: título do site diferente do documento (R6-0263: "NT 3/2024 GESSP" no site, NT 3/2023 GEQUALI no arquivo), link para outro arquivo (R6-0266), PCDT federais com origem SES-DF (R6-0269, R6-0271, R6-0272). Conferir a primeira página antes de distribuir evitou trabalho perdido.
+- Capas com o campo da portaria não preenchido ("Portaria SES-DF Nº 0000"): R6-0176, R6-0185 e R6-0200; nomeadas pelo ano do PDF e `publicado: false`, como o critério da v1.64.0.
+- Vigência: a maior parte dos protocolos do lote 3 tem a vigência declarada vencida e ficou "vigente em atualização" pela lista da CPPAS; duas edições anteriores listadas junto com a atual (R6-0213 câncer de mama 2023 × 2026; R6-0218 colorretal 2021 × 2025) ficaram `nao-verificada` (provável revogação tácita, `CONCEITOS.md`); a nota do indicador sintético do Previne Brasil (R6-0274) também, pela revogação do pagamento por desempenho (Portaria GM/MS nº 3.493/2024).
+- Acentos decompostos (NFD) vieram do próprio PDF só no R6-0193 (três palavras); os agentes gravaram tudo em NFC.
+
+### Pendências
+- Leitura visual (Trilha I): R6-0188 (Anexo I, ferramenta dos 5As, p. 41–43, ~900 palavras); R6-0176 (Anexo I, Requisição de Transfusão, p. 43); R6-0192 (Anexo 2, folheto de cuidados bucais na radioterapia e quimioterapia, ~400 palavras); R6-0225 (formulário da CIF, p. 10–11); R6-0279 (Quadro 2, hidratação oral na dengue, ~260 palavras).
+- Ajustes de extrator propostos e não incorporados (rastro em `revisoes/onda6-lotes/2026-12-05/`):
+  - grupo 3, `onda6_word_g3_continuacao_lista.py` (continuação de item com recuo pendente; margem direita por página; linha em negrito abaixo de título): testado pela coordenadora em quatro obras de outros grupos deste lote (R6-0182, R6-0197, R6-0209, R6-0212): conferência palavra a palavra igual nas quatro e de 5 a 9 parágrafos partidos a menos em cada, mas no R6-0182 uniu duas referências ("…Article 2928. 23.Rai J…", item numerado sem espaço depois do ponto). Fica de fora até tratar esse caso e testar em obras de lotes anteriores.
+  - grupo 6, `onda6_sei_g6_wk.py` (PDF do SEI pelo wkhtmltopdf: espaço gravado como trecho, ligaduras da Calibri exportadas como "0", "N", "W" e ";", numeração de item até 3 dígitos, margens por página): usado só no R6-0273; precisa de teste em outras notas wkhtmltopdf.
+  - grupo 10, `onda6_word_g10.py` (opção `--lead-fator`; chamada de nota no fim do parágrafo não impede o fechamento): usado no R6-0215 e no R6-0224, sem teste em outras obras.
+  - grupo 9: duas rotinas de revisão (conferência com documento-mãe e anexos; grade da escala BPRS-A), guardadas no rastro.
+  - novo: não apagar como número de página a linha só com número quando ela continua uma referência ou um parágrafo.
+  - Somam-se aos pendentes das v1.56.0, v1.60.0, v1.64.0 e v1.69.0.
+- Manifesto: R6-0768 parece outra cópia da NT 1/2023 GASPVP (migrantes), já transcrita pelo R6-0276 (a fila deve pegá-la pela chave da nota); a NT 3/2024 GESSP do site não foi baixada (o link do R6-0263 traz a NT 3/2023 GEQUALI); o R6-0223 ("Atenção à Saúde da Criança e Fluxogramas") não traz fluxograma no PDF; o R6-0175 cita Anexos I a X que não estão no PDF publicado.
+- Inconsistências do original registradas nas Observações, para as áreas técnicas: remissões a quadros, tabelas e itens errados (R6-0182, R6-0188, R6-0192, R6-0195, R6-0267, R6-0279); referências repetidas ou trocadas (R6-0190, R6-0201, R6-0214, R6-0215, R6-0227); Anexo 6 do R6-0189 reproduz a Portaria SES-DF nº 478/2017 do PTNED, que o R6-0187 (2024) diz regulada hoje pela Portaria nº 374/2023; texto de outro protocolo no glossário do câncer de pulmão (R6-0209).
+- Propostas de tema (TEMAS-ONDA6-L5, reservado) e tipo de relação para edição posterior (SKILL-RELACAO-EDICAO-L5, reservado).
+
+---
+
 ## v1.69.0 — 2026-12-04
 
 **Tipo de alteração:** Onda 6 — quarto lote noturno (14 protocolos da SES-DF, entre eles as sete obras devolvidas das noites anteriores) e correção da fila

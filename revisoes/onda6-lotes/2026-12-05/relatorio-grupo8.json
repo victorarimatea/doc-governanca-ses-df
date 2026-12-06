@@ -1,0 +1,201 @@
+[
+ {
+  "id": "R6-0221",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2013-OMALIZUMABE-ASMA-GRAVE-DIFICIL-CONTROLE.md",
+  "titulo_curto": "Omalizumabe na Asma Grave e de Difícil Controle",
+  "linhas": 808,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "assistencia-farmaceutica",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": "2016-01-03",
+  "pdf_bytes": 432102,
+  "pdf_sha256": "ed2d3b2219f32019ab9a1fac8c644d9a7932d085e205916fde10332bca9dc052",
+  "palavras_pdf": 8618,
+  "faltando": 1,
+  "sobrando": 1,
+  "explicacao_diferencas": "'β2' na transcrição contra '2' no PDF: o β é caractere da fonte Symbol sem código Unicode próprio (U+F062), que não conta como letra no texto do PDF; restituído pela imagem da página 7. PDF sem o rodapé 'Comissão Permanente… - CPPAS Página N' (21 linhas). Texto lido das duas imagens (Quadro 01 e fluxograma) fora da conferência.",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Obra distinta do protocolo de omalizumabe na urticária crônica espontânea (PROTOCOLO-SESDF-2024-OMALIZUMABE-URTICARIA-CRONICA-ESPONTANEA), que já está no acervo.",
+   "Nome com o ano da portaria de aprovação (Portaria SES-DF nº 335, de 30/12/2013), conforme a regra das instruções da Onda 6; o PDF foi regravado pelo PDFium em 04/04/2024.",
+   "Tabelas 1, 2 e 4 de doses montadas à mão a partir da página e relidas dose a dose contra a imagem ampliada (p. 9 e 10); Tabela 1 continuada na p. 10 unida; cabeçalho de duas linhas ('Peso (Kg)' sobre as faixas) reduzido a uma; texto escrito sobre as áreas sombreadas posto na primeira célula da área, com travessão editorial.",
+   "Asteriscos usados como marcador no item 5 convertidos em listas aninhadas (três níveis), seguindo o recuo do original.",
+   "Quadro 01 (tabela em imagem das Diretrizes da SBPT 2012) e fluxograma guardados e transcritos por leitura visual; o quadro em tabela com rótulos editoriais ('Etapas 1 a 5', 'Nota do quadro', descrição das setas).",
+   "Termo de Consentimento (item 13) com uma linha por campo e os traços '____' com o comprimento do PDF (contam como palavras na conferência).",
+   "Nota de rodapé da página 1 mantida no fim do trecho da página, em <sub>."
+  ],
+  "erros": [
+   "Extrator apagou quatro caracteres da fonte Symbol (β, ≥ duas vezes, ≤) no item 5; restituídos pela imagem da página 7.",
+   "Extrator partiu parágrafos em linha cheia terminada em ponto (Introdução, 2.1, 8.3.2, 8.3.3, 8.4); reunidos conferindo o recuo na imagem.",
+   "Extrator colou títulos sem espaço ao parágrafo seguinte (8.2, 8.3.1, 8.3.2, 8.4) e um item de lista ao parágrafo 'Kulus e cols.'; separados.",
+   "Detector de tabelas partiu as colunas das Tabelas 1, 2 e 4 e perdeu o texto 'Administração a cada 2 semanas – Veja tabela 1' da Tabela 2; tabelas refeitas à mão.",
+   "Itens da lista de bases de dados (1.1) e referências partidos em parágrafos; reunidos."
+  ],
+  "inconsistencias": [
+   "O PROTOCOLO-SESDF-2014-OXICODONA-DOR-CRONICA-MODERADA-INTENSA, aprovado pela mesma Portaria SES-DF nº 335, de 30/12/2013, foi nomeado com o ano do DODF (2014); este segue a regra do ano da portaria (2013). A coordenação pode querer uniformizar.",
+   "Metadados do PDF sem título nem autor, regravado pelo PDFium em 04/04/2024; o texto declara 'Última retificação julho de 2013'.",
+   "O original pula da Tabela 2 para a 'Tabela 4' (não há Tabela 3); a referência 9 está emendada na 10 ('1986;41:833–10) Crane J…').",
+   "Vigência declarada (03/01/2014 a 03/01/2016) vencida há quase 11 anos; listado pela CPPAS como vigente em atualização (manifesto, grupo PU)."
+  ]
+ },
+ {
+  "id": "R6-0218",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2021-CANCER-COLORRETAL-PREVENCAO-RASTREAMENTO.md",
+  "titulo_curto": "Câncer Colorretal — Prevenção e Rastreamento (edição de 2021)",
+  "linhas": 426,
+  "temas": [
+   "atencao-oncologica",
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 528631,
+  "pdf_sha256": "aad7636daed3da85f8328c858fa03afb0bf2fd6b00f5f1b24688e0f11c5fb76d",
+  "palavras_pdf": 3128,
+  "faltando": 1,
+  "sobrando": 2,
+  "explicacao_diferencas": "No PDF, 'MODERADO' (negrito) e a chamada de nota '3' saem colados ('MODERADO3'); na transcrição ficaram '**RISCO MODERADO**³' (falta 'moderado3', sobram 'moderado' e '3'). PDF sem o rodapé (13 linhas) e sem os 3 'o' de marcador de segundo nível; texto lido do fluxograma fora da conferência.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Transcrita como obra própria (decisão da v1.69.0): edição de 2021 (Portaria SES-DF nº 1123, de 05/11/2021) do protocolo cuja edição atual (2025, R6-0055) está no acervo; nenhum trecho combinado.",
+   "Vigência 'nao-verificada' (CONCEITOS.md, provável revogação tácita): a edição de 2025 não diz que substitui nem cita a de 2021, e a CPPAS lista as duas (2025 entre os vigentes; 2021 entre os vigentes em atualização, sem data). Explicado no status_documental e nas Observações.",
+   "Relação com a edição atual registrada com o tipo novo 'edicao-posterior' (alvo PROTOCOLO-SESDF-2025-CANCER-COLORRETAL-PREVENCAO-RASTREAMENTO), porque o acervo não tinha tipo para edição posterior sem revogação expressa e 'revogada-por' afirmaria uma revogação que o texto não faz. Proposta: incluir 'edicao-posterior' / 'edicao-anterior' na lista de tipos de relacoes da skill (ETAPA 4) — decisão da coordenação/Victor.",
+   "Subtítulos dos anexos como texto em negrito, como na edição de 2025 do acervo; sequências de chamadas de nota separadas por espaço, como no PDF."
+  ],
+  "erros": [
+   "Extrator juntou chamadas de nota vizinhas num só número ('²³⁴', '⁹¹⁰¹¹'); separadas.",
+   "Marcador de lista da fonte Symbol (U+F02D) deixado como caractere no começo dos itens da lista de hospitais; convertido em '- '.",
+   "Itens da lista de regiões e referências partidos em parágrafos; CID-10 K63.5 colado a C18; códigos SIGTAP/SISREG colados; corrigidos."
+  ],
+  "inconsistencias": [
+   "A CPPAS lista ao mesmo tempo a edição de 2021 (vigentes em atualização) e a de 2025 (vigentes); nenhuma das duas fala da outra.",
+   "Metadados do PDF com título 'TOPICOS:' e autor 'PC', gravado pelo iLovePDF em 18/11/2021, mesmo dia do DODF nº 215."
+  ]
+ },
+ {
+  "id": "R6-0216",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2019-CANCER-RENAL.md",
+  "titulo_curto": "Câncer Renal",
+  "linhas": 449,
+  "temas": [
+   "atencao-oncologica",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 331690,
+  "pdf_sha256": "fc6a8045eba45f631de9796a0ffb14b3f74408022166b69862de9625b130b871",
+  "palavras_pdf": 4642,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença (PDF sem os 14 rodapés, inclusive o da p. 8 com 'Permaente' e o da p. 11 com travessão, retirados à mão).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Item 'Pacientes com risco baixo…' e o parágrafo seguinte, repetidos no original (fim da p. 8 e começo da p. 9), mantidos duas vezes.",
+   "'PAZOPANIBE COMPRIMIDO 400 MG' rebaixado de título (###) a texto em negrito.",
+   "Tabela 1 refeita com as vias de acesso da mesma célula unidas por <br>.",
+   "Referência 32 sem espaços no PDF e na página ('32.EscudierB,PluzanskaA,…') mantida como está, só separada da 31."
+  ],
+  "erros": [
+   "Extrator não reconheceu dois rodapés (p. 8, 'Comissão Permaente…'; p. 11, '– CPPAS' com travessão) e os deixou no corpo; retirados à mão e descontados do PDF na conferência.",
+   "Extrator colou o estadiamento TNM, os estádios, os fatores prognósticos, a CID-10 e rótulos ao parágrafo seguinte; separados.",
+   "Chamadas de nota coladas a número anterior ('Tabela 1³⁸', 'internacional³⁹'); separadas por espaço, como no PDF."
+  ],
+  "inconsistencias": [
+   "Metadados do PDF com título 'TOPICOS:' e autor 'PC'; o rodapé da p. 8 tem 'Permaente' e o da p. 14 está truncado ('…SES-DF -').",
+   "Protocolo sem prazo de vigência; listado pela CPPAS como vigente em atualização sem data (manifesto, grupo PU)."
+  ]
+ },
+ {
+  "id": "R6-0233",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-DEFICIT-ANDROGENICO-ENVELHECIMENTO-MASCULINO.md",
+  "titulo_curto": "Déficit Androgênico do Envelhecimento Masculino",
+  "linhas": 297,
+  "temas": [
+   "atencao-ambulatorial-especializada",
+   "assistencia-farmaceutica",
+   "doencas-cronicas-nao-transmissiveis"
+  ],
+  "vigencia_fim_declarada": "2025-10-24",
+  "pdf_bytes": 454544,
+  "pdf_sha256": "77bedb9da01e8b2a28afe5defc1831afb7a1c290fe58bac887a50dd16fb44eac",
+  "palavras_pdf": 2303,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença (PDF sem o rodapé, 7 linhas).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "saude-do-homem (atenção à saúde do homem: andrologia, hipogonadismo, disfunção erétil); nenhum tema da taxonomia v2.1 cobre o assunto — usados atencao-ambulatorial-especializada, assistencia-farmaceutica e doencas-cronicas-nao-transmissiveis; o PROTOCOLO-SESDF-2024-TERAPIA-ORAL-DISFUNCAO-ERETIL também caberia"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Linhas do cabeçalho da capa mantidas como estão quebradas no original ('…SAÚDE COMISSÃO' / 'PERMANENTE DE PROTOCOLOS…').",
+   "Linhas de assinatura do Termo são traços desenhados, sem texto; ficaram só os rótulos."
+  ],
+  "erros": [
+   "Extrator colou os dois códigos da CID-10 e deixou referências partidas em parágrafos; corrigido."
+  ],
+  "inconsistencias": [
+   "O item 13 fala em avaliação 'a partir do terceiro trimestre de 2021', anterior à portaria de 2023 (texto herdado de versão anterior).",
+   "Vigência declarada (24/10/2023 a 24/10/2025) vencida; listado pela CPPAS como vigente em atualização (manifesto, grupo PU)."
+  ]
+ },
+ {
+  "id": "R6-0229",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2017-METILFENIDATO-TDAH.md",
+  "titulo_curto": "Dispensação do Metilfenidato no TDAH",
+  "linhas": 399,
+  "temas": [
+   "saude-mental",
+   "assistencia-farmaceutica",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 252665,
+  "pdf_sha256": "b6a8dcd1bd3016205a7edfed6a0b73e8bdc722dd09808f13a35483dec438be94",
+  "palavras_pdf": 2641,
+  "faltando": 6,
+  "sobrando": 3,
+  "explicacao_diferencas": "Na referência 11, três quebras de linha dentro do endereço (sem hífen) reunidas sem espaço: faltam as partes 'evidencexpe'+'rt', 'evidence'+'xpert', 'Sear'+'chTerm' (6) e sobram 'evidencexpert' (2) e 'SearchTerm' (1). PDF sem o rodapé (10 linhas); texto lido do fluxograma fora da conferência.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome com o ano da portaria de aprovação (Portaria SES-DF nº 107, de 07/03/2017), embora o PDF seja a 'atualização novembro 2019' (metadados); explicado no status_documental e nas Observações.",
+   "Chamadas de nota entre parênteses em sobrescrito mantidas como texto comum entre parênteses.",
+   "Referência 7, truncada no original ('information http://…'), mantida como está.",
+   "unidade_emissora 'SES/SAIS/COASIS/DISSAM' pela área da capa ('DISSAM/COASIS/SAIS')."
+  ],
+  "erros": [
+   "Extrator colou a CID-10 e 'Contexto cultural' ao parágrafo seguinte, partiu os títulos 4 e 15.2 e um item de lista; corrigido."
+  ],
+  "inconsistencias": [
+   "PDF intitulado 'Protocolo do Metilfenidato no TDAH - atualização novembro 2019' (gerado em 12/11/2019), mas a capa cita só a Portaria SES-DF nº 107/2017; não se sabe se a atualização foi aprovada por outra portaria.",
+   "Texto usa 'DSM-V' e 'DSM-5' no mesmo item.",
+   "Protocolo sem prazo de vigência; listado pela CPPAS como vigente em atualização sem data (manifesto, grupo PU)."
+  ]
+ }
+]

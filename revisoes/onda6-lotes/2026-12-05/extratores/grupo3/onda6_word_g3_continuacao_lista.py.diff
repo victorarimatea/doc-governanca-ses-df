@@ -1,0 +1,54 @@
+--- ferramentas/onda6_word.py
++++ grupo3/onda6_word_g3_continuacao_lista.py
+@@ -452,6 +452,14 @@
+     xs = [b[3]['x0'] for b in blocks if b[2] == 'line']
+     margin = statistics.mode([round(x) for x in xs]) if xs else 60
+     rmax = max([b[3]['x1'] for b in blocks if b[2] == 'line'] or [W - 60])
++    # (g3) margem direita por página: a mais frequente entre as linhas longas da página (o máximo
++    rmax_doc = rmax
++    # do documento inteiro é puxado por endereços que passam da margem e por páginas na horizontal)
++    _rx = defaultdict(list)
++    for b in blocks:
++        if b[2] == 'line' and b[3]['x1'] - b[3]['x0'] > 0.5 * W:
++            _rx[b[0]].append(round(b[3]['x1']))
++    rmax_pg = {k: sorted(v)[int(len(v) * 0.75)] for k, v in _rx.items() if len(v) >= 3}
+     gaps = []
+     lastl = None
+     for b in blocks:
+@@ -523,6 +531,7 @@
+                 s += f"\n\n![Figura da página {x['page']}]({x['link']})\n\n_Texto da figura:_ [LEITURA VISUAL PENDENTE]"
+             md.append(s); prevl = None; continue
+         t = x['text']
++        rmax = rmax_pg.get(pg, rmax_doc)
+         if x.get('_omarc'):
+             MARCADORES_O[0] += 1
+         m = SUM.match(t)
+@@ -538,7 +547,14 @@
+                 md[-1] += ' ' + t
+             else:
+                 md.append(f'{heading} {t}')
+-            x['_h'] = heading; prevl = x; continue
++            x['_h'] = heading; x['_pg'] = pg; prevl = x; continue
++        # (g3) continuação de título partido em duas linhas: linha em negrito logo abaixo de um título
++        # que chegou à margem direita, no mesmo tamanho e sem espaço maior
++        if (not in_cover and para is None and md and md[-1].startswith('#') and prevl is not None and prevl.get('_h')
++                and x['bold'] and pg == prevl.get('_pg', pg) and 0 < x['base'] - prevl['base'] < lead * 1.6
++                and prevl['x1'] > rmax - 60 and abs(x['size'] - prevl['size']) < 1 and BUL.match(t) is None):
++            md[-1] += ' ' + t
++            x['_h'] = prevl['_h']; x['_pg'] = pg; prevl = x; continue
+         new = para is None or prevl is None
+         if in_cover:
+             new = not cover_join(prevl, x)
+@@ -554,6 +570,12 @@
+                 # começa por minúscula, sem espaço maior e o anterior não fechou a frase (v1.66.0)
+                 if (new and gap <= lead * 1.6 and t[:1].islower() and BUL.match(t) is None
+                         and abs(x['size'] - prevl['size']) < 2 and re.search(r'[.:;!?]$', prev_text) is None):
++                    new = False
++                # (g3) continuação de item de lista com recuo pendente (texto alinhado ao texto do item,
++                # à direita do marcador): o item não fechou a frase e a linha não é marcador nem número
++                if (new and gap <= lead * 1.6 and BUL.match(t) is None and para.startswith(('- ', '  - '))
++                        and abs(x['size'] - prevl['size']) < 2 and re.search(r'[.:;!?]$', prev_text) is None
++                        and abs(x['x0'] - prevl['x0']) < 30):
+                     new = False
+             else:  # quebra de página
+                 new = (BUL.match(t) is not None or re.search(r'[.:;!?]$', prev_text) is not None

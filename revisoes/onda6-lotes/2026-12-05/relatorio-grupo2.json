@@ -1,0 +1,211 @@
+[
+ {
+  "id": "R6-0175",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2019-ATENCAO-INTEGRAL-HEMOFILIAS-A-E-B.md",
+  "titulo_curto": "Protocolo de Atenção Integral às Pessoas com Hemofilias A e B",
+  "linhas": 1284,
+  "temas": [
+   "hematologia-e-hemoterapia",
+   "assistencia-farmaceutica",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1079013,
+  "pdf_sha256": "7523f7108a846be69378d849f2f989459888e458f62c06925d0efbf673aacc6c",
+  "palavras_pdf": 14495,
+  "faltando": 37,
+  "sobrando": 10,
+  "explicacao_diferencas": "32 \"o\" de marcador de segundo nível do Word (Courier) retirados pelo extrator (não são palavra); letras gregas escritas no lugar dos caracteres da fonte Symbol, que o texto do PDF não conta: \"Δ\" (5 sobrando), \"α\" (1), \"μg\" (3 sobrando = 3 \"g\" faltando); \"2nd\" (ref. 5) = \"2\" + sobrescrito \"nd\".",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extração com ferramentas/onda6_word.py (sem --grade, sem cópia ajustada), revisão manual página a página contra as 46 páginas.",
+   "Tabela X (páginas 21-22) refeita como uma só tabela de 4 colunas, com as subcolunas \"UI/dL\" e \"(%)\" do fator VIII escritas no cabeçalho e Inicial/Manutenção e os prazos separados por <br>.",
+   "Perguntas 1 a 9 do termo de consentimento (item 12) em negrito, e não como títulos ###, para não ficarem no mesmo nível dos itens 1-14; cabeçalho do termo com um campo por parágrafo e linhas de preenchimento como \\_\\_\\_; testemunhas em tabela.",
+   "Subitens 6.1-6.4 e 7.1-7.4 (sublinhados, sem negrito) mantidos como parágrafos; \"8.3.1. Indicações\" (itálico, numeração repetida) como parágrafo em itálico.",
+   "Caracteres da fonte Symbol escritos como letras gregas (Δ, α, μ); frações (reaproveitamento e clearance) com numerador e denominador separados por <br>.",
+   "Item de lista vazio (marcador \"·\" sem texto, página 19) retirado.",
+   "Temas: hematologia-e-hemoterapia (principal, regra da taxonomia v2.1 para sangue), assistencia-farmaceutica (dispensação domiciliar de fatores) e atencao-ambulatorial-especializada (ambulatório da FHB)."
+  ],
+  "erros": [
+   "Extrator juntava ao parágrafo seguinte mais de quarenta intertítulos e rótulos (ATENDIMENTO AMBULATORIAL/HOSPITALAR, Estágio B/C, Pré/Pós-operatório, Hematúria etc.): separados à mão.",
+   "Extrator partia a Tabela X em duas e criava linha de subcabeçalho; refeita.",
+   "Extrator marcava como ### as perguntas numeradas do termo e juntava \"TERMO DE CONSENTIMENTO\" à pergunta 1; corrigido.",
+   "Terceiro nível da lista de hospitais de referência (marcador ▪) saía no primeiro nível; corrigido para \"    - \".",
+   "Referência 10 (\"10 - BRASIL\", com espaço antes do hífen) colada à 9; separada.",
+   "Chamada de nota \"MS 4\" colada pelo extrator (\"MS⁴\", 2 vezes): espaço restituído como no texto do PDF."
+  ],
+  "inconsistencias": [
+   "Manifesto sem período de vigência para R6-0175 (lista \"vigentes em atualização\" da CPPAS); vigência registrada a partir do DODF nº 17, de 24/01/2019.",
+   "O texto remete aos Anexos I a X (formulário de exames, planilha de infusão, avaliações multiprofissionais, Hemophilia joint health score), que não estão no PDF publicado nem no manifesto como anexos à parte.",
+   "Metadados do PDF: gravado pelo ilovepdf.com em 14/02/2019, depois da portaria (15/01/2019) e do DODF (24/01/2019).",
+   "\"Tabela X\" sem número (em vermelho no original) entre tabelas numeradas 6, 7 e 8; nota da Tabela 8 com \"FVIIar\" e texto alternando \"FVIIa\" e \"FVIIar\"."
+  ]
+ },
+ {
+  "id": "R6-0195",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-ODONTOPEDIATRIA.md",
+  "titulo_curto": "Protocolo Odontopediatria",
+  "linhas": 925,
+  "temas": [
+   "saude-bucal",
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": "2025-10-24",
+  "pdf_bytes": 738424,
+  "pdf_sha256": "d523c07189db2f9af056df50891df1ab9bf2867697fd5f956f1c103c4c42bfb3",
+  "palavras_pdf": 11020,
+  "faltando": 20,
+  "sobrando": 2,
+  "explicacao_diferencas": "14 palavras do rodapé da página 23 (invadido pela tabela, não retirado pelo extrator), retiradas à mão; 2 \"o\" de marcador de segundo nível do Word na célula da nistatina; endereços partidos no fim da linha reunidos: \"numeroRegist\"+\"ro\" = \"numeroRegistro\" e \"CE\"+\"FALEXINA\" = \"CEFALEXINA\".",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extração com ferramentas/onda6_word.py (sem cópia ajustada), revisão manual contra as 40 páginas.",
+   "Tabela de achados dos traumatismos (p. 10-13) e de tratamento (p. 23-26) refeitas cada uma como uma só tabela de 3 colunas; marcadores U+F0B7 nas células escritos como \"- \" e itens separados por <br>.",
+   "Na página 23 a célula da tabela passa sob o rodapé: as palavras \"restaurado com resinas\", escondidas pelo rodapé, mantidas na célula (a frase continua em \"compostas\" na p. 24).",
+   "Tabela do esquema de administração: \"FÁRMACOS\" (linha mesclada) como cabeçalho e rótulos em negrito como 1ª linha; célula da nistatina reunida entre as páginas 31 e 32 (o extrator criava uma tabela de uma linha por linha de texto); itens de 2º nível com recuo &emsp;- .",
+   "Lista do 8.2.1 com dois níveis (- e   - ) e parágrafos explicativos dentro do subitem; lista de medicamentos do 8.3.1 com item em negrito e linhas de dados separadas por <br>.",
+   "Endereços da ANVISA partidos no fim da linha (numeroRegistro, CEFALEXINA) reunidos.",
+   "Cópias visíveis do texto do rodapé no meio das referências 19 e 41 (p. 36 e 38) mantidas, por estarem visíveis no original.",
+   "Temas: saude-bucal (principal), saude-da-crianca-e-do-adolescente e atencao-primaria-a-saude (atendimento na UBS)."
+  ],
+  "erros": [
+   "Extrator unia dez parágrafos ao anterior quando a linha com recuo vinha depois de chamada de nota sobrescrita; separados (verificação pelo recuo da primeira linha no PDF).",
+   "Extrator não retirou o rodapé da página 23 (tabela por cima) e o embaralhou com o texto escondido da célula (\"de Aretesntaçuãroa àd oS caoúmde...\"); corrigido à mão.",
+   "Extrator juntava os grupos da lista de CID-10 ao último código do grupo anterior; separados em negrito.",
+   "Extrator jogava a linha AVULSÃO da tabela de achados para fora da tabela (item de lista e título ###); reposta.",
+   "Primeira tentativa de reconstrução da tabela de tratamento duplicou um trecho por índice errado; refeita a partir da cópia anterior à edição e conferida (conferência final 20/2, explicadas)."
+  ],
+  "inconsistencias": [
+   "A tabela de administração manda ver a \"Tabela 2\" para a azitromicina e a \"Tabela 3\" para a cefalexina, mas as legendas numeram ao contrário (Tabela 2 = cefalexina, Tabela 3 = azitromicina).",
+   "Item 5 cita a Nota Técnica SEI-GDF nº 5/2018 e item 13 a nº 4/2018 (ambas GEO); o texto chama o termo de \"Termo de Consentimento Livre e Esclarecido – item 12, anexo I\" e o anexo se intitula \"Anexo 1 - Termo de Esclarecimento de Responsabilidade em Odontopediatria\".",
+   "Vigência declarada pela CPPAS (24/10/2023 a 24/10/2025) vencida; listado como vigente em atualização."
+  ]
+ },
+ {
+  "id": "R6-0193",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2024-LASERTERAPIA-BAIXA-POTENCIA-ODONTOLOGIA.md",
+  "titulo_curto": "Protocolo de Laserterapia de Baixa Potência em Odontologia",
+  "linhas": 647,
+  "temas": [
+   "saude-bucal",
+   "atencao-ambulatorial-especializada",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": "2026-06-18",
+  "pdf_bytes": 514446,
+  "pdf_sha256": "2d1ef25433c75c642b51ba68858ff9c5d368f74a892eff5e7428122ddd574b82",
+  "palavras_pdf": 6646,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença (sublinhados das linhas de preenchimento do TER não contados).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extração com ferramentas/onda6_word.py (sem cópia ajustada), revisão manual contra as 22 páginas.",
+   "Anexo 1 (TER) refeito a partir da página, um parágrafo por parágrafo do original, linhas de preenchimento como \\_\\_\\_ e legendas de assinatura depois de <br>; título \"### Anexo 1 — Termo de Esclarecimento e Responsabilidade – TER\".",
+   "Lista de CID do item 4 com um código por parágrafo; rótulos em negrito do item 8 mantidos em negrito.",
+   "Chamada \"3,17\" do 8.2.14 separada da palavra por espaço, como no texto do PDF.",
+   "Temas: saude-bucal (principal), atencao-ambulatorial-especializada (CEO/Estomatologia) e atencao-primaria-a-saude (diagnóstico e encaminhamento na UBS)."
+  ],
+  "erros": [
+   "Item \"Preenchimento e assinatura do Termo... – TER (Anexo 1);\" partido em dois parágrafos nas 23 condutas (a 2ª linha começa por travessão, lido como marcador); reunido.",
+   "Títulos 8.2.3, 8.2.7, 8.2.8 e 8.2.14 partidos (a 2ª linha virava título ###); reunidos.",
+   "A ferramenta de reunião de referências engoliu o Anexo 1 na 1ª passada (lia até o próximo título); anexo refeito e a ferramenta ganhou marcador de fim.",
+   "Três palavras do extrator com acento decomposto (NFD: \"vibração\", \"queimação\", \"Aplicação\"); arquivo gravado em NFC."
+  ],
+  "inconsistencias": [
+   "Vigência declarada pela CPPAS (18/06/2024 a 18/06/2026) vencida; listado como vigente em atualização.",
+   "Numeração dos pontos de aplicação na ATM (8.2.4) pula do 3º para o 5º ponto; \"100 nW\" (8.2.14) no original."
+  ]
+ },
+ {
+  "id": "R6-0209",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-TRATAMENTO-CANCER-DE-PULMAO.md",
+  "titulo_curto": "Protocolo de Tratamento do Câncer de Pulmão",
+  "linhas": 538,
+  "temas": [
+   "atencao-oncologica",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "2025-10-24",
+  "pdf_bytes": 409111,
+  "pdf_sha256": "3cf142da34d74677baa7e078286f24e3fe7f9af91976116476935a43eb7fbc74",
+  "palavras_pdf": 6699,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença (o extrator dava 6/2 por chamadas de nota \"⁴⁹e⁵⁰\" e \"⁵⁶e⁵⁷\" sem espaço; corrigidas).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extração com ferramentas/onda6_word.py (sem cópia ajustada), revisão manual contra as 18 páginas.",
+   "Tabela I (grupamento por estádios), sem linha de cabeçalho no original, com cabeçalho vazio.",
+   "Intertítulos em negrito em parágrafo próprio e em negrito; linhas em caixa alta sem negrito (ESTADIAMENTO, CIRURGIA, RADIOTERAPIA...) em parágrafo próprio, sem negrito.",
+   "Frase solta \"(c) O escore de Gleason...\" (próstata) no glossário do estadiamento mantida, por estar no original.",
+   "Temas: atencao-oncologica (principal) e assistencia-farmaceutica (REME e esquemas de quimioterapia)."
+  ],
+  "erros": [
+   "Lista de referências com recuo pendente partida e com referências coladas (8 casos); refeita na sequência 1-64.",
+   "Extrator juntava intertítulos ao parágrafo seguinte e partia o glossário na quebra de página; corrigido."
+  ],
+  "inconsistencias": [
+   "Vigência declarada pela CPPAS (24/10/2023 a 24/10/2025) vencida; listado como vigente em atualização.",
+   "Glossário do estadiamento de pulmão traz frase sobre o escore de Gleason (próstata); \"CÉLULAR NÃO PEQUENAS\" e \"NÃO CÉLULAS PEQUENAS\" nos intertítulos."
+  ]
+ },
+ {
+  "id": "R6-0211",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-TRATAMENTO-NEOPLASIAS-SISTEMA-NERVOSO-CENTRAL.md",
+  "titulo_curto": "Protocolo de Tratamento das Neoplasias do Sistema Nervoso Central",
+  "linhas": 373,
+  "temas": [
+   "atencao-oncologica",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "2025-10-24",
+  "pdf_bytes": 421722,
+  "pdf_sha256": "c84fc1848818e267f0b3e2798358d0686ab6ddd9127a66d8e9b337addb214395",
+  "palavras_pdf": 3755,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extração com ferramentas/onda6_word.py (sem cópia ajustada), revisão manual contra as 12 páginas.",
+   "Tabela 1 com o cabeçalho mesclado \"Grau do tumor\" escrito na 1ª coluna de grau (\"Grau do tumor<br>I\"); Tabela 2 com as linhas de cada célula reunidas.",
+   "Palavras coladas no próprio texto do PDF (\"têmaumentado\", \"peloestudo\" etc.) mantidas, como nas transcrições anteriores da Onda 6.",
+   "Temas: atencao-oncologica (principal) e assistencia-farmaceutica (temozolomida e locais de dispensação)."
+  ],
+  "erros": [
+   "Lista de referências com recuo pendente partida em parágrafos e com referências coladas; refeita na sequência 1-30.",
+   "Extrator juntava \"Estadiamento e Classificações Funcionais\", \"FLUXOGRAMA\" e \"Glioblastoma multiforme recém diagnosticado\" ao parágrafo seguinte e criava linha vazia na Tabela 1; corrigido."
+  ],
+  "inconsistencias": [
+   "Vigência declarada pela CPPAS (24/10/2023 a 24/10/2025) vencida; listado como vigente em atualização.",
+   "Item \"FLUXOGRAMA\" sem fluxograma desenhado no PDF, só texto."
+  ]
+ }
+]

@@ -1,0 +1,38 @@
+--- ferramentas/onda6_word.py
++++ grupo10/onda6_word_g10.py
+@@ -1,5 +1,6 @@
+ #!/usr/bin/env python3
+-"""Extrator de protocolos e manuais da CPPAS/SES-DF gerados pelo Word (Onda 6, §WORD da skill).
++"""[Cópia ajustada do grupo 10, lote 2026-12-05: opção --lead-fator e chamada de nota final ignorada ao ver se o parágrafo fechou.]
++Extrator de protocolos e manuais da CPPAS/SES-DF gerados pelo Word (Onda 6, §WORD da skill).
+ 
+ Uso:
+     python3 ferramentas/onda6_word.py <arquivo.pdf> <saida_corpo.md> [--id ID_DOCUMENTO] [--assets DIR] [--grade]
+@@ -316,6 +317,8 @@
+     did = sys.argv[sys.argv.index('--id') + 1] if '--id' in sys.argv else None
+     adir = sys.argv[sys.argv.index('--assets') + 1] if '--assets' in sys.argv else None
+     grade = '--grade' in sys.argv  # tabelas pela grade de traços, ignorando sombreamento
++    # (ajuste g10) fator do espaço entre linhas que abre parágrafo (padrão do repositório: 1.6)
++    LF = float(sys.argv[sys.argv.index('--lead-fator') + 1]) if '--lead-fator' in sys.argv else 1.6
+     doc = pymupdf.open(pdf)
+     W, H = doc[0].rect.width, doc[0].rect.height
+     allpages = [lines_of(p) for p in doc]
+@@ -545,14 +548,16 @@
+         elif not new:
+             gap = x['base'] - prevl['base'] if pg == prevl.get('_pg', pg) else None
+             prev_text = para.rstrip()
++            # (ajuste g10) chamada de nota sobrescrita no fim não esconde a pontuação final (".¹⁰" fecha)
++            prev_text = re.sub(r'[\u00b9\u00b2\u00b3\u2070-\u2079\u207b,]+$', '', prev_text)
+             if gap is not None:
+-                new = (gap > lead * 1.6 or (x.get('bold_start') and prevl.get('bold_start') and prevl['x1'] < rmax - 40) or x['x0'] > margin + 8 and x['x0'] - prevl['x0'] > 4
++                new = (gap > lead * LF or (x.get('bold_start') and prevl.get('bold_start') and prevl['x1'] < rmax - 40) or x['x0'] > margin + 8 and x['x0'] - prevl['x0'] > 4
+                        or BUL.match(t) is not None
+                        or (prevl['x1'] < rmax - 40 and re.search(r'[.:;!?]$', prev_text))
+                        or abs(x['size'] - prevl['size']) >= 2)
+                 # recuo pendente (continuação de item numerado ou de lista alinhada ao texto do item):
+                 # começa por minúscula, sem espaço maior e o anterior não fechou a frase (v1.66.0)
+-                if (new and gap <= lead * 1.6 and t[:1].islower() and BUL.match(t) is None
++                if (new and gap <= lead * LF and t[:1].islower() and BUL.match(t) is None
+                         and abs(x['size'] - prevl['size']) < 2 and re.search(r'[.:;!?]$', prev_text) is None):
+                     new = False
+             else:  # quebra de página

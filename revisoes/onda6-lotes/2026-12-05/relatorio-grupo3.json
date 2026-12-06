@@ -1,0 +1,233 @@
+[
+ {
+  "id": "R6-0188",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2024-PREVENCAO-TRATAMENTO-SOBREPESO-OBESIDADE.md",
+  "titulo_curto": "Prevenção e tratamento clínico do sobrepeso e da obesidade (maiores de 18 anos)",
+  "linhas": 1383,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "nutricao-clinica",
+   "atencao-primaria-a-saude",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": "2026-06-18",
+  "pdf_bytes": 1363529,
+  "pdf_sha256": "7b905054501f4dd4a11ea7307f9d8bd69f2c4f0b5e88e7a9e8457ef0570215e5",
+  "palavras_pdf": 18416,
+  "faltando": 25,
+  "sobrando": 12,
+  "explicacao_diferencas": "13 junções: 12 endereços de internet partidos no fim da linha reunidos sem espaço (partes faltando, endereço inteiro sobrando) e 'Raro/Nunc a' (cabeçalho da tabela do Anexo V) escrito 'Raro/Nunca'.",
+  "figuras_guardadas": 7,
+  "leituras_pendentes": [
+   "Anexo I — Ferramenta dos 5As (quadro em imagem, p. 41 a 43, cerca de 900 palavras): assets/PROTOCOLO-SESDF-2024-PREVENCAO-TRATAMENTO-SOBREPESO-OBESIDADE/p041-figura-2.jpeg, p042-figura-3.jpeg, p043-figura-4.jpeg"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_word.py com três ajustes: continuação de item de lista com recuo pendente fica no item; margem direita calculada por página (não o maior fim de linha do documento) para decidir fim de parágrafo; linha em negrito logo abaixo de título que chegou à margem direita continua o título.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_word_g3_continuacao_lista.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Anexos V a VIII (fichas e formulários) refeitos à mão a partir das linhas da página, com tabelas para as grades (frequência de consumo, 31 dias, diário alimentar, quatro domínios da SOC Scale).",
+   "Quadro 3 (tabela de uma coluna) transcrito como três listas com o nome da esfera em negrito.",
+   "Subtítulos sem numeração do item 8 separados do parágrafo seguinte, com o destaque do original (negrito/itálico).",
+   "Quadro do Anexo I (5As, imagem com ~900 palavras) deixado como leitura visual pendente da Trilha I; Figura 1, Fluxogramas 1 e 2 e a imagem de equivalência de álcool transcritos.",
+   "Imagem pequena da p. 51 (equivalência de doses de álcool) guardada à mão, porque o extrator só guarda imagens acima de 8% da página.",
+   "Endereços partidos no fim da linha reunidos; espaços que estão dentro da própria linha do PDF mantidos."
+  ],
+  "erros": [
+   "Extrator: abria parágrafo em quase toda linha terminada em ponto porque a margem direita era o maior fim de linha do documento (endereços longos); resolvido com a cópia ajustada (margem por página).",
+   "Extrator: continuação de item de lista com recuo pendente virava parágrafo; resolvido na cópia ajustada.",
+   "Extrator: tabela de avaliação clínica continuada na p. 6 saiu como texto com rótulos misturados; Quadro 4 com 9 colunas; cabeçalhos de duas linhas dos Quadros 1, 5 e 6 partidos; corrigidos à mão.",
+   "Extrator: lista de abreviaturas, CID-10 e passos do item 11 colados num parágrafo; referências partidas na troca de linha; corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "Vigência declarada (18/06/2024 a 18/06/2026) vencida, mas a CPPAS lista o protocolo como vigente em atualização.",
+   "O texto chama o Quadro 3 de 'quadro 2' ('O quadro 2 a seguir sintetiza…').",
+   "Metadados do PDF: título interno 'TOPICOS:' e autor 'PC' (modelo da CPPAS)."
+  ]
+ },
+ {
+  "id": "R6-0185",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2017-ATENDIMENTO-PACIENTE-EPILEPSIA.md",
+  "titulo_curto": "Atendimento ao paciente com epilepsia (com o anexo R6-0186, fluxograma)",
+  "linhas": 1546,
+  "temas": [
+   "atencao-ambulatorial-especializada",
+   "assistencia-farmaceutica",
+   "atencao-primaria-a-saude",
+   "regulacao-do-acesso"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1580881,
+  "pdf_sha256": "b0e7014bf37fe5532285b64c992a67105f024d1eb9cd5ae15b7d0976141753d6",
+  "palavras_pdf": 14110,
+  "faltando": 8,
+  "sobrando": 16,
+  "explicacao_diferencas": "Conta do protocolo (R6-0185) e do anexo (R6-0186) juntos. 8 palavras do título editorial do anexo; títulos '8.2Tratamento', '8.3.1Fármaco' e '8.3.2Esquema' sem espaço no PDF e com espaço na transcrição; chamadas de nota coladas à palavra ('fraturas¹²', 'Saúde²', 'Controle⁴') que no PDF são palavra e número separados.",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Tema para doenças neurológicas (neurologia/epilepsia): nenhum tema da taxonomia v2.1 cobre a condição; usados os temas de nível de atenção e assistência farmacêutica."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_word.py com três ajustes: continuação de item de lista com recuo pendente fica no item; margem direita calculada por página (não o maior fim de linha do documento) para decidir fim de parágrafo; linha em negrito logo abaixo de título que chegou à margem direita continua o título.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_word_g3_continuacao_lista.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Anexo R6-0186 transcrito no fim do documento-mãe sob '### Anexo — Fluxograma do Atendimento ao Paciente com Epilepsia' (título editorial do manifesto); páginas 1 e 2 do anexo (fluxogramas vetoriais) recortadas em 200 dpi e transcritas com as palavras do original; páginas 3 a 5 como texto.",
+   "Nome com o ano de criação do PDF (2017): a capa traz o campo da portaria sem preencher.",
+   "Tabela 1 (ILAE 2015), partida em duas páginas, refeita como uma só tabela.",
+   "Campos de cada fármaco no 8.3.2 (Dose inicial, Escalonamento, Dose máxima, Intervalo de dose, Indicação, Recomendações) um por parágrafo, como no original.",
+   "'SITUAÇÕES ESPECIAIS:' rebaixado de título de nível 3 para negrito (é subtítulo dentro do 8.3.2)."
+  ],
+  "erros": [
+   "Extrator tirou como número de página o '563' que fecha a referência 2 (linha só com o número no pé da página 37); restituído.",
+   "Extrator não reconhece a numeração 'N)' dos títulos de seção da CPPAS antiga; títulos marcados à mão.",
+   "Caracteres da fonte Symbol sem Unicode (U+F095 marcador, U+F0AE seta, U+F03C menor que) convertidos à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto conta 43 páginas (38 do protocolo + 5 do anexo); o PDF do protocolo tem 38.",
+   "Capa sem portaria nem DODF ('Portaria SES-DF Nº0000 dedata'), embora a CPPAS liste o protocolo como vigente em atualização.",
+   "Numeração das tabelas fora de ordem no original (Tabela 8 antes da 6; não há Tabelas 5 e 10)."
+  ]
+ },
+ {
+  "id": "R6-0210",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-CANCER-DE-PROSTATA.md",
+  "titulo_curto": "Câncer de próstata",
+  "linhas": 912,
+  "temas": [
+   "atencao-oncologica",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "2025-10-24",
+  "pdf_bytes": 666731,
+  "pdf_sha256": "f592684a225640d98fcd2e86c9b9576fe99015a75cf1f492b76f44d823c0908b",
+  "palavras_pdf": 11590,
+  "faltando": 34,
+  "sobrando": 0,
+  "explicacao_diferencas": "34 marcadores 'o' de segundo nível do Word que viraram item de lista '  - ' (31 pelo extrator, 3 à mão no bloco das doses de radioterapia). Contagem sem desconto dos marcadores (o extrator, que os desconta, mostra 11.558 e zero).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_word.py com três ajustes: continuação de item de lista com recuo pendente fica no item; margem direita calculada por página (não o maior fim de linha do documento) para decidir fim de parágrafo; linha em negrito logo abaixo de título que chegou à margem direita continua o título.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_word_g3_continuacao_lista.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Bloco 'RADIOTERAPIA - DOSES DE ACORDO COM A CLASSIFICAÇÃO DE RISCO' (p. 11 a 16) refeito à mão com os três níveis de lista do original e as fases como itens.",
+   "Tabelas ESTADIAMENTO e AGRUPAMENTO (p. 5, sem traços verticais) refeitas à mão com cabeçalho vazio.",
+   "Referências separadas pela numeração sequencial 1 a 128 (o original mistura 'N-' e 'N.')."
+  ],
+  "erros": [
+   "Extrator tirou como número de página o '40' que fecha a referência 123 ('433-' / '40'); restituído.",
+   "Extrator colou subtítulos sem numeração ao parágrafo seguinte e juntou itens de terceiro nível; corrigidos à mão.",
+   "Extrator deixou fora da tabela da REME as duas linhas da continuação na p. 20; devolvidas."
+  ],
+  "inconsistencias": [
+   "Vigência declarada (24/10/2023 a 24/10/2025) vencida, mas a CPPAS lista o protocolo como vigente em atualização."
+  ]
+ },
+ {
+  "id": "R6-0200",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2020-CIRURGIA-ORAL-MENOR.md",
+  "titulo_curto": "Cirurgia oral menor",
+  "linhas": 610,
+  "temas": [
+   "saude-bucal",
+   "atencao-ambulatorial-especializada",
+   "regulacao-do-acesso",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 461168,
+  "pdf_sha256": "7af93652e14cd4477a891f2f1b8dcaab0a0833b80e6e7f20ab67c12b2db32162",
+  "palavras_pdf": 5599,
+  "faltando": 19,
+  "sobrando": 1,
+  "explicacao_diferencas": "19 marcadores 'o' do Word que viraram item de lista (convertidos pelo extrator; o extrator, que os desconta, mostra 5.580 e zero); 1 'UBS' a mais no texto do fluxograma (a caixa final é citada nos ramos Sim e Não).",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_word.py com três ajustes: continuação de item de lista com recuo pendente fica no item; margem direita calculada por página (não o maior fim de linha do documento) para decidir fim de parágrafo; linha em negrito logo abaixo de título que chegou à margem direita continua o título.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_word_g3_continuacao_lista.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Nome com o ano de criação do PDF (2020): a capa traz o campo da portaria sem preencher.",
+   "Fluxograma vetorial da p. 18 recortado em 200 dpi e transcrito; o trecho que o extrator leu como títulos soltos ('### UBS') foi substituído.",
+   "Itens dos critérios de inclusão e exclusão (só marcador 'o' no original) como primeiro nível."
+  ],
+  "erros": [
+   "Extrator leu as caixas do fluxograma como títulos e parágrafos; corrigido.",
+   "CID-10 colada num parágrafo só; separada."
+  ],
+  "inconsistencias": [
+   "Capa sem portaria nem DODF ('Portaria SES-DF Nº de de de 2020'), embora a CPPAS liste o protocolo como vigente em atualização.",
+   "8.3.1 lista 'Cefepime' e 8.3.2 'Cefepima'."
+  ]
+ },
+ {
+  "id": "R6-0201",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2019-ACOMPANHAMENTO-PACIENTES-ESTRABISMO.md",
+  "titulo_curto": "Acompanhamento de pacientes com estrabismo",
+  "linhas": 331,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "cuidado-perioperatorio"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 572671,
+  "pdf_sha256": "e9a39c923dd3c48acf953ceaec89ee7b8f5db7f5297e23039f775f3c45ae24fc",
+  "palavras_pdf": 1637,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença.",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Tema para oftalmologia: a taxonomia v2.1 não tem tema de especialidade oftalmológica; usados regulacao-do-acesso, atencao-ambulatorial-especializada e cuidado-perioperatorio."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_word.py com três ajustes: continuação de item de lista com recuo pendente fica no item; margem direita calculada por página (não o maior fim de linha do documento) para decidir fim de parágrafo; linha em negrito logo abaixo de título que chegou à margem direita continua o título.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_word_g3_continuacao_lista.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Fluxo 1 (Bizagi) e Quadro 1 (imagem) transcritos por leitura visual; no fluxo, 'Padente'/'drurgia' lidos como 'Paciente'/'cirurgia' (glifo 'ci' deformado na imagem).",
+   "Descrição de cada cor dos critérios de inclusão como item de segundo nível."
+  ],
+  "erros": [
+   "Extrator partiu referências na troca de linha e colou as referências 13 e 29 à anterior; separadas pela numeração."
+  ],
+  "inconsistencias": [
+   "Critérios de inclusão dizem 'Pacientes com indicação de cirurgia de estrabismo;' e o Quadro 1 'Pacientes com indicação de Estrabismo;'.",
+   "Referências 2 e 4 repetidas e várias referências sem relação com estrabismo (modelo de outro protocolo de oftalmologia)."
+  ]
+ }
+]
