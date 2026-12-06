@@ -1,0 +1,148 @@
+[
+ {
+  "id": "R6-0267",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2024-DESF-HIV-NA-ATENCAO-PRIMARIA.md",
+  "titulo_curto": "NT 1/2024 DESF — Prevenção, diagnóstico e cuidado às pessoas vivendo com HIV na APS (guia prático, versão 1.2), com os anexos PrEP (R6-0270) e PEP (R6-0268)",
+  "linhas": 1588,
+  "temas": ["ist-hiv-e-hepatites-virais", "atencao-primaria-a-saude", "assistencia-farmaceutica", "direitos-dos-usuarios-e-equidade"],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 4578221,
+  "pdf_sha256": "b7235d72843cc0642ca8146ff1f18879242b558ad3462337f629482a4800a324",
+  "palavras_pdf": 17661,
+  "faltando": 21,
+  "sobrando": 14,
+  "explicacao_diferencas": "Nota (R6-0267): 16.515 palavras, 0 faltando e 0 sobrando. Anexo 2 (R6-0270, 740 palavras): faltam 'CONTRAINDICAÇÕES' (título escondido sob a faixa 'EXAMES NECESSÁRIOS', invisível na página) e as partes 'docu'/'ments' e 'A'/'tualizado' do endereço quebrado, que sobram unidas ('documents', 'Atualizado'). Anexo 3 (R6-0268, 406 palavras): faltam 'Integrate your branding into your business.' (texto de modelo do editor gráfico escondido sob a caixa 'Pessoa-fonte') e as partes de palavras hifenizadas nas caixas ('Acompanha-mento' x2, 'acom-panhamento', 'Acompa-nhamento', 'soro-lógico'), que sobram unidas; sobra uma repetição de 'PEP não indicada. Acompanhamento não é necessário.' porque duas setas 'NÃO' do fluxograma levam à mesma caixa.",
+  "figuras_guardadas": 9,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Anexos publicados à parte entram no fim, sob '### Anexo —': R6-0270 (quadro-resumo da PrEP = item 2 da seção 11, 'Resumo PrEP HIV', e 'Anexo 2' do título do Quadro 1) e R6-0268 (quadro-resumo da PEP = item 3, 'Resumo PEP HIV', e 'Anexo 3' do título da Figura 2); o R6-0270 foi reatribuído a esta nota pela coordenadora no manifesto porque os dois citam 'Fonte: Nota Técnica N.º 1/2024 - SES/SAIS/COAPS/DESF' (registrado nas Observações).",
+   "Itens 1, 4 e 5 da seção 11 (PCDT resumido de PrEP, PCDT resumido de PEP e PCDT HIV Adulto) são documentos do Ministério da Saúde (R6-0271, R6-0269, R6-0272, fora-federal) e não foram transcritos.",
+   "Títulos pelo nível da numeração (### a ######), porque a nota tem até quatro níveis (4.5.2.1.).",
+   "Quadros do SEI montados pela grade de find_tables() com o texto das células por trecho; quadros partidos entre páginas (1, 3, 6, 8, 10) unidos; quadros 4, TARV e destaques de uma célula como parágrafos.",
+   "Texto em cinza escuro (#2C2C2C) dos dois Quadros 11 ('situações em cinza' da legenda) marcado com '■' no começo do texto da célula.",
+   "Quadros 13, 14 e 16 (imagens) e Figuras 1 a 6 transcritos por leitura visual (texto da figura em lista ou tabela); Figura 2 é o mesmo fluxograma do Anexo 3 e foi transcrita nos dois lugares.",
+   "Asteriscos das chamadas de nota escritos como \\* para não virarem itálico.",
+   "Anexos (peças gráficas com camada de texto) transcritos da camada de texto, ordenados à mão; palavras hifenizadas dentro das caixas do desenho reunidas; textos escondidos (invisíveis na página) deixados de fora."
+  ],
+  "erros": [
+   "Extrator: não uniu três parágrafos partidos na quebra de página ('além de outros' / 'materiais', 'não podendo haver' / 'barreiras', 'HTLV e' / 'Zika') nem a referência 14 ('Esc Anna Nery 22,' / '2018.'); unidos à mão.",
+   "Extrator: tabelas saíram como linhas soltas com células misturadas; refeitas com find_tables() e conferidas contra a página.",
+   "Extrator: título do Quadro 13 colado a 'Legenda:'; nomes de colaboradores e unidades revisoras numa linha só; corrigidos.",
+   "find_tables() não viu a continuação do Quadro 1 na p. 5 (sem borda superior); linhas acrescentadas à mão à célula 'Prescrição'."
+  ],
+  "inconsistencias": [
+   "Manifesto: o outro link do site para esta nota (R6-0266) baixou a página 62 do DODF nº 200, de 21/10/2025, sem a nota, e ficou fora do lote; o mesmo arquivo do R6-0267 está também na seção Sífilis (R6-0799, duplicata).",
+   "O PDF é a impressão do Chrome de 22/02/2024 regravada pelo PDFium em 17/04/2024; os anexos também são PDFium de 17/04/2024.",
+   "O texto remete a itens com numeração antiga (ex.: 'item 6.1', 'item 8.3', 'Quadro 11 do item 10.2', 'item 5.2.1'); dois quadros são numerados 'QUADRO 11'; a segunda nota do Quadro 1 começa por '**' repetindo a anterior; mantidos como no original.",
+   "O Quadro 14 (imagem) traz 'Aumento significativo dos níveis de lovastatina' também na linha da sinvastatina; mantido.",
+   "Anexo 2 (PrEP) traz 'pontencial' e 'homônio' e usa eTFG onde o Quadro 1 usa ClCr; mantidos."
+  ]
+ },
+ {
+  "id": "R6-0273",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-GESFAM-DOENCAS-RESPIRATORIAS-CRIANCAS-SAZONALIDADE.md",
+  "titulo_curto": "NT 1/2023 GESFAM — Assistência às crianças com doenças respiratórias especialmente na sazonalidade",
+  "linhas": 483,
+  "temas": ["atencao-primaria-a-saude", "saude-da-crianca-e-do-adolescente", "classificacao-de-risco"],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1087950,
+  "pdf_sha256": "c6857fe09afae510279e51690f3aa3717a0ce2ded1671b760674f2bdb7c9f25b",
+  "palavras_pdf": 3808,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença; o texto do PDF foi comparado com as ligaduras desfeitas pela mesma regra da cópia ajustada ('0' = ti, 'N' = tí, 'W' = fí, ';' = ti entre letras). O texto lido da imagem do fluxograma fica fora da comparação.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_sei.py para PDF exportado pelo SEI com wkhtmltopdf em escala reduzida: conta o espaço gravado como trecho só de espaço (palavras se colavam), desfaz as ligaduras que a fonte Calibri exportou como '0' (ti), 'N' (tí), 'W' (fí) e ';' (ti) entre letras, também na conferência, limita a numeração de item a até 3 dígitos por nível ('2020.' não abre item) e mede as margens em cada página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/onda6_sei_g6_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Fluxograma do item 7 (imagem de 6.788 x 4.511 px, cerca de 400 palavras) transcrito por leitura visual, em lista na ordem do fluxo, com a cor de cada caixa entre parênteses, porque a cor é referida no texto (Vermelho/Amarelo/Verde).",
+   "Quadros 01 a 07 montados em tabela; faixas de título mescladas ficaram como cabeçalho; Quadro 04 unido à continuação da p. 3; Quadro 07 montado à mão.",
+   "Títulos numerados com ### e subitens 6.x e 7.1 com ####; 'Brasília-DF, 17 de março de 2023.' separado do número da nota."
+  ],
+  "erros": [
+   "Extrator do repositório: palavras coladas ('Nesteperíodo', 'essecenário', 'apresente') por descartar o trecho de espaço; ligaduras exportadas como '0', 'N', 'W' e ';' não desfeitas; '2020.' tratado como item; resolvidos na cópia ajustada.",
+   "find_tables() não achou o Quadro 07 (abaixo da imagem do fluxograma); montado à mão.",
+   "Bloco de assinaturas partido na quebra da p. 5 para a 6 ('…Primária e Secundária Sandro Rogério…'); separado à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto registra só 'Nota Técnica nº 01/2023'; o documento é a Nota Técnica N.º 1/2023 - SES/SAIS/COAPS/DESF/GESFAM, de 17/03/2023, com assinaturas de 17 a 20/03/2023 e PDF gerado pelo SEI em 24/03/2023."
+  ]
+ },
+ {
+  "id": "R6-0263",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2023-GEQUALI-ACESSO-DADOS-SISAB-PROTECAO-DADOS.md",
+  "titulo_curto": "NT 3/2023 GEQUALI — Acesso aos dados do SISAB e proteção de dados pessoais",
+  "linhas": 302,
+  "temas": ["protecao-de-dados-e-acesso-a-informacao", "cadastros-e-sistemas-de-informacao", "atencao-primaria-a-saude"],
+  "vigencia_fim_declarada": "2026-12-15",
+  "pdf_bytes": 72923,
+  "pdf_sha256": "cd013a23a1120aa17273a30c1a181ba1e486627a50e9f7b4291ffbcff25858bf",
+  "palavras_pdf": 3056,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença; o rodapé cinza do 'Gerar PDF' do SEI ('Nota Técnica 3 (127569997) SEI 00060-00569644/2023-07 / pg. N', 4 páginas) saiu do corpo e da contagem do PDF.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Transcrito o documento que está no arquivo (NT 3/2023 DESF/GEQUALI), não o título do manifesto.",
+   "Vigência: 36 meses a partir das assinaturas (item 5), última assinatura 15/12/2023 → vence em 15/12/2026; situacao vigente, com o vencimento no status_documental.",
+   "Quadro do item 7 montado em tabela; cabeçalho 'INFORMAÇÃO' e 'SOLICITADA' em colunas separadas, como no original."
+  ],
+  "erros": [
+   "Extrator: colou o rodapé do 'Gerar PDF' do SEI ao começo da página seguinte e não uniu dois parágrafos partidos na quebra de página; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto e site: o item R6-0263 se chama 'Nota Técnica nº 3/2024 - SES/SAIS/COAPS/DAEAP/GESSP', mas o arquivo é a Nota Técnica N.º 3/2023 - SES/SAIS/COAPS/DESF/GEQUALI; o mesmo arquivo é o R6-0277 (título certo, marcado como duplicata do R6-0263). A NT 3/2024 DAEAP/GESSP não está no lote.",
+   "O item 6 cita o termo de compromisso e responsabilidade de acesso 'anexo a esta nota', que não está no PDF publicado.",
+   "O PDF foi gerado pelo SEI em 16/07/2025, depois das assinaturas (dezembro de 2023)."
+  ]
+ },
+ {
+  "id": "R6-0274",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-GEQUALI-INDICADOR-SINTETICO-FINAL-PREVINE-BRASIL.md",
+  "titulo_curto": "NT 1/2023 GEQUALI — Nota metodológica do Indicador Sintético Final do Previne Brasil por equipe da APS do DF",
+  "linhas": 258,
+  "temas": ["atencao-primaria-a-saude", "financiamento-e-descentralizacao", "planejamento-em-saude"],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 195757,
+  "pdf_sha256": "2ceebda6538d0b4d3114f87c07a62c2ac09ae0863123c9cf826d9db1b0f783aa",
+  "palavras_pdf": 1983,
+  "faltando": 1,
+  "sobrando": 1,
+  "explicacao_diferencas": "Falta 'mediana1' (palavra e chamada sobrescrita coladas no texto do PDF) e sobra 'mediana¹' (chamada escrita em sobrescrito, §WORD regra 14).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Documento da SES-DF (método de cálculo do ISF por equipe), e não nota do Ministério da Saúde: transcrito.",
+   "Vigência 'nao-verificada': a nota não declara prazo, mas o pagamento por desempenho do Previne Brasil, de que o cálculo depende, foi revogado na PRC GM/MS nº 6/2017 pela Portaria GM/MS nº 3.493, de 11/04/2024 (texto compilado no acervo); provável perda de objeto, a confirmar com a área técnica, como em CONCEITOS.md.",
+   "Tabela dos indicadores unida (cabeçalho na p. 1, linhas na p. 2); títulos numerados marcados com ### depois do extrator."
+  ],
+  "erros": [
+   "Extrator: não marcou os títulos numerados (número e texto em trechos separados) e deixou as tabelas como linhas soltas; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "PDF impresso pelo Chrome em 26/02/2024, nove meses depois das assinaturas (22 e 23/05/2023)."
+  ]
+ }
+]

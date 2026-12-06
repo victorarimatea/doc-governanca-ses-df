@@ -1,0 +1,160 @@
+[
+ {
+  "id": "R6-0213",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-TRATAMENTO-CANCER-DE-MAMA.md",
+  "titulo_curto": "Câncer de Mama (tratamento, edição de 2023)",
+  "linhas": 1146,
+  "temas": [
+   "atencao-oncologica",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "2025-10-24",
+  "pdf_bytes": 933117,
+  "pdf_sha256": "2c2b8df5c3ea9c13c2ee5ce7b00b86a3d09c2c14e633237bc6712c25a6d4e86d",
+  "palavras_pdf": 14323,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferenças. As 4 letras 'o' usadas como marcador de segundo nível (página 10) foram descontadas do PDF. O extrator dava 3 faltando e 3 sobrando ('SES-DF ⁶²', com espaço antes da chamada no PDF, e 'AC<sub>dd</sub>'), corrigidos.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Obra diferente das duas do acervo: PROTOCOLO-SESDF-2026-ASSISTENCIAL-CANCER-DE-MAMA é a edição seguinte do mesmo assunto (Portaria SES-DF nº 840/2026, outro PDF, texto reescrito); PROTOCOLO-SESDF-2025-PADRONIZACAO-CONSULTAS-AMBULATORIAIS-MASTOLOGIA tem outro escopo (número de consultas da mastologia). Transcrita como obra própria, com a relação registrada nas Observações e no status_documental.",
+   "Vigência 'nao-verificada' (provável revogação tácita, CONCEITOS.md): a CPPAS ainda lista esta edição como 'vigente em atualização' (vigência declarada vencida em 24/10/2025), mas a edição de 2026 do mesmo protocolo está listada como vigente e não a revoga expressamente. Mesmo critério da NOTA-TECNICA-SESDF-2-2020-GESCIR (versão anterior de documento de 2026). relacoes só com aprovado-por (nenhuma relação expressa com a edição de 2026).",
+   "Temas iguais aos da edição de 2026 (atencao-oncologica, assistencia-farmaceutica), para a Biblioteca mostrar as duas edições juntas.",
+   "Nome com 'TRATAMENTO' (título da lista da CPPAS: 'Protocolo de Tratamento de Câncer de Mama') para distinguir da edição de 2026.",
+   "Tabela 1 (TNM), Tabela 3 e a segunda Tabela 4 refeitas à mão; nome de cada protocolo de quimioterapia (linha mesclada) em negrito na 1ª coluna; célula de intervalo mesclada na 1ª linha, com a de baixo vazia.",
+   "Lista de 4 níveis da página 10 (•, o, ▪, •) como '- ', '  - ', '    - ', '      - '.",
+   "Referências (178, com 111A-111E e 165A-165B) refeitas a partir da posição do número na margem (x < 110 pt), uma por parágrafo.",
+   "Chamadas com letra (108,109,111A…111E) em <sup>, por não haver sobrescrito Unicode para as letras.",
+   "Os 2 avisos do --auditar (linhas 192 e 212: intertítulos 'LINFONODOS REGIONAIS' e 'DEFINIÇÃO PATOLÓGICA…' seguidos de 'cNx'/'pNx') não são parágrafo partido: são títulos de grupo seguidos de itens que começam por minúscula."
+  ],
+  "erros": [
+   "Extrator juntou parágrafos e intertítulos (CIRURGIA, RADIOTERAPIA, QUIMIOTERAPIA ADJUVANTE etc.) ao texto seguinte e itens do TNM entre si; separados à mão.",
+   "Extrator transformou '- SISREG' (continuação do parágrafo do fluxo de admissão) em item de lista; reunido.",
+   "Extrator colou referências umas às outras e partiu outras em parágrafos (ex.: '…n10. 13- National…', '…2011 25- Early…'); lista refeita.",
+   "Extrator separou a chamada '¹³⁰⁻¹³²' e o ponto final, que abriam o parágrafo seguinte ('250mg130-132' / '. Os fármacos'); corrigido.",
+   "Extrator juntava as linhas de cada faixa sombreada da Tabela 1 numa célula e partia o cabeçalho da Tabela 2; refeitas."
+  ],
+  "inconsistencias": [
+   "CPPAS lista esta edição de 2023 como 'vigente em atualização' (01/12/2026) e a edição de 2026 (Portaria nº 840/2026) como vigente: duas edições do mesmo protocolo dadas como em vigor; levar à CPPAS.",
+   "Portaria SES-DF nº 422/2023 (capa) é a mesma que aprovou outros protocolos (ex.: câncer de pulmão); manifesto dá início da vigência em 23/10/2023 (data da portaria), DODF de 24/10/2023.",
+   "Metadados do PDF: gerado em 31/10/2023 (regravado pelo ilovepdf), depois da publicação no DODF."
+  ]
+ },
+ {
+  "id": "R6-0220",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2019-ENFISEMA-PULMONAR-DEFICIENCIA-ALFA-1-ANTITRIPSINA.md",
+  "titulo_curto": "Enfisema Pulmonar por Deficiência de Alfa-1-Antitripsina",
+  "linhas": 391,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "assistencia-farmaceutica",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 321478,
+  "pdf_sha256": "3818e022e0a4eff19a1d83e6f6558123cc6122017177f613cae92cabcf6f476f",
+  "palavras_pdf": 3199,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferenças.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Situação 'vigente' (vigente em atualização): listado pela CPPAS em 'Protocolos vigentes em atualização' sem período de vigência; o protocolo não declara prazo; início pela publicação da Portaria SES/DF nº 1045/2019 no DODF (30/12/2019).",
+   "Temas: doencas-cronicas-nao-transmissiveis (doença respiratória crônica, taxonomia v2.1), assistencia-farmaceutica (reposição de alfa-1-antitripsina) e atencao-ambulatorial-especializada (ambulatório de referência do HRAN).",
+   "Intertítulo em negrito 'Ambulatório de Referência na Doença:' mantido em negrito em parágrafo próprio.",
+   "Referências refeitas pela posição do número na margem (x < 125 pt)."
+  ],
+  "erros": [
+   "Extrator partiu '(Anca-' / 'c) positivo' tomando 'c)' por alínea; reunido.",
+   "Extrator partiu itens 2 e 4 da classificação das variantes e a alínea c) do item 8.3 na quebra de linha; reunidos.",
+   "Extrator colou as referências 1 e 2 e partiu outras; lista refeita."
+  ],
+  "inconsistencias": [
+   "Manifesto e lista da CPPAS sem período de vigência para este protocolo."
+  ]
+ },
+ {
+  "id": "R6-0230",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2020-DISSULFIRAM-NALTREXONA-DEPENDENCIA-ALCOOL.md",
+  "titulo_curto": "Uso do Dissulfiram e Naltrexona na Dependência de Álcool",
+  "linhas": 372,
+  "temas": [
+   "saude-mental",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "2022-03-09",
+  "pdf_bytes": 420428,
+  "pdf_sha256": "2985a319874573a1361a151fbdbd1a12668400ed072f6f050b1c3f072f8d1a0e",
+  "palavras_pdf": 2976,
+  "faltando": 2,
+  "sobrando": 2,
+  "explicacao_diferencas": "'defaul' e 't' faltando e 'default' sobrando: endereço da referência 16 partido no fim da linha, reunido sem espaço. 'μ' sobrando: letra grega da fonte Symbol (U+F06D, sem valor de palavra no PDF), escrita pela leitura da página. A linha '1736' (fim da referência 12), que o extrator retirou como número de página, voltou ao texto e foi tirada da lista de retirados antes da conferência. Texto do fluxograma (lido da imagem) fora da conferência.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Fluxograma da página 11 (imagem) guardado e transcrito por leitura visual em lista numerada, com o desvio 'Sim/Não' da decisão; status 'Conversão Revisada'.",
+   "Intertítulos 'DISSULFIRAM' e 'NALTREXONA' em parágrafo próprio, como no PDF.",
+   "Citação recuada do item 8.2 como blockquote ('>').",
+   "Chamadas '¹' (álcool ¹) e '¹⁴' (substância ¹⁴) mantidas separadas da palavra por espaço, como no texto do PDF.",
+   "Endereço da referência 16 ('defaul' / 't&display') reunido sem espaço, por ser endereço partido pela quebra de linha."
+  ],
+  "erros": [
+   "Extrator apagou a linha só com número '1736' (primeira linha da página 10, fim da referência 12), tomada por número de página; devolvida ao texto (achado do lote confirmado).",
+   "Extrator apagou o caractere Symbol U+F06D (μ) de 'receptores opioides μ'; restaurado pela leitura da página.",
+   "Extrator juntou os dois medicamentos do item 8.3.1 e o parágrafo seguinte numa linha e colou os intertítulos DISSULFIRAM/NALTREXONA ao texto; separados.",
+   "Chamada '3.' (com o ponto em letra pequena) não convertida em sobrescrito; corrigida para '³.'."
+  ],
+  "inconsistencias": [
+   "O original pula o item 15 (vai de '14- Referências Bibliográficas' a '16 – Fluxograma'); mantido."
+  ]
+ },
+ {
+  "id": "R6-0276",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-GASPVP-ATENCAO-MIGRANTES-REFUGIADOS-APS.md",
+  "titulo_curto": "NT 1/2023 GASPVP — atenção ao migrante e refugiado na APS",
+  "linhas": 246,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "vigencia_fim_declarada": "2025-10-25",
+  "pdf_bytes": 109039,
+  "pdf_sha256": "b6a83311ffb6874891bf317134a1bf18612ceb91c03c686e4b30ffa099f24c7a",
+  "palavras_pdf": 2417,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferenças.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "PDF do PDFium (SEI regravado): onda6_sei.py serviu sem ajuste (nenhum cabeçalho/rodapé de impressão; número do item unido ao texto pela altura da linha); onda6_word.py não foi necessário.",
+   "Itens 1 a 8 marcados como '###' à mão (o extrator não os marca porque o número não está em negrito).",
+   "Vigência como as notas já publicadas com prazo vencido (CONCEITOS.md, 'vigente com o vencimento anotado'): situacao vigente, início na última assinatura (25/10/2023), 2 anos vencidos em 25/10/2025 anotados no status_documental.",
+   "Nota da própria SES-DF (GASPVP), não documento federal republicado."
+  ],
+  "erros": [
+   "Linha do cabeçalho institucional partida em duas ('… Vulnerável e' / 'Programas Especiais'); reunida."
+  ],
+  "inconsistencias": [
+   "Possível duplicata: o manifesto tem R6-0768 ('Nota Técnica nº 01/2023 - SES/SAIS/COAPS/DAEAP/GASPVP — acesso e atenção integral ao usuário migrante', página 'Saúde de Migrantes, Refugiados e Apátridas', 159.607 bytes, SHA-256 3d5ee4ea…), com PDF diferente deste; o PDF de R6-0768 não estava disponível nesta sessão para comparar. Conferir antes de transcrever R6-0768 (provavelmente a mesma nota, SEI 125227918)."
+  ]
+ }
+]

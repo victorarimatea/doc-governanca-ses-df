@@ -1,0 +1,206 @@
+[
+ {
+  "id": "R6-0187",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2024-APLV-CRIANCAS-MENORES-2-ANOS.md",
+  "titulo_curto": "Manejo nutricional na alergia às proteínas do leite de vaca (APLV) em menores de 2 anos",
+  "linhas": 1208,
+  "temas": [
+   "nutricao-clinica",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": "2026-07-04",
+  "pdf_bytes": 1380130,
+  "pdf_sha256": "e8499dff8f4c63d1827f012603743ab00c533b19e68d8aad8e6ce4e87f31f2c9",
+  "palavras_pdf": 14952,
+  "faltando": 97,
+  "sobrando": 72,
+  "explicacao_diferencas": "50 chamadas de nota separadas no PDF ficaram coladas como sobrescrito (partes faltando, palavra composta sobrando, ex.: 'populacionais¹', '2018²', '2023¹⁸'); os títulos dos Anexos 2 e 5, que no PDF só existem dentro das imagens dos fluxogramas, foram escritos como título (25 palavras sobrando, 3 absorvidas na conta anterior). Contagem do PDF sem rodapé e sem linhas de sublinhado.",
+  "figuras_guardadas": 6,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome PROTOCOLO-SESDF-2024-APLV-CRIANCAS-MENORES-2-ANOS pelo ano da Portaria SES-DF nº 314/2024 da capa; APLV é a sigla do próprio documento.",
+   "unidade_emissora 'GESNUT' (área da capa: Gerência de Serviços de Nutrição - GESNUT), sem a cadeia hierárquica, que o documento não traz.",
+   "Tabela 5 (anafilaxia) montada à mão com cada linha da célula separada por <br>; doses relidas na imagem da página 32 e conferidas palavra a palavra contra o texto do extrator.",
+   "Tabela 4 (FPIES) e Ficha de Observação do TPO montadas como tabelas a partir da imagem; Anexo 9 refeito (o extrator partiu em dezenas de linhas).",
+   "Quadro 1 (plano de ação em anafilaxia, imagem com cerca de 250 palavras) transcrito por leitura visual, por trazer condutas e doses; Figuras 1 a 3 e os fluxogramas dos Anexos 2 e 5 transcritos na ordem do fluxo.",
+   "Títulos dos Anexos 2 e 5, que estão dentro das imagens, escritos como títulos ### acima das figuras.",
+   "Marcadores Wingdings/Symbol (U+F0D8, U+F0B7) dentro das células das tabelas convertidos em '- '."
+  ],
+  "erros": [
+   "Extrator: CID-10 do item 4 colado em um parágrafo — separado.",
+   "Extrator: última célula da Tabela 2 continuada na página 12 ficou fora da tabela — reunida.",
+   "Extrator: linha 'Objetivo' do 1º e do 4º indicador fora da grade — devolvida à tabela.",
+   "Extrator: Lista de Anexos e perguntas do formulário do BLH coladas — separadas; tabelas do Anexo 3 com linhas partidas — reunidas.",
+   "Extrator: chamada de nota '42' do Anexo 10 solta numa linha — voltou a sobrescrito.",
+   "Revisão: a regra de pular o texto de figura do script de conferência engolia o texto seguinte a figuras de uma linha — corrigida antes da conta final."
+  ],
+  "inconsistencias": [
+   "Vigência declarada (04/07/2024 a 04/07/2026) vencida em 04/07/2026; a CPPAS lista o protocolo como vigente em atualização.",
+   "Lista de Anexos chama o Anexo 9 de 'Grupo dos alimentos' e o anexo, de 'Grupos de alimentos' (mantido).",
+   "O Anexo 1 numera suas tabelas a partir de 'Tabela 1', repetindo a numeração do corpo (Tabelas 1 e 2 do protocolo).",
+   "Metadados do PDF com título interno 'TOPICOS:' e autor 'PC'."
+  ]
+ },
+ {
+  "id": "R6-0189",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-NUTRICAO-ATENCAO-DOMICILIAR.md",
+  "titulo_curto": "Nutrição na atenção domiciliar",
+  "linhas": 1358,
+  "temas": [
+   "nutricao-clinica",
+   "atencao-domiciliar"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 1062824,
+  "pdf_sha256": "f10f1c89eb2a9d22b3a2e14e415cdb48cd60e77576c68b1b5ef2730a6ba9fcd0",
+  "palavras_pdf": 10809,
+  "faltando": 28,
+  "sobrando": 17,
+  "explicacao_diferencas": "14 chamadas de nota separadas no PDF coladas como sobrescrito (14 palavras e 14 números faltando, 14 compostas sobrando); 'Frequência' repetida 2 vezes a mais no cabeçalho da Tabela 1; pontuação '2' da tabela do Anexo 2 restabelecida (o extrator a retirara com os rodapés, por isso falta no lado do PDF).",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome PROTOCOLO-SESDF-2023-NUTRICAO-ATENCAO-DOMICILIAR pelo ano da Portaria SES-DF nº 488/2023 da capa.",
+   "A Portaria nº 478/2017 reproduzida como Anexo 6 do protocolo foi transcrita dentro dele (não é obra separada); seus Anexos I a VIII com ####.",
+   "Formulários dos Anexos III a V da portaria e Anexos 6 a 8 do protocolo refeitos linha a linha a partir das linhas visuais do PDF (um campo por parágrafo), com script local de linhas (não é ajuste de extrator; o extrator do repositório foi usado sem alteração).",
+   "Tabela 1, quadro AD1/AD2-AD3 e a tabela de complexidade assistencial do Anexo 2 remontados à mão a partir das células.",
+   "Formulário de cadastro de nutricionistas (imagem) e os dois fluxogramas transcritos por leitura visual."
+  ],
+  "erros": [
+   "Extrator: parágrafos partidos na linha da chamada de nota (cerca de 16) — reunidos.",
+   "Extrator: pontuação '2' do alto da página 18 tomada por número de página e retirada — restabelecida.",
+   "Extrator: linha 'III- ÚLCERA estágio IV' fora da grade — devolvida à tabela.",
+   "Extrator: texto do item 12 com a chamada de nota antes do texto — reordenado; títulos dos Anexos 7 a 10 colados ao fim do anexo anterior — separados."
+  ],
+  "inconsistencias": [
+   "Vigência declarada (18/12/2023 a 18/12/2025) vencida em 18/12/2025; a CPPAS lista o protocolo como vigente em atualização.",
+   "Dois 'ANEXO 6' (Portaria nº 478/2017 e Relatório de Alta Nutricional); o texto chama a portaria de 'Anexo 5' e as orientações de enteral de 'Anexo 4'.",
+   "Subitem 8.3.3 repetido como 8.3.4; Anexo VII da portaria ausente (de VI passa a VIII).",
+   "O protocolo reproduz a Portaria nº 478/2017 como regulamento do PTNED, mas o protocolo R6-0187 (2024) diz que o PTNED é regulamentado atualmente pela Portaria SES/DF nº 374/2023; possível regulamento desatualizado no anexo (não verificado; transcrito como está)."
+  ]
+ },
+ {
+  "id": "R6-0176",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2016-INDICACAO-HEMOCOMPONENTES.md",
+  "titulo_curto": "Protocolo transfusional — indicação de hemocomponentes",
+  "linhas": 1220,
+  "temas": [
+   "hematologia-e-hemoterapia"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 2155691,
+  "pdf_sha256": "1c1e642e7785ff15261e3f385fb5be1ac97f0d9223fc419aaf50abb6c777d0e3",
+  "palavras_pdf": 11486,
+  "faltando": 10,
+  "sobrando": 5,
+  "explicacao_diferencas": "Conta sem os rodapés, sem os 13 'o' de marcador e sem o texto das páginas 36 a 40 (fluxogramas vetoriais transcritos por leitura visual, salvo o título '11. Fluxograma'). As 10/5 diferenças são 5 chamadas de nota coladas como sobrescrito em títulos ('hemácias¹', 'pediatria¹', 'crioprecipitado¹', 'especiais¹', 'indicações¹'). O texto dos fluxogramas foi comparado à parte com o PDF dessas páginas: só difere na caixa com letras espaçadas ('intra-o per atór ia ≥1 5% da v ol em ia') e na caixa 'com sangramento ativo' repetida sob os dois ramos.",
+  "figuras_guardadas": 9,
+  "leituras_pendentes": [
+   "p. 43 — Anexo I, Requisição de Transfusão (formulário inteiro em imagem): assets/PROTOCOLO-SESDF-2016-INDICACAO-HEMOCOMPONENTES/p043-figura-7.jpeg"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome com o ano de geração do PDF (2016): o protocolo não tem portaria (campo do modelo 'Portaria SES-DF Nº 0000' não preenchido) e a CPPAS não informa vigência; precedente PROTOCOLO-SESDF-2018-RASTREAMENTO-CANCER-COLO-UTERO-APS.",
+   "Não é duplicata: os protocolos transfusionais do acervo (2019, unidades sem agência; 2024, pediatria e neonatologia) são outros documentos.",
+   "publicado: false (publicacao-institucional), relacoes: [], vigencia.inicio: null, data_publicacao 'Campo não encontrado no documento'.",
+   "Fluxogramas vetoriais das páginas 36 a 40 recortados em 200 dpi (6 figuras) e transcritos; Anexos II e III (termos curtos) transcritos; Anexo I (formulário longo) deixado para a Trilha I.",
+   "Títulos de 4 e 5 números com ######; quadros da pediatria como listas numeradas com subitens; tabela de procedimentos invasivos montada à mão."
+  ],
+  "erros": [
+   "Extrator: nota de rodapé da p. 1 no meio do parágrafo da Introdução — movida.",
+   "Extrator: tabela de procedimentos invasivos numa linha só; cabeçalho da tabela de fatores partido — refeitos.",
+   "Extrator: títulos de 8.5.1.1 e 8.7.3.2 quebrados (segunda linha virou ###) — reunidos.",
+   "Extrator: itens colados ('Leucemia Aguda / Linfoma A realização…', 'Crianças com até quatro meses de idade Prevenção…') — separados."
+  ],
+  "inconsistencias": [
+   "Manifesto sem vigência; capa com 'Portaria SES-DF Nº 0000 de data' (modelo não preenchido); PDF de 21/11/2016 regravado pelo iLovePDF.",
+   "Remissão a 'item 6.3.1.4' inexistente; numeração 8.1 → 8.1.2 sem 8.1.1; '3.' repetido no fluxograma da pediatria.",
+   "Capa cita a 'Subsecretaria de Atenção à Saúde' (estrutura antiga)."
+  ]
+ },
+ {
+  "id": "R6-0197",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-DISFUNCAO-TEMPOROMANDIBULAR-DOR-OROFACIAL.md",
+  "titulo_curto": "Disfunção temporomandibular e dor orofacial",
+  "linhas": 501,
+  "temas": [
+   "saude-bucal",
+   "atencao-ambulatorial-especializada",
+   "regulacao-do-acesso"
+  ],
+  "vigencia_fim_declarada": "2025-10-24",
+  "pdf_bytes": 451729,
+  "pdf_sha256": "c6a77db7485bd63eb94e4d858eb8bb6684eb44b816bda87655d059ff8b5967b3",
+  "palavras_pdf": 4692,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença. Contagem do PDF sem o rodapé (17 linhas), sem os 14 'o' de marcador de segundo nível e sem as linhas de sublinhado do termo.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome pelo ano da Portaria SES-DF nº 422/2023.",
+   "Temas com regulacao-do-acesso/acesso-ambulatorial-eletivo (encaminhamento via SisReg ao CEO).",
+   "Fluxograma em duas imagens na página 17 guardado como uma figura recortada em 200 dpi.",
+   "Lista do item 8 refeita com quatro níveis; CID-10 um código por parágrafo."
+  ],
+  "erros": [
+   "Extrator: subtítulos 'Etiologia', 'Sinais e sintomas', 'Diagnóstico' colados ao texto — separados.",
+   "Extrator: itens partidos na mudança de linha (5 casos) e 9 referências partidas — reunidos."
+  ],
+  "inconsistencias": [
+   "Vigência declarada (24/10/2023 a 24/10/2025) vencida; a CPPAS lista como vigente em atualização.",
+   "Metadados do PDF com título interno 'TOPICOS:' e autor 'PC'."
+  ]
+ },
+ {
+  "id": "R6-0208",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2024-TRATAMENTO-MELANOMA-CUTANEO-INVASIVO.md",
+  "titulo_curto": "Tratamento do melanoma cutâneo invasivo",
+  "linhas": 496,
+  "temas": [
+   "atencao-oncologica",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "2026-09-03",
+  "pdf_bytes": 193250,
+  "pdf_sha256": "fd08c1cee07aa1625969d5005d73b5995981518b5d08698ec1fbc6614a3680e3",
+  "palavras_pdf": 3653,
+  "faltando": 2,
+  "sobrando": 1,
+  "explicacao_diferencas": "Item 4 do Sumário partido no PDF ('C' + 'LASSIFICAÇÃO') reunido em 'CLASSIFICAÇÃO'. Contagem do PDF sem o rodapé e sem as linhas de sublinhado.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome pelo ano da Portaria SES-DF nº 400/2024.",
+   "Lista de abreviaturas com uma sigla por item; Sumário em tabela com âncoras (D3).",
+   "Tabela 1 (fármacos) montada à mão: o extrator perdeu a linha da Dacarbazina (código 90783)."
+  ],
+  "erros": [
+   "Extrator: linha da Dacarbazina e cabeçalho da Tabela 1 perdidos — restabelecidos.",
+   "Extrator: 'Estágio IV' colado a '1ª Linha…'; procedimentos SIGTAP colados num parágrafo; 6 referências partidas — corrigidos."
+  ],
+  "inconsistencias": [
+   "Vigência declarada (03/09/2024 a 03/09/2026) vencida; a CPPAS lista como vigente em atualização.",
+   "PDF gerado pelo PDFium (reimpressão), com palavras coladas ou separadas no texto."
+  ]
+ }
+]

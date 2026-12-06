@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-04 (Onda 6: 14 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 391 (346 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-05 (Onda 6: 46 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 437 (392 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -260,7 +260,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (173 documentos)
+## 10-protocolos-e-notas-tecnicas/ (219 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -439,6 +439,52 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `PROTOCOLO-SESDF-2026-ESTOMATOLOGIA-ODONTOLOGICA.md` | Protocolo Assistencial de Estomatologia Odontológica | ~1572 |
 | `PROTOCOLO-SESDF-2026-PERIODONTIA.md` | Protocolo Assistencial em Periodontia | ~1213 |
 | `PROTOCOLO-SESDF-2026-PREVENCAO-TRATAMENTO-COMPLICACOES-PES-DIABETES.md` | Prevenção e tratamento das complicações nos pés de pessoas com diabetes (pé diabético) | ~1671 |
+| `NOTA-INFORMATIVA-SESDF-7-2025-GEQUALI-AGENDAMENTO-ONLINE-CONSULTAS-APS.md` | Agendamento online de consultas programadas na APS | ~560 |
+| `NOTA-TECNICA-SESDF-1-2023-GASPVP-ATENCAO-MIGRANTES-REFUGIADOS-APS.md` | NT 1/2023 GASPVP — atenção ao migrante e refugiado na APS | ~246 |
+| `NOTA-TECNICA-SESDF-1-2023-GEQUALI-INDICADOR-SINTETICO-FINAL-PREVINE-BRASIL.md` | NT 1/2023 GEQUALI — Nota metodológica do Indicador Sintético Final do Previne Brasil por equipe da APS do DF | ~258 |
+| `NOTA-TECNICA-SESDF-1-2023-GESFAM-DOENCAS-RESPIRATORIAS-CRIANCAS-SAZONALIDADE.md` | NT 1/2023 GESFAM — Assistência às crianças com doenças respiratórias especialmente na sazonalidade | ~483 |
+| `NOTA-TECNICA-SESDF-1-2024-DESF-HIV-NA-ATENCAO-PRIMARIA.md` | NT 1/2024 DESF — Prevenção, diagnóstico e cuidado às pessoas vivendo com HIV na APS (guia prático, versão 1.2), com os anexos PrEP (R6-0270) e PEP (R6-0268) | ~1588 |
+| `NOTA-TECNICA-SESDF-3-2023-GEQUALI-ACESSO-DADOS-SISAB-PROTECAO-DADOS.md` | NT 3/2023 GEQUALI — Acesso aos dados do SISAB e proteção de dados pessoais | ~302 |
+| `NOTA-TECNICA-SESDF-4-2023-GASPVP-ACESSO-POPULACAO-SITUACAO-DE-RUA-APS.md` | Acesso de pessoas em situação de rua aos serviços de Atenção Primária | ~258 |
+| `NOTA-TECNICA-SESDF-5-2024-GEQUALI-E-SUS-TERRITORIO-AGENTES-COMUNITARIOS.md` | Nota Técnica nº 5/2024 GEQUALI — uso do e-SUS Território pelos ACS | ~227 |
+| `NOTA-TECNICA-SESDF-6-2024-GEQUALI-E-SUS-VACINACAO.md` | Nota Técnica nº 6/2024 GEQUALI — uso do aplicativo e-SUS Vacinação na APS | ~214 |
+| `NOTA-TECNICA-SESDF-8-2022-GASF-ENFRENTAMENTO-DENGUE-APS.md` | Organização de serviços da APS e manejo clínico em rede para o enfrentamento à dengue | ~627 |
+| `PROTOCOLO-SESDF-2013-DEFICIENCIA-G6PD-CRIANCAS.md` | Atenção às crianças com deficiência de G6PD | ~303 |
+| `PROTOCOLO-SESDF-2013-HEPATOCARCINOMA-SORAFENIBE.md` | Hepatocarcinoma — uso do sorafenibe | ~603 |
+| `PROTOCOLO-SESDF-2013-OMALIZUMABE-ASMA-GRAVE-DIFICIL-CONTROLE.md` | Omalizumabe na Asma Grave e de Difícil Controle | ~808 |
+| `PROTOCOLO-SESDF-2016-ATENCAO-SAUDE-DA-CRIANCA.md` | Atenção à Saúde da Criança na APS (Portaria SES-DF nº 287/2016) | ~575 |
+| `PROTOCOLO-SESDF-2016-DETECCAO-PRECOCE-CANCER-DE-MAMA.md` | Detecção precoce do câncer de mama (Portaria SES-DF nº 287/2016) | ~458 |
+| `PROTOCOLO-SESDF-2016-INDICACAO-HEMOCOMPONENTES.md` | Protocolo transfusional — indicação de hemocomponentes | ~1220 |
+| `PROTOCOLO-SESDF-2017-ATENDIMENTO-PACIENTE-EPILEPSIA.md` | Atendimento ao paciente com epilepsia (com o anexo R6-0186, fluxograma) | ~1546 |
+| `PROTOCOLO-SESDF-2017-METILFENIDATO-TDAH.md` | Dispensação do Metilfenidato no TDAH | ~399 |
+| `PROTOCOLO-SESDF-2019-ACOMPANHAMENTO-PACIENTES-ESTRABISMO.md` | Acompanhamento de pacientes com estrabismo | ~331 |
+| `PROTOCOLO-SESDF-2019-ATENCAO-INTEGRAL-HEMOFILIAS-A-E-B.md` | Protocolo de Atenção Integral às Pessoas com Hemofilias A e B | ~1284 |
+| `PROTOCOLO-SESDF-2019-CANCER-RENAL.md` | Câncer Renal | ~449 |
+| `PROTOCOLO-SESDF-2019-CLASSIFICACAO-FUNCIONAL-IDOSOS-ALCOOL-DROGAS-CIF.md` | Classificação funcional pela CIF de idosos em uso abusivo de álcool e outras drogas nos CAPS AD (com o fluxograma R6-0226 no fim) | ~354 |
+| `PROTOCOLO-SESDF-2019-DECANOATO-ZUCLOPENTIXOL.md` | Uso do decanoato de zuclopentixol em transtornos psicóticos ou retardo mental com agitação psicomotora (com escala BPRS-A e o fluxograma R6-0228 no fim) | ~570 |
+| `PROTOCOLO-SESDF-2019-ENFISEMA-PULMONAR-DEFICIENCIA-ALFA-1-ANTITRIPSINA.md` | Enfisema Pulmonar por Deficiência de Alfa-1-Antitripsina | ~391 |
+| `PROTOCOLO-SESDF-2020-CIRURGIA-ORAL-MENOR.md` | Cirurgia oral menor | ~610 |
+| `PROTOCOLO-SESDF-2020-DISSULFIRAM-NALTREXONA-DEPENDENCIA-ALCOOL.md` | Uso do Dissulfiram e Naltrexona na Dependência de Álcool | ~372 |
+| `PROTOCOLO-SESDF-2021-CANCER-COLORRETAL-PREVENCAO-RASTREAMENTO.md` | Câncer Colorretal — Prevenção e Rastreamento (edição de 2021) | ~426 |
+| `PROTOCOLO-SESDF-2023-ATENDIMENTO-ODONTOLOGICO-PESSOAS-COM-DEFICIENCIA.md` | Atendimento odontológico às pessoas com deficiência | ~1438 |
+| `PROTOCOLO-SESDF-2023-CANCER-DE-PROSTATA.md` | Câncer de próstata | ~912 |
+| `PROTOCOLO-SESDF-2023-DEFICIT-ANDROGENICO-ENVELHECIMENTO-MASCULINO.md` | Déficit Androgênico do Envelhecimento Masculino | ~297 |
+| `PROTOCOLO-SESDF-2023-DIAGNOSTICO-DESNUTRICAO-HOSPITALAR-GLIM.md` | Diagnóstico de desnutrição hospitalar pelo GLIM | ~741 |
+| `PROTOCOLO-SESDF-2023-DISFUNCAO-TEMPOROMANDIBULAR-DOR-OROFACIAL.md` | Disfunção temporomandibular e dor orofacial | ~501 |
+| `PROTOCOLO-SESDF-2023-NUTRICAO-ATENCAO-DOMICILIAR.md` | Nutrição na atenção domiciliar | ~1358 |
+| `PROTOCOLO-SESDF-2023-ODONTOLOGIA-ATENCAO-PRIMARIA.md` | Odontologia na Atenção Primária | ~658 |
+| `PROTOCOLO-SESDF-2023-ODONTOPEDIATRIA.md` | Protocolo Odontopediatria | ~925 |
+| `PROTOCOLO-SESDF-2023-TRATAMENTO-CANCER-COLO-UTERINO.md` | Tratamento do Câncer de Colo Uterino | ~660 |
+| `PROTOCOLO-SESDF-2023-TRATAMENTO-CANCER-DE-MAMA.md` | Câncer de Mama (tratamento, edição de 2023) | ~1146 |
+| `PROTOCOLO-SESDF-2023-TRATAMENTO-CANCER-DE-PULMAO.md` | Protocolo de Tratamento do Câncer de Pulmão | ~538 |
+| `PROTOCOLO-SESDF-2023-TRATAMENTO-NEOPLASIAS-SISTEMA-NERVOSO-CENTRAL.md` | Protocolo de Tratamento das Neoplasias do Sistema Nervoso Central | ~373 |
+| `PROTOCOLO-SESDF-2024-APLV-CRIANCAS-MENORES-2-ANOS.md` | Manejo nutricional na alergia às proteínas do leite de vaca (APLV) em menores de 2 anos | ~1208 |
+| `PROTOCOLO-SESDF-2024-LASERTERAPIA-BAIXA-POTENCIA-ODONTOLOGIA.md` | Protocolo de Laserterapia de Baixa Potência em Odontologia | ~647 |
+| `PROTOCOLO-SESDF-2024-MANEJO-ODONTOLOGICO-PACIENTES-ONCOLOGICOS.md` | Manejo Odontológico em Pacientes Oncológicos | ~1250 |
+| `PROTOCOLO-SESDF-2024-ODONTOLOGIA-HOSPITALAR.md` | Odontologia Hospitalar | ~972 |
+| `PROTOCOLO-SESDF-2024-PREVENCAO-TRATAMENTO-SOBREPESO-OBESIDADE.md` | Prevenção e tratamento clínico do sobrepeso e da obesidade (maiores de 18 anos) | ~1383 |
+| `PROTOCOLO-SESDF-2024-TRATAMENTO-ANTIMICROBIANO-GRAM-NEGATIVOS-MULTIRRESISTENTES.md` | Tratamento antimicrobiano contra bactérias gram-negativas multirresistentes | ~815 |
+| `PROTOCOLO-SESDF-2024-TRATAMENTO-MELANOMA-CUTANEO-INVASIVO.md` | Tratamento do melanoma cutâneo invasivo | ~496 |
 
 ---
 

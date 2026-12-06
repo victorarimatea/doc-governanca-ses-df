@@ -1,0 +1,285 @@
+[
+ {
+  "id": "R6-0227",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2019-DECANOATO-ZUCLOPENTIXOL.md",
+  "titulo_curto": "Uso do decanoato de zuclopentixol em transtornos psicóticos ou retardo mental com agitação psicomotora (com escala BPRS-A e o fluxograma R6-0228 no fim)",
+  "linhas": 570,
+  "temas": [
+   "saude-mental",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 556843,
+  "pdf_sha256": "e50813fe636ff0eb60adfef4a3240bca590df3fe3514e63ceac39e88a096e67c",
+  "palavras_pdf": 6995,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença: 6.995 palavras (protocolo 6.886, sem o rodapé; fluxograma R6-0228 109, sem o número de página). As 36 palavras das caixas do fluxograma saem dos dois lados (texto da figura conferido com o texto do PDF); nas 6.959 restantes, 0 faltando e 0 sobrando.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): monta em Markdown a tabela da escala BPRS-A (páginas 14 a 22 do R6-0227) pela grade de traços (regra 11 do §WORD), uma linha da grade por linha da tabela, notas 0-6 e níveis de descrição separados por ' <br> ' e 'Pergunta-guia' (células mescladas) na primeira coluna.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_grade_bprs.py",
+    "base": ""
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra de um .md contra um ou mais PDFs (documento-mãe e anexos), com as normalizações do onda6_word.py, tirando marcadores, linhas de imagem, texto de figura e títulos editoriais de anexo, e, do PDF, as linhas retiradas e o texto das caixas de fluxograma lidas como texto da figura (--fora).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferencia.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Escala BPRS-A (p. 14-22) remontada numa tabela só de 3 colunas pela grade de traços; a 1ª linha da grade (item 1) é o cabeçalho Markdown; em cada item, a linha de notas tem os números 0-6 na 2ª coluna e as descrições na 3ª, um nível por ' <br> ', na mesma ordem (sem mover números entre células).",
+   "'Pergunta-guia' (células das colunas 1 e 2 mescladas) posto sempre na 1ª coluna.",
+   "Cabeçalho da escala (Paciente/Número/Data; Entrevistador/Fase) em tabela; instruções (linhas da moldura em largura total) como parágrafos.",
+   "Escala BPRS-A e Folha de Respostas, sem rótulo de anexo e depois das referências, marcadas com ### pelo próprio título (navegação).",
+   "Lista de códigos CID-10 um por parágrafo, como no PDF; referências 3, 4 e 5 unidas; parágrafo partido nas p. 10-11 unido.",
+   "Fluxograma R6-0228 no fim sob '### Anexo — Uso do Decanoato de Zuclopentixol — Fluxograma' (título do manifesto); área das caixas renderizada em 200 dpi (anexo-fluxograma-p001-figura-1.png); texto das caixas em lista na ordem do fluxo; 'Fluxograma' e a 'Observação' como texto comum.",
+   "Vigência: grupo PU do manifesto = 'Protocolos vigentes em atualização' (como as obras PU já publicadas); situacao vigente, inicio = data do DODF (24/01/2019)."
+  ],
+  "erros": [
+   "onda6_word.py juntou à linha de descrição de vários itens da BPRS (6, 8, 10, 12, 14, 16) a linha de notas da página seguinte e misturou 'Pergunta-guia' e números com o texto (tabela partida entre páginas); resolvido com g9_grade_bprs.py.",
+   "onda6_word.py juntou os 7 primeiros códigos CID-10 num parágrafo e partiu o título da seção 4 em dois parágrafos; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto: 24 páginas; o PDF do protocolo tem 23 (as 24 incluem o fluxograma R6-0228).",
+   "PDF regravado pelo ilovepdf em 29/04/2019, depois da Portaria SES-DF nº 31 (16/01/2019) e do DODF nº 17 (24/01/2019); o fluxograma é de 10/12/2018.",
+   "Chamadas de nota do texto não batem com a lista de referências (Emsler citado como 4, mas é a referência 5; a metanálise citada como 5 é Coutinho, referência 4).",
+   "Escala: item 2 (Ansiedade) só com notas 0-5; item 13 'RETARDAMENTO MOTOR' na escala e 'Retardamento psicomotor/motor' na folha de respostas; instrução diz perguntas-guia 'em negrito', mas estão em itálico.",
+   "Manifesto intitula a obra 'Transtornos Psicóticos ou Retardo Mental com Agitação Psicomotora'; a capa diz 'em pacientes com transtornos psicóticos ou retardo mental com agitação psicomotora'."
+  ]
+ },
+ {
+  "id": "R6-0225",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2019-CLASSIFICACAO-FUNCIONAL-IDOSOS-ALCOOL-DROGAS-CIF.md",
+  "titulo_curto": "Classificação funcional pela CIF de idosos em uso abusivo de álcool e outras drogas nos CAPS AD (com o fluxograma R6-0226 no fim)",
+  "linhas": 354,
+  "temas": [
+   "saude-mental",
+   "saude-da-pessoa-idosa",
+   "reabilitacao-e-fisioterapia"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 442247,
+  "pdf_sha256": "ad42a3e07b3013aaab67f2854d4df5afdcf4e692b091bb4b59634a75551ca743",
+  "palavras_pdf": 3333,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença: 3.333 palavras (protocolo 3.064, sem o rodapé; fluxograma R6-0226 269, sem os números de página e o cabeçalho 'Fluxograma' repetido na p. 2). As 78 palavras das caixas do fluxograma saem dos dois lados (texto da figura conferido com o texto do PDF); nas 3.255 restantes, 0 faltando e 0 sobrando. O formulário do anexo é imagem e não entra na conta.",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": [
+   "Formulário do anexo do protocolo (p. 10 e 11, 'FORMULÁRIO DESENVOLVIDO A PARTIR DA CLASSIFICAÇÃO INTERNACIONAL DE INCAPACIDADE, FUNCIONALIDADE E SAÚDE'): duas imagens com centenas de códigos e descrições da CIF e colunas de qualificador — Trilha I (assets/PROTOCOLO-SESDF-2019-CLASSIFICACAO-FUNCIONAL-IDOSOS-ALCOOL-DROGAS-CIF/p010-figura-1.png e p011-figura-2.png)"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra de um .md contra um ou mais PDFs (documento-mãe e anexos), com as normalizações do onda6_word.py, tirando marcadores, linhas de imagem, texto de figura e títulos editoriais de anexo, e, do PDF, as linhas retiradas e o texto das caixas de fluxograma lidas como texto da figura (--fora).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferencia.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Não é repetição dos protocolos de idoso de 2014 (PROTOCOLO-SESDF-2014-ATENCAO-SAUDE-DO-IDOSO e PROTOCOLO-SESDF-2014-AVALIACAO-FUNCIONAL-IDOSO): outra portaria (nº 993/2019), outro objeto (CIF nos CAPS AD).",
+   "Formulário em imagem guardado no original e deixado como [LEITURA VISUAL PENDENTE — Trilha I] (texto extenso).",
+   "Fluxograma R6-0226 no fim sob '### Anexo — Anexo 1 — Classificação Funcional de Idosos em Uso Abusivo de Álcool e Outras Drogas — Fluxograma' (título do manifesto); título do fluxograma e notas como texto; área das caixas renderizada em 200 dpi; texto das caixas em lista na ordem do fluxo, com ↔ nas setas duplas; notas com número sobrescrito (¹ a ⁵).",
+   "Cabeçalho 'Fluxograma' do anexo mantido uma vez; o da p. 2 retirado como cabeçalho repetido.",
+   "Temas: saude-mental (principal), saude-da-pessoa-idosa e reabilitacao-e-fisioterapia (classificação funcional, Gerência de Serviços de Saúde Funcional).",
+   "Status 'Conversão Revisada' com 'Conteúdo parcialmente recuperado: Não' (imagem guardada; leitura pendente registrada), como em obras anteriores com Trilha I."
+  ],
+  "erros": [
+   "Na caixa 'Idoso em uso abusivo de álcool e outras' do fluxograma, a palavra 'drogas' está na camada de texto, mas fica escondida pelo limite da caixa (o extrator a leu, get_text() não); transcrito o que a página mostra, explicado nas Observações.",
+   "Título da capa partido em três parágrafos, CID-10 colada ao título, critério de inclusão e referências 11, 13, 18 e 20 partidas: corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto chama o fluxograma de 'Anexo 1'; o PDF do fluxograma só diz 'Fluxograma', e o anexo que o protocolo traz é o formulário ('ANEXO: FORMULÁRIO…').",
+   "Título da capa 'Classificação Internacional de Incapacidade, Funcionalidade e Saúde' × texto 'Classificação Internacional de Funcionalidade, Incapacidade e Saúde'; título do anexo 'FUNCIONALIDAE'.",
+   "PDF do protocolo gerado em 09/12/2019, depois da Portaria SES-DF nº 993 (02/12/2019) e do DODF nº 232 (06/12/2019); fluxograma de 22/07/2019.",
+   "Referências 16 e 17: a mesma obra da OMS com anos diferentes (2015 e 2003)."
+  ]
+ },
+ {
+  "id": "R6-0223",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2016-ATENCAO-SAUDE-DA-CRIANCA.md",
+  "titulo_curto": "Atenção à Saúde da Criança na APS (Portaria SES-DF nº 287/2016)",
+  "linhas": 575,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 435713,
+  "pdf_sha256": "ae6eff0bec5c66b44139ac0e6a9d68e53316da2e253be724ca4de8b7fe64472c",
+  "palavras_pdf": 4495,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença: 4.495 palavras no PDF (sem o rodapé) e na transcrição.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra de um .md contra um ou mais PDFs (documento-mãe e anexos), com as normalizações do onda6_word.py, tirando marcadores, linhas de imagem, texto de figura e títulos editoriais de anexo, e, do PDF, as linhas retiradas e o texto das caixas de fluxograma lidas como texto da figura (--fora).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferencia.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Subtítulos a) a i) da seção 8 mantidos como parágrafos (como o extrator os deixou); os colados ao texto seguinte (c, e, f, g, h) foram separados.",
+   "Quadro 1 mantido como saiu do extrator (14 colunas; 'Meses' e 'Profissional', mescladas, na primeira célula e as demais vazias).",
+   "Parágrafo 'Exercer as atribuições…' separado da lista do NASF (sem marcador no PDF)."
+  ],
+  "erros": [
+   "onda6_word.py juntou a lista de 25 códigos CID-10 ao título da seção 4 e colou subtítulos, itens da Conduta Preventiva e referências; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto e lista da CPPAS: 'Atenção à Saúde da Criança e Fluxogramas'; o PDF não traz nenhum fluxograma (termina nas referências, p. 15), embora a Introdução anuncie a 'padronização de fluxogramas assistenciais'; o manifesto não liga anexo a esta obra. Os fluxogramas podem estar publicados em outro arquivo não baixado.",
+   "Mesma portaria (SES-DF nº 287, de 02/12/2016) aprova também o protocolo de detecção precoce do câncer de mama (R6-0214).",
+   "Citação '(DEMARZO, 2008)' no texto e 'DERMARZO' nas referências."
+  ]
+ },
+ {
+  "id": "R6-0214",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2016-DETECCAO-PRECOCE-CANCER-DE-MAMA.md",
+  "titulo_curto": "Detecção precoce do câncer de mama (Portaria SES-DF nº 287/2016)",
+  "linhas": 458,
+  "temas": [
+   "atencao-oncologica",
+   "saude-da-mulher",
+   "atencao-primaria-a-saude",
+   "regulacao-do-acesso"
+  ],
+  "vigencia_fim_declarada": "2018-12-06",
+  "pdf_bytes": 582486,
+  "pdf_sha256": "fe6516a25a434b3298503e634db5d98e4ece63a89f076e2f9fe86bb455c6e822",
+  "palavras_pdf": 3179,
+  "faltando": 2,
+  "sobrando": 1,
+  "explicacao_diferencas": "Faltam 'programa_c' e 'ontrole_cancer_mama' e sobra 'programa_controle_cancer_mama': endereço da referência 2, partido no fim da linha do PDF e unido na transcrição. Texto das figuras (gráficos, quadro de classificação de risco, fluxograma) fora da comparação.",
+  "figuras_guardadas": 5,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra de um .md contra um ou mais PDFs (documento-mãe e anexos), com as normalizações do onda6_word.py, tirando marcadores, linhas de imagem, texto de figura e títulos editoriais de anexo, e, do PDF, as linhas retiradas e o texto das caixas de fluxograma lidas como texto da figura (--fora).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferencia.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Não é repetição: o acervo tem PROTOCOLO-SESDF-2026-ASSISTENCIAL-CANCER-DE-MAMA, PROTOCOLO-SESDF-2023-TRATAMENTO-CANCER-DE-MAMA e PROTOCOLO-SESDF-2025-PADRONIZACAO-CONSULTAS-AMBULATORIAIS-MASTOLOGIA, todos outros documentos; nenhum revoga ou cita este.",
+   "Tabelas 1 e 2 (p. 6) montadas à mão (o extrator as partiu em 15 e 5 colunas).",
+   "Figuras renomeadas por tipo: p004-grafico-1.png, p005-grafico-2.png, p005-grafico-3.png, p010-tabela-1.jpeg (quadro CLASSIFICAÇÃO DE RISCO), p014-figura-1.jpeg (fluxograma sem título); brasões fora.",
+   "Gráficos 1 e 2: rótulos de dados em tabela; Gráfico 3 sem rótulos de dados (só título, série e eixo descritos). Quadro de classificação de risco em tabela; fluxograma em lista.",
+   "Cabeçalho institucional da p. 14 (só na capa e nessa página) mantido no corpo.",
+   "Subtema acesso-ambulatorial-eletivo (encaminhamento à mastologia via regulação com classificação de risco).",
+   "Vigência: 'vigente em atualização' (grupo PU), com a vigência da CPPAS (06/12/2016 a 06/12/2018) anotada como vencida no status_documental."
+  ],
+  "erros": [
+   "onda6_word.py partiu as Tabelas 1 e 2 em muitas colunas (linhas sombreadas e células de várias linhas) e não reconheceu a chamada 'unilateral9'; corrigidos à mão.",
+   "Fluxograma da p. 14 é imagem de 497 × 314 px: 'ATÉ 30 DIAS' (prioridade amarela) e 'BIRADS 4/5' lidos com dificuldade; registrado nas Observações para conferência se houver versão melhor."
+  ],
+  "inconsistencias": [
+   "Legenda do Gráfico 2 diz 'entre 2002 e 2012', mas o gráfico começa em 2004.",
+   "Quadro de classificação de risco: 'CID: 50.9' sem o 'C' e 'N64,9' com vírgula.",
+   "Referências da seção 14: a 5 e a 9 são iguais; numeração das referências da seção 1.1 difere da seção 14.",
+   "PDF regravado pelo ilovepdf em 08/12/2016, dois dias depois do DODF nº 228."
+  ]
+ },
+ {
+  "id": "R6-0265",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2024-GEQUALI-E-SUS-TERRITORIO-AGENTES-COMUNITARIOS.md",
+  "titulo_curto": "Nota Técnica nº 5/2024 GEQUALI — uso do e-SUS Território pelos ACS",
+  "linhas": 227,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "cadastros-e-sistemas-de-informacao",
+   "estrategia-de-saude-digital"
+  ],
+  "vigencia_fim_declarada": "2027-05-03",
+  "pdf_bytes": 205297,
+  "pdf_sha256": "e5b11f25809dc13b96ae7c037b199b501fe5ca0c8e1151af257b54e18d15b508",
+  "palavras_pdf": 2697,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença: 2.697 palavras no PDF (sem cabeçalho e rodapé de impressão do Chrome) e na transcrição.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra de um .md contra um ou mais PDFs (documento-mãe e anexos), com as normalizações do onda6_word.py, tirando marcadores, linhas de imagem, texto de figura e títulos editoriais de anexo, e, do PDF, as linhas retiradas e o texto das caixas de fluxograma lidas como texto da figura (--fora).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferencia.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nota da própria SES-DF (GEQUALI), não documento federal republicado.",
+   "Vigência como as notas já publicadas e CONCEITOS.md: validade de 36 meses a partir das assinaturas (item 6.1), contada da última (03/05/2024), até 03/05/2027 — situacao vigente; publicacao-institucional.",
+   "Seções 1 a 9 em negrito marcadas com ### (D11), como no documento-modelo.",
+   "relacoes: [] — a seção BASE LEGAL cita a PNAB (Portaria nº 2.436/2017) e a Portaria nº 77/2017, mas, como nas outras notas do acervo, não foram gravadas como fundamenta-se-em."
+  ],
+  "erros": [
+   "Referência CELUPPI et al. partida antes do ano; unida."
+  ],
+  "inconsistencias": [
+   "Itens 4.4 a 4.6 repetem palavra por palavra os itens 4.1 a 4.3.",
+   "Item 5.6 fala do 'e-SUS Vacinação' numa nota sobre o e-SUS Território (texto igual ao item 5.5 da Nota Técnica nº 6/2024).",
+   "Nota datada de 19/04/2024, assinada em 02 e 03/05/2024 (mesmos dias da Nota Técnica nº 6/2024), impressa em 16/05/2024."
+  ]
+ },
+ {
+  "id": "R6-0264",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2024-GEQUALI-E-SUS-VACINACAO.md",
+  "titulo_curto": "Nota Técnica nº 6/2024 GEQUALI — uso do aplicativo e-SUS Vacinação na APS",
+  "linhas": 214,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "vigilancia-em-saude",
+   "cadastros-e-sistemas-de-informacao",
+   "estrategia-de-saude-digital"
+  ],
+  "vigencia_fim_declarada": "2027-05-03",
+  "pdf_bytes": 175688,
+  "pdf_sha256": "efebda02e75b8e6a20b418e1f56b36c24d11d5756ccdf5f126643c0a996c7aed",
+  "palavras_pdf": 1834,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença: 1.834 palavras no PDF (sem cabeçalho e rodapé de impressão do Chrome) e na transcrição.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra de um .md contra um ou mais PDFs (documento-mãe e anexos), com as normalizações do onda6_word.py, tirando marcadores, linhas de imagem, texto de figura e títulos editoriais de anexo, e, do PDF, as linhas retiradas e o texto das caixas de fluxograma lidas como texto da figura (--fora).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferencia.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nota da própria SES-DF (GEQUALI), não documento federal republicado (o manual do MS é só citado).",
+   "Vigência: validade de 36 meses a partir das assinaturas (item 6.1), até 03/05/2027 — situacao vigente; publicacao-institucional.",
+   "Seções 1 a 9 em negrito marcadas com ### (D11).",
+   "Tema vigilancia-em-saude pela vacinação (registro de doses, cobertura vacinal), além de atenção primária e sistemas de informação.",
+   "relacoes: [] — base legal (PNI, Previne Brasil, PNAB, Portaria nº 77/2017, LGPD) não gravada como fundamenta-se-em, como nas outras notas do acervo."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "'imunopreveníveis' (1.1.1) × 'imunopreviníveis' (3.1, 3.2).",
+   "Nota datada de 02/05/2024; assinaturas de 02 e 03/05/2024; impressa em 17/05/2024."
+  ]
+ }
+]

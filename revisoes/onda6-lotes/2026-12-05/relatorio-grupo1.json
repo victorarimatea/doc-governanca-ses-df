@@ -1,0 +1,146 @@
+[
+ {
+  "id": "R6-0182",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2024-TRATAMENTO-ANTIMICROBIANO-GRAM-NEGATIVOS-MULTIRRESISTENTES.md",
+  "titulo_curto": "Tratamento antimicrobiano contra bactérias gram-negativas multirresistentes",
+  "linhas": 815,
+  "temas": [
+   "atencao-hospitalar",
+   "assistencia-farmaceutica",
+   "seguranca-do-paciente"
+  ],
+  "vigencia_fim_declarada": "2026-10-01",
+  "pdf_bytes": 518790,
+  "pdf_sha256": "246dba432988cca7ed3bd5b40c72d84c94dbdd6daabce2221d9706f86c99db94",
+  "palavras_pdf": 8234,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença. Contagem do PDF sem o rodapé repetido (27 linhas) e sem os 5 marcadores 'o' de segundo nível.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Tema novo sugerido: 'controle-de-infeccao-e-resistencia-antimicrobiana' (IRAS, uso racional de antimicrobianos e resistência bacteriana), hoje sem slug próprio; usados os mais próximos: atencao-hospitalar, assistencia-farmaceutica, seguranca-do-paciente."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome PROTOCOLO-SESDF-2024-… pelo ano da Portaria SES-DF nº 454/2024 citada na capa.",
+   "Subtítulos com letra A) a F) do item 8.3, em negrito no original, ficaram como parágrafos em negrito, não como títulos Markdown, porque o original os põe dentro do 8.3, antes do 8.3.1.",
+   "Listagem de Siglas e lista da CID-10, que o extrator juntou em parágrafos corridos, ficaram uma entrada por parágrafo, como no PDF.",
+   "Quadro 2: cabeçalho de três grupos mesclados reunido numa linha, cada grupo na primeira coluna que ocupa; Quadro 5: linhas internas das células de dosagem separadas por <br>.",
+   "Ordinais sobrescritos '3a'/'4a' escritos '3ª'/'4ª'; asteriscos escapados (\\*)."
+  ],
+  "erros": [
+   "Extrator: siglas (1.4) e CID-10 (4) juntadas em parágrafo corrido — separadas à mão.",
+   "Extrator: linha vazia criada no Quadro 1 e cabeçalhos dos Quadros 2 a 5 partidos em várias linhas — refeitos.",
+   "Extrator: fim do subtítulo E) '(ABRC)' tomado por título ### — reunido ao subtítulo.",
+   "Extrator: subtítulos A), D), F) colados ao parágrafo seguinte; '(modelo preditivo…)', definição de P. aeruginosa RDT, subitem de piperacilina e '- vide quadro 1)' separados indevidamente; referências 2, 3, 10, 11, 17 e 20 partidas — corrigidos à mão.",
+   "Extrator: itens 'iv.' e 'v.' na mesma linha (duas vezes) — separados."
+  ],
+  "inconsistencias": [
+   "Item 8.3.2 remete ao 'quadro 4' para vias e doses, mas as doses estão no Quadro 5 (mantido).",
+   "Alínea 'B) Piperacilina-tazobactam…' em negrito como se fosse subtítulo, e o subtítulo da seção Amp-C colado ao fim dela sem a letra B) (mantido).",
+   "Numeração dos elaboradores 1, 2, 3, 4, 1, 3 (mantida); linha 'El-Lababidi RM…' sem número depois da referência 20.",
+   "Siglas CCIH e CIM coladas na mesma linha ('HospitalarCIM').",
+   "Vigência declarada (01/10/2024 a 01/10/2026) vencida em 01/10/2026; a CPPAS lista o protocolo como vigente em atualização."
+  ]
+ },
+ {
+  "id": "R6-0190",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-DIAGNOSTICO-DESNUTRICAO-HOSPITALAR-GLIM.md",
+  "titulo_curto": "Diagnóstico de desnutrição hospitalar pelo GLIM",
+  "linhas": 741,
+  "temas": [
+   "nutricao-clinica",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 691785,
+  "pdf_sha256": "764d9a5d828cbfbc95aa17acc18f7e815130ffb64d7f0e8de9210bb23bddf9e2",
+  "palavras_pdf": 9905,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença. Contagem do PDF sem o rodapé repetido (39 linhas, inclusive o da página 20, retirado à mão). O texto do fluxograma da Figura 1 é texto do PDF e entrou na comparação; o '90°' da figura do Anexo 2, lido da imagem, ficou fora.",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Figura 1 (fluxograma GLIM em caixas de texto e setas, páginas 7 e 8) não foi apontada pelo extrator; recortada das duas páginas em 200 dpi, juntada numa imagem (p007-figura-1.png) e o texto das caixas transcrito em lista abaixo dela.",
+   "Anexo 2: guardada só a Figura 1 (desenho da altura do joelho com os ângulos de 90°, renomeada p037-figura-2.jpeg); Figuras 2 a 5 (fotos e desenhos sem texto) retiradas de assets e mantidas só com o marcador 'foto ou elemento ilustrativo, não guardado'.",
+   "Tabela 1 (Indicadores de Qualidade) e tabela do Anexo 01 (critérios GLIM) refeitas à mão; no Anexo 01, células mescladas escritas na primeira coluna, itens separados por <br>, chamadas de nota como ¹ a ⁶.",
+   "Método mnemônico DESNUTRIÇÃO com um item por parágrafo; faixas de dias da síndrome de realimentação e metas proteicas da UTI uma por parágrafo; itens com travessão de 8.5.3 e 10.2 como lista '- '.",
+   "Subitens 8.1.1 a 8.5.3 marcados como ##### e separados do texto colado; em 8.2.2 o 'O' que está na linha do título foi posto no início da frase seguinte.",
+   "Título do Anexo 01, impresso no pé da página 33 abaixo do rodapé, posto no início do anexo."
+  ],
+  "erros": [
+   "Extrator: rodapé da página 20 (em altura diferente) não reconhecido — retirado à mão e somado aos removidos na conferência.",
+   "Extrator: Tabela 1 partida em uma linha por linha de texto e continuação da página 24 fora da tabela — refeita.",
+   "Extrator: tabela do Anexo 01 só parcialmente reconhecida ('( ) Não desnutrido', '6' e 'GRAVIDADE DOENÇA' como título fora da tabela) — refeita.",
+   "Extrator: guardou como figuras as fotos e desenhos sem texto do Anexo 2 — retirados; não apontou o fluxograma vetorial/caixas de texto das páginas 7–8 — recortado à mão.",
+   "Primeira tentativa de separar as faixas de dias partiu '1º ao' de '3º dia' — corrigida.",
+   "Referências partidas em vários parágrafos e 31 e 37 coladas à anterior — reunidas/separadas."
+  ],
+  "inconsistencias": [
+   "Item 1.3 cita '34 artigos científicos', mas a lista tem 59 referências.",
+   "Referências 30 e 31 idênticas; a 29 termina com o DOI e o 'Disponível em:' da referência 26.",
+   "Títulos dos anexos diferentes na lista da página 33 e no início de cada anexo ('Avaliação Nutricional – Protocolo GLIM' x 'Avaliação Nutricional: Protocolo GLIM'; 'antropométricas.' x 'antropométrica').",
+   "Fluxograma escreve 'Critérios para diagnóstico de Nutrição' (por desnutrição).",
+   "PDF gerado em 19/12/2023, um dia depois da publicação no DODF nº 235 (18/12/2023); o documento não traz lista de elaboradores (metadados: Maria Leopoldina de Castro Villas Boas).",
+   "Vigência declarada (18/12/2023 a 18/12/2025) vencida em 18/12/2025; a CPPAS lista o protocolo como vigente em atualização."
+  ]
+ },
+ {
+  "id": "R6-0199",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-ATENDIMENTO-ODONTOLOGICO-PESSOAS-COM-DEFICIENCIA.md",
+  "titulo_curto": "Atendimento odontológico às pessoas com deficiência",
+  "linhas": 1438,
+  "temas": [
+   "saude-bucal",
+   "atencao-ambulatorial-especializada",
+   "regulacao-do-acesso",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": "2025-10-24",
+  "pdf_bytes": 1411840,
+  "pdf_sha256": "9343f57c274acc4728a2f96c5a26dc049c9df1e7f35e56b17251adb96299fc14",
+  "palavras_pdf": 21203,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença. Contagem do PDF sem o rodapé repetido (61 linhas, inclusive o da página 56, que o extrator pegou dentro da tabela do Anexo III) e sem os 42 marcadores 'o' de segundo nível; fora da comparação ficaram o texto do formulário do Anexo I (lido da imagem) e os sublinhados dos campos em branco do Anexo II (traços desenhados no PDF, sem texto).",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Tema novo sugerido: 'saude-da-pessoa-com-deficiencia' (eixo B), para protocolos de atenção à pessoa com deficiência; usados os mais próximos: saude-bucal, atencao-ambulatorial-especializada, regulacao-do-acesso (subtema acesso-ambulatorial-eletivo) e atencao-primaria-a-saude."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Obra mais pesada do grupo (61 páginas) feita por último; coube com qualidade, sem divisão (157 KB).",
+   "Anexo I (foto do formulário Guia de Consulta, Mod. 66.00, cerca de 100 palavras) transcrito por leitura visual em lista, na hora, sem deixar pendente para a Trilha I.",
+   "Anexo III refeito como uma só tabela (páginas 55–57); Anexo IV em três tabelas (AIH principal, especial e secundária), como no original; notas '*' e '**' em parágrafos próprios.",
+   "Campos em branco do termo do Anexo II escritos como sublinhados escapados (\\_).",
+   "Alíneas a) a m) e subalíneas a. a c. dos critérios de inclusão mantidas como parágrafos.",
+   "Numeração 11–16 das seções finais mantida como no original (o Word numerou como seção o texto 'Não se aplica' e 'Vide ANEXO II.')."
+  ],
+  "erros": [
+   "Extrator: chamada de nota '¹,³⁻⁴' partida (o '4' em parágrafo próprio) — reunida.",
+   "Extrator: parágrafos partidos na quebra de página ou de linha ('pouco'/'relevantes', 'na'/'“classificação…', 'NBR'/'9050', 'técnica de'/'Tratamento…', 'do tipo'/'Jennings', eritromicina 'crianças:', nistatina '100.000 a'/'600.000', '(POR'/'SEXTANTE)', 'Podem ser benignas ou malignas' duas vezes) — reunidos.",
+   "Extrator: Anexo III partido em três tabelas, uma com colunas vazias e o rodapé da página 56 dentro; nota final tomada por título ### — refeitos.",
+   "Extrator: Anexo IV com colunas vazias e as duas últimas linhas (página 61) fora da tabela — refeito.",
+   "Extrator: referências partidas; '10. Disponível em:' (fim do 'Volumen 10' da referência 27) não é referência nova — reunidas."
+  ],
+  "inconsistencias": [
+   "Mesma portaria e mesmo DODF (Portaria SES-DF nº 422/2023, DODF nº 199/2023) do Protocolo de Atendimento Odontológico em UTI, já no acervo — obras diferentes, não é repetição.",
+   "Quadro 3 repete linhas (nistatina a tramadol) no fim da terceira parte e no início da quarta; Anexo III repete o código 01.01.02.007-4 com e sem acentos.",
+   "Numeração das seções finais: '11-' seguido de '12- Não se aplica', '13-' seguido de '14- Vide ANEXO II.', depois '15-' e '16-'.",
+   "Cabeçalho do Quadro 3 'Cógido SES'; chamadas de nota em tamanho normal ('Regulador21', 'doenças;25', 'risco.13').",
+   "Sem lista de elaboradores (metadados do PDF: autor 'PC', título 'TOPICOS:').",
+   "Vigência declarada (24/10/2023 a 24/10/2025) vencida em 24/10/2025; a CPPAS lista o protocolo como vigente em atualização."
+  ]
+ }
+]

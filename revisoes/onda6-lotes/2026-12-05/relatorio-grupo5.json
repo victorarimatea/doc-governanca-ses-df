@@ -1,0 +1,173 @@
+[
+ {
+  "id": "R6-0212",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-TRATAMENTO-CANCER-COLO-UTERINO.md",
+  "titulo_curto": "Tratamento do Câncer de Colo Uterino",
+  "linhas": 660,
+  "temas": [
+   "atencao-oncologica",
+   "saude-da-mulher"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 399723,
+  "pdf_sha256": "2a9b883b8d7532ea89d7e66a2182f2ca6e3b00100fe34b73e6afa640e8e40801",
+  "palavras_pdf": 7932,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença (PDF sem o rodapé 'Comissão Permanente… - CPPAS Página N').",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Subtítulos sem número (ESTADIAMENTO, TNM (AJCC), Estágio inicial, Estádios…, PALIAÇÃO, GESTAÇÃO) mantidos como parágrafos; 'TNM (AJCC)' rebaixado de título (###) a parágrafo, como o bloco do estadiamento.",
+   "Linha 'IA; IB1/T1b1: …' mantida como está no PDF (o 'IA;' do estádio anterior começa a linha no original).",
+   "Células mescladas verticalmente da tabela 8.3.2 com o conteúdo na primeira linha e as seguintes vazias.",
+   "Palavras coladas sem espaço no próprio PDF (doestroma, maiordimensão, casoseja…) mantidas; chamadas de nota em tamanho normal mantidas como algarismos."
+  ],
+  "erros": [
+   "Extrator colou a lista do CID-10, pares de linhas do estadiamento (IB2/IB3, IIIA/IIIB) e itens com marcador ao parágrafo seguinte; separados à mão.",
+   "Extrator marcou 'TNM (AJCC)' como título de seção; corrigido.",
+   "Itens da lista SIGTAP e continuações das referências partidos em parágrafos; reunidos.",
+   "Siglário colado em três parágrafos; separado em uma sigla por linha."
+  ],
+  "inconsistencias": [
+   "Metadados do PDF com título 'TOPICOS:' e autor 'PC'; PDF gerado em 19/12/2023, um dia depois do DODF nº 235 (18/12/2023).",
+   "Vigência declarada (18/12/2023 a 18/12/2025) vencida; listado pela CPPAS como vigente em atualização (manifesto, grupo PU)."
+  ]
+ },
+ {
+  "id": "R6-0196",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-ODONTOLOGIA-ATENCAO-PRIMARIA.md",
+  "titulo_curto": "Odontologia na Atenção Primária",
+  "linhas": 658,
+  "temas": [
+   "saude-bucal",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": "2025-10-24",
+  "pdf_bytes": 507443,
+  "pdf_sha256": "8b44bc2e09c7026b97a2d4ff02e922ed707eb4db47c5e12810649bdd92f3c674",
+  "palavras_pdf": 7724,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença (PDF sem o rodapé; o '2018' da fonte do Quadro 2, retirado por engano pelo extrator como número de página, foi devolvido e contado). Texto da Tabela 1 (imagem) fora da conferência.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tabela 1 (agenda semanal do CD, imagem) guardada e transcrita por leitura visual em tabela de cinco dias com o intervalo.",
+   "Quadro 1: linha 'Legenda' e lista dos tipos de procedimento mantidas dentro da tabela, como no original, com <br> entre as linhas.",
+   "Quadro 4 com cabeçalho em duas linhas mantido em duas linhas.",
+   "Sete itens da receita (com hífen escrito) passados ao segundo nível da lista; ícones de marcador da lista AD 1-3 convertidos em itens de lista.",
+   "Campos de preenchimento do Anexo 1 (linhas desenhadas) transcritos como sublinhados escapados (\\_)."
+  ],
+  "erros": [
+   "Extrator retirou '2018' (fonte do Quadro 2, linha isolada perto do rodapé) como número de página; devolvido.",
+   "Extrator leu os campos do formulário do Anexo 1 como tabela; refeito como texto.",
+   "Listas do CID-10 e da CIAP coladas; separadas. 'ANEXO 1.' colado ao título da seção 12; separado.",
+   "Oito chamadas de nota sobrescritas seguidas de ponto ficaram em algarismos comuns; convertidas."
+  ],
+  "inconsistencias": [
+   "A referência 2 traz no próprio texto o rodapé 'Comissão Permanente de Protocolos… Página 21' (colado no meio da referência); mantido.",
+   "Metadados do PDF com o nome de uma usuária do Word no campo de autor; o protocolo não traz lista de elaboradores.",
+   "Vigência declarada (24/10/2023 a 24/10/2025) vencida; listado pela CPPAS como vigente em atualização (manifesto, grupo PU)."
+  ]
+ },
+ {
+  "id": "R6-0194",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2024-ODONTOLOGIA-HOSPITALAR.md",
+  "titulo_curto": "Odontologia Hospitalar",
+  "linhas": 972,
+  "temas": [
+   "saude-bucal",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": "2026-06-18",
+  "pdf_bytes": 674158,
+  "pdf_sha256": "58e0066f79228dc1b42a338402a1d0a47fc1a8b0e87bc5813c6a0c0d64b1026a",
+  "palavras_pdf": 12587,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença (PDF sem o rodapé e sem as 11 linhas de sublinhado dos campos do formulário do Anexo I, que a contagem do extrator inclui: 12.598 com elas).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Não é o mesmo documento que PROTOCOLO-SESDF-2023-ATENDIMENTO-ODONTOLOGICO-EM-UTI (Portaria 422/2023); transcrito como obra própria.",
+   "Dentro da seção 8: 'PROCEDIMENTOS EM ODONTOLOGIA HOSPITALAR SEGUNDO AS ÁREAS MÉDICAS:' com #### e as áreas I a XIII com #####; numeração sem 'X.' mantida.",
+   "Célula mesclada da Tabela 2 (Fase 3A/3B) na linha Fase 3A; linhas repetidas do fim da tabela 8.3.2 mantidas (estão no original).",
+   "Anexo I com rótulo e título unidos por travessão; sublinhados dos campos escapados (\\_)."
+  ],
+  "erros": [
+   "Extrator colou a lista do CID-10 em parágrafos longos; separada em um código por linha.",
+   "Extrator uniu 'PROCEDIMENTOS…' e 'I. ANEMIAS' num só título e marcou as áreas com ###; corrigido.",
+   "'Tipo I'/'Tipo II', 'Tratamento periodontal:' e item 'Aferir PA…' colados ou partidos; corrigidos. Endereço do InfoSaúde partido na célula da tabela de indicadores; reunido.",
+   "Continuações das referências partidas em parágrafos; reunidas."
+  ],
+  "inconsistencias": [
+   "PDF gerado em 08/07/2024, depois da publicação da Portaria SES-DF nº 279/2024 no DODF nº 114 (18/06/2024).",
+   "Numeração das áreas médicas pula o 'X.' (IX. NEFROLOGIA → XI. NEUROLOGIA E PSIQUIATRIA).",
+   "Tabela do item 8.3.2 repete no fim quatro linhas (metronidazol, paracetamol, tramadol).",
+   "Vigência declarada (18/06/2024 a 18/06/2026) vencida; listado pela CPPAS como vigente em atualização (manifesto, grupo PU)."
+  ]
+ },
+ {
+  "id": "R6-0192",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2024-MANEJO-ODONTOLOGICO-PACIENTES-ONCOLOGICOS.md",
+  "titulo_curto": "Manejo Odontológico em Pacientes Oncológicos",
+  "linhas": 1250,
+  "temas": [
+   "saude-bucal",
+   "atencao-oncologica",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "2026-07-04",
+  "pdf_bytes": 1113586,
+  "pdf_sha256": "0929353c17b18eb666acbfaad5cf372ceea8d2b5e3b196beed9c0f034c6c8b69",
+  "palavras_pdf": 16075,
+  "faltando": 12,
+  "sobrando": 4,
+  "explicacao_diferencas": "Cabeçalho 'Droga Categoria Indicação' da Tabela 7 repetido no topo da página 18, retirado ao unir a tabela (3); número da página 41 que o extrator deixou dentro da Tabela 15 (1); rótulos do Anexo 4 partidos pela coluna e reunidos (8 partes faltando: pacien, te, apresentaçã, o, posologi, a, di, a = 4 sobrando: paciente, apresentação, posologia, dia).",
+  "figuras_guardadas": 5,
+  "leituras_pendentes": [
+   "assets/PROTOCOLO-SESDF-2024-MANEJO-ODONTOLOGICO-PACIENTES-ONCOLOGICOS/p057-figura-9.jpeg — Anexo 2, folheto 'Protocolo de cuidados bucais destinado ao paciente sob radioterapia e quimioterapia' (quadro em imagem com cerca de 400 palavras, cinco grupos de cuidados): [LEITURA VISUAL PENDENTE — Trilha I]"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tabelas 1, 2, 3, 5, 6, 7, 10, 11, 12, 13, 15 e 16 remontadas a partir das palavras da página (colunas pela posição, linhas pelos traços horizontais ou pelo espaço entre registros), com script de trabalho da sessão; o extrator do acervo não foi copiado nem alterado (sem ajustes_extrator).",
+   "Tabelas 15 e 16: grupos de medicamentos (faixas de largura total) como linhas com o nome na primeira célula; o grupo 'ANALGÉSICOS E ANTI-INFLAMATÓRIOS', que no original fica acima do cabeçalho, passou a ser a primeira linha abaixo do cabeçalho; registros partidos entre páginas reunidos (regra 12).",
+   "Tabela 3 em dois blocos de grupos (3 + 4 colunas), com nome do grupo e fármacos separados por <br>.",
+   "Fotos clínicas do Quadro 1 não guardadas (marcador 'foto clínica, não guardada'); Quadro 2 (fotos com pontos de laser) guardado por trazer a informação dos pontos do protocolo.",
+   "Anexo 2 (folheto em imagem, ~400 palavras) guardado com leitura visual pendente da Trilha I, por passar do limite de ~200 palavras.",
+   "Anexos 1 a 4 marcados com ### (D11); itens 1 e 2 do Anexo 4 com ####.",
+   "Tabelas 9 e 14 mantidas como o extrator leu (primeira célula vazia = mesmo grupo)."
+  ],
+  "erros": [
+   "Extrator achatou ou misturou colunas em 12 tabelas (ver decisões) e manteve o número da página 41 dentro da Tabela 15; corrigido.",
+   "Extrator salvou como figura a máscara do quadro cinza da capa (imagem preta); descartada.",
+   "Subtítulos em negrito colados ao parágrafo seguinte (5 casos) e títulos de Quadro 1, Quadro 2 e Tabela 12 colados ao parágrafo anterior; separados.",
+   "39 referências coladas ou partidas pelo extrator; separadas uma por parágrafo pelo número.",
+   "Quatro chamadas de nota sobrescritas precedidas de ponto ('.23', '.29') ficaram em algarismos comuns; convertidas.",
+   "Na primeira montagem, a busca do fim das referências casou com a menção ao Anexo 1 no item 8 e duplicou o texto; corrigido antes de gravar, conferido pela contagem de palavras."
+  ],
+  "inconsistencias": [
+   "Tabela 12 intitulada 'Estadiamento clínico da Osteorradionecrose', mas trata da osteonecrose relacionada a medicamentos (ONM); subtítulo 'Conduta para Osteorradionecrose (ONM)'. Mantidos.",
+   "O texto remete à 'tabela 11' para os indicadores hematológicos e bioquímicos, que estão na Tabela 9.",
+   "Tabela 10 (prevenção da ONM) fala em 'terapia antirretroviral (TARV)' no contexto de terapia antirreabsortiva; mantido como no original.",
+   "Fonte do Quadro 1 truncada ('GUPTA et al., 20'); rodapé com 'Comissão Permante'.",
+   "Vigência declarada (04/07/2024 a 04/07/2026) vencida; listado pela CPPAS como vigente em atualização (manifesto, grupo PU)."
+  ]
+ }
+]

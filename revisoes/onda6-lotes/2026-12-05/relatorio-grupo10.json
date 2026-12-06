@@ -1,0 +1,213 @@
+[
+ {
+  "id": "R6-0215",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2013-HEPATOCARCINOMA-SORAFENIBE.md",
+  "titulo_curto": "Hepatocarcinoma — uso do sorafenibe",
+  "linhas": 602,
+  "temas": [
+   "atencao-oncologica",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 522732,
+  "pdf_sha256": "2cfb4d49b85e688f26fe1d6caedf7db255f8e34d3ffc4159009bd406fbb2ae5f",
+  "palavras_pdf": 5886,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença. PDF sem o rodapé repetido (23 linhas), com a linha \"2001\" (fim da referência 5, página 19) devolvida ao corpo; transcrição sem marcador, link e texto da figura.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Opção --lead-fator (fator do espaço entre linhas que abre parágrafo; o repositório usa 1,6, aqui 1,12) e chamada de nota sobrescrita no fim do parágrafo ignorada ao ver se ele fechou (\".¹⁰\" fecha o parágrafo).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/onda6_word_g10.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Conferido antes que o acervo não tinha obra igual (busca por sorafenibe, hepatocarcinoma e pelo endereço no acervo e no manifesto).",
+   "Nome PROTOCOLO-SESDF-2013-… pelo ano da Portaria SES-DF nº 171/2013 citada na capa; título do documento \"Hepatocarcinoma ou Carcinoma Hepatocelular\", e \"uso do sorafenibe\" (título da lista da CPPAS) entre parênteses no título do YAML.",
+   "Vigente em atualização: listado pela CPPAS em \"Protocolos vigentes em atualização\" sem período.",
+   "Itens com seta (➢) e bolinha como \"- \"; itens com quadradinho (ABLAÇÃO, EMBOLIZAÇÃO, QUIMIOTERAPIA PALIATIVA, SORAFENIBE) e traços de Radiológico/Combinado como \"  - \"; os \"***\" do texto do PDF mantidos.",
+   "TNM, estádios, grau histológico, fibrose e ECOG: um parágrafo por linha, como no original; a quebra \"G2 Moderadamente / diferenciado G3 / Pobremente diferenciado\" mantida sem reordenar.",
+   "Referências remontadas uma por parágrafo, a partir das linhas do PDF, mantendo a numeração repetida do original.",
+   "\"5a\"/\"3a\" (a sobrescrito) escritos \"5ª\"/\"3ª\".",
+   "Os dois avisos de possível parágrafo partido do consolidador (linhas 213 e 388) foram conferidos no PDF e mantidos: a quebra \"G2 Moderadamente / diferenciado G3\" é do original, e \"endo assim\" (sem o \"S\") abre parágrafo novo no PDF."
+  ],
+  "erros": [
+   "Extrator do repositório: parágrafos e itens inteiros juntados, porque o espaço entre parágrafos (1,2 a 1,5 vez o entrelinha) fica abaixo do limiar de 1,6 e porque o parágrafo terminado em chamada de nota (\".¹⁰\") não era visto como fechado — resolvido com a cópia ajustada (--lead-fator 1.12).",
+   "Extrator: a linha \"2001\" (fim da referência 5, perto do pé da página 19) foi retirada como número de página — devolvida ao corpo.",
+   "Extrator: referências juntadas em poucos parágrafos e itens de lista partidos em dois parágrafos — corrigidos à mão; título do item 4 reunido; \"ABLAÇÃO\" separado do parágrafo."
+  ],
+  "inconsistencias": [
+   "Capa cita a Portaria SES-DF nº 171, de 05/07/2013 (DODF nº 139, de 08/07/2013), e o PDF foi gerado em 26/08/2019; a lista da CPPAS não traz período de vigência.",
+   "Numeração das referências repetida no original (27 e 28 duas vezes, 39 duas vezes); chamadas de nota no texto vão até 46, mas a lista termina em 43.",
+   "O texto cita \"ASSLD\" e \"AASLD\" para a mesma entidade."
+  ]
+ },
+ {
+  "id": "R6-0279",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2022-GASF-ENFRENTAMENTO-DENGUE-APS.md",
+  "titulo_curto": "Organização de serviços da APS e manejo clínico em rede para o enfrentamento à dengue",
+  "linhas": 626,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "vigilancia-em-saude",
+   "classificacao-de-risco",
+   "urgencia-e-emergencia"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1241261,
+  "pdf_sha256": "d64a3baa6af3fe4c9f7c1dc6388389b9e380abe9922208e9bc8edb0bb7cab3d2",
+  "palavras_pdf": 7487,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença. PDF sem o cabeçalho e o rodapé de impressão do Chrome (39 linhas); transcrição sem marcadores, links e texto das figuras e sem as marcas <br>.",
+  "figuras_guardadas": 6,
+  "leituras_pendentes": [
+   "assets/NOTA-TECNICA-SESDF-8-2022-GASF-ENFRENTAMENTO-DENGUE-APS/p006-figura-1.png — Quadro 2 (orientações para hidratação oral de pacientes com suspeita de dengue), cerca de 260 palavras: [LEITURA VISUAL PENDENTE — Trilha I]"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome NOTA-TECNICA-SESDF-8-2022-GASF-… (nº 8/2022, última sigla GASF).",
+   "Vigente: vigência declarada \"até que haja necessidade de uma nova revisão do fluxo proposto\", sem prazo.",
+   "Tabela de manejo clínico (Grupos A a D) remontada por script próprio a partir das linhas do PDF atribuídas às colunas pelos traços verticais: título de cada grupo em parágrafo e tabela de três colunas com uma linha; linhas da célula separadas por <br>, juntando só as quebradas pela largura; marcadores desenhados como \"• \", hífens escritos mantidos.",
+   "Seis imagens com informação guardadas; cinco com o texto transcrito por leitura visual (Quadro 1, fluxograma de classificação de risco, Quadro 3, recomendações específicas, tabela de notificação); Quadro 2 deixado como pendência da Trilha I por passar de ~200 palavras.",
+   "Subitens 7.1 a 7.4, 11.1 e 11.2 marcados com #### e CAPACITAÇÕES, DA VIGÊNCIA DA NOTA TÉCNICA e REFERÊNCIAS com ###.",
+   "Temas: APS principal, vigilância (notificação), classificação de risco e urgência (manejo dos grupos C e D), com subtema condutas-assistenciais-em-urgencia."
+  ],
+  "erros": [
+   "Extrator onda6_sei.py: tabela de manejo das páginas 3 a 6 achatada em parágrafos que misturavam as três colunas — remontada.",
+   "Extrator onda6_sei.py não guarda imagens: as seis figuras foram extraídas à parte (extract_image, formato original PNG).",
+   "Extrator: subitens 7.x e 11.1/11.2 não marcados como título (negrito com número separado por tabulação) — marcados à mão."
+  ],
+  "inconsistencias": [
+   "Impressão do SEI de 10/11/2022, seis meses depois das assinaturas (06 a 11/05/2022), com a anotação \"Exclusão de quadro que tratava da dengue e COVID-19\": o documento foi editado depois de assinado.",
+   "O texto remete a itens com numeração diferente da real: \"NOTIFICAR (VER ITEM 9)\", mas a notificação é o item 8, e \"classificação dos grupos para dengue (item 7)\" no item 7.1, mas o manejo por grupos é o item 6."
+  ]
+ },
+ {
+  "id": "R6-0262",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-7-2025-GEQUALI-AGENDAMENTO-ONLINE-CONSULTAS-APS.md",
+  "titulo_curto": "Agendamento online de consultas programadas na APS",
+  "linhas": 559,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "estrategia-de-saude-digital",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 119689,
+  "pdf_sha256": "6e5a7e7fd0673d9648f849d092481f872fa5a57b6b57671a46055db7e5163e36",
+  "palavras_pdf": 4674,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença. PDF sem o rodapé do SEI repetido (\"Nota Informativa 7 (182551651) SEI … / pg. N\", 13 linhas).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Prefixo NOTA-INFORMATIVA-SESDF-7-2025-GEQUALI-…, como a nota informativa já publicada; tipo_documental \"Nota Informativa\", especie nota-tecnica.",
+   "Extraída com ferramentas/onda6_word.py, e não com onda6_sei.py: o PDF foi gerado pelo próprio SEI (wkhtmltopdf), sem o cabeçalho/rodapé do Chrome; o extrator do Word retirou o rodapé repetido e leu as 13 tabelas do cronograma.",
+   "Vigente (sem prazo de validade); natureza assistencial, como as demais notas da onda, embora o conteúdo seja organização do acesso (a nota informativa anterior do acervo, sobre licitação, ficou como gestao).",
+   "Títulos 1 a 9 com ### e 5.x, 8.x e 9.x com ####; células mescladas do cronograma vazias nas linhas seguintes."
+  ],
+  "erros": [
+   "onda6_sei.py neste PDF do wkhtmltopdf: rodapé do SEI no meio do texto e tabelas achatadas — trocado pelo onda6_word.py.",
+   "onda6_word.py: títulos numerados não marcados; número da nota e data na mesma linha; título do Anexo A partido; referência de Postal et al. partida; endereço de conferência partido — corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "Cabeçalho usa SES/SEAS/SAIS e a equipe responsável SES/SAES/SAIS.",
+   "Data da nota 24/09/2025, assinaturas de 25/10 a 01/11/2025 e PDF gerado em 03/11/2025.",
+   "Item 9.2.1 fala em \"até 15 UBS\" por semana, mas as semanas 10 e 12 ativam 16 UBS (os totais de cada semana conferem com as linhas)."
+  ]
+ },
+ {
+  "id": "R6-0278",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2023-GASPVP-ACESSO-POPULACAO-SITUACAO-DE-RUA-APS.md",
+  "titulo_curto": "Acesso de pessoas em situação de rua aos serviços de Atenção Primária",
+  "linhas": 257,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "vigencia_fim_declarada": "2025-12-20",
+  "pdf_bytes": 211565,
+  "pdf_sha256": "0c769c98ceb81a89ebd05a9e0b823ede4051e81d459384d3a7ec9d3d0776a08f",
+  "palavras_pdf": 3332,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença. PDF sem o cabeçalho e o rodapé de impressão do Chrome (12 linhas).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigência de 2 anos (item 4.1) contada da última assinatura (20/12/2023), vencida em 20/12/2025: situacao vigente com \"Vigente com o vencimento anotado\" no status_documental (CONCEITOS.md, como a Nota Técnica nº 1/2023 da mesma gerência gravada neste lote por outro grupo).",
+   "Nome NOTA-TECNICA-SESDF-4-2023-GASPVP-ACESSO-POPULACAO-SITUACAO-DE-RUA-APS."
+  ],
+  "erros": [
+   "onda6_sei.py partiu três parágrafos em linhas que começam por número (\"2019. Portaria…\", \"2022.\", \"6º do Decreto\") — unidos à mão."
+  ],
+  "inconsistencias": [
+   "Referência à Portaria nº 1.255 \"de 18 de julho de 2021\" com DOU de \"21 jun. 2021\" e endereço trocado; Portaria SES nº 77/2017 citada com o DODF nº 188 de 02/10/2020 (o da Lei nº 6.691/2020).",
+   "Quatro endereços de referências cortados no próprio PDF impresso (texto passa da margem)."
+  ]
+ },
+ {
+  "id": "R6-0224",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2013-DEFICIENCIA-G6PD-CRIANCAS.md",
+  "titulo_curto": "Atenção às crianças com deficiência de G6PD",
+  "linhas": 302,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-primaria-a-saude",
+   "hematologia-e-hemoterapia"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 374491,
+  "pdf_sha256": "8c1d2227203b4bf0ced00af9dcd5511c006e6296e4f4965539c12417ed4e3daf",
+  "palavras_pdf": 1923,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença. PDF sem o rodapé repetido (8 páginas); transcrição sem marcador, link e texto da figura e sem as marcas <br> e <sub>.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Opção --lead-fator (fator do espaço entre linhas que abre parágrafo; o repositório usa 1,6, aqui 1,12) e chamada de nota sobrescrita no fim do parágrafo ignorada ao ver se ele fechou (\".¹⁰\" fecha o parágrafo).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/onda6_word_g10.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Conferido antes que o acervo não tinha obra igual (busca por G6PD, glicose-6-fosfato e pelo endereço); a Nota Técnica nº 2/2026-CGEMA/DEDT/SVSA/MS (R6-0689) é federal e está fora da onda.",
+   "Nome PROTOCOLO-SESDF-2013-… pelo ano da Portaria SES-DF nº 335/2013 (DODF de 03/01/2014).",
+   "Vigente em atualização: listado pela CPPAS em \"Protocolos vigentes em atualização\" (Pediatria) sem período.",
+   "Tabela de medicamentos do item 8.1 com um nome por linha da célula (<br>); linha partida entre as páginas 4 e 5 unida; calendário de acompanhamento montado à mão.",
+   "Itens 1 a 5 da legenda do fluxograma (negrito num quadro) como parágrafos, não títulos; nota de rodapé da página 1 em <sub> depois do parágrafo que ela partia."
+  ],
+  "erros": [
+   "Extrator: itens da legenda do fluxograma marcados como ### e partidos; calendário achatado; nota de rodapé no meio do parágrafo; referências partidas; título do item 4 partido — corrigidos à mão.",
+   "Extrator: tabela de medicamentos com os nomes de cada célula juntados por espaço — remontada com <br>."
+  ],
+  "inconsistencias": [
+   "Capa: área da Subsecretaria de Atenção Primária à Saúde (SAPS) e cabeçalho com \"SUBSECRETARIA DE ATENÇÃO À SAÚDE\"; PDF gerado em 03/10/2018 para portaria de 30/12/2013.",
+   "Título da referência 2 diz \"glucose-6-phosphatase dehydrogenase\"."
+  ]
+ }
+]
