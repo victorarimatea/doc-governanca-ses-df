@@ -7,19 +7,35 @@ autor: Ministro de Estado da Saúde
 data_criacao: '2017-09-28'
 data_publicacao: '2017-10-03'
 idioma: Português (Brasil)
-status_documental: Vigente — texto compilado do Saúde Legis em 29/11/2026; o Anexo XXVI (Política Nacional de Regulação) aparece tachado, revogado pela Portaria GM/MS nº 9.262/2025
+status_documental: Vigente — texto compilado do Saúde Legis em 29/11/2026, conferido sem alteração em 06/12/2026; o Anexo XXVI (Política Nacional de Regulação) aparece tachado, revogado pela Portaria GM/MS nº 9.262/2025
 arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.1'
+versao_transcricao: '1.2'
 temas: [organizacao-do-sus, saude-mental, assistencia-farmaceutica, direitos-dos-usuarios-e-equidade]
+esfera: federal
+orgao_emissor: ministerio-da-saude
+especie: portaria
+natureza: normativa
+vigencia:
+  situacao: parcialmente-revogada
+  inicio: null
+  fim: null
+  verificada_em: "2026-12-06"
+  fonte_verificacao: "Saúde Legis"
+relacoes:
+  - {tipo: revogada-por, referencia: "Portaria GM/MS nº 9.262/2025", alvo: "PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO", dispositivo: "Anexo XXVI"}
+publicacao_oficial:
+  publicado: true
+  veiculo: "2017-10-03"
+acesso: publico
 # >>> divisao-em-partes (bloco acrescentado na divisão; não faz parte da transcrição)
 divisao:
   dividido: true
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 5
-  bytes_integral: 3165543
-  sha256_integral: 37e31f3a3d7ae78ad129e31ba1ea46017cf206194727f20e3ef5af5a924bad4a
+  bytes_integral: 3166405
+  sha256_integral: be7cc5b3505e6ec5af73e6672d2cec192f89b614c758ec85e5ac10433f63719e
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS--PARTE-01-DE-05.md
@@ -43,22 +59,6 @@ divisao:
       bytes: 155405
       sha256: 10feb7e8464fea524fa785132f69ad222dbed8b7114c86f5fd17d4966c9a2361
 # <<< divisao-em-partes
-esfera: federal
-orgao_emissor: ministerio-da-saude
-especie: portaria
-natureza: normativa
-vigencia:
-  situacao: parcialmente-revogada
-  inicio: null
-  fim: null
-  verificada_em: "2026-11-29"
-  fonte_verificacao: "Saúde Legis"
-relacoes:
-  - {tipo: revogada-por, referencia: "Portaria GM/MS nº 9.262/2025", alvo: "PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO", dispositivo: "Anexo XXVI"}
-publicacao_oficial:
-  publicado: true
-  veiculo: "2017-10-03"
-acesso: publico
 ---
 <!-- >>> divisao-em-partes:aviso -->
 > **Documento dividido em 5 partes — este arquivo é o índice e a ficha técnica, não o texto integral.** O original passou de 1 MB, limite de leitura do GitHub, e o Conteúdo Integral Transcrito foi distribuído, sem nenhuma alteração, pelas 5 partes listadas na seção "Conteúdo Integral Transcrito". Para analisar a redação completa, leia todas as partes, na ordem, ou reintegre com `python3 ferramentas/reintegrar.py 03-portarias-ministeriais/PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.md` (o script confere o SHA-256 do original). Regras: [AGENTS.md](../AGENTS.md).
@@ -79,7 +79,7 @@ acesso: publico
 | Número de Páginas | 703 |
 | Nome do Arquivo Original | PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.pdf |
 | Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -94,6 +94,7 @@ acesso: publico
 - **Imagem:** o anexo ilustrado identificado como "anexo2anexoxxviii" é imagem e não foi transcrito nesta versão (pendência de leitura visual). Brasão da República no topo (não transcrito).
 - **Imagens (v1.1, Trilha I, 29/11/2026):** 1 imagem(ns) de conteúdo baixada(s) do Saúde Legis no formato original e guardada(s) em `assets/PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS/` (341 KB), ligada(s) ao marcador. Texto da figura transcrito por leitura visual em 0; nas demais (1), formulários e quadros extensos, a leitura visual fica pendente na Trilha I. Trechos lidos de imagem ficam fora da conferência palavra a palavra. Brasão no topo (não guardado).
 - **Conferência:** palavra a palavra, PDF e transcrição têm 489.518 palavras. A única diferença são 49 itens de listas numeradas que o HTML numera a partir de 2, 3, 4… (atributo `start`) e que o gerador de PDF numerou todos como 1; a transcrição segue o HTML.
+- **Conferência de vigência (versão 1.2, 06/12/2026):** a página da norma no Saúde Legis (mesmo endereço), aberta em 06/12/2026, às 22h56 (horário de Brasília), no navegador do app Claude no computador do Victor (da nuvem a página recusa a conexão), tem as mesmas notas do texto transcrito: 4.442 "Redação dada pel…", 93 "Incluído/a pel…" e 1.273 "Revogado/a pel…" nos dois; a nota mais recente nos dois é a da PRT GM/MS nº 12.236, de 25/09/2026. O Saúde Legis ainda não incorporou a Portaria GM/MS nº 12.301/2026 (Anexo XLVI, Política Nacional de Informação e Saúde Digital) nem a nº 12.555/2026 (Política Nacional de Atenção à Saúde dos Povos Indígenas, Anexo XIV), achados da busca temática; a conferência se repete quando a página for atualizada. O texto transcrito não mudou.
 
 ---
 

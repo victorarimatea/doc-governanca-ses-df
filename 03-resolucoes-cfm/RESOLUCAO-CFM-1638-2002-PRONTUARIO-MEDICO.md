@@ -7,22 +7,22 @@ autor: "Conselho Federal de Medicina (Edson de Oliveira Andrade, Presidente; Rub
 data_criacao: "2002-07-10"
 data_publicacao: "2002-08-09"
 idioma: "Português (Brasil)"
-status_documental: "Sem nota de revogação ou alteração no PDF do CFM, que remete à Resolução CFM nº 1.821/2007 ('VER TAMBÉM'); a situação na página da norma no CFM não foi conferida"
+status_documental: "Em vigor segundo a busca de normas do CFM (06/12/2026); sem nota de revogação ou alteração no PDF do CFM, que remete à Resolução CFM nº 1.821/2007 ('VER TAMBÉM')"
 arquivo_original: "RESOLUCAO-CFM-1638-2002-PRONTUARIO-MEDICO.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2002/1638_2002.pdf"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [prontuario]
 esfera: federal
 orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:
-  situacao: nao-verificada
-  inicio: null
+  situacao: vigente
+  inicio: "2002-08-09"
   fim: null
-  verificada_em: "2026-11-08"
-  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+  verificada_em: "2026-12-06"
+  fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
 relacoes: []
 publicacao_oficial:
   publicado: true
@@ -44,7 +44,7 @@ acesso: publico
 | Número de Páginas | 3 |
 | Nome do Arquivo Original | RESOLUCAO-CFM-1638-2002-PRONTUARIO-MEDICO.pdf |
 | Link Externo de Acesso | https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2002/1638_2002.pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -57,6 +57,7 @@ acesso: publico
 - **Método:** extração com `pdftotext` (Poppler 24.02), página a página. Novo parágrafo no título, na nota de publicação, no "VER TAMBÉM", na ementa, no preâmbulo, em cada "CONSIDERANDO", no "RESOLVE:", em cada artigo, item e alínea, na data e em cada linha das assinaturas; demais linhas unidas com espaço. Nenhuma palavra dividida em fim de linha. O "p.184-5" tem hífen real.
 - **Marcadores de página (Estratégia D10):** `<!-- página N do PDF -->`; a alínea "e" do art. 5º continua na página 3, e o marcador fica dentro dela.
 - **Grafia do original preservada:** "Art. 1º -" com traço depois do número; "RESOLUÇÃO CFM 1821/2007" sem ponto no milhar; o travessão em "Identificação do paciente –".
+- **Conferência de vigência (versão 1.1, 06/12/2026):** busca de normas do portal do CFM (https://portal.cfm.org.br/buscar-normas-cfm-e-crm/), consultada em 07/12/2026, às 01h55 (UTC), ainda no ciclo da revisão semanal de 06/12/2026: situação "Em vigor". Revisão de conformidade: o PDF do CFM baixado de novo nesta revisão tem o mesmo SHA-256 registrado no `REVISAO-CONTROLE.md` para o PDF-fonte guardado, e a conferência palavra a palavra refeita (PDF sem o rodapé e o cabeçalho do CFM × Conteúdo Integral Transcrito) deu 794 palavras nos dois, zero faltando e zero sobrando. O texto transcrito não mudou.
 
 ---
 

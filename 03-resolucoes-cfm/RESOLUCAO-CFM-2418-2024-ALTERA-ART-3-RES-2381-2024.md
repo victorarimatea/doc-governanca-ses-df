@@ -7,11 +7,11 @@ autor: "Conselho Federal de Medicina (José Hiran da Silva Gallo, Presidente; Al
 data_criacao: "2024-10-02"
 data_publicacao: "2024-10-09"
 idioma: "Português (Brasil)"
-status_documental: "Vigente desde a publicação (art. 2º); a nova redação do art. 3º já consta do texto compilado da Resolução CFM nº 2.381/2024; a situação na página da norma no CFM não foi conferida"
+status_documental: "Em vigor segundo a busca de normas do CFM (06/12/2026), desde a publicação (art. 2º); a nova redação do art. 3º já consta do texto compilado da Resolução CFM nº 2.381/2024. A pauta da 11ª Sessão Plenária do CFM (24 a 27/11/2026) trouxe proposta de revogação desta resolução; nada publicado até 06/12/2026"
 arquivo_original: "RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2024/2418_2024.pdf"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [documentos-medicos]
 esfera: federal
 orgao_emissor: cfm
@@ -21,8 +21,8 @@ vigencia:
   situacao: vigente
   inicio: "2024-10-09"
   fim: null
-  verificada_em: "2026-11-08"
-  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+  verificada_em: "2026-12-06"
+  fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
 relacoes:
   - {tipo: altera, referencia: "Resolução CFM nº 2.381/2024", alvo: "RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS", dispositivo: "art. 3º"}
 publicacao_oficial:
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 2 |
 | Nome do Arquivo Original | RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024.pdf |
 | Link Externo de Acesso | https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2024/2418_2024.pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -60,6 +60,7 @@ acesso: publico
 - **Itálico:** "In casu" está em itálico no original; a marcação não foi reproduzida.
 - **Método:** extração com `pdftotext -bbox-layout` (Poppler 24.02); novo parágrafo pelo espaçamento vertical e em cada marcador jurídico. Correção manual: as assinaturas, lado a lado, postas em sequência (nome, cargo).
 - **Grafia do original preservada:** "N°" e "n°" com o sinal de grau; "Secretário Geral" sem hífen; "Resolução CFM n° 2418/2024" sem ponto no título da exposição de motivos; "dispões" e "localizou-se algumas demandas".
+- **Conferência de vigência (versão 1.1, 06/12/2026):** busca de normas do portal do CFM (https://portal.cfm.org.br/buscar-normas-cfm-e-crm/), consultada em 07/12/2026, às 01h55 (UTC), ainda no ciclo da revisão semanal de 06/12/2026: situação "Em vigor". Revisão de conformidade: o PDF do CFM baixado de novo nesta revisão tem o mesmo SHA-256 registrado no `REVISAO-CONTROLE.md` para o PDF-fonte guardado, e a conferência palavra a palavra refeita (PDF sem o rodapé e o cabeçalho do CFM × Conteúdo Integral Transcrito) deu 750 palavras nos dois, zero faltando e zero sobrando. O texto transcrito não mudou.
 
 ---
 

@@ -7,22 +7,22 @@ autor: "Conselho Federal de Medicina (Carlos Vital Tavares Corrêa Lima, Preside
 data_criacao: "2018-10-24"
 data_publicacao: "2018-11-29"
 idioma: "Português (Brasil)"
-status_documental: "Sem nota de revogação ou alteração no PDF do CFM; revoga o art. 10 da Resolução CFM nº 1.821/2007; a situação na página da norma no CFM não foi conferida"
+status_documental: "Em vigor segundo a busca de normas do CFM (06/12/2026); sem nota de revogação ou alteração no PDF do CFM; revoga o art. 10 da Resolução CFM nº 1.821/2007"
 arquivo_original: "RESOLUCAO-CFM-2218-2018-REVOGA-ART-10-RES-1821-2007.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2218_2018.pdf"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [prontuario]
 esfera: federal
 orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:
-  situacao: nao-verificada
-  inicio: null
+  situacao: vigente
+  inicio: "2018-11-29"
   fim: null
-  verificada_em: "2026-11-08"
-  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+  verificada_em: "2026-12-06"
+  fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
 relacoes:
   - {tipo: revoga, referencia: "Resolução CFM nº 1.821/2007", alvo: "RESOLUCAO-CFM-1821-2007-PRONTUARIO-ELETRONICO", dispositivo: "art. 10"}
 publicacao_oficial:
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 2 |
 | Nome do Arquivo Original | RESOLUCAO-CFM-2218-2018-REVOGA-ART-10-RES-1821-2007.pdf |
 | Link Externo de Acesso | https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2218_2018.pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -57,6 +57,7 @@ acesso: publico
 - **Títulos (Estratégia D11):** o título "EXPOSIÇÃO DE MOTIVOS DA RESOLUÇÃO CFM Nº 2.218/2018", na página 2, marcado com `###`, como os anexos.
 - **Método:** extração com `pdftotext -bbox-layout` (Poppler 24.02); novo parágrafo pelo espaçamento vertical entre linhas e em cada marcador jurídico; demais linhas unidas com espaço. As assinaturas, lado a lado na página, foram postas em sequência (nome, cargo). Nenhuma palavra dividida em fim de linha.
 - **Grafia do original preservada:** "artigo 10º"; "Decreto n° 44.045" com o sinal de grau; "revoga-se os dispositivos"; "adequados a nova realidade" sem crase; "Resolução CFM nº 1.821/2017" na exposição de motivos (o ano correto da resolução é 2007).
+- **Conferência de vigência (versão 1.1, 06/12/2026):** busca de normas do portal do CFM (https://portal.cfm.org.br/buscar-normas-cfm-e-crm/), consultada em 07/12/2026, às 01h55 (UTC), ainda no ciclo da revisão semanal de 06/12/2026: situação "Em vigor". Revisão de conformidade: o PDF do CFM baixado de novo nesta revisão tem o mesmo SHA-256 registrado no `REVISAO-CONTROLE.md` para o PDF-fonte guardado, e a conferência palavra a palavra refeita (PDF sem o rodapé e o cabeçalho do CFM × Conteúdo Integral Transcrito) deu 419 palavras nos dois, zero faltando e zero sobrando. O texto transcrito não mudou.
 
 ---
 

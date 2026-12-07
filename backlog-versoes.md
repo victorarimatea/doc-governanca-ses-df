@@ -2,6 +2,37 @@
 
 ---
 
+## v1.72.0 — 2026-12-06
+
+**Tipo de alteração:** revisão semanal da Trilha M (M-02 e M-03): seis transcrições novas da Onda 7, oito resoluções do CFM e a Portaria de Consolidação GM/MS nº 2/2017 revistas, itens médios da busca temática incluídos na Onda 7
+**Autorizado por:** `AUTONOMIA.md` §1 (transcrição nova com conferência palavra a palavra; revisão de vigência; correção de controles; candidatos de prioridade alta); itens BT2612-M1 a M7 aprovados pelo Victor em 04/12/2026 ("Os itens de prioridade média devem entrar")
+**Status:** ativo
+**Exposição de motivos:** a revisão de domingo segue a Trilha M. O lote juntou o que a nuvem alcança com fonte oficial: as resoluções do CFM (PDF e busca de normas do portal abrem da nuvem), as RDCs da AnvisaLegis e, pelo navegador do app no computador do Victor, o Saúde Legis. O relatório está em `revisoes/REVISAO-2026-12-06.md`.
+
+### Alterações
+- **Transcrições novas (Onda 7, versão 1.0, skill v1.15 com as regras do acervo):**
+  - `03-resolucoes-cfm/RESOLUCAO-CFM-2171-2017-COMISSOES-DE-REVISAO-DE-OBITO.md` (R7-02): texto compilado do CFM, com a redação anterior dos arts. 1º, 2º, 4º, 6º e 12 riscada e os considerandos apostilados ("Onde se lê / Leia-se"); 2.914 palavras;
+  - `03-resolucoes-cfm/RESOLUCAO-CFM-2469-2026-ALTERA-RES-2171-2017-REVISAO-DE-OBITO.md` (R7-03): em vigor desde 30/11/2026; 2.405 palavras;
+  - `03-resolucoes-cfm/RESOLUCAO-CFM-1805-2006-TERMINALIDADE.md` e `RESOLUCAO-CFM-1995-2012-DIRETIVAS-ANTECIPADAS-DE-VONTADE.md` (R7-09): 1.812 e 1.255 palavras;
+  - `04-resolucoes-anvisa/RDC-ANVISA-917-2024-ATENCAO-DOMICILIAR.md` (R7-10): a RDC nº 11/2006 prevista estava revogada pela RDC nº 917/2024 (AnvisaLegis); entrou a vigente; 2.255 palavras;
+  - `04-resolucoes-anvisa/RDC-ANVISA-1002-2025-SERVICOS-ODONTOLOGICOS.md` (R7-06): prazo de adequação até 11/12/2026; 14.321 palavras.
+  - Todas com conferência palavra a palavra sem diferença; PDFs guardados na `00-entrada` com o nome-base do Markdown (os do CFM como baixados; os da ANVISA gerados do bloco do ato com WeasyPrint).
+- **Revisão de conformidade e vigência (versão 1.1):** Resoluções CFM nº 1.638/2002, 1.779/2005, 2.077/2014, 2.217/2018, 2.218/2018, 2.381/2024, 2.382/2024 e 2.418/2024. Os PDFs atuais do CFM têm o mesmo SHA-256 dos guardados (menos o Código de Ética, que no CFM é hoje o texto compilado e no acervo a edição de bolso de 2019, com as mesmas alterações); conferência palavra a palavra refeita sem diferença em sete. Situação na busca de normas do CFM: "Em vigor" em sete (cinco passam de `nao-verificada` a `vigente`, com `vigencia.inicio`); a 2.382/2024 está "Suspensa" e fica `nao-verificada` até haver valor para norma suspensa (item SUSPENSA-CFM).
+- **Portaria de Consolidação GM/MS nº 2/2017 (versão 1.2):** a página do Saúde Legis, aberta no navegador do app no computador do Victor, tem as mesmas notas do acervo (4.442 de redação, 93 de inclusão, 1.273 de revogação; a mais recente, a PRT GM/MS nº 12.236/2026); o Saúde Legis ainda não traz as Portarias GM/MS nº 12.301/2026 e 12.555/2026. Documento reintegrado, linha de conferência nas Observações e dividido de novo (5 partes, trechos sem mudança; `sha256_integral` novo).
+- **Situação das 20 resoluções do CFM do acervo no portal do CFM:** todas coincidem com o acervo (2.132/2015 e 2.227/2018 revogadas; 2.382/2024 suspensa; demais em vigor).
+- **Controles:** `INDICE.md` (443 arquivos; 398 documentos e 1 nota), `REVISAO-CONTROLE.md` v1.2 (399 linhas), `TAXONOMIA.md` (contagem sobre 399 arquivos), `ROADMAP-ACERVO.md` v1.20 (R7-02, R7-03, R7-06, R7-09 e R7-10 transcritas; R7-11 a R7-19 incluídas pelos itens BT2612-M1 a M7; M-02, M-03 e P-24 atualizados).
+- **Caixa de decisões:** PR #37 mesclado depois das checagens (itens PR-37, UNICODE-ONDA6-L4, TEMAS-ONDA6-L4, TEMAS-ONDA6-L5, SKILL-RELACAO-EDICAO-L5 e SKILL-1-13 dados por feitos); PUB-LEVE-2612-03 aprovada por prazo (superada pela republicação de 04/12); itens novos SUSPENSA-CFM e ONDA7-PDFS.
+
+### Checagens
+- `AUTONOMIA.md` §2: YAML lido sem erro nos 399 documentos; `temas` só da taxonomia v2.2; valores analíticos dentro do vocabulário do acervo (skill v1.15 mais `aprovado-por`, `edicao-anterior-de`/`edicao-posterior-de` e as espécies registradas em `HIERARQUIA.md`); todo `alvo` aponta para documento existente ou é `null`; totais de `INDICE.md` e `REVISAO-CONTROLE.md` iguais a 399; nenhum arquivo apagado.
+- `python3 ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos conferidos. `python3 ferramentas/hierarquia.py`: 399 documentos.
+
+### Pendências
+- Itens R7-11 a R7-19 para as próximas revisões (R7-17 e R7-18 abrem da nuvem; R7-15 e R7-16 dependem do Planalto; R7-11 e R7-19 dependem do Victor).
+- Aprimoramento da skill (ETAPA 8): no §HTML, item 10 (PDFs do CFM), registrar a busca de normas do portal do CFM como fonte de vigência (a situação vem na página, da nuvem) e a regra de recuo de primeira linha na troca de página; proposta junto com o item SUSPENSA-CFM.
+
+---
+
 ## v1.71.0 — 2026-12-06
 
 **Tipo de alteração:** decisões do Victor sobre a Onda 6: acentos decompostos (UNICODE-ONDA6-L4), taxonomia v2.2 (TEMAS-ONDA6-L4 e TEMAS-ONDA6-L5) e relação entre edições do mesmo protocolo (SKILL-RELACAO-EDICAO-L5)
