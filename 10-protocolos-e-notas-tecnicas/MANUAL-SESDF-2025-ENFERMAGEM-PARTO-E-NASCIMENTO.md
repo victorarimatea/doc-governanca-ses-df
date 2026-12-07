@@ -11,7 +11,7 @@ status_documental: "Vigente — aprovado pela Portaria SES-DF nº 453, de outubr
 arquivo_original: "MANUAL-SESDF-2025-ENFERMAGEM-PARTO-E-NASCIMENTO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-de-assistencia-de-enfermagem-na-atencao-ao-parto-e-nascimento"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [atencao-materna-e-infantil, atencao-hospitalar, saude-da-crianca-e-do-adolescente]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 111 |
 | Nome do Arquivo Original | MANUAL-SESDF-2025-ENFERMAGEM-PARTO-E-NASCIMENTO.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/manual-de-assistencia-de-enfermagem-na-atencao-ao-parto-e-nascimento |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -64,6 +64,7 @@ acesso: publico
 - **Conferência palavra a palavra:** 28.970 palavras no PDF (sem o rodapé e sem o texto das quatro figuras em vetor) contra a transcrição (sem marcadores, linhas de imagem e texto das figuras): 19 faltando, todas "o" (o marcador de lista em Courier New, convertido em "- "), e nenhuma sobrando. O texto das Figuras 1 a 4 (198 palavras no PDF) foi conferido à parte, sem diferença. O texto lido das imagens (Figuras 5, 7 e 8, Quadro 7 e Tabela 2) fica fora da conferência.
 - **Revisão 1.1 (04/12/2026):** só as Observações mudam (decisão RASTRO-ONDA6-L3, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): o método acima remetia ao "relatório do grupo 2", fora do acervo. O relatório JSON do grupo e a cópia ajustada do extrator usadas em 03/12/2026 não foram guardados (ficavam em `/home/claude/onda6/` e `/tmp/`, apagados no fim da sessão); os ajustes foram reconstituídos a partir do `backlog-versoes.md` (v1.64.0, "Pendências") e das Observações das obras do mesmo grupo, e estão em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`. O texto transcrito e a conferência palavra a palavra não mudam.
 - **Ajustes de extrator usados (grupo 2 de 03/12/2026, reconstituídos em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`):** os três descritos no Método acima, um por frase: (1) margem do texto pelo menor x0 frequente; (2) continuação de item com recuo pendente sem parágrafo novo; (3) marcadores Symbol, Wingdings e "o" em Courier New, e os rótulos "a." e "i.", como início de item.
+- **Revisão 1.2 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 2 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 30.379 palavras antes e 30.379 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -734,7 +735,7 @@ k) Quanto ao medicamento lidocaína, a SES-DF possui disponibilidade da seguinte
 |---|---|---|
 | 90028 | lidocaína (cloridrato) geleia 2 % bisnaga 30 g | UBS (farmácia interna) e uso hospitalar |
 
-l) Observar o sangramento. Perda maior que 500 mililitros (ml) de sangue pode representar risco de choque hipovolêmico. Atentar para nível de consciência e orientação. É importante ressaltar a importância de se estabelecer o índice de choque e a estimativa da perda volêmica a partir da pesagem das compressas. Assim, do ponto de vista prático, pode-se dizer que 1 ml de sangue equivale à aproximadamente 1 grama de peso e para realizar a estimativa da perda volêmica, pode-se fazer uso a fórmula, que consiste:
+l) Observar o sangramento. Perda maior que 500 mililitros (ml) de sangue pode representar risco de choque hipovolêmico. Atentar para nível de consciência e orientação. É importante ressaltar a importância de se estabelecer o índice de choque e a estimativa da perda volêmica a partir da pesagem das compressas. Assim, do ponto de vista prático, pode-se dizer que 1 ml de sangue equivale à aproximadamente 1 grama de peso e para realizar a estimativa da perda volêmica, pode-se fazer uso a fórmula, que consiste:
 
 Figura 3: Avaliação da perda volêmica puerperal.
 
@@ -765,7 +766,7 @@ _Texto da figura:_
 
 Fonte: Elaborado pelos autores
 
-Na prática clínica, os valores ≥ 0.9 em puérperas com HPP, sugerem perda sanguínea significativa e valores ≥ 1, ou seja, frequência cardíaca superior à pressão arterial sistólica, sinalizam necessidade de abordagem agressiva do quadro hemorrágico, incluindo a possibilidade real de transfusão.
+Na prática clínica, os valores ≥ 0.9 em puérperas com HPP, sugerem perda sanguínea significativa e valores ≥ 1, ou seja, frequência cardíaca superior à pressão arterial sistólica, sinalizam necessidade de abordagem agressiva do quadro hemorrágico, incluindo a possibilidade real de transfusão.
 
 ##### QUARTO PERÍODO (RECUPERAÇÃO)
 

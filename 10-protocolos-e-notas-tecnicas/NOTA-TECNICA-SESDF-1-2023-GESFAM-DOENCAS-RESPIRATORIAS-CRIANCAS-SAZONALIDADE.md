@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-1-2023-GESFAM-DOENCAS-RESPIRATORIAS-CRIANC
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/f000fccb-6053-2d90-059f-e98965b146d0"
 data_transcricao: "2026-12-05"
 versao_transcricao: "1.0"
-temas: [atencao-primaria-a-saude, saude-da-crianca-e-do-adolescente, classificacao-de-risco]
+temas: [atencao-primaria-a-saude, saude-da-crianca-e-do-adolescente, classificacao-de-risco, doencas-infecciosas-e-transmissiveis]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SAIS/COAPS/DESF/GESFAM"

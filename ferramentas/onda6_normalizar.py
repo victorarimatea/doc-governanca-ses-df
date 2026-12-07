@@ -19,7 +19,11 @@ deve ser reintegrado antes, com ferramentas/reintegrar.py, e dividido de novo de
 - ligaduras sem caractere próprio (Ɵ = ti, Ʃ = tt, İ = fí, ﬁ = fi, ﬂ = fl, ﬀ, ﬃ, ﬄ) são
   desfeitas no cabeçalho, na Ficha, no Conteúdo e no Controle; as Observações não mudam (podem
   citar os caracteres para explicar a correção);
-- o espaço U+F020 da fonte Symbol vira espaço comum.
+- o espaço U+F020 da fonte Symbol vira espaço comum;
+- (v1.71.0, decisão UNICODE-ONDA6-L4) o documento inteiro passa a Unicode NFC: o acento gravado
+  separado da letra (NFD, 'ça' seguido de til solto) é composto com ela, e o 'ı' sem ponto seguido
+  de acento vira 'í'. O 'ı' sozinho (nomes turcos nas referências) fica. As palavras não mudam,
+  só a forma de gravar o acento: a contagem do Conteúdo antes e depois tem de ser a mesma.
 
 O texto não muda: a contagem de palavras do Conteúdo (\\w+ em NFKC, minúsculas) antes e depois
 só pode diferir pelos "o" retirados (marcador, não palavra) e pelos tokens das ligaduras, que o
@@ -40,8 +44,18 @@ MARC2X = re.compile('^[' + N1 + N2 + N3 + ']\\s*')
 DUP = re.compile('^(\\s*)[-*+]\\s+[' + N1 + N2 + N3 + ']\\s*')
 
 
+def nfc(s):
+    """Unicode NFC, com 'ı' + acento combinante trocado por 'i' + acento antes (vira 'í')."""
+    return unicodedata.normalize('NFC', re.sub('\u0131(?=[\u0300-\u036f])', 'i', s))
+
+
+def acentos_soltos(s):
+    """Quantos caracteres mudam com nfc(): acentos combinantes e 'ı' + acento."""
+    return sum(1 for c in s if unicodedata.combining(c)) - sum(1 for c in nfc(s) if unicodedata.combining(c))
+
+
 def palavras(s):
-    return Counter(re.findall(r'\w+', unicodedata.normalize('NFKC', s).lower()))
+    return Counter(re.findall(r'\w+', nfc(unicodedata.normalize('NFKC', s)).lower()))
 
 
 def secoes(txt):
@@ -95,6 +109,8 @@ def listas(conteudo):
 
 
 def normalizar(txt):
+    soltos = acentos_soltos(txt)
+    txt = nfc(txt)
     antes, obs, cont, depois = secoes(txt)
     p0 = palavras(cont)
     lig = Counter(ch for ch in antes + cont + depois if ch in LIG_CHARS)
@@ -106,7 +122,7 @@ def normalizar(txt):
     depois2 = depois.translate(LIGADURAS).replace('\uf020', ' ')
     p1 = palavras(cont2)
     novo = antes2 + obs + cont2 + depois2
-    return novo, {'marcadores': marc, 'ligaduras': lig, 'tokens_ligadura': tok_lig, 'f020': f020,
+    return novo, {'acentos_soltos': soltos, 'marcadores': marc, 'ligaduras': lig, 'tokens_ligadura': tok_lig, 'f020': f020,
                   'palavras_antes': sum(p0.values()), 'palavras_depois': sum(p1.values()),
                   'faltando': p0 - p1, 'sobrando': p1 - p0}
 
@@ -117,7 +133,7 @@ if __name__ == '__main__':
         txt = open(p, encoding='utf-8', newline='').read()
         novo, r = normalizar(txt)
         m = r['marcadores']
-        print(f"{p}\tmarcadores={sum(m.values())} {dict(m)}\tligaduras={sum(r['ligaduras'].values())} {dict(r['ligaduras'])}"
+        print(f"{p}\tacentos_soltos={r['acentos_soltos']}\tmarcadores={sum(m.values())} {dict(m)}\tligaduras={sum(r['ligaduras'].values())} {dict(r['ligaduras'])}"
               f"\ttokens_com_ligadura={r['tokens_ligadura']}\tU+F020={r['f020']}"
               f"\tpalavras {r['palavras_antes']} -> {r['palavras_depois']}"
               f"\tsairam={dict(r['faltando'].most_common(8))}\tentraram={dict(r['sobrando'].most_common(8))}")

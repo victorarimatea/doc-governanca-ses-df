@@ -11,7 +11,7 @@ status_documental: "Vigente — aprovado pela Portaria SES-DF nº 784, de 22/09/
 arquivo_original: "PROTOCOLO-SESDF-2026-FARMACOLOGICO-AFIRMACAO-GENERO-PESSOAS-TRANS-ADULTAS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-assistencial-farmacologico-para-afirmacao-de-genero-de-pessoas-trans-adultas-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [direitos-dos-usuarios-e-equidade, assistencia-farmaceutica, prescricao-e-receituario]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 34 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2026-FARMACOLOGICO-AFIRMACAO-GENERO-PESSOAS-TRANS-ADULTAS.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-assistencial-farmacologico-para-afirmacao-de-genero-de-pessoas-trans-adultas-pdf |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -65,6 +65,7 @@ acesso: publico
 - **Fidelidade:** erros e inconsistências do original mantidos, como "Condificação", "atendimetno", "libedade", "Atenção Primaria", "Health Health", "trocater via", "Monitorar potência", "Pele final", "atenção especializadas", "Trackare", "Harmonização em Homens Trans" (e "Hormonização" no subtítulo b), a referência 25 truncada em "Fundam", a metodologia que anuncia 30 referências para uma lista de 29 e as chamadas ²⁹ e ³⁰ que não correspondem à numeração da lista (CIAP-2 é a 28 e o Caderno LGBTQIA+ é a 29).
 - **Conferência palavra a palavra:** 10.431 palavras no PDF (sem o rodapé retirado), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra no texto do PDF; 28 faltando e 3 sobrando. As 28 faltando são os cabeçalhos de tabela repetidos nas páginas de continuação (Quadro 5: "Composição Apresentação Dose Posologia Via Indicação"; Quadro 6: "Uso de Estrogênio" e "Uso de Testosterona"; Quadro 7: "Fase/Momento", "Avaliação Clínica e Física" e "Avaliação Laboratorial e Complementar"; Quadro 8: "Achado/intercorrência" e "Conduta a ser prevista"); as 3 sobrando são o cabeçalho editorial "Item | Página (PDF)" do Sumário.
 - **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 28 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo, "    - " no terceiro): 23 "▪", 5 "●". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 12.960 palavras antes e 12.960 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
+- **Revisão 1.2 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 2 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 12.960 palavras antes e 12.960 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -586,8 +587,8 @@ A regulação, o controle e a avaliação deste protocolo são de responsabilida
 
 | Indicador | Percentual de pessoas trans em uso regular da hormonização. |
 |---|---|
-| Conceituação | Mede a proporção de pessoas trans que iniciaram e mantêm a hormonização conforme protocolo do serviço. |
-| Limitações | Não considera influências externas que impactam no atingimento do indicador, como falta de insumos, dificuldade de acesso dos usuários aos serviços de dispensação, dentre outros. |
+| Conceituação | Mede a proporção de pessoas trans que iniciaram e mantêm a hormonização conforme protocolo do serviço. |
+| Limitações | Não considera influências externas que impactam no atingimento do indicador, como falta de insumos, dificuldade de acesso dos usuários aos serviços de dispensação, dentre outros. |
 | Fonte | Prontuário do TrackCare e lista de espera do serviço. |
 | Metodologia de Cálculo | nº de pessoas em uso regular da hormonização no mês <br> nº total de pessoas com indicação de uso de hormonização X 100 |
 | Periodicidade de monitoramento | Semestral |

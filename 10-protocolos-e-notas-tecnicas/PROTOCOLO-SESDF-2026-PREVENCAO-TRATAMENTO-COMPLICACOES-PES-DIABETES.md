@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 22/04/2026 a 22/04/2028 informada p
 arquivo_original: "PROTOCOLO-SESDF-2026-PREVENCAO-TRATAMENTO-COMPLICACOES-PES-DIABETES.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/configurado-pe-diabetico_novo-titulo-pdf"
 data_transcricao: "2026-12-04"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [doencas-cronicas-nao-transmissiveis, atencao-primaria-a-saude, atencao-ambulatorial-especializada, atencao-hospitalar]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 57 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2026-PREVENCAO-TRATAMENTO-COMPLICACOES-PES-DIABETES.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/configurado-pe-diabetico_novo-titulo-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Figuras:** 10 imagens guardadas em `assets/PROTOCOLO-SESDF-2026-PREVENCAO-TRATAMENTO-COMPLICACOES-PES-DIABETES/` (1,9 MB): os quatro desenhos de deformidades do pé (recortados juntos da página 35 em 200 dpi; repetidos nas páginas 37 e 40, com marcador e sem nova cópia), os desenhos das áreas de teste do monofilamento (páginas 36 e 37; o da página 36 se repete na 40) e os sete fluxogramas dos Apêndices 4 a 10, recortados das páginas 42, 45, 47, 50, 52, 54 e 56 em 200 dpi (os de 42 e 45 são desenhados em vetor, com o texto no PDF; os outros são montados com várias imagens, de 5 a 21 por página). O texto de cada fluxograma e os rótulos dos desenhos foram transcritos por leitura visual abaixo da imagem (`_Texto da figura:_`), na ordem do fluxo ("→" seta; "Sim"/"Não" saída da decisão); os desenhos dos pés sem texto estão descritos. Nos fluxogramas dos Apêndices 4 e 5, o texto em vetor, que o extrator tinha despejado no corpo sem ordem, saiu do corpo e ficou só no texto da figura. Ficaram de fora os brasões e as imagens pequenas que compõem os fluxogramas. Nenhuma leitura visual pendente. Grafia das caixas mantida (ex.: "posteriors", "dermatologist", "endocrinologist a", "Ocifina", "Prositiva", "normaL", "osteomileite", "necessáros").
 - **Fidelidade ao original:** mantidos como no PDF, entre outros, "Úlcra" (título 8.2.4.4), "Medicamntos" (Quadro 10), "Semmes-Weinstem", "Internacional Diabetes Federation", "Autoimune Diabetes of the Adult", "DIEPSNSAÇÃO" e "RELACI-ONADA" (título do Apêndice 10), "mais frequen-tes", "neu-roisquêmicas", "in-cluindo", "evolu-ção", "multir-resistentes" (hífens do PDF), a referência "19." repetida dentro da referência 19 e o endereço quebrado do Manual de curativos ("3453 272e-d3 0a-…").
 - **Conferência palavra a palavra:** 15.315 palavras no PDF (sem o rodapé de página e sem as 252 palavras do texto em vetor dos fluxogramas das páginas 42 e 45, transcritas como texto de figura) contra 15.318 na transcrição: nenhuma faltando; sobram "Item", "Página" e "PDF" do cabeçalho do Sumário (D3). Ficam fora da comparação o texto lido das figuras, os marcadores de imagem e os "\_" das linhas de preenchimento.
+- **Revisão 1.1 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 6 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC); em 2 deles a letra era o "ı" sem ponto, que virou "í". Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 17.414 palavras antes e 17.412 depois: as palavras que o "ı" sem ponto partia em duas ("fı" + "sico", "proteı" + "na") voltaram a ser "físico" e "proteína"; nenhuma outra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -104,7 +105,7 @@ Portaria nº 237, de 31 de março de 2026, publicada no DODF nº 72, de 22/04/20
 - LADA - Autoimune Diabetes of the Adult
 - MRSA - Staphylococcus aureus resistente à meticilina
 - NAOPME - Núcleo de Atendimento Ambulatorial de Órteses, Próteses e Materiais Especiais
-- PCR - Proteína C-Reativa
+- PCR - Proteína C-Reativa
 - PND - Polineuropatia Diabética
 - REME-DF - Relação de Medicamentos do Distrito Federal
 - RNM – Ressonância Nuclear Magnética
@@ -372,7 +373,7 @@ Fonte: Adaptado de Matos, 2023 e IWGDF/IDSA, 2023 Obs.: *A presença de infecç�
 
 Cabe ao profissional de saúde, realizar uma avaliação global rigorosa do paciente, identificando os fatores etiológicos e características da úlcera, estabelecendo rígido controle glicêmico e qualificando a condição vascular do membro afetado. Também é importante controlar fatores de risco arterial, estabelecer rápido controle da infecção, realizar coleta de amostra biológica para a solicitação de exames laboratoriais para possível identificação de agentes infecciosos da úlcera. Outros exames complementares podem ser solicitados, quando houver indicação.
 
-Em pessoas com suspeita de infecção no pé, mas com exame fı́sico duvidoso, deve ser considerado o uso de marcadores inflamatórios séricos, como a velocidade de hemossedimentação (VHS) e a proteı́na C-reativa (PCR)⁷.
+Em pessoas com suspeita de infecção no pé, mas com exame físico duvidoso, deve ser considerado o uso de marcadores inflamatórios séricos, como a velocidade de hemossedimentação (VHS) e a proteína C-reativa (PCR)⁷.
 
 Na presença de úlcera ativa no pé, com suspeita de osteomielite, recomenda-se a combinação de dois testes, incluindo toque ósseo, VHS e/ou PCR e raio-X (RX) do pé, como exames iniciais subsidiários para o diagnóstico⁷.
 
@@ -906,7 +907,7 @@ Por fim, compete às Diretorias Regionais de Atenção Primária e Secundária a
 
 - Danyelle Lorrane Carneiro Veloso
 
-- Dayane Letícia Faustino Reimão
+- Dayane Letícia Faustino Reimão
 
 - Flaviene Alves do Prado Romani
 
@@ -916,7 +917,7 @@ Por fim, compete às Diretorias Regionais de Atenção Primária e Secundária a
 
 - Danyelle Lorrane Carneiro Veloso - Enfermeira da área técnica de Endocrinologia e Diabetes;
 
-- Dayane Letícia Faustino Reimão – Enfermeira da Gerência de Serviços de Enfermagem na Atenção Primária e Secundária
+- Dayane Letícia Faustino Reimão – Enfermeira da Gerência de Serviços de Enfermagem na Atenção Primária e Secundária
 
 - Diego Viegas Barbosa - Referência Técnica Distrital em Cirurgia Geral
 
@@ -930,7 +931,7 @@ Por fim, compete às Diretorias Regionais de Atenção Primária e Secundária a
 
 - Eduarda Dutra Lopes - Referência Técnica Distrital em Medicina de Família e Comunidade
 
-- Camila Monteiro Damasceno, Referência Técnica Distrital em Medicina de Família e Comunidade
+- Camila Monteiro Damasceno, Referência Técnica Distrital em Medicina de Família e Comunidade
 
 - Carolina César Ferreira - Assessoria de Redes de Atenção à Saúde
 

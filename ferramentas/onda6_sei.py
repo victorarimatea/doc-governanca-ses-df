@@ -56,6 +56,10 @@ LIGADURAS = str.maketrans({'Ɵ': 'ti', 'Ʃ': 'tt', 'İ': 'fí', 'ﬁ': 'fi', '�
 MARC1 = re.compile('^[•●▪■❖➢✓►\uf0b7\uf0a7\uf0d8\uf0fc\uf076\uf0d7\uf0a8]\\s*')
 MARC2 = re.compile('^[◦○]\\s*')
 MARCADORES_O = [0]  # "o" de segundo nível retirados do texto (descontados do PDF na conferência)
+# acentos compostos (v1.71.0, decisão UNICODE-ONDA6-L4): o PDF às vezes grava a letra e o acento
+# separados (NFD: 'ça' + '̃o'; 'ı' sem ponto + '́'); o texto sai em NFC e 'ı' + acento vira 'í'
+def nfc(s):
+    return unicodedata.normalize('NFC', re.sub('\u0131(?=[\u0300-\u036f])', 'i', s))
 
 
 def continua(paras, t, num, is_bullet, heading):
@@ -225,9 +229,9 @@ def words(s):
 
 def conferir(doc, md):
     # normalização dos dois lados (v1.66.0): ligaduras desfeitas e "o" marcador descontado
-    pdf_txt = ' '.join(p.get_text() for p in doc).translate(LIGADURAS)
+    pdf_txt = nfc(' '.join(p.get_text() for p in doc).translate(LIGADURAS))
     plain = re.sub(r'^#+ |^\s*- ', '', md, flags=re.M)
-    a, b = words(pdf_txt) - words(' '.join(REMOVED).translate(LIGADURAS)), words(plain)
+    a, b = words(pdf_txt) - words(nfc(' '.join(REMOVED).translate(LIGADURAS))), words(plain)
     a['o'] -= MARCADORES_O[0]
     a = +a
     falta = a - b
@@ -238,6 +242,7 @@ def conferir(doc, md):
 if __name__ == '__main__':
     pdf, out = sys.argv[1], sys.argv[2]
     md, doc = extract(pdf)
+    md = nfc(md)
     open(out, 'w', encoding='utf-8').write(md)
     open(out + '.removidos', 'w', encoding='utf-8').write('\n'.join(REMOVED) + '\n')
     n, falta, sobra = conferir(doc, md)

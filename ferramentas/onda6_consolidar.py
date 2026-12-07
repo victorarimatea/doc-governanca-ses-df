@@ -22,6 +22,10 @@ erros, inconsistencias...):
     de excluir alíneas ("a)", "b.", "a2."), listas, tabelas, títulos, citações, imagens,
     legendas ("Fonte:"), endereços e listas de siglas ainda incluem textos de fluxograma, fórmulas
     e campos de formulário, que não são defeito; quem transcreve confere cada aviso no PDF;
+  - (v1.71.0, decisão UNICODE-ONDA6-L4) reprova texto fora das Observações que muda com a
+    normalização Unicode NFC (acento gravado separado da letra, 'ça' seguido de til solto, ou 'ı'
+    sem ponto seguido de acento): na tela parece certo, mas a busca por "infecção" ou "físico" não
+    acha o trecho. `ferramentas/onda6_normalizar.py --aplicar` corrige;
   - (v1.66.0, decisão RASTRO-ONDA6-L3) reprova Observações que mencionem "relatório do grupo",
     "relatório do lote" ou "/tmp/" sem citar `revisoes/onda6-lotes/`: o método tem de ficar no
     acervo, não num arquivo que se perde; reprova também obra cujo `ajustes_extrator` aponte
@@ -45,7 +49,7 @@ erros, inconsistencias...):
 .md da pasta 10-protocolos-e-notas-tecnicas/ (ou sobre as pastas e arquivos indicados), com o
 número da linha de cada ocorrência; sai com código 1 se houver erro.
 """
-import csv, difflib, json, os, re, shutil, sys
+import csv, difflib, json, os, re, shutil, sys, unicodedata
 import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -121,6 +125,19 @@ def checar_corpo(txt):
     return erros, avisos
 
 
+def checar_nfc(txt):
+    """Acento gravado separado da letra (NFD) ou 'ı' + acento, fora das Observações (UNICODE-ONDA6-L4)."""
+    ls = txt.split('\n')
+    obs = [n for n, l in enumerate(ls) if l.startswith('# Observações da Conversão')]
+    cont = [n for n, l in enumerate(ls) if l.startswith('# Conteúdo Integral Transcrito')]
+    pula = range(obs[0], cont[0]) if obs and cont and obs[0] < cont[0] else range(0)
+    linhas = [n + 1 for n, l in enumerate(ls) if n not in pula
+              and (unicodedata.normalize('NFC', l) != l or re.search('\u0131[\u0300-\u036f]', l))]
+    if not linhas:
+        return []
+    return [_resumo('acento separado da letra (Unicode NFD) ou "ı" + acento; corrija com ferramentas/onda6_normalizar.py --aplicar', linhas)]
+
+
 def checar_rastro(txt):
     """Observações que mandam o leitor a um relatório que não está no acervo."""
     obs = observacoes(txt)
@@ -169,7 +186,7 @@ def validar(o, slugs):
     except Exception as e:
         return [f'reintegração falhou: {e}'], None
     e_corpo, avisos = checar_corpo(integral)
-    erros += e_corpo + checar_rastro(txt) + checar_ajustes(o)
+    erros += e_corpo + checar_nfc(integral) + checar_rastro(txt) + checar_ajustes(o)
     for campo in ('decisoes', 'erros', 'inconsistencias'):
         if campo not in o:
             avisos.append(f'relatório sem o campo "{campo}" (use [] se não houve nenhum)')
@@ -266,7 +283,7 @@ def auditar(alvos):
         except Exception as e:
             print('ERRO', os.path.basename(p), f'reintegração falhou: {e}', sep='\t'); n_err += 1; continue
         erros, avisos = checar_corpo(integral)
-        erros += checar_rastro(txt)
+        erros += checar_nfc(integral) + checar_rastro(txt)
         for e in erros:
             print('ERRO', os.path.basename(p), e, sep='\t')
         for e in avisos:

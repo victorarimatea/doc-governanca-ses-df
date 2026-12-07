@@ -1,6 +1,6 @@
 # Taxonomia de Gestão em Saúde — governanca-ses-df
 
-**Versão:** v2.1 — 2026-12-04 (aprovada por victorarimatea na conversa de 04/12/2026, itens TEMAS-ONDA6-L2 e TEMAS-ONDA6-L3 da caixa de decisões)
+**Versão:** v2.2 — 2026-12-06 (aprovada por victorarimatea na conversa de 06/12/2026, itens TEMAS-ONDA6-L4 e TEMAS-ONDA6-L5 da caixa de decisões)
 **Arquivo de dados:** `taxonomia-temas.yml`
 **Mantenedor:** victorarimatea
 
@@ -8,7 +8,7 @@
 
 ## Temas e distribuição do acervo
 
-6 eixos e 49 temas. Contagem em 05/12/2026 sobre os 393 arquivos do acervo (333 da v2.1, mais as 14 transcrições do lote noturno de 04/12, v1.69.0, e as 46 do lote noturno de 05/12, v1.70.0) (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
+6 eixos e 51 temas. Contagem em 06/12/2026 sobre os 393 arquivos do acervo, depois da revisão da v2.2 (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
 
 | Código | Tema | Slug | O que reúne | Tema principal | Total |
 |---|---|---|---|---|---|
@@ -19,10 +19,10 @@
 | A5 | Carteira de serviços | `carteira-de-servicos` | RENASES e definição das ações e serviços ofertados | 3 | 12 |
 | A6 | Contratualização e parcerias | `contratualizacao-e-parcerias` | Licitações, contratos de gestão, convênios e parceiros que executam serviços | 8 | 11 |
 | A7 | Direitos dos usuários e equidade | `direitos-dos-usuarios-e-equidade` | Direitos e deveres dos usuários, ouvidoria, populações em situação de vulnerabilidade e decisões de direitos humanos aplicadas ao SUS | 6 | 16 |
-| B1 | Atenção hospitalar | `atencao-hospitalar` | Organização dos hospitais, da atenção especializada hospitalar e da alta, e condutas clínicas no hospital | 7 | 86 |
+| B1 | Atenção hospitalar | `atencao-hospitalar` | Organização dos hospitais, da atenção especializada hospitalar e da alta, e condutas clínicas no hospital | 6 | 86 |
 | B2 | Urgência e emergência | `urgencia-e-emergencia` | Portas de urgência, componente hospitalar da RUE, atendimento pré-hospitalar, unidades de pronto atendimento e funcionamento dos prontos-socorros | 20 | 39 |
 | B3 | Saúde mental | `saude-mental` | Fluxos e serviços da atenção psicossocial | 12 | 18 |
-| B4 | Assistência farmacêutica | `assistencia-farmaceutica` | Fornecimento, dispensação e controle de medicamentos | 16 | 58 |
+| B4 | Assistência farmacêutica | `assistencia-farmaceutica` | Fornecimento, dispensação e controle de medicamentos | 13 | 58 |
 | B5 | Vigilância em saúde | `vigilancia-em-saude` | Notificação compulsória e vigilância epidemiológica e sanitária | 4 | 13 |
 | B6 | Atenção materna e infantil | `atencao-materna-e-infantil` | Gestação (pré-natal e intercorrências), parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano | 22 | 34 |
 | B7 | Terapia intensiva | `terapia-intensiva` | Unidades de terapia intensiva adulto, pediátrica e neonatal (admissão, alta, funcionamento e cuidado intensivo) | 4 | 16 |
@@ -35,7 +35,7 @@
 | B14 | Apoio diagnóstico | `apoio-diagnostico` | Exames de imagem, medicina nuclear, endoscopia, métodos gráficos e laboratório | 0 | 11 |
 | B15 | Práticas integrativas e complementares | `praticas-integrativas-e-complementares` | Acupuntura e demais práticas integrativas e complementares em saúde (PICS) | 2 | 3 |
 | B16 | Atenção primária à saúde | `atencao-primaria-a-saude` | Organização da atenção primária, unidades básicas e equipes de saúde da família, acesso, acolhimento e cuidado longitudinal na APS | 10 | 36 |
-| B17 | Atenção ambulatorial especializada | `atencao-ambulatorial-especializada` | Ambulatórios e centros de especialidades, consultas e procedimentos ambulatoriais especializados e critérios de encaminhamento da APS à atenção secundária (o processo regulatório fica em C1) | 4 | 48 |
+| B17 | Atenção ambulatorial especializada | `atencao-ambulatorial-especializada` | Ambulatórios e centros de especialidades, consultas e procedimentos ambulatoriais especializados e critérios de encaminhamento da APS à atenção secundária (o processo regulatório fica em C1) | 3 | 48 |
 | B18 | Cuidado perioperatório | `cuidado-perioperatorio` | Anestesia, cirurgia segura e cuidados pré, intra e pós-operatórios | 3 | 5 |
 | B19 | Saúde prisional | `saude-prisional` | Atenção à saúde das pessoas privadas de liberdade no sistema prisional | 2 | 4 |
 | B20 | IST, HIV e hepatites virais | `ist-hiv-e-hepatites-virais` | Prevenção (PrEP e PEP), diagnóstico, tratamento, assistência e notificação das infecções sexualmente transmissíveis, do HIV e das hepatites virais | 2 | 6 |
@@ -43,6 +43,8 @@
 | B22 | Saúde da mulher | `saude-da-mulher` | Ginecologia, saúde reprodutiva, reprodução assistida e rastreamento ginecológico; gestação e parto ficam em B6 | 4 | 9 |
 | B23 | Saúde da pessoa idosa | `saude-da-pessoa-idosa` | Atenção à pessoa idosa, avaliação geriátrica e funcional e acesso à geriatria | 2 | 6 |
 | B24 | Hematologia e hemoterapia | `hematologia-e-hemoterapia` | Doenças do sangue, hemoterapia, transfusão de hemocomponentes e serviços de sangue | 4 | 8 |
+| B25 | Saúde do homem | `saude-do-homem` | Atenção à saúde do homem, andrologia, hipogonadismo, disfunção sexual masculina e doenças da próstata (o câncer de próstata tem B10 como tema principal) | 2 | 3 |
+| B26 | Doenças infecciosas e transmissíveis | `doencas-infecciosas-e-transmissiveis` | Tuberculose, arboviroses e demais doenças infecciosas e transmissíveis, infecções relacionadas à assistência, uso de antimicrobianos e antifúngicos e resistência antimicrobiana; IST, HIV e hepatites virais ficam em B20 | 3 | 7 |
 | C1 | Regulação do acesso | `regulacao-do-acesso` | Política e operação da regulação de consultas, exames e leitos | 52 | 93 |
 | C2 | Classificação de risco | `classificacao-de-risco` | Acolhimento e classificação de risco nas portas de entrada | 3 | 9 |
 | C3 | Transferências e capacidade | `transferencias-e-capacidade` | Transferências inter-hospitalares, giro de leitos, escalonamento operacional e centros de comando | 16 | 27 |
@@ -106,16 +108,14 @@ Terceiro nível, opcional (regras 11 a 15). Contagem em 04/12/2026; o documento 
 
 ## Propostas em aberto
 
-Os nove temas propostos nos lotes noturnos da Onda 6 de 01, 02 e 03/12/2026 com dois ou mais documentos foram aprovados na v2.1. Ficam abertas, à espera de mais documentos (regra 6), as propostas com um documento só; até lá, o documento fica no tema mais próximo.
+Os nove temas propostos nos lotes noturnos da Onda 6 de 01, 02 e 03/12/2026 com dois ou mais documentos foram aprovados na v2.1; Saúde do homem e Doenças infecciosas e transmissíveis (que reuniu as propostas de infectologia e antimicrobianos, tuberculose e controle de infecção), dos lotes de 04 e 05/12, na v2.2. Ficam abertas, à espera de mais documentos (regra 6), as propostas com um documento só; até lá, o documento fica no tema mais próximo.
 
 | Proposta | Documento que a sustenta |
 |---|---|
 | Transporte sanitário | R6-0439 (atividades do condutor de viaturas do SAMU) |
 | Saúde do trabalhador | R6-0031 (Manual de Enfermagem do Trabalho) |
 | Saúde da população LGBTQIA+ | R6-0022 (afirmação de gênero de pessoas trans adultas) |
-| Saúde do homem | R6-0023 (terapia oral da disfunção erétil); com o R6-0233 (déficit androgênico do envelhecimento masculino, lote de 05/12), soma dois documentos: levada à caixa de decisões (TEMAS-ONDA6-L5) |
 | Dermatologia | R6-0021 (dupilumabe na dermatite atópica grave) |
-| Infectologia e antimicrobianos | R6-0181 (anfotericina B); com o R6-0035 (cuidado farmacêutico na tuberculose, lote de 04/12), proposto como "tuberculose e doenças transmissíveis", soma dois documentos: levada à caixa de decisões (TEMAS-ONDA6-L4); o R6-0182 (antimicrobianos contra Gram-negativos multirresistentes, lote de 05/12, proposto como "controle de infecção e resistência antimicrobiana") faz três (TEMAS-ONDA6-L5) |
 | Atenção às pessoas em situação de violência | R6-0144 (queixas ginecológicas e planejamento reprodutivo; anexo de violência sexual, notificação e PEP), lote de 04/12 |
 | Saúde da pessoa com deficiência | R6-0199 (atendimento odontológico às pessoas com deficiência), lote de 05/12 |
 | Neurologia | R6-0185 (atendimento ao paciente com epilepsia), lote de 05/12 |
@@ -135,3 +135,5 @@ Os nove temas propostos nos lotes noturnos da Onda 6 de 01, 02 e 03/12/2026 com 
 | v2.0 — revisão | 2026-12-02 | Revisão da classificação aberta pela v2.0 (regra 9), nos 116 documentos dos três temas: 107 recebem o campo `subtemas` (117 atribuições). Ficam em "Outros documentos do tema", por não se encaixarem em nenhum subtema: Decreto 7.508/2011, Lei distrital 7.923/2026 e Decreto distrital 49.089/2026 (população em situação de rua), Portaria GM/MS 1.604/2023 (PNAES), Portaria SES-DF 632/2025 (atenção ambulatorial especializada), RDC ANVISA 7/2010, o Manual de Acolhimento e Classificação de Risco (2021) e as Portarias SES-DF 55/2024 e 434/2024 (acolhimento e classificação de risco). Os temas dos documentos não mudaram |
 | v2.1 | 2026-12-04 | Aprovada por victorarimatea na conversa de 04/12/2026 (itens TEMAS-ONDA6-L2 e TEMAS-ONDA6-L3 da caixa de decisões): nove temas novos no eixo B — B16 Atenção primária à saúde, B17 Atenção ambulatorial especializada, B18 Cuidado perioperatório, B19 Saúde prisional, B20 IST, HIV e hepatites virais, B21 Doenças crônicas não transmissíveis, B22 Saúde da mulher, B23 Saúde da pessoa idosa e B24 Hematologia e hemoterapia. Orientações do Victor: Saúde da mulher só para ginecologia e reprodução, com gestação e parto em B6 (descrição de B6 passa a citar a gestação); ascite e encefalopatia hepática ficam em B1 Atenção hospitalar (descrição de B1 passa a dizer "atenção especializada hospitalar" e "condutas clínicas no hospital", para separá-la de B17); IST, HIV e hepatites cobre ao mesmo tempo assistência e notificação; e uma norma pode ser classificada em mais de um tema (regra 1), porque nem sempre fica concentrada numa única temática |
 | v2.1 — revisão | 2026-12-04 | Revisão da classificação aberta pela v2.1 (regra 9), no mesmo ato da aprovação, a pedido do Victor: 65 documentos reclassificados (64 com tema novo; a encefalopatia hepática passa a ter B1 como principal; a Portaria SES-DF 632/2025 e a PNAES passam a ter B17 como principal). Por tema novo (total de documentos): B17 32 (notas e protocolos de critérios de encaminhamento e de acesso a consultas especializadas, mais a Portaria SES-DF 632/2025, a PNAES e a Portaria de Consolidação SAES/MS 1/2022), B21 10, B16 9, B22 5, B18 4, B19 4, B23 4, B20 3, B24 3 (inclusive a Portaria de Consolidação GM/MS 5/2017, pelo regulamento técnico de procedimentos hemoterápicos). Os protocolos de regulação de cirurgias e de exames ficam em C1 e B14, sem B17. Ficam sem mudança, pelo limite de quatro temas (regra 1), as Portarias de Consolidação GM/MS 2/2017 (que contém a PNAB, a PNAISP e as políticas da mulher e da pessoa idosa) e 3/2017; a navegação por dispositivo da Biblioteca leva a esses anexos. Nenhum subtema foi retirado |
+| v2.2 | 2026-12-06 | Aprovada por victorarimatea na conversa de 06/12/2026 (itens TEMAS-ONDA6-L4 e TEMAS-ONDA6-L5 da caixa de decisões), conforme a recomendação dos dois itens: B25 Saúde do homem e B26 Doenças infecciosas e transmissíveis, este como um tema só para as propostas de infectologia e antimicrobianos, tuberculose e controle de infecção e resistência antimicrobiana; IST, HIV e hepatites continuam em B20. Ficam abertas, com um documento só, as propostas de violência, pessoa com deficiência, neurologia e oftalmologia |
+| v2.2 — revisão | 2026-12-06 | Revisão da classificação aberta pela v2.2 (regra 9), no mesmo ato da aprovação: 10 documentos reclassificados. **Documentos que sustentam os temas novos (5), com o tema novo como principal:** terapia oral da disfunção erétil (R6-0023) e déficit androgênico do envelhecimento masculino (R6-0233) em B25; cuidado farmacêutico na tuberculose (R6-0035), anfotericina B (R6-0181) e antimicrobianos contra Gram-negativos multirresistentes (R6-0182) em B26. **Busca no acervo pelos termos dos temas novos (5), com o tema novo como outro tema:** câncer de próstata (R6-0210) ganha B25; sepse nas primeiras 6 horas (R6-0060), infecção do trato urinário na gestação (R6-0161), SRAG e bronquiolite no recém-nascido (R6-0466) e doenças respiratórias de crianças na sazonalidade (R6-0273) ganham B26. Ficam sem mudança, pelo limite de quatro temas (regra 1), a nota de enfrentamento à dengue na APS (R6-0279) e o protocolo de acesso ambulatorial em infecções congênitas (R6-0068). Os protocolos de regulação de cirurgia urológica ficam em C1 (atendem homens e mulheres). Nenhum subtema mudou |

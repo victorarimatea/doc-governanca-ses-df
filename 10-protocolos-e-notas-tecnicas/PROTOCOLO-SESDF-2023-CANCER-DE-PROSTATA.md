@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2023-CANCER-DE-PROSTATA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-cancer-de-prostata-1-pdf"
 data_transcricao: "2026-12-05"
 versao_transcricao: "1.0"
-temas: [atencao-oncologica, assistencia-farmaceutica]
+temas: [atencao-oncologica, assistencia-farmaceutica, saude-do-homem]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

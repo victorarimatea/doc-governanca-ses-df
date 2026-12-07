@@ -11,7 +11,7 @@ status_documental: "Vigente — sem número, data de assinatura ou prazo de vali
 arquivo_original: "PROTOCOLO-SESDF-2019-REGULACAO-MEDICA-SAMU-CLINICA-MEDICA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/10e76074-d445-7a0a-a6d8-2a7f65d4d91f"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [urgencia-e-emergencia, regulacao-do-acesso]
 subtemas: [samu-192, acesso-em-urgencia-e-internacao]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 53 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2019-REGULACAO-MEDICA-SAMU-CLINICA-MEDICA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/10e76074-d445-7a0a-a6d8-2a7f65d4d91f |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -61,6 +61,7 @@ acesso: publico
 - **Fidelidade:** erros do original mantidos, como "determinas envio", "Diarréia", "Considerar o envio de USA se houver::", "Núlceo SBA Vida", "http:saudedireta.com.br" e a frase sobre o "médico do pré-natal" no CM01.
 - **Conferência palavra a palavra:** 10.972 palavras no PDF (sem o cabeçalho e os números de página) e 10.963 na transcrição, contadas separando letras de algarismos; 9 faltando e nenhuma sobrando: as 9 ocorrências de "o", marcador de lista de segundo nível em Courier New no PDF, escritas como "◦".
 - **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 654 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 645 "•", 9 "◦"; 10 parágrafos partidos no meio da frase (quebra de página, de coluna ou recuo pendente) unidos ao anterior, cada um conferido no contexto. Feita com `ferramentas/onda6_normalizar.py` e edição à mão. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 10.725 palavras antes e 10.725 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). Conferida também contra o PDF (baixado da `00-entrada` em 04/12/2026, SHA-256 igual ao registrado acima), com cabeçalho e rodapé descontados: 10.731 palavras no PDF e 10.722 na transcrição, 9 faltando e 0 sobrando; os 9 faltando são os "o" de segundo nível em Courier do PDF, que são marcador.
+- **Revisão 1.2 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 1 acento que estava gravado separado da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foi composto com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 10.725 palavras antes e 10.725 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -2098,7 +2099,7 @@ Otimizar a ventilação e oxigenação com ênfase para:
 
 3. Emergências clínicas : abordagem prática / Herlon Saraiva Martins...[et al.]. -- 10. ed. rev. e atual. -- Barueri, SP : Manole, 2015.
 
-4. Unidade de emergência : condutas em medicina de urgência / Júlio César Gasal Teixeira. -- 2. ed. -- São Paulo : Editora Atheneu, 2011.
+4. Unidade de emergência : condutas em medicina de urgência / Júlio César Gasal Teixeira. -- 2. ed. -- São Paulo : Editora Atheneu, 2011.
 
 5. Protocolo clínico e de Regulação para Dor Abdominal Aguda no Adulto e no Idoso. PEREIRA, AGJ; SANTOS JS; FMUSP – Ribeirão Preto, São Paulo, 2011.
 

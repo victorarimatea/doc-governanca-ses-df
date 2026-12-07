@@ -23,7 +23,7 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 840, de 23/10/2026", alvo: null}]
+relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 840, de 23/10/2026", alvo: null}, {tipo: edicao-posterior-de, referencia: "Protocolo de Atenção à Saúde — Câncer de Mama, edição de 2023 (Portaria SES-DF nº 422, de 23/10/2023)", alvo: PROTOCOLO-SESDF-2023-TRATAMENTO-CANCER-DE-MAMA}]
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 840, de 23/10/2026, DODF nº 201, de 28/10/2026"

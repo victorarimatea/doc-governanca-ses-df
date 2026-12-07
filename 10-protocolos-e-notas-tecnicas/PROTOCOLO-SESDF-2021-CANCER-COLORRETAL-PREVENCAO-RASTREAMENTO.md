@@ -24,7 +24,7 @@ vigencia:
   fim: null
   verificada_em: 2026-12-05
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização), portaria de aprovação citada no protocolo e texto da edição de 2025 (PROTOCOLO-SESDF-2025-CANCER-COLORRETAL-PREVENCAO-RASTREAMENTO)"
-relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 1123, de 05/11/2021", alvo: null}]
+relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 1123, de 05/11/2021", alvo: null}, {tipo: edicao-anterior-de, referencia: "Protocolo de Ação Programática no Câncer Colorretal – Prevenção e Rastreamento, edição de 2025 (Portaria SES-DF nº 136, de 15/04/2025)", alvo: PROTOCOLO-SESDF-2025-CANCER-COLORRETAL-PREVENCAO-RASTREAMENTO}]
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 1123, de 05/11/2021, DODF nº 215, de 18/11/2021"

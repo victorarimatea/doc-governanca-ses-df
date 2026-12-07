@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2026-CUIDADO-FARMACEUTICO-TUBERCULOSE.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo_cuidado_farmaceutico_tb_iltb_revisado_30-07-26-pdf"
 data_transcricao: "2026-12-04"
 versao_transcricao: "1.0"
-temas: [assistencia-farmaceutica, atencao-primaria-a-saude, vigilancia-em-saude]
+temas: [doencas-infecciosas-e-transmissiveis, assistencia-farmaceutica, atencao-primaria-a-saude, vigilancia-em-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SEGEA/SULOG/DIASF"

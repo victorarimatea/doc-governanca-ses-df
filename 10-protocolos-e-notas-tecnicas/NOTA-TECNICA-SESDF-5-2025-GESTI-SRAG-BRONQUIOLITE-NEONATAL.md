@@ -11,8 +11,8 @@ status_documental: "Vigente — vigência declarada no item 9.1 \"até que estej
 arquivo_original: "NOTA-TECNICA-SESDF-5-2025-GESTI-SRAG-BRONQUIOLITE-NEONATAL.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/111e60b3-d0af-39d6-0722-fc548352c00f"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.1"
-temas: [terapia-intensiva, saude-da-crianca-e-do-adolescente, vigilancia-em-saude]
+versao_transcricao: "1.2"
+temas: [terapia-intensiva, saude-da-crianca-e-do-adolescente, vigilancia-em-saude, doencas-infecciosas-e-transmissiveis]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: nota-tecnica
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 9 |
 | Nome do Arquivo Original | NOTA-TECNICA-SESDF-5-2025-GESTI-SRAG-BRONQUIOLITE-NEONATAL.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/111e60b3-d0af-39d6-0722-fc548352c00f |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -60,6 +60,7 @@ acesso: publico
 - **Imagens:** 8 imagens, nenhuma guardada (critério da Trilha I): brasão do GDF no topo da página 1 e, na página 9, os seis selos de assinatura eletrônica e o código QR de conferência.
 - **Conferência palavra a palavra:** 3.912 palavras no PDF (sem o rodapé de página) e 3.912 na transcrição, nenhuma faltando e nenhuma sobrando.
 - **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 4 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 4 "•". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.947 palavras antes e 3.947 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
+- **Revisão 1.2 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 75 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 3.947 palavras antes e 3.947 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -212,21 +213,21 @@ Observações a serem consideradas:
 
 No que tange aos acompanhantes dos pacientes internados em UTIN ou UCIN, a última recomendação do Ministério da Saúde, realizada em 2024, inclui:<sup>(6)</sup>
 
-1. O contato pele a pele deve ser estimulado e realizado exclusivamente pela mãe assintomática e que não mantenha contato domiciliar com pessoa com síndrome gripal ou infecção respiratória comprovada por SARS-CoV-2.
+1. O contato pele a pele deve ser estimulado e realizado exclusivamente pela mãe assintomática e que não mantenha contato domiciliar com pessoa com síndrome gripal ou infecção respiratória comprovada por SARS-CoV-2.
 
-2. O leite materno deve ser garantido, considerando que não existem evidências de transmissão da doença por essa via.
+2. O leite materno deve ser garantido, considerando que não existem evidências de transmissão da doença por essa via.
 
-3. Sugere-se a realização de inquérito diário sobre sintomatologia respiratória e síndrome gripal para pais e mães que visitem bebês em UTIN e UCIN.
+3. Sugere-se a realização de inquérito diário sobre sintomatologia respiratória e síndrome gripal para pais e mães que visitem bebês em UTIN e UCIN.
 
-4. A condução dos casos de desconforto respiratório em recém-nascidos (RN) prematuros deverá ser realizada de acordo com os protocolos vigentes.
+4. A condução dos casos de desconforto respiratório em recém-nascidos (RN) prematuros deverá ser realizada de acordo com os protocolos vigentes.
 
-5. Recomenda-se que as instituições avaliem a suspensão da entrada nas UTIN e UCIN de qualquer outra pessoa além do pai ou da mãe, ainda que assintomáticas e que não sejam contatos domiciliares, com o intuito de evitar aglomerações nas unidades.
+5. Recomenda-se que as instituições avaliem a suspensão da entrada nas UTIN e UCIN de qualquer outra pessoa além do pai ou da mãe, ainda que assintomáticas e que não sejam contatos domiciliares, com o intuito de evitar aglomerações nas unidades.
 
-6. Excepcionalmente, em caso de total impossibilidade do acesso e/ou permanência do pai e da mãe (óbito, internação prolongada na UTI), a família poderá indicar um(a) cuidador (a) substituto(a) assintomático com idade entre 18 e 59 anos e que não seja contato domiciliar de pessoa com síndrome gripal ou infecção respiratória comprovada por SARS-CoV-2 que possa acompanhar o recém-nascido.
+6. Excepcionalmente, em caso de total impossibilidade do acesso e/ou permanência do pai e da mãe (óbito, internação prolongada na UTI), a família poderá indicar um(a) cuidador (a) substituto(a) assintomático com idade entre 18 e 59 anos e que não seja contato domiciliar de pessoa com síndrome gripal ou infecção respiratória comprovada por SARS-CoV-2 que possa acompanhar o recém-nascido.
 
-7. As UCINCa não devem ser fechadas nem reduzidas, mas devem adotar cuidados com a prevenção de aglomerações e garantir o acesso apenas às pessoas assintomáticas e que não sejam contato domiciliar de pessoa com síndrome gripal ou infecção respiratória comprovada por SARS-CoV-2.
+7. As UCINCa não devem ser fechadas nem reduzidas, mas devem adotar cuidados com a prevenção de aglomerações e garantir o acesso apenas às pessoas assintomáticas e que não sejam contato domiciliar de pessoa com síndrome gripal ou infecção respiratória comprovada por SARS-CoV-2.
 
-8. Mães sintomáticas não poderão ser encaminhadas à UCINCa até que se tornem assintomáticas e tenham passado o período de transmissibilidade da COVID-19 (10 dias). Devem ser apoiadas e auxiliadas na extração de leite para o próprio filho, considerando que não existem evidências de transmissão da doença por esta via. Poderão permanecer na UCINCa somente mães assintomáticas.
+8. Mães sintomáticas não poderão ser encaminhadas à UCINCa até que se tornem assintomáticas e tenham passado o período de transmissibilidade da COVID-19 (10 dias). Devem ser apoiadas e auxiliadas na extração de leite para o próprio filho, considerando que não existem evidências de transmissão da doença por esta via. Poderão permanecer na UCINCa somente mães assintomáticas.
 
 9. Mães que tiveram contato com casos confirmados de infecções respiratórias devem utilizar máscara cirúrgica por 7 dias desde o último contato de risco. Caso venha a desenvolver síndrome gripal neste período, deve ser realizada investigação diagnóstica e alocar a puérpera em leito de isolamento, estabelecendo-se precaução de contato e gotículas até a definição do quadro.
 

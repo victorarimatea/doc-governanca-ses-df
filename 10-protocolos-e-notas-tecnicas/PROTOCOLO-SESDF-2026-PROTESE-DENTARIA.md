@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 19/03/2026 a 19/03/2028 informada p
 arquivo_original: "PROTOCOLO-SESDF-2026-PROTESE-DENTARIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-assistencial-protese-dentaria-pdf"
 data_transcricao: "2026-12-02"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [saude-bucal, regulacao-do-acesso, assistencia-farmaceutica, contratualizacao-e-parcerias]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 36 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2026-PROTESE-DENTARIA.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/protocolo-assistencial-protese-dentaria-pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -67,6 +67,7 @@ acesso: publico
 - **Fidelidade:** grafias do original mantidas, como "Keneddy" na legenda da Figura 1, "Tórax Mandibular e Maxilar", "científicos(originais", "PDSBDF", "Quadro. 1" a "Quadro. 2", "estéticas)..", "ANEXO 6..", "SIGTAP - -Sistema", "Neville BW [et al.", "Gargiori FIlho", "Di Fiori SR" e "Redução de conclusão de tratamento" no indicador 13.2. O item 8.1.4, medida 7 ("Sinais de alerta"), termina no original em "alteração na", sem completar a frase. A hifenização do Word foi mantida como está nas linhas do PDF: com o hífen e sem espaço quando a palavra é partida no fim da linha ("regu-lação", "Pró-tese"), e com espaço quando o hífen está no meio da linha da célula ("indi- vidual", "den- tadura", "se- manal", "interma- xilar", "ex- tremo"). Os endereços e contatos do laboratório contratado (telefones e e-mail, item 8) estão no original e foram transcritos.
 - **Revisão de qualidade (02/12/2026):** nenhuma lista com marcador deixado como texto, nenhuma ligadura sem caractere no PDF e nenhum parágrafo partido no meio da frase (busca no arquivo final).
 - **Conferência palavra a palavra:** 9.146 palavras no PDF (sem o rodapé e sem os sublinhados dos formulários) e 9.145 na transcrição (sem o texto lido das três figuras, que são imagens); faltam "total" e "16" e sobra "total16": é a chamada de nota "¹⁶" do título 6.1, que o PDF separa da palavra por espaço. Nenhuma outra diferença.
+- **Revisão 1.1 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 9 acentos que estavam gravados separados da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foram compostos com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 11.480 palavras antes e 11.480 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -422,8 +423,8 @@ Esta alteração se apresenta como uma massa exofítica, geralmente de base sés
 - Pacientes com síndrome motora, psiquiátrica ou nervosa severa, que impossibilite a moldagem e a consequente confecção e uso da prótese;
 - Raiz curta que impossibilite a confecção de núcleo;
 - Hiperplasia fibrosa inflamatória (encaminhar após remoção cirúrgica);
-- Presença de dentes com extrusão que inviabilize a confecção de prótese no arco antagonista;
-- Confecção de Próteses implanto suportadas.
+- Presença de dentes com extrusão que inviabilize a confecção de prótese no arco antagonista;
+- Confecção de Próteses implanto suportadas.
 
 ### 8. CONDUTA
 
@@ -688,7 +689,7 @@ Os indicadores são ferramentas essenciais para o monitoramento efetivo de proto
 
 3. da Veiga Pessoa DM, Roncalli AG, de Lima KC. Economic and sociodemographic inequalities in complete den-ture need among older Brazilian adults: a cross-sectional population-based study. BMC Oral Health. 4 de julho de 2016;17(1):5.
 
-4. Brasil, Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Estratégias e Políticas de Saúde Comunitária. SB Brasil 2023 : Pesquisa Nacional de Saúde Bucal : relatório final [recurso eletrônico] [Internet]. Ministério da Saúde; 2025. Disponível em: http://bvsms.saude.gov.br/bvs/publicacoes/sb_bra-sil_2023_relatorio_final_1edrev.pdf
+4. Brasil, Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Estratégias e Políticas de Saúde Comunitária. SB Brasil 2023 : Pesquisa Nacional de Saúde Bucal : relatório final [recurso eletrônico] [Internet]. Ministério da Saúde; 2025. Disponível em: http://bvsms.saude.gov.br/bvs/publicacoes/sb_bra-sil_2023_relatorio_final_1edrev.pdf
 
 5. Bastos LMC, Guaitolini A de F, Aguiar AD de, Rocha RPO, Miotto MHM de B. Epidemiologia das perdas dentá-rias e expectativa de reposição protética em adultos e idosos. Revista Enfermagem Atual In Derme. 10 de feve-reiro de 2024;98(1):e024257–e024257.
 

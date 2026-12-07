@@ -11,7 +11,7 @@ status_documental: "Vigente — vigência de 10/12/2025 a 10/12/2027 na lista de
 arquivo_original: "PROTOCOLO-SESDF-2025-SUGAMADEX-REVERSOR-BLOQUEADOR-NEUROMUSCULAR.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/17-09-2026_protocolo-para-o-uso-do-sugamadex-como-reversor-de-bloqueador-neuromuscular-em-anestesia-1-pdf"
 data_transcricao: "2026-12-01"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [cuidado-perioperatorio, assistencia-farmaceutica, seguranca-do-paciente, atencao-hospitalar]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 13 |
 | Nome do Arquivo Original | PROTOCOLO-SESDF-2025-SUGAMADEX-REVERSOR-BLOQUEADOR-NEUROMUSCULAR.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/d/saude/17-09-2026_protocolo-para-o-uso-do-sugamadex-como-reversor-de-bloqueador-neuromuscular-em-anestesia-1-pdf |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -63,6 +63,7 @@ acesso: publico
 - **Fidelidade:** erros do original mantidos, como "Os relaxantes despolarizantes como rocurônio e vecurônio", "injetável100", "neurosmuscular", "7de junho", "emMicrosoft Word", "Ver Med Minas Gerais", "Pacientes submetidas", o item "adespolarizante," separado do anterior e a referência ao "Protocolo de Acesso por Região de Saúde" no indicador 13.1.
 - **Conferência palavra a palavra:** 2.562 palavras no PDF (sem o rodapé retirado) e na transcrição (sem marcadores e sem os destinos das âncoras do Sumário), contadas separando letras de algarismos, porque as chamadas de nota sobrescritas vêm coladas à palavra; nenhuma faltando e nenhuma sobrando.
 - **Revisão 1.1 (04/12/2026):** correção de marcação e de caracteres, sem mudança no texto do documento (decisão EXTRATOR-ONDA6-L2, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): 9 marcadores de lista que estavam como texto no começo da linha viraram lista Markdown ("- " no primeiro nível e "  - " no segundo): 8 "•", 1 "●". Feita com `ferramentas/onda6_normalizar.py`. Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 2.617 palavras antes e 2.617 depois; nenhuma palavra mudou (os marcadores e a união de parágrafos não entram na contagem). O resultado da conferência contra o PDF registrado acima continua valendo, porque nenhuma palavra do texto mudou.
+- **Revisão 1.2 (06/12/2026):** correção de caracteres, sem mudança no texto do documento (decisão UNICODE-ONDA6-L4, caixa de decisões, aprovada por victorarimatea em 06/12/2026; `backlog-versoes.md` v1.71.0): 1 acento que estava gravado separado da letra (Unicode NFD: na tela parecia certo, mas a busca pela palavra não achava o trecho) foi composto com ela (Unicode NFC). Feita com `ferramentas/onda6_normalizar.py` (só a normalização NFC; as Observações não mudam, porque citam de propósito grafias com acento solto). Conferência palavra a palavra refeita sobre o Conteúdo Integral Transcrito, antes e depois da correção (palavras = sequências de letras e algarismos, em NFKC e minúsculas): 2.617 palavras antes e 2.617 depois; nenhuma palavra mudou. O resultado da conferência contra o PDF registrado acima continua valendo.
 
 ---
 
@@ -265,7 +266,7 @@ Não se aplica.
 
 ### 12- TERMO DE CONSENTIMENTO INFORMADO – TCI
 
-O TCI deste protocolo se insere no termo comum aos procedimentos anestésicos habituais realizados nesta Secretaria de Saúde. Por se tratar de medicação que objetiva minimizar os riscos, e por não apresentar efeitos colaterais diferenciados ou específicos de seu uso, não sugere necessidade de consentimento específico.
+O TCI deste protocolo se insere no termo comum aos procedimentos anestésicos habituais realizados nesta Secretaria de Saúde. Por se tratar de medicação que objetiva minimizar os riscos, e por não apresentar efeitos colaterais diferenciados ou específicos de seu uso, não sugere necessidade de consentimento específico.
 
 ### 13- REGULAÇÃO/CONTROLE/AVALIAÇÃO PELO GESTOR
 

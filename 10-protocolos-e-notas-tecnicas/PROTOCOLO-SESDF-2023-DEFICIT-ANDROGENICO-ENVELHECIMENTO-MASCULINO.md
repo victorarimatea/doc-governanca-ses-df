@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2023-DEFICIT-ANDROGENICO-ENVELHECIMENTO-MASCU
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-clinico-para-tratamento-do-deficit-androgenio-do-envelhecimento-masculino-1-pdf"
 data_transcricao: "2026-12-05"
 versao_transcricao: "1.0"
-temas: [atencao-ambulatorial-especializada, assistencia-farmaceutica, doencas-cronicas-nao-transmissiveis]
+temas: [saude-do-homem, atencao-ambulatorial-especializada, assistencia-farmaceutica, doencas-cronicas-nao-transmissiveis]
 subtemas: []
 esfera: distrital
 orgao_emissor: sesdf-unidade
