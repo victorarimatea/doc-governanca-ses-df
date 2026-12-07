@@ -7,11 +7,11 @@ autor: "Conselho Federal de Medicina (Roberto Luiz D’Avila, Presidente; Henriq
 data_criacao: "2014-07-24"
 data_publicacao: "2014-09-16"
 idioma: "Português (Brasil)"
-status_documental: "Sem indicação de revogação ou alteração no PDF do CFM; a situação na página da norma no CFM não foi conferida"
+status_documental: "Em vigor segundo a busca de normas do CFM (06/12/2026); sem indicação de revogação ou alteração no PDF do CFM"
 arquivo_original: "RESOLUCAO-CFM-2077-2014-SERVICOS-HOSPITALARES-DE-URGENCIA-E-EMERGENCIA.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2014/2077_2014.pdf"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [urgencia-e-emergencia, jornada-e-escalas]
 subtemas: [upa-e-portas-hospitalares-de-urgencia]
 esfera: federal
@@ -19,11 +19,11 @@ orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:
-  situacao: nao-verificada
-  inicio: null
+  situacao: vigente
+  inicio: "2014-09-16"
   fim: null
-  verificada_em: "2026-11-08"
-  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+  verificada_em: "2026-12-06"
+  fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
 relacoes: []
 publicacao_oficial:
   publicado: true
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 12 |
 | Nome do Arquivo Original | RESOLUCAO-CFM-2077-2014-SERVICOS-HOSPITALARES-DE-URGENCIA-E-EMERGENCIA.pdf |
 | Link Externo de Acesso | https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2014/2077_2014.pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Títulos (Estratégia D11):** "ANEXO I DA RESOLUÇÃO CFM nº 2.077/14" com `###`; os itens numerados do anexo (1 a 7) com `####`.
 - **Método:** extração com `pdftotext -bbox-layout` (Poppler 24.02); novo parágrafo pelo espaçamento vertical (texto em espaço duplo), em cada marcador jurídico, depois de linha terminada em dois-pontos ou curta e, no anexo, na linha com recuo de primeira linha; demais linhas unidas com espaço. Correção manual: as assinaturas, lado a lado, postas em sequência (nome, cargo).
 - **Grafia do original preservada:** "Publicado do D.O.U."; "Art. 1°" e "Lei n° 12.842/13" com o sinal de grau; "Brasília-DF, 24 de julho de 2014" sem ponto; a lista de responsabilidades do coordenador de fluxo pula da alínea "c)" para a "e)", sem "d)"; "deve se estabelecer" e "deve se disponibilizar" sem hífen; "≅" nos números aproximados.
+- **Conferência de vigência (versão 1.1, 06/12/2026):** busca de normas do portal do CFM (https://portal.cfm.org.br/buscar-normas-cfm-e-crm/), consultada em 07/12/2026, às 01h55 (UTC), ainda no ciclo da revisão semanal de 06/12/2026: situação "Em vigor". Revisão de conformidade: o PDF do CFM baixado de novo nesta revisão tem o mesmo SHA-256 registrado no `REVISAO-CONTROLE.md` para o PDF-fonte guardado, e a conferência palavra a palavra refeita (PDF sem o rodapé e o cabeçalho do CFM × Conteúdo Integral Transcrito) deu 3.677 palavras nos dois, zero faltando e zero sobrando. O texto transcrito não mudou.
 
 ---
 

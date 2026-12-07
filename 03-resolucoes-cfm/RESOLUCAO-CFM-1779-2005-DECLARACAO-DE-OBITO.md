@@ -7,22 +7,22 @@ autor: "Conselho Federal de Medicina (Edson de Oliveira Andrade, Presidente; Liv
 data_criacao: "2005-11-11"
 data_publicacao: "2005-12-05"
 idioma: "Português (Brasil)"
-status_documental: "Sem nota de revogação ou alteração no PDF do CFM; revoga a Resolução CFM nº 1.601/2000 (art. 3º); a situação na página da norma no CFM não foi conferida"
+status_documental: "Em vigor segundo a busca de normas do CFM (06/12/2026); sem nota de revogação ou alteração no PDF do CFM; revoga a Resolução CFM nº 1.601/2000 (art. 3º)"
 arquivo_original: "RESOLUCAO-CFM-1779-2005-DECLARACAO-DE-OBITO.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2005/1779_2005.pdf"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [documentos-medicos]
 esfera: federal
 orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:
-  situacao: nao-verificada
-  inicio: null
+  situacao: vigente
+  inicio: "2005-12-05"
   fim: null
-  verificada_em: "2026-11-08"
-  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+  verificada_em: "2026-12-06"
+  fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
 relacoes:
   - {tipo: revoga, referencia: "Resolução CFM nº 1.601/2000", alvo: null, dispositivo: null}
 publicacao_oficial:
@@ -45,7 +45,7 @@ acesso: publico
 | Número de Páginas | 3 |
 | Nome do Arquivo Original | RESOLUCAO-CFM-1779-2005-DECLARACAO-DE-OBITO.pdf |
 | Link Externo de Acesso | https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2005/1779_2005.pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -59,6 +59,7 @@ acesso: publico
 - **Método:** extração com `pdftotext -bbox-layout` (Poppler 24.02); novo parágrafo pelo espaçamento vertical entre linhas, em cada artigo, item e alínea e depois de linha terminada em dois-pontos; demais linhas unidas com espaço. As assinaturas, lado a lado na página, foram postas em sequência (nome, cargo). Nenhuma palavra dividida em fim de linha.
 - **Marcadores de página (Estratégia D10):** o item "2) Morte fetal" continua na página 3, e o marcador fica dentro dele.
 - **Grafia do original preservada:** "n°" e "1°" com o sinal de grau; "II Morte" sem ponto depois do numeral; "obedecerão as seguintes normas" sem crase; "Brasília-DF 11 de novembro de 2005" sem vírgula; aspas abertas antes do art. 14 e fechadas no art. 115.
+- **Conferência de vigência (versão 1.1, 06/12/2026):** busca de normas do portal do CFM (https://portal.cfm.org.br/buscar-normas-cfm-e-crm/), consultada em 07/12/2026, às 01h55 (UTC), ainda no ciclo da revisão semanal de 06/12/2026: situação "Em vigor". Revisão de conformidade: o PDF do CFM baixado de novo nesta revisão tem o mesmo SHA-256 registrado no `REVISAO-CONTROLE.md` para o PDF-fonte guardado, e a conferência palavra a palavra refeita (PDF sem o rodapé e o cabeçalho do CFM × Conteúdo Integral Transcrito) deu 700 palavras nos dois, zero faltando e zero sobrando. O texto transcrito não mudou.
 
 ---
 

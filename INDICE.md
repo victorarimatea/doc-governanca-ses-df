@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-05 (Onda 6: 46 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 437 (392 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-06 (revisão semanal: 4 resoluções do CFM e 2 RDCs da ANVISA da Onda 7; 8 resoluções do CFM revistas)
+**Total de arquivos:** 443 (398 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -152,7 +152,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 03-resolucoes-cfm/ (20 documentos)
+## 03-resolucoes-cfm/ (24 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -176,10 +176,14 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RESOLUCAO-CFM-2132-2015-ALTERA-ART-23-RES-2110-2014.md` | Resolução CFM 2.132/2015 — Alterava o art. 23 da Res. 2.110/2014 (revogada pela Res. 2.139/2016) | ~110 |
 | `RESOLUCAO-CFM-2139-2016-ALTERA-ART-23-RES-2110-2014.md` | Resolução CFM 2.139/2016 — Nova redação do art. 23 da Res. 2.110/2014 (óbito no atendimento pré-hospitalar) e revogação da Res. 2.132/2015 | ~107 |
 | `RESOLUCAO-CFM-2448-2025-AUDITORIA-MEDICA.md` | Resolução CFM 2.448/2025 — Ato médico de auditoria; altera a Res. 2.147/2016 (19 dispositivos suspensos por liminar de 2026, riscados como no PDF do CFM) | ~250 |
+| `RESOLUCAO-CFM-1805-2006-TERMINALIDADE.md` | Resolução CFM 1.805/2006 — Limitação ou suspensão de procedimentos e tratamentos na fase terminal de enfermidades graves e incuráveis, com cuidados para aliviar o sofrimento (com exposição de motivos) | ~159 |
+| `RESOLUCAO-CFM-1995-2012-DIRETIVAS-ANTECIPADAS-DE-VONTADE.md` | Resolução CFM 1.995/2012 — Diretivas antecipadas de vontade dos pacientes (registro no prontuário, representante, Comitê de Bioética; com exposição de motivos) | ~165 |
+| `RESOLUCAO-CFM-2171-2017-COMISSOES-DE-REVISAO-DE-OBITO.md` | Resolução CFM 2.171/2017 — Comissões de Revisão de Óbito obrigatórias em hospitais e UPAs (texto compilado com a Res. 2.469/2026, redação anterior riscada; considerandos apostilados) | ~236 |
+| `RESOLUCAO-CFM-2469-2026-ALTERA-RES-2171-2017-REVISAO-DE-OBITO.md` | Resolução CFM 2.469/2026 — Altera a Res. 2.171/2017: comissão obrigatória e mantida em todos os hospitais e UPAs, públicos e privados, multiprofissional com maioria médica, caráter educativo (em vigor desde 30/11/2026) | ~211 |
 
 ---
 
-## 04-resolucoes-anvisa/ (16 documentos)
+## 04-resolucoes-anvisa/ (18 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -199,6 +203,8 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RDC-ANVISA-307-2002-ALTERA-RDC-50-2002.md` | RDC ANVISA 307/2002 — Altera o Regulamento Técnico da RDC 50/2002 (considerações e itens das Partes I a III, com tabelas) | ~749 |
 | `RDC-ANVISA-51-2011-ANALISE-DE-PROJETOS-FISICOS.md` | RDC ANVISA 51/2011 — Análise, avaliação e aprovação de projetos físicos de estabelecimentos de saúde no SNVS; revoga os itens 1.2.2.1, 1.3 e 1.6 da RDC 50/2002 e a RDC 189/2003 | ~324 |
 | `RDC-ANVISA-920-2024-ATENCAO-OBSTETRICA-E-NEONATAL.md` | RDC ANVISA 920/2024 — Funcionamento dos serviços de atenção obstétrica e neonatal (texto republicado); altera os itens obstétricos e neonatais da RDC 50/2002 e revoga a RDC 36/2008 | ~867 |
+| `RDC-ANVISA-917-2024-ATENCAO-DOMICILIAR.md` | RDC ANVISA 917/2024 — Funcionamento dos serviços de atenção domiciliar (SAD, PAD, recursos humanos, indicadores no anexo); revoga a RDC 11/2006 | ~329 |
+| `RDC-ANVISA-1002-2025-SERVICOS-ODONTOLOGICOS.md` | RDC ANVISA 1.002/2025 — Boas práticas de funcionamento dos serviços de assistência odontológica e dos laboratórios de prótese dentária (prazo de adequação até 11/12/2026) | ~1364 |
 
 ---
 

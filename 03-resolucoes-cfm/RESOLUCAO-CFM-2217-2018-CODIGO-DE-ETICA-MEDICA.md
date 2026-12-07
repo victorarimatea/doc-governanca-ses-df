@@ -7,22 +7,22 @@ autor: "Conselho Federal de Medicina (Carlos Vital Tavares Corrêa Lima, Preside
 data_criacao: "2018-09-27"
 data_publicacao: "2018-11-01"
 idioma: "Português (Brasil)"
-status_documental: "Vigente desde 30/04/2019 (180 dias após a publicação, art. 3º); a edição incorpora as Resoluções CFM nº 2.222/2018 e 2.226/2019; alterações posteriores a 2019 não foram conferidas"
+status_documental: "Vigente desde 30/04/2019 (180 dias após a publicação, art. 3º); em vigor segundo a busca de normas do CFM (06/12/2026); a edição incorpora as Resoluções CFM nº 2.222/2018 e 2.226/2019, as mesmas alterações anotadas no PDF compilado do CFM (gerado em 06/02/2025)"
 arquivo_original: "RESOLUCAO-CFM-2217-2018-CODIGO-DE-ETICA-MEDICA.pdf"
 fonte_externa: "https://portal.cfm.org.br/images/PDF/cem2019.pdf"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [etica-e-exercicio-profissional]
 esfera: federal
 orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:
-  situacao: nao-verificada
+  situacao: vigente
   inicio: "2019-04-30"
   fim: null
-  verificada_em: "2026-11-08"
-  fonte_verificacao: "Registro da transcrição"
+  verificada_em: "2026-12-06"
+  fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
 relacoes: []
 publicacao_oficial:
   publicado: true
@@ -44,7 +44,7 @@ acesso: publico
 | Número de Páginas | 110 |
 | Nome do Arquivo Original | RESOLUCAO-CFM-2217-2018-CODIGO-DE-ETICA-MEDICA.pdf |
 | Link Externo de Acesso | https://portal.cfm.org.br/images/PDF/cem2019.pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -66,6 +66,7 @@ acesso: publico
 - **Títulos (Estratégia D11):** seções do livreto com `###`; capítulos do Código ("Capítulo N" e título na mesma linha), subtítulos da composição do CFM, estados das comissões estaduais, quadros do Conem e letras do índice com `####`; setores da equipe de apoio com `#####`.
 - **Método:** extração com `pdftotext -bbox-layout` e `-bbox` (Poppler 24.02); novo parágrafo pelo espaçamento vertical, pelo recuo de primeira linha, em cada marcador jurídico e depois de linha terminada em dois-pontos; listas de nomes com uma linha por parágrafo; notas biográficas separadas pelo nome em negrito. Correções manuais: assinaturas lado a lado postas em sequência (nome, cargo); folha de rosto e ficha catalográfica montadas linha a linha; títulos em duas linhas reunidos.
 - **Grafia do original preservada:** "Art. 56 ." com espaço antes do ponto; "vículo" e "Art.72" na nota 3; "ESPIRÍTO SANTO"; "Resolução CFM n° 2.217" com o sinal de grau na folha de rosto; "2013-2105" na nota de Sidnei Ferreira; "setembro de 2018 ," com espaço antes da vírgula na ficha catalográfica; o capítulo XIV abre com "É vedado ao médico:" antes das disposições gerais; as remissões do índice no formato "Cap. I- VI".
+- **Conferência de vigência (versão 1.1, 06/12/2026):** busca de normas do portal do CFM (https://portal.cfm.org.br/buscar-normas-cfm-e-crm/), consultada em 07/12/2026, às 01h55 (UTC), ainda no ciclo da revisão semanal de 06/12/2026: situação "Em vigor". Revisão de conformidade: o PDF atual do CFM é o texto compilado da resolução (17 páginas, gerado no Word em 06/02/2025, SHA-256 `2e7a95e3550690af…`), outra edição que não a de bolso transcrita aqui; ele anota as mesmas alterações (Resoluções CFM nº 2.222/2018 e 2.226/2019) e nenhuma posterior. A conferência palavra a palavra da edição de bolso não foi refeita nesta revisão (fonte diferente). O texto transcrito não mudou.
 
 ---
 

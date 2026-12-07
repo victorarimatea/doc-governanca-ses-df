@@ -7,11 +7,11 @@ autor: "Conselho Federal de Medicina (José Hiran da Silva Gallo, Presidente; Di
 data_criacao: "2024-06-20"
 data_publicacao: "2024-07-02"
 idioma: "Português (Brasil)"
-status_documental: "Vigente, com o art. 3º em nova redação dada pela Resolução CFM nº 2.418/2024 (redação anterior tachada no PDF do CFM); revoga a Resolução CFM nº 1.658/2002 (art. 8º); a situação na página da norma no CFM não foi conferida"
+status_documental: "Em vigor segundo a busca de normas do CFM (06/12/2026), com o art. 3º em nova redação dada pela Resolução CFM nº 2.418/2024 (redação anterior tachada no PDF do CFM); revoga a Resolução CFM nº 1.658/2002 (art. 8º). A pauta da 11ª Sessão Plenária do CFM (24 a 27/11/2026) trouxe proposta de mudança nesta resolução; nada publicado até 06/12/2026"
 arquivo_original: "RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2024/2381_2024.pdf"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [documentos-medicos]
 esfera: federal
 orgao_emissor: cfm
@@ -19,10 +19,10 @@ especie: resolucao
 natureza: normativa
 vigencia:
   situacao: vigente
-  inicio: null
+  inicio: "2024-07-02"
   fim: null
-  verificada_em: "2026-11-08"
-  fonte_verificacao: "PDF da resolução publicado pelo CFM"
+  verificada_em: "2026-12-06"
+  fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
 relacoes:
   - {tipo: alterada-por, referencia: "Resolução CFM nº 2.418/2024", alvo: "RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024", dispositivo: "art. 3º"}
   - {tipo: revoga, referencia: "Resolução CFM nº 1.658/2002", alvo: null, dispositivo: null}
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 5 |
 | Nome do Arquivo Original | RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS.pdf |
 | Link Externo de Acesso | https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2024/2381_2024.pdf |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Títulos (Estratégia D11):** "EXPOSIÇÃO DE MOTIVOS DA RESOLUÇÃO CFM Nº 2.381/2024" marcado com `###`.
 - **Método:** extração com `pdftotext -bbox-layout` (Poppler 24.02); novo parágrafo pelo espaçamento vertical, em cada marcador jurídico e depois de linha terminada em dois-pontos; demais linhas unidas com espaço. Correções manuais: a nota de publicação da Resolução nº 1.658/2002 no art. 8º, partida antes de "Seção I, p. 422.", foi reunida; as assinaturas, lado a lado, postas em sequência (nome, cargo); o nome e o cargo da relatora, separados.
 - **Grafia do original preservada:** "§1º" sem espaço; "Art. 3°" com o sinal de grau na nova redação; "Resolução CFM n. 2.418/2024"; "I -" a "VIII -" no art. 2º e "I." a "XIV." no art. 4º; "Secretária-geral" com inicial minúscula.
+- **Conferência de vigência (versão 1.1, 06/12/2026):** busca de normas do portal do CFM (https://portal.cfm.org.br/buscar-normas-cfm-e-crm/), consultada em 07/12/2026, às 01h55 (UTC), ainda no ciclo da revisão semanal de 06/12/2026: situação "Em vigor". Revisão de conformidade: o PDF do CFM baixado de novo nesta revisão tem o mesmo SHA-256 registrado no `REVISAO-CONTROLE.md` para o PDF-fonte guardado, e a conferência palavra a palavra refeita (PDF sem o rodapé e o cabeçalho do CFM × Conteúdo Integral Transcrito) deu 1.761 palavras nos dois, zero faltando e zero sobrando. O texto transcrito não mudou.
 
 ---
 
