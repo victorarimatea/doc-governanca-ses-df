@@ -25,6 +25,7 @@ vigencia:
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
   - {tipo: regulamenta, referencia: "Lei distrital nº 6.137/2018", alvo: "LEI-DISTRITAL-6137-2018-TPD", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 100, VII e XXVI"}
 publicacao_oficial:
   publicado: true
   veiculo: "2018-05-14 (DODF nº 91, p. 2)"

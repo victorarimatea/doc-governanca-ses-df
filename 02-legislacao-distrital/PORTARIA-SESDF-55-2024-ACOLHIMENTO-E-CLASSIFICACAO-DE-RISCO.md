@@ -25,6 +25,12 @@ vigencia:
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
   - {tipo: revogada-por, referencia: "Portaria SES-DF nº 434/2024", alvo: "PORTARIA-SESDF-434-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 105"}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 2/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 3/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 386/2017", alvo: "PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-02-15 (DODF nº 31, seção I, p. 3, col. 1)"

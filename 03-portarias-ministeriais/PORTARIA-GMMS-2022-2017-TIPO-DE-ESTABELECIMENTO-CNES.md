@@ -25,6 +25,9 @@ vigencia:
   fonte_verificacao: "Texto da norma de consolidação"
 relacoes:
   - {tipo: revogada-por, referencia: "Portaria de Consolidação GM/MS nº 1/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 87, parágrafo único, I e II"}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.646/2015", alvo: "PORTARIA-GMMS-1646-2015-INSTITUI-O-CNES", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 810/2014", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2017-08-14 (DOU nº 155, Seção 1, p. 94), republicada por incorreção no original"

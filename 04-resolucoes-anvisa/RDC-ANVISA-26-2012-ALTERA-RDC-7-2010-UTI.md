@@ -25,6 +25,8 @@ vigencia:
   fonte_verificacao: "AnvisaLegis"
 relacoes:
   - {tipo: altera, referencia: "RDC nº 7/2010", alvo: "RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 3.029/1999 (Regulamento da Anvisa)", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria nº 354/2006 (Regimento Interno da Anvisa)", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "DOU de 14/05/2012, Seção 1"

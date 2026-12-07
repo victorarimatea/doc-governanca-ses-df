@@ -24,7 +24,11 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Registro da transcrição"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.842/2013", alvo: "LEI-FEDERAL-12842-2013-ATO-MEDICO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 6º"}
 publicacao_oficial:
   publicado: true
   veiculo: "2014-09-16 (DOU, Seção I, p. 81)"

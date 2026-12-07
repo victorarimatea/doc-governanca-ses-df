@@ -25,6 +25,7 @@ vigencia:
   fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
 relacoes:
   - {tipo: regulamenta, referencia: "Lei distrital nº 7.923/2026", alvo: "LEI-DISTRITAL-7923-2026-POPULACAO-EM-SITUACAO-DE-RUA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 100, VII e XXVI"}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-08-24 (DODF nº 156 - Seção I)"

@@ -25,6 +25,30 @@ vigencia:
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
   - {tipo: revoga, referencia: "Portaria SES-DF nº 250/2014", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Portaria nº 40/2001)", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 5.991/1973", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 74.170/1974", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 78.992/1976", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 6.368/1976", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 7.498/1986", alvo: "LEI-FEDERAL-7498-1986-EXERCICIO-DA-ENFERMAGEM", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.078/1990", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SVS/MS nº 344/1998", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.787/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CNS nº 338/2004", alvo: "RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 7.508/2011", alvo: "DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 940/2011", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 218/2012", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.555/2013", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.021/2014", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.236/2015", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 77/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.982/2018", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 773/2018", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFN nº 656/2020", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 14.063/2020", alvo: "LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFN nº 680/2021", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFN nº 731/2022", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-04-01 (DODF nº 61, p. 10 a 15); republicada em 2026-09-23 (DODF nº 177, p. 5, col. 1)"

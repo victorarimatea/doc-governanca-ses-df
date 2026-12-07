@@ -23,7 +23,10 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 100, VII, X e XXVI"}
+  - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 6.270/2019", alvo: "LEI-DISTRITAL-6270-2019-IGESDF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 5.899/2017", alvo: "LEI-DISTRITAL-5899-2017-INSTITUTO-HOSPITAL-DE-BASE", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2019-02-18 (DODF nº 034 - Seção I)"

@@ -23,7 +23,8 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Saúde Legis"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 87, parágrafo único, I e II"}
 publicacao_oficial:
   publicado: true
   veiculo: "2020-12-22 (DOU)"

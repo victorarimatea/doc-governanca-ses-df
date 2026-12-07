@@ -25,6 +25,8 @@ vigencia:
   fonte_verificacao: "AnvisaLegis"
 relacoes:
   - {tipo: altera, referencia: "RDC nº 7/2010", alvo: "RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA", dispositivo: "art. 13"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.782/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "RDC nº 61/2016 (Regimento Interno da Anvisa)", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "DOU de 09/02/2017, Seção 1"

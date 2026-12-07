@@ -24,7 +24,12 @@ vigencia:
   fim: null
   verificada_em: "2026-10-13"
   fonte_verificacao: "Página da norma no SINJ-DF"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 105"}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 5.294/2014", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.488/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.017/2017", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-11-19 (DODF nº 220, p. 11)"

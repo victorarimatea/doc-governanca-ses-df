@@ -23,7 +23,9 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Saúde Legis"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.142/1990", alvo: "LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2004-05-20 (DOU)"

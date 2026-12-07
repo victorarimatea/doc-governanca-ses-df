@@ -25,6 +25,7 @@ vigencia:
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
   - {tipo: altera, referencia: "Portaria SES-DF nº 321/2023", alvo: "PORTARIA-SESDF-321-2023-HORARIOS-ESCALAS-E-FREQUENCIA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-05-28 (DODF nº 101, p. 14)"

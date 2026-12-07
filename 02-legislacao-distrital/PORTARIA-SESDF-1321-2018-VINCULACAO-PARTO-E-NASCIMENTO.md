@@ -26,6 +26,19 @@ vigencia:
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
   - {tipo: alterada-por, referencia: "Portaria SES-DF nº 269/2024", alvo: "PORTARIA-SESDF-269-2024-ALTERA-PORTARIA-1321-2018", dispositivo: "Anexo VII"}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 34.213/2013)", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 11.634/2007", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.895/2013", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Complementar nº 163/2018", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.017/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SAS/MS nº 356/2000", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.559/2008", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 189/2009", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.488/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 287/2016", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 77/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 564/2018", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 556/2018", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2018-12-18 (DODF nº 88, Edição Extra, Seção 1, p. 1, col. 1); republicada em 2018-12-31 (DODF nº 247, Seções 1, 2 e 3, p. 41, col. 1)"

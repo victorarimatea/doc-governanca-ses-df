@@ -2,6 +2,31 @@
 
 ---
 
+## v1.73.0 — 2026-12-07
+
+**Tipo de alteração:** relação `fundamenta-se-em` extraída do preâmbulo das normas do acervo (cadeias normativas)
+**Autorizado por:** victorarimatea, na conversa de 07/12/2026 do projeto do grafo de conhecimento ("Proposta aprovada pode começar"), parte 3 da proposta das cadeias normativas; `AUTONOMIA.md` §1 (correção de metadados e front matter)
+**Status:** ativo
+**Exposição de motivos:** a relação "fundamenta-se em" liga uma norma local à norma superior que ela diz ser a sua base e sustenta as cadeias normativas e o estudo de coerência entre normas superiores e locais. Até a v1.72 ela existia em sete documentos (19 linhas, só a cláusula de competência das resoluções do CFM e da Anvisa e o Memorando Circular nº 27/2026); as cadeias medidas no grafo tinham no máximo três passos.
+
+### Alterações
+- **Regra do tipo (`CONCEITOS.md` v1.2, §5):** a relação vem só do preâmbulo: cláusula de competência e considerandos que citam ato normativo; nas leis, só a base dita na ementa. Ficam de fora a ementa, notas de publicação, redação riscada ou apostilada, atos apenas descritos dentro de outro, pareceres e processos, e o ato que a norma altera, revoga ou regulamenta (já registrado com o tipo próprio). Constituição Federal e Lei Orgânica do DF só têm `alvo` quando o dispositivo citado está no trecho transcrito; o Regimento Interno da SES-DF entra pelo decreto que o aprovou.
+- **Gravação:** 535 linhas novas em 112 documentos (42 da legislação distrital, 28 das portarias ministeriais, 22 resoluções do CFM, 16 RDCs, 3 decretos federais e a resolução do Cofen), 211 delas com `alvo` no acervo. Total no acervo: 554 linhas em 117 documentos. Alvos mais citados: Lei nº 8.080/1990 (21), Lei nº 3.268/1957 e Decreto nº 44.045/1958 (20 cada), Regimento Interno da SES-DF (19), Lei nº 12.842/2013 (12), Decreto nº 7.508/2011 (11), PRC GM/MS nº 2/2017 (10). As normas revogadas por inteiro (Decreto distrital nº 46.833/2025, Portarias SES-DF nº 55/2024 e nº 570/2020) também receberam a relação, lida do texto riscado, porque a cadeia precisa mostrar o que ficou sem base.
+- **Fora do lote:** protocolos, manuais e notas técnicas (ligam-se por `aprovado-por`), planos, relatórios, artigos e referências externas; leis sem base declarada na ementa; a Constituição e a Lei Orgânica.
+- **Documentos divididos:** as sete portarias de consolidação ganharam a relação no índice; `sha256_integral` recalculado (o texto das partes não mudou).
+- Os documentos não mudam de versão (campo analítico, ETAPA 4 da skill).
+
+### Checagens
+- YAML lido sem erro em todos os documentos; `relacoes.tipo` só com valores do vocabulário; todo `alvo` aponta para um arquivo existente (o `id` usado nos `alvo` do acervo é o nome do arquivo) ou é `null`; nenhum arquivo apagado; totais de `INDICE.md` e `REVISAO-CONTROLE.md` sem mudança.
+- `python3 ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos conferidos.
+- Extração feita por script sobre o preâmbulo e revista documento a documento; correções à mão registradas no histórico desta sessão (atos descritos dentro de outro, numeração sem ponto, órgão emissor das portarias citadas sem sigla).
+
+### Pendências
+- Skill de transcrição (ETAPA 4): adotar a regra do §5 de `CONCEITOS.md` nas transcrições novas, para que o tipo continue completo. Mudança de regra da skill, para o Victor decidir.
+- Atos mais citados como base e ainda fora do acervo, candidatos à fila de transcrição: Lei nº 9.782/1999 (Anvisa, 10 normas), Lei nº 11.000/2004 (8), Decreto nº 3.029/1999 e os regimentos da Anvisa (Portaria nº 354/2006, RDC nº 585/2021), Portaria SES-DF nº 77/2017 (Política de APS do DF, 6), Decretos distritais nº 38.017/2017 e nº 38.488/2017 (estrutura da SES-DF, 6 cada), Decreto nº 6.821/2009 (6). A Constituição Federal (27 citações fora dos arts. 32 e 196 a 200, quase todas o art. 87) e a Lei Orgânica do DF (24, quase todas os arts. 100 e 105) só ganham `alvo` se os trechos de competência forem transcritos.
+
+---
+
 ## v1.72.0 — 2026-12-06
 
 **Tipo de alteração:** revisão semanal da Trilha M (M-02 e M-03): seis transcrições novas da Onda 7, oito resoluções do CFM e a Portaria de Consolidação GM/MS nº 2/2017 revistas, itens médios da busca temática incluídos na Onda 7

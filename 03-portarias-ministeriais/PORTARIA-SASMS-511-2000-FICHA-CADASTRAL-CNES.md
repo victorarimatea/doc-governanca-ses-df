@@ -23,7 +23,11 @@ vigencia:
   fim: null
   verificada_em: "2026-10-26"
   fonte_verificacao: "Texto da norma de consolidação"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 277/2000", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.656/1998", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.890/1997", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SAS/MS nº 33/1998", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "não informado na ficha técnica"

@@ -19,7 +19,7 @@ divisao:
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 3
   bytes_integral: 2071735
-  sha256_integral: d4a00d8ad56920cf76329fc01eef2916b11c487e7a38a62cac335d44cc3bffc8
+  sha256_integral: a438288c8542aa0657cca54a65e91fad51a7c88c6cd7f780d0b8e934ebe69d4c
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS--PARTE-01-DE-03.md
@@ -47,6 +47,7 @@ vigencia:
   fonte_verificacao: "Saúde Legis"
 relacoes:
   - {tipo: alterada-por, referencia: "Portaria GM/MS nº 11.211/2026", alvo: "PORTARIA-GMMS-11211-2026-LISTA-NOTIFICACAO-COMPULSORIA", dispositivo: "Anexo 1 do Anexo V"}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 87, parágrafo único, I e II"}
 publicacao_oficial:
   publicado: true
   veiculo: "2017-10-03"

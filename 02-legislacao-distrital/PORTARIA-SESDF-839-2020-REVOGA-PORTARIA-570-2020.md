@@ -26,6 +26,7 @@ vigencia:
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
   - {tipo: revoga, referencia: "Portaria SES-DF nº 570/2020", alvo: "PORTARIA-SESDF-570-2020-TRANSFERENCIAS-INTER-HOSPITALARES", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2020-11-04 (DODF nº 208, p. 12)"

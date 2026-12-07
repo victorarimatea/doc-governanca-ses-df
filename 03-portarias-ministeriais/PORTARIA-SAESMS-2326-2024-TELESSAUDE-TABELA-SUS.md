@@ -23,7 +23,8 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Saúde Legis"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 11.798/2023", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "16 de dezembro de 2024"

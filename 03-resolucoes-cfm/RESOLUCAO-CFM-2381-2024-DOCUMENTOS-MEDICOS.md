@@ -26,6 +26,17 @@ vigencia:
 relacoes:
   - {tipo: alterada-por, referencia: "Resolução CFM nº 2.418/2024", alvo: "RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024", dispositivo: "art. 3º"}
   - {tipo: revoga, referencia: "Resolução CFM nº 1.658/2002", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.842/2013", alvo: "LEI-FEDERAL-12842-2013-ATO-MEDICO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto-Lei nº 20.931/1932", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 2.314/2022", alvo: "RESOLUCAO-CFM-2314-2022-TELEMEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 605/1949", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.112/1990", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 3.048/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 10.188/2019", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 2.056/2013", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.709/2018", alvo: "LEI-FEDERAL-13709-2018-LGPD", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-07-02 (DOU nº 125, Seção 1, p. 277)"

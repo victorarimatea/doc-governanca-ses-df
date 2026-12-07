@@ -23,7 +23,8 @@ vigencia:
   fim: null
   verificada_em: "2026-11-07"
   fonte_verificacao: "Página da norma no SINJ-DF"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 100, VII e XXVI"}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-07-09 (DODF nº 124, seção I, p. 3, col. 2, a p. 4)"

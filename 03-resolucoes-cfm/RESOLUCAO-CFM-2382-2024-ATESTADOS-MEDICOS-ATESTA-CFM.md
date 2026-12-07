@@ -23,7 +23,25 @@ vigencia:
   fim: null
   verificada_em: "2026-12-06"
   fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 10.911/2021", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.842/2013", alvo: "LEI-FEDERAL-12842-2013-ATO-MEDICO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 8.516/2015", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 605/1949", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 5.081/1966", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.627/2001", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.821/2007", alvo: "RESOLUCAO-CFM-1821-2007-PRONTUARIO-ELETRONICO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.958/2010", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.965/2014", alvo: "LEI-FEDERAL-12965-2014-MARCO-CIVIL-DA-INTERNET", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.709/2018", alvo: "LEI-FEDERAL-13709-2018-LGPD", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.853/2019", alvo: "LEI-FEDERAL-13853-2019-ALTERA-LGPD-CRIA-ANPD", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.787/2018", alvo: "LEI-FEDERAL-13787-2018-DIGITALIZACAO-DOCUMENTOS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 14.063/2020", alvo: "LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 2.299/2021", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 2.309/2022", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 2.314/2022", alvo: "RESOLUCAO-CFM-2314-2022-TELEMEDICINA", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-09-06 (DOU nº 173, Seção 1, p. 146)"

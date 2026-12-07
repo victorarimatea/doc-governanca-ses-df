@@ -23,7 +23,13 @@ vigencia:
   fim: null
   verificada_em: "2026-12-06"
   fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 6.821/2009", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 11.000/2004", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 6.838/1980", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.784/1999", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2018-11-01 (DOU, Seção I, p. 179); edição de bolso: Brasília, CFM, 2019"

@@ -25,6 +25,7 @@ vigencia:
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
   - {tipo: alterada-por, referencia: "Portaria SES-DF nº 252/2024", alvo: "PORTARIA-SESDF-252-2024-ALTERA-PORTARIA-321-2023", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2023-08-17 (DODF nº 156, p. 7)"

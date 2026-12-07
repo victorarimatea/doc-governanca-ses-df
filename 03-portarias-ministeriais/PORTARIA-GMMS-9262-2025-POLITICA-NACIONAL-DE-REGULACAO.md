@@ -26,6 +26,7 @@ vigencia:
   fonte_verificacao: "Saúde Legis"
 relacoes:
   - {tipo: revoga, referencia: "Portaria de Consolidação GM/MS nº 2/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS", dispositivo: "Anexo XXVI"}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 87, parágrafo único, I e II"}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-12-31 (DOU, Seção 1)"

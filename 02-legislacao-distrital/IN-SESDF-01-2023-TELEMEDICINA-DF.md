@@ -23,7 +23,13 @@ vigencia:
   fim: null
   verificada_em: "2026-05-31"
   fonte_verificacao: "Registro da transcrição"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 2.314/2022", alvo: "RESOLUCAO-CFM-2314-2022-TELEMEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 513/2022", alvo: "PORTARIA-SESDF-513-2022-SERVICO-TELEMEDICINA-DF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 14.510/2022", alvo: "LEI-FEDERAL-14510-2022-TELESSAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 7.215/2023", alvo: "LEI-DISTRITAL-GDF-7215-2023-TELEMEDICINA-DF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 105, parágrafo único, I e III"}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2023-12-29"

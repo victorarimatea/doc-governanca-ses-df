@@ -26,6 +26,9 @@ vigencia:
 relacoes:
   - {tipo: altera, referencia: "RDC nº 36/2013", alvo: "RDC-ANVISA-36-2013-SEGURANCA-DO-PACIENTE", dispositivo: "art. 12"}
   - {tipo: revogada-por, referencia: "RDC nº 292/2019", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.782/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria nº 354/2006 (Regimento Interno da Anvisa)", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria nº 422/2008", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "DOU de 20/11/2013, Seção 1"

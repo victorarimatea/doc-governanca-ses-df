@@ -25,6 +25,8 @@ vigencia:
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
   - {tipo: regulamenta, referencia: "Decreto distrital nº 44.322/2023", alvo: "DECRETO-DISTRITAL-44322-2023-PDPAS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 105, parágrafo único, I e III"}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2023-12-06 (DODF nº 227, p. 9)"

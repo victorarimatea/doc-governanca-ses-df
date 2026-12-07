@@ -25,6 +25,8 @@ vigencia:
   fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
 relacoes:
   - {tipo: altera, referencia: "Resolução CFM nº 2.381/2024", alvo: "RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS", dispositivo: "art. 3º"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-10-09 (DOU nº 196, Seção 1, p. 265)"

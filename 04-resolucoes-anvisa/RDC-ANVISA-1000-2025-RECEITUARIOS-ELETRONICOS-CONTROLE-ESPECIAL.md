@@ -26,6 +26,8 @@ vigencia:
 relacoes:
   - {tipo: alterada-por, referencia: "RDC nº 1.028/2026", alvo: "RDC-ANVISA-1028-2026-ALTERA-RDC-1000-2025-SNCR", dispositivo: "art. 5º, I, e art. 16"}
   - {tipo: alterada-por, referencia: "RDC nº 1.046/2026", alvo: "RDC-ANVISA-1046-2026-ALTERA-RDC-1000-2025-PRAZO-SNCR", dispositivo: "art. 18"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.782/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "RDC nº 585/2021 (Regimento Interno da Anvisa)", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-12-15 (DOU nº 238, Seção 1, p. 174)"

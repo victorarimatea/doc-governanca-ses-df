@@ -25,6 +25,8 @@ vigencia:
   fonte_verificacao: "Texto da norma de consolidação"
 relacoes:
   - {tipo: revogada-por, referencia: "Resolução de Consolidação CIT nº 1/2021", alvo: "RESOLUCAO-CONSOLIDACAO-CIT-1-2021-RESOLUCOES-DA-CIT", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 7.508/2011", alvo: "DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2012-01-18"

@@ -25,6 +25,15 @@ vigencia:
   fonte_verificacao: "Texto da própria resolução e da Resolução CFM nº 2.314/2022"
 relacoes:
   - {tipo: revoga, referencia: "Resolução CFM nº 2.227/2018", alvo: "RESOLUCAO-CFM-2227-2018-TELEMEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 6.821/2009", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 11.000/2004", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 6.828/1980", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.784/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.842/2013", alvo: "LEI-FEDERAL-12842-2013-ATO-MEDICO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto-Lei nº 4.657/1942", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.376/2010", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2019-03-06 (DOU, Seção I, p. 91)"

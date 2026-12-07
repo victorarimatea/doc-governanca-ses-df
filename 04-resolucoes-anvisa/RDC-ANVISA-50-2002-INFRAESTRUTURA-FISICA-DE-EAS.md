@@ -28,6 +28,13 @@ relacoes:
   - {tipo: alterada-por, referencia: "RDC nº 38/2008", alvo: "RDC-ANVISA-38-2008-MEDICINA-NUCLEAR-IN-VIVO", dispositivo: null}
   - {tipo: alterada-por, referencia: "RDC nº 51/2011", alvo: "RDC-ANVISA-51-2011-ANALISE-DE-PROJETOS-FISICOS", dispositivo: null}
   - {tipo: alterada-por, referencia: "RDC nº 918/2024", alvo: "RDC-ANVISA-918-2024-BANCOS-DE-LEITE-HUMANO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 3.029/1999 (Regulamento da Anvisa)", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.565/1994", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SVS/MS nº 674/1997", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 554/2002", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM nº 1.884/1994", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2002-02-22 (DOU, Seção 1, conforme a AnvisaLegis)"

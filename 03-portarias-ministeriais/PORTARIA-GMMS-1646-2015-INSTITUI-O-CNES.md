@@ -25,6 +25,13 @@ vigencia:
   fonte_verificacao: "Texto da norma de consolidação"
 relacoes:
   - {tipo: revogada-por, referencia: "Portaria de Consolidação GM/MS nº 1/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 87, parágrafo único, I e II"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.246/1991", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.527/2011", alvo: "LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 7.508/2011", alvo: "DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 399/2006", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 2.073/2011", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2015-10-05 (DOU nº 190, Seção 1, p. 669, conforme o cabeçalho da cópia)"

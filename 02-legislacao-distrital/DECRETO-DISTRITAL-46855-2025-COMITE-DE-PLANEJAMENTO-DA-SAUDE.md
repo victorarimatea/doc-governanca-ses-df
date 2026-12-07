@@ -23,7 +23,8 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 100, VII e XXVI"}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-02-12 (DODF nº 013 - Seção I)"

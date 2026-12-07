@@ -25,6 +25,8 @@ vigencia:
   fonte_verificacao: "AnvisaLegis"
 relacoes:
   - {tipo: altera, referencia: "RDC nº 50/2002", alvo: "RDC-ANVISA-50-2002-INFRAESTRUTURA-FISICA-DE-EAS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria nº 646/2002", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 3.029/1999 (Regulamento da Anvisa)", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2002-11-18 (DOU, Seção 1, conforme a AnvisaLegis)"

@@ -23,7 +23,10 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Saúde Legis"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 84, parágrafo único, I e II"}
+  - {tipo: fundamenta-se-em, referencia: "Medida Provisória nº 1.301/2025", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 7.266/2025", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-08-05 (DOU)"

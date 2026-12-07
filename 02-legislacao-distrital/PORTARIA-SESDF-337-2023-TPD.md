@@ -23,7 +23,12 @@ vigencia:
   fim: null
   verificada_em: "2026-10-13"
   fonte_verificacao: "Página da norma no SINJ-DF"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Complementar distrital nº 840/2011", alvo: "LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 6.137/2018", alvo: "LEI-DISTRITAL-6137-2018-TPD", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 39.048/2018", alvo: "DECRETO-DISTRITAL-39048-2018-REGULAMENTA-TPD", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 39.060/2018", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2023-09-13 (DODF nº 172, p. 10)"

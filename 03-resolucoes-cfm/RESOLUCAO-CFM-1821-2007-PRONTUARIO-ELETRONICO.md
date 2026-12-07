@@ -25,6 +25,12 @@ vigencia:
   fonte_verificacao: "PDF da resolução publicado pelo CFM"
 relacoes:
   - {tipo: revogada-por, referencia: "Resolução CFM nº 2.218/2018", alvo: "RESOLUCAO-CFM-2218-2018-REVOGA-ART-10-RES-1821-2007", dispositivo: "art. 10"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 11.000/2004", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 5º, X"}
+  - {tipo: fundamenta-se-em, referencia: "Decreto-Lei nº 2.848/1940", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 10.406/2002", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2007-11-23 (DOU, Seção I, p. 252)"

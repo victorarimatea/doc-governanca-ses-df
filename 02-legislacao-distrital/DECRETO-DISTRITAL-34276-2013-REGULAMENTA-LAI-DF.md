@@ -26,6 +26,7 @@ vigencia:
 relacoes:
   - {tipo: regulamenta, referencia: "Lei distrital nº 4.990/2012", alvo: "LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF", dispositivo: null}
   - {tipo: alterada-por, referencia: "Decreto distrital nº 36.690/2015", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 100, VII, X e XXVI"}
 publicacao_oficial:
   publicado: true
   veiculo: "2013-04-12 (DODF nº 075 - Seção I)"

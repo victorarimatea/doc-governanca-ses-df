@@ -25,6 +25,8 @@ vigencia:
   fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
 relacoes:
   - {tipo: alterada-por, referencia: "Lei distrital nº 6.432/2019", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "arts. 5º, 37 e 216"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.527/2011", alvo: "LEI-FEDERAL-12527-2011-LEI-DE-ACESSO-A-INFORMACAO", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2012-12-13 (DODF nº 252 - Seção I)"

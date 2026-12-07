@@ -25,6 +25,22 @@ vigencia:
   fonte_verificacao: "PDF da resolução publicado pelo CFM"
 relacoes:
   - {tipo: revoga, referencia: "Resolução CFM nº 1.643/2002", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 10.911/2021", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.842/2013", alvo: "LEI-FEDERAL-12842-2013-ATO-MEDICO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 8.516/2015", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.965/2014", alvo: "LEI-FEDERAL-12965-2014-MARCO-CIVIL-DA-INTERNET", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.709/2018", alvo: "LEI-FEDERAL-13709-2018-LGPD", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.787/2018", alvo: "LEI-FEDERAL-13787-2018-DIGITALIZACAO-DOCUMENTOS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.989/2020", alvo: "LEI-FEDERAL-13989-2020-TELEMEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.638/2002", alvo: "RESOLUCAO-CFM-1638-2002-PRONTUARIO-MEDICO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.490/1998", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.627/2001", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.958/2010", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.821/2007", alvo: "RESOLUCAO-CFM-1821-2007-PRONTUARIO-ELETRONICO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 2.299/2021", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 2.311/2022", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2022-05-05 (DOU, Seção I, p. 227)"

@@ -25,6 +25,20 @@ vigencia:
   fonte_verificacao: "Texto da resolução revogadora"
 relacoes:
   - {tipo: revogada-por, referencia: "Resolução CFM nº 2.228/2019", alvo: "RESOLUCAO-CFM-2228-2019-REVOGA-RES-2227-2018", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 6.821/2009", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 11.000/2004", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 6.828/1980", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.784/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.842/2013", alvo: "LEI-FEDERAL-12842-2013-ATO-MEDICO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.965/2014", alvo: "LEI-FEDERAL-12965-2014-MARCO-CIVIL-DA-INTERNET", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.709/2018", alvo: "LEI-FEDERAL-13709-2018-LGPD", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.638/2002", alvo: "RESOLUCAO-CFM-1638-2002-PRONTUARIO-MEDICO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.490/1998", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.821/2007", alvo: "RESOLUCAO-CFM-1821-2007-PRONTUARIO-ELETRONICO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.627/2001", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.958/2010", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2019-02-06 (DOU, Seção I, p. 58)"

@@ -23,7 +23,12 @@ vigencia:
   fim: null
   verificada_em: "2026-09-26"
   fonte_verificacao: "Página da norma no SINJ-DF"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 100, VII, X e XXVI"}
+  - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 2.299/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 6.525/2020", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 40.610/2020", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 46.855/2025", alvo: "DECRETO-DISTRITAL-46855-2025-COMITE-DE-PLANEJAMENTO-DA-SAUDE", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-02-24 (DODF nº 17 A, p. 1)"
