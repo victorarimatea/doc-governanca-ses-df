@@ -25,6 +25,8 @@ vigencia:
   fonte_verificacao: "AnvisaLegis"
 relacoes:
   - {tipo: altera, referencia: "RDC nº 1.000/2025", alvo: "RDC-ANVISA-1000-2025-RECEITUARIOS-ELETRONICOS-CONTROLE-ESPECIAL", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.782/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "RDC nº 585/2021 (Regimento Interno da Anvisa)", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-06-02 (DOU, Seção 1)"

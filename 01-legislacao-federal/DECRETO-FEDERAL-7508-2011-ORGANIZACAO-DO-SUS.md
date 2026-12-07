@@ -25,6 +25,7 @@ vigencia:
   fonte_verificacao: "Texto compilado do Planalto"
 relacoes:
   - {tipo: regulamenta, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 84, IV"}
 publicacao_oficial:
   publicado: true
   veiculo: "2011-06-29 (DOU)"

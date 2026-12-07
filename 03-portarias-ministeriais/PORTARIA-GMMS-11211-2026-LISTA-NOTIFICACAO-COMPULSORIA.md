@@ -26,6 +26,8 @@ vigencia:
 relacoes:
   - {tipo: altera, referencia: "Portaria de Consolidação GM/MS nº 4/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS", dispositivo: "Anexo 1 do Anexo V"}
   - {tipo: altera, referencia: "Portaria de Consolidação GM/MS nº 5/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS", dispositivo: "Anexo XLIII"}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 87, parágrafo único, I e II"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 6.259/1975", alvo: "LEI-FEDERAL-6259-1975-VIGILANCIA-EPIDEMIOLOGICA", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-05-14 (DOU nº 89, Seção 1, p. 1120)"

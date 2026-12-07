@@ -26,6 +26,9 @@ vigencia:
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
   - {tipo: revogada-por, referencia: "Portaria SES-DF nº 839/2020", alvo: "PORTARIA-SESDF-839-2020-REVOGA-PORTARIA-570-2020", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 386/2017", alvo: "PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 2.657/2004", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2020-07-31 (DODF nº 144, p. 19)"

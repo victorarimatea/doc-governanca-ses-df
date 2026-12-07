@@ -25,6 +25,7 @@ vigencia:
   fonte_verificacao: "Saúde Legis"
 relacoes:
   - {tipo: revogada-por, referencia: "Portaria GM/MS nº 9.262/2025", alvo: "PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO", dispositivo: "Anexo XXVI"}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 87, parágrafo único, I e II"}
 publicacao_oficial:
   publicado: true
   veiculo: "2017-10-03"
@@ -35,7 +36,7 @@ divisao:
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 5
   bytes_integral: 3166405
-  sha256_integral: be7cc5b3505e6ec5af73e6672d2cec192f89b614c758ec85e5ac10433f63719e
+  sha256_integral: 1ad6d0652c68c0d018953ac3203477fca0a7cc1d66ff026a99bfb025ff9f90c8
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS--PARTE-01-DE-05.md

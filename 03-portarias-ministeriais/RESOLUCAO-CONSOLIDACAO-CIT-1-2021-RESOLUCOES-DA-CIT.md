@@ -29,6 +29,7 @@ relacoes:
   - {tipo: alterada-por, referencia: "Resolução CIT nº 4/2026", alvo: "RESOLUCAO-CIT-4-2026-REGIMENTO-INTERNO-DA-CIT", dispositivo: null}
   - {tipo: revogada-por, referencia: "Resolução CIT nº 4/2026", alvo: "RESOLUCAO-CIT-4-2026-REGIMENTO-INTERNO-DA-CIT", dispositivo: "Anexo I"}
   - {tipo: alterada-por, referencia: "Resolução CIT nº 5/2026", alvo: "RESOLUCAO-CIT-5-2026-REDE-VERA-COELHO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2021-06-02 (DOU)"

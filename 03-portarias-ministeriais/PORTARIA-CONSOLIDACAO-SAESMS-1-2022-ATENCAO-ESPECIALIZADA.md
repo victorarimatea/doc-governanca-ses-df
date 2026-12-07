@@ -19,7 +19,7 @@ divisao:
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 2
   bytes_integral: 1159749
-  sha256_integral: 95aa26ccb5f2c537d40102784f11442d44ef2228c0f961351cb84aadf3da6a79
+  sha256_integral: 32ae28dbe8d36931f4af59583fff9d10faf7f646005f0b15ef433e03c6179bb8
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA--PARTE-01-DE-02.md
@@ -43,6 +43,7 @@ vigencia:
   fonte_verificacao: "Saúde Legis"
 relacoes:
   - {tipo: alterada-por, referencia: "Portaria GM/MS nº 6.100/2024", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 9.795/2019", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2022-03-31 (DOU)"

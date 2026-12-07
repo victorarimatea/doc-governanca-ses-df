@@ -25,6 +25,10 @@ vigencia:
   fonte_verificacao: "Texto da norma de consolidação"
 relacoes:
   - {tipo: revogada-por, referencia: "Portaria de Consolidação SAES/MS nº 1/2022", alvo: "PORTARIA-CONSOLIDACAO-SAESMS-1-2022-ATENCAO-ESPECIALIZADA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SAS/MS nº 511/2000", alvo: "PORTARIA-SASMS-511-2000-FICHA-CADASTRAL-CNES", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 399/2006", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SAS/MS nº 311/2007", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SAS/MS nº 134/2011", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2014-06-16"

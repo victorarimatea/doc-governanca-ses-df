@@ -23,7 +23,9 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Texto da própria resolução (art. 23)"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-02-27 (DOU, Edição 39, Seção 1, p. 158); retificação no DOU de 05/03/2026, Edição 43, Seção 1, p. 91"

@@ -19,7 +19,7 @@ divisao:
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 5
   bytes_integral: 3097305
-  sha256_integral: 7171bd14b597b83b0c3d17bed8ac3dcf88445192c2dfaf8c167f52ace8b879d4
+  sha256_integral: a05fe8bba223879e7c560c5610d3aae75970bc6c758a683082f8747fc57437b2
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO--PARTE-01-DE-05.md
@@ -53,7 +53,8 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Saúde Legis"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 87, parágrafo único, I e II"}
 publicacao_oficial:
   publicado: true
   veiculo: "2017-10-03"

@@ -23,7 +23,9 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "AnvisaLegis"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.782/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "RDC nº 585/2021 (Regimento Interno da Anvisa)", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "DOU de 26/09/2024, Seção 1"

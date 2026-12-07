@@ -23,7 +23,9 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Saúde Legis"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 3.029/1999 (Regulamento da Anvisa)", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria nº 354/2006 (Regimento Interno da Anvisa)", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2011-11-28 (DOU, Seção 1, conforme a AnvisaLegis)"

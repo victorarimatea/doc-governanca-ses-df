@@ -25,6 +25,7 @@ vigencia:
   fonte_verificacao: "Texto compilado e ficha da norma no DFLegis"
 relacoes:
   - {tipo: revogada-por, referencia: "Decreto distrital nº 46.855/2025", alvo: "DECRETO-DISTRITAL-46855-2025-COMITE-DE-PLANEJAMENTO-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 100, VII e XXVI"}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-02-07 (DODF nº 012 - Seção I)"

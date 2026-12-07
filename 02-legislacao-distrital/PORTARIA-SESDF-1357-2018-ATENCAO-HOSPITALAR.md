@@ -23,7 +23,34 @@ vigencia:
   fim: null
   verificada_em: "2026-10-13"
   fonte_verificacao: "Página da norma no SINJ-DF"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 105"}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: "LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE", dispositivo: "art. 211"}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 23.212/2002", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 34.213/2013)", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: "CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE", dispositivo: "art. 198"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 5.744/2016", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 55/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Complementar nº 101/2000", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 10.216/2001", alvo: "LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 3.588/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria Conjunta nº 9/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 536/2018", alvo: "PORTARIA-SESDF-536-2018-URGENCIAS-EM-SAUDE-MENTAL", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SAS/MS nº 312/2002", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 4.283/2010", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.559/2008", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.034/2010", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 341/2018", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 3/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 69/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 77/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.017/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.488/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Complementar nº 163/2018", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Complementar nº 94/1998", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 773/2018", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 386/2017", alvo: "PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2018-12-14 (DODF nº 237, p. 16)"

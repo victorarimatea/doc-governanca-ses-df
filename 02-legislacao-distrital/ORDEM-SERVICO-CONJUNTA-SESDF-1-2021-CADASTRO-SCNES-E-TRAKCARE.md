@@ -23,7 +23,9 @@ vigencia:
   fim: null
   verificada_em: "2026-11-08"
   fonte_verificacao: "Página da norma no SINJ-DF"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.646/2015", alvo: "PORTARIA-GMMS-1646-2015-INSTITUI-O-CNES", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2021-06-29 (DODF nº 120, p. 19, col. 2)"

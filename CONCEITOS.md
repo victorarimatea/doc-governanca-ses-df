@@ -1,7 +1,7 @@
 # Conceitos de classificação do acervo — governanca-ses-df
 
-**Versão:** v1.1 — 2026-12-06
-**Aprovado por:** victorarimatea (conversa de 04/12/2026, item VIG-ONDA6-L2 da caixa de decisões; v1.1 na conversa de 06/12/2026, item SKILL-RELACAO-EDICAO-L5)
+**Versão:** v1.2 — 2026-12-07
+**Aprovado por:** victorarimatea (conversa de 04/12/2026, item VIG-ONDA6-L2 da caixa de decisões; v1.1 na conversa de 06/12/2026, item SKILL-RELACAO-EDICAO-L5; v1.2 pela proposta das cadeias normativas, aprovada em 07/12/2026)
 **Mantenedor:** victorarimatea
 
 Este arquivo explica, em poucas palavras, os termos que o acervo usa para classificar os documentos. **São decisões de classificação do acervo, não categorias de uma norma oficial.** A lei e os atos da SES-DF falam em revogação, vigência e publicação; termos como "exaurida", "não verificada" ou "vigente com o vencimento anotado" são a forma que este acervo adotou para registrar o que encontrou ao conferir cada documento, e dizem o que precisa de ação.
@@ -50,7 +50,17 @@ Quando o acervo tem duas edições do mesmo protocolo (mesmo assunto, outra port
 
 O par **não afirma revogação**. Sem ato expresso, a edição antiga fica com `situacao: nao-verificada` (provável revogação tácita, §1) até a área técnica ou a CPPAS confirmar. Exemplos: Câncer Colorretal, edições de 2021 e de 2025; Câncer de Mama, edições de 2023 e de 2026.
 
-## 5. Onde estão os outros conceitos
+## 5. Fundamentação (`fundamenta-se-em`)
+
+Uma norma **fundamenta-se em** outra quando o seu preâmbulo cita essa outra como base. É a ligação que forma as cadeias normativas (portaria → decreto → lei → Constituição) e permite conferir a coerência entre uma norma local e as normas superiores em que ela diz se apoiar.
+
+- **De onde vem:** só do preâmbulo, entre a ementa e o "resolve"/"decreta": a cláusula de competência ("no uso das atribuições que lhe confere…", "tendo em vista o disposto…", "com fundamento em…") e os "considerando" que citam um ato normativo (Constituição, Lei Orgânica, lei, decreto, medida provisória, portaria, resolução, RDC, instrução normativa, deliberação, regimento). Nas leis, que não têm considerandos, vale só a base dita na própria ementa ("em conformidade com…", "nos termos do…").
+- **O que não entra:** a ementa e os títulos; as notas de publicação; a redação riscada ou substituída por apostilamento; atos que o preâmbulo só descreve (por exemplo, as leis que outra lei citada "altera" ou "revoga"); pareceres, ofícios, processos SEI e estudos; e o ato que a norma altera, revoga ou regulamenta, que já fica em `relacoes` com o tipo próprio.
+- **Como se grava:** uma linha por ato citado. `alvo` é o `id` do arquivo quando o ato está no acervo e `null` quando não está. Quando o acervo guarda só um trecho do ato (Constituição Federal: art. 32 e arts. 196 a 200; Lei Orgânica do DF: arts. 204 a 216), `alvo` só aponta para o trecho se o dispositivo citado estiver nele, e `dispositivo` diz qual é. O Regimento Interno da SES-DF entra pelo decreto que o aprovou (Decreto nº 39.546/2018; antes de 19/12/2018, Decreto nº 34.213/2013).
+- **O que não afirma:** a relação registra o que a norma diz ser a sua base, não que a base continue vigente nem que a norma seja coerente com ela. Essa conferência é o passo seguinte, feito sobre as cadeias.
+- **Onde não se aplica:** protocolos, manuais e notas técnicas se ligam à portaria que os aprovou (`aprovado-por`, §3); planos, relatórios, artigos e referências externas não têm preâmbulo normativo.
+
+## 6. Onde estão os outros conceitos
 
 - **Força normativa, camadas (A a H) e ramos:** `HIERARQUIA.md`.
 - **Temas e subtemas:** `TAXONOMIA.md`. Uma norma pode ter mais de um tema quando trata de assuntos relacionados.
@@ -62,3 +72,4 @@ O par **não afirma revogação**. Sem ato expresso, a edição antiga fica com 
 |---|---|---|
 | v1.0 | 2026-12-04 | Primeira versão, a partir da decisão do Victor sobre o item VIG-ONDA6-L2: classificação em exaurida, não verificada e vigente com o vencimento anotado mantida, com explicação na Biblioteca e relatório para ações administrativas |
 | v1.1 | 2026-12-06 | §4, edições do mesmo protocolo: par de tipos `edicao-anterior-de` / `edicao-posterior-de` em `relacoes`, aceito também pela ficha da CPPAS, sem afirmar revogação (decisão do Victor sobre o item SKILL-RELACAO-EDICAO-L5). Gravado nos dois pares do acervo (câncer colorretal 2021 × 2025 e câncer de mama 2023 × 2026) |
+| v1.2 | 2026-12-07 | §5, fundamentação: regra do tipo `fundamenta-se-em` (preâmbulo: cláusula de competência e considerandos que citam ato normativo), aplicada a 117 normas do acervo, pela parte 3 da proposta das cadeias normativas do grafo de conhecimento, aprovada pelo Victor em 07/12/2026 |

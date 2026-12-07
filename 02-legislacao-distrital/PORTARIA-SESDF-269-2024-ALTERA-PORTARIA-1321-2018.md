@@ -26,6 +26,16 @@ vigencia:
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
   - {tipo: altera, referencia: "Portaria SES-DF nº 1.321/2018", alvo: "PORTARIA-SESDF-1321-2018-VINCULACAO-PARTO-E-NASCIMENTO", dispositivo: "Anexo VII"}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 105, III"}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 11.634/2007", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Complementar nº 163/2018", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.017/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SAS/MS nº 356/2000", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.559/2008", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 189/2009", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.488/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 77/2017", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2024-06-07 (DODF nº 107, Seção I, pp. 7–8)"

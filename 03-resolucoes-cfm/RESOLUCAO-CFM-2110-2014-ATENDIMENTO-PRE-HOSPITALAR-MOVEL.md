@@ -27,6 +27,18 @@ vigencia:
 relacoes:
   - {tipo: alterada-por, referencia: "Resolução CFM nº 2.132/2015", alvo: "RESOLUCAO-CFM-2132-2015-ALTERA-ART-23-RES-2110-2014", dispositivo: "art. 23"}
   - {tipo: alterada-por, referencia: "Resolução CFM nº 2.139/2016", alvo: "RESOLUCAO-CFM-2139-2016-ALTERA-ART-23-RES-2110-2014", dispositivo: "art. 23"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.842/2013", alvo: "LEI-FEDERAL-12842-2013-ATO-MEDICO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 6º"}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.493/1998", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.671/2003", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 2.048/2002", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 5.055/2004", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 2.657/2004", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.600/2011", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 2.026/2011", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.010/2012", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2014-11-19 (DOU, Seção I, p. 199)"

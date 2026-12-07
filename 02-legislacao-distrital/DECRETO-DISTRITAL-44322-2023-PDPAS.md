@@ -25,6 +25,7 @@ vigencia:
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
   - {tipo: revoga, referencia: "Decreto distrital nº 31.625/2010", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "arts. 92 e 100"}
 publicacao_oficial:
   publicado: true
   veiculo: "2023-03-16 (DODF nº 52, p. 1)"

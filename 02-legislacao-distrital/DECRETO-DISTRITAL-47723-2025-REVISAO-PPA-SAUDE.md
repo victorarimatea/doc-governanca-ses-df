@@ -25,6 +25,7 @@ vigencia:
   fonte_verificacao: "Registro da transcrição"
 relacoes:
   - {tipo: altera, referencia: "Lei distrital nº 7.378/2023 (PPA 2024–2027)", alvo: "PPA-DF-2024-2027-SAUDE", dispositivo: "Anexo II"}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 100, VII"}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-09-22 (DODF nº 179, seção 1, 2 e 3, p. 40, col. 2)"

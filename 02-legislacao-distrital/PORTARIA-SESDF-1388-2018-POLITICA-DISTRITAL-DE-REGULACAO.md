@@ -24,7 +24,21 @@ vigencia:
   fim: null
   verificada_em: "2026-10-13"
   fonte_verificacao: "Página da norma no SINJ-DF"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 34.213/2013)", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: "CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE", dispositivo: "art. 196"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 4.990/2012", alvo: "LEI-DISTRITAL-4990-2012-ACESSO-A-INFORMACAO-NO-DF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 37.515/2016", alvo: "DECRETO-DISTRITAL-37515-2016-GESTAO-REGIONAL-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 77/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 78/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.017/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 386/2017", alvo: "PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 408/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.488/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 2/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 4/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 773/2018", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2018-12-20 (DODF nº 241, p. 82)"

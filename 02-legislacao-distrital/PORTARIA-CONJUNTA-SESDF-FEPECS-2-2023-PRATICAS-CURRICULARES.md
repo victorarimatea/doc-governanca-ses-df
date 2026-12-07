@@ -23,7 +23,14 @@ vigencia:
   fim: null
   verificada_em: "2026-10-13"
   fonte_verificacao: "Página da norma no SINJ-DF"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 2.676/2001", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 11.788/2008", alvo: "LEI-FEDERAL-11788-2008-ESTAGIOS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 99/2011", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: "CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE", dispositivo: "art. 200, III"}
+  - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 5.373/2014", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 14.133/2021", alvo: "LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2023-01-27 (DODF nº 20, p. 12)"

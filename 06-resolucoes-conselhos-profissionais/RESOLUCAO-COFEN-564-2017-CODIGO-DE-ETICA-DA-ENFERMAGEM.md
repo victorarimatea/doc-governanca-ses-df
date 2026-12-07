@@ -23,7 +23,18 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Página da norma no Cofen"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 5.905/1973", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução Cofen nº 421/2012", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução nº 466/2012", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria Cofen nº 1.351/2016", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 11.340/2006", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 226"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 10.778/2003", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.069/1990", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 10.741/2003", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 10.216/2001", alvo: "LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2017-12-06 (DOU, Seção 1, p. 157)"

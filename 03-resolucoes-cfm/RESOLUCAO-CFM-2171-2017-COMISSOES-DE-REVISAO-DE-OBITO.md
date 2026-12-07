@@ -30,6 +30,9 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 12.842/2013", alvo: "LEI-FEDERAL-12842-2013-ATO-MEDICO", dispositivo: null}
   - {tipo: alterada-por, referencia: "Resolução CFM nº 2.469/2026", alvo: "RESOLUCAO-CFM-2469-2026-ALTERA-RES-2171-2017-REVISAO-DE-OBITO", dispositivo: "arts. 1º, 2º, 3º (§§ 1º a 4º), 4º (§§ 1º e 2º), 6º e 12 (§§ 1º e 2º)"}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 2.147/2016", alvo: "RESOLUCAO-CFM-2147-2016-DIRETORES-TECNICOS-E-CLINICOS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 2/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria Interministerial MEC/MS nº 285/2015", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2018-01-08 (DOU, Seção I, p. 91)"

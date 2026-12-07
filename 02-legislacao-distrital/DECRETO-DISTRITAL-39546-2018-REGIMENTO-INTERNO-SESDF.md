@@ -23,7 +23,9 @@ vigencia:
   fim: null
   verificada_em: "2026-10-13"
   fonte_verificacao: "Página da norma no SINJ-DF"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 100, X"}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 36.236/2015", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2018-12-20 (DODF nº 241, p. 12)"

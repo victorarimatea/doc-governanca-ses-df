@@ -19,7 +19,7 @@ divisao:
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 10
   bytes_integral: 6025109
-  sha256_integral: 244c2c2c9e42cc21cf3cf692f1e8b90972a9727adc50e1f824c1831a1ce14d57
+  sha256_integral: 3f68e4d79918a18609ce124241991290d09c4d6ac122e4ec2bb1f8dec8b4c444
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS--PARTE-01-DE-10.md
@@ -75,6 +75,7 @@ vigencia:
   fonte_verificacao: "Saúde Legis"
 relacoes:
   - {tipo: alterada-por, referencia: "Portaria GM/MS nº 11.211/2026", alvo: "PORTARIA-GMMS-11211-2026-LISTA-NOTIFICACAO-COMPULSORIA", dispositivo: "Anexo XLIII"}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 87, parágrafo único, I e II"}
 publicacao_oficial:
   publicado: true
   veiculo: "2017-10-03"

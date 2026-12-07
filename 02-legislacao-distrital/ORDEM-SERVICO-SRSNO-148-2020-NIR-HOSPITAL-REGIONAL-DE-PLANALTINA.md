@@ -25,7 +25,10 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Registro da transcrição"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 708/2018", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 2/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 386/2017", alvo: "PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2020-07-27 (DODF nº 140, p. 8)"

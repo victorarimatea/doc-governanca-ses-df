@@ -23,7 +23,8 @@ vigencia:
   fim: null
   verificada_em: "2026-05-31"
   fonte_verificacao: "Registro da transcrição"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2022-08-03"

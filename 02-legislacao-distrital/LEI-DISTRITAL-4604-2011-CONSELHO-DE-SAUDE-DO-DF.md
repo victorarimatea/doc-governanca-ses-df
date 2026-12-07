@@ -25,6 +25,11 @@ vigencia:
   fonte_verificacao: "Página da norma no SINJ-DF"
 relacoes:
   - {tipo: alterada-por, referencia: "Lei distrital nº 7.121/2022", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: "CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE", dispositivo: "art. 198, III"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.142/1990", alvo: "LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: "LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE", dispositivo: "art. 215"}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CNS nº 333/2003", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2011-07-18 (DODF nº 137, Seção 1, p. 7, col. 1)"

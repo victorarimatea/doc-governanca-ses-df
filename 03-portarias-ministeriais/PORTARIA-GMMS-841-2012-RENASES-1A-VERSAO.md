@@ -23,7 +23,12 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Saúde Legis"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 87, parágrafo único, II"}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: "CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE", dispositivo: "arts. 197 e 200"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 7.508/2011", alvo: "DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Resolução CIT nº 2/2012", alvo: "RESOLUCAO-CIT-2-2012-DIRETRIZES-RENASES", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2012-05-02"

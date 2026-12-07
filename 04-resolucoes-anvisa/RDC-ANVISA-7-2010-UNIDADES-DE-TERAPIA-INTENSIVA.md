@@ -26,6 +26,8 @@ vigencia:
 relacoes:
   - {tipo: alterada-por, referencia: "RDC nº 26/2012", alvo: "RDC-ANVISA-26-2012-ALTERA-RDC-7-2010-UTI", dispositivo: null}
   - {tipo: alterada-por, referencia: "RDC nº 137/2017", alvo: "RDC-ANVISA-137-2017-ALTERA-ART-13-RDC-7-2010", dispositivo: "art. 13"}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 3.029/1999 (Regulamento da Anvisa)", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria nº 354/2006 (Regimento Interno da Anvisa)", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "DOU de 25/02/2010, Seção 1"

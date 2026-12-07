@@ -25,6 +25,7 @@ vigencia:
   fonte_verificacao: "Texto compilado do Planalto"
 relacoes:
   - {tipo: regulamenta, referencia: "Lei nº 7.498/1986", alvo: "LEI-FEDERAL-7498-1986-EXERCICIO-DA-ENFERMAGEM", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 81, III"}
 publicacao_oficial:
   publicado: true
   veiculo: "1987-06-09 (DOU)"

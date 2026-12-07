@@ -25,6 +25,8 @@ vigencia:
   fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
 relacoes:
   - {tipo: revoga, referencia: "Resolução CFM nº 1.601/2000", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2005-12-05 (DOU, Seção I, p. 121; a data não consta do PDF do CFM e vem de cópias secundárias)"

@@ -20,7 +20,7 @@ divisao:
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 3
   bytes_integral: 2264050
-  sha256_integral: da83d08a64ff7a70517aa4a755016c869294d8a944651207082bf7d98aa22042
+  sha256_integral: 0387b67bdad36c2c96773e8eac6ef25f9f812c6fa09d10575992486691f58af6
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS--PARTE-01-DE-03.md
@@ -46,7 +46,8 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Saúde Legis"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: null, dispositivo: "art. 87, parágrafo único, I e II"}
 publicacao_oficial:
   publicado: true
   veiculo: "2017-10-03"

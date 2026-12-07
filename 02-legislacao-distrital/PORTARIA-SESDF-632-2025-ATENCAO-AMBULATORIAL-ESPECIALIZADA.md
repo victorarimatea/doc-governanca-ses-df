@@ -26,6 +26,26 @@ vigencia:
 relacoes:
   - {tipo: revoga, referencia: "Portaria SES-DF nº 773/2018", alvo: null, dispositivo: null}
   - {tipo: revoga, referencia: "Portaria SES-DF nº 132/2020", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 105"}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Constituição Federal", alvo: "CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE", dispositivo: "art. 196"}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.142/1990", alvo: "LEI-FEDERAL-8142-1990-PARTICIPACAO-E-TRANSFERENCIAS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 7.508/2011", alvo: "DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Complementar nº 141/2012", alvo: "LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 37.515/2016", alvo: "DECRETO-DISTRITAL-37515-2016-GESTAO-REGIONAL-DA-SAUDE", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.488/2017", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 1/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-1-2017-ORGANIZACAO-E-FUNCIONAMENTO-DO-SUS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 2/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 3/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-3-2017-REDES-DO-SUS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 4/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 5/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-5-2017-ACOES-E-SERVICOS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 6/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-6-2017-FINANCIAMENTO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 400/2022", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 182/2023", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 321/2023", alvo: "PORTARIA-SESDF-321-2023-HORARIOS-ESCALAS-E-FREQUENCIA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 11.911/2024", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 72/2024", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2026-01-15 (DODF nº 9, Seções 1, 2 e 3, p. 55, col. 1)"

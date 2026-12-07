@@ -24,7 +24,11 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Página da norma no SINJ-DF"
-relacoes: []
+relacoes:
+  - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 2/2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 1.388/2018", alvo: "PORTARIA-SESDF-1388-2018-POLITICA-DISTRITAL-DE-REGULACAO", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 598/2006", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2021-07-20 (DODF nº 135, Seções 1, 2 e 3, p. 4, col. 2)"

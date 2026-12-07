@@ -27,6 +27,9 @@ vigencia:
 relacoes:
   - {tipo: altera, referencia: "Resolução CFM nº 2.110/2014", alvo: "RESOLUCAO-CFM-2110-2014-ATENDIMENTO-PRE-HOSPITALAR-MOVEL", dispositivo: "art. 23"}
   - {tipo: revogada-por, referencia: "Resolução CFM nº 2.139/2016", alvo: "RESOLUCAO-CFM-2139-2016-ALTERA-ART-23-RES-2110-2014", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.842/2013", alvo: "LEI-FEDERAL-12842-2013-ATO-MEDICO", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2016-01-13 (DOU, Seção I, p. 67)"
