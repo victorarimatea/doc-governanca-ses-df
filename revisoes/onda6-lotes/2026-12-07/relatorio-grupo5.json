@@ -1,0 +1,414 @@
+[
+ {
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Alínea \"a. \", \"b. \"… no começo da linha abre parágrafo novo, também na quebra de página (listas do SEI com entrelinha simples, que o extrator juntava num parágrafo só).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_sei_g5_alineas.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Partes em negrito e caixa alta (DO OBJETIVO … DA CONCLUSÃO, BIBLIOGRAFIA) com ### (D11); 'ANEXO 1 –' reunido ao título do termo de consentimento.",
+   "Os dois cabeçalhos (DUAEC, com o número da nota, e COASIS/DASIS, sem número) foram mantidos como estão.",
+   "Linhas gravadas como parágrafos separados no SEI, mas que continuam a mesma frase (alínea 'a.' da marcação, referências 1, 2, 4 e 5, título do anexo, linha do médico no termo), reunidas.",
+   "Alíneas 'a.' a 'j.' mantidas como parágrafos, uma por linha."
+  ],
+  "erros": [
+   "Extrator do repositório juntava as alíneas 'a.' a 'j.' num só parágrafo: corrigido com a cópia onda6_sei_g5_alineas.py.",
+   "Extrator colou o número do processo (p. 6) ao rodapé institucional (p. 5): separado à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto chama a obra de 'Nota Técnica (Exames, 1)'; o documento é a NT SEI-GDF nº 1/2019 - SES/SAIS/CATES/DUAEC.",
+   "Título do Anexo 1 diz '(CPER)'; o corpo usa 'CPRE'.",
+   "PDF impresso pelo Chrome em 10/02/2024, quase cinco anos depois da assinatura (14/06/2019)."
+  ],
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "id": "R6-0332",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2019-DUAEC-ENCAMINHAMENTO-CPRE.md",
+  "titulo_curto": "NT 1/2019 DUAEC — critérios de encaminhamento para CPRE",
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "atencao-hospitalar"
+  ],
+  "pdf_bytes": 209692,
+  "pdf_sha256": "cb5b08136014c1722d84c1261fb3eac30ee6b88015f71e745b3ea3c69109ebf9",
+  "palavras_pdf": 1570,
+  "linhas": 341
+ },
+ {
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Alínea \"a. \", \"b. \"… no começo da linha abre parágrafo novo, também na quebra de página (listas do SEI com entrelinha simples, que o extrator juntava num parágrafo só).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_sei_g5_alineas.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Partes em caixa alta com ###; grupos '1. REDE/SES' e '2. CONVENIADO' e o 'TERMO DE ACOMPANHAMENTO…' (dentro do Anexo 1) com ####.",
+   "Os dois cabeçalhos (DUAEC, com o número da nota, e COASIS/DASIS, sem número) foram mantidos como estão.",
+   "Referências partidas em linhas-parágrafo no SEI reunidas; linha 'Comissão Permanente de Protocolos … CPPAS Página 11' (rodapé de outro documento colado no texto) mantida."
+  ],
+  "erros": [
+   "Extrator colou 'AMARELO:' ao último item VERMELHO, juntou as alíneas a) a e) e colou 'DAS CONDIÇÕES DO PACIENTE' à alínea e): separados à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto chama a obra de 'Nota Técnica (Exames, 3)'; o documento é a NT nº 2/2019.",
+   "PDF impresso pelo Chrome em 10/02/2024."
+  ],
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "id": "R6-0334",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2019-DUAEC-ENCAMINHAMENTO-ECOENDOSCOPIA.md",
+  "titulo_curto": "NT 2/2019 DUAEC — critérios de encaminhamento para ecoendoscopia",
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "atencao-ambulatorial-especializada"
+  ],
+  "pdf_bytes": 220047,
+  "pdf_sha256": "30029893442343e34410c537fc1bde1bc9bbe91014e87c2cc20c621feb3164c4",
+  "palavras_pdf": 1594,
+  "linhas": 393
+ },
+ {
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Alínea \"a. \", \"b. \"… no começo da linha abre parágrafo novo, também na quebra de página (listas do SEI com entrelinha simples, que o extrator juntava num parágrafo só).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_sei_g5_alineas.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Partes em caixa alta com ###; grupos de hospitais e os períodos 'SEGUNDA A SEXTA-FEIRA' e 'NOITE E FINAL DE SEMANA' com ####.",
+   "Os dois cabeçalhos (DUAEC, com o número da nota, e COASIS/DASIS, sem número) foram mantidos como estão.",
+   "Item 5 ('Nos exames de Emergência…'), marcado como título pelo extrator por ter o fim em negrito, voltou a ser item.",
+   "Subtemas acesso-ambulatorial-eletivo e acesso-em-urgencia-e-internacao (a nota trata de exames ambulatoriais e de urgência/internados)."
+  ],
+  "erros": [
+   "Extrator juntou os hospitais I. a VII. e as alíneas a) a f) da marcação: separados à mão."
+  ],
+  "inconsistencias": [
+   "'Hospital Regional do Gama (HRT)' e 'Hospital Regional de Santa Maria (IGES)' no original.",
+   "PDF impresso pelo Chrome em 10/02/2024."
+  ],
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "id": "R6-0335",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2019-DUAEC-ENCAMINHAMENTO-ENDOSCOPIA-DIGESTIVA-ALTA.md",
+  "titulo_curto": "NT 4/2019 DUAEC — critérios de encaminhamento para endoscopia digestiva alta",
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "atencao-ambulatorial-especializada"
+  ],
+  "pdf_bytes": 225713,
+  "pdf_sha256": "56d851f4024636578e63f92150aa8767187c425edf80620d97fbb642e25e9943",
+  "palavras_pdf": 2040,
+  "linhas": 417
+ },
+ {
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Alínea \"a. \", \"b. \"… no começo da linha abre parágrafo novo, também na quebra de página (listas do SEI com entrelinha simples, que o extrator juntava num parágrafo só).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_sei_g5_alineas.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Partes em caixa alta com ###; os dois grupos de CIDs com ####.",
+   "Os dois cabeçalhos (DUAEC, com o número da nota, e COASIS/DASIS, sem número) foram mantidos como estão.",
+   "Parametrizações de exame (marcador vazado recuado) em segundo nível de lista; item '-Entre três e dose horas…' do termo normalizado para '- '."
+  ],
+  "erros": [
+   "Extrator partiu o item 3 de 'DO CONTEÚDO DESCRITIVO…' antes de 'Instabilidade hemodinâmica': reunido."
+  ],
+  "inconsistencias": [
+   "Manifesto chama a obra de 'Nota Técnica (Exames, 2)'; o documento é a NT nº 3/2019.",
+   "CIDs de pacientes instáveis (pneumotórax, hemorragia, corpo estranho) listados sob 'DOENÇAS DA FARINGE E LARINGE' no original.",
+   "PDF impresso pelo Chrome em 10/02/2024."
+  ],
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "id": "R6-0333",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2019-DUAEC-ENCAMINHAMENTO-ENDOSCOPIA-RESPIRATORIA.md",
+  "titulo_curto": "NT 3/2019 DUAEC — critérios de encaminhamento para endoscopia respiratória",
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "atencao-ambulatorial-especializada"
+  ],
+  "pdf_bytes": 228274,
+  "pdf_sha256": "d683846993d65bc070fdfeb9ce80bf6c0c3f1908efb61df7e2c77f827b64d810",
+  "palavras_pdf": 2178,
+  "linhas": 375
+ },
+ {
+  "explicacao_diferencas": "Conferência com as ligaduras da fonte do SEI desfeitas dos dois lados (cópia onda6_sei_g5_wk.py) e sem o texto lido das figuras.",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": [
+   "Figura 3 (p. 3, assets/NOTA-TECNICA-SESDF-16-2023-GEDIAG-VALORES-CRITICOS-EXAMES-LABORATORIAIS/p003-figura-3.jpeg): tela 'Entrada de Resultados' do TrakCare com a janela 'Mostra Eventos' sobreposta, dezenas de células parcialmente encobertas — [LEITURA VISUAL PENDENTE — Trilha I]."
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "PDF exportado pelo SEI com wkhtmltopdf: além da regra das alíneas, desfaz as ligaduras \"ti\" gravadas como \"1\" entre letras, \"J\" entre minúsculas e U+0007, e \"tt\" em \"h_ps\" (também no PDF da conferência), e passa a contar o espaço gravado como trecho só de espaço.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_sei_g5_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Três tabelas do item 4.4 montadas à mão; Tabela 1 dividida nos grupos BIOQUÍMICA e HEMATOLOGIA (linhas-título da tabela original); legendas em negrito acima das tabelas; nota '*Obs: nos casos de surto…' como parágrafo depois da Tabela 3.",
+   "Figuras 1 e 2 (telas do TrakLab) guardadas e com texto transcrito por leitura visual; Figura 3 guardada com leitura pendente.",
+   "Vigência: 'vigente' segundo o site, com o vencimento do prazo de um ano (03/10/2024) registrado no status_documental, como nas notas anteriores do acervo."
+  ],
+  "erros": [
+   "A fonte Calibri do SEI gravou a ligadura 'ti' como '1' (43 ocorrências), 'J' (4) e U+0007 (4), e 'tt' como '_' em 'h_ps' (2): desfeitas pela cópia onda6_sei_g5_wk.py e conferidas na imagem; o 'J' de 'eJIFCC' (nome da revista) foi mantido."
+  ],
+  "inconsistencias": [
+   "O texto usa 'Trakcare', 'TrakLab' e 'TrackLab' para o mesmo sistema.",
+   "Maurício Gomes Fiorenza aparece como 'Subsecretaria de Atenção Integral à Saúde/SAIS' entre os elaboradores e assina como Secretário Adjunto de Assistência à Saúde substituto; quem assina pela SAIS é Lara Nunes de Freitas Correa.",
+   "Data do documento 14/08/2023; assinaturas só de 22/09 a 03/10/2023."
+  ],
+  "vigencia_fim_declarada": "2024-10-03",
+  "faltando": 0,
+  "sobrando": 0,
+  "id": "R6-0330",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-16-2023-GEDIAG-VALORES-CRITICOS-EXAMES-LABORATORIAIS.md",
+  "titulo_curto": "NT 16/2023 GEDIAG — comunicação de valores críticos de exames laboratoriais",
+  "temas": [
+   "apoio-diagnostico",
+   "seguranca-do-paciente"
+  ],
+  "pdf_bytes": 1453320,
+  "pdf_sha256": "bebfb6c32c1d0c6d47137791ea524743c560ae4db1bbc784352429aea7feafc7",
+  "palavras_pdf": 2496,
+  "linhas": 358
+ },
+ {
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Alínea \"a. \", \"b. \"… no começo da linha abre parágrafo novo, também na quebra de página (listas do SEI com entrelinha simples, que o extrator juntava num parágrafo só).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_sei_g5_alineas.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Tabela única da carteira de serviços (16 unidades, pp. 1 a 5) transcrita como um bloco por unidade: nome em negrito, frase descritiva e tabela Markdown com os dias da semana; 'EM AQUISIÇÃO' (célula mesclada) na coluna DOMINGO.",
+   "Hierarquia de títulos: Fluxo ###, itens 1) a 4) ####, protocolos sugeridos #####, cada exame ######.",
+   "Exames listados com '•' sob '- Exames de Média/Alta Complexidade' em segundo nível.",
+   "Tema carteira-de-servicos incluído porque a nota define a oferta de exames de imagem por unidade."
+  ],
+  "erros": [
+   "Extrator entregou a tabela da carteira célula a célula e colou três parágrafos ao seguinte (códigos SIA/SUS e o título 'RESSONÂNCIA MAGNÉTICA NUCLEAR DE ARTICULAÇÕES'): corrigido à mão; um U+200B retirado.",
+   "Aviso do --auditar (linha 'Para: SES/SAIS/CATES,' seguida de 'com cópia para…') conferido no PDF: são duas linhas do destinatário, mantidas separadas."
+  ],
+  "inconsistencias": [
+   "Processo SEI 00060-00231112/2019-13, o mesmo das NT 1 a 4/2019 da DUAEC (endoscopia).",
+   "No HMIB a linha dos dias vem antes da frase descritiva; o bloco do CRT não tem a linha dos dias.",
+   "'Código SIA/SUS – 02.06.003-6' (tomografia torácica) com um grupo a menos."
+  ],
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "id": "R6-0331",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2019-GEDIAG-ENCAMINHAMENTO-RADIOLOGIA-DIAGNOSTICO-POR-IMAGEM.md",
+  "titulo_curto": "NT 3/2019 GEDIAG — carteira de serviços e critérios de encaminhamento para radiologia e diagnóstico por imagem",
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "carteira-de-servicos"
+  ],
+  "pdf_bytes": 600797,
+  "pdf_sha256": "cfe5627e0602228cddeeff882f540b595ad18b89214253665c9c68e946b6df2d",
+  "palavras_pdf": 3585,
+  "linhas": 586
+ },
+ {
+  "explicacao_diferencas": "Conferência sem o cabeçalho e o rodapé de impressão (24 linhas) e com o sobrescrito '18' unido ao 'F', como no texto do PDF.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Alínea \"a. \", \"b. \"… no começo da linha abre parágrafo novo, também na quebra de página (listas do SEI com entrelinha simples, que o extrator juntava num parágrafo só).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_sei_g5_alineas.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "'18' sobrescrito de FDG-18F como <sup>18</sup>.",
+   "Número das referências 2, 4, 5 e 6, centralizado pelo SEI entre as linhas do item, recolocado no começo.",
+   "Sem relação de edição com o PROTOCOLO-SESDF-2025-ACESSO-EXAMES-PET-CT (espécies diferentes, sem citação nem revogação); a existência do protocolo de 2025 sobre o mesmo assunto foi registrada no status_documental. A coordenadora pode decidir se cabe relação."
+  ],
+  "erros": [
+   "Extrator deixou o '18' sobrescrito em parágrafo próprio e colou dois códigos CID (C02.1, C13.1) à linha anterior: corrigido."
+  ],
+  "inconsistencias": [
+   "Mesmo arquivo baixado também como R6-0502 (seção Outras Notas Técnicas), já marcado como duplicata no manifesto.",
+   "Item 4.1 cita o Rol da ANS de 2021; a nota dos critérios cita o Rol de 2018.",
+   "Item 7 remete a 'Item 4 – Documentação obrigatória e Item 5 – Classificação de Risco', que no texto são os itens 5 e 6."
+  ],
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "id": "R6-0344",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2024-GEDIAG-REGULACAO-CLASSIFICACAO-RISCO-PET-CT.md",
+  "titulo_curto": "NT 1/2024 GEDIAG — critérios de regulação e classificação de risco para PET-CT",
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "atencao-oncologica"
+  ],
+  "pdf_bytes": 297598,
+  "pdf_sha256": "cbab5340801a3f00e8bd56e1f0719101cc63e8e85b1a704d2b45284003e367c7",
+  "palavras_pdf": 3947,
+  "linhas": 643
+ },
+ {
+  "explicacao_diferencas": "PDF digitalizado sem camada de texto: conferência contra o OCR revisado página a página (933 palavras, zero faltando e zero sobrando). O OCR bruto tinha 1.085 palavras: 60 do cabeçalho e rodapé de impressão; o resto é ruído dos selos e do QR e erros de leitura corrigidos (ex.: '641.8' = G41.8, 'GOS' = G05, '161' = I61).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "OCR com tesseract -l por --psm 6 em 300 dpi, revisado contra a imagem; tabela de classificação (sem cabeçalho no original) com cabeçalho vazio e condições separadas por <br>; as condições do AMARELO que continuam na p. 2 reunidas na mesma linha.",
+   "Cabeçalho e rodapé de impressão do navegador (22/09/2020) retirados, como nos PDFs do SEI impressos pelo Chrome."
+  ],
+  "erros": [
+   "Erros do OCR corrigidos à mão (códigos CID, acentos, letras do selo misturadas, sublinhados do endereço de conferência)."
+  ],
+  "inconsistencias": [
+   "Manifesto/site: 'Nota Técnica — Eletroencefalograma (EEG)'; o documento é a NT nº 6/2020 - SES/SAIS/COASIS.",
+   "PDF digitalizado em 17/03/2025 a partir da impressão de 22/09/2020."
+  ],
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "id": "R6-0336",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2020-COASIS-CLASSIFICACAO-RISCO-EEG.md",
+  "titulo_curto": "NT 6/2020 COASIS — critérios de classificação de risco para agendamento de EEG (OCR)",
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "atencao-ambulatorial-especializada"
+  ],
+  "pdf_bytes": 603919,
+  "pdf_sha256": "1712e13fb332fb9a235656e87dbbb9dd28f3c852df16c6bd775db7d1821f123b",
+  "palavras_pdf": 933,
+  "linhas": 172
+ },
+ {
+  "explicacao_diferencas": "Conferência sem o rodapé de exportação do SEI repetido nas 23 páginas ('Nota Técnica 6 (165540797) SEI 00060-00135073/2025-64 / pg. N'; 6.704 palavras com ele).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "PDF exportado pelo SEI com wkhtmltopdf: além da regra das alíneas, desfaz as ligaduras \"ti\" gravadas como \"1\" entre letras, \"J\" entre minúsculas e U+0007, e \"tt\" em \"h_ps\" (também no PDF da conferência), e passa a contar o espaço gravado como trecho só de espaço.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_sei_g5_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "16 grupos de exames com #### e 47 exames com #####.",
+   "Tabelas 1 e 2 montadas com find_tables(); na p. 22, onde o wkhtmltopdf sobrepôs o fim da Tabela 2 ao item 7, tabela (Arial) e texto (Times) separados pela fonte e transcritos na ordem do documento.",
+   "Sem relação de edição com o PROTOCOLO-SESDF-2025-REGULACAO-ACESSO-EXAMES-CINTILOGRAFIA (Portaria SES-DF nº 518/2025), que reaproveita grande parte deste texto mas não o cita nem o revoga; registrado no status_documental. A coordenadora pode decidir se cabe uma relação (ex.: edicao-anterior-de) ou mudar a vigência para nao-verificada."
+  ],
+  "erros": [
+   "Extrator colou o rodapé de exportação ao parágrafo seguinte em cada página, entregou as tabelas linha a linha e embaralhou a p. 22 (palavras coladas como 'ComplexoCintilografia'): corrigido."
+  ],
+  "inconsistencias": [
+   "A nota se chama de 'protocolo' e remete a um 'item 8.3' que não existe nela (o item 8.3 existe no protocolo de novembro de 2025).",
+   "Mesmo código SIGTAP para exames diferentes (02.08.02.002-6; 02.08.03.004-2).",
+   "Data do documento 14/03/2025; PDF exportado em 04/04/2025."
+  ],
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "id": "R6-0345",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2025-GEDIAG-CRITERIOS-ACESSO-EXAMES-CINTILOGRAFIA.md",
+  "titulo_curto": "NT 6/2025 GEDIAG — critérios de acesso aos exames de cintilografia",
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico"
+  ],
+  "pdf_bytes": 175700,
+  "pdf_sha256": "1db7b5f84950cac39741c09bbc04718e712b765df16874bea90161361832a6c2",
+  "palavras_pdf": 6451,
+  "linhas": 1266
+ },
+ {
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "Não transcrito: o PDF (7 páginas digitalizadas, título interno 'ANEXO — NOTA TÉCNICA DA PNEUMOLOGIA NO ADULTO') é o anexo da Nota Técnica SEI-GDF nº 9/2018 - SES/SAIS/COASIS/DASIS (Pneumologia no Adulto), item R6-0436 do manifesto, cujo anexo publicado em PDF próprio é o R6-0437 ('Anexo (NT 9/2018)'). Nenhum dos dois está neste lote nem neste grupo; não é anexo de outra nota do grupo 5. Deve ser transcrito no fim do documento-mãe R6-0436, depois de comparado com R6-0437 (provavelmente a mesma obra, em versão digital): se for igual, marcar R6-0343 como duplicata/ja-no-acervo do anexo; se for diferente, entra como anexo adicional.",
+   "Conteúdo quase todo visual (quadros GOLD/mMRC, questionário CAT, etapas GINA, fluxograma de nódulo pulmonar, formulário de solicitação de polissonografia e quadros de vagas de exames de função pulmonar e sono do HRAN, IHBDF, HRG e HRS), com leitura visual extensa (Trilha I): não cabe transcrever às pressas."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "OCR exploratório (tesseract -l por) feito só para identificar a obra; nada gravado no acervo."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Manifesto classifica a obra em 'Exames' com o título 'Polissonografia — Pneumologia no Adulto (anexos)'; o arquivo é o anexo inteiro da nota de Pneumologia no Adulto, não só a polissonografia."
+  ],
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "id": "R6-0343",
+  "arquivo_md": null,
+  "titulo_curto": "Polissonografia — Pneumologia no Adulto (anexos), digitalizado",
+  "temas": [],
+  "pdf_bytes": 1091933,
+  "pdf_sha256": "7c8d97d8ca016450df1b5b6bd255df7e38b281a926cf62d62d8f7f622f8902d0",
+  "palavras_pdf": 0,
+  "linhas": 0
+ }
+]

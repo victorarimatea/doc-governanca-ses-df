@@ -1,0 +1,387 @@
+[
+ {
+  "id": "R6-0302",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2019-GESINT-ENCAMINHAMENTO-AMBULATORIO-EGRESSOS-CLINICA-MEDICA.md",
+  "titulo_curto": "NT 1/2019 GESINT — encaminhamento ao ambulatório de egressos de internação em clínica médica",
+  "linhas": 173,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 148654,
+  "pdf_sha256": "f4f849bd9b6c0769a4d28ad9daa95d64b55309359478c82d0fc7e32375da19b8",
+  "palavras_pdf": 715,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Partes em negrito e caixa alta marcadas com ### (D11); 'ASSUNTO:' mantido como parágrafo.",
+   "Itens que começam por '- ' escrito no texto saíram como itens de lista."
+  ],
+  "erros": [
+   "Extrator juntou número da nota e data (mesma linha no PDF) e a linha da Portaria nº 773/2018 com o endereço seguinte: separados à mão."
+  ],
+  "inconsistencias": [
+   "PDF impresso pelo Chrome em 10/02/2024, quase cinco anos depois da assinatura (13/06/2019)."
+  ]
+ },
+ {
+  "id": "R6-0288",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2022-COAPS-MIGRACAO-E-SUS-APS-SERVIDOR-CENTRAL.md",
+  "titulo_curto": "NT 6/2022 COAPS (Nota Técnica Conjunta 2022 COAPS/CTINF/SUPLANS) — migração do e-SUS APS para o servidor central",
+  "linhas": 289,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "cadastros-e-sistemas-de-informacao",
+   "prontuario",
+   "estrategia-de-saude-digital"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 192652,
+  "pdf_sha256": "aebc37891cda5c2d20f869f7a4c6ca788d6619b162ba3a7b9854ecaa57dce9a2",
+  "palavras_pdf": 2525,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome pelo número do SEI (Nota Técnica nº 6/2022 - SES/SAIS/COAPS), embora o documento se intitule 'Nota Técnica Conjunta 2022'.",
+   "Partes numeradas 1 a 6 marcadas com ### à mão; frases em negrito do item 3 mantidas em negrito.",
+   "Quadro de assinaturas em grade de três colunas refeito como um parágrafo por signatário (nome<br>unidade<br>cargo), na ordem de leitura.",
+   "Relação 'revoga' para a Nota Técnica Conjunta 2018 (SEI 9562150), alvo null (não está no acervo)."
+  ],
+  "erros": [
+   "Extrator não reconheceu os títulos numerados (número e texto separados por tabulação) e misturou as colunas do quadro de assinaturas: corrigido à mão.",
+   "Dois U+200B (espaço de largura zero) ficaram no texto depois de 'servidor central': retirados à mão."
+  ],
+  "inconsistencias": [
+   "Nota de rodapé '²' sem chamada no texto (trata do instalador da versão 4.5.2).",
+   "Datas do original: '15/02/20217' (DODF da Portaria nº 77/2017) e DODF de 09/04/2019 para a Lei nº 6.133, de 06/04/2018.",
+   "Elaboradora com 'matrícula XXXX' e dois revisores sem número de matrícula.",
+   "Título no site ('Nota Técnica Conjunta 2022') diferente do número no SEI (NT 6/2022 SES/SAIS/COAPS)."
+  ]
+ },
+ {
+  "id": "R6-0280",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2022-COAPS-AMPLIACAO-CADASTRAMENTO-USUARIOS-APS.md",
+  "titulo_curto": "NT 8/2022 COAPS — plano para ampliação do cadastramento dos usuários da APS",
+  "linhas": 292,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 227080,
+  "pdf_sha256": "8b9f706b440c6dee38695d471cdaca768d4c8756940be4d1b64b1f07b9060d8b",
+  "palavras_pdf": 2833,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigência gravada como 'vigente' (sem prazo declarado e listada no site), com as metas até dezembro de 2022 registradas no status_documental; a coordenadora pode preferir 'exaurida' numa revisão de vigência.",
+   "Partes numeradas 1 a 9 marcadas com ### à mão; Quadros 1 e 2 montados como tabelas Markdown.",
+   "Signatários em um parágrafo cada (nome<br>unidade<br>cargo); termos do glossário em negrito, como no original."
+  ],
+  "erros": [
+   "Extrator juntou o título '4. DA DEFINIÇÃO' (pé da p. 1) ao primeiro parágrafo da p. 2 e deu os quadros como uma célula por parágrafo: corrigido à mão."
+  ],
+  "inconsistencias": [
+   "'Oronildes Urbano Filho' no bloco de assinaturas e 'ORONIDES URBANO FILHO' na assinatura eletrônica.",
+   "Item 8 cita três anexos (SEI 87689877, 87690041, 87690239) ausentes do PDF publicado.",
+   "Datas do original: '15/02/20217' e DODF de 09/04/2019 para a Lei nº 6.133/2018.",
+   "Mesmo número (8/2022) da NT GASF de dengue já no acervo, de outra unidade: documentos diferentes."
+  ]
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "temas": [
+   "atencao-primaria-a-saude",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "id": "R6-0281",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-DOMICILIAR-TERRITORIAL.md",
+  "titulo_curto": "POP (1) — Como fazer um cadastro no e-SUS APS: cadastro domiciliar e territorial (CDS)",
+  "linhas": 143,
+  "pdf_bytes": 407884,
+  "pdf_sha256": "53b7e6d39645c749a11cfa01d47f37965a7fa0b351901a90676f38c430df048c",
+  "palavras_pdf": 361,
+  "faltando": 0,
+  "sobrando": 16,
+  "explicacao_diferencas": "16 sobrando: números das etapas (1 a 8, duas vezes) desenhados em vetor nos círculos, lidos na imagem.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "decisoes": [
+   "POP em apresentação (iLovePDF, 1440x810) tratado como manual: MANUAL-SESDF-2022-..., ano pela data de modificação do PDF (03/06/2022), especie manual, vigência 'vigente' pela listagem do site, inicio null.",
+   "Montado à mão lâmina a lâmina (sem extrator da Onda 6); etapas como lista numerada na ordem dos números desenhados.",
+   "4 de 5 capturas de tela (p. 4 a 7) NÃO guardadas e dados não transcritos: mostram CPF com dígitos válidos, data de nascimento, endereço e telefone de um usuário real e CNS de um profissional (os autores ocultaram só parte na p. 5). Ficam como marcador descritivo. Guardar ou não (com ou sem tarja) é decisão para o Victor (caixa de decisões).",
+   "Os três POPs (R6-0281/0282/0283) provavelmente são os três 'modelos de preenchimento qualificado' anexos da NT 8/2022 COAPS (R6-0280); transcritos como obras próprias, sem relação gravada, com a ligação dita nas Observações."
+  ],
+  "erros": [
+   "Ordem do texto no PDF diferente da ordem das etapas (p. 3: etapa 6 antes da 5): corrigida pela leitura dos números na imagem."
+  ],
+  "inconsistencias": [
+   "Documento sem data, autoria nominal ou ato de aprovação; o site o lista como 'Procedimento Operacional Padrão (1)'.",
+   "Dados pessoais reais expostos nas telas do PDF publicado no site da SES-DF."
+  ]
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "temas": [
+   "atencao-primaria-a-saude",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "id": "R6-0282",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-INDIVIDUAL.md",
+  "titulo_curto": "POP (2) — Como fazer um cadastro no e-SUS APS: cadastro individual (CDS)",
+  "linhas": 207,
+  "pdf_bytes": 739652,
+  "pdf_sha256": "75e1b7855282710ebcd8d05ea548d04e21d1ac1b70a30b702ffdd10a706e7701",
+  "palavras_pdf": 507,
+  "faltando": 0,
+  "sobrando": 16,
+  "explicacao_diferencas": "16 sobrando: números das etapas (1 a 8, duas vezes) desenhados em vetor nos círculos, lidos na imagem.",
+  "figuras_guardadas": 9,
+  "leituras_pendentes": [
+   "p. 10 — quadro 'Questionário autorreferido de condições / situações de saúde' da ficha de cadastro individual (~40 perguntas e opções), imagem guardada em assets/MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-INDIVIDUAL/p010-figura-1.png"
+  ],
+  "decisoes": [
+   "Mesmo tratamento do R6-0281 (manual, 2022, montado à mão).",
+   "9 telas guardadas (só dados de teste), recortadas em 150 dpi com os números sobrepostos; texto da tela transcrito só no que é apontado pelas etapas.",
+   "Itens '-CASO ...' da etapa 1 (p. 6) como segundo nível; 'MOTIVOS DE INCONSISTÊNCIAS' (sinais de visto) como lista."
+  ],
+  "erros": [
+   "Ordem do texto no PDF diferente da ordem das etapas (p. 6: etapa 3 antes da 2): corrigida.",
+   "Na p. 5 o número 8 fica parcialmente fora do recorte (sobreposto ao texto da lâmina)."
+  ],
+  "inconsistencias": [
+   "Documento sem data, autoria nominal ou ato de aprovação."
+  ]
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "temas": [
+   "atencao-primaria-a-saude",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "id": "R6-0283",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-RAPIDO-CIDADAO.md",
+  "titulo_curto": "POP (3) — Como fazer um cadastro no e-SUS APS: cadastro rápido pelo módulo Cidadão",
+  "linhas": 210,
+  "pdf_bytes": 1293343,
+  "pdf_sha256": "7d0a10d1f005b9756420fd9b11ea5210e39161ca01c5bc153e27c1fa2521f674",
+  "palavras_pdf": 420,
+  "faltando": 0,
+  "sobrando": 7,
+  "explicacao_diferencas": "7 sobrando: números das etapas (1, 2, 3, 5, 6 e 4 duas vezes) desenhados em vetor nos círculos, lidos na imagem.",
+  "figuras_guardadas": 9,
+  "leituras_pendentes": [],
+  "decisoes": [
+   "Mesmo tratamento do R6-0281 (manual, 2022, montado à mão).",
+   "9 telas guardadas (registros de teste); texto das telas que serve à instrução (avisos, títulos, campos apontados) transcrito abaixo de cada uma."
+  ],
+  "erros": [
+   "Nas p. 9 e 10 o recorte da tela inclui parte do texto explicativo da lâmina (sobreposto à borda da tela); o texto está transcrito no corpo."
+  ],
+  "inconsistencias": [
+   "Número 4 repetido em dois caminhos alternativos (p. 4 e p. 6), como no original.",
+   "Documento sem data, autoria nominal ou ato de aprovação."
+  ]
+ },
+ {
+  "id": "R6-0289",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-9-2022-COAPS-NIVEIS-DE-RESPOSTA-APS-COVID-19.md",
+  "titulo_curto": "NT 9/2022 COAPS — níveis de resposta da APS no contexto da COVID-19",
+  "linhas": 483,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "doencas-infecciosas-e-transmissiveis",
+   "carteira-de-servicos"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 644624,
+  "pdf_sha256": "f4956092b6f143754a07fa82baeaf22ffef3d62f1e1b08836a7c4afdce999b23",
+  "palavras_pdf": 4000,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Conferência com as mesmas trocas de ligadura aplicadas ao PDF ('8' = ti; M/G = tí; H = ti; W = fí) e sem a linha repetida '/ / , , ;' do alto da p. 2.",
+  "figuras_guardadas": 8,
+  "leituras_pendentes": [
+   "p. 8 — Quadro 5 (medidas recomendadas por nível de resposta, ~330 palavras, com a nota de rodapé que só existe na imagem): assets/NOTA-TECNICA-SESDF-9-2022-COAPS-NIVEIS-DE-RESPOSTA-APS-COVID-19/p008-tabela-1.png",
+   "p. 5 — Quadro 2 (grade 11 × 44 de níveis de ativação): cor de cada célula; título, eixos e legenda já transcritos (p005-tabela-2.png)"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra de um .md (Conteúdo Integral Transcrito, sem marcadores, linhas de imagem e blocos de texto de figura) contra o PDF, com ligaduras desfeitas e NFC dos dois lados, linhas retiradas (--removidos) e trocas de caracteres por regex aplicadas ao texto do PDF (--pdftrans, lista JSON).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_conferencia.py",
+    "base": ""
+   },
+   {
+    "descricao": "Insumo da conferência: trocas de ligadura do wkhtmltopdf aplicadas ao PDF do R6-0289 ('8' = ti; anMgeno/AnGgenos = antígeno(s); AnHcorpos = Anticorpos; Wsica = física).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/R6-0289-trocas.json",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Ligaduras do wkhtmltopdf corrigidas à mão na saída do onda6_sei.py (sem cópia de extrator): '8' entre letras e em '8po(s)' = ti (74), anMgeno/AnMgenos/AnGgenos = antígeno(s), AnHcorpos = Anticorpos, Wsica = física.",
+   "Quadro 'Distribuição de atendimentos' (texto no PDF) montado como tabela; Quadros 1 e 4, Figura 2 e duas telas transcritos por leitura visual; Quadro 5 deixado como Trilha I (>200 palavras).",
+   "Subtítulos 4.x, 6.1 e 8.x marcados com ####; 10 e 11 com ###; U+200B retirados dos títulos.",
+   "Relação 'revoga' para a Circular nº 9/2022 - SES/SAIS/COAPS/DESF/GESFAM, alvo null.",
+   "Vigência 'vigente' (prazo aberto declarado), embora a nota seja do contexto da pandemia; a coordenadora pode rever."
+  ],
+  "erros": [
+   "Extrator não desfaz as ligaduras do Calibri exportadas pelo wkhtmltopdf como '8', 'M', 'G', 'H', 'W' (no repositório só existe a cópia onda6_sei_g6_wk.py do lote de 05/12, que trata '0', 'N', 'W' e ';'): corrigido à mão. Proposta de ajuste: incluir '8' entre letras = ti no onda6_sei.py para PDFs wkhtmltopdf.",
+   "Linha repetida na quebra de página ('/ / , , ;', resto gráfico da última linha da p. 1) e títulos 4.1 e 6.1 colados ao parágrafo seguinte: corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "Numeração dos quadros salta do Quadro 2 ao Quadro 4 (não há Quadro 3); o título 'Quadro 1.' só existe dentro da imagem.",
+   "Item 5 vazio na lista de CID-10 do item 8.1, como no original.",
+   "PDF criado em 05/07/2022, depois das assinaturas (21 a 23/06/2022)."
+  ]
+ },
+ {
+  "id": "R6-0292",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2018-COAPS-CALCULO-COBERTURA-ESTRATEGIA-SAUDE-DA-FAMILIA.md",
+  "titulo_curto": "NT 8/2018 COAPS — método de cálculo da cobertura populacional estimada pelas equipes de Saúde da Família (com o Anexo 1, ficha do indicador)",
+  "linhas": 234,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "planejamento-em-saude",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 966480,
+  "pdf_sha256": "81e257a496e2a1804e04e70fc6d926f5f8dcff1853d18decae6a393d21a28909",
+  "palavras_pdf": 0,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "PDFs digitalizados sem camada de texto (R6-0292 e R6-0293): conferência contra o OCR bruto (1.731 + 628 palavras) × transcrição (1.581 + 609); diferenças = cabeçalho/rodapé de impressão do navegador, cabeçalho repetido e números de página do anexo, ruído do OCR em selos/brasões/marcadores e correções por leitura visual, todas conferidas na imagem.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "R6-0293 (tabela de cálculo da cobertura) é o ANEXO 1 desta nota: transcrito no fim do documento-mãe, sob '### Anexo — Tabela de cálculo da cobertura (Anexo 1)'. Não há entrada própria do R6-0293 neste relatório para não duplicar a linha no INDICE: a coordenadora deve gravar anexo_de = R6-0292 na linha do R6-0293 do manifesto antes do --aplicar (senão ele volta a 'pendente'). SHA-256 e tamanho do R6-0293 estão nas Observações.",
+   "OCR revisado (Tesseract por, imagem ampliada 3x) corrigido lendo a imagem página a página; status 'Conversão com OCR'.",
+   "Ficha do indicador (tabela sem cabeçalho, partida em duas páginas) transcrita como uma tabela, com a primeira linha no lugar do cabeçalho; fórmula em fração escrita em uma linha com '÷'."
+  ],
+  "erros": [
+   "OCR: 'XXIl', 'esSF', 'À análise', 'Às projeções', 'SAUDE', marcadores lidos como 'e', sublinhados do endereço lidos como espaço e últimas linhas da ficha não lidas: corrigidos pela imagem."
+  ],
+  "inconsistencias": [
+   "PDFs com data de criação 17/03/2025 (digitalização), muito depois da nota (2018).",
+   "A nota não cita o anexo no texto; o vínculo vem do cabeçalho do anexo e do nome do arquivo no site."
+  ]
+ },
+ {
+  "id": "R6-0290",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-12-2022-DASIS-PEP-HIV-HEPATITES-IST-REDE-DE-SAUDE.md",
+  "titulo_curto": "NT 12/2022 DASIS — organização da rede do DF para a profilaxia pós-exposição (PEP) ao HIV, hepatites virais e IST (com os Anexos 1 a 8)",
+  "linhas": 784,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "atencao-primaria-a-saude",
+   "assistencia-farmaceutica",
+   "urgencia-e-emergencia"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 225815,
+  "pdf_sha256": "b4fd0382a69dcb7ea056d06442ee850e816cf04c413de27b091b7d4713e34715",
+  "palavras_pdf": 5690,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nota: 5.690/5.690, 0/0 (com as trocas de ligadura ';' = ti etc. aplicadas ao PDF). Anexos (R6-0291): 4.274 no PDF × 4.249 na transcrição, 60 faltando e 35 sobrando, todas das palavras, e-mails, endereços e números partidos pela largura das colunas e unidos (conferidos na imagem), de 'Administrati v a'/'ambulató r ioao' e das 5 palavras do título editorial do bloco dos anexos.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra de um .md (Conteúdo Integral Transcrito, sem marcadores, linhas de imagem e blocos de texto de figura) contra o PDF, com ligaduras desfeitas e NFC dos dois lados, linhas retiradas (--removidos) e trocas de caracteres por regex aplicadas ao texto do PDF (--pdftrans, lista JSON).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_conferencia.py",
+    "base": ""
+   },
+   {
+    "descricao": "Insumo da conferência: trocas de ligadura do wkhtmltopdf aplicadas ao PDF do R6-0290 (';' = ti; hIps = https; conOnua = contínua; csico = físico).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/R6-0290-trocas.json",
+    "base": ""
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lê as tabelas de PDF do Google Docs (R6-0291) pela geometria de find_tables(), dá à coluna sem borda direita o x da linha mais completa e põe cada linha de texto na célula que contém o seu centro (com o negrito do primeiro trecho).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_grade_googledocs_r0291.py",
+    "base": ""
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): junta as linhas de cada célula (espaço; <br> antes de item, rótulo e bloco em caixa alta; sem espaço em palavra partida pela coluna — dicionário pt, e-mail/URL, hífen — e nos pares conferidos na imagem, lista JUNTA).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_celulas_googledocs_r0291.py",
+    "base": ""
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): monta os Anexos 1 a 8 do R6-0291 em Markdown, unindo as tabelas que continuam na página seguinte, juntando as linhas de continuação dos CEPAV e inserindo o Anexo 7 escrito à mão.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_monta_anexos_r0291.py",
+    "base": ""
+   },
+   {
+    "descricao": "Insumo: Anexo 7 (ficha de referência para seguimento da PEP) do R6-0291 transcrito à mão na ordem de leitura da ficha.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/R6-0291-anexo7.md",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Anexo R6-0291 (Google Docs, 23 p., Anexos 1 a 8) transcrito no fim do documento-mãe, sob '### Anexo — Anexos NT PEP (formulário)', cada anexo com ####.",
+   "Ligaduras do wkhtmltopdf corrigidas à mão na saída do onda6_sei.py: ';' entre letras e em ';po' = ti (114), hIps = https, conOnua = contínua, csico = físico.",
+   "Segundo nível de lista nos itens recuados (3.1, 3.2, 5.3); títulos 4.1 e 5.3.3 com ####; Figura 1 (fluxograma) guardada e transcrita.",
+   "Tabela dos CEPAV (Anexo 3, 12 páginas em paisagem) mantida como tabela de 6 colunas com <br> nas células; linhas que continuam na página seguinte unidas; região só na primeira linha do grupo (célula mesclada).",
+   "Anexo 7 (ficha) transcrito à mão: identificação em tabela de duas colunas, opções '□' em lista, quadro de esquemas pediátricos em tabela.",
+   "Temas: ist-hiv-e-hepatites-virais (principal), atencao-primaria-a-saude, assistencia-farmaceutica, urgencia-e-emergencia (subtema condutas-assistenciais-em-urgencia, pela classificação laranja nas portas de urgência).",
+   "'Administrati v a' e 'ambulató r ioao lado' (espaços no meio da palavra no texto do PDF) transcritos como aparecem na página: 'Administrativa' e 'ambulatório ao lado'."
+  ],
+  "erros": [
+   "onda6_sei.py não desfaz a ligadura ';' = ti do wkhtmltopdf (o ajuste onda6_sei_g6_wk.py do lote de 05/12 trata ';', mas não está no repositório): corrigido à mão.",
+   "Extrator partiu em dois parágrafos títulos (2.2.1, 4, 4.2.2), o assunto, a assinatura na quebra de página e o parágrafo do ATMB depois de ';': reunidos à mão.",
+   "find_tables() deixou vazia a célula de serviços do CEPAV Primavera (borda direita não desenhada) e juntou numa linha nome e endereço da Policlínica Taguatinga I (Anexo 4): corrigido com a leitura pela grade e à mão."
+  ],
+  "inconsistencias": [
+   "Remissões internas erradas na nota ('item 5' para o seguimento, que está no 4; 'item 6.1/6.2/6.3.3' para 5.1/5.2/5.3.2; 'item5.2' para os critérios do 4.2).",
+   "Restos de edição: '(ALTERAR)' (5.3.2), '(tabela XXX)' (5.3.3), 'Dolutegravir (DGT)'.",
+   "Anexos: e-mails com espaço ('gmail.c om', 'gov.c om'); 'Não reagente para HBV' no item de HCV da ficha; 'VIVENTE PIRES'; Hospital de Base nos Anexos 4 e 5 como 'Ambulatório de Infectologia'; título 'anexo 5' em minúsculas.",
+   "PDF da nota criado em 21/10/2022, depois da última assinatura (18/10/2022)."
+  ]
+ }
+]

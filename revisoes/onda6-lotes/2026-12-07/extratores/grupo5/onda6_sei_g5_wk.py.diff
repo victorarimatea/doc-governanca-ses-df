@@ -1,0 +1,94 @@
+--- ferramentas/onda6_sei.py
++++ grupo5/onda6_sei_g5_wk.py
+@@ -1,5 +1,13 @@
+ #!/usr/bin/env python3
+ """Extrator de notas técnicas e informativas do SEI-GDF impressas pelo navegador (Onda 6).
++
++CÓPIA AJUSTADA DO GRUPO 5 (lote de 07/12/2026), a partir de onda6_sei_g5_alineas.py (alínea "a. " abre
++parágrafo), para PDFs exportados pelo SEI com wkhtmltopdf cuja fonte Calibri grava a ligadura "ti" como
++"1" entre letras ("crí1co" = crítico, "repe11vas" = repetitivas), como "J" maiúsculo entre minúsculas
++(negrito: "críJcos" = críticos) e como o caractere de controle U+0007 (itálico: "Interna\x07onal" =
++International), e a ligadura "tt" como "_" em "h_ps" (= https). A troca vale também no texto do PDF na
++conferência. O espaço entre palavras gravado como trecho só de espaço passa a contar (antes era descartado e
++palavras vizinhas se colavam: "complexocintilografia", "decorpo"), como na cópia do grupo 6 de 05/12/2026.
+ 
+ Uso:
+     python3 ferramentas/onda6_sei.py <arquivo.pdf> <saida_corpo.md> [--relatorio]
+@@ -58,6 +66,17 @@
+ MARCADORES_O = [0]  # "o" de segundo nível retirados do texto (descontados do PDF na conferência)
+ # acentos compostos (v1.71.0, decisão UNICODE-ONDA6-L4): o PDF às vezes grava a letra e o acento
+ # separados (NFD: 'ça' + '̃o'; 'ı' sem ponto + '́'); o texto sai em NFC e 'ı' + acento vira 'í'
++UM_TI = re.compile(r'(?<=[a-zà-ÿ])1(?=[a-zà-ÿ1])')
++J_TI = re.compile(r'(?<=[a-zà-ÿ])J(?=[a-zà-ÿ])')
++
++
++def desliga(t):
++    t = t.translate(LIGADURAS).replace('\x07', 'ti').replace('h_ps', 'https')
++    while UM_TI.search(t):
++        t = UM_TI.sub('ti', t)
++    return J_TI.sub('ti', t)
++
++
+ def nfc(s):
+     return unicodedata.normalize('NFC', re.sub('\u0131(?=[\u0300-\u036f])', 'i', s))
+ 
+@@ -79,7 +98,7 @@
+     for b in page.get_text('dict')['blocks']:
+         for l in b.get('lines', []):
+             for s in l['spans']:
+-                if s['text'].strip() or s['text'] == '\xa0':
++                if s['text']:  # (cópia g5) trecho só de espaço também conta: o wkhtmltopdf grava o espaço entre palavras assim
+                     spans.append(s)
+     spans.sort(key=lambda s: (round(s['bbox'][1]), s['bbox'][0]))
+     rows = []
+@@ -103,7 +122,7 @@
+             txt += t
+             prev = s
+         txt = txt.replace('\xa0', ' ')
+-        txt = re.sub(r' {2,}', ' ', txt).strip().translate(LIGADURAS)
++        txt = desliga(re.sub(r' {2,}', ' ', txt).strip())
+         if not txt:
+             continue
+         fs = [s for s in r['spans'] if s['text'].strip()]
+@@ -171,6 +190,9 @@
+             is_bullet = nivel > 0 or any(ln['y0'] - 1 <= (b.y0 + b.y1) / 2 <= ln['y1'] + 1 and b.x1 <= ln['x0'] + 1 and ln['x0'] - b.x1 < 120
+                             for b in bys)
+             num = NUM.match(t + ' ')
++            # (cópia g5, 07/12/2026) alínea "a. ", "b. " no começo da linha abre parágrafo (listas
++            # do HTML do SEI com entrelinha simples, que o extrator juntava num parágrafo só)
++            alinea = re.match(r'^[a-z]\.\s', t) is not None
+             centered = ln['x0'] > left + 80 and (ln['x1'] < right - 40)
+             heading = None
+             if num and ln['bold_tail'] and len(ln['spans']) > 1:
+@@ -183,8 +205,8 @@
+                     new = True
+                 else:
+                     last = paras[-1]['text']
+-                    new = bool(num or is_bullet or heading or centered or re.search(r'[.:;]$', last) or paras[-1]['kind'] == 'h')
+-                    if continua(paras, t, num, is_bullet, heading):
++                    new = bool(num or alinea or is_bullet or heading or centered or re.search(r'[.:;]$', last) or paras[-1]['kind'] == 'h')
++                    if not alinea and continua(paras, t, num, is_bullet, heading):
+                         new = False  # parágrafo partido na quebra de página (v1.66.0)
+             else:
+                 gap = ln['y0'] - prev['y1']
+@@ -192,9 +214,9 @@
+                 same_block = abs(ln['x0'] - prev['x0']) <= 0.3
+                 centered_break = centered and not same_block
+                 short_end = prev['x1'] < right - 60 and re.search(r'[:.;]$', prev['text'])
+-                new = (gap > 3 or same_row or short_end or bool(num) or is_bullet or centered_break or heading is not None
++                new = (gap > 3 or same_row or short_end or bool(num) or alinea or is_bullet or centered_break or heading is not None
+                        or paras[-1]['kind'] == 'h' or (paras[-1].get('centered') and not same_block))
+-                if new and not same_row and same_block and continua(paras, t, num, is_bullet, heading):
++                if new and not same_row and same_block and not alinea and continua(paras, t, num, is_bullet, heading):
+                     new = False  # mesma margem, começa por minúscula e o anterior não fechou a frase (v1.66.0)
+             if new and same_row_num(paras, prev, ln, t):
+                 paras[-1]['text'] += ' ' + t; prev = ln; continue
+@@ -229,7 +251,7 @@
+ 
+ def conferir(doc, md):
+     # normalização dos dois lados (v1.66.0): ligaduras desfeitas e "o" marcador descontado
+-    pdf_txt = nfc(' '.join(p.get_text() for p in doc).translate(LIGADURAS))
++    pdf_txt = nfc(desliga(' '.join(p.get_text() for p in doc)))
+     plain = re.sub(r'^#+ |^\s*- ', '', md, flags=re.M)
+     a, b = words(pdf_txt) - words(nfc(' '.join(REMOVED).translate(LIGADURAS))), words(plain)
+     a['o'] -= MARCADORES_O[0]

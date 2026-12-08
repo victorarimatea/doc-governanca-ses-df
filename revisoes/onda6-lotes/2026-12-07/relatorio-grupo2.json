@@ -1,0 +1,366 @@
+[
+ {
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "erros": [
+   "Extrator onda6_sei.py deixou o rodapé do PDF wkhtmltopdf ('… / pg. N') colado ao texto e partiu 4 parágrafos na quebra de página: rodapé retirado e parágrafos unidos/separados à mão."
+  ],
+  "inconsistencias": [
+   "Nota datada de 24/07/2024, assinaturas de 29/08 a 26/11/2024."
+  ],
+  "decisoes": [
+   "Títulos: seções 1–5 com ###, 1.1/1.2/5.1–5.3 com ####, 5.2.1–5.3.3 com #####.",
+   "Listas citadas do protocolo de 2019 sem marcador no original ficaram como linhas próprias; itens com hífen escrito viraram lista.",
+   "Relação fundamenta-se-em com o Protocolo de Regulação de Endoscopia Digestiva Baixa (Portaria 1045/2019, no acervo), que a nota complementa."
+  ],
+  "id": "R6-0329",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2024-CATC-COLONOSCOPIA-COM-ANESTESIA.md",
+  "titulo_curto": "NT 1/2024 CATC — regulação de colonoscopia com anestesia",
+  "linhas": 344,
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 68272,
+  "pdf_sha256": "13428e3e34c2c44433660a2d5ef5eef5de06b636531714d07c0a84dc60276997",
+  "palavras_pdf": 1996,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Contagem sem as 66 palavras do rodapé do PDF exportado pelo SEI ('Nota Técnica 1 (146809662) SEI … / pg. N').",
+  "figuras_guardadas": 0
+ },
+ {
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "erros": [
+   "onda6_sei.py não marcava como título os itens no formato '1- ASSUNTO' / '4.1- …': marcados à mão (###/####).",
+   "Itens 1.1–4.3 do anexo juntados num parágrafo pelo extrator: separados à mão."
+  ],
+  "inconsistencias": [
+   "Figura 2 traz 'ICDF' e o texto 'ICTDF'.",
+   "Assunto com 'IAMCCST' e texto com 'IAMCSST'."
+  ],
+  "decisoes": [
+   "Anexo R6-0296 (Fluxograma/Organograma SEI 168859341, abril/2025, atualiza o fluxograma da nota) transcrito ao fim do documento-mãe, como o site o publica, e não como obra própria (não tem número nem espécie de nota).",
+   "Vigência 'vigente segundo o site': prazo de 1 ano venceu em 27/02/2024, mas o anexo de 2025 cita a nota como orientação em vigor.",
+   "Tabela vazia (última linha da tabela do fluxo 4 do anexo) não transcrita."
+  ],
+  "id": "R6-0295",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2022-GASFURE-ATENDIMENTO-IAM-COM-SUPRA-ST.md",
+  "titulo_curto": "NT 3/2022 GASFURE — fluxograma de atendimento ao IAM com supra de ST (Projeto SPRINT), com anexo de 2025 (R6-0296)",
+  "linhas": 426,
+  "temas": [
+   "urgencia-e-emergencia",
+   "transferencias-e-capacidade",
+   "telessaude"
+  ],
+  "vigencia_fim_declarada": "2024-02-27",
+  "pdf_bytes": 668302,
+  "pdf_sha256": "7653a7733b75fcb08cfc7f885c9828ca38fff1b7f4522b5d93ceabbc0b5c37e8",
+  "palavras_pdf": 3016,
+  "faltando": 0,
+  "sobrando": 22,
+  "explicacao_diferencas": "Palavras dos 2 PDFs (nota + anexo R6-0296), sem o rodapé do SEI do anexo; as 22 sobrando são o título editorial '### Anexo — …'.",
+  "figuras_guardadas": 4
+ },
+ {
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "erros": [
+   "onda6_sei.py achata tabelas com bordas do SEI em linhas soltas: refeitas com find_tables()."
+  ],
+  "inconsistencias": [
+   "Nome da Coordenadora 'Blinda' no bloco e 'BINDA' na assinatura; nome da Subsecretária grafado de forma diferente no bloco e na assinatura."
+  ],
+  "decisoes": [
+   "Ano do nome (2023) pelas assinaturas: o documento só diz 'Nota Técnica nº1' (SEI do tipo Fluxograma/Organograma).",
+   "Relação edicao-posterior-de com a NT 7/2021 GESCIR (R6-0306, mesmo processo SEI, transcrita neste lote); a relação inversa já está gravada na NT 7/2021 — nada a fazer pela coordenadora.",
+   "Tabelas refeitas com find_tables() do PyMuPDF; célula mesclada só na primeira linha."
+  ],
+  "id": "R6-0305",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-GESCIR-ENCAMINHAMENTO-CIRURGIAS-VENOSAS.md",
+  "titulo_curto": "NT nº 1 (Cirurgia Vascular) GESCIR — encaminhamento para cirurgias venosas (edição posterior da NT 7/2021)",
+  "linhas": 296,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 186330,
+  "pdf_sha256": "2d727047665eec017989539a6433a246e1800fa9fde7e38dc6b4cf23c7edb55e",
+  "palavras_pdf": 1514,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Contagem sem o cabeçalho e o rodapé de impressão do navegador.",
+  "figuras_guardadas": 1
+ },
+ {
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "erros": [
+   "find_tables() não detectou a primeira parte da tabela de CIDs (página 1): montada a partir das linhas do texto."
+  ],
+  "inconsistencias": [
+   "O site lista um 'Anexo da Nota Técnica nº 04' (R6-0315) com link quebrado; o texto da nota não cita anexo."
+  ],
+  "decisoes": [
+   "Tabelas continuadas na página seguinte unidas numa só, com as linhas partidas reunidas.",
+   "Tabela de CIDs montada do texto (find_tables não achou o começo na página 1).",
+   "Anexo R6-0315 (link quebrado, não baixado) registrado só nas Observações."
+  ],
+  "id": "R6-0314",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2023-GESCIR-ENCAMINHAMENTO-CONSULTA-DOENCAS-ARTERIAIS.md",
+  "titulo_curto": "NT nº 4 (Cirurgia Vascular) GESCIR — encaminhamento à consulta em doenças arteriais",
+  "linhas": 367,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "doencas-cronicas-nao-transmissiveis"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 395810,
+  "pdf_sha256": "5fe68b76d66511877b26684555137a0a70ad7574d492bac91f2f343519db193f",
+  "palavras_pdf": 2765,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Contagem sem o cabeçalho e o rodapé de impressão do navegador.",
+  "figuras_guardadas": 1
+ },
+ {
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "erros": [
+   "find_tables() não detectou a continuação da tabela de INR na página 4: montada à mão e conferida na imagem ampliada."
+  ],
+  "inconsistencias": [
+   "Título do item 4.5 diz 'paciente internado', mas a figura é o fluxograma do paciente NÃO internado.",
+   "A nota cita Anexos I–III e Tabelas I–III que não estão no PDF publicado.",
+   "Mesmo arquivo publicado também na seção SAIS (R6-0760, duplicata)."
+  ],
+  "decisoes": [
+   "O 'anexo' R6-0308 é a NT 3/2023 GESCIR, documento independente: transcrito como obra própria (entrada R6-0308 deste relatório).",
+   "Tabela de INR (item 4.8) montada das posições do texto (continuação na página 4 não detectada); duas linhas de cabeçalho: a primeira como cabeçalho, a segunda como primeira linha.",
+   "Setas do D-dímero descritas entre colchetes no texto das figuras."
+  ],
+  "id": "R6-0307",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2023-GESCIR-DIAGNOSTICO-TROMBOSE-VENOSA-PROFUNDA.md",
+  "titulo_curto": "NT nº 2 (Cirurgia Vascular) GESCIR — fluxograma diagnóstico e tratamento da TVP",
+  "linhas": 337,
+  "temas": [
+   "atencao-hospitalar",
+   "urgencia-e-emergencia",
+   "transferencias-e-capacidade"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 338243,
+  "pdf_sha256": "9032649f54a97d525b2c46782745769966b2add6990cd428e88a7bb30e34b1ea",
+  "palavras_pdf": 1638,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Contagem sem o cabeçalho e o rodapé de impressão do navegador.",
+  "figuras_guardadas": 3
+ },
+ {
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "erros": [
+   "onda6_sei.py deixou os marcadores ◦ de segundo nível no primeiro nível: corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Nome da Diretora no bloco ('Juliana Leão Binda do Vale') difere da assinatura eletrônica (Juliana Leão Silvestre de Souza).",
+   "Elaboradora (RTD) não assina eletronicamente esta versão.",
+   "'quadro 3 no anexo' citado; o anexo do site é o R6-0313, fora deste lote."
+  ],
+  "decisoes": [
+   "Listado pela coordenadora como anexo do R6-0307, mas é nota técnica independente (número, data e assinaturas próprios): transcrito como obra própria, com id R6-0308. O mesmo arquivo é o R6-0312 (duplicata, 'Nota Técnica nº 03').",
+   "Tabelas sem bordas (Word colado no SEI) montadas à mão; listas • / ◦ reconstituídas em dois níveis."
+  ],
+  "id": "R6-0308",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2023-GESCIR-ENCAMINHAMENTO-CONSULTA-VASCULAR-VENOSO-LINFATICO.md",
+  "titulo_curto": "NT 3/2023 GESCIR — encaminhamento à consulta em cirurgia vascular venoso/linfático (obra própria; listada como anexo do R6-0307)",
+  "linhas": 449,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 303485,
+  "pdf_sha256": "de3d6c79be751fb317c8103bb5ec457f5fb0849d1c91a56b2157d4e0ea1c1529",
+  "palavras_pdf": 2253,
+  "faltando": 2,
+  "sobrando": 1,
+  "explicacao_diferencas": "Faltam 'anti' e 'nflamatórios' e sobra 'antiinflamatórios': a camada de texto grava 'Anti nflamatórios' (fonte perdeu o 'i' depois da ligadura 'ti'); transcrito pela imagem.",
+  "figuras_guardadas": 1
+ },
+ {
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "erros": [
+   "find_tables() não detectou a continuação da tabela de CIDs na página 2: montada a partir do texto.",
+   "Espaços de largura zero (U+200B) do anexo (PDFium) não retirados pelo extrator: retirados à mão."
+  ],
+  "inconsistencias": [
+   "Mesmo arquivo também na seção SAIS (R6-0761, duplicata).",
+   "Descrição do SIGTAP 0406040303 cortada no original ('e/ou endo')."
+  ],
+  "decisoes": [
+   "R6-0310 (texto 'NOTA TÉCNICA EM CIRURGIA VASCULAR', sem número, data nem assinatura; fluxo HUB–SES-DF) transcrito como anexo do documento-mãe; não é a NT 8/2021 nem outra nota do acervo.",
+   "O outro 'anexo', R6-0311, é a NT 6/2020 GESCIR, documento independente: transcrito como obra própria (entrada R6-0311).",
+   "Figura do anexo recortada da página em 200 dpi (as setas só existem na máscara da imagem embutida).",
+   "Vigência 'vigente segundo o site': prazo de 1 ano venceu em 10/02/2024, sem protocolo específico."
+  ],
+  "id": "R6-0309",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2023-GESCIR-ENCAMINHAMENTO-PROCEDIMENTOS-ENDOVASCULARES.md",
+  "titulo_curto": "NT 6 (Cirurgia Vascular) GESCIR — encaminhamento para procedimentos endovasculares, com anexo do fluxo HUB–SES-DF (R6-0310)",
+  "linhas": 505,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-hospitalar",
+   "atencao-ambulatorial-especializada",
+   "transferencias-e-capacidade"
+  ],
+  "vigencia_fim_declarada": "2024-02-10",
+  "pdf_bytes": 461067,
+  "pdf_sha256": "a3b0cd619bee99ff08e54de3fb73383369250f6fda878e8c42b0674c12ceaf56",
+  "palavras_pdf": 3568,
+  "faltando": 0,
+  "sobrando": 16,
+  "explicacao_diferencas": "Palavras dos 2 PDFs (nota sem cabeçalho/rodapé de impressão + anexo R6-0310); as 16 sobrando são o título editorial '### Anexo — …'.",
+  "figuras_guardadas": 3
+ },
+ {
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "erros": [
+   "Tabelas sem bordas e códigos SIGTAP partidos em duas linhas pelo extrator: montados à mão."
+  ],
+  "inconsistencias": [
+   "O site chama o arquivo de 'Fluxo de encaminhamento para acesso vascular eletivo para hemodiálise', mas o conteúdo é o acesso vascular de URGÊNCIA.",
+   "Numeração do original salta do item 3 para o 6."
+  ],
+  "decisoes": [
+   "Listado como anexo do R6-0309, mas é nota técnica independente (número 6/2020, data, assinatura): transcrito como obra própria, com id R6-0311.",
+   "Vigência 'nao-verificada': só a RTD assina (blocos de aprovação com o modelo 'Nome/Área' sem preencher) e o assunto é tratado hoje pelos protocolos de acesso vascular de 2025 e 2026 do acervo, sem revogação expressa."
+  ],
+  "id": "R6-0311",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2020-GESCIR-ACESSO-VASCULAR-URGENCIA-HEMODIALISE.md",
+  "titulo_curto": "NT 6/2020 GESCIR — acesso vascular de urgência para hemodiálise (obra própria; listada como anexo do R6-0309)",
+  "linhas": 278,
+  "temas": [
+   "regulacao-do-acesso",
+   "urgencia-e-emergencia",
+   "doencas-cronicas-nao-transmissiveis"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 301701,
+  "pdf_sha256": "fb911f23d29c871804c161c604720b310dd973477a64cbaefb7fcace17a6d7dd",
+  "palavras_pdf": 1127,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença.",
+  "figuras_guardadas": 1
+ },
+ {
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "erros": [
+   "OCR trocou 'I' por '1' nos CIDs, leu o bloco de assinatura e o QR com muito ruído: corrigido na leitura visual página a página."
+  ],
+  "inconsistencias": [
+   "Site publica o arquivo sem título.",
+   "Numeração dos subitens começa em '4-1-2' e o fluxograma volta a '4-1-4'."
+  ],
+  "decisoes": [
+   "Identificado como NT 7/2021 GESCIR (cirurgias venosas), ausente do acervo; não é a NT 8/2021 (escleroterapia, já no acervo) nem repete outra obra do grupo.",
+   "Relação edicao-anterior-de com a NT nº 1 de 2023 (R6-0305, mesmo processo SEI 00060-00349977/2019-27, transcrita neste lote, onde já está a relação inversa).",
+   "Vigência 'nao-verificada' (edição posterior sem revogação expressa; só a assinatura da RTD).",
+   "Figura recortada da imagem da página 4."
+  ],
+  "id": "R6-0306",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-7-2021-GESCIR-ENCAMINHAMENTO-CIRURGIAS-VENOSAS.md",
+  "titulo_curto": "NT 7/2021 GESCIR — encaminhamento para cirurgias venosas (PDF digitalizado, sem título no site; edição anterior da NT nº 1 de 2023)",
+  "linhas": 275,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 657505,
+  "pdf_sha256": "4b9ea2f2db38adead4b53e9e5a61c82f3ee3ed45b9f033d39a72bd71fba3c993",
+  "palavras_pdf": 1253,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "PDF sem texto: conferência contra o OCR revisado (1.253 palavras). OCR bruto, sem cabeçalho/rodapé e sem a área do fluxograma, 1.260 palavras; a leitura visual corrigiu/descartou 69 e pôs 62.",
+  "figuras_guardadas": 1
+ },
+ {
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "erros": [
+   "onda6_sei.py separava o 'o' sobrescrito dos ordinais em linha própria (o 'o' marcador): corrigido para 'º'.",
+   "onda6_word.py juntava os campos dos formulários num parágrafo: separados um por linha."
+  ],
+  "inconsistencias": [
+   "Cabeçalho 'Nota Técnica N.º 13/2023' e texto 'Nota Técnica N.º 07/2023' (itens 1 e 11), com 'de 30 de abril de 2023' no item 11, enquanto a nota é de 08/07/2023.",
+   "Anexos internos e anexos em PDF separado com redações diferentes (ex.: taxa de falha da vasectomia)."
+  ],
+  "decisoes": [
+   "Os 3 formulários em PDF separado (R6-0285/86/87) entram ao fim como anexos, mesmo a nota já trazendo Anexos I–III nas páginas 11–15: são outra redação (Word de 09/07/2023), com diferenças de conteúdo registradas nas Observações.",
+   "Vigência 'vigente segundo o site': validade de 2 anos venceu em 23/08/2025, sem protocolo de regulação em ginecologia e urologia posterior.",
+   "Relação fundamenta-se-em com a Lei 9.263/1996 alterada pela Lei 14.443/2022 (alvo null)."
+  ],
+  "id": "R6-0284",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-13-2023-DUAEC-ESTERILIZACAO-CIRURGICA-LAQUEADURA-VASECTOMIA.md",
+  "titulo_curto": "NT 13/2023 DUAEC — fluxo de regulação de laqueadura tubária e vasectomia, com Anexos I–III (R6-0285 a R6-0287)",
+  "linhas": 930,
+  "temas": [
+   "regulacao-do-acesso",
+   "saude-da-mulher",
+   "saude-do-homem",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": "2025-08-23",
+  "pdf_bytes": 491019,
+  "pdf_sha256": "9771efd7cd92537a4c44d19d25401426f3d3caf93566a71203dceab59b752257",
+  "palavras_pdf": 8465,
+  "faltando": 8,
+  "sobrando": 28,
+  "explicacao_diferencas": "Palavras dos 4 PDFs (nota sem cabeçalho/rodapé de impressão + 3 formulários). 8 faltando/8 sobrando: ordinais com 'o' sobrescrito lidos como '1o', '2o', 'No' e escritos '1º', '2º', 'Nº'; as outras 20 sobrando são os três títulos editoriais '### Anexo — …'.",
+  "figuras_guardadas": 0
+ }
+]

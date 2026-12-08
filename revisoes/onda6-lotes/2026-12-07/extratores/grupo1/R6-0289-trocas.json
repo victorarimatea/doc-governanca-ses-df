@@ -1,0 +1,1 @@
+[["(?<=[A-Za-zÀ-ÿ])8(?=[a-zà-ÿ])", "ti"], ["(?<![\\w])8(?=pos?\\b)", "ti"], ["anMgeno", "antígeno"], ["AnMgenos", "Antígenos"], ["AnGgenos", "Antígenos"], ["AnHcorpos", "Anticorpos"], ["Wsica", "física"]]
