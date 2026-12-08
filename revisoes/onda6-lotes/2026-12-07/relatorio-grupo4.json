@@ -1,0 +1,389 @@
+[
+ {
+  "id": "R6-0323",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2020-CATCP-LIBERACAO-CODIGOS-CURATIVOS-APS.md",
+  "titulo_curto": "NT 1/2020 CATCP — liberação de códigos de curativos para a APS",
+  "linhas": 217,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "assistencia-farmaceutica",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 119002,
+  "pdf_sha256": "398fb484be3f01f12958754d1fc1f8bbbd14a45ac2ef440df16b67a05027c087",
+  "palavras_pdf": 992,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Cuidados com a pele e feridas (prevenção e tratamento de lesões, estomaterapia, coberturas) — sustentada por R6-0323, R6-0322 e R6-0320 do grupo 4; hoje em atencao-primaria-a-saude / atencao-ambulatorial-especializada"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Duas tabelas lidas como linhas soltas pelo onda6_sei.py montadas à mão a partir da página; a primeira, partida entre as pp. 1 e 2, unida numa só.",
+   "Itens com hífen colado ao texto ('-Policlínica…') convertidos em lista Markdown '- '.",
+   "Relação com a NT SEI-GDF nº 5/2018 CATCP (reavaliada) não gravada em relacoes: o texto não diz que altera ou revoga; registrada no status_documental."
+  ],
+  "erros": [
+   "onda6_sei.py achata tabelas do SEI (sem grade) em linhas soltas, com células de linhas vizinhas coladas ('91162 Carvão … 10x19cm 91137 Alginato…'); corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto: o mesmo arquivo (mesmo SHA-256) aparece também como R6-0620 (duplicata)."
+  ]
+ },
+ {
+  "id": "R6-0320",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-12-2024-GENFAPS-POLIHEXANIDA-PHMB-LIMPEZA-DE-LESOES.md",
+  "titulo_curto": "NT 12/2024 GENFAPS — liberação e uso da solução de polihexanida (PHMB) para limpeza de lesões",
+  "linhas": 235,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "assistencia-farmaceutica",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 148375,
+  "pdf_sha256": "076f6f09db1d81fa2325f51d179a099bfd19dd32a23e6bdf90165516a299f9f2",
+  "palavras_pdf": 1746,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Contagem feita com as ligaduras trocadas por letras (A, =, U, F, L) desfeitas nos dois lados; o extrator, sem essa troca, contava 1.748 palavras (as partes 'u' + 'lização' etc.).",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Cuidados com a pele e feridas — ver R6-0323"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "onda6_sei.py escolhido no lugar do onda6_word.py (mesma contagem, melhor estrutura de títulos e listas).",
+   "Ligaduras exportadas como letras desfeitas por pós-processamento (script do grupo, só entre minúsculas, cada troca listada e conferida), não por cópia de extrator; a conferência aplicou a mesma troca ao PDF.",
+   "Fluxograma da p. 2 guardado e transcrito por leitura visual; status 'Conversão Revisada'."
+  ],
+  "erros": [
+   "wkhtmltopdf do SEI: ligaduras da Calibri saem como letras comuns (ti = 'A' ou '=', tt = 'U', tí = 'F', fí = 'L'); o extrator não as reconhece e a conferência dá zero porque os dois lados têm o mesmo erro — 30 trocas corrigidas à mão.",
+   "onda6_sei.py partiu dois parágrafos no meio e separou endereços e 'Acesso em' das referências; reunidos à mão.",
+   "onda6_sei.py não guarda figuras: o fluxograma foi extraído à parte (extract_image com máscara)."
+  ],
+  "inconsistencias": [
+   "O item 2.3 cita anexo (formulário comprobatório, SEI 149076785) que não está no PDF publicado."
+  ]
+ },
+ {
+  "id": "R6-0328",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2022-GENFAPS-TESTE-DO-REFLEXO-VERMELHO.md",
+  "titulo_curto": "NT 1/2022 GENFAPS — Teste do Reflexo Vermelho por enfermeiros e médicos",
+  "linhas": 283,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-primaria-a-saude",
+   "atencao-materna-e-infantil",
+   "regulacao-do-acesso"
+  ],
+  "vigencia_fim_declarada": "2023-05-26",
+  "pdf_bytes": 140300,
+  "pdf_sha256": "a89facc4cc80b8ee0bf0cc96a729a01772dea38cb92339378e32e29a0a3a180e",
+  "palavras_pdf": 1845,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Oftalmologia (proposta aberta com R6-0201): R6-0328 (rastreamento ocular infantil pelo TRV, encaminhamento à oftalmologia) seria o segundo documento; ficou em saude-da-crianca-e-do-adolescente"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigência de 1 ano vencida em 26/05/2023: situacao 'vigente' com o vencimento anotado no status_documental, como nos precedentes da Onda 6 (NT 2/2021 GESNUT).",
+   "Tabela de periodicidade com células que ocupam três colunas: texto na primeira, demais vazias.",
+   "Seções numeradas marcadas com ### à mão."
+  ],
+  "erros": [
+   "onda6_sei.py não marcou os títulos numerados em negrito ('1. OBJETIVO') e leu a tabela sem grade como linhas soltas; colou um nome da lista de elaboradores à linha anterior na quebra de página. Corrigidos à mão."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0322",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2021-CATCP-ENCAMINHAMENTO-AMBULATORIOS-ENFERMAGEM-LESOES-COMPLEXAS.md",
+  "titulo_curto": "NT 2/2021 CATCP — critérios de encaminhamento aos ambulatórios de enfermagem em lesões complexas",
+  "linhas": 330,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": "2022-02-04",
+  "pdf_bytes": 94179,
+  "pdf_sha256": "f20e0e5d68acbc552454441f22d0f46bcc360c0bc41bf978fcc2174d16de51de",
+  "palavras_pdf": 2285,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Ligadura 'ti' exportada como '5' desfeita nos dois lados da conferência.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Cuidados com a pele e feridas — ver R6-0323"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigência 'até norma posterior ou no máximo 1 ano' vencida em 04/02/2022: situacao 'vigente' com o vencimento no status_documental (precedente da Onda 6).",
+   "Tabela de classificação de risco sem cabeçalho: primeira linha usada como cabeçalho Markdown, sem rótulos editoriais; parágrafos de célula com <br>.",
+   "Losango '♦' tratado como marcador de segundo nível ('  - ').",
+   "Referências que o original imprime no mesmo parágrafo (GUPTA/MALAGUTTI; SMS-RJ/SIBBALD) mantidas juntas."
+  ],
+  "erros": [
+   "wkhtmltopdf: ligadura 'ti' da Calibri exportada como '5' (32 ocorrências, inclusive no começo da palavra: '5po'); o onda6_sei.py não desfaz e a conferência dava zero com o erro nos dois lados; corrigido por pós-processamento.",
+   "onda6_sei.py não converte o marcador '♦' e leu as duas tabelas como linhas soltas; separou partes de item de lista e de referências.",
+   "Na fonte Calibri-Italic, a ligadura 'ti' saiu como o caractere de controle U+0019 ('elás\\u0019ca'); o extrator o manteve no .md e nem a conferência nem o --auditar o apontam (o \\w+ parte a palavra nos dois lados); trocado por 'ti'."
+  ],
+  "inconsistencias": [
+   "Manifesto: o mesmo arquivo (mesmo SHA-256) aparece também como R6-0619 (duplicata).",
+   "O texto remete à 'Nota Técnica N° 1/2020 de Pé Diabético' (é a NT 7/2020 GESAMB, R6-0324, transcrita neste lote) e a uma nota de critérios de encaminhamento em hanseníase, sem número, não localizada no acervo."
+  ]
+ },
+ {
+  "id": "R6-0324",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-7-2020-GESAMB-ENCAMINHAMENTO-PE-DIABETICO.md",
+  "titulo_curto": "NT 7/2020 GESAMB (NT 1/2020 de Pé Diabético) — critérios de encaminhamento de pacientes com pé diabético",
+  "linhas": 196,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "doencas-cronicas-nao-transmissiveis",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1612032,
+  "pdf_sha256": "4b15cca284381f93e28706af0fee662a78f3c902e2b68df63c8514430ff2ec39",
+  "palavras_pdf": 1243,
+  "faltando": 75,
+  "sobrando": 12,
+  "explicacao_diferencas": "PDF sem camada de texto (Microsoft Print to PDF com letras em contornos vetoriais): conferência contra o OCR bruto (tesseract -l por, 300 dpi). Diferenças = correções da revisão visual: 20 'e' (marcadores • lidos como letra e ruído), 6 'nº'→'n°', MMIN/MMID→MMII, as→às, 8 partes do endereço de conferência do SEI recompostas em 3 tokens com sublinhado, 38 palavras de ruído de selos, QR e brasão.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome do arquivo pelo número do SEI (NT 7/2020 GESAMB); o número interno 'NT 1/2020 de Pé Diabético – DASIS', usado pelo manifesto e pelo site, está no título e nas Observações.",
+   "Transcrição por OCR revisado linha a linha na imagem ampliada; status 'Conversão com OCR'.",
+   "Classificação de lesão (Vermelho a Azul) como lista numerada de segundo nível, como no original."
+  ],
+  "erros": [
+   "OCR leu marcadores '•' como 'e', 'MMII' como 'MMIN'/'MMID' e incluiu ruído dos selos SEI e do QR; corrigido na revisão visual."
+  ],
+  "inconsistencias": [
+   "Dois números na mesma nota: cabeçalho SEI 'Nota Técnica N.º 7/2020 - SES/SAIS/COASIS/DASIS/GESAMB' × título 'NOTA TÉCNICA Nº 1/2020 DE PÉ DIABÉTICO – DASIS/COASIS/SAIS/SES-DF'; o manifesto registra 'Nota Técnica nº 01/2020 - SES/SAIS/COASIS/DASIS/GESAMB' (mistura dos dois).",
+   "A conclusão cita a ficha de encaminhamento 'em anexo'; o PDF publicado não a traz.",
+   "Manifesto põe a nota na área 'Enfermagem'; a unidade emissora é a DASIS/GESAMB (atenção secundária), com a DIENF como coautora."
+  ]
+ },
+ {
+  "id": "R6-0321",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2024-GEON-ASSISTENCIA-ENFERMEIRO-RECEM-NASCIDO-CENTROS-OBSTETRICOS.md",
+  "titulo_curto": "NT 4/2024 GEON — assistência do enfermeiro ao recém-nascido nos centros obstétricos",
+  "linhas": 524,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "atencao-hospitalar",
+   "etica-e-exercicio-profissional"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 987344,
+  "pdf_sha256": "efc8bc38157be88e7029ccc35c6d3e59d946994ec4cb1adfb6bca281d7f82f33",
+  "palavras_pdf": 4187,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Chamadas de nota convertidas em ¹ ² contam como 'precoce1' etc. nos dois lados (NFKC).",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": [
+   "R6-0321, p. 8 — Anexo 2 (Material necessário para reanimação neonatal na sala de parto, SBP 2022): lista em duas colunas, ~330 palavras, imagem 528 × 775 px guardada em assets/NOTA-TECNICA-SESDF-4-2024-GEON-ASSISTENCIA-ENFERMEIRO-RECEM-NASCIDO-CENTROS-OBSTETRICOS/p008-figura-1.png"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Anexo 1 (fluxograma SBP, ~170 palavras) transcrito por leitura visual; Anexo 2 (~330 palavras, letra pequena) deixado como pendência da Trilha I, pelo limite de ~200 palavras.",
+   "Quadros de uma célula (1 a 4) mantidos como texto/lista; Quadro 05 montado como tabela.",
+   "Chamadas de nota sobrescritas convertidas em ¹ ² (regra 14 do §WORD)."
+  ],
+  "erros": [
+   "onda6_sei.py deixou as chamadas de nota sobrescritas como linhas soltas ('1', '2') e uma delas no meio da frase seguinte ('3) Tratamento 1 das complicações'); conferência dava 4 faltando/8 sobrando; corrigido.",
+   "onda6_sei.py não guarda figuras: as duas imagens dos anexos foram extraídas à parte."
+  ],
+  "inconsistencias": [
+   "Referências 1 e 3 idênticas no original.",
+   "Título do Anexo 1 no corpo ('RN> ou = 34 semanas') difere do título na imagem ('RN ≥34 semanas')."
+  ]
+ },
+ {
+  "id": "R6-0327",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2020-GENFAPS-CATETER-HIDROFILICO-CATETERISMO-VESICAL-INTERMITENTE.md",
+  "titulo_curto": "NT 8/2020 GENFAPS — atendimento de usuários com indicação de cateter hidrofílico (cateterismo vesical intermitente)",
+  "linhas": 624,
+  "temas": [
+   "atencao-ambulatorial-especializada",
+   "assistencia-farmaceutica",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": "2021-06-18",
+  "pdf_bytes": 423479,
+  "pdf_sha256": "a7bbf7f4b33239ad79236094eccc2c7860abf584ffc40b23c21dc87b65b2b6db",
+  "palavras_pdf": 4031,
+  "faltando": 4,
+  "sobrando": 0,
+  "explicacao_diferencas": "Cabeçalho da tabela da p. 2 ('Referência', 'Regiões de Saúde') gravado duas vezes no texto do PDF, na mesma posição (negrito por sobreposição); transcrito uma vez.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Saúde da pessoa com deficiência (proposta aberta com R6-0199): R6-0327 trata de usuários 'portadores de necessidades especiais' com bexiga neurogênica e lesão medular (CER II) e seria o segundo documento; ficou em atencao-ambulatorial-especializada"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigência de 1 ano vencida em 18/06/2021: 'vigente' com o vencimento no status_documental (precedente).",
+   "Anexo I (três fluxos BPMN, ~280 palavras) transcrito por leitura visual: é fluxograma legível, não formulário; grafias da figura mantidas.",
+   "Formulário do Anexo II é texto no PDF e foi transcrito como está.",
+   "Títulos numerados dos anexos rebaixados para ####."
+  ],
+  "erros": [
+   "Ligadura 'tí' exportada como 'ơ' (U+01A1) em 'conơnua' (2x); o extrator e o --auditar não a reconhecem; corrigida à mão.",
+   "onda6_sei.py leu as duas tabelas como linhas soltas e colou o cabeçalho duplicado ('ReferênciaReferência'); não marcou os subtítulos '3.1'… (sem ponto após o número)."
+  ],
+  "inconsistencias": [
+   "Cita o protocolo 'Atendimento ao Usuário com Necessidade de Cateterismo Vesical Intermitente' da SES-DF, que não está no acervo."
+  ]
+ },
+ {
+  "id": "R6-0325",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2023-COAPS-FORNECIMENTO-MEDICAMENTOS-MATERIAIS-USO-DOMICILIAR-APS.md",
+  "titulo_curto": "NT 6/2023 COAPS — fornecimento de medicamentos e materiais para uso domiciliar na APS",
+  "linhas": 409,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "assistencia-farmaceutica",
+   "atencao-domiciliar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 400907,
+  "pdf_sha256": "222edca9dfe348266907a70afc3d513dbe2345d715553fecaabbd3ac6150b984",
+  "palavras_pdf": 3400,
+  "faltando": 24,
+  "sobrando": 0,
+  "explicacao_diferencas": "Cabeçalho da tabela (8 palavras) reimpresso pelo navegador no alto das pp. 2, 3 e 4 (na p. 4 sobreposto à primeira linha); transcrito uma vez, tabela unida.",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "O 'anexo' R6-0326 é a NT 6/2021 GENFAPS inteira (documento independente): transcrita como obra própria (ver entrada R6-0326).",
+   "Par de edições gravado nos dois documentos: esta com edicao-posterior-de → NT 6/2021; a de 2021 com edicao-anterior-de → esta (as duas no grupo 4, nada a gravar pela coordenadora).",
+   "'Atualiza e substitui as orientações descritas na Nota Técnica … Circular n°30/2013' registrado como relação 'revoga' (alvo null); a coordenadora pode rebaixá-la para só o status_documental se o acervo reservar 'revoga' para o verbo 'revoga'.",
+   "Formulários dos Anexos I e II (imagens curtas, ~60 a 90 palavras cada) transcritos por leitura visual como lista de rótulos de campos."
+  ],
+  "erros": [
+   "onda6_sei.py leu a tabela de 4 páginas como linhas soltas e colou o cabeçalho reimpresso da p. 4 à primeira linha ('90814SES', 'POMADANome'); tabela refeita com find_tables() e a linha 90814 lida da imagem."
+  ],
+  "inconsistencias": [
+   "Manifesto/site: título 'Nota Técnica nº 06/2021 (Enfermagem)' para um PDF que é a NT 6/2023 - SES/SAIS/COAPS; o item duplicado R6-0621 a chama de 'NT 6/2023 - SES/SAIS/COASIS/DIENF/GENFAPS' (unidade errada).",
+   "O site publica a NT 6/2021 (edição anterior) como 'anexo' da de 2023."
+  ]
+ },
+ {
+  "id": "R6-0326",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2021-GENFAPS-FORNECIMENTO-MEDICAMENTOS-MATERIAIS-USO-DOMICILIAR-APS.md",
+  "titulo_curto": "NT 6/2021 GENFAPS — fornecimento de medicamentos e materiais para uso domiciliar na APS (edição anterior)",
+  "linhas": 332,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "assistencia-farmaceutica",
+   "atencao-domiciliar"
+  ],
+  "vigencia_fim_declarada": "2022-07-28",
+  "pdf_bytes": 98936,
+  "pdf_sha256": "47b10a98e58363f8f45f9a6f60c1ec96d89b50a4a7483a0a68e8caae6ec42ac4",
+  "palavras_pdf": 3214,
+  "faltando": 9,
+  "sobrando": 0,
+  "explicacao_diferencas": "Linha da tabela do código 35782 partida entre as pp. 1 e 2 e gravada nas duas páginas; transcrita uma vez (9 palavras da segunda impressão). Ligaduras ';' = ti (33) e 'd' = tí (1, 'condnuos') desfeitas nos dois lados da conferência.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "Registrado no manifesto como anexo do R6-0325, mas é documento independente (NT 6/2021 - SES/SAIS/COASIS/DIENF/GENFAPS): transcrito como obra própria; a coordenadora deve tratar o R6-0326 como obra no manifesto/índice."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Transcrito como obra própria (instrução: anexo que é documento independente).",
+   "Situação 'nao-verificada': vigência de 1 ano vencida e edição posterior (NT 6/2023 COAPS) sem revogação expressa (revogação tácita a confirmar, CONCEITOS.md).",
+   "Tabela montada pela grade de linhas horizontais desenhadas, porque find_tables() juntava várias linhas.",
+   "'Atualiza e substitui … Circular n°30/2013' registrado como 'revoga' (alvo null), como na edição de 2023."
+  ],
+  "erros": [
+   "wkhtmltopdf: ligadura 'ti' exportada como ';' (33) e 'tí' como 'd' (1); onda6_sei.py não desfaz; corrigido por pós-processamento e à mão.",
+   "find_tables() juntou dezenas de linhas da tabela numa célula; onda6_sei.py leu a tabela como linhas soltas e duplicou a linha partida 35782."
+  ],
+  "inconsistencias": [
+   "Os Anexos I e II citados no item 3.3 não estão no PDF publicado (os formulários equivalentes estão nos anexos da NT 6/2023).",
+   "Fonte da tabela 'Sistema Alphalink' × 'Alphalinc' no texto."
+  ]
+ },
+ {
+  "id": "R6-0337",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-7-2023-DIASF-MONITORAMENTO-SERICO-VANCOMICINA.md",
+  "titulo_curto": "NT 7/2023 DIASF — coleta, dosagem e avaliação de níveis séricos de vancomicina (vancocinemia), com 3 fluxogramas",
+  "linhas": 632,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "assistencia-farmaceutica",
+   "apoio-diagnostico",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 2702434,
+  "pdf_sha256": "5f54d63ab26a1f581c620dbf04e4a801675193426376234342afcefbdf83fc78",
+  "palavras_pdf": 4991,
+  "faltando": 0,
+  "sobrando": 17,
+  "explicacao_diferencas": "Sobram os títulos editoriais dos três anexos publicados à parte (R6-0338 a R6-0340), tirados do site ('Anexo — Fluxograma Vancocinemia no adulto' etc.), que não estão no PDF da nota.",
+  "figuras_guardadas": 6,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Anexos R6-0338 a R6-0340 (imagens .bin) são os fluxogramas dos Apêndices A, C e B com cabeçalho institucional: entram no fim sob '### Anexo — <título do site>', com imagem guardada e texto da figura remetendo ao apêndice (única diferença de texto anotada).",
+   "Fluxogramas dos Apêndices A a C (~250 a 330 palavras cada, doses relidas contra a imagem) transcritos por leitura visual; imagens com transparência achatadas sobre fundo branco (setas pretas ficavam invisíveis).",
+   "Títulos de tabela como parágrafo acima; linhas de nota de largura total como parágrafos abaixo; Tabela 8 em duas tabelas (linha 'Reintrodução' no meio); fórmula em fração transcrita com '/' e '='.",
+   "Tabelas 1 e 2 (quadros de uma coluna) mantidas como parágrafos/lista."
+  ],
+  "erros": [
+   "onda6_sei.py leu as Tabelas 3 a 11 como linhas soltas; não marcou '1. OBJETIVOS:'; partiu '400.' em parágrafo próprio; colou dois nomes de elaboradores na quebra de página. Corrigidos à mão.",
+   "Imagens PNG com máscara de transparência: aplicada a máscara, o fundo fica transparente/preto e as setas pretas somem; achatadas sobre branco."
+  ],
+  "inconsistencias": [
+   "Sigla 'ISDA' no texto × 'IDSA' na lista de siglas.",
+   "Unidade 'mg/mL' na regra de reintrodução (NSV maior que 30 mg/mL) × 'mg/L' no resto do documento.",
+   "Anexo R6-0340 (adulto em diálise) difere do Apêndice B numa caixa ('Nível sérico superior a 30mg/L…' × 'Superior a 30mg/L…').",
+   "Manifesto classifica a nota na área 'Exames'; a unidade emissora é a Diretoria de Assistência Farmacêutica."
+  ]
+ }
+]

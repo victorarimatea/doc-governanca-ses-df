@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-06 (revisão semanal: 4 resoluções do CFM e 2 RDCs da ANVISA da Onda 7; 8 resoluções do CFM revistas)
-**Total de arquivos:** 443 (398 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-07 (Onda 6: 50 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 493 (448 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -266,7 +266,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (219 documentos)
+## 10-protocolos-e-notas-tecnicas/ (269 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -491,6 +491,56 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `PROTOCOLO-SESDF-2024-PREVENCAO-TRATAMENTO-SOBREPESO-OBESIDADE.md` | Prevenção e tratamento clínico do sobrepeso e da obesidade (maiores de 18 anos) | ~1383 |
 | `PROTOCOLO-SESDF-2024-TRATAMENTO-ANTIMICROBIANO-GRAM-NEGATIVOS-MULTIRRESISTENTES.md` | Tratamento antimicrobiano contra bactérias gram-negativas multirresistentes | ~815 |
 | `PROTOCOLO-SESDF-2024-TRATAMENTO-MELANOMA-CUTANEO-INVASIVO.md` | Tratamento do melanoma cutâneo invasivo | ~496 |
+| `MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-DOMICILIAR-TERRITORIAL.md` | POP (1) — Como fazer um cadastro no e-SUS APS: cadastro domiciliar e territorial (CDS) | ~143 |
+| `MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-INDIVIDUAL.md` | POP (2) — Como fazer um cadastro no e-SUS APS: cadastro individual (CDS) | ~207 |
+| `MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-RAPIDO-CIDADAO.md` | POP (3) — Como fazer um cadastro no e-SUS APS: cadastro rápido pelo módulo Cidadão | ~210 |
+| `NOTA-TECNICA-SESDF-1-2019-DUAEC-ENCAMINHAMENTO-CPRE.md` | NT 1/2019 DUAEC — critérios de encaminhamento para CPRE | ~341 |
+| `NOTA-TECNICA-SESDF-1-2019-GESINT-ENCAMINHAMENTO-AMBULATORIO-EGRESSOS-CLINICA-MEDICA.md` | NT 1/2019 GESINT — encaminhamento ao ambulatório de egressos de internação em clínica médica | ~173 |
+| `NOTA-TECNICA-SESDF-1-2020-CATCP-LIBERACAO-CODIGOS-CURATIVOS-APS.md` | NT 1/2020 CATCP — liberação de códigos de curativos para a APS | ~218 |
+| `NOTA-TECNICA-SESDF-1-2022-GENFAPS-TESTE-DO-REFLEXO-VERMELHO.md` | NT 1/2022 GENFAPS — Teste do Reflexo Vermelho por enfermeiros e médicos | ~284 |
+| `NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC.md` | Compartilhamento do cuidado APS → ambulatórios MACC de hipertensão e diabetes (NT 1/2022 GESAMB), com o anexo de quadros (R6-0301) | ~606 |
+| `NOTA-TECNICA-SESDF-1-2023-DASIS-ENCAMINHAMENTO-ESPIROMETRIA-PEDIATRICA.md` | Espirometria na faixa etária pediátrica — critérios de encaminhamento e prioridade (NT 1/2023 DASIS) | ~393 |
+| `NOTA-TECNICA-SESDF-1-2023-GESCIR-ENCAMINHAMENTO-CIRURGIAS-VENOSAS.md` | NT nº 1 (Cirurgia Vascular) GESCIR — encaminhamento para cirurgias venosas (edição posterior da NT 7/2021) | ~297 |
+| `NOTA-TECNICA-SESDF-1-2024-CATC-COLONOSCOPIA-COM-ANESTESIA.md` | NT 1/2024 CATC — regulação de colonoscopia com anestesia | ~345 |
+| `NOTA-TECNICA-SESDF-1-2024-DASIS-TRATAMENTO-OBESIDADE-LIRAGLUTIDA.md` | Tratamento da obesidade com liraglutida (NT 1/2024 DASIS) | ~387 |
+| `NOTA-TECNICA-SESDF-1-2024-GEDIAG-REGULACAO-CLASSIFICACAO-RISCO-PET-CT.md` | NT 1/2024 GEDIAG — critérios de regulação e classificação de risco para PET-CT | ~643 |
+| `NOTA-TECNICA-SESDF-12-2022-DASIS-PEP-HIV-HEPATITES-IST-REDE-DE-SAUDE.md` | NT 12/2022 DASIS — organização da rede do DF para a profilaxia pós-exposição (PEP) ao HIV, hepatites virais e IST (com os Anexos 1 a 8) | ~784 |
+| `NOTA-TECNICA-SESDF-12-2024-GENFAPS-POLIHEXANIDA-PHMB-LIMPEZA-DE-LESOES.md` | NT 12/2024 GENFAPS — liberação e uso da solução de polihexanida (PHMB) para limpeza de lesões | ~236 |
+| `NOTA-TECNICA-SESDF-13-2023-DUAEC-ESTERILIZACAO-CIRURGICA-LAQUEADURA-VASECTOMIA.md` | NT 13/2023 DUAEC — fluxo de regulação de laqueadura tubária e vasectomia, com Anexos I–III (R6-0285 a R6-0287) | ~931 |
+| `NOTA-TECNICA-SESDF-16-2023-GEDIAG-VALORES-CRITICOS-EXAMES-LABORATORIAIS.md` | NT 16/2023 GEDIAG — comunicação de valores críticos de exames laboratoriais | ~358 |
+| `NOTA-TECNICA-SESDF-2-2019-DUAEC-ENCAMINHAMENTO-ECOENDOSCOPIA.md` | NT 2/2019 DUAEC — critérios de encaminhamento para ecoendoscopia | ~393 |
+| `NOTA-TECNICA-SESDF-2-2021-CATCP-ENCAMINHAMENTO-AMBULATORIOS-ENFERMAGEM-LESOES-COMPLEXAS.md` | NT 2/2021 CATCP — critérios de encaminhamento aos ambulatórios de enfermagem em lesões complexas | ~331 |
+| `NOTA-TECNICA-SESDF-2-2023-GESCIR-DIAGNOSTICO-TROMBOSE-VENOSA-PROFUNDA.md` | NT nº 2 (Cirurgia Vascular) GESCIR — fluxograma diagnóstico e tratamento da TVP | ~338 |
+| `NOTA-TECNICA-SESDF-22-2018-DASIS-ENCAMINHAMENTO-DERMATOLOGIA-GERAL.md` | Dermatologia geral — critérios de encaminhamento (NT 22/2018 DASIS) | ~373 |
+| `NOTA-TECNICA-SESDF-23-2019-GESAMB-ENCAMINHAMENTO-GASTROENTEROLOGIA-ADULTO.md` | Gastroenterologia no adulto — critérios de encaminhamento (NT 23/2019 GESAMB) | ~284 |
+| `NOTA-TECNICA-SESDF-3-2018-DASIS-ENCAMINHAMENTO-DENSITOMETRIA-OSSEA.md` | Densitometria óssea — critérios de encaminhamento (NT 3/2018 DASIS) | ~232 |
+| `NOTA-TECNICA-SESDF-3-2019-DUAEC-ENCAMINHAMENTO-ENDOSCOPIA-RESPIRATORIA.md` | NT 3/2019 DUAEC — critérios de encaminhamento para endoscopia respiratória | ~375 |
+| `NOTA-TECNICA-SESDF-3-2019-GEDIAG-ENCAMINHAMENTO-RADIOLOGIA-DIAGNOSTICO-POR-IMAGEM.md` | NT 3/2019 GEDIAG — carteira de serviços e critérios de encaminhamento para radiologia e diagnóstico por imagem | ~586 |
+| `NOTA-TECNICA-SESDF-3-2022-GASFURE-ATENDIMENTO-IAM-COM-SUPRA-ST.md` | NT 3/2022 GASFURE — fluxograma de atendimento ao IAM com supra de ST (Projeto SPRINT), com anexo de 2025 (R6-0296) | ~427 |
+| `NOTA-TECNICA-SESDF-3-2023-GESCIR-ENCAMINHAMENTO-CONSULTA-VASCULAR-VENOSO-LINFATICO.md` | NT 3/2023 GESCIR — encaminhamento à consulta em cirurgia vascular venoso/linfático (obra própria; listada como anexo do R6-0307) | ~450 |
+| `NOTA-TECNICA-SESDF-30-2019-GESAMB-ENCAMINHAMENTO-HEPATOLOGIA-ADULTO.md` | Hepatologia no adulto — critérios de encaminhamento (NT 30/2019 GESAMB) | ~364 |
+| `NOTA-TECNICA-SESDF-30-2023-DASIS-ENCAMINHAMENTO-SUBESPECIALIDADES-CARDIOLOGICAS.md` | Ambulatórios de subespecialidades cardiológicas — critérios de encaminhamento e classificação de risco (NT 30/2023 DASIS) | ~384 |
+| `NOTA-TECNICA-SESDF-4-2018-DASIS-ENCAMINHAMENTO-CARDIOLOGIA.md` | Cardiologia — critérios de encaminhamento ambulatorial (NT 4/2018 DASIS) | ~492 |
+| `NOTA-TECNICA-SESDF-4-2019-DUAEC-ENCAMINHAMENTO-ENDOSCOPIA-DIGESTIVA-ALTA.md` | NT 4/2019 DUAEC — critérios de encaminhamento para endoscopia digestiva alta | ~417 |
+| `NOTA-TECNICA-SESDF-4-2023-GESCIR-ENCAMINHAMENTO-CONSULTA-DOENCAS-ARTERIAIS.md` | NT nº 4 (Cirurgia Vascular) GESCIR — encaminhamento à consulta em doenças arteriais | ~368 |
+| `NOTA-TECNICA-SESDF-4-2024-DASIS-ENCAMINHAMENTO-LEISHMANIOSE-TEGUMENTAR.md` | Leishmaniose tegumentar no ambulatório de Dermatologia do HUB — encaminhamento (NT 4/2024 DASIS) | ~217 |
+| `NOTA-TECNICA-SESDF-4-2024-GEON-ASSISTENCIA-ENFERMEIRO-RECEM-NASCIDO-CENTROS-OBSTETRICOS.md` | NT 4/2024 GEON — assistência do enfermeiro ao recém-nascido nos centros obstétricos | ~525 |
+| `NOTA-TECNICA-SESDF-6-2020-COASIS-CLASSIFICACAO-RISCO-EEG.md` | NT 6/2020 COASIS — critérios de classificação de risco para agendamento de EEG (OCR) | ~172 |
+| `NOTA-TECNICA-SESDF-6-2020-GESCIR-ACESSO-VASCULAR-URGENCIA-HEMODIALISE.md` | NT 6/2020 GESCIR — acesso vascular de urgência para hemodiálise (obra própria; listada como anexo do R6-0309) | ~279 |
+| `NOTA-TECNICA-SESDF-6-2021-COASIS-ENCAMINHAMENTO-CENTRO-ESPECIALIZADO-SAUDE-MULHER.md` | Centro Especializado de Saúde da Mulher (CESMU) — encaminhamento (NT 6/2021 COASIS) | ~416 |
+| `NOTA-TECNICA-SESDF-6-2021-GENFAPS-FORNECIMENTO-MEDICAMENTOS-MATERIAIS-USO-DOMICILIAR-APS.md` | NT 6/2021 GENFAPS — fornecimento de medicamentos e materiais para uso domiciliar na APS (edição anterior) | ~333 |
+| `NOTA-TECNICA-SESDF-6-2022-COAPS-MIGRACAO-E-SUS-APS-SERVIDOR-CENTRAL.md` | NT 6/2022 COAPS (Nota Técnica Conjunta 2022 COAPS/CTINF/SUPLANS) — migração do e-SUS APS para o servidor central | ~289 |
+| `NOTA-TECNICA-SESDF-6-2023-COAPS-FORNECIMENTO-MEDICAMENTOS-MATERIAIS-USO-DOMICILIAR-APS.md` | NT 6/2023 COAPS — fornecimento de medicamentos e materiais para uso domiciliar na APS | ~410 |
+| `NOTA-TECNICA-SESDF-6-2023-GESCIR-ENCAMINHAMENTO-PROCEDIMENTOS-ENDOVASCULARES.md` | NT 6 (Cirurgia Vascular) GESCIR — encaminhamento para procedimentos endovasculares, com anexo do fluxo HUB–SES-DF (R6-0310) | ~506 |
+| `NOTA-TECNICA-SESDF-6-2025-GEDIAG-CRITERIOS-ACESSO-EXAMES-CINTILOGRAFIA.md` | NT 6/2025 GEDIAG — critérios de acesso aos exames de cintilografia | ~1266 |
+| `NOTA-TECNICA-SESDF-7-2020-GESAMB-ENCAMINHAMENTO-PE-DIABETICO.md` | NT 7/2020 GESAMB (NT 1/2020 de Pé Diabético) — critérios de encaminhamento de pacientes com pé diabético | ~197 |
+| `NOTA-TECNICA-SESDF-7-2021-GESCIR-ENCAMINHAMENTO-CIRURGIAS-VENOSAS.md` | NT 7/2021 GESCIR — encaminhamento para cirurgias venosas (PDF digitalizado, sem título no site; edição anterior da NT nº 1 de 2023) | ~276 |
+| `NOTA-TECNICA-SESDF-7-2023-DIASF-MONITORAMENTO-SERICO-VANCOMICINA.md` | NT 7/2023 DIASF — coleta, dosagem e avaliação de níveis séricos de vancomicina (vancocinemia), com 3 fluxogramas | ~633 |
+| `NOTA-TECNICA-SESDF-8-2018-COAPS-CALCULO-COBERTURA-ESTRATEGIA-SAUDE-DA-FAMILIA.md` | NT 8/2018 COAPS — método de cálculo da cobertura populacional estimada pelas equipes de Saúde da Família (com o Anexo 1, ficha do indicador) | ~234 |
+| `NOTA-TECNICA-SESDF-8-2020-GENFAPS-CATETER-HIDROFILICO-CATETERISMO-VESICAL-INTERMITENTE.md` | NT 8/2020 GENFAPS — atendimento de usuários com indicação de cateter hidrofílico (cateterismo vesical intermitente) | ~625 |
+| `NOTA-TECNICA-SESDF-8-2022-COAPS-AMPLIACAO-CADASTRAMENTO-USUARIOS-APS.md` | NT 8/2022 COAPS — plano para ampliação do cadastramento dos usuários da APS | ~292 |
+| `NOTA-TECNICA-SESDF-9-2019-GESAMB-ENCAMINHAMENTO-GENETICA.md` | Genética médica — critérios de encaminhamento (NT 9/2019 GESAMB) | ~560 |
+| `NOTA-TECNICA-SESDF-9-2022-COAPS-NIVEIS-DE-RESPOSTA-APS-COVID-19.md` | NT 9/2022 COAPS — níveis de resposta da APS no contexto da COVID-19 | ~483 |
 
 ---
 

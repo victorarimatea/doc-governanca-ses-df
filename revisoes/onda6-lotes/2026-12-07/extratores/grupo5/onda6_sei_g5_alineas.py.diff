@@ -1,0 +1,35 @@
+--- ferramentas/onda6_sei.py
++++ grupo5/onda6_sei_g5_alineas.py
+@@ -171,6 +171,9 @@
+             is_bullet = nivel > 0 or any(ln['y0'] - 1 <= (b.y0 + b.y1) / 2 <= ln['y1'] + 1 and b.x1 <= ln['x0'] + 1 and ln['x0'] - b.x1 < 120
+                             for b in bys)
+             num = NUM.match(t + ' ')
++            # (cópia g5, 07/12/2026) alínea "a. ", "b. " no começo da linha abre parágrafo (listas
++            # do HTML do SEI com entrelinha simples, que o extrator juntava num parágrafo só)
++            alinea = re.match(r'^[a-z]\.\s', t) is not None
+             centered = ln['x0'] > left + 80 and (ln['x1'] < right - 40)
+             heading = None
+             if num and ln['bold_tail'] and len(ln['spans']) > 1:
+@@ -183,8 +186,8 @@
+                     new = True
+                 else:
+                     last = paras[-1]['text']
+-                    new = bool(num or is_bullet or heading or centered or re.search(r'[.:;]$', last) or paras[-1]['kind'] == 'h')
+-                    if continua(paras, t, num, is_bullet, heading):
++                    new = bool(num or alinea or is_bullet or heading or centered or re.search(r'[.:;]$', last) or paras[-1]['kind'] == 'h')
++                    if not alinea and continua(paras, t, num, is_bullet, heading):
+                         new = False  # parágrafo partido na quebra de página (v1.66.0)
+             else:
+                 gap = ln['y0'] - prev['y1']
+@@ -192,9 +195,9 @@
+                 same_block = abs(ln['x0'] - prev['x0']) <= 0.3
+                 centered_break = centered and not same_block
+                 short_end = prev['x1'] < right - 60 and re.search(r'[:.;]$', prev['text'])
+-                new = (gap > 3 or same_row or short_end or bool(num) or is_bullet or centered_break or heading is not None
++                new = (gap > 3 or same_row or short_end or bool(num) or alinea or is_bullet or centered_break or heading is not None
+                        or paras[-1]['kind'] == 'h' or (paras[-1].get('centered') and not same_block))
+-                if new and not same_row and same_block and continua(paras, t, num, is_bullet, heading):
++                if new and not same_row and same_block and not alinea and continua(paras, t, num, is_bullet, heading):
+                     new = False  # mesma margem, começa por minúscula e o anterior não fechou a frase (v1.66.0)
+             if new and same_row_num(paras, prev, ln, t):
+                 paras[-1]['text'] += ' ' + t; prev = ln; continue

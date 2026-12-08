@@ -1,0 +1,483 @@
+[
+ {
+  "id": "R6-0341",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2018-DASIS-ENCAMINHAMENTO-DENSITOMETRIA-OSSEA.md",
+  "titulo_curto": "Densitometria óssea — critérios de encaminhamento (NT 3/2018 DASIS)",
+  "linhas": 231,
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 229048,
+  "pdf_sha256": "cf85850e6b38c16e993e82efcda9430d67057cd4a2ff666dd7b3cc7c1e48f18b",
+  "palavras_pdf": 1311,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença.",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Partes \"DO OBJETIVO\" etc. com ### e itens 3 e 4 (em negrito) com ####, como nas notas DASIS de 2018 já publicadas.",
+   "Marcador \"·\" (caractere) convertido em \"- \"; faixas de periodicidade recuadas como segundo nível.",
+   "Chamadas de nota [1] e [2] mantidas como no SEI."
+  ],
+  "erros": [
+   "Extrator colou duas faixas de periodicidade numa linha e \"Referências adicionais:\" na linha da assinatura; separados à mão.",
+   "O caractere \"·\" (ponto médio) como marcador não é convertido pelo onda6_sei.py nem acusado pelo --auditar."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0317",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2024-DASIS-ENCAMINHAMENTO-LEISHMANIOSE-TEGUMENTAR.md",
+  "titulo_curto": "Leishmaniose tegumentar no ambulatório de Dermatologia do HUB — encaminhamento (NT 4/2024 DASIS)",
+  "linhas": 216,
+  "temas": [
+   "regulacao-do-acesso",
+   "doencas-infecciosas-e-transmissiveis",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 187220,
+  "pdf_sha256": "bd4b6c892d9acfb6c894eb7698c3b18d9032b72e840cd4ad3b3a3f6625dc6700",
+  "palavras_pdf": 1593,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença.",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tabela do item 5.1 montada à mão.",
+   "Tema doencas-infecciosas-e-transmissiveis como segundo tema (taxonomia v2.2)."
+  ],
+  "erros": [
+   "Espaços de largura zero (U+200B) no fim de três títulos não foram retirados pelo extrator; retirados à mão."
+  ],
+  "inconsistencias": [
+   "Linha de modelo \"Vocativo do Destinatário,\" deixada no documento do SEI."
+  ]
+ },
+ {
+  "id": "R6-0347",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-23-2019-GESAMB-ENCAMINHAMENTO-GASTROENTEROLOGIA-ADULTO.md",
+  "titulo_curto": "Gastroenterologia no adulto — critérios de encaminhamento (NT 23/2019 GESAMB)",
+  "linhas": 283,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 104078,
+  "pdf_sha256": "c9e44ee5c507d84eb3718e1f686f531f1a81ab190c9802feb86d082af0de36c6",
+  "palavras_pdf": 1440,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença.",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Segundo nível da lista do item 3 pela posição dos marcadores desenhados."
+  ],
+  "erros": [
+   "Número da nota e data na mesma linha; título em duas linhas — corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "Bloco de assinatura nomeia Elissandro Noronha dos Santos (COAPS), mas a assinatura eletrônica é de Sergio Lima Goncalves, substituto.",
+   "Critérios repetidos no original (item 5 e itens 6/7)."
+  ]
+ },
+ {
+  "id": "R6-0346",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-30-2019-GESAMB-ENCAMINHAMENTO-HEPATOLOGIA-ADULTO.md",
+  "titulo_curto": "Hepatologia no adulto — critérios de encaminhamento (NT 30/2019 GESAMB)",
+  "linhas": 363,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "ist-hiv-e-hepatites-virais"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 169115,
+  "pdf_sha256": "b15917af74f6bf5cf8d5448b4f74f401413643d1c7dcd4caebf6e3d09b9c6402",
+  "palavras_pdf": 1598,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença; o texto lido das duas imagens (fórmula de Maddrey e tabela de Child-Pugh) sai da conferência, como manda a skill.",
+  "figuras_guardadas": [
+   "assets/NOTA-TECNICA-SESDF-30-2019-GESAMB-ENCAMINHAMENTO-HEPATOLOGIA-ADULTO/p002-figura-1.png",
+   "assets/NOTA-TECNICA-SESDF-30-2019-GESAMB-ENCAMINHAMENTO-HEPATOLOGIA-ADULTO/p004-tabela-1.png"
+  ],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Duas imagens com informação guardadas e transcritas por leitura visual (fórmula de Maddrey; tabela de Child-Pugh em inglês). Status \"Conversão Revisada\".",
+   "Tema ist-hiv-e-hepatites-virais como terceiro tema (hepatites virais são um dos motivos)."
+  ],
+  "erros": [
+   "O onda6_sei.py não guarda imagens nem deixa marcador para figuras com informação nos PDFs do SEI; guardadas e marcadas à mão.",
+   "Título do item 8 partido e título do item 9 colado à linha seguinte; corrigidos."
+  ],
+  "inconsistencias": [
+   "Critérios dizem \"encaminhamento para Gastroenterologia\" numa nota de Hepatologia.",
+   "Mesma divergência de assinatura da NT 23/2019 (COAPS)."
+  ]
+ },
+ {
+  "id": "R6-0342",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-DASIS-ENCAMINHAMENTO-ESPIROMETRIA-PEDIATRICA.md",
+  "titulo_curto": "Espirometria na faixa etária pediátrica — critérios de encaminhamento e prioridade (NT 1/2023 DASIS)",
+  "linhas": 392,
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": "2024-01-20",
+  "pdf_bytes": 290046,
+  "pdf_sha256": "81e8c54152c402957891dfdeb13bcfccb7f88789456736be8a9e99913f3d5fdc",
+  "palavras_pdf": 2366,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença.",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tabela do Anexo I (3 páginas, dois blocos) montada à mão numa só tabela; grupo mesclado só na primeira linha de cada bloco.",
+   "Vigência de 1 ano vencida: situação vigente com o vencimento no status_documental (convenção da v1.71.x)."
+  ],
+  "erros": [
+   "Tabela do anexo lida célula a célula pelo extrator; títulos partidos em 5 subitens."
+  ],
+  "inconsistencias": [
+   "Célula de CID da Fibrose Cística cortada na borda da página (\"E 8\") no próprio PDF.",
+   "Referência de Pellegrino et al. incompleta no original."
+  ]
+ },
+ {
+  "id": "R6-0316",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-22-2018-DASIS-ENCAMINHAMENTO-DERMATOLOGIA-GERAL.md",
+  "titulo_curto": "Dermatologia geral — critérios de encaminhamento (NT 22/2018 DASIS)",
+  "linhas": 372,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 158396,
+  "pdf_sha256": "c124d78e0fdd9fb99122e21765f517fba5437e0411a61994c10054b68b58918f",
+  "palavras_pdf": 2121,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença, com as ligaduras \"ơ\" e \"ƫ\" desfeitas nos dois lados.",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Alíneas a. a e. em linhas próprias (itens 12 a 14) separadas em parágrafos; as escritas na mesma linha do item ficaram como estão."
+  ],
+  "erros": [
+   "Ligaduras da fonte do SEI \"ơ\" (= tí) e \"ƫ\" (= tti) que o onda6_sei.py não desfaz: corrigidas à mão no .md e normalizadas também no texto do PDF na conferência.",
+   "Extrator juntou na ordem inversa a data e o número da nota."
+  ],
+  "inconsistencias": [
+   "Bloco de assinatura nomeia Coordenador da COASIS, Coordenadora da COAPS e Subsecretária, mas eles não assinaram eletronicamente; assinou um assessor técnico."
+  ]
+ },
+ {
+  "id": "R6-0318",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2024-DASIS-TRATAMENTO-OBESIDADE-LIRAGLUTIDA.md",
+  "titulo_curto": "Tratamento da obesidade com liraglutida (NT 1/2024 DASIS)",
+  "linhas": 386,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "assistencia-farmaceutica",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 338465,
+  "pdf_sha256": "4fba20d19a46d7ca2b0b6987f9a65e699b1854ad92d7740b350ff986fb9199b5",
+  "palavras_pdf": 2934,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença.",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigência \"contínua até a publicação do Protocolo de Tratamento da Obesidade com a Liraglutida\": marcada exaurida, fim 2024-11-07 (DODF nº 214 da Portaria SES-DF nº 509/2024, protocolo já no acervo como PROTOCOLO-SESDF-2024-OBESIDADE-LIRAGLUTIDA). Sem relação formal no YAML (a nota não é edição do protocolo); a coordenadora pode decidir se cabe relação entre os dois.",
+   "Temas: doencas-cronicas-nao-transmissiveis, assistencia-farmaceutica, atencao-ambulatorial-especializada (não é nota de encaminhamento).",
+   "Superscrito de Kg/m² gravado como <sup>2</sup>."
+  ],
+  "erros": [
+   "Extrator não marcou como título os itens 1 a 9 (número e título separados por tabulação larga).",
+   "Tabelas 1 e 2 lidas célula a célula; montadas à mão."
+  ],
+  "inconsistencias": [
+   "Tabela 2 traz a faixa de obesidade grau II como \"30-39,9\", sobreposta à de grau I (\"30-34,9\")."
+  ]
+ },
+ {
+  "id": "R6-0348",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-9-2019-GESAMB-ENCAMINHAMENTO-GENETICA.md",
+  "titulo_curto": "Genética médica — critérios de encaminhamento (NT 9/2019 GESAMB)",
+  "linhas": 559,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 214707,
+  "pdf_sha256": "a2799f636ec28bd9629d83d3179da7dde61a555256c73c5bcb9416504ea21ff2",
+  "palavras_pdf": 2902,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença, com a ligadura \"ơ\" desfeita nos dois lados.",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Doenças raras e genética médica não têm tema próprio na taxonomia; usados regulacao-do-acesso, atencao-ambulatorial-especializada e saude-da-crianca-e-do-adolescente. Proposta: tema \"doencas-raras-e-genetica\" (decisão do Victor)."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Três níveis de título (### partes, #### pilares, ##### motivos).",
+   "Hífens digitados no texto como marcador de lista mantidos como itens \"- \" de primeiro nível."
+  ],
+  "erros": [
+   "Ligaduras da fonte do SEI \"ơ\" (= tí) e \"ƫ\" (= tti) que o onda6_sei.py não desfaz: corrigidas à mão no .md e normalizadas também no texto do PDF na conferência.",
+   "Linha justificada partida em quatro parágrafos pelo extrator (espaços largos); unida."
+  ],
+  "inconsistencias": [
+   "Conclusão anuncia protocolo de \"Pneumologia no Adulto\" (cópia de outra nota).",
+   "A última assinatura é da RTD de Gastroenterologia, depois do \"Autorizo. Divulgue-se.\"",
+   "Elaboradora \"Maria Terezinha\" × assinatura \"MARIA TERESINHA\"."
+  ]
+ },
+ {
+  "id": "R6-0294",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-30-2023-DASIS-ENCAMINHAMENTO-SUBESPECIALIDADES-CARDIOLOGICAS.md",
+  "titulo_curto": "Ambulatórios de subespecialidades cardiológicas — critérios de encaminhamento e classificação de risco (NT 30/2023 DASIS)",
+  "linhas": 383,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "doencas-cronicas-nao-transmissiveis"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 358913,
+  "pdf_sha256": "024d2c1f30c91d68d2743d0cc10ee3d6046f038d1bb43c3de6efba969b5838c7",
+  "palavras_pdf": 2850,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença.",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Quadros da parte V (CID-10 e CLASSIFICAÇÃO | PARÂMETROS) refeitos pela grade de find_tables(), com o texto de cada célula montado por linhas visuais (cópia de trabalho do método em /home/claude/onda6/g3/tab/celulas.py, sem alterar extrator do repositório).",
+   "Quadro do item 5, partido entre as páginas 4 e 5, unido.",
+   "Mesmo arquivo de R6-0551 (duplicata no manifesto), citado nas Observações.",
+   "Tema doencas-cronicas-nao-transmissiveis como terceiro tema (doenças cardiovasculares)."
+  ],
+  "erros": [
+   "Extrator lia os quadros de classificação linha a linha, misturando colunas (comum nas notas de classificação de risco do SEI).",
+   "Dois itens de lista colados ao anterior; número do processo colado à linha do sítio."
+  ],
+  "inconsistencias": [
+   "Item 9 da parte V intitulado \"CIRURGIA CARDÍACA ELETIVO\" e a parte IV \"ELETIVA\"; não há quadro de classificação para \"Cirurgia Cardíaca Internado\".",
+   "Linha VERDE do item 7 repete o primeiro critério AMARELO."
+  ]
+ },
+ {
+  "id": "R6-0298",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2021-COASIS-ENCAMINHAMENTO-CENTRO-ESPECIALIZADO-SAUDE-MULHER.md",
+  "titulo_curto": "Centro Especializado de Saúde da Mulher (CESMU) — encaminhamento (NT 6/2021 COASIS)",
+  "linhas": 415,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-da-mulher",
+   "atencao-oncologica"
+  ],
+  "vigencia_fim_declarada": "2022-09-08",
+  "pdf_bytes": 175565,
+  "pdf_sha256": "1b84585b238c38d53a689719a9396f9909e0a2030d9e741b4b064a73a89c933d",
+  "palavras_pdf": 3126,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença, sem as 88 palavras do rodapé do SEI \"… / pg. N\" (8 páginas) e com as ligaduras do wkhtmltopdf desfeitas nos dois lados; o texto lido do fluxograma sai da conferência.",
+  "figuras_guardadas": [
+   "assets/NOTA-TECNICA-SESDF-6-2021-COASIS-ENCAMINHAMENTO-CENTRO-ESPECIALIZADO-SAUDE-MULHER/p005-figura-1.png"
+  ],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Ligaduras do wkhtmltopdf desfeitas à mão (\"2\" = ti, U+0013 = ti, \"I\" = fí), conferidas na página; regra em /home/claude/onda6/g3/fixlig.py, aplicada também ao PDF na conferência.",
+   "Fluxograma da p. 5 guardado (PNG com máscara) e transcrito por leitura visual; status \"Conversão Revisada\".",
+   "Vigência de 1 ano vencida: vigente com o vencimento no status_documental.",
+   "Mesmo arquivo de R6-0385 (duplicata, seção Mastologia)."
+  ],
+  "erros": [
+   "O onda6_sei.py não retira o rodapé \"Nota Técnica N (id) SEI processo / pg. N\" dos PDFs do wkhtmltopdf e o cola ao texto; retirado à mão, parágrafos reunidos.",
+   "O onda6_sei.py não desfaz as ligaduras do wkhtmltopdf gravadas como algarismo (\"2\"), \"I\" e U+0013."
+  ],
+  "inconsistencias": [
+   "Bloco de assinaturas do SEI só com cargos, sem nomes.",
+   "Link \"(clique aqui para acessar)\" sem endereço no PDF."
+  ]
+ },
+ {
+  "id": "R6-0297",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2018-DASIS-ENCAMINHAMENTO-CARDIOLOGIA.md",
+  "titulo_curto": "Cardiologia — critérios de encaminhamento ambulatorial (NT 4/2018 DASIS)",
+  "linhas": 491,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "doencas-cronicas-nao-transmissiveis"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 314500,
+  "pdf_sha256": "2dcc2dd2de22e0022c9dfa848eebad07b6b6fac4ed8452ccd96c686e92229ffd",
+  "palavras_pdf": 3080,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença.",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Quadros 1 a 4 do anexo montados à mão (três atravessam páginas); cabeçalho de dois níveis do Quadro 1 com células vazias no lugar das mescladas; Quadro 2 com cabeçalho vazio.",
+   "Três níveis de título (### partes, #### motivos, ##### subitens de arritmia)."
+  ],
+  "erros": [
+   "Quadros do anexo lidos linha a linha pelo extrator; títulos 6.2 e 8 colados à linha seguinte."
+  ],
+  "inconsistencias": [
+   "Grafias do original: \"Outras Comodidades\", \"Pausas superiores a 3,5\", \"Medicna\"."
+  ]
+ },
+ {
+  "id": "R6-0300",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC.md",
+  "titulo_curto": "Compartilhamento do cuidado APS → ambulatórios MACC de hipertensão e diabetes (NT 1/2022 GESAMB), com o anexo de quadros (R6-0301)",
+  "linhas": 605,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "doencas-cronicas-nao-transmissiveis",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 567821,
+  "pdf_sha256": "92e9d05954ab8df56a98459cad52974472e17f88517895ba7ef3425fcb5c2402",
+  "palavras_pdf": 3764,
+  "faltando": 0,
+  "sobrando": 21,
+  "explicacao_diferencas": "Nota: 2.453 palavras no PDF e na transcrição, 0 faltando e 0 sobrando (ligaduras desfeitas nos dois lados; texto lido de figuras e anexo fora). Anexo R6-0301: 1.311 palavras no PDF, 0 faltando, 21 sobrando = o título editorial \"### Anexo — Quadros: …\" (21 palavras).",
+  "figuras_guardadas": [
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p003-tabela-1.png",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p004-figura-1.png",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p004-tabela-1.png",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p005-tabela-1.png",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p005-tabela-2.png",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p006-tabela-1.png",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p007-tabela-1.png",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p007-tabela-2.png",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p008-figura-1.png",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p011-figura-1.png",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p011-tabela-1.jpeg",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p012-tabela-1.jpeg",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p012-tabela-2.jpeg",
+   "assets/NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC/p013-figura-1.png"
+  ],
+  "leituras_pendentes": [
+   "NOTA-TECNICA-SESDF-1-2022-GESAMB-COMPARTILHAMENTO-CUIDADO-HAS-DM-MACC: Anexo II — Tabela 1 (mulheres) e Tabela 2 (homens) do Escore de Risco Global de Framingham revisado, em 3 imagens (assets p011-tabela-1.jpeg, p012-tabela-1.jpeg, p012-tabela-2.jpeg), marcadas [LEITURA VISUAL PENDENTE — Trilha I]."
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Anexo R6-0301 (Word, quadros em texto) transcrito no fim do documento-mãe sob \"### Anexo — Quadros …\"; quadros do Word montados à mão em blocos e tabelas sem cabeçalho.",
+   "Na nota, os Quadros 1 a 5 e as tabelas da p. 7 (imagens) foram guardados, e o \"_Texto da figura:_\" remete ao anexo em texto (conteúdo comparado na imagem), para não duplicar ~1.300 palavras.",
+   "Orientações gerais, Anexo I e Anexo III transcritos por leitura visual; tabelas de Framingham deixadas para a Trilha I.",
+   "Status \"Conversão Revisada\", com conteúdo parcialmente recuperado (Framingham pendente)."
+  ],
+  "erros": [
+   "Ligaduras do wkhtmltopdf como \"1\", \"=\" e \"Q\" (= tt) não desfeitas pelo onda6_sei.py; corrigidas à mão (função wk1 em /home/claude/onda6/g3/fixlig.py, também aplicada ao PDF na conferência).",
+   "onda6_word.py misturou as colunas dos quadros coloridos do anexo (caixas lado a lado).",
+   "onda6_sei.py não guarda nem marca as 14 imagens com informação dos PDFs do SEI."
+  ],
+  "inconsistencias": [
+   "Duas partes numeradas \"5.\" na nota (Fluxo e Vigência).",
+   "Anexo: \"Doença renal crônica, com TFG 60mL/minuto/1,73m2\" sem sinal de comparação; \"Alberth G\" por Alberti."
+  ]
+ },
+ {
+  "id": "R6-0299",
+  "arquivo_md": null,
+  "titulo_curto": "Centros Especializados em Reabilitação (CER) e saúde auditiva — critérios de encaminhamento (NT 10/2023 GESSF)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 646877,
+  "pdf_sha256": "f5fd906d68ab68fc5f12e707a198065e636b6f704173d818ebd6a4f70600113b",
+  "palavras_pdf": null,
+  "faltando": null,
+  "sobrando": null,
+  "explicacao_diferencas": null,
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "Não concluída neste lote, sem .md gravado (volta a \"pendente\"): PDF do LibreOffice 7.4 com 18 páginas, das quais pelo menos 7 (pp. 5 a 9, 14 e 18) são quadros de classificação de risco por cor (VERMELHO/AMARELO/VERDE) com faixas de idade e prazos em várias colunas, cujo texto o PyMuPDF devolve palavra a palavra em linhas soltas (ex.: \"Suspeita / ou / diagnóstico\"), e anexos de desempenho funcional; cada página repete 5 imagens de papel timbrado. Refazer esses quadros com conferência palavra a palavra não coube no tempo do grupo depois das 12 obras; recomendo um lote próprio, com reconstrução dos quadros pela grade (find_tables) e conferência na imagem."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Deixada para outra noite por ser feita de quadros de classificação (regra das instruções para obras pesadas)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ }
+]

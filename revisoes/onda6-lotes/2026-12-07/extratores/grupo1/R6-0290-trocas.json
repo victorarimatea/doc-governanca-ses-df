@@ -1,0 +1,1 @@
+[["(?<=[A-Za-zÀ-ÿ]);(?=[a-zà-ÿ])", "ti"], ["(?<![\\w]);(?=po\\b)", "ti"], ["hIps://", "https://"], ["conOnua", "contínua"], ["csico", "físico"]]
