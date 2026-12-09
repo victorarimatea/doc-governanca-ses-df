@@ -1,0 +1,290 @@
+[
+ {
+  "id": "R6-0393",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2019-GESNUT-ROTINA-SERVICO-HOSPITALAR-TECNICO-NUTRICAO.md",
+  "titulo_curto": "NT 1/2019 GESNUT — rotina de serviço hospitalar do técnico em nutrição",
+  "linhas": 424,
+  "temas": [
+   "nutricao-clinica",
+   "atencao-hospitalar",
+   "etica-e-exercicio-profissional"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 105143,
+  "pdf_sha256": "6f7f487adb60db279e1b9ecb383a80acbcb0a5ed76309339869c20e74c5663e3",
+  "palavras_pdf": 3839,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Zero, contando os expoentes \"Altura²\" e \"m²\" como o algarismo comum que o PDF grava (\"Altura2\", \"m2\"); 91 trocas de ligadura aplicadas aos dois lados.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Extrator próprio para notas do SEI exportadas pelo wkhtmltopdf (\"Gerar PDF\"): linhas visuais pela altura, parágrafo quando a linha anterior termina antes da margem direita (fim de linha mais frequente da página), quando a entrelinha cresce ou em rótulo de item; retira o rodapé \"… / pg. N\"; aplica lista de trocas de ligadura por arquivo; confere palavra a palavra.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Insumo da conferência e da extração: trocas de ligadura do wkhtmltopdf no R6-0393 (\"3\" e \"9\" e U+0006 = ti; \"U\" = tí; \"W\" = fí).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/R6-0393-trocas.json"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): reúne as assinaturas eletrônicas e o endereço de conferência do SEI partidos pela margem do bloco de assinaturas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_pos.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo Integral Transcrito contra um ou mais PDFs (NFC, ligaduras e trocas dos dois lados, sobrescritos e º/ª normalizados, cabeçalho/rodapé retirados, texto de figura, títulos editoriais de anexo e comentários fora).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conf.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras com algarismo, maiúscula, símbolo ou caractere de controle no meio de minúsculas (candidatas a ligadura trocada do wkhtmltopdf).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_suspeitas.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conta quantas vezes cada troca (regex) do JSON casa no texto do PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_contar_trocas.py"
+   }
+  ],
+  "decisoes": [
+   "Extrator próprio g2_wk.py no lugar do onda6_sei.py (este partia cada linha com recuo pendente e deixava o rodapé \"/ pg. N\" no texto).",
+   "Itens 1) a 13) e alíneas como parágrafos com o rótulo do original; DO OBJETIVO, DO CONTEÚDO e DA CONCLUSÃO com ###.",
+   "Quadro \"Nutritional Risk Screening\", partido entre as pp. 4 e 5, montado numa tabela só; formulário Strong Kids como parágrafos.",
+   "Tema etica-e-exercicio-profissional como terceiro tema (a nota define as atribuições/rotina do técnico em nutrição).",
+   "Vigência \"vigente\" (sem prazo declarado), como nas demais notas publicadas no site."
+  ],
+  "erros": [
+   "wkhtmltopdf trocou ligaduras por \"3\", \"9\", U+0006 (ti), \"U\" (tí) e \"W\" (fí): 91 trocas com lista revista uma a uma; o \"3po\" isolado (tipo) exigiu regra própria.",
+   "Expoente \"2\" de Altura² saiu em linha própria; recolocado.",
+   "onda6_sei.py: parágrafos partidos em cada linha e rodapé no texto (motivo do extrator próprio)."
+  ],
+  "inconsistencias": [
+   "Site: \"Nota Técnica nº 01/2019 (Nutrição)\"; documento: \"Nota Técnica SEI-GDF n.º 1/2019 - SES/SAIS/COASIS/DASIS/GESNUT\", datada de 22/05/2019 e com última assinatura em 10/10/2019; PDF exportado do SEI em 21/02/2024."
+  ]
+ },
+ {
+  "id": "R6-0391",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2024-GESNUT-PRESCRICAO-DIETETICA-PARTURIENTES.md",
+  "titulo_curto": "NT 2/2024 GESNUT — prescrição dietética das parturientes",
+  "linhas": 344,
+  "temas": [
+   "nutricao-clinica",
+   "atencao-materna-e-infantil",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 278348,
+  "pdf_sha256": "279cd5da7ea4049870edb864ec5608d5df58675e26bb446a936154a24963ec7c",
+  "palavras_pdf": 3976,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): reúne as assinaturas eletrônicas e o endereço de conferência do SEI partidos pela margem do bloco de assinaturas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_pos.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo Integral Transcrito contra um ou mais PDFs (NFC, ligaduras e trocas dos dois lados, sobrescritos e º/ª normalizados, cabeçalho/rodapé retirados, texto de figura, títulos editoriais de anexo e comentários fora).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conf.py"
+   }
+  ],
+  "decisoes": [
+   "Tabela 2 (sem cabeçalho no original, partida entre as pp. 4 e 5) montada como uma só tabela com cabeçalho vazio; texto das células tirado das linhas do extrator, não do extract() do find_tables (que embaralha letras).",
+   "Títulos 1 a 3 marcados à mão com ### (o extrator só marcou os subitens).",
+   "O mesmo arquivo (mesmo SHA-256) é o R6-0592 do manifesto (seção Alimentação e Nutrição), já marcado como duplicata do R6-0391."
+  ],
+  "erros": [
+   "onda6_sei.py leu as Tabelas 1 e 2 em linhas soltas, com colunas misturadas; refeitas.",
+   "Referência \"BRASIL. Ministério da Saúde. Diretrizes de atenção à gestante…\" partida palavra a palavra pelo extrator; reunida."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0390",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2024-GESNUT-PRESCRICAO-FORMULAS-NUTRICIONAIS-PTNED.md",
+  "titulo_curto": "NT 3/2024 GESNUT — prescrição das fórmulas nutricionais do PTNED",
+  "linhas": 406,
+  "temas": [
+   "nutricao-clinica",
+   "atencao-domiciliar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 393205,
+  "pdf_sha256": "d05c13d30d5ea2789a00c5ef2ed8869806a542480cc83ccf9d8866cdaf0e3d8a",
+  "palavras_pdf": 6675,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Zero, contando as 8 chamadas de nota sobrescritas (¹ a ⁷) e o \"º\" de \"nº 345\" (2) como os caracteres comuns que o PDF grava.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): monta tabelas com grade do SEI pela geometria de find_tables() e pelas palavras de get_text(\"words\") (o extract() embaralha letras dentro das palavras nos PDFs do Chrome).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_tabela.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): reúne as assinaturas eletrônicas e o endereço de conferência do SEI partidos pela margem do bloco de assinaturas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_pos.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo Integral Transcrito contra um ou mais PDFs (NFC, ligaduras e trocas dos dois lados, sobrescritos e º/ª normalizados, cabeçalho/rodapé retirados, texto de figura, títulos editoriais de anexo e comentários fora).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conf.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista os trechos sobrescritos (flag 1) do PDF com o contexto, para escrever ¹ ² ³ ou º.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_sobrescritos.py"
+   }
+  ],
+  "decisoes": [
+   "Tabela 2 (resumo por código SES, pp. 4 a 8) montada numa tabela só, com código e descrição na mesma célula (<br>) e as cinco linhas de grupo em negrito na primeira coluna; as duas últimas linhas (p. 8, grade sem traço de topo) montadas à mão.",
+   "Relação revoga gravada para a NT 6/2020 GESNUT (item 1.5, revogação expressa; alvo null) e fundamenta-se-em para a Portaria SES-DF nº 374/2023 (PTNED; alvo null).",
+   "Chamadas de nota escritas como ¹…⁷."
+  ],
+  "erros": [
+   "onda6_sei.py leu as duas tabelas em linhas soltas; refeitas com g2_tabela.py.",
+   "Dois parágrafos partidos na quebra de página (alíneas a e f do item 3.15) reunidos."
+  ],
+  "inconsistencias": [
+   "Título do site cita \"SEI 136123493\", mas o documento impresso é o SEI 135832563 (pode ser outro documento do mesmo processo).",
+   "Portaria nº 374/2023: \"de 13 de setembro de 2023\" no item 1.1 e \"de 21 de setembro de 2023\" na referência 1."
+  ]
+ },
+ {
+  "id": "R6-0362",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2022-DUAEC-SISTEMA-ESSURE-CUIDADO-ACOMPANHAMENTO-REMOCAO.md",
+  "titulo_curto": "NT 1/2022 DUAEC — cuidado, acompanhamento e remoção do Sistema Essure",
+  "linhas": 781,
+  "temas": [
+   "saude-da-mulher",
+   "atencao-ambulatorial-especializada",
+   "regulacao-do-acesso",
+   "seguranca-do-paciente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 260854,
+  "pdf_sha256": "65f8999e8295bb92e9d9cbf96097262b4b3a6b9d83986302af1722b5e0583d82",
+  "palavras_pdf": 9366,
+  "faltando": 5,
+  "sobrando": 0,
+  "explicacao_diferencas": "5 \"p\" faltando: artefato do wkhtmltopdf no alto da p. 12 (parte de baixo das letras da última linha da p. 11 repetida e cortada, lida como \"p p , p p p\"), retirado; texto das 4 figuras fora da conferência.",
+  "figuras_guardadas": 4,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Extrator próprio para notas do SEI exportadas pelo wkhtmltopdf (\"Gerar PDF\"): linhas visuais pela altura, parágrafo quando a linha anterior termina antes da margem direita (fim de linha mais frequente da página), quando a entrelinha cresce ou em rótulo de item; retira o rodapé \"… / pg. N\"; aplica lista de trocas de ligadura por arquivo; confere palavra a palavra.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Insumo da conferência e da extração: trocas de ligadura do wkhtmltopdf no R6-0362 (\"@\", \"*\" e \"A\" = ti; \"^\" = tí; \"X\" = tt; \"P\" = fí, inclusive \"Psica/Psico/Psicos\" = física/físico/físicos).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/R6-0362-trocas.json"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): reúne as assinaturas eletrônicas e o endereço de conferência do SEI partidos pela margem do bloco de assinaturas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_pos.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo Integral Transcrito contra um ou mais PDFs (NFC, ligaduras e trocas dos dois lados, sobrescritos e º/ª normalizados, cabeçalho/rodapé retirados, texto de figura, títulos editoriais de anexo e comentários fora).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conf.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras com algarismo, maiúscula, símbolo ou caractere de controle no meio de minúsculas (candidatas a ligadura trocada do wkhtmltopdf).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_suspeitas.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conta quantas vezes cada troca (regex) do JSON casa no texto do PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_contar_trocas.py"
+   }
+  ],
+  "decisoes": [
+   "Nota da SES-DF (não federal): a NT 7/2021-DAPES/SAPS/MS é só citada e transcrita em parte entre aspas.",
+   "relacoes: [] — a nota é \"REVISÃO\" da NT 5/2020 SES/SAIS/CATES/DUAEC, que não está no acervo; registrado no status_documental, sem par de edições.",
+   "Subtemas acesso-ambulatorial-eletivo e acesso-cirurgico-eletivo (encaminhamentos pelo SISREG em Panorama 1, 2 e 3).",
+   "Asteriscos de chamada do Anexo I escapados com barra invertida; \"•\" convertido em \"- \".",
+   "4 esquemas da trompa (Anexo II) guardados em JPEG original, com os rótulos transcritos."
+  ],
+  "erros": [
+   "wkhtmltopdf trocou ligaduras por \"@\", \"*\", \"A\" (ti), \"^\" (tí), \"X\" (tt) e \"P\" (fí, também no início da palavra: \"Psica\" = física): 234 trocas revistas uma a uma.",
+   "Artefato \"p p , p p p\" no alto da p. 12 retirado.",
+   "\"®\" sobrescrito dos títulos dos anexos saiu em linha própria; recolocado.",
+   "Parágrafo partido em \"Código Unificado / 03.01.01.007-2\" (linha começa por número) reunido; referências partidas nos anos reunidas; endereços partidos no hífen reunidos."
+  ],
+  "inconsistencias": [
+   "Bloco \"De acordo\": Juliana Leão Silvestre de Souza como \"Diretor\" e Ricardo Saraiva Aguiar como \"Coordenadora\"; a COASIS não assinou eletronicamente.",
+   "Referência 12 termina em \"Essure:\" e a continuação aparece como item 13 (\"13. Stent tubário…\")."
+  ]
+ },
+ {
+  "id": "R6-0356",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-12-2023-DUAEC-REGULACAO-CIRURGIAS-GINECOLOGICAS-ELETIVAS.md",
+  "titulo_curto": "NT 12/2023 DUAEC — critérios de regulação das cirurgias ginecológicas eletivas (com os Anexos 1 a 5)",
+  "linhas": 4752,
+  "temas": [
+   "regulacao-do-acesso",
+   "saude-da-mulher",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": "2025-08-18",
+  "pdf_bytes": 984373,
+  "pdf_sha256": "9aac4d9e0d0382d50d11ca8576ea4c730f23af74ca01775537a4365481588864",
+  "palavras_pdf": 27525,
+  "faltando": 9,
+  "sobrando": 1,
+  "explicacao_diferencas": "Nota (10.152) + Anexos R6-0357 a R6-0361 (17.373). Faltando: 8 \"o\" de marcador de subitem dos Anexos 1 e 2 (viraram itens de lista) e o \"NO\" sobrescrito de \"LEI NO 14.443\" (título do item 8), escrito \"Nº\"; sobrando: esse \"Nº\" (contado \"No\"). Títulos editoriais \"### Anexo — …\", comentários de página e \"_Rótulo vertical:_\" fora.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Extrator próprio para as planilhas do Excel (anexos da NT 12/2023 DUAEC): parte as linhas nos vãos entre colunas, lê as células de prioridade pela cor, põe os critérios da coluna do meio sob o rótulo da cor, solta os blocos da coluna da direita depois da faixa (sem atravessar borda de célula) e trata o texto vertical como \"_Rótulo vertical:_\".",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_excel.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): reúne as assinaturas eletrônicas e o endereço de conferência do SEI partidos pela margem do bloco de assinaturas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_pos.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo Integral Transcrito contra um ou mais PDFs (NFC, ligaduras e trocas dos dois lados, sobrescritos e º/ª normalizados, cabeçalho/rodapé retirados, texto de figura, títulos editoriais de anexo e comentários fora).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conf.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista os trechos sobrescritos (flag 1) do PDF com o contexto, para escrever ¹ ² ³ ou º.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_sobrescritos.py"
+   }
+  ],
+  "decisoes": [
+   "Anexos R6-0357 a R6-0361 conferidos na primeira página: são anexos desta nota (planilhas do Excel com o quadro-resumo de condições clínicas por grupo; o Anexo 1 tem os cinco grupos e os Anexos 2 a 5 repetem um grupo cada), não notas independentes; transcritos no fim, sob \"### Anexo — …\", com a numeração do site.",
+   "Extrator próprio g2_excel.py para as planilhas (células de prioridade pela cor, colunas pela posição, texto vertical como \"_Rótulo vertical:_\"); comentários de página mantidos só nos anexos.",
+   "26 títulos ### / #### partidos em duas linhas reunidos; 18.2 e 28 marcados à mão.",
+   "Vigência \"vigente\" com o prazo de dois anos vencido registrado no status_documental (mesmo critério da NT 2/2021 GESNUT); relacoes: [] (atualiza a NT 06/2020 DUAEC, fora do acervo).",
+   "Tema principal regulacao-do-acesso (critérios de regulação), com saude-da-mulher e atencao-ambulatorial-especializada; subtema acesso-cirurgico-eletivo."
+  ],
+  "erros": [
+   "Extrator juntou \"CE - MALFORMAÇÃO GENITAL CONGÊNITA\" a \"Quanto à classificação…\" na quebra de página; separado.",
+   "\"O\"/\"o\" sobrescritos de \"Lei Nº 14.443\" saíram em parágrafo próprio; recolocados como \"Nº\".",
+   "Espaço de largura zero (U+200B) retirado."
+  ],
+  "inconsistencias": [
+   "Planilhas citam \"Nota Técnica N.º 06/2023 - SES/SAIS/CATES/DUAEC\" no texto e \"12/2023\" no rodapé.",
+   "Rodapé das planilhas numera os anexos de 3 a 7; o site, de 1 a 5; a nota (item 28) tem um único \"Anexo 1\" (formulário de contrarreferência).",
+   "Planilhas numeram grupos de I a XXI e condições de 1.1 a 21.2; a nota numera os grupos de IV em diante e as condições de 4.1 a 24.2.",
+   "Vigência de dois anos (item 26) vencida em 18/08/2025; a nota continua publicada no site."
+  ]
+ }
+]

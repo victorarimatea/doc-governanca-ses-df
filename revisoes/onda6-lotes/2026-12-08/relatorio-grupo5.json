@@ -1,0 +1,511 @@
+[
+ {
+  "id": "R6-0406",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-33-2024-GEO-ENCAMINHAMENTO-CIRURGIA-BUCOMAXILOFACIAL-AMBULATORIAL.md",
+  "titulo_curto": "NT 33/2024 GEO — Cirurgia Bucomaxilofacial (consulta ambulatorial)",
+  "linhas": 264,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 171382,
+  "pdf_sha256": "b95f8a3d4e5b2ee2451c7b89268ece773dc297fabf36de1f225492eb29e58178",
+  "palavras_pdf": 1533,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas na ordem pedida para a série GEO/2024 (regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal), coerente com o grupo 4.",
+   "Quadro de classificação de risco refeito como tabela de duas colunas com <br>, no formato da NT 2/2026 GEO já no acervo; linha de cabeçalho vazia porque o quadro não tem cabeçalho no original.",
+   "Títulos (D11): seções numeradas com ###, subtítulos em caixa alta com ####.",
+   "Relação 'altera' com a nota de 2023/2019 que o texto diz atualizar (alvo null: a nota anterior não está no acervo), como nas notas GEO de 2026.",
+   "Vigência: validade de 12 meses a partir da publicação (última assinatura 18/12/2024), vencida em 18/12/2025; sem edição posterior no acervo, situacao vigente com o vencimento anotado (CONCEITOS.md §1)."
+  ],
+  "erros": [
+   "onda6_sei.py achatou o quadro de classificação de risco em parágrafos, com as cores fora de lugar: refeito pela grade (find_tables + rawdict na ordem original dos caracteres).",
+   "onda6_sei.py não marcou como título as seções numeradas nem os subtítulos em caixa alta (o PDF não usa negrito com numeração): marcados à mão."
+  ],
+  "inconsistencias": [
+   "Data do documento 23/10/2024; assinaturas eletrônicas de 28/11/2024 a 18/12/2024; data_publicacao = última assinatura.",
+   "O título do manifesto cita 'SEI 177299836', número que não aparece no PDF; o documento SEI impresso é outro (ver Doc. SEI/GDF no fim do documento)."
+  ]
+ },
+ {
+  "id": "R6-0407",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-34-2024-GEO-AVALIACAO-ORTODONTIA-PRE-CIRURGICA.md",
+  "titulo_curto": "NT 34/2024 GEO — Ortodontia pré-cirúrgica (consulta de avaliação)",
+  "linhas": 251,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 167310,
+  "pdf_sha256": "5da712900282f1775a02e131cbda2a8ab76d4097dd5c52fd870f88b4355c55c5",
+  "palavras_pdf": 1504,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas na ordem pedida para a série GEO/2024 (regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal), coerente com o grupo 4.",
+   "Quadro de classificação de risco refeito como tabela de duas colunas com <br>, no formato da NT 2/2026 GEO já no acervo; linha de cabeçalho vazia porque o quadro não tem cabeçalho no original.",
+   "Títulos (D11): seções numeradas com ###, subtítulos em caixa alta com ####.",
+   "Relação 'altera' com a nota de 2023/2019 que o texto diz atualizar (alvo null: a nota anterior não está no acervo), como nas notas GEO de 2026.",
+   "Vigência: validade de 12 meses vencida em 18/12/2025 e o acervo tem a edição de 2026 do mesmo assunto (NOTA-TECNICA-SESDF-1-2026-GEO-AVALIACAO-ORTODONTIA-PRE-CIRURGICA), que não revoga esta de forma expressa: situacao nao-verificada (provável revogação tácita, CONCEITOS.md §1 e §4) e relação edicao-anterior-de. A coordenadora deve gravar a relação inversa edicao-posterior-de em NOTA-TECNICA-SESDF-1-2026-GEO-AVALIACAO-ORTODONTIA-PRE-CIRURGICA.md apontando para esta nota."
+  ],
+  "erros": [
+   "onda6_sei.py achatou o quadro de classificação de risco em parágrafos, com as cores fora de lugar: refeito pela grade (find_tables + rawdict na ordem original dos caracteres).",
+   "onda6_sei.py não marcou como título as seções numeradas nem os subtítulos em caixa alta (o PDF não usa negrito com numeração): marcados à mão."
+  ],
+  "inconsistencias": [
+   "Data do documento 23/10/2024; assinaturas eletrônicas de 28/11/2024 a 18/12/2024; data_publicacao = última assinatura.",
+   "O título do manifesto cita 'SEI 177299977', número que não aparece no PDF; o documento SEI impresso é outro (ver Doc. SEI/GDF no fim do documento).",
+   "A edição de 2026 (NOTA-TECNICA-SESDF-1-2026-GEO-AVALIACAO-ORTODONTIA-PRE-CIRURGICA) diz atualizar a mesma nota de 2023 que esta nota de 2024 diz atualizar (32/2023), sem citar a de 2024."
+  ]
+ },
+ {
+  "id": "R6-0408",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-35-2024-GEO-ENCAMINHAMENTO-ORTODONTIA-PRE-CIRURGICA.md",
+  "titulo_curto": "NT 35/2024 GEO — Ortodontia pré-cirúrgica (tratamento)",
+  "linhas": 245,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 167040,
+  "pdf_sha256": "01987f4c18166fb5b5f4cf3b256e873d2f272cc18337890480eb225898eef943",
+  "palavras_pdf": 1451,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas na ordem pedida para a série GEO/2024 (regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal), coerente com o grupo 4.",
+   "Quadro de classificação de risco refeito como tabela de duas colunas com <br>, no formato da NT 2/2026 GEO já no acervo; linha de cabeçalho vazia porque o quadro não tem cabeçalho no original.",
+   "Títulos (D11): seções numeradas com ###, subtítulos em caixa alta com ####.",
+   "Relação 'altera' com a nota de 2023/2019 que o texto diz atualizar (alvo null: a nota anterior não está no acervo), como nas notas GEO de 2026.",
+   "Vigência: validade de 12 meses vencida em 18/12/2025 e o acervo tem a edição de 2026 do mesmo assunto (NOTA-TECNICA-SESDF-2-2026-GEO-ENCAMINHAMENTO-ORTODONTIA-PRE-CIRURGICA), que não revoga esta de forma expressa: situacao nao-verificada (provável revogação tácita, CONCEITOS.md §1 e §4) e relação edicao-anterior-de. A coordenadora deve gravar a relação inversa edicao-posterior-de em NOTA-TECNICA-SESDF-2-2026-GEO-ENCAMINHAMENTO-ORTODONTIA-PRE-CIRURGICA.md apontando para esta nota."
+  ],
+  "erros": [
+   "onda6_sei.py achatou o quadro de classificação de risco em parágrafos, com as cores fora de lugar: refeito pela grade (find_tables + rawdict na ordem original dos caracteres).",
+   "onda6_sei.py não marcou como título as seções numeradas nem os subtítulos em caixa alta (o PDF não usa negrito com numeração): marcados à mão."
+  ],
+  "inconsistencias": [
+   "Data do documento 23/10/2024; assinaturas eletrônicas de 28/11/2024 a 18/12/2024; data_publicacao = última assinatura.",
+   "O título do manifesto cita 'SEI 177300104', número que não aparece no PDF; o documento SEI impresso é outro (ver Doc. SEI/GDF no fim do documento).",
+   "A edição de 2026 (NOTA-TECNICA-SESDF-2-2026-GEO-ENCAMINHAMENTO-ORTODONTIA-PRE-CIRURGICA) diz atualizar a mesma nota de 2023 que esta nota de 2024 diz atualizar (33/2023), sem citar a de 2024."
+  ]
+ },
+ {
+  "id": "R6-0409",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-36-2024-GEO-AVALIACAO-ODONTOLOGIA-PCD-ANESTESIA-GERAL.md",
+  "titulo_curto": "NT 36/2024 GEO — Odontologia para PcD e PNE (consulta de avaliação para procedimentos sob anestesia geral)",
+  "linhas": 242,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 170240,
+  "pdf_sha256": "9e6e6d8394cd038a65415f105145a1a55fcf1f145fff183e622612839d0363cd",
+  "palavras_pdf": 1792,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "saude-da-pessoa-com-deficiencia",
+    "nota": "ver proposta em R6-0299"
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas na ordem pedida para a série GEO/2024 (regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal), coerente com o grupo 4.",
+   "Quadro de classificação de risco refeito como tabela de duas colunas com <br>, no formato da NT 2/2026 GEO já no acervo; linha de cabeçalho vazia porque o quadro não tem cabeçalho no original.",
+   "Títulos (D11): seções numeradas com ###, subtítulos em caixa alta com ####.",
+   "Relação 'altera' com a nota de 2023/2019 que o texto diz atualizar (alvo null: a nota anterior não está no acervo), como nas notas GEO de 2026.",
+   "Vigência: validade de 12 meses a partir da publicação (última assinatura 18/12/2024), vencida em 18/12/2025; sem edição posterior no acervo, situacao vigente com o vencimento anotado (CONCEITOS.md §1)."
+  ],
+  "erros": [
+   "onda6_sei.py achatou o quadro de classificação de risco em parágrafos, com as cores fora de lugar: refeito pela grade (find_tables + rawdict na ordem original dos caracteres).",
+   "onda6_sei.py não marcou como título as seções numeradas nem os subtítulos em caixa alta (o PDF não usa negrito com numeração): marcados à mão."
+  ],
+  "inconsistencias": [
+   "Data do documento 23/10/2024; assinaturas eletrônicas de 28/11/2024 a 18/12/2024; data_publicacao = última assinatura.",
+   "O título do manifesto cita 'SEI 177300223', número que não aparece no PDF; o documento SEI impresso é outro (ver Doc. SEI/GDF no fim do documento)."
+  ]
+ },
+ {
+  "id": "R6-0410",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-37-2024-GEO-CONSULTA-PRE-CIRURGICA-BUCOMAXILOFACIAL-ANESTESIA-GERAL.md",
+  "titulo_curto": "NT 37/2024 GEO — Cirurgia Bucomaxilofacial (consulta pré-cirúrgica para centro cirúrgico sob anestesia geral)",
+  "linhas": 258,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 71713,
+  "pdf_sha256": "c03b1e6ee7991c12eccb390de033e4bde4f9ee9148892b7e3f17135a552e0234",
+  "palavras_pdf": 1812,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas na ordem pedida para a série GEO/2024 (regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal), coerente com o grupo 4.",
+   "Quadro de classificação de risco refeito como tabela de duas colunas com <br>, no formato da NT 2/2026 GEO já no acervo; linha de cabeçalho vazia porque o quadro não tem cabeçalho no original.",
+   "Títulos (D11): seções numeradas com ###, subtítulos em caixa alta com ####.",
+   "Relação 'altera' com a nota de 2023/2019 que o texto diz atualizar (alvo null: a nota anterior não está no acervo), como nas notas GEO de 2026.",
+   "Vigência: validade de 12 meses a partir da publicação (última assinatura 18/12/2024), vencida em 18/12/2025; sem edição posterior no acervo, situacao vigente com o vencimento anotado (CONCEITOS.md §1)."
+  ],
+  "erros": [
+   "onda6_sei.py achatou o quadro de classificação de risco em parágrafos, com as cores fora de lugar: refeito pela grade (find_tables + rawdict na ordem original dos caracteres).",
+   "onda6_sei.py não marcou como título as seções numeradas nem os subtítulos em caixa alta (o PDF não usa negrito com numeração): marcados à mão.",
+   "Rodapé de exportação do SEI ('Nota Técnica N (doc) SEI processo / pg. N') colado ao parágrafo seguinte em cada página: retirado e descontado do PDF na conferência.",
+   "Ano '2015.' do fim de uma assinatura eletrônica separado em parágrafo próprio pelo extrator (espaço entre linhas maior): unido ao parágrafo da assinatura."
+  ],
+  "inconsistencias": [
+   "Data do documento 23/10/2024; assinaturas eletrônicas de 28/11/2024 a 18/12/2024; data_publicacao = última assinatura."
+  ]
+ },
+ {
+  "id": "R6-0411",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-38-2024-GEO-ENCAMINHAMENTO-RADIOLOGIA-ODONTOLOGICA-IMAGINOLOGIA.md",
+  "titulo_curto": "NT 38/2024 GEO — Radiologia Odontológica e Imaginologia",
+  "linhas": 416,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 98593,
+  "pdf_sha256": "7bda2fa4a5cda982a18fe169e7e68258ba2d7129c9d72bf83fb268df9412540f",
+  "palavras_pdf": 2808,
+  "faltando": 4,
+  "sobrando": 0,
+  "explicacao_diferencas": "As 4 palavras faltando (\"tabela\", \"resumo\", \"da\", \"parametrização\") são o cabeçalho da Tabela Resumo da Parametrização, que a exportação do SEI imprimiu sozinho no pé da página 8 e repetiu no alto da página 9, onde está a tabela; foi transcrito uma vez, como cabeçalho da tabela.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas na ordem pedida para a série GEO/2024 (regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal), coerente com o grupo 4.",
+   "Quadro de classificação de risco refeito como tabela de duas colunas com <br>, no formato da NT 2/2026 GEO já no acervo; linha de cabeçalho vazia porque o quadro não tem cabeçalho no original.",
+   "Títulos (D11): seções numeradas com ###, subtítulos em caixa alta com ####.",
+   "Relação 'altera' com a nota de 2023/2019 que o texto diz atualizar (alvo null: a nota anterior não está no acervo), como nas notas GEO de 2026.",
+   "Vigência: validade de 12 meses a partir da publicação (última assinatura 18/12/2024), vencida em 18/12/2025; sem edição posterior no acervo, situacao vigente com o vencimento anotado (CONCEITOS.md §1).",
+   "Blocos por tipo de exame com ####, e parametrização/classificação de cada exame com #####.",
+   "Cabeçalho da Tabela Resumo, impresso duas vezes (pé da p. 8 e alto da p. 9), transcrito uma vez (4 palavras de diferença explicadas). A linha VERMELHO repetida no alto da página nos quadros de cor foi mantida (precedente da NT 4/2026), por ser linha de dados e não se poder afirmar pelo PDF que é repetição de cabeçalho."
+  ],
+  "erros": [
+   "onda6_sei.py achatou o quadro de classificação de risco em parágrafos, com as cores fora de lugar: refeito pela grade (find_tables + rawdict na ordem original dos caracteres).",
+   "onda6_sei.py não marcou como título as seções numeradas nem os subtítulos em caixa alta (o PDF não usa negrito com numeração): marcados à mão.",
+   "Rodapé de exportação do SEI ('Nota Técnica N (doc) SEI processo / pg. N') colado ao parágrafo seguinte em cada página: retirado e descontado do PDF na conferência.",
+   "Ano '2015.' do fim de uma assinatura eletrônica separado em parágrafo próprio pelo extrator (espaço entre linhas maior): unido ao parágrafo da assinatura.",
+   "Quadros de classificação de risco das páginas 4-5 e 6-7 partidos pela página: unidos numa tabela cada (linha VERMELHO repetida mantida, como na NT 4/2026).",
+   "Tabela Resumo da Parametrização (sem tratamento pelo extrator, células em parágrafos soltos e fora de ordem): montada à mão a partir da imagem da página 9.",
+   "Parágrafo do item Elaboradores partido na quebra de página ('Viviane Mendes Pereira' / 'Machado'): unido.",
+   "Chamada de nota '1' solta: unida ao texto da nota."
+  ],
+  "inconsistencias": [
+   "Data do documento 23/10/2024; assinaturas eletrônicas de 28/11/2024 a 18/12/2024; data_publicacao = última assinatura.",
+   "Na telerradiografia, o título 'PARAMETRIZAÇÃO MÍNIMA DO ATENDIMENTO' aparece duas vezes seguidas e a faixa AMARELO repete a da radiografia panorâmica (pericoronarite, trismo, prótese total...), provável cópia no original; transcrito como está.",
+   "Nos quadros, 'cardiopatias¹' (sobrescrito Unicode, páginas 3 a 5) e 'cardiopatias1' (algarismo em corpo menor, páginas 6 e 7)."
+  ]
+ },
+ {
+  "id": "R6-0412",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-39-2024-GEO-TOMOGRAFIA-ODONTOLOGICA-CONE-BEAM.md",
+  "titulo_curto": "NT 39/2024 GEO — Tomografia odontológica de feixe cônico (cone beam)",
+  "linhas": 254,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 79492,
+  "pdf_sha256": "ab06298ade090e1ccbae42a8cef5c379094b025cfa35f39055cede790f2a4931",
+  "palavras_pdf": 1627,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas na ordem pedida para a série GEO/2024 (regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal), coerente com o grupo 4.",
+   "Quadro de classificação de risco refeito como tabela de duas colunas com <br>, no formato da NT 2/2026 GEO já no acervo; linha de cabeçalho vazia porque o quadro não tem cabeçalho no original.",
+   "Títulos (D11): seções numeradas com ###, subtítulos em caixa alta com ####.",
+   "Relação 'altera' com a nota de 2023/2019 que o texto diz atualizar (alvo null: a nota anterior não está no acervo), como nas notas GEO de 2026.",
+   "Vigência: validade de 12 meses a partir da publicação (última assinatura 18/12/2024), vencida em 18/12/2025; sem edição posterior no acervo, situacao vigente com o vencimento anotado (CONCEITOS.md §1)."
+  ],
+  "erros": [
+   "onda6_sei.py achatou o quadro de classificação de risco em parágrafos, com as cores fora de lugar: refeito pela grade (find_tables + rawdict na ordem original dos caracteres).",
+   "onda6_sei.py não marcou como título as seções numeradas nem os subtítulos em caixa alta (o PDF não usa negrito com numeração): marcados à mão.",
+   "Rodapé de exportação do SEI ('Nota Técnica N (doc) SEI processo / pg. N') colado ao parágrafo seguinte em cada página: retirado e descontado do PDF na conferência.",
+   "Ano '2015.' do fim de uma assinatura eletrônica separado em parágrafo próprio pelo extrator (espaço entre linhas maior): unido ao parágrafo da assinatura.",
+   "Parágrafo do item Elaboradores partido na quebra de página ('Gerente de Serviços' / 'de Odontologia'): unido."
+  ],
+  "inconsistencias": [
+   "Data do documento 23/10/2024; assinaturas eletrônicas de 28/11/2024 a 18/12/2024; data_publicacao = última assinatura."
+  ]
+ },
+ {
+  "id": "R6-0413",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-40-2024-GEO-PROCEDIMENTOS-ODONTOLOGIA-PCD-ANESTESIA-GERAL.md",
+  "titulo_curto": "NT 40/2024 GEO — Odontologia para PcD (procedimentos em centro cirúrgico sob anestesia geral)",
+  "linhas": 236,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 71076,
+  "pdf_sha256": "f8053c2d7cc521e31f42bee00c674cbb08346beed2e16da77cb85d3b6040facd",
+  "palavras_pdf": 1736,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "saude-da-pessoa-com-deficiencia",
+    "nota": "ver proposta em R6-0299"
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas na ordem pedida para a série GEO/2024 (regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal), coerente com o grupo 4.",
+   "Quadro de classificação de risco refeito como tabela de duas colunas com <br>, no formato da NT 2/2026 GEO já no acervo; linha de cabeçalho vazia porque o quadro não tem cabeçalho no original.",
+   "Títulos (D11): seções numeradas com ###, subtítulos em caixa alta com ####.",
+   "Relação 'altera' com a nota de 2023/2019 que o texto diz atualizar (alvo null: a nota anterior não está no acervo), como nas notas GEO de 2026.",
+   "Vigência: validade de 12 meses a partir da publicação (última assinatura 18/12/2024), vencida em 18/12/2025; sem edição posterior no acervo, situacao vigente com o vencimento anotado (CONCEITOS.md §1)."
+  ],
+  "erros": [
+   "onda6_sei.py achatou o quadro de classificação de risco em parágrafos, com as cores fora de lugar: refeito pela grade (find_tables + rawdict na ordem original dos caracteres).",
+   "onda6_sei.py não marcou como título as seções numeradas nem os subtítulos em caixa alta (o PDF não usa negrito com numeração): marcados à mão.",
+   "Rodapé de exportação do SEI ('Nota Técnica N (doc) SEI processo / pg. N') colado ao parágrafo seguinte em cada página: retirado e descontado do PDF na conferência.",
+   "Ano '2015.' do fim de uma assinatura eletrônica separado em parágrafo próprio pelo extrator (espaço entre linhas maior): unido ao parágrafo da assinatura."
+  ],
+  "inconsistencias": [
+   "Data do documento 23/10/2024; assinaturas eletrônicas de 28/11/2024 a 18/12/2024; data_publicacao = última assinatura.",
+   "O e-mail do Complexo Regulador nas Considerações Finais é cerce.crdf@gmail.com (nas notas 33 a 39/2024, cera1.saude.df@gmail.com)."
+  ]
+ },
+ {
+  "id": "R6-0414",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-41-2024-GEO-PROCEDIMENTOS-BUCOMAXILOFACIAL-ANESTESIA-GERAL.md",
+  "titulo_curto": "NT 41/2024 GEO — Cirurgia e Traumatologia Bucomaxilofaciais (procedimentos em centro cirúrgico sob anestesia geral)",
+  "linhas": 246,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 170431,
+  "pdf_sha256": "28db766592c76f23302dddc2ce4ff370cddae6598043bbf950b3075e4e2918dd",
+  "palavras_pdf": 1639,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas na ordem pedida para a série GEO/2024 (regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal), coerente com o grupo 4.",
+   "Quadro de classificação de risco refeito como tabela de duas colunas com <br>, no formato da NT 2/2026 GEO já no acervo; linha de cabeçalho vazia porque o quadro não tem cabeçalho no original.",
+   "Títulos (D11): seções numeradas com ###, subtítulos em caixa alta com ####.",
+   "Relação 'altera' com a nota de 2023/2019 que o texto diz atualizar (alvo null: a nota anterior não está no acervo), como nas notas GEO de 2026.",
+   "Vigência: validade de 12 meses a partir da publicação (última assinatura 18/12/2024), vencida em 18/12/2025; sem edição posterior no acervo, situacao vigente com o vencimento anotado (CONCEITOS.md §1)."
+  ],
+  "erros": [
+   "onda6_sei.py achatou o quadro de classificação de risco em parágrafos, com as cores fora de lugar: refeito pela grade (find_tables + rawdict na ordem original dos caracteres).",
+   "onda6_sei.py não marcou como título as seções numeradas nem os subtítulos em caixa alta (o PDF não usa negrito com numeração): marcados à mão.",
+   "A referência 5 foi partida em dois parágrafos antes do endereço 'https://sei.df.gov.br/…': unida (nas outras notas Skia da série o extrator a manteve num parágrafo).",
+   "A referência 3 terminava em parágrafo solto '2017.': unido à referência."
+  ],
+  "inconsistencias": [
+   "Data do documento 23/10/2024; assinaturas eletrônicas de 28/11/2024 a 18/12/2024; data_publicacao = última assinatura.",
+   "O título do manifesto cita 'SEI 177300371', número que não aparece no PDF; o documento SEI impresso é outro (ver Doc. SEI/GDF no fim do documento).",
+   "O e-mail do Complexo Regulador nas Considerações Finais é cerce.crdf@gmail.com (nas notas 33 a 39/2024, cera1.saude.df@gmail.com)."
+  ]
+ },
+ {
+  "id": "R6-0436",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-9-2018-DASIS-ENCAMINHAMENTO-PNEUMOLOGIA-ADULTO.md",
+  "titulo_curto": "NT 9/2018 DASIS — critérios de encaminhamento para Pneumologia no Adulto (com anexos R6-0437 e R6-0343)",
+  "linhas": 949,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "doencas-cronicas-nao-transmissiveis",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 305549,
+  "pdf_sha256": "4db3e66755c9398a6c89ef60af18367a17f5724e28e280cfe3c6ffcc0d2577ba",
+  "palavras_pdf": 4648,
+  "faltando": 2,
+  "sobrando": 2,
+  "explicacao_diferencas": "Nota: 3.745 palavras, 0 faltando e 0 sobrando. Anexo digital (R6-0437): 903 palavras; 'Risco1' e 'Risco2' do PDF (sobrescrito gravado como algarismo colado) escritos 'Risco¹' e 'Risco²' na FIGURA 3 (2 faltando, 2 sobrando). Anexo digitalizado (R6-0343) sem camada de texto: leitura visual, fora da conferência.",
+  "figuras_guardadas": 6,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "R6-0437 (anexo digital, Word) e R6-0343 (anexo digitalizado, 7 páginas de imagem) comparados página a página: páginas 1-4 idênticas; o digitalizado acrescenta FIGURA 4 nova (formulário de solicitação de polissonografia), 'Orientações para realização de polissonografia' e renumera a antiga FIGURA 4 como FIGURA 5. Por serem diferentes, os dois entraram como anexos da nota (### Anexo — …): o digital inteiro; o digitalizado a partir da página 5, com nota dizendo que as páginas 1-4 são as mesmas do digital (não repetidas). O manifesto deve marcar R6-0437 e R6-0343 como transcritos dentro de 10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-9-2018-DASIS-ENCAMINHAMENTO-PNEUMOLOGIA-ADULTO.md.",
+   "Temas: DPOC, asma e doenças intersticiais (doencas-cronicas-nao-transmissiveis) e tuberculose (doencas-infecciosas-e-transmissiveis), além de regulação/atenção especializada.",
+   "Vigência: sem prazo declarado; o protocolo de encaminhamento de Pneumologia anunciado no item 18 não foi encontrado no acervo nem no manifesto: vigente.",
+   "Títulos: DO OBJETIVO/DOS MOTIVOS/DA CONCLUSÃO/REFERÊNCIAS com ###, motivos 6 a 15 com ####; legendas QUADRO/FIGURA dos anexos com ####.",
+   "Tabelas de vagas da FIGURA 4: títulos mesclados em negrito acima de cada tabela e linha sombreada vazia omitida; QUADROS 4-6 como tabelas de uma coluna com cabeçalho vazio."
+  ],
+  "erros": [
+   "onda6_sei.py marcou só os motivos 6 e 7 como título: 8 a 15 marcados à mão.",
+   "Marcadores '·' dos itens 12-14 não convertidos pelo extrator: convertidos em '- '.",
+   "Referências e uma assinatura partidas em parágrafos pela quebra de página/linha: unidas.",
+   "onda6_word.py no anexo digital: quadros desenhados e tabelas de vagas com colunas deslocadas (IHBDF, HRG, HRS com colunas vazias): tudo montado à mão e conferido na imagem."
+  ],
+  "inconsistencias": [
+   "O anexo publicado na seção Exames do site (R6-0343, gravado em 17/03/2025) é versão ampliada do anexo da seção Pneumologia (R6-0437, Word de 28/08/2018); a nota não diz qual vale.",
+   "A lista de referências da nota inclui obras sobre hiperidrose, nódulo pulmonar e câncer de pulmão, sem item correspondente na nota (provável herança do protocolo do TelessaúdeRS)."
+  ]
+ },
+ {
+  "id": "R6-0381",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2022-GECAMP-PREVENCAO-CONTROLE-MONKEYPOX-SERVICOS-SAUDE.md",
+  "titulo_curto": "NT 3/2022 SVS/DIVEP/GECAMP — prevenção e controle da Monkeypox nos serviços de saúde do DF",
+  "linhas": 1067,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 2250885,
+  "pdf_sha256": "4d7eda43d98647c873e40a77f55997a25a88e0fc5eef1f3be28a2412af1ba740",
+  "palavras_pdf": 9504,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 16,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nota distrital (SVS/SES-DF), não federal: transcrita. A NT GVIMS/GGTES/ANVISA 03/2022 só aparece nas referências.",
+   "Fichas dos Anexos 1 e 3 (7 páginas em imagem) transcritas por leitura visual em tabelas campo | opções, com '( )' para círculos, '[ ]' para quadrados e '\\_\\_\\_\\_' para linhas de preenchimento; imagens guardadas.",
+   "Imagem da parte de baixo da p. 10 que continua no alto da p. 11 (mesma imagem impressa em duas páginas): guardada e transcrita uma vez.",
+   "Fotos de lesões (Figura 1) e ilustração da retirada de luvas (p. 20) não guardadas (fotos/ilustração sem dado); créditos das fotos escritos no marcador.",
+   "Itens com hífen literal nas pp. 19-21, abaixo de item com marcador desenhado, em segundo nível (38 itens).",
+   "Tabela 1 refeita pela grade (colunas pelos traços verticais, linha 'Crosta de Lesão' unida entre as pp. 2 e 3), células com <br>."
+  ],
+  "erros": [
+   "onda6_sei.py achatou a Tabela 1 (4 colunas misturadas): refeita pela grade.",
+   "Subseções 6.1, 8.1-8.4.2 não marcadas como título: marcadas à mão.",
+   "Asteriscos de nota no começo de parágrafo ('* Erupções', '**Vínculo', '** OBSERVAÇÃO', '** Todos') viravam marcador/negrito no Markdown: escapados.",
+   "Parágrafo 'Os colaboradores… por' / 'gotículas.' partido por figura e colado ao rótulo do ANEXO 2: separado e unido."
+  ],
+  "inconsistencias": [
+   "O original tem dois 'ANEXO 2' (isolamento domiciliar, p. 15; orientações de biossegurança, pp. 17-18, depois do ANEXO 3); mantido.",
+   "A nota de 28/06/2022 usa 'Monkeypox'; a doença hoje se chama mpox; não há nota posterior da SES-DF no acervo."
+  ]
+ },
+ {
+  "id": "R6-0299",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-10-2023-GESSF-ENCAMINHAMENTO-CER-SAUDE-AUDITIVA.md",
+  "titulo_curto": "NT 10/2023 GESSF — critérios de encaminhamento para os CER e saúde auditiva",
+  "linhas": 492,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 646877,
+  "pdf_sha256": "f5fd906d68ab68fc5f12e707a198065e636b6f704173d818ebd6a4f70600113b",
+  "palavras_pdf": 4760,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "saude-da-pessoa-com-deficiencia",
+    "nome": "Saúde da pessoa com deficiência",
+    "justificativa": "Rede de Cuidados à Pessoa com Deficiência: CER (reabilitação física, intelectual, TEA e auditiva), saúde auditiva e atendimento odontológico a PcD; hoje só cabem em reabilitacao-e-fisioterapia ou saude-bucal. Afeta R6-0299, R6-0409, R6-0413 e o protocolo de atendimento odontológico às pessoas com deficiência (2023) já no acervo."
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Cinco quadros de classificação de risco (pp. 5-9) reconstruídos pela grade: find_tables() nas pp. 5, 6 e 9 e coordenadas dos retângulos coloridos nas pp. 7 e 8; texto das células lido caractere a caractere na ordem original (desfaz a ligadura 'ti' do LibreOffice); cor de cada faixa em texto (colunas VERMELHO/AMARELO/VERDE/AZUL nos quadros adultos e auditivo; primeira coluna nos infantis) e cores de preenchimento registradas nas Observações.",
+   "Anexos 2-4 (pp. 15-17, sem texto) transcritos por leitura visual (Rankin, níveis de gravidade do TEA/DSM-5, GMFCS); imagens guardadas.",
+   "Marcadores '·' e '.' do item 6 convertidos em '- '.",
+   "Vigência 'até a elaboração de documento permanente', não identificado: vigente.",
+   "Proposta de tema novo 'saude-da-pessoa-com-deficiencia' (não criado; documento classificado em reabilitacao-e-fisioterapia)."
+  ],
+  "erros": [
+   "onda6_word.py partia as palavras com ligadura 'ti' nas células ('atvi idades', 'auditvi a', 'diagnóstci o'): 42 faltando e 84 sobrando antes da correção; quadros e Anexo 1 refeitos fora do extrator, conferência zerada.",
+   "onda6_word.py não reconheceu a grade das pp. 7 e 8 (quadros infantis) e espalhou o texto em parágrafos misturados: refeito pelas coordenadas.",
+   "Rótulos dos Anexos 2 a 4 colados numa linha; título 4.5 partido; endereço de autenticidade partido: corrigidos."
+  ],
+  "inconsistencias": [
+   "O PDF publicado é recomposição LibreOffice (03/07/2023) do documento SEI 112507284, sem cabeçalho/rodapé/processo do SEI.",
+   "No quadro de Reabilitação Intelectual e TEA Infantil a faixa AMARELO é preenchida com amarelo-esverdeado (RGB 204,255,0), diferente do amarelo (255,255,0) dos outros quadros."
+  ]
+ }
+]

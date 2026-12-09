@@ -1,0 +1,654 @@
+[
+ {
+  "id": "R6-0398",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-25-2024-GEO-ENCAMINHAMENTO-PERIODONTIA.md",
+  "titulo_curto": "NT 25/2024 GEO — critérios de encaminhamento em Periodontia",
+  "linhas": 285,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 76088,
+  "pdf_sha256": "74159d6d0acfa897ff005ed18eab8c3cc1edcee7c2f0a64b6c8eca498f565f5b",
+  "palavras_pdf": 1620,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator) para as notas de critérios de encaminhamento da GEO: retira o rodapé que o SEI grava em cada página do PDF exportado pelo wkhtmltopdf, marca os títulos (faixas numeradas ###, subtítulos ####), troca o quadro de classificação de risco pelo refeito por g4_tabela_risco.py (conferindo as palavras do trecho) e une parágrafos partidos (nota de rodapé, ano da referência, '2015.' da assinatura, e-mail).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_geo_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): refaz tabelas de duas colunas (cor | critérios) a partir de find_tables(), com as linhas de cada célula reunidas em parágrafos pelo espaço entre elas e o sobrescrito pequeno convertido em ¹ ² ³.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_tabela_risco.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do .md pronto contra o PDF, sem marcação Markdown, imagens e blocos de texto de figura, com linhas retiradas (--removidos) descontadas, ligaduras desfeitas, NFKC (sobrescrito ² = 2) e palavras separadas dos números nos dois lados.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras suspeitas de ligadura trocada do wkhtmltopdf (caractere de controle, 'ơ', maiúscula ou algarismo no meio de palavra minúscula, palavra fora do dicionário pyspellchecker).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_suspeitos.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Série GEO NT 25 a 32/2024: nome NOTA-TECNICA-SESDF-<nº>-2024-GEO-ENCAMINHAMENTO-<ESPECIALIDADE> e temas [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal] com subtema acesso-ambulatorial-eletivo, como pedido pela coordenadora e como o grupo 5 fez nas NT 33 a 41/2024.",
+   "Quadro de classificação de risco refeito da grade do PDF em blocos D1 (cor em negrito, critérios em lista), no formato da NT 4/2026 da GEO já no acervo; critérios fora do quadro mantidos como parágrafos, como no PDF.",
+   "Vigência: validade de 12 meses contada da última assinatura (18/12/2024), vencida em 18/12/2025; a nota continua no site da SES-DF, por isso 'vigente' com status 'Vigente em atualização' (precedente da NT 4/2022 GESTI).",
+   "Relação 'altera' para a NT de 2023 que o texto declara atualizar (alvo null: não está no acervo)."
+  ],
+  "erros": [
+   "onda6_sei.py lia o quadro de classificação de risco em linhas soltas, com as cores misturadas aos critérios; refeito com g4_tabela_risco.py.",
+   "onda6_sei.py não retira o rodapé do SEI do PDF do wkhtmltopdf (5 linhas 'Nota Técnica 25 (…) SEI … / pg. N'), que partia parágrafos; retirado e descontado na conferência.",
+   "Busca de ligaduras trocadas (g4_suspeitos.py): nenhuma; o PDF usa Times (Qt) ou o texto do Chrome/Edge está correto."
+  ],
+  "inconsistencias": [
+   "PDF exportado pelo SEI em 23/02/2026, depois do vencimento da validade declarada."
+  ]
+ },
+ {
+  "id": "R6-0399",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-26-2024-GEO-ENCAMINHAMENTO-PROTESE-DENTARIA.md",
+  "titulo_curto": "NT 26/2024 GEO — critérios de encaminhamento em Prótese dentária",
+  "linhas": 246,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 65674,
+  "pdf_sha256": "ef5857a6b85f535f686e1edbe2cd592fc48f2b7a29d331e6e2d0bf66eed0339e",
+  "palavras_pdf": 1370,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator) para as notas de critérios de encaminhamento da GEO: retira o rodapé que o SEI grava em cada página do PDF exportado pelo wkhtmltopdf, marca os títulos (faixas numeradas ###, subtítulos ####), troca o quadro de classificação de risco pelo refeito por g4_tabela_risco.py (conferindo as palavras do trecho) e une parágrafos partidos (nota de rodapé, ano da referência, '2015.' da assinatura, e-mail).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_geo_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): refaz tabelas de duas colunas (cor | critérios) a partir de find_tables(), com as linhas de cada célula reunidas em parágrafos pelo espaço entre elas e o sobrescrito pequeno convertido em ¹ ² ³.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_tabela_risco.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do .md pronto contra o PDF, sem marcação Markdown, imagens e blocos de texto de figura, com linhas retiradas (--removidos) descontadas, ligaduras desfeitas, NFKC (sobrescrito ² = 2) e palavras separadas dos números nos dois lados.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras suspeitas de ligadura trocada do wkhtmltopdf (caractere de controle, 'ơ', maiúscula ou algarismo no meio de palavra minúscula, palavra fora do dicionário pyspellchecker).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_suspeitos.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Série GEO NT 25 a 32/2024: nome NOTA-TECNICA-SESDF-<nº>-2024-GEO-ENCAMINHAMENTO-<ESPECIALIDADE> e temas [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal] com subtema acesso-ambulatorial-eletivo, como pedido pela coordenadora e como o grupo 5 fez nas NT 33 a 41/2024.",
+   "Quadro de classificação de risco refeito da grade do PDF em blocos D1 (cor em negrito, critérios em lista), no formato da NT 4/2026 da GEO já no acervo; critérios fora do quadro mantidos como parágrafos, como no PDF.",
+   "Edição anterior da NT 4/2026 GEO (Prótese dentária, já no acervo): gravado {tipo: edicao-anterior-de, alvo: NOTA-TECNICA-SESDF-4-2026-GEO-ENCAMINHAMENTO-PROTESE-DENTARIA}; vigência 'nao-verificada' (sem revogação expressa). A coordenadora deve gravar no NOTA-TECNICA-SESDF-4-2026-GEO-ENCAMINHAMENTO-PROTESE-DENTARIA.md a relação inversa {tipo: edicao-posterior-de, referencia: \"Nota Técnica nº 26/2024 - SES/SAIS/COASIS/DASIS/GEO, Prótese dentária, 2024\", alvo: NOTA-TECNICA-SESDF-26-2024-GEO-ENCAMINHAMENTO-PROTESE-DENTARIA}.",
+   "Relação 'altera' para a NT de 2023 que o texto declara atualizar (alvo null: não está no acervo)."
+  ],
+  "erros": [
+   "onda6_sei.py lia o quadro de classificação de risco em linhas soltas, com as cores misturadas aos critérios; refeito com g4_tabela_risco.py.",
+   "onda6_sei.py não retira o rodapé do SEI do PDF do wkhtmltopdf (4 linhas 'Nota Técnica 26 (…) SEI … / pg. N'), que partia parágrafos; retirado e descontado na conferência.",
+   "Busca de ligaduras trocadas (g4_suspeitos.py): nenhuma; o PDF usa Times (Qt) ou o texto do Chrome/Edge está correto."
+  ],
+  "inconsistencias": [
+   "A NT 4/2026 (edição posterior) diz atualizar a NT 41/2023, a mesma que esta NT 26/2024 atualiza, sem citar a NT 26/2024."
+  ]
+ },
+ {
+  "id": "R6-0400",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-27-2024-GEO-ENCAMINHAMENTO-DISTURBIOS-TEMPOROMANDIBULARES-DOR-OROFACIAL.md",
+  "titulo_curto": "NT 27/2024 GEO — critérios de encaminhamento em Distúrbios Temporomandibulares e Dor Orofacial",
+  "linhas": 266,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 168172,
+  "pdf_sha256": "6879cb55d5394c70da064fb12e8c095835d1d77dd0bd19c19ea6e2e7055e4352",
+  "palavras_pdf": 1551,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator) para as notas de critérios de encaminhamento da GEO: retira o rodapé que o SEI grava em cada página do PDF exportado pelo wkhtmltopdf, marca os títulos (faixas numeradas ###, subtítulos ####), troca o quadro de classificação de risco pelo refeito por g4_tabela_risco.py (conferindo as palavras do trecho) e une parágrafos partidos (nota de rodapé, ano da referência, '2015.' da assinatura, e-mail).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_geo_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): refaz tabelas de duas colunas (cor | critérios) a partir de find_tables(), com as linhas de cada célula reunidas em parágrafos pelo espaço entre elas e o sobrescrito pequeno convertido em ¹ ² ³.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_tabela_risco.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do .md pronto contra o PDF, sem marcação Markdown, imagens e blocos de texto de figura, com linhas retiradas (--removidos) descontadas, ligaduras desfeitas, NFKC (sobrescrito ² = 2) e palavras separadas dos números nos dois lados.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras suspeitas de ligadura trocada do wkhtmltopdf (caractere de controle, 'ơ', maiúscula ou algarismo no meio de palavra minúscula, palavra fora do dicionário pyspellchecker).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_suspeitos.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Série GEO NT 25 a 32/2024: nome NOTA-TECNICA-SESDF-<nº>-2024-GEO-ENCAMINHAMENTO-<ESPECIALIDADE> e temas [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal] com subtema acesso-ambulatorial-eletivo, como pedido pela coordenadora e como o grupo 5 fez nas NT 33 a 41/2024.",
+   "Quadro de classificação de risco refeito da grade do PDF em blocos D1 (cor em negrito, critérios em lista), no formato da NT 4/2026 da GEO já no acervo; critérios fora do quadro mantidos como parágrafos, como no PDF.",
+   "Vigência: validade de 12 meses contada da última assinatura (18/12/2024), vencida em 18/12/2025; a nota continua no site da SES-DF, por isso 'vigente' com status 'Vigente em atualização' (precedente da NT 4/2022 GESTI).",
+   "Relação 'altera' para a NT de 2023 que o texto declara atualizar (alvo null: não está no acervo)."
+  ],
+  "erros": [
+   "onda6_sei.py lia o quadro de classificação de risco em linhas soltas, com as cores misturadas aos critérios; refeito com g4_tabela_risco.py.",
+   "Busca de ligaduras trocadas (g4_suspeitos.py): nenhuma; o PDF usa Times (Qt) ou o texto do Chrome/Edge está correto."
+  ],
+  "inconsistencias": [
+   "Título do manifesto cita um número SEI (1772…) que não aparece no PDF; o documento é o SEI nº 154454719.",
+   "Assunto e objetivo repetem 'na especialidade na especialidade de' (mantido)."
+  ]
+ },
+ {
+  "id": "R6-0401",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-28-2024-GEO-ENCAMINHAMENTO-ENDODONTIA.md",
+  "titulo_curto": "NT 28/2024 GEO — critérios de encaminhamento em Endodontia",
+  "linhas": 277,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 182105,
+  "pdf_sha256": "5c0a93787523af6d42fa4cd778a2277ed63fb47b9a481d6098233828b10487b8",
+  "palavras_pdf": 1575,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator) para as notas de critérios de encaminhamento da GEO: retira o rodapé que o SEI grava em cada página do PDF exportado pelo wkhtmltopdf, marca os títulos (faixas numeradas ###, subtítulos ####), troca o quadro de classificação de risco pelo refeito por g4_tabela_risco.py (conferindo as palavras do trecho) e une parágrafos partidos (nota de rodapé, ano da referência, '2015.' da assinatura, e-mail).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_geo_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): refaz tabelas de duas colunas (cor | critérios) a partir de find_tables(), com as linhas de cada célula reunidas em parágrafos pelo espaço entre elas e o sobrescrito pequeno convertido em ¹ ² ³.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_tabela_risco.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do .md pronto contra o PDF, sem marcação Markdown, imagens e blocos de texto de figura, com linhas retiradas (--removidos) descontadas, ligaduras desfeitas, NFKC (sobrescrito ² = 2) e palavras separadas dos números nos dois lados.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras suspeitas de ligadura trocada do wkhtmltopdf (caractere de controle, 'ơ', maiúscula ou algarismo no meio de palavra minúscula, palavra fora do dicionário pyspellchecker).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_suspeitos.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Série GEO NT 25 a 32/2024: nome NOTA-TECNICA-SESDF-<nº>-2024-GEO-ENCAMINHAMENTO-<ESPECIALIDADE> e temas [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal] com subtema acesso-ambulatorial-eletivo, como pedido pela coordenadora e como o grupo 5 fez nas NT 33 a 41/2024.",
+   "Quadro de classificação de risco refeito da grade do PDF em blocos D1 (cor em negrito, critérios em lista), no formato da NT 4/2026 da GEO já no acervo; critérios fora do quadro mantidos como parágrafos, como no PDF.",
+   "Vigência: validade de 12 meses contada da última assinatura (18/12/2024), vencida em 18/12/2025; a nota continua no site da SES-DF, por isso 'vigente' com status 'Vigente em atualização' (precedente da NT 4/2022 GESTI).",
+   "Relação 'altera' para a NT de 2023 que o texto declara atualizar (alvo null: não está no acervo)."
+  ],
+  "erros": [
+   "onda6_sei.py lia o quadro de classificação de risco em linhas soltas, com as cores misturadas aos critérios; refeito com g4_tabela_risco.py.",
+   "Busca de ligaduras trocadas (g4_suspeitos.py): nenhuma; o PDF usa Times (Qt) ou o texto do Chrome/Edge está correto."
+  ],
+  "inconsistencias": [
+   "Título do manifesto cita um número SEI (1772…) que não aparece no PDF; o documento é o SEI nº 154455302."
+  ]
+ },
+ {
+  "id": "R6-0402",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-29-2024-GEO-ENCAMINHAMENTO-ESTOMATOLOGIA.md",
+  "titulo_curto": "NT 29/2024 GEO — critérios de encaminhamento em Estomatologia Odontológica",
+  "linhas": 302,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 69370,
+  "pdf_sha256": "88f529caa023b9a5f8ca029e59a782c592a76a01fb43b0fc5523578b8901bd49",
+  "palavras_pdf": 1546,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator) para as notas de critérios de encaminhamento da GEO: retira o rodapé que o SEI grava em cada página do PDF exportado pelo wkhtmltopdf, marca os títulos (faixas numeradas ###, subtítulos ####), troca o quadro de classificação de risco pelo refeito por g4_tabela_risco.py (conferindo as palavras do trecho) e une parágrafos partidos (nota de rodapé, ano da referência, '2015.' da assinatura, e-mail).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_geo_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): refaz tabelas de duas colunas (cor | critérios) a partir de find_tables(), com as linhas de cada célula reunidas em parágrafos pelo espaço entre elas e o sobrescrito pequeno convertido em ¹ ² ³.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_tabela_risco.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do .md pronto contra o PDF, sem marcação Markdown, imagens e blocos de texto de figura, com linhas retiradas (--removidos) descontadas, ligaduras desfeitas, NFKC (sobrescrito ² = 2) e palavras separadas dos números nos dois lados.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras suspeitas de ligadura trocada do wkhtmltopdf (caractere de controle, 'ơ', maiúscula ou algarismo no meio de palavra minúscula, palavra fora do dicionário pyspellchecker).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_suspeitos.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Série GEO NT 25 a 32/2024: nome NOTA-TECNICA-SESDF-<nº>-2024-GEO-ENCAMINHAMENTO-<ESPECIALIDADE> e temas [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal] com subtema acesso-ambulatorial-eletivo, como pedido pela coordenadora e como o grupo 5 fez nas NT 33 a 41/2024.",
+   "Quadro de classificação de risco refeito da grade do PDF em blocos D1 (cor em negrito, critérios em lista), no formato da NT 4/2026 da GEO já no acervo; critérios fora do quadro mantidos como parágrafos, como no PDF.",
+   "Vigência: validade de 12 meses contada da última assinatura (18/12/2024), vencida em 18/12/2025; a nota continua no site da SES-DF, por isso 'vigente' com status 'Vigente em atualização' (precedente da NT 4/2022 GESTI).",
+   "Relação 'altera' para a NT de 2023 que o texto declara atualizar (alvo null: não está no acervo).",
+   "Itens recuados por espaços (Língua saburrosa a Tatuagem por amálgama) viraram lista '- '."
+  ],
+  "erros": [
+   "onda6_sei.py lia o quadro de classificação de risco em linhas soltas, com as cores misturadas aos critérios; refeito com g4_tabela_risco.py.",
+   "onda6_sei.py não retira o rodapé do SEI do PDF do wkhtmltopdf (5 linhas 'Nota Técnica 29 (…) SEI … / pg. N'), que partia parágrafos; retirado e descontado na conferência.",
+   "Busca de ligaduras trocadas (g4_suspeitos.py): nenhuma; o PDF usa Times (Qt) ou o texto do Chrome/Edge está correto."
+  ],
+  "inconsistencias": [
+   "O item DO OBJETIVO diz 'especialidade de Periodontia', mas a nota é de Estomatologia Odontológica (mantido)."
+  ]
+ },
+ {
+  "id": "R6-0403",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-30-2024-GEO-ENCAMINHAMENTO-ODONTOPEDIATRIA.md",
+  "titulo_curto": "NT 30/2024 GEO — critérios de encaminhamento em Odontopediatria",
+  "linhas": 272,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 170036,
+  "pdf_sha256": "e7e5af1a90fc7edcd3919bcf266b91831a05cdca02cba919e7bcd3501d04fb6f",
+  "palavras_pdf": 1627,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator) para as notas de critérios de encaminhamento da GEO: retira o rodapé que o SEI grava em cada página do PDF exportado pelo wkhtmltopdf, marca os títulos (faixas numeradas ###, subtítulos ####), troca o quadro de classificação de risco pelo refeito por g4_tabela_risco.py (conferindo as palavras do trecho) e une parágrafos partidos (nota de rodapé, ano da referência, '2015.' da assinatura, e-mail).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_geo_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): refaz tabelas de duas colunas (cor | critérios) a partir de find_tables(), com as linhas de cada célula reunidas em parágrafos pelo espaço entre elas e o sobrescrito pequeno convertido em ¹ ² ³.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_tabela_risco.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do .md pronto contra o PDF, sem marcação Markdown, imagens e blocos de texto de figura, com linhas retiradas (--removidos) descontadas, ligaduras desfeitas, NFKC (sobrescrito ² = 2) e palavras separadas dos números nos dois lados.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras suspeitas de ligadura trocada do wkhtmltopdf (caractere de controle, 'ơ', maiúscula ou algarismo no meio de palavra minúscula, palavra fora do dicionário pyspellchecker).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_suspeitos.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Série GEO NT 25 a 32/2024: nome NOTA-TECNICA-SESDF-<nº>-2024-GEO-ENCAMINHAMENTO-<ESPECIALIDADE> e temas [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal] com subtema acesso-ambulatorial-eletivo, como pedido pela coordenadora e como o grupo 5 fez nas NT 33 a 41/2024.",
+   "Quadro de classificação de risco refeito da grade do PDF em blocos D1 (cor em negrito, critérios em lista), no formato da NT 4/2026 da GEO já no acervo; critérios fora do quadro mantidos como parágrafos, como no PDF.",
+   "Vigência: validade de 12 meses contada da última assinatura (18/12/2024), vencida em 18/12/2025; a nota continua no site da SES-DF, por isso 'vigente' com status 'Vigente em atualização' (precedente da NT 4/2022 GESTI).",
+   "Relação 'altera' para a NT de 2023 que o texto declara atualizar (alvo null: não está no acervo)."
+  ],
+  "erros": [
+   "onda6_sei.py lia o quadro de classificação de risco em linhas soltas, com as cores misturadas aos critérios; refeito com g4_tabela_risco.py.",
+   "Busca de ligaduras trocadas (g4_suspeitos.py): nenhuma; o PDF usa Times (Qt) ou o texto do Chrome/Edge está correto."
+  ],
+  "inconsistencias": [
+   "Título do manifesto cita um número SEI (1772…) que não aparece no PDF; o documento é o SEI nº 154456572."
+  ]
+ },
+ {
+  "id": "R6-0404",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-31-2024-GEO-ENCAMINHAMENTO-ODONTOLOGIA-PCD-PNE.md",
+  "titulo_curto": "NT 31/2024 GEO — critérios de encaminhamento em Odontologia para a Pessoa com Deficiência (PcD) e Paciente com Necessidades Especiais (PNE)",
+  "linhas": 292,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 71207,
+  "pdf_sha256": "eda6e059edaa2057072cfcfd15bdccef61a77f10b0aa55ffa995c6e3ecddec4d",
+  "palavras_pdf": 1848,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator) para as notas de critérios de encaminhamento da GEO: retira o rodapé que o SEI grava em cada página do PDF exportado pelo wkhtmltopdf, marca os títulos (faixas numeradas ###, subtítulos ####), troca o quadro de classificação de risco pelo refeito por g4_tabela_risco.py (conferindo as palavras do trecho) e une parágrafos partidos (nota de rodapé, ano da referência, '2015.' da assinatura, e-mail).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_geo_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): refaz tabelas de duas colunas (cor | critérios) a partir de find_tables(), com as linhas de cada célula reunidas em parágrafos pelo espaço entre elas e o sobrescrito pequeno convertido em ¹ ² ³.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_tabela_risco.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do .md pronto contra o PDF, sem marcação Markdown, imagens e blocos de texto de figura, com linhas retiradas (--removidos) descontadas, ligaduras desfeitas, NFKC (sobrescrito ² = 2) e palavras separadas dos números nos dois lados.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras suspeitas de ligadura trocada do wkhtmltopdf (caractere de controle, 'ơ', maiúscula ou algarismo no meio de palavra minúscula, palavra fora do dicionário pyspellchecker).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_suspeitos.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Série GEO NT 25 a 32/2024: nome NOTA-TECNICA-SESDF-<nº>-2024-GEO-ENCAMINHAMENTO-<ESPECIALIDADE> e temas [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal] com subtema acesso-ambulatorial-eletivo, como pedido pela coordenadora e como o grupo 5 fez nas NT 33 a 41/2024.",
+   "Quadro de classificação de risco refeito da grade do PDF em blocos D1 (cor em negrito, critérios em lista), no formato da NT 4/2026 da GEO já no acervo; critérios fora do quadro mantidos como parágrafos, como no PDF.",
+   "Vigência: validade de 12 meses contada da última assinatura (18/12/2024), vencida em 18/12/2025; a nota continua no site da SES-DF, por isso 'vigente' com status 'Vigente em atualização' (precedente da NT 4/2022 GESTI).",
+   "Relação 'altera' para a NT de 2023 que o texto declara atualizar (alvo null: não está no acervo).",
+   "Subitens com hífen colado no quadro ('-Doenças…') viraram segundo nível '  - '; 'Diabetes tipo 1/2' recuados viraram lista."
+  ],
+  "erros": [
+   "onda6_sei.py lia o quadro de classificação de risco em linhas soltas, com as cores misturadas aos critérios; refeito com g4_tabela_risco.py.",
+   "onda6_sei.py não retira o rodapé do SEI do PDF do wkhtmltopdf (5 linhas 'Nota Técnica 31 (…) SEI … / pg. N'), que partia parágrafos; retirado e descontado na conferência.",
+   "Busca de ligaduras trocadas (g4_suspeitos.py): nenhuma; o PDF usa Times (Qt) ou o texto do Chrome/Edge está correto."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0405",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-32-2024-GEO-ENCAMINHAMENTO-CIRURGIA-ORAL-MENOR.md",
+  "titulo_curto": "NT 32/2024 GEO — critérios de encaminhamento em Cirurgia oral menor",
+  "linhas": 283,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2025-12-18",
+  "pdf_bytes": 180612,
+  "pdf_sha256": "9be2312738e12edf53b59c9975ec28d9b2003463f123c9485b739b0c24c77b1d",
+  "palavras_pdf": 1513,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator) para as notas de critérios de encaminhamento da GEO: retira o rodapé que o SEI grava em cada página do PDF exportado pelo wkhtmltopdf, marca os títulos (faixas numeradas ###, subtítulos ####), troca o quadro de classificação de risco pelo refeito por g4_tabela_risco.py (conferindo as palavras do trecho) e une parágrafos partidos (nota de rodapé, ano da referência, '2015.' da assinatura, e-mail).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_geo_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): refaz tabelas de duas colunas (cor | critérios) a partir de find_tables(), com as linhas de cada célula reunidas em parágrafos pelo espaço entre elas e o sobrescrito pequeno convertido em ¹ ² ³.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_tabela_risco.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do .md pronto contra o PDF, sem marcação Markdown, imagens e blocos de texto de figura, com linhas retiradas (--removidos) descontadas, ligaduras desfeitas, NFKC (sobrescrito ² = 2) e palavras separadas dos números nos dois lados.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras suspeitas de ligadura trocada do wkhtmltopdf (caractere de controle, 'ơ', maiúscula ou algarismo no meio de palavra minúscula, palavra fora do dicionário pyspellchecker).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_suspeitos.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Série GEO NT 25 a 32/2024: nome NOTA-TECNICA-SESDF-<nº>-2024-GEO-ENCAMINHAMENTO-<ESPECIALIDADE> e temas [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal] com subtema acesso-ambulatorial-eletivo, como pedido pela coordenadora e como o grupo 5 fez nas NT 33 a 41/2024.",
+   "Quadro de classificação de risco refeito da grade do PDF em blocos D1 (cor em negrito, critérios em lista), no formato da NT 4/2026 da GEO já no acervo; critérios fora do quadro mantidos como parágrafos, como no PDF.",
+   "Vigência: validade de 12 meses contada da última assinatura (18/12/2024), vencida em 18/12/2025; a nota continua no site da SES-DF, por isso 'vigente' com status 'Vigente em atualização' (precedente da NT 4/2022 GESTI).",
+   "Relação 'altera' para a NT de 2023 que o texto declara atualizar (alvo null: não está no acervo)."
+  ],
+  "erros": [
+   "onda6_sei.py lia o quadro de classificação de risco em linhas soltas, com as cores misturadas aos critérios; refeito com g4_tabela_risco.py.",
+   "Busca de ligaduras trocadas (g4_suspeitos.py): nenhuma; o PDF usa Times (Qt) ou o texto do Chrome/Edge está correto."
+  ],
+  "inconsistencias": [
+   "Título do manifesto cita um número SEI (1772…) que não aparece no PDF; o documento é o SEI nº 154458297."
+  ]
+ },
+ {
+  "id": "R6-0397",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-21-2025-GEO-ORGANIZACAO-ALOCACAO-EQUIPES-SAUDE-BUCAL-ESF.md",
+  "linhas": 320,
+  "temas": [
+   "saude-bucal",
+   "atencao-primaria-a-saude",
+   "jornada-e-escalas",
+   "saude-prisional"
+  ],
+  "palavras_pdf": 3318,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "dividido": false,
+  "problemas": [],
+  "titulo_curto": "NT Conjunta 21/2025 GEO/GESFAM — organização e alocação das equipes de saúde bucal da ESF",
+  "vigencia_fim_declarada": "2026-08-13",
+  "pdf_bytes": 113525,
+  "pdf_sha256": "3e53d0be943a6a5b8a4954450a7d433e8ab9c65a6d532614676b3ce11257fa2d",
+  "figuras_guardadas": 4,
+  "leituras_pendentes": [],
+  "propostas_tema": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do .md pronto contra o PDF, sem marcação Markdown, imagens e blocos de texto de figura, com linhas retiradas (--removidos) descontadas, ligaduras desfeitas, NFKC (sobrescrito ² = 2) e palavras separadas dos números nos dois lados.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras suspeitas de ligadura trocada do wkhtmltopdf (caractere de controle, 'ơ', maiúscula ou algarismo no meio de palavra minúscula, palavra fora do dicionário pyspellchecker).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_suspeitos.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nota conjunta GEO + GESFAM: nome pela última sigla do cabeçalho do SEI (GEO), natureza conjunta no título e na ficha.",
+   "Temas: saude-bucal (principal), atencao-primaria-a-saude, jornada-e-escalas (dimensionamento de equipes) e saude-prisional (item 2.2.1, eAPP).",
+   "Quatro fórmulas em imagem (p. 2) guardadas no formato original em assets/ e transcritas por leitura visual abaixo de cada uma.",
+   "Quadros 01 a 03 refeitos em tabela Markdown a partir de find_tables(); 2.2.1 a 2.2.3 com #####.",
+   "Vigência: 12 meses após a assinatura (13/08/2025), vencida em 13/08/2026; continua no site: 'Vigente em atualização'."
+  ],
+  "erros": [
+   "onda6_sei.py não marcou '1. CONTEXTO' como título, juntou as duas siglas das unidades numa linha, leu os quadros em linhas soltas e abriu como parágrafo novo três quebras de linha das referências; corrigido à mão.",
+   "Rodapé do SEI (6 linhas) colado ao texto; retirado e descontado."
+  ],
+  "inconsistencias": [
+   "Cabeçalho do SEI: 'Nota Técnica N.º 21/2025 - SES/SAIS/COASIS/DASIS/GEO'; texto: 'Nota Técnica Conjunta N º 21 de 2025' de GEO e GESFAM."
+  ]
+ },
+ {
+  "id": "R6-0422",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2020-SAIS-FLUXO-CARDIOPATIAS-CONGENITAS-PEDIATRICAS.md",
+  "linhas": 307,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "transferencias-e-capacidade",
+   "regulacao-do-acesso",
+   "terapia-intensiva"
+  ],
+  "palavras_pdf": 2604,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "dividido": false,
+  "problemas": [],
+  "titulo_curto": "NT 1/2020 SAIS (GT HCB/ICDF) — fluxo de atendimento das cardiopatias congênitas pediátricas",
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 337970,
+  "pdf_sha256": "199d653a956d30bcff0ee9767c480885f36fcfb858711478ac8f6ecaf3ab3b9e",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "propostas_tema": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do .md pronto contra o PDF, sem marcação Markdown, imagens e blocos de texto de figura, com linhas retiradas (--removidos) descontadas, ligaduras desfeitas, NFKC (sobrescrito ² = 2) e palavras separadas dos números nos dois lados.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome com a sigla SAIS: o cabeçalho traz 'SES/SAIS/GT-OS-09-2020' (grupo de trabalho, não sigla de unidade).",
+   "Temas: saude-da-crianca-e-do-adolescente, transferencias-e-capacidade, regulacao-do-acesso, terapia-intensiva; subtemas transferencias-inter-hospitalares, acesso-cirurgico-eletivo, acesso-em-urgencia-e-internacao.",
+   "Fluxograma do Anexo (JPEG 2421×1130, Bizagi) guardado e transcrito por leitura visual, caminho a caminho; no cruzamento de dois conectores abaixo do losango 'Quadro Clínico Agravado…', a leitura seguiu o texto da nota.",
+   "Seções sem número em negrito com ###; lista das cardiopatias críticas em dois níveis.",
+   "Sem prazo de validade e sem substituta: 'vigente'."
+  ],
+  "erros": [
+   "onda6_sei.py não marca títulos sem numeração; marcados à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto e site: 'SES/SAIS/COASIS/DASIS'; PDF: 'SES/SAIS/GT-OS-09-2020'.",
+   "O PDF não tem assinaturas eletrônicas.",
+   "O texto remete ao 'ANEXO 7.1', mas o anexo se chama só 'ANEXO'."
+  ]
+ },
+ {
+  "id": "R6-0387",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-GESINT-REGULACAO-ACESSO-NEFROLOGIA.md",
+  "linhas": 995,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "doencas-cronicas-nao-transmissiveis",
+   "atencao-hospitalar"
+  ],
+  "palavras_pdf": 7037,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "dividido": false,
+  "problemas": [],
+  "titulo_curto": "NT 1/2023 GESINT — regulação do acesso à Nefrologia, Transplante Renal e TRS",
+  "vigencia_fim_declarada": "2024-06-22",
+  "pdf_bytes": 589893,
+  "pdf_sha256": "c3b96a46a3d53fee3ee6e8630a0b09db20635e1903884220e907aab8e97967c4",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "propostas_tema": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): refaz tabelas de duas colunas (cor | critérios) a partir de find_tables(), com as linhas de cada célula reunidas em parágrafos pelo espaço entre elas e o sobrescrito pequeno convertido em ¹ ² ³.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_tabela_risco.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do .md pronto contra o PDF, sem marcação Markdown, imagens e blocos de texto de figura, com linhas retiradas (--removidos) descontadas, ligaduras desfeitas, NFKC (sobrescrito ² = 2) e palavras separadas dos números nos dois lados.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras suspeitas de ligadura trocada do wkhtmltopdf (caractere de controle, 'ơ', maiúscula ou algarismo no meio de palavra minúscula, palavra fora do dicionário pyspellchecker).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_suspeitos.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Temas: regulacao-do-acesso, atencao-ambulatorial-especializada, doencas-cronicas-nao-transmissiveis (doença renal crônica), atencao-hospitalar (TRS hospitalar); subtemas acesso-ambulatorial-eletivo e acesso-em-urgencia-e-internacao.",
+   "Hierarquia: seções 1–10 ###, itens 1–5 do fluxo e PARTE I/II ####, PARTE I.A–II.B #####, blocos A)/B) ######.",
+   "Fichas dos Anexos II, III, IV e VI: tabelas de prioridade em blocos D1; Anexos I, V e a sugestão de exames em tabela Markdown; quadrado Wingdings U+F06F escrito '☐'.",
+   "Sobrescrito de 'm2' escrito 'm²'; listas dentro de quadros viraram '- '.",
+   "Vigência: 12 meses a partir da publicação (22/06/2023), vencida em 22/06/2024; continua no site: 'Vigente em atualização'."
+  ],
+  "erros": [
+   "onda6_sei.py: 4 sobrescritos '2' tirados da linha como parágrafo solto; título da PARTE I.A partido com 'ANEXO II' marcado como título; só o item 3 do fluxo marcado como título; tabelas dos anexos em linhas soltas; um parágrafo só com U+200B. Corrigido à mão; conferência do extrator (7 faltando e 14 sobrando, todos do sobrescrito) zerada."
+  ],
+  "inconsistencias": [
+   "Dois cabeçalhos no documento: o do SEI (13/06/2023) e outro colado no texto (16/06/2023, com a Coordenação de Atenção Secundária).",
+   "Fichas das páginas 11 a 13 cortadas na margem direita pela impressão ('Clearan', 'receptor ren', 'SES, D'); transcritas como estão."
+  ]
+ },
+ {
+  "id": "R6-0363",
+  "arquivo_md": null,
+  "titulo_curto": "NT 3/2024 DUAEC — critérios de regulação de consultas em Obstetrícia (69 páginas)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 684159,
+  "pdf_sha256": "cd55f380072e92f48d74caeda21b6534cc38d358d57f0060690033c010fae4e4",
+  "palavras_pdf": 22261,
+  "faltando": null,
+  "sobrando": null,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "Não transcrita (sem .md), por não caber com qualidade no lote: 69 páginas e ~22 mil palavras. As páginas 1 a 54 têm cerca de 45 quadros de critérios (CRITÉRIO | DETALHAMENTO | PRIORIDADE, com linhas de título mescladas, célula de critério mesclada em várias linhas e continuação na página seguinte), que o onda6_sei.py lê em linhas soltas. As páginas 55 a 67 (Anexo 1, 'Compilado da Nota Técnica…') são planilha paisagem de 6 colunas em fonte muito pequena, com a prioridade dada também pela cor das células. As páginas 68 e 69 (Anexo 2, classificação de risco por patologia) são quadro colorido. Recomendação: grupo próprio, com as tabelas refeitas pela grade (find_tables por página, juntando as continuações) e o Anexo 1 lido célula a célula com a cor do preenchimento (§WORD, regra 6)."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Obra devolvida à fila como 'pendente', conforme ONDA6-INSTRUCOES-AGENTE.md (obra grande ou de fichas: devolver em problemas sem gravar o .md)."
+  ],
+  "erros": [
+   "Achados para quem retomar: o PDF (wkhtmltopdf/Qt) tem ligadura 'ti' gravada como '=' em pelo menos 4 palavras ('a=vidades', 'dissocia=vos', 'evalua=on', 'predic=on'); rodapé do SEI 'Nota Técnica 3 (157260338) SEI 00060-00540247/2024-26 / pg. N' colado ao texto em todas as páginas; na p. 33 há um rodapé de outra nota ('Nota Técnica 1 (147373175) SEI 00060-00370196/2024-69 / pg. 21') no meio da lista de CID; conferência do onda6_sei.py: 22.261 palavras, 5 faltando e 4 sobrando (sobrescrito e palavras coladas)."
+  ],
+  "inconsistencias": [
+   "Cabeçalho 'Nota Técnica N.º 3/2024 - SES/SAIS/CATES/DUAEC', mas o item 1 diz 'A presente Nota Técnica N.º 1/2024' (repetido na p. ~54).",
+   "O texto diz que atualiza a NT 10/2023 DUAEC e que a nota anterior fica 'revogada a partir da publicação desta': quem transcrever deve gravar relação 'revoga' (alvo null se a NT 10/2023 não estiver no acervo)."
+  ]
+ }
+]

@@ -1,0 +1,347 @@
+[
+ {
+  "id": "R6-0377",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-7-2025-GCBAF-PRESCRICAO-PREP-PEP-POR-FARMACEUTICO.md",
+  "titulo_curto": "Nota Informativa 7/2025 GCBAF — prescrição de PrEP e PEP pelo farmacêutico",
+  "linhas": 207,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "assistencia-farmaceutica",
+   "prescricao-e-receituario"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 59328,
+  "pdf_sha256": "dab6ec6267778ed150d9bb02ff856aa0d3dec0d94fc46f92d82aa7bb53e130bc",
+  "palavras_pdf": 1710,
+  "faltando": 2,
+  "sobrando": 1,
+  "explicacao_diferencas": "O endereço da referência 16, quebrado no fim da linha, foi unido: as duas partes (\"SEI_MS_..._2024_\" e \"CGAHV_DATHISVSAMS\") faltam e o endereço inteiro sobra como uma palavra.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Espécie nota informativa: nome NOTA-INFORMATIVA-SESDF-7-2025-GCBAF-..., como as notas informativas já no acervo, com especie nota-tecnica.",
+   "Títulos 1 a 6 marcados com ### à mão; referências reunidas em um parágrafo cada; rodapé \"… / pg. N\" do SEI retirado."
+  ],
+  "erros": [
+   "Extrator: não reconheceu os títulos numerados (número e texto em trechos separados) nem retirou o rodapé \"Nota Informativa 7 (…) SEI … / pg. N\" do PDF exportado pelo SEI (wkhtmltopdf/Qt); partiu as referências em linhas soltas. Corrigido à mão.",
+   "PDF: \"terapêucas\" e \"farmacêucos\" sem o \"ti\" no próprio texto do PDF (conferido caractere a caractere e na imagem); mantidos como no original. Fonte Times New Roman, sem trocas de ligadura do wkhtmltopdf."
+  ],
+  "inconsistencias": [
+   "Manifesto registra a unidade como \"GCBA\"; o documento traz \"SES/SULOG/DIASF/GCBAF\".",
+   "Mesmo número (Nota Informativa nº 7/2025) que a nota da GEQUALI já no acervo; são documentos diferentes, de unidades diferentes."
+  ]
+ },
+ {
+  "id": "R6-0388",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2018-DASIS-ENCAMINHAMENTO-NEUROLOGIA-ADULTO.md",
+  "titulo_curto": "NT 6/2018 DASIS — critérios de encaminhamento para Neurologia no Adulto",
+  "linhas": 195,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 173881,
+  "pdf_sha256": "c74b0edf4604d0346110784db0d6246b03640ec55147bed161b2e0bbe7f08b9d",
+  "palavras_pdf": 1787,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Zero, aplicadas ao texto do PDF as 2 trocas de ligadura corrigidas (\"aơpica\" → \"atípica\", \"oŌalmológicas\" → \"oftalmológicas\").",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "tema": "neurologia",
+    "documentos": [
+     "R6-0388",
+     "R6-0389"
+    ],
+    "observacao": "Critérios de encaminhamento para Neurologia no adulto (NT 6/2018) e Neurologia Pediátrica (NT 8/2024); hoje classificados em regulacao-do-acesso + atencao-ambulatorial-especializada. A proposta neurologia já estava aberta com um documento."
+   }
+  ],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tabela dos motivos de encaminhamento (páginas 1 a 4, 3 colunas) montada pela grade dos traços, linhas que atravessam a página reunidas; sinais de alerta da cefaleia (bolinha desenhada) com \"• \" dentro da célula.",
+   "Títulos sem número (DO OBJETIVO, DOS MOTIVOS…, DA CONCLUSÃO) com ###.",
+   "Proposta de tema: neurologia (segundo documento, com R6-0389), ver propostas_tema."
+  ],
+  "erros": [
+   "Extrator: leu a tabela como linhas soltas e misturou as colunas; juntou número da nota e data. Corrigido à mão.",
+   "Ligaduras do Chrome m64 fora da lista do extrator: \"ơ\" (tí) e \"Ō\" (ft), 2 trocas, corrigidas pela imagem da página."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0382",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2019-COASIS-FLUXO-ASSISTENCIAL-SARAMPO.md",
+  "titulo_curto": "NT 1/2019 COASIS — fluxo assistencial de caso suspeito ou confirmado de sarampo",
+  "linhas": 299,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 379349,
+  "pdf_sha256": "4a6e2a43bb2f7a1faa4c011a6bc9ed804ff80a9ee79b22064ff4e7b420d7cac6",
+  "palavras_pdf": 2049,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Fluxograma (imagem PNG 1195×1670, cortada pela impressão na margem direita) guardado inteiro pelo extract_image em assets/…/p003-figura-1.png e transcrito por leitura visual; status Conversão Revisada.",
+   "Subitens de \"Hospital de Referência\" e de EPI passados ao segundo nível; níveis 0 a 2 (quadro de uma célula) como parágrafos."
+  ],
+  "erros": [
+   "Extrator: juntou o título \"DO FLUXO ASSISTENCIAL\" (página 2) ao título da página 4, porque a figura da página 3 é imagem; juntou \"Nível 2 (Detecção)\" ao último item do nível 1. Corrigido à mão."
+  ],
+  "inconsistencias": [
+   "O manifesto lista a obra como \"Nota Técnica nº 01/2019 - COASIS/SAIS/SES-DF\" (identificação do corpo); o SEI a numera \"Nota Técnica SEI-GDF n.º 1/2019 - SES/SAIS/COASIS\". O assunto é sarampo (área Infectologia)."
+  ]
+ },
+ {
+  "id": "R6-0384",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2018-COAPS-RASTREAMENTO-CANCER-DE-MAMA-APS.md",
+  "titulo_curto": "NT 4/2018 COAPS — rastreamento do câncer de mama na APS",
+  "linhas": 253,
+  "temas": [
+   "atencao-oncologica",
+   "saude-da-mulher",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 265886,
+  "pdf_sha256": "e34ba7abb7cec30dca95de2e9367d89dcb66247ce491b2fab5b6cd14ecd6d5d9",
+  "palavras_pdf": 2126,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Transcrita pelo conteúdo do arquivo (NT 4/2018 COAPS), não pelo título do manifesto (NT 4/2022 GEDIAG).",
+   "Tabelas 01 e 02 montadas pela grade dos traços; notas dos modelos de risco mantidas dentro da célula, com asteriscos escapados.",
+   "Relações fundamenta-se-em (seção \"DA BASE LEGAL\"): Portaria SES nº 77/2017 (alvo null) e Protocolo de Detecção Precoce do Câncer de Mama 2016 (alvo PROTOCOLO-SESDF-2016-DETECCAO-PRECOCE-CANCER-DE-MAMA)."
+  ],
+  "erros": [
+   "Extrator: leu as tabelas como linhas soltas; juntou número da nota e data. Corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Títulos de R6-0384 e R6-0386 trocados no manifesto: R6-0384 (sha e34ba7ab…) é a NT 4/2018 SES/SAIS/COAPS (mesmo arquivo de R6-0581, \"duplicata\"); R6-0386 é a NT 4/2022 GEDIAG. A coordenadora pode corrigir os títulos no manifesto."
+  ]
+ },
+ {
+  "id": "R6-0380",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/CIRCULAR-SESDF-2-2020-COASIS-FLUXO-ASSISTENCIAL-NOVO-CORONAVIRUS.md",
+  "titulo_curto": "Circular 2/2020 COASIS — fluxo assistencial do novo coronavírus (2019-nCoV)",
+  "linhas": 405,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 378180,
+  "pdf_sha256": "79d43440c370336984bf90f7166a55ce7384f47b10034026f796fb6089ef5d15",
+  "palavras_pdf": 2957,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Espécie: é a \"Circular n.º 2/2020 - SES/SAIS/COASIS\", não nota técnica. Nome CIRCULAR-SESDF-2-2020-COASIS-… pela regra geral da ETAPA 6 (TIPO-ÓRGÃO-número-ano); especie: outro (a skill não tem \"circular\") e tipo_documental \"Circular\". Primeiro documento dessa espécie no acervo: a coordenadora confirma se INDICE/consolidador aceitam o prefixo CIRCULAR e se prefere especie nota-tecnica, como nas notas informativas.",
+   "Itens marcados com \"→\" no PDF viraram itens de lista sem a seta (segundo nível sob item \"•\", primeiro nível sob o item numerado 2).",
+   "Fluxograma (PNG 960×1707) guardado inteiro e transcrito por leitura visual; status Conversão Revisada.",
+   "Vigência: vigente (sem prazo declarado, ainda publicada no site), com a ressalva no status_documental de que o texto é da fase inicial da emergência (jan/2020) e não se conferiu ato posterior que o substitua."
+  ],
+  "erros": [
+   "Extrator: juntou \"DO FLUXO ASSISTENCIAL\" ao título seguinte (figura entre eles); juntou número da circular e data; \"Assunto\" partido. Corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto chama a obra de \"Fluxo — novo coronavírus\"; o documento é a Circular n.º 2/2020 - SES/SAIS/COASIS, de 31/01/2020."
+  ]
+ },
+ {
+  "id": "R6-0386",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2022-GEDIAG-PAAF-CORE-BIOPSY-MAMA-GUIADAS-POR-IMAGEM.md",
+  "titulo_curto": "NT 4/2022 GEDIAG — PAAF e core biopsy de mama guiadas por imagem",
+  "linhas": 340,
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "atencao-oncologica",
+   "saude-da-mulher"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 274981,
+  "pdf_sha256": "6dab4eccd8dc530d8e93a761d03477d0d213997f72acc4998388abc2f6f4b06f",
+  "palavras_pdf": 2281,
+  "faltando": 26,
+  "sobrando": 14,
+  "explicacao_diferencas": "Os 7 números de CPF dos médicos executantes da grade de distribuição (item 9) não foram transcritos: faltam os 26 grupos de algarismos e sobram as 14 palavras das 7 marcas \"[número omitido]\". Nenhuma outra diferença.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Transcrita pelo conteúdo do arquivo (NT 4/2022 GEDIAG), não pelo título do manifesto (NT 4/2018 COAPS).",
+   "Dados pessoais: os CPFs de 7 médicos (grade de distribuição, páginas 5 e 6) foram trocados por \"[número omitido]\" no acervo público, no cuidado do item POP-DADOS-L6; levar à caixa de decisões para o Victor decidir se transcreve os números (estão no PDF publicado no site) ou mantém a omissão. Os números não foram copiados para este relatório.",
+   "Quatro tabelas montadas pela grade dos traços; células mescladas de largura toda na primeira coluna; títulos \"N - TEXTO:\" com ###."
+  ],
+  "erros": [
+   "Extrator: não reconheceu os títulos \"1 - \", \"2 – \"; juntou \"- SIGTAP\" e \"- Sinônimos\" na quebra da página 1→2 e dois itens do item 3; leu as tabelas como linhas soltas. Corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Títulos de R6-0384 e R6-0386 trocados no manifesto (ver R6-0384)."
+  ]
+ },
+ {
+  "id": "R6-0379",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2020-GESAMB-ENCAMINHAMENTO-INFECTOLOGIA.md",
+  "titulo_curto": "NT 2/2020 GESAMB — critérios de encaminhamento para Infectologia",
+  "linhas": 560,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "doencas-infecciosas-e-transmissiveis",
+   "ist-hiv-e-hepatites-virais"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 364151,
+  "pdf_sha256": "84ed3f3f3652f2a33765328ae3b0dd6cfa81b08f837f72e8cd4b2083ee4f7c60",
+  "palavras_pdf": 3264,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Hierarquia: DO OBJETIVO / DOS MOTIVOS / CONCLUSÃO com ###; grupos I–XIV, Doenças Fúngicas e XXI com ####; subgrupos 1–3 com #####. Numeração romana salta de XIV para XXI no original.",
+   "Sobrescritos 10<sup>5</sup> e 37,8<sup>o</sup> marcados com <sup>.",
+   "O sinal \">\" com traço desenhado embaixo (visto como \"≥\") antes de 10<sup>5</sup> transcrito como \"≥\" (detectado caractere a caractere; 2 ocorrências)."
+  ],
+  "erros": [
+   "Extrator: corpo em Times New Roman com entrelinha justa — juntou data, assunto, título e item I num parágrafo e cada título de doença ao rótulo seguinte; deixou os sobrescritos em linhas soltas (\"5\", \"5\", \"o\"). Corrigido à mão.",
+   "PDF: \"exame sico\" e \"jusficar\" sem \"fí\"/\"ti\" no próprio PDF (conferido na imagem); mantidos."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0389",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2024-DASIS-ENCAMINHAMENTO-NEUROLOGIA-PEDIATRICA.md",
+  "titulo_curto": "NT 8/2024 DASIS — critérios de encaminhamento para Neurologia Pediátrica",
+  "linhas": 440,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 451344,
+  "pdf_sha256": "2d555512b42f6baad7e9e21a790c916ff781cfec1d712c24e8c75b6e8a7f1474",
+  "palavras_pdf": 4388,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "tema": "neurologia",
+    "documentos": [
+     "R6-0388",
+     "R6-0389"
+    ]
+   }
+  ],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Seção 5 (10 condições em fichas de critérios, tabelas de prioridade, \"não são motivos\" e resumo por cor) montada a partir das células de find_tables() com o texto lido palavra a palavra; uma tabela de 2 colunas por condição, com nome/CIDs/definição na primeira linha.",
+   "Proposta de tema neurologia (com R6-0388)."
+  ],
+  "erros": [
+   "Extrator: leu todas as fichas como linhas soltas; não reconheceu os títulos 6 a 9 e 7.1. find_tables() não detectou 9 tabelas pequenas de prioridade e o cabeçalho de 3 condições que começam no pé da página; lidos pela área da página. Corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Vigência declarada (item 6): \"Após a finalização do protocolo ou outro documento normativo\" — sem data."
+  ]
+ },
+ {
+  "id": "R6-0350",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-11-2023-DUAEC-REGULACAO-CONSULTAS-GINECOLOGIA.md",
+  "titulo_curto": "NT 11/2023 DUAEC — critérios de regulação de consultas em Ginecologia (com Anexos 1 a 5)",
+  "linhas": 1948,
+  "temas": [
+   "regulacao-do-acesso",
+   "saude-da-mulher",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": "2025-08-23",
+  "pdf_bytes": 978588,
+  "pdf_sha256": "a4590392f62515e2a5fd65d68192e0cdfd7dcee95a3570efb21e6389c2a209d0",
+  "palavras_pdf": 25918,
+  "faltando": 0,
+  "sobrando": 30,
+  "explicacao_diferencas": "Nota e cinco anexos juntos: as 30 palavras sobrando são dos cinco títulos editoriais \"### Anexo — Anexo N (NT 11/2023)\". Aplicadas ao Anexo 1 as 2 trocas de ligadura (\"Diagnós7co\", \"descri7vo\"). Nota sozinha 11.622 palavras, 0/0.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Script novo (não é cópia ajustada) que lê as planilhas do Excel dos Anexos 3 a 5 como tabela: colunas por limites x, linhas pelas bordas das células coloridas de prioridade e de cabeçalho de consulta, texto girado das colunas da esquerda lido por linha e posto na primeira linha da seção.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_planilha_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Anexos R6-0351 a R6-0355 (PDFs separados) transcritos no fim do documento sob \"### Anexo — Anexo N (NT 11/2023)\"; nenhum é nota independente. O Anexo 1 repete o formulário do item 17 da nota e vem de outra versão do documento no SEI (nº 111577883, 31 páginas, impresso em 25/05/2023); foi transcrito mesmo assim, por ser o PDF publicado como anexo.",
+   "Anexos 3 a 5 (planilhas do Excel em 2,6–6 pt, sem grade): tabela Markdown por anexo na ordem da planilha, com a coluna da direita na linha em que o texto está na página; células mescladas das colunas da esquerda na primeira linha de cada seção. Forma de representação adaptada (planilha → tabela por faixa), conteúdo integral; a coordenadora pode levar ao Victor se preferir outro formato (D1).",
+   "Anexo 2: diagrama guardado como recorte de página (200 dpi) e texto das caixas transcrito como texto do PDF abaixo da imagem (entra na conferência).",
+   "Vigência: vigente segundo o site, com validade declarada de 2 anos vencida em 23/08/2025 (mesma convenção da NT 13/2023 DUAEC já publicada); vigencia_fim_declarada 2025-08-23.",
+   "Sinal \">\" com traço desenhado embaixo (visto como \"≥\") na classificação FIGO transcrito como \"≥\"; o mesmo foi feito na R6-0379 (\"≥ 10<sup>5</sup>\").",
+   "Os PDFs dos anexos ficam na 00-entrada/onda-6-ses-df com os nomes R6-0351 a R6-0355; o onda6-copiar.tsv só copia o PDF principal com o nome-base. Se a coordenadora quiser cópias nomeadas dos anexos, sugestão: <nome-base>-ANEXO-N.pdf."
+  ],
+  "erros": [
+   "Extrator: títulos 5.1 a 13.1 partidos em duas ou três linhas; faixas \"N. CONDIÇÕES CLÍNICAS…\" sem marca; tabelas lidas como linhas soltas; sobrescritos \"o\" e \"4,5\" em linhas soltas; CIDs colados na quebra de página; U+200B não retirado em títulos; subitens de segundo nível (bolinha vazada) como primeiro nível. Tudo corrigido à mão.",
+   "Anexo 1: ligadura \"ti\" exportada como \"7\" pela fonte do Firefox (2 trocas).",
+   "Leitor de planilha: na primeira versão, texto girado e células mescladas espalhavam palavras de uma célula por várias linhas; corrigido lendo o texto girado por linha e juntando por seção; conferido palavra a palavra (zero faltando em cada anexo)."
+  ],
+  "inconsistencias": [
+   "Anexos 3 a 5 citam \"Nota Técnica N.º 5//2023 - SES/SAIS/CATES/DUAEC\" na justificativa, e o Anexo 1 é impressão de outro documento SEI (111577883): os anexos parecem vir da versão anterior da nota; o PDF principal é a NT 11/2023 (SEI 116959308).",
+   "Item 15 declara validade de dois anos (vencida em 23/08/2025); a nota continua publicada no site como vigente.",
+   "A nota remete aos Anexos I a III da NT 13/2023 - SES/SAIS/CATES/DUAEC (laqueadura), já no acervo como NOTA-TECNICA-SESDF-13-2023-DUAEC-ESTERILIZACAO-CIRURGICA-LAQUEADURA-VASECTOMIA."
+  ]
+ }
+]

@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-07 (Onda 6: 50 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 493 (448 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-08 (Onda 6: 47 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 540 (495 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -266,7 +266,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (269 documentos)
+## 10-protocolos-e-notas-tecnicas/ (316 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -541,6 +541,53 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `NOTA-TECNICA-SESDF-8-2022-COAPS-AMPLIACAO-CADASTRAMENTO-USUARIOS-APS.md` | NT 8/2022 COAPS — plano para ampliação do cadastramento dos usuários da APS | ~292 |
 | `NOTA-TECNICA-SESDF-9-2019-GESAMB-ENCAMINHAMENTO-GENETICA.md` | Genética médica — critérios de encaminhamento (NT 9/2019 GESAMB) | ~560 |
 | `NOTA-TECNICA-SESDF-9-2022-COAPS-NIVEIS-DE-RESPOSTA-APS-COVID-19.md` | NT 9/2022 COAPS — níveis de resposta da APS no contexto da COVID-19 | ~483 |
+| `CIRCULAR-SESDF-2-2020-COASIS-FLUXO-ASSISTENCIAL-NOVO-CORONAVIRUS.md` | Circular 2/2020 COASIS — fluxo assistencial do novo coronavírus (2019-nCoV) | ~405 |
+| `NOTA-INFORMATIVA-SESDF-7-2025-GCBAF-PRESCRICAO-PREP-PEP-POR-FARMACEUTICO.md` | Nota Informativa 7/2025 GCBAF — prescrição de PrEP e PEP pelo farmacêutico | ~207 |
+| `NOTA-TECNICA-SESDF-1-2019-COASIS-FLUXO-ASSISTENCIAL-SARAMPO.md` | NT 1/2019 COASIS — fluxo assistencial de caso suspeito ou confirmado de sarampo | ~299 |
+| `NOTA-TECNICA-SESDF-1-2019-GESNUT-ROTINA-SERVICO-HOSPITALAR-TECNICO-NUTRICAO.md` | NT 1/2019 GESNUT — rotina de serviço hospitalar do técnico em nutrição | ~425 |
+| `NOTA-TECNICA-SESDF-1-2020-SAIS-FLUXO-CARDIOPATIAS-CONGENITAS-PEDIATRICAS.md` | NT 1/2020 SAIS (GT HCB/ICDF) — fluxo de atendimento das cardiopatias congênitas pediátricas | ~307 |
+| `NOTA-TECNICA-SESDF-1-2022-ASCCAN-REGULACAO-BRAQUITERAPIA.md` | Regulação da braquiterapia ginecológica na SES-DF (NT 1/2022 ASCCAN) | ~197 |
+| `NOTA-TECNICA-SESDF-1-2022-DUAEC-SISTEMA-ESSURE-CUIDADO-ACOMPANHAMENTO-REMOCAO.md` | NT 1/2022 DUAEC — cuidado, acompanhamento e remoção do Sistema Essure | ~782 |
+| `NOTA-TECNICA-SESDF-1-2023-GESINT-REGULACAO-ACESSO-NEFROLOGIA.md` | NT 1/2023 GESINT — regulação do acesso à Nefrologia, Transplante Renal e TRS | ~995 |
+| `NOTA-TECNICA-SESDF-1-2025-SAIS-ATENDIMENTO-INICIAL-URGENCIAS-EMERGENCIAS-ONCOLOGICAS.md` | Atendimento inicial a urgências e emergências oncológicas (NT 1/2025 SAIS) | ~273 |
+| `NOTA-TECNICA-SESDF-10-2023-GESSF-ENCAMINHAMENTO-CER-SAUDE-AUDITIVA.md` | NT 10/2023 GESSF — critérios de encaminhamento para os CER e saúde auditiva | ~492 |
+| `NOTA-TECNICA-SESDF-10-2026-SAIS-ONCOLOGIA-CLINICA-EGRESSOS-EDITAIS-CREDENCIAMENTO.md` | Oncologia clínica: classificação de risco e agendamento de egressos de editais de credenciamento (NT 10/2026 SAIS) | ~239 |
+| `NOTA-TECNICA-SESDF-11-2023-DUAEC-REGULACAO-CONSULTAS-GINECOLOGIA.md` | NT 11/2023 DUAEC — critérios de regulação de consultas em Ginecologia (com Anexos 1 a 5) | ~1948 |
+| `NOTA-TECNICA-SESDF-11-2026-SAIS-PRIMEIRA-CONSULTA-ONCOLOGIA-CLINICA.md` | Oncologia clínica: classificação de risco e fluxo da primeira consulta ambulatorial (NT 11/2026 SAIS) | ~321 |
+| `NOTA-TECNICA-SESDF-12-2023-DUAEC-REGULACAO-CIRURGIAS-GINECOLOGICAS-ELETIVAS.md` | NT 12/2023 DUAEC — critérios de regulação das cirurgias ginecológicas eletivas (com os Anexos 1 a 5) | ~4753 |
+| `NOTA-TECNICA-SESDF-2-2020-GESAMB-ENCAMINHAMENTO-INFECTOLOGIA.md` | NT 2/2020 GESAMB — critérios de encaminhamento para Infectologia | ~560 |
+| `NOTA-TECNICA-SESDF-2-2024-GESNUT-PRESCRICAO-DIETETICA-PARTURIENTES.md` | NT 2/2024 GESNUT — prescrição dietética das parturientes | ~345 |
+| `NOTA-TECNICA-SESDF-21-2025-GEO-ORGANIZACAO-ALOCACAO-EQUIPES-SAUDE-BUCAL-ESF.md` | NT Conjunta 21/2025 GEO/GESFAM — organização e alocação das equipes de saúde bucal da ESF | ~320 |
+| `NOTA-TECNICA-SESDF-25-2024-GEO-ENCAMINHAMENTO-PERIODONTIA.md` | NT 25/2024 GEO — critérios de encaminhamento em Periodontia | ~285 |
+| `NOTA-TECNICA-SESDF-26-2024-GEO-ENCAMINHAMENTO-PROTESE-DENTARIA.md` | NT 26/2024 GEO — critérios de encaminhamento em Prótese dentária | ~246 |
+| `NOTA-TECNICA-SESDF-27-2024-GEO-ENCAMINHAMENTO-DISTURBIOS-TEMPOROMANDIBULARES-DOR-OROFACIAL.md` | NT 27/2024 GEO — critérios de encaminhamento em Distúrbios Temporomandibulares e Dor Orofacial | ~266 |
+| `NOTA-TECNICA-SESDF-28-2024-GEO-ENCAMINHAMENTO-ENDODONTIA.md` | NT 28/2024 GEO — critérios de encaminhamento em Endodontia | ~277 |
+| `NOTA-TECNICA-SESDF-29-2024-GEO-ENCAMINHAMENTO-ESTOMATOLOGIA.md` | NT 29/2024 GEO — critérios de encaminhamento em Estomatologia Odontológica | ~302 |
+| `NOTA-TECNICA-SESDF-3-2022-GECAMP-PREVENCAO-CONTROLE-MONKEYPOX-SERVICOS-SAUDE.md` | NT 3/2022 SVS/DIVEP/GECAMP — prevenção e controle da Monkeypox nos serviços de saúde do DF | ~1067 |
+| `NOTA-TECNICA-SESDF-3-2024-GESNUT-PRESCRICAO-FORMULAS-NUTRICIONAIS-PTNED.md` | NT 3/2024 GESNUT — prescrição das fórmulas nutricionais do PTNED | ~407 |
+| `NOTA-TECNICA-SESDF-30-2024-GEO-ENCAMINHAMENTO-ODONTOPEDIATRIA.md` | NT 30/2024 GEO — critérios de encaminhamento em Odontopediatria | ~272 |
+| `NOTA-TECNICA-SESDF-31-2024-GEO-ENCAMINHAMENTO-ODONTOLOGIA-PCD-PNE.md` | NT 31/2024 GEO — critérios de encaminhamento em Odontologia para a Pessoa com Deficiência (PcD) e Paciente com Necessidades Especiais (PNE) | ~292 |
+| `NOTA-TECNICA-SESDF-32-2024-GEO-ENCAMINHAMENTO-CIRURGIA-ORAL-MENOR.md` | NT 32/2024 GEO — critérios de encaminhamento em Cirurgia oral menor | ~283 |
+| `NOTA-TECNICA-SESDF-33-2024-GEO-ENCAMINHAMENTO-CIRURGIA-BUCOMAXILOFACIAL-AMBULATORIAL.md` | NT 33/2024 GEO — Cirurgia Bucomaxilofacial (consulta ambulatorial) | ~264 |
+| `NOTA-TECNICA-SESDF-34-2024-GEO-AVALIACAO-ORTODONTIA-PRE-CIRURGICA.md` | NT 34/2024 GEO — Ortodontia pré-cirúrgica (consulta de avaliação) | ~251 |
+| `NOTA-TECNICA-SESDF-35-2024-GEO-ENCAMINHAMENTO-ORTODONTIA-PRE-CIRURGICA.md` | NT 35/2024 GEO — Ortodontia pré-cirúrgica (tratamento) | ~245 |
+| `NOTA-TECNICA-SESDF-36-2024-GEO-AVALIACAO-ODONTOLOGIA-PCD-ANESTESIA-GERAL.md` | NT 36/2024 GEO — Odontologia para PcD e PNE (consulta de avaliação para procedimentos sob anestesia geral) | ~242 |
+| `NOTA-TECNICA-SESDF-37-2024-GEO-CONSULTA-PRE-CIRURGICA-BUCOMAXILOFACIAL-ANESTESIA-GERAL.md` | NT 37/2024 GEO — Cirurgia Bucomaxilofacial (consulta pré-cirúrgica para centro cirúrgico sob anestesia geral) | ~258 |
+| `NOTA-TECNICA-SESDF-38-2024-GEO-ENCAMINHAMENTO-RADIOLOGIA-ODONTOLOGICA-IMAGINOLOGIA.md` | NT 38/2024 GEO — Radiologia Odontológica e Imaginologia | ~416 |
+| `NOTA-TECNICA-SESDF-39-2024-GEO-TOMOGRAFIA-ODONTOLOGICA-CONE-BEAM.md` | NT 39/2024 GEO — Tomografia odontológica de feixe cônico (cone beam) | ~254 |
+| `NOTA-TECNICA-SESDF-4-2018-COAPS-RASTREAMENTO-CANCER-DE-MAMA-APS.md` | NT 4/2018 COAPS — rastreamento do câncer de mama na APS | ~253 |
+| `NOTA-TECNICA-SESDF-4-2022-GEDIAG-PAAF-CORE-BIOPSY-MAMA-GUIADAS-POR-IMAGEM.md` | NT 4/2022 GEDIAG — PAAF e core biopsy de mama guiadas por imagem | ~340 |
+| `NOTA-TECNICA-SESDF-4-2025-DASIS-ENCAMINHAMENTO-ONCOGENETICA.md` | Critérios de encaminhamento aos ambulatórios de oncogenética (NT 4/2025 DASIS) | ~488 |
+| `NOTA-TECNICA-SESDF-40-2024-GEO-PROCEDIMENTOS-ODONTOLOGIA-PCD-ANESTESIA-GERAL.md` | NT 40/2024 GEO — Odontologia para PcD (procedimentos em centro cirúrgico sob anestesia geral) | ~236 |
+| `NOTA-TECNICA-SESDF-41-2024-GEO-PROCEDIMENTOS-BUCOMAXILOFACIAL-ANESTESIA-GERAL.md` | NT 41/2024 GEO — Cirurgia e Traumatologia Bucomaxilofaciais (procedimentos em centro cirúrgico sob anestesia geral) | ~246 |
+| `NOTA-TECNICA-SESDF-6-2018-DASIS-ENCAMINHAMENTO-NEUROLOGIA-ADULTO.md` | NT 6/2018 DASIS — critérios de encaminhamento para Neurologia no Adulto | ~195 |
+| `NOTA-TECNICA-SESDF-8-2024-ASCCAN-RADIOTERAPIA-ENCAMINHAMENTO-SERVICOS-PRIVADOS-COMPLEMENTARES.md` | Radioterapia: encaminhamento para serviços privados complementares para reduzir a fila (NT 8/2024 ASCCAN) | ~194 |
+| `NOTA-TECNICA-SESDF-8-2024-DASIS-ENCAMINHAMENTO-NEUROLOGIA-PEDIATRICA.md` | NT 8/2024 DASIS — critérios de encaminhamento para Neurologia Pediátrica | ~440 |
+| `NOTA-TECNICA-SESDF-9-2018-DASIS-ENCAMINHAMENTO-PNEUMOLOGIA-ADULTO.md` | NT 9/2018 DASIS — critérios de encaminhamento para Pneumologia no Adulto (com anexos R6-0437 e R6-0343) | ~949 |
+| `NOTA-TECNICA-SESDF-SN-2019-DSINT-ENCAMINHAMENTO-CONSULTA-HEMATOLOGIA.md` | Hematologia: critérios de encaminhamento para consulta, com o quadro de encaminhamento ambulatorial (nota DSINT 2019, sem número) | ~571 |
+| `NOTA-TECNICA-SESDF-SN-2019-DSINT-ENCAMINHAMENTO-INTERNACAO-HEMATOLOGIA.md` | Hematologia: critérios de encaminhamento para internação no IHB e HCB (nota DSINT 2019, sem número) | ~171 |
+| `NOTA-TECNICA-SESDF-SN-2019-DSINT-PROCEDIMENTOS-AMBULATORIAIS-HEMATOLOGIA.md` | Hematologia: marcação de mielograma e biópsia de medula óssea (nota DSINT 2019, sem número) | ~136 |
+| `PROTOCOLO-SESDF-2019-ENCAMINHAMENTO-ATENCAO-BASICA-HEMATOLOGIA.md` | Protocolo de encaminhamento da atenção básica para a atenção especializada em hematologia (DSINT, 2019) | ~709 |
 
 ---
 

@@ -29,6 +29,7 @@ relacoes:
     referencia: "Nota Técnica nº 33/2023 - SES/SAIS/COASIS/DASIS/GEO"
     alvo: null
     dispositivo: "atualização integral (item Do Objetivo)"
+  - {tipo: edicao-posterior-de, referencia: "Nota Técnica nº 35/2024 - SES/SAIS/COASIS/DASIS/GEO, 2024", alvo: NOTA-TECNICA-SESDF-35-2024-GEO-ENCAMINHAMENTO-ORTODONTIA-PRE-CIRURGICA}
 publicacao_oficial:
   publicado: false
   veiculo: publicacao-institucional
@@ -63,6 +64,8 @@ acesso: publico
 - **Imagens:** brasão do GDF (página 1), selos de assinatura eletrônica (páginas 3 e 4) e código QR de conferência (página 4); nenhuma guardada (critério da Trilha I).
 - **Tabelas:** 1 (classificação de risco, página 2).
 - **Conferência palavra a palavra:** 1.314 palavras no PDF (sem o rodapé de exportação do SEI) e na transcrição, nenhuma faltando e nenhuma sobrando.
+
+- **Relação de edição (08/12/2026):** a edição anterior desta nota, `NOTA-TECNICA-SESDF-35-2024-GEO-ENCAMINHAMENTO-ORTODONTIA-PRE-CIRURGICA.md`, entrou no acervo no lote noturno de 08/12/2026 da Onda 6; gravada aqui a relação `edicao-posterior-de` (par de `edicao-anterior-de` naquela), sem afirmar revogação (`CONCEITOS.md`).
 
 ---
 
