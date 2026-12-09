@@ -24,7 +24,9 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Texto da própria nota (item Vigência, validade de 12 meses) e página de notas técnicas do site da SES-DF (Odontologia), consultada em 01/12/2026"
-relacoes: [{tipo: altera, referencia: "Nota Técnica nº 41/2023 - SES/SAIS/COASIS/DASIS/GEO", alvo: null}]
+relacoes:
+  - {tipo: altera, referencia: "Nota Técnica nº 41/2023 - SES/SAIS/COASIS/DASIS/GEO", alvo: null}
+  - {tipo: edicao-posterior-de, referencia: "Nota Técnica nº 26/2024 - SES/SAIS/COASIS/DASIS/GEO, 2024", alvo: NOTA-TECNICA-SESDF-26-2024-GEO-ENCAMINHAMENTO-PROTESE-DENTARIA}
 publicacao_oficial:
   publicado: false
   veiculo: publicacao-institucional
@@ -59,6 +61,8 @@ acesso: publico
 - **Tabela de classificação de risco:** o quadro de duas colunas (cor | critérios, com vários critérios em cada célula) foi transcrito em blocos, com a cor em negrito e os critérios em lista (D1), na ordem do PDF. O quadro tem, no original, duas partes: a da página 2 (VERMELHO, AMARELO, VERDE) e a da página 3, que repete a linha VERMELHO inteira antes da linha AZUL; a repetição foi mantida como está no PDF.
 - **Imagens:** 3 imagens, nenhuma guardada (critério da Trilha I): brasão do GDF no topo da página 1 e o selo de assinatura eletrônica e o código QR da página 4.
 - **Conferência palavra a palavra:** 1.377 palavras no PDF (sem as 4 linhas de rodapé do SEI) e na transcrição, nenhuma faltando e nenhuma sobrando.
+
+- **Relação de edição (08/12/2026):** a edição anterior desta nota, `NOTA-TECNICA-SESDF-26-2024-GEO-ENCAMINHAMENTO-PROTESE-DENTARIA.md`, entrou no acervo no lote noturno de 08/12/2026 da Onda 6; gravada aqui a relação `edicao-posterior-de` (par de `edicao-anterior-de` naquela), sem afirmar revogação (`CONCEITOS.md`).
 
 ---
 

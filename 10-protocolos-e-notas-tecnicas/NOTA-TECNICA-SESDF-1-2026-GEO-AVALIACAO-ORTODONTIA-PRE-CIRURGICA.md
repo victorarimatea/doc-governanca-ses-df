@@ -28,6 +28,7 @@ relacoes:
   - tipo: altera
     referencia: "Nota Técnica nº 32/2023 - SES/SAIS/COASIS/DASIS/GEO"
     alvo: null
+  - {tipo: edicao-posterior-de, referencia: "Nota Técnica nº 34/2024 - SES/SAIS/COASIS/DASIS/GEO, 2024", alvo: NOTA-TECNICA-SESDF-34-2024-GEO-AVALIACAO-ORTODONTIA-PRE-CIRURGICA}
 publicacao_oficial:
   publicado: false
   veiculo: publicacao-institucional
@@ -63,6 +64,8 @@ acesso: publico
 - **Nota:** a chamada "¹" de "IAH¹" e a nota "¹Índice de apneia e hipopneia comprovados por exame de Polissonografia." ficaram como no original; na linha "Apneia moderada (IAH1 entre 15 e 29)" o "1" não está sobrescrito no PDF e foi mantido assim.
 - **Imagens:** 3 imagens, nenhuma guardada (critério da Trilha I): brasão do GDF no topo da página 1 e, na página 4, os selos de assinatura eletrônica e o código QR de conferência.
 - **Conferência palavra a palavra:** PDF sem o rodapé de página (1.391 palavras) contra a transcrição (1.367): 24 palavras faltando, todas da linha "VERMELHO" repetida no topo da página 3 ("VERMELHO — Apneia grave (IAH¹ maior que 30); Discrepâncias esqueléticas decorrentes de síndromes congênitas; Retrognatismo mandibular com redução de via aérea com indicação de traqueostomia."), transcrita uma só vez; nenhuma sobrando.
+
+- **Relação de edição (08/12/2026):** a edição anterior desta nota, `NOTA-TECNICA-SESDF-34-2024-GEO-AVALIACAO-ORTODONTIA-PRE-CIRURGICA.md`, entrou no acervo no lote noturno de 08/12/2026 da Onda 6; gravada aqui a relação `edicao-posterior-de` (par de `edicao-anterior-de` naquela), sem afirmar revogação (`CONCEITOS.md`).
 
 ---
 

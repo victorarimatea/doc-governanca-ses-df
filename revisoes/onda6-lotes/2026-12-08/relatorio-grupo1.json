@@ -1,0 +1,417 @@
+[
+ {
+  "id": "R6-0416",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-10-2026-SAIS-ONCOLOGIA-CLINICA-EGRESSOS-EDITAIS-CREDENCIAMENTO.md",
+  "titulo_curto": "Oncologia clínica: classificação de risco e agendamento de egressos de editais de credenciamento (NT 10/2026 SAIS)",
+  "linhas": 238,
+  "temas": [
+   "atencao-oncologica",
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": "2027-01-31",
+  "pdf_bytes": 64709,
+  "pdf_sha256": "deb2cb00132cb43d661dacb8889a08d8c1965ce867c6ec942f2c62837088df26",
+  "palavras_pdf": 1006,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma; rodapé \"… / pg. N\" (44 palavras) descontado do PDF.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tabela de classificação de risco (uma coluna, faixas coloridas) refeita como tabela Markdown de uma coluna, com as faixas em negrito.",
+   "Opções \"( )\" do formulário do Anexo I separadas em parágrafos próprios, como no original.",
+   "Vigência de seis meses (item 7) contada das assinaturas de 31/07/2026: fim declarado ~31/01/2027; situação vigente na data do lote.",
+   "Nome com a última sigla SAIS (unidade da nota SES/SEAS/SAIS), embora assinada também pela ASCCAN."
+  ],
+  "erros": [
+   "Extrator: rodapé \"Nota Técnica 10 (209734662) SEI … / pg. N\" colado ao texto seguinte em 4 páginas; retirado à mão.",
+   "Extrator: tabela de uma coluna lida como parágrafos soltos; refeita."
+  ],
+  "inconsistencias": [
+   "Data da nota 29/07/2026; assinaturas em 31/07/2026; PDF gerado em 01/08/2026."
+  ]
+ },
+ {
+  "id": "R6-0420",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2024-ASCCAN-RADIOTERAPIA-ENCAMINHAMENTO-SERVICOS-PRIVADOS-COMPLEMENTARES.md",
+  "titulo_curto": "Radioterapia: encaminhamento para serviços privados complementares para reduzir a fila (NT 8/2024 ASCCAN)",
+  "linhas": 193,
+  "temas": [
+   "atencao-oncologica",
+   "regulacao-do-acesso",
+   "contratualizacao-e-parcerias"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 70927,
+  "pdf_sha256": "78e8291c5afee607be917044ebc342ae3826b8af4193338c7f4af61d34e6ad6f",
+  "palavras_pdf": 943,
+  "faltando": 3,
+  "sobrando": 0,
+  "explicacao_diferencas": "3 faltando (\"casos é semelhante\"): o wkhtmltopdf imprimiu duas vezes a linha da célula partida pela página (pé da p. 2 e alto da p. 3); transcrita uma vez.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Itens 1 a 10 (faixas cinzentas) como ###; 5.2 em caixa alta é parágrafo em negrito, não título.",
+   "Duas tabelas de critérios refeitas à mão (find_tables + imagem), sem linha de cabeçalho no original.",
+   "Tema contratualizacao-e-parcerias como terceiro tema (contratação de serviços privados complementares)."
+  ],
+  "erros": [
+   "Ligaduras do wkhtmltopdf: \"ti\" gravado como \"4\" ou \"9\"; 7 trocas revistas uma a uma (8 ocorrências), aplicadas também ao PDF na conferência.",
+   "Extrator: tabelas lidas em linhas intercaladas; 5.2 marcado como título e partido."
+  ],
+  "inconsistencias": [
+   "Metadados do PDF sem creator, só producer wkhtmltopdf (sem Qt), diferente das outras notas exportadas pelo SEI."
+  ]
+ },
+ {
+  "id": "R6-0415",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-11-2026-SAIS-PRIMEIRA-CONSULTA-ONCOLOGIA-CLINICA.md",
+  "titulo_curto": "Oncologia clínica: classificação de risco e fluxo da primeira consulta ambulatorial (NT 11/2026 SAIS)",
+  "linhas": 320,
+  "temas": [
+   "atencao-oncologica",
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": "2027-01-31",
+  "pdf_bytes": 84002,
+  "pdf_sha256": "4695f0284b70948b6ee97c82ff2047cf9c0f5f459f34ce1db105d90f4a44239f",
+  "palavras_pdf": 2698,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma; rodapé \"… / pg. N\" (66 palavras) descontado do PDF.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tabela de classificação de risco (uma coluna, quatro faixas, partida entre as páginas 2 e 3) refeita como uma só tabela Markdown, faixas em negrito.",
+   "Vigência de seis meses contada das assinaturas de 31/07/2026 (fim declarado ~31/01/2027); vigente na data do lote."
+  ],
+  "erros": [
+   "Extrator: rodapé \"… / pg. N\" colado ao texto em 6 páginas; 2 parágrafos partidos por ele unidos.",
+   "Extrator: tabela de uma coluna lida como parágrafos soltos."
+  ],
+  "inconsistencias": [
+   "Item 4.2.8 cita a nota dos egressos de editais como \"Nota Técnica Nº 7/2026 - SES/SAIS/ASCCAN\"; a nota publicada com esse título, do mesmo processo SEI 00060-00311739/2026-78, é a NT 10/2026 - SES/SEAS/SAIS (R6-0416). Citação mantida e registrada nas Observações; sem relação gravada."
+  ]
+ },
+ {
+  "id": "R6-0421",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2022-ASCCAN-REGULACAO-BRAQUITERAPIA.md",
+  "titulo_curto": "Regulação da braquiterapia ginecológica na SES-DF (NT 1/2022 ASCCAN)",
+  "linhas": 196,
+  "temas": [
+   "atencao-oncologica",
+   "regulacao-do-acesso",
+   "saude-da-mulher"
+  ],
+  "vigencia_fim_declarada": "2023-05-03",
+  "pdf_bytes": 105731,
+  "pdf_sha256": "d164663cd17e0b66a12bca10b399e6158378008784330e42883d20daccd806fe",
+  "palavras_pdf": 993,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigência de 1 ano vencida em 03/05/2023, mas a nota continua no site sem substituta: situacao vigente (segundo o site), como nos lotes anteriores, com o vencimento no status_documental.",
+   "Chamada * em sobrescrito reposta como <sup>\\*</sup>; asterisco da nota escapado para não virar lista.",
+   "Rótulos em negrito do original mantidos em negrito; sem títulos Markdown (nota sem seções numeradas).",
+   "saude-da-mulher como terceiro tema (braquiterapia ginecológica, CIDs C52-C55)."
+  ],
+  "erros": [
+   "Extrator: o * sobrescrito de \"Panorama 3\" saiu em parágrafo próprio e partiu a frase do objetivo; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Referência 2 (Song et al.) traz o mesmo periódico, volume e páginas da referência 1 (Han et al.); mantido.",
+   "PDF impresso pelo Chrome de iPhone em 22/10/2024, dois anos depois da nota."
+  ]
+ },
+ {
+  "id": "R6-0418",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2025-DASIS-ENCAMINHAMENTO-ONCOGENETICA.md",
+  "titulo_curto": "Critérios de encaminhamento aos ambulatórios de oncogenética (NT 4/2025 DASIS)",
+  "linhas": 487,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "atencao-oncologica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 191952,
+  "pdf_sha256": "65a2f1bb3b9e47608319ef4bd95d874325c0164369a8bd3e3be26d5afce796c2",
+  "palavras_pdf": 3677,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma; rodapé \"… / pg. N\" (77 palavras) descontado do PDF; texto da figura fora da conferência.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Doenças raras e genética médica (já proposta na v1.74.0): esta nota de oncogenética (RTD de Doenças Raras) seria o segundo documento; por ora regulacao-do-acesso como principal, com atencao-ambulatorial-especializada e atencao-oncologica."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tema principal regulacao-do-acesso (critérios de encaminhamento, regra da taxonomia v2.1) com atencao-ambulatorial-especializada e atencao-oncologica.",
+   "Heredograma guardado (JPEG original) com os 31 rótulos transcritos por geração.",
+   "Célula mesclada \"Amarela\" (3 linhas) só na primeira linha da tabela.",
+   "Subitens de três níveis uniformizados em #####."
+  ],
+  "erros": [
+   "Extrator: rodapé \"… / pg. N\" colado ao texto em 7 páginas; 2 trechos partidos unidos; referência 9 partida antes de \"19. PMID\" reunida.",
+   "Extrator: tabela de classificação de risco lida em linhas soltas; refeita com find_tables.",
+   "Extrator: títulos 2.4.x marcados de forma irregular (só 2.4.4 como ####)."
+  ],
+  "inconsistencias": [
+   "Nota da DASIS/COASIS publicada na seção Oncologia e Radioterapia do site; elaborada pelas RTD de Doenças Raras.",
+   "CEP do rodapé grafado \"7071904-0\" (nas outras notas, 70.719-040)."
+  ]
+ },
+ {
+  "id": "R6-0419",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2025-SAIS-ATENDIMENTO-INICIAL-URGENCIAS-EMERGENCIAS-ONCOLOGICAS.md",
+  "titulo_curto": "Atendimento inicial a urgências e emergências oncológicas (NT 1/2025 SAIS)",
+  "linhas": 272,
+  "temas": [
+   "urgencia-e-emergencia",
+   "atencao-oncologica",
+   "classificacao-de-risco"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 257775,
+  "pdf_sha256": "3983e76560c0fa92506c9994bd97d0aa1fb790a49d9842d0ae198bce9d29bb45",
+  "palavras_pdf": 3551,
+  "faltando": 80,
+  "sobrando": 0,
+  "explicacao_diferencas": "80 faltando: legenda do Quadro 3 (20 palavras) repetida no alto das páginas 5 a 8 e não repetida dentro da tabela única.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas conferidos (pedido da coordenadora): urgencia-e-emergencia como principal (atendimento inicial em UPA e serviços hospitalares de emergência), atencao-oncologica e classificacao-de-risco (Quadro 2, ACCR); subtemas condutas-assistenciais-em-urgencia e upa-e-portas-hospitalares-de-urgencia.",
+   "Quadro 3 (páginas 4 a 8) como tabela única, sem repetir a legenda (Continua); linha \"Dor oncológica\" com a coluna Sinais e Sintomas vazia.",
+   "Quadro 2 em duas colunas, \"Vermelho\" mesclada só na primeira linha dos sete grupos.",
+   "PDF regravado pelo Word a partir do PDF do SEI: extraído com onda6_word.py."
+  ],
+  "erros": [
+   "Extrator onda6_word.py: Quadro 2 partido em dezenas de linhas vazias; Quadro 3 lido como parágrafos intercalados a partir da página 5; refeitos à mão por recorte de colunas (get_text words) e imagem.",
+   "Extrator: número e data da nota na mesma linha; título 8 colado à primeira referência; duas referências unidas (Larson/Portenoy); quebras em \"Rio de Janeiro\", \"08 mar. 2024\", DOI e endereço de conferência; corrigidos."
+  ],
+  "inconsistencias": [
+   "Metadados Word 2016 (criado em 17/09/2025), mas o conteúdo é o documento SEI 180976786 com o rodapé do SEI.",
+   "A nota cita estimativas do INCA 2023-2025 e dados de 2024; a NT 10 e 11/2026 citam as de 2026-2028."
+  ]
+ },
+ {
+  "id": "R6-0376",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-SN-2019-DSINT-PROCEDIMENTOS-AMBULATORIAIS-HEMATOLOGIA.md",
+  "titulo_curto": "Hematologia: marcação de mielograma e biópsia de medula óssea (nota DSINT 2019, sem número)",
+  "linhas": 135,
+  "temas": [
+   "regulacao-do-acesso",
+   "hematologia-e-hemoterapia",
+   "atencao-ambulatorial-especializada",
+   "apoio-diagnostico"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 515669,
+  "pdf_sha256": "0a3e1e05616010665ea123209bff4f3c9189d8b185b0fc9344b19558940ca38a",
+  "palavras_pdf": 292,
+  "faltando": 1,
+  "sobrando": 1,
+  "explicacao_diferencas": "\"adaptado2016\" no PDF (palavra visível colada a \"2016).\" em letra branca, invisível) contra \"adaptado\" na transcrição, que traz só o texto visível.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome com \"SN\" (sem número) no lugar do número da nota (minuta \"n.º xx/201x\") e o assunto (PROCEDIMENTOS-AMBULATORIAIS-HEMATOLOGIA) para ficar único entre as três notas da DSINT de 2019; ano 2019 da data da nota.",
+   "Linha \"23/05/2019 SEI/GDF - xxxxxxx - Nota Técnica\" (impressão do navegador reproduzida no Word) retirada do corpo, como cabeçalho de impressão.",
+   "Minuta sem número e sem assinatura, mas publicada no site: situacao vigente (segundo o site), publicado false.",
+   "Quadro 1 refeito em 2 colunas (o extrator abriu 7 por causa das células coloridas)."
+  ],
+  "erros": [
+   "Extrator: Quadro 1 com 7 colunas e células deslocadas; número e data da nota na mesma linha; os dois itens finais na mesma linha."
+  ],
+  "inconsistencias": [
+   "Nota sem número (\"xx/201x\") e sem assinatura publicada no site da SES-DF como documento em vigor.",
+   "Texto branco invisível \"2016).\" depois de \"Fonte: adaptado\"."
+  ]
+ },
+ {
+  "id": "R6-0375",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-SN-2019-DSINT-ENCAMINHAMENTO-INTERNACAO-HEMATOLOGIA.md",
+  "titulo_curto": "Hematologia: critérios de encaminhamento para internação no IHB e HCB (nota DSINT 2019, sem número)",
+  "linhas": 170,
+  "temas": [
+   "regulacao-do-acesso",
+   "hematologia-e-hemoterapia",
+   "transferencias-e-capacidade",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 543083,
+  "pdf_sha256": "560f5fcd26e2e63e4b08e9fd5a9bd814faf56d4291e3fc91513957d7ab781f25",
+  "palavras_pdf": 679,
+  "faltando": 1,
+  "sobrando": 0,
+  "explicacao_diferencas": "1 faltando (\"2016\"): \"(2016).\" em letra branca, invisível, depois da nota do ECOG; transcrito só o texto visível.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome com \"SN\" e o assunto ENCAMINHAMENTO-INTERNACAO-HEMATOLOGIA (minuta sem número).",
+   "Temas: regulacao-do-acesso, hematologia-e-hemoterapia, transferencias-e-capacidade e atencao-hospitalar; subtemas acesso-em-urgencia-e-internacao e transferencias-inter-hospitalares (transferência de internados para o Panorama 3).",
+   "Cabeçalho de impressão \"23/05/2019 SEI/GDF - xxxxxxx - Nota Técnica\" retirado das 2 páginas."
+  ],
+  "erros": [
+   "Extrator: Quadro 1 com 3 colunas e \"0, 1, 2, 3, 4\" partido; número e data na mesma linha; parágrafo final partido na quebra de página (\"Nota Técnica\")."
+  ],
+  "inconsistencias": [
+   "Minuta sem número e sem assinatura publicada no site como documento em vigor."
+  ]
+ },
+ {
+  "id": "R6-0373",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-SN-2019-DSINT-ENCAMINHAMENTO-CONSULTA-HEMATOLOGIA.md",
+  "titulo_curto": "Hematologia: critérios de encaminhamento para consulta, com o quadro de encaminhamento ambulatorial (nota DSINT 2019, sem número)",
+  "linhas": 570,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "hematologia-e-hemoterapia",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 732109,
+  "pdf_sha256": "5ceb5cf88a80bdf384fdbbe2df30a64b1aedc99e47c88298ec856f5b699eae22",
+  "palavras_pdf": 3698,
+  "faltando": 9,
+  "sobrando": 7,
+  "explicacao_diferencas": "Faltando: 6 \"o\" de marcador de segundo nível (convertidos em lista), \"2016\" (texto branco invisível), \"S\" e \"talassemia\" (separados no PDF pelo β da fonte Symbol); sobrando: \"Sβtalassemia\" e as 6 palavras do título editorial do anexo.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "R6-0374 (quadro \"Encaminhamento ambulatorial para hematologia - SES\", 1 página, sem cabeçalho, número ou data) tratado como anexo desta nota e transcrito no fim do documento-mãe, sob \"### Anexo — Encaminhamento ambulatorial para hematologia - SES\": é o formulário que aplica os critérios dela (cores = panoramas dos itens 3 e 4; achados = itens 1 a 12). Sem entrada própria do R6-0374 neste relatório, para não duplicar a linha no INDICE (precedente R6-0293/R6-0292): a coordenadora deve gravar anexo_de = R6-0373 na linha do R6-0374 do manifesto antes do --aplicar (senão ele volta a \"pendente\"). Tamanho e SHA-256 do R6-0374 estão nas Observações.",
+   "Nenhuma das três notas DSINT (R6-0373, R6-0375, R6-0376) é anexo de outra: cada uma tem cabeçalho, assunto e objeto próprios (consulta, internação, procedimentos). O R6-0372 é um protocolo (capa própria, 21 páginas), não nota.",
+   "Nomes das notas sem número: NOTA-TECNICA-SESDF-SN-2019-DSINT-<assunto> — \"SN\" (sem número) no lugar do número, porque o documento traz \"n.º xx/201x\"; o assunto distingue as três (ENCAMINHAMENTO-CONSULTA, ENCAMINHAMENTO-INTERNACAO, PROCEDIMENTOS-AMBULATORIAIS).",
+   "Motivos 1 a 12 com ####, DO OBJETIVO / DOS MOTIVOS / 13. DA CONCLUSÃO com ###.",
+   "Temas: regulacao-do-acesso + atencao-ambulatorial-especializada (regra da taxonomia v2.1 para critérios de encaminhamento), hematologia-e-hemoterapia e atencao-primaria-a-saude (encaminhamento a partir da APS)."
+  ],
+  "erros": [
+   "Extrator: pares de itens numerados colados (6), itens de segundo nível no primeiro, parágrafos partidos em quebra de página (4), tabela do item 12 lida como texto corrido; corrigidos à mão.",
+   "Texto branco invisível \"(2016).\" depois de \"Fonte: UFRGS\" excluído."
+  ],
+  "inconsistencias": [
+   "A nota remete ao \"quadro 6 no anexo\" (valores de TP/TTPA), que não existe nela nem no R6-0374; o Quadro 6 está no protocolo R6-0372, de onde o trecho foi copiado.",
+   "Metadados do R6-0374 com autor \"Alexandre Caio\"; os das notas, \"Marcelo Jorge Carneiro de Freitas\".",
+   "Nota sem número e sem assinatura publicada no site como documento em vigor."
+  ]
+ },
+ {
+  "id": "R6-0372",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2019-ENCAMINHAMENTO-ATENCAO-BASICA-HEMATOLOGIA.md",
+  "titulo_curto": "Protocolo de encaminhamento da atenção básica para a atenção especializada em hematologia (DSINT, 2019)",
+  "linhas": 708,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "hematologia-e-hemoterapia",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1389674,
+  "pdf_sha256": "1b9c22c1f183bbc3a68331d4016470b69f83dbd869193a85c2554eaa184e8e60",
+  "palavras_pdf": 4349,
+  "faltando": 1,
+  "sobrando": 0,
+  "explicacao_diferencas": "1 faltando (\"2016\"): \"(2016).\" em letra branca, invisível, depois de \"Fonte: UFRGS\"; texto das figuras fora da conferência.",
+  "figuras_guardadas": 4,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Espécie protocolo (capa própria, 13 seções), apesar do rótulo \"Nota Técnica (Hematologia, 1)\" do site; nome PROTOCOLO-SESDF-2019-ENCAMINHAMENTO-ATENCAO-BASICA-HEMATOLOGIA, com o ano da criação do PDF (sem portaria nem data no texto, critério v1.64.0).",
+   "Figura 1 (tabela de 2 colunas com um fluxograma em imagem por linha de VCM) transcrita em três tabelas, cada uma seguida da imagem e do texto da figura.",
+   "Figura 2 (mosaico de 15 imagens no PDF) recortada da página 19 em 200 dpi como uma só figura (p019-figura-4.png), com o texto do fluxograma transcrito (~230 palavras, transcrito em vez de deixado pendente por ser fluxograma de decisão).",
+   "Nenhum dos documentos R6-0373 a R6-0376 é anexo deste protocolo."
+  ],
+  "erros": [
+   "Extrator: Quadro 1 (lista em caixa) lido como tabela de 2 colunas embaralhada; Quadro 2 lido como parágrafo; Figura 2 guardada em 10 recortes; título \"3. Anemia\" colado ao parágrafo; 3 pares de itens numerados colados; 12 parágrafos ou referências partidos; corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "Sem portaria de aprovação, sem data e sem autoria no texto; autor só nos metadados.",
+   "Na linha Macrocítica da Figura 1 a imagem do fluxograma cobre parte da última linha de texto (\"- DHL, bilirrubina indireta e coombs direto\")."
+  ]
+ },
+ {
+  "id": "R6-0364",
+  "arquivo_md": null,
+  "titulo_curto": "Critérios de regulação para consultas em Obstetrícia na rede pública do DF (NT 10/2023 DUAEC), com os Anexos 1 a 7 (R6-0365 a R6-0371)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1340825,
+  "pdf_sha256": "aaabef663cb31aa0a4e27a832247c917674773697796547df2ad6517308b9103",
+  "palavras_pdf": 14102,
+  "faltando": null,
+  "sobrando": null,
+  "explicacao_diferencas": null,
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "Não transcrita nesta noite (sem .md gravado): a obra não coube com qualidade no grupo. A nota (32 páginas impressas pelo Chrome, 14.102 palavras) tem 60 tabelas com grade desenhada que page.find_tables() e o onda6_sei.py não reconhecem; os 7 anexos publicados em PDF separado somam ~15,9 mil palavras, e cinco deles (R6-0367 a R6-0371, Anexos 3 a 7) são planilhas do Excel em letra miúda, com texto girado 90°, células mescladas, subtabelas e colunas laterais de CID, que nenhum extrator lê em ordem (a leitura pela grade junta subtabelas e inverte a ordem das palavras giradas). Anexo 1 (R6-0365) repete o formulário de contrarreferência que está no fim da própria nota; Anexo 2 (R6-0366) é a tabela de fluxo e códigos. Recomendação: grupo próprio numa noite, com a cópia onda6_sei_g1_grade.py para a nota (60 tabelas, conferência palavra a palavra zero na extração) e reconstrução à mão dos Anexos 3 a 7 contra a imagem (peso de ~8 obras comuns).",
+   "Ligação útil para o lote seguinte: o PROTOCOLO-SESDF-2024-ATENCAO-SAUDE-MULHER-PRE-NATAL-PUERPERIO.md cita esta nota (com a sigla COASIS/DASIS, de 06/07/2023) duas vezes; a NT 10/2023 diz atualizar e revogar a NT 10/2022 - SES/SAIS/CATES/DUAEC."
+  ],
+  "ajustes_extrator": [
+   {
+    "descricao": "Lê as tabelas do SEI impresso pelo Chrome pela grade desenhada (segmentos finos de get_drawings, inclusive bordas traçadas como contorno de preenchimento), com células mescladas quando falta o traço, retira essas linhas do fluxo de texto e põe a tabela Markdown no lugar (uma por página); testada na R6-0364 (60 tabelas, conferência zero) e em 5 obras publicadas deste lote (R6-0415, R6-0416, R6-0418, R6-0420, R6-0421: conferência igual à do extrator do repositório, zero; recupera as tabelas refeitas à mão nas três primeiras e na R6-0420; na R6-0418 junta as linhas da coluna \"Condição clínica\" porque as bordas internas coloridas não são traçadas).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/onda6_sei_g1_grade.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Devolvida em problemas, sem .md, conforme ONDA6-INSTRUCOES-AGENTE.md (obra que não cabe com qualidade)."
+  ],
+  "erros": [
+   "onda6_sei.py: 0 tabelas reconhecidas nas 32 páginas (grade traçada como contorno de preenchimento); onda6_word.py: ligaduras trocadas na ordem dos trechos (\"diagnóstci\", \"hipotrieoidismo\") e tabelas sem grade."
+  ],
+  "inconsistencias": [
+   "O título de impressão do PDF é \"SEI/GDF - 116959086 - Nota Técnica\" e o texto diz que a NT 10/2023 atualiza a NT 10/2022 \"(116959086)\"; o PROTOCOLO-SESDF-2024-ATENCAO-SAUDE-MULHER-PRE-NATAL-PUERPERIO cita a nota como \"SES/SAIS/COASIS/DASIS\", não \"CATES/DUAEC\"."
+  ]
+ }
+]
