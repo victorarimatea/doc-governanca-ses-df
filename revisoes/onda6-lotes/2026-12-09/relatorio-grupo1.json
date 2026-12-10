@@ -1,0 +1,362 @@
+[
+ {
+  "id": "R6-0363",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2024-DUAEC-REGULACAO-CONSULTAS-OBSTETRICIA.md",
+  "titulo_curto": "NT 3/2024 DUAEC — critérios de regulação de consultas em Obstetrícia (pré-natal de risco intermediário e alto risco, medicina fetal, emergência), com o Anexo 1 (planilha) e o Anexo 2",
+  "linhas": 2588,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-materna-e-infantil",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 684159,
+  "pdf_sha256": "cd55f380072e92f48d74caeda21b6534cc38d358d57f0060690033c010fae4e4",
+  "palavras_pdf": 21419,
+  "faltando": 134,
+  "sobrando": 152,
+  "explicacao_diferencas": "Faltando: 14 linhas cortadas na quebra de página e repetidas pelo wkhtmltopdf no Anexo 1 e as repetições do Anexo 2 (95 palavras e pedaços); 'encaminhamen'/'to' e 'encaminhame'/'nto' (30) unidos em 'encaminhamento'; '3' (6), 'o' e 'AP' da tabela da p. 3 cortada na borda da página (texto completo recuperado do PDF); 'assistência1' (nota sobrescrita); 'OLESCENTES'. Sobrando: rótulos editoriais das 18 tabelas do Anexo 1 ('Nº', 'Encaminhamento', 'Prioridade', 'Descrição') e 'Descritivo mínimo específico'; as 15 palavras 'encaminhamento' reunidas; '03' (6) e 'SIGTAP' da p. 3; 'assistência¹'; 'ADOLESCENTES'; 'Anexo 1' do título editorial. Detalhe nas Observações.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "onda6_sei_g1_wk.py: cópia derivada da onda6_sei_g1_grade.py do grupo 1 de 08/12/2026 (tabelas do SEI pela grade desenhada) que, para os PDFs exportados pelo wkhtmltopdf, tira o rodapé do SEI '(nº) SEI processo / pg. N', tira U+202C/U+202D, desfaz a ligadura 'ti' gravada como '=' (fora de endereços), junta a tabela que continua na página seguinte e, com --quebra-autor, abre parágrafo quando a primeira palavra da linha caberia na anterior; --paginas limita as páginas lidas",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/onda6_sei_g1_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "g1_anexo_planilha.py: lê o Anexo 1 (planilha paisagem do wkhtmltopdf) caractere a caractere, separa as seis colunas fixas, grupos, níveis e linhas pelos traços horizontais e a prioridade pela cor de preenchimento",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_anexo_planilha.py",
+    "base": ""
+   },
+   {
+    "descricao": "g1_anexo_md.py: monta o Markdown do Anexo 1 (tabela por grupo com cabeçalho editorial, faixas azuis em negrito, critérios por letra, descritivo da coluna 6) e retira as 14 linhas repetidas pelo wkhtmltopdf na quebra de página",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_anexo_md.py",
+    "base": ""
+   },
+   {
+    "descricao": "g1_conferir.py: conferência palavra a palavra com a normalização dos extratores, tirando o rodapé do SEI só quando é a última linha da página e linhas de impressão por expressão regular",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "g1_0363_juntar.py, g1_0363_pos.py, g1_0363_anexo2.py e g1_0363_montar.py: rotinas próprias da R6-0363 (78 junções revistas, títulos, títulos de tabela em negrito, recuperação do texto fora da página na p. 3, Anexo 2, montagem final)",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_0363_montar.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Prioridade do grupo, transcrita primeiro conforme a nota da coordenadora.",
+   "Título da primeira linha mesclada de cada quadro do corpo transformado em parágrafo em negrito acima da tabela (cabeçalho da tabela = CRITÉRIO | DETALHAMENTO | PRIORIDADE); quadros de uma coluna mantêm o título como cabeçalho.",
+   "Quadros que continuam na página seguinte unidos (8), como no §WORD regra 5, sem repetir cabeçalho.",
+   "Anexo 1 (planilha) transcrito por grupo: faixa cinza repetida, nome do grupo como ####, tabela com cabeçalho editorial Nº | Encaminhamento | Prioridade | Descrição na ordem das linhas, descritivo da coluna 6 depois da tabela; cabeçalho original das seis colunas transcrito uma vez numa tabela no início do anexo.",
+   "Texto da tabela de códigos da p. 3, parcialmente fora da área visível da página, transcrito completo a partir do PDF ('Código Unificado - SIGTAP', '03.01.01.036-6').",
+   "Linha 'Nota Técnica 1 (147373175) SEI 00060-00370196/2024-69 / pg. 21' no meio da lista de CID da p. 33 mantida (rodapé de outro documento colado pelo autor).",
+   "Temas: regulacao-do-acesso (principal), atencao-materna-e-infantil (gestação, parto e puerpério, regra da taxonomia v2.1) e atencao-ambulatorial-especializada; subtema acesso-ambulatorial-eletivo.",
+   "Relações 'revoga' e 'edicao-posterior-de' (mesmo título, NT que atualiza e revoga a anterior) para a NT N.º 10/2023 - SES/SAIS/CATES/DUAEC, com alvo null. Outro grupo deste lote gravou 10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-10-2023-DUAEC-REGULACAO-CONSULTAS-OBSTETRICIA.md (R6-0364): se for aprovada, a coordenadora deve pôr esse id como alvo das duas relações aqui e gravar nela 'revogada-por' e 'edicao-anterior-de' apontando para NOTA-TECNICA-SESDF-3-2024-DUAEC-REGULACAO-CONSULTAS-OBSTETRICIA (a vigência da NT 10/2023 passa a revogada, pela revogação expressa no item 3 desta nota)."
+  ],
+  "erros": [
+   "onda6_sei.py do repositório: lê os ~45 quadros em linhas soltas e deixa o rodapé do SEI colado ao texto em todas as 69 páginas — resolvido com a cópia onda6_sei_g1_wk.py.",
+   "Extrator pela grade: o '=' da ligadura trocado dentro do endereço de conferência do SEI na primeira versão ('acaotidocumento') — corrigido (a troca não se aplica a palavras com '_', '&', '?' ou '://').",
+   "Anexo 1: trechos de texto miúdo gravados fora de ordem dentro da mesma linha ('OBSERVAÇÃO 1 nos casos…' com ':' noutro trecho) — resolvido lendo caractere a caractere e ordenando por x.",
+   "Anexo 1: 14 linhas (ou pedaços) repetidas pelo wkhtmltopdf na quebra de página e o nome 'GESTANTES ADOLESCENTES' partido ('OLESCENTES' + 'ADO') — retiradas e unido, conferido na imagem de cada página.",
+   "Chamadas de nota com asteriscos (*, **, ***, ****) no começo de linha e dentro de tabela viravam lista ou negrito no Markdown — protegidas com barra invertida."
+  ],
+  "inconsistencias": [
+   "Cabeçalho 'Nota Técnica N.º 3/2024 - SES/SAIS/CATES/DUAEC', mas o item 1, o quadro 'JUSTIFICATIVA E OBJETIVO' e a nota final do Anexo 1 dizem 'Nota Técnica N.º 1/2024' / 'nº 01/2024'.",
+   "Numeração dos itens: GRUPO I sem número e GRUPO II como item 7 (números 5 e 6 ausentes).",
+   "Data de modificação interna do PDF (28/11/2024) anterior à de criação (19/12/2024).",
+   "Faixa azul do Grupo X do Anexo 1 cortada na planilha ('…PARA AVALIAÇÃO D'); células 'PRIORIDADE ???' e 'Código Interno: XXXXX' no original."
+  ]
+ },
+ {
+  "id": "R6-0430",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-14-2018-DASIS-ENCAMINHAMENTO-CARDIOLOGIA-PEDIATRICA.md",
+  "titulo_curto": "NT 14/2018 DASIS — critérios de encaminhamento para consulta de Cardiologia Pediátrica",
+  "linhas": 245,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 211577,
+  "pdf_sha256": "0ab91d25b5bd62920f69e08f74f6455303f70fe281c58c76faf3ffcf1cdf4ca5",
+  "palavras_pdf": 1198,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "g1_curtas_pos.py: rotina de montagem das seis notas curtas do grupo 1 (ordem de linhas, títulos D11, junções forçadas, quadro sem grade da R6-0443 montado à mão, trocas de ligadura)",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_curtas_pos.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nota curta do SEI; Seção 4 montada a partir do extrator e revista contra o PDF."
+  ],
+  "erros": [
+   "Número e data da nota na ordem inversa na extração — corrigido."
+  ],
+  "inconsistencias": [
+   "O título do manifesto diz só \"Nota Técnica SEI-GDF nº 14/2018\" na área Pediatria; o assunto é a consulta de Cardiologia Pediátrica. \"ambulatoria secundária\" e \"Cefaléia\" estão assim no original."
+  ]
+ },
+ {
+  "id": "R6-0438",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-20-2018-DASIS-ENCAMINHAMENTO-REUMATOLOGIA-ADULTO.md",
+  "titulo_curto": "NT 20/2018 DASIS — critérios de encaminhamento para Reumatologia Adulto e urgência/emergência",
+  "linhas": 441,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 80076,
+  "pdf_sha256": "25f4783d54c7388e184bae569847b1a72a4020eb31773edb04fbc27147224752",
+  "palavras_pdf": 2358,
+  "faltando": 42,
+  "sobrando": 41,
+  "explicacao_diferencas": "As 42 palavras faltando e 41 sobrando são as 41 palavras com a ligadura \"ti\"/\"tt\" trocada pelo wkhtmltopdf (\"1\", \";\", \"T\"), corrigidas na transcrição; aplicada a mesma tabela ao PDF, resta só \"jus1ﬁcam\" × \"justificam\" (ligadura \"fi\" depois da troca).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Doenças reumatológicas e musculoesqueléticas (reumatologia: artrite reumatoide, lúpus, gota, osteoartrite, fibromialgia, esclerose sistêmica) — hoje sem tema próprio; a R6-0438 ficou só com regulacao-do-acesso e atencao-ambulatorial-especializada"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "g1_juntar.py: une os parágrafos que o wkhtmltopdf grava linha a linha (anterior sem pontuação final e seguinte que não abre item), com lista de exceções e de junções forçadas revistas uma a uma",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_juntar.py",
+    "base": ""
+   },
+   {
+    "descricao": "g1_ligaduras_wk.py: tabela de troca por arquivo para as ligaduras da Calibri que o wkhtmltopdf grava como outro caractere ('ti' como '1', ';', '5', 'D', '?', '.', tabulação; 'tí' como '2', 'K'; 'tt' como 'T'; 'fí' como 'O'), só entre minúsculas (ou com o resultado no dicionário pyspellchecker pt), nunca em endereços",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_ligaduras_wk.py",
+    "base": ""
+   },
+   {
+    "descricao": "g1_curtas_pos.py: rotina de montagem das seis notas curtas do grupo 1 (ordem de linhas, títulos D11, junções forçadas, quadro sem grade da R6-0443 montado à mão, trocas de ligadura)",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_curtas_pos.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nota curta do SEI; Seção 4 montada a partir do extrator e revista contra o PDF.",
+   "Sem tema de reumatologia na taxonomia: temas regulacao-do-acesso e atencao-ambulatorial-especializada; proposta de tema no campo propostas_tema."
+  ],
+  "erros": [
+   "Ligaduras da Calibri trocadas pelo wkhtmltopdf (nem o extrator nem o --auditar detectam): corrigidas com tabela de troca por arquivo e corretor ortográfico; As 42 palavras faltando e 41 sobrando são as 41 palavras com a ligadura \"ti\"/\"tt\" trocada pelo wkhtmltopdf (\"1\", \";\", \"T\"), corrigidas na transcrição; aplicada a mesma tabela ao PDF, resta só \"jus1ﬁcam\" × \"justificam\" (ligadura \"fi\" depois da troca)."
+  ],
+  "inconsistencias": [
+   "O título do manifesto diz \"Nota Técnica nº 20/2018\"; o cabeçalho, \"Nota Técnica SEI-GDF n.º 20/2018\". \"Condições clinicas\" (item 3), \"Dispnéia\" e \"medicamento sem uso\" (item 9) estão assim no original."
+  ]
+ },
+ {
+  "id": "R6-0443",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2024-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-RESPIRATORIA-PEDIATRICA.md",
+  "titulo_curto": "NT 2/2024 GESSF — critérios de encaminhamento para consulta em Fisioterapia Respiratória Pediátrica",
+  "linhas": 230,
+  "temas": [
+   "regulacao-do-acesso",
+   "reabilitacao-e-fisioterapia",
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 246866,
+  "pdf_sha256": "45ca2f30f2213bf25b788838c5de2469a18a2e4d30e214c7fa6ada8fdebcdb22",
+  "palavras_pdf": 1326,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "g1_curtas_pos.py: rotina de montagem das seis notas curtas do grupo 1 (ordem de linhas, títulos D11, junções forçadas, quadro sem grade da R6-0443 montado à mão, trocas de ligadura)",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_curtas_pos.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nota curta do SEI; Seção 4 montada a partir do extrator e revista contra o PDF.",
+   "Quadro de classificação de risco sem grade (p. 2-3) montado à mão pela posição das colunas e conferido na imagem."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O título do manifesto acrescenta \"(SEI 144011777)\", que confere com o documento. \"Dispnéia\" e \"dispnéia\" estão assim no original."
+  ]
+ },
+ {
+  "id": "R6-0511",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2023-GASF-EQUIPES-MULTIPROFISSIONAIS-EMULTI-APS.md",
+  "titulo_curto": "NT 2/2023 GASF — diretrizes para organização das equipes multiprofissionais (eMulti) na APS",
+  "linhas": 237,
+  "temas": [
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 75090,
+  "pdf_sha256": "9560c6b365f8267944b63f4fc372d7e036dbfb41e3db8245cb67092820168045",
+  "palavras_pdf": 1765,
+  "faltando": 57,
+  "sobrando": 51,
+  "explicacao_diferencas": "As 57 palavras faltando e 51 sobrando são as 51 palavras com a ligadura \"ti\"/\"tí\" trocada pelo wkhtmltopdf (\"5\", \"2\", tabulação), corrigidas na transcrição; aplicada a mesma tabela ao PDF, a conferência dá zero.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "onda6_sei_g1_wk.py: cópia derivada da onda6_sei_g1_grade.py do grupo 1 de 08/12/2026 (tabelas do SEI pela grade desenhada) que, para os PDFs exportados pelo wkhtmltopdf, tira o rodapé do SEI '(nº) SEI processo / pg. N', tira U+202C/U+202D, desfaz a ligadura 'ti' gravada como '=' (fora de endereços), junta a tabela que continua na página seguinte e, com --quebra-autor, abre parágrafo quando a primeira palavra da linha caberia na anterior; --paginas limita as páginas lidas",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/onda6_sei_g1_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "g1_juntar.py: une os parágrafos que o wkhtmltopdf grava linha a linha (anterior sem pontuação final e seguinte que não abre item), com lista de exceções e de junções forçadas revistas uma a uma",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_juntar.py",
+    "base": ""
+   },
+   {
+    "descricao": "g1_ligaduras_wk.py: tabela de troca por arquivo para as ligaduras da Calibri que o wkhtmltopdf grava como outro caractere ('ti' como '1', ';', '5', 'D', '?', '.', tabulação; 'tí' como '2', 'K'; 'tt' como 'T'; 'fí' como 'O'), só entre minúsculas (ou com o resultado no dicionário pyspellchecker pt), nunca em endereços",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_ligaduras_wk.py",
+    "base": ""
+   },
+   {
+    "descricao": "g1_curtas_pos.py: rotina de montagem das seis notas curtas do grupo 1 (ordem de linhas, títulos D11, junções forçadas, quadro sem grade da R6-0443 montado à mão, trocas de ligadura)",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_curtas_pos.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nota curta do SEI; Seção 4 montada a partir do extrator e revista contra o PDF.",
+   "Tema só atencao-primaria-a-saude; natureza assistencial pela regra das instruções, embora o conteúdo seja de organização de equipes (gestão)."
+  ],
+  "erros": [
+   "Ligaduras da Calibri trocadas pelo wkhtmltopdf (nem o extrator nem o --auditar detectam): corrigidas com tabela de troca por arquivo e corretor ortográfico; As 57 palavras faltando e 51 sobrando são as 51 palavras com a ligadura \"ti\"/\"tí\" trocada pelo wkhtmltopdf (\"5\", \"2\", tabulação), corrigidas na transcrição; aplicada a mesma tabela ao PDF, a conferência dá zero."
+  ],
+  "inconsistencias": [
+   "O título do manifesto diz \"Nota Técnica nº 02 - SES/SAIS/COAPS/DESF/GASF\", sem o ano; o cabeçalho é \"N.º 2/2023\". \"vigorá\", \"norteradoras\" e \"assistênciais\" estão assim no original."
+  ]
+ },
+ {
+  "id": "R6-0512",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2021-GCBAF-DISPENSACAO-HALOPERIDOL-ZUCLOPENTIXOL-INJETAVEIS.md",
+  "titulo_curto": "NT 1/2021 GCBAF — dispensação do haloperidol decanoato e do zuclopentixol injetáveis nas UBS",
+  "linhas": 246,
+  "temas": [
+   "assistencia-farmaceutica",
+   "saude-mental",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 63478,
+  "pdf_sha256": "fcfc36a76cb066a50da10931860fb0ae38127e6595a76f8b8f3b0f03332c1a10",
+  "palavras_pdf": 1658,
+  "faltando": 40,
+  "sobrando": 40,
+  "explicacao_diferencas": "As 40 palavras faltando e 40 sobrando são as 40 palavras com a ligadura \"ti\" trocada pelo wkhtmltopdf (\"D\"), corrigidas na transcrição; aplicada a mesma tabela ao PDF, a conferência dá zero.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "g1_juntar.py: une os parágrafos que o wkhtmltopdf grava linha a linha (anterior sem pontuação final e seguinte que não abre item), com lista de exceções e de junções forçadas revistas uma a uma",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_juntar.py",
+    "base": ""
+   },
+   {
+    "descricao": "g1_ligaduras_wk.py: tabela de troca por arquivo para as ligaduras da Calibri que o wkhtmltopdf grava como outro caractere ('ti' como '1', ';', '5', 'D', '?', '.', tabulação; 'tí' como '2', 'K'; 'tt' como 'T'; 'fí' como 'O'), só entre minúsculas (ou com o resultado no dicionário pyspellchecker pt), nunca em endereços",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_ligaduras_wk.py",
+    "base": ""
+   },
+   {
+    "descricao": "g1_curtas_pos.py: rotina de montagem das seis notas curtas do grupo 1 (ordem de linhas, títulos D11, junções forçadas, quadro sem grade da R6-0443 montado à mão, trocas de ligadura)",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_curtas_pos.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nota curta do SEI; Seção 4 montada a partir do extrator e revista contra o PDF.",
+   "Relação revoga para o fluxo da NT SEI-GDF n.º 1/2017 GCBAF (dispositivo: fluxo do haloperidol decanoato), alvo null."
+  ],
+  "erros": [
+   "Ligaduras da Calibri trocadas pelo wkhtmltopdf (nem o extrator nem o --auditar detectam): corrigidas com tabela de troca por arquivo e corretor ortográfico; As 40 palavras faltando e 40 sobrando são as 40 palavras com a ligadura \"ti\" trocada pelo wkhtmltopdf (\"D\"), corrigidas na transcrição; aplicada a mesma tabela ao PDF, a conferência dá zero."
+  ],
+  "inconsistencias": [
+   "O título do manifesto diz \"Nota Técnica nº 01/2021 DIASF\"; o cabeçalho, \"N.º 1/2021 - SES/SAIS/CATES/DIASF/GCBAF\". O PDF foi gerado em 23/02/2021, depois das assinaturas (13 a 18/01/2021). \"SOLUCAO INJETAVEL\", \"SOLUÇAO\" e \"Doxanteno\" estão assim no original; o despacho do Secretário-Adjunto (Petrus Leonardo Barron Sanchez) aparece sem assinatura eletrônica correspondente."
+  ]
+ },
+ {
+  "id": "R6-0515",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2020-GCBAF-DISPENSACAO-CICLOBENZAPRINA-CELECOXIBE.md",
+  "titulo_curto": "NT 3/2020 GCBAF — fluxo de dispensação da ciclobenzaprina 10 mg e do celecoxibe 200 mg",
+  "linhas": 274,
+  "temas": [
+   "assistencia-farmaceutica",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 85561,
+  "pdf_sha256": "97494d866d2bc59c25eadb5348c282b9502da8ca632667ade0641d1c12edf438",
+  "palavras_pdf": 2177,
+  "faltando": 122,
+  "sobrando": 61,
+  "explicacao_diferencas": "As 122 palavras faltando e 61 sobrando são as 61 palavras com a ligadura trocada pelo wkhtmltopdf (\"?\", \".\", \"K\", \"O\"), corrigidas na transcrição (o \"?\" parte a palavra no PDF), e as 7 palavras das duas linhas cortadas na página 1 (\"g (p p p p\" e \"g p\"); aplicada a mesma tabela ao PDF, restam só essas 7 palavras.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "onda6_sei_g1_wk.py: cópia derivada da onda6_sei_g1_grade.py do grupo 1 de 08/12/2026 (tabelas do SEI pela grade desenhada) que, para os PDFs exportados pelo wkhtmltopdf, tira o rodapé do SEI '(nº) SEI processo / pg. N', tira U+202C/U+202D, desfaz a ligadura 'ti' gravada como '=' (fora de endereços), junta a tabela que continua na página seguinte e, com --quebra-autor, abre parágrafo quando a primeira palavra da linha caberia na anterior; --paginas limita as páginas lidas",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/onda6_sei_g1_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "g1_juntar.py: une os parágrafos que o wkhtmltopdf grava linha a linha (anterior sem pontuação final e seguinte que não abre item), com lista de exceções e de junções forçadas revistas uma a uma",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_juntar.py",
+    "base": ""
+   },
+   {
+    "descricao": "g1_ligaduras_wk.py: tabela de troca por arquivo para as ligaduras da Calibri que o wkhtmltopdf grava como outro caractere ('ti' como '1', ';', '5', 'D', '?', '.', tabulação; 'tí' como '2', 'K'; 'tt' como 'T'; 'fí' como 'O'), só entre minúsculas (ou com o resultado no dicionário pyspellchecker pt), nunca em endereços",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_ligaduras_wk.py",
+    "base": ""
+   },
+   {
+    "descricao": "g1_curtas_pos.py: rotina de montagem das seis notas curtas do grupo 1 (ordem de linhas, títulos D11, junções forçadas, quadro sem grade da R6-0443 montado à mão, trocas de ligadura)",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/g1_curtas_pos.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nota curta do SEI; Seção 4 montada a partir do extrator e revista contra o PDF.",
+   "Relações revoga para as duas notas técnicas declaradas sem validade (sem número no texto), alvo null."
+  ],
+  "erros": [
+   "Ligaduras da Calibri trocadas pelo wkhtmltopdf (nem o extrator nem o --auditar detectam): corrigidas com tabela de troca por arquivo e corretor ortográfico; As 122 palavras faltando e 61 sobrando são as 61 palavras com a ligadura trocada pelo wkhtmltopdf (\"?\", \".\", \"K\", \"O\"), corrigidas na transcrição (o \"?\" parte a palavra no PDF), e as 7 palavras das duas linhas cortadas na página 1 (\"g (p p p p\" e \"g p\"); aplicada a mesma tabela ao PDF, restam só essas 7 palavras.",
+   "Duas linhas cortadas pelo wkhtmltopdf na p. 1 (\"- g (p p p p\" e \"g p\") retiradas; U+200B em \"DO OBJETIVO\" retirado."
+  ],
+  "inconsistencias": [
+   "O título do manifesto diz \"Nota Técnica nº 03/2020\"; o cabeçalho, \"N.º 3/2020\". O PDF foi gerado em 29/09/2020, depois das assinaturas (23 e 24/07/2020). \"vigorá\" não ocorre; \"Clemeb D\" e a referência \"2017; 12(39):1-8\" colada à seguinte estão assim no original; o despacho do Secretário-Adjunto (Olavo Medeiros Muller) aparece sem assinatura eletrônica correspondente."
+  ]
+ }
+]

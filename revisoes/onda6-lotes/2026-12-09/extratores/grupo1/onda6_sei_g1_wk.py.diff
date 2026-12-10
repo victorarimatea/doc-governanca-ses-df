@@ -1,0 +1,347 @@
+--- ferramentas/onda6_sei.py
++++ grupo1/onda6_sei_g1_wk.py
+@@ -1,5 +1,20 @@
+ #!/usr/bin/env python3
+ """Extrator de notas técnicas e informativas do SEI-GDF impressas pelo navegador (Onda 6).
++
++CÓPIA AJUSTADA DO GRUPO 1 (lote 2026-12-09), base onda6_sei_g1_grade.py (lote 2026-12-08): para os PDFs
++que o SEI exporta pelo wkhtmltopdf ("Nota Técnica 3 (157260338) SEI 00060-.../2024-26 / pg. N"):
++(a) tira o rodapé do SEI "<documento> (<nº SEI>) SEI <processo> / pg. N" da faixa de baixo (sai também do
++PDF na conferência); (b) tira os caracteres de direção U+202C/U+202D e o \r; (c) desfaz a ligadura "ti"
++gravada como "=" entre letras ("a=vidades"); (d) junta a tabela que continua na página seguinte (primeiro
++elemento da página, mesmo número de colunas da última tabela da página anterior, sem cabeçalho novo);
++(e) --quebra-autor: no texto alinhado à esquerda, abre parágrafo quando a primeira palavra da linha caberia no fim da
++linha anterior (a quebra foi do autor; lista gravada em <saida>.quebras para revisão); (f) --paginas A-B limita as páginas lidas (as do anexo em planilha são lidas à parte).
++
++CÓPIA AJUSTADA DO GRUPO 1 (lote 2026-12-08), base ferramentas/onda6_sei.py: lê as tabelas do SEI pela
++grade desenhada (segmentos horizontais e verticais finos de get_drawings(), inclusive as bordas
++traçadas como contorno de preenchimento, que page.find_tables() não reconhece), monta as células
++(mescladas quando falta o traço entre elas), atribui cada palavra à célula do seu centro, retira
++essas linhas do fluxo de texto e põe a tabela Markdown no lugar (uma tabela por página, §WEB regra 5).
+ 
+ Uso:
+     python3 ferramentas/onda6_sei.py <arquivo.pdf> <saida_corpo.md> [--relatorio]
+@@ -51,20 +66,24 @@
+ 
+ NUM = re.compile(r'^(\d+(?:\.\d+)*\.)\s')
+ # ligaduras sem caractere próprio na fonte do SEI (v1.66.0, EXTRATOR-ONDA6-L2)
+-LIGADURAS = str.maketrans({'Ɵ': 'ti', 'Ʃ': 'tt', 'İ': 'fí', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl'})
++LIGADURAS = str.maketrans({'\u202c': '', '\u202d': '', '\r': '', 'Ɵ': 'ti', 'Ʃ': 'tt', 'İ': 'fí', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl'})
+ # marcadores de lista escritos como caractere (v1.66.0)
+ MARC1 = re.compile('^[•●▪■❖➢✓►\uf0b7\uf0a7\uf0d8\uf0fc\uf076\uf0d7\uf0a8]\\s*')
+ MARC2 = re.compile('^[◦○]\\s*')
+-MARCADORES_O = [0]  # "o" de segundo nível retirados do texto (descontados do PDF na conferência)
++MARCADORES_O = [0]
++TABELAS = [0]  # "o" de segundo nível retirados do texto (descontados do PDF na conferência)
+ # acentos compostos (v1.71.0, decisão UNICODE-ONDA6-L4): o PDF às vezes grava a letra e o acento
+ # separados (NFD: 'ça' + '̃o'; 'ı' sem ponto + '́'); o texto sai em NFC e 'ı' + acento vira 'í'
+ def nfc(s):
++    # ligadura "ti" do wkhtmltopdf gravada como "=" (g1, 2026-12-09); endereços (com "_", "&", "?") ficam
++    s = re.sub(r'\S+', lambda m: m.group() if re.search(r'[_&?]|://', m.group()) else
++               re.sub(r'(?<=[a-záéíóúâêôãõç])=(?=[a-záéíóúâêôãõç])', 'ti', m.group()), s)
+     return unicodedata.normalize('NFC', re.sub('\u0131(?=[\u0300-\u036f])', 'i', s))
+ 
+ 
+ def continua(paras, t, num, is_bullet, heading):
+     """Linha que começa por minúscula e continua parágrafo sem pontuação final (v1.66.0)."""
+-    if not paras or num or is_bullet or heading or paras[-1]['kind'] == 'h':
++    if not paras or num or is_bullet or heading or paras[-1]['kind'] in ('h', 'tab'):
+         return False
+     return t[:1].islower() and re.search(r'[.:;!?]$', paras[-1]['text'].rstrip()) is None
+ 
+@@ -130,6 +149,7 @@
+ DATA_HORA = re.compile(r'^\d{1,2}/\d{1,2}/\d{2,4}(,?\s+\d{1,2}:\d{2}(:\d{2})?(\s*[AaPp]\.?\s?[Mm]\.?)?)?$')
+ ENDERECO = re.compile(r'^(https?://|file://|about:blank)')
+ CONTADOR = re.compile(r'^\d+\s*/\s*\d+$')
++RODAPE_SEI = re.compile(r'\(\d{6,}\)\s+SEI\s+[\d.\-/]+\s*/\s*pg\.\s*\d+$')
+ 
+ 
+ def chrome_hf(lines, H):
+@@ -140,10 +160,170 @@
+     if any(DATA_HORA.match(ln['text']) for ln in top):
+         out += top  # a data e o título da página, lado a lado na faixa de cima
+     out += [ln for ln in bot if ENDERECO.match(ln['text']) or CONTADOR.match(ln['text'])]
++    # rodapé do SEI exportado pelo wkhtmltopdf (g1, 2026-12-09)
++    out += [ln for ln in lines if ln['y0'] >= H - 45 and RODAPE_SEI.search(ln['text']) and ln not in out]
+     return out
+ 
+ 
+ REMOVED = []
++PAGINAS = []
++
++
++def _segmentos(page):
++    hs, vs = [], []
++    for dr in page.get_drawings():
++        for it in dr['items']:
++            if it[0] == 're':
++                r = it[1]
++                if r.height < 2.5 and r.width > 8:
++                    hs.append([r.x0, r.x1, (r.y0 + r.y1) / 2])
++                elif r.width < 2.5 and r.height > 8:
++                    vs.append([(r.x0 + r.x1) / 2, r.y0, r.y1])
++            elif it[0] == 'l':
++                a, b = it[1], it[2]
++                if abs(a.y - b.y) < 1 and abs(a.x - b.x) > 8:
++                    hs.append([min(a.x, b.x), max(a.x, b.x), (a.y + b.y) / 2])
++                elif abs(a.x - b.x) < 1 and abs(a.y - b.y) > 8:
++                    vs.append([(a.x + b.x) / 2, min(a.y, b.y), max(a.y, b.y)])
++    return hs, vs
++
++
++def _cluster(vals, tol):
++    vals = sorted(vals); out = []
++    for v in vals:
++        if out and v - out[-1][-1] <= tol:
++            out[-1].append(v)
++        else:
++            out.append([v])
++    return [sum(g) / len(g) for g in out]
++
++
++def _cobre(segs, fixo, a, b, tol=2.5):
++    """fração de [a,b] coberta por segmentos na coordenada fixo"""
++    iv = sorted((max(a, s0), min(b, s1)) for f, s0, s1 in segs if abs(f - fixo) <= tol and min(b, s1) > max(a, s0))
++    tot, cur = 0, None
++    for x0, x1 in iv:
++        if cur is None or x0 > cur[1]:
++            if cur: tot += cur[1] - cur[0]
++            cur = [x0, x1]
++        else:
++            cur[1] = max(cur[1], x1)
++    if cur: tot += cur[1] - cur[0]
++    return tot / max(b - a, 0.01)
++
++
++def tabelas_grade(page):
++    hs, vs = _segmentos(page)
++    if not hs or not vs:
++        return []
++    # componentes conexos de segmentos
++    segs = [('h', h) for h in hs] + [('v', v) for v in vs]
++    n = len(segs); pai = list(range(n))
++    def ach(i):
++        while pai[i] != i:
++            pai[i] = pai[pai[i]]; i = pai[i]
++        return i
++    def box(sg):
++        t, z = sg
++        return (z[0], z[2] - 1, z[1], z[2] + 1) if t == 'h' else (z[0] - 1, z[1], z[0] + 1, z[2])
++    bx = [box(sg) for sg in segs]
++    for i in range(n):
++        for j in range(i + 1, n):
++            a, b = bx[i], bx[j]
++            if a[0] <= b[2] + 2 and b[0] <= a[2] + 2 and a[1] <= b[3] + 2 and b[1] <= a[3] + 2:
++                pai[ach(i)] = ach(j)
++    grupos = {}
++    for i in range(n):
++        grupos.setdefault(ach(i), []).append(segs[i])
++    tabs = []
++    for g in grupos.values():
++        gh = [z for t, z in g if t == 'h']; gv = [z for t, z in g if t == 'v']
++        if len(gh) < 2 or len(gv) < 2:
++            continue
++        x0 = min(z[0] for z in gh); x1 = max(z[1] for z in gh)
++        y0 = min(z[2] for z in gh); y1 = max(z[2] for z in gh)
++        if x1 - x0 < 100 or y1 - y0 < 12:
++            continue
++        xs = _cluster([z[0] for z in gv] + [x0, x1], 3)
++        ys = _cluster([z[2] for z in gh], 2.5)
++        xs = [x for x in xs if x0 - 3 <= x <= x1 + 3]
++        nr, nc = len(ys) - 1, len(xs) - 1
++        if nr < 1 or nc < 1:
++            continue
++        # união das células sem traço entre elas
++        cel = {(r, c): (r, c) for r in range(nr) for c in range(nc)}
++        def raiz(k):
++            while cel[k] != k:
++                k = cel[k]
++            return k
++        def une(a, b):
++            ra, rb = raiz(a), raiz(b)
++            if ra != rb:
++                if rb < ra: ra, rb = rb, ra
++                cel[rb] = ra
++        for r in range(nr):
++            for c in range(nc - 1):
++                if _cobre(gv, xs[c + 1], ys[r], ys[r + 1]) < 0.5:
++                    une((r, c), (r, c + 1))
++        for r in range(nr - 1):
++            for c in range(nc):
++                if _cobre([[z[2], z[0], z[1]] for z in gh], ys[r + 1], xs[c], xs[c + 1]) < 0.5:
++                    une((r, c), (r + 1, c))
++        palavras = {}
++        for w in page.get_text('words'):
++            cx, cy = (w[0] + w[2]) / 2, (w[1] + w[3]) / 2
++            if not (xs[0] < cx < xs[-1] and ys[0] < cy < ys[-1]):
++                continue
++            c = max(i for i in range(nc) if xs[i] <= cx)
++            r = max(i for i in range(nr) if ys[i] <= cy)
++            palavras.setdefault(raiz((r, c)), []).append(w)
++        texto = {}
++        for k, ws in palavras.items():
++            ws.sort(key=lambda w: ((w[1] + w[3]) / 2, w[0]))
++            linhas = []
++            for w in ws:
++                cy = (w[1] + w[3]) / 2
++                if linhas and abs(linhas[-1][0] - cy) <= 3:
++                    linhas[-1][1].append(w)
++                else:
++                    linhas.append([cy, [w]])
++            out = ''
++            for _, lw in linhas:
++                lt = ' '.join(x[4] for x in sorted(lw, key=lambda w: w[0]))
++                if not out:
++                    out = lt
++                elif out.endswith('-') and not out.endswith(' -'):
++                    out += lt
++                else:
++                    out += ' ' + lt
++            texto[k] = nfc(out.translate(LIGADURAS)).replace('|', '\\|')
++        linhas_md = []
++        for r in range(nr):
++            row = [texto.get((r, c), '') if raiz((r, c)) == (r, c) else '' for c in range(nc)]
++            if any(x.strip() for x in row):
++                linhas_md.append(row)
++        if not linhas_md:
++            continue
++        # colunas sempre vazias saem
++        keep = [c for c in range(nc) if any(row[c].strip() for row in linhas_md)]
++        linhas_md = [[row[c] for c in keep] for row in linhas_md]
++        if len(keep) == 1:
++            md = '\n'.join('| ' + row[0] + ' |' if i else '| ' + row[0] + ' |\n|---|' for i, row in enumerate(linhas_md))
++        else:
++            md = '| ' + ' | '.join(linhas_md[0]) + ' |\n|' + '---|' * len(keep) + '\n' + '\n'.join('| ' + ' | '.join(r) + ' |' for r in linhas_md[1:])
++        tabs.append({'bbox': (xs[0], ys[0], xs[-1], ys[-1]), 'md': md})
++    tabs.sort(key=lambda t: t['bbox'][1])
++    return tabs
++
++
++CONTINUACOES = [0]
++CABE = [False]
++CABES = []
++CAB_TAB = re.compile(r'CONDIÇÕES CLÍNICAS|CRITÉRIO|SIGTAP')
++
++
++def _ncol(md):
++    return md.split('\n')[0].count('|') - 1
+ 
+ 
+ def extract(pdf):
+@@ -152,13 +332,43 @@
+     left = 36
+     right = 560
+     for pno, page in enumerate(doc):
++        if PAGINAS and not (PAGINAS[0] <= pno + 1 <= PAGINAS[1]):
++            continue
+         lines = visual_lines(page)
+         hf = chrome_hf(lines, page.rect.height)
+         REMOVED.extend(ln['text'] for ln in hf)
+         lines = [ln for ln in lines if not any(ln is x for x in hf)]
+         bys = bullets(page)
++        tabs = tabelas_grade(page)
++        def dentro(ln):
++            cx, cy = (ln['x0'] + ln['x1']) / 2, (ln['y0'] + ln['y1']) / 2
++            return any(tb['bbox'][0] - 2 <= cx <= tb['bbox'][2] + 2 and tb['bbox'][1] - 2 <= cy <= tb['bbox'][3] + 2 for tb in tabs)
+         prev = None
++        first_on_page = [True]
++        _x1 = sorted(ln['x1'] for ln in lines if not dentro(ln))
++        borda_dir = _x1[int(len(_x1) * 0.95)] if _x1 else right
++        pend = list(tabs)
++        def solta_tabelas(ymax):
++            nonlocal prev
++            while pend and pend[0]['bbox'][1] < ymax:
++                tb = pend.pop(0)
++                if prev is None and first_on_page[0] and paras and paras[-1]['kind'] == 'tab' and _ncol(paras[-1]['text']) == _ncol(tb['md']) and not CAB_TAB.search(tb['md'].split('\n')[0]):
++                    # continuação da tabela da página anterior (g1, 2026-12-09)
++                    linhas = tb['md'].split('\n')
++                    paras[-1]['text'] += '\n' + '\n'.join([linhas[0]] + linhas[2:])
++                    CONTINUACOES[0] += 1
++                    first_on_page[0] = False
++                    prev = None
++                    continue
++                first_on_page[0] = False
++                paras.append({'kind': 'tab', 'level': None, 'text': tb['md'], 'centered': False})
++                TABELAS[0] += 1
++                prev = None
+         for ln in lines:
++            if dentro(ln):
++                continue
++            solta_tabelas(ln['y0'])
++            first_on_page[0] = False
+             t = ln['text']
+             nivel = 0  # marcador escrito como caractere: 1 = "- ", 2 = "  - "
+             if MARC1.match(t):
+@@ -183,7 +393,7 @@
+                     new = True
+                 else:
+                     last = paras[-1]['text']
+-                    new = bool(num or is_bullet or heading or centered or re.search(r'[.:;]$', last) or paras[-1]['kind'] == 'h')
++                    new = bool(num or is_bullet or heading or centered or re.search(r'[.:;]$', last) or paras[-1]['kind'] in ('h', 'tab'))
+                     if continua(paras, t, num, is_bullet, heading):
+                         new = False  # parágrafo partido na quebra de página (v1.66.0)
+             else:
+@@ -192,7 +402,16 @@
+                 same_block = abs(ln['x0'] - prev['x0']) <= 0.3
+                 centered_break = centered and not same_block
+                 short_end = prev['x1'] < right - 60 and re.search(r'[:.;]$', prev['text'])
+-                new = (gap > 3 or same_row or short_end or bool(num) or is_bullet or centered_break or heading is not None
++                # (g1, 2026-12-09) texto alinhado à esquerda: a primeira palavra da linha caberia no fim da
++                # anterior, então a quebra é do autor (itens sem pontuação, como "Resultados dos exames")
++                cabe = False
++                if CABE[0] and t[:1].isupper() or (CABE[0] and t[:1].isdigit()):
++                    sp = [x for x in ln['spans'] if x['text'].strip()][0]
++                    w1 = (sp['bbox'][2] - sp['bbox'][0]) / max(len(sp['text']), 1) * (len(t.split()[0]) + 1)
++                    cabe = prev['x1'] + w1 < borda_dir - 2 and not same_row and gap <= 3
++                    if cabe:
++                        CABES.append((pno + 1, prev['text'][-40:], t[:40]))
++                new = (gap > 3 or same_row or short_end or cabe or bool(num) or is_bullet or centered_break or heading is not None
+                        or paras[-1]['kind'] == 'h' or (paras[-1].get('centered') and not same_block))
+                 if new and not same_row and same_block and continua(paras, t, num, is_bullet, heading):
+                     new = False  # mesma margem, começa por minúscula e o anterior não fechou a frase (v1.66.0)
+@@ -208,6 +427,7 @@
+                 else:
+                     cur['text'] += ' ' + t
+             prev = ln
++        solta_tabelas(1e9)
+     md = []
+     for p in paras:
+         t = p['text'].strip()
+@@ -215,6 +435,8 @@
+             md.append(f"{p['level']} {t}")
+         elif p['kind'] == 'li':
+             md.append(f"- {t}")
++        elif p['kind'] == 'tab':
++            md.append(p['text'])
+         elif p['kind'] == 'li2':
+             md.append(f"  - {t}")
+         else:
+@@ -229,7 +451,7 @@
+ 
+ def conferir(doc, md):
+     # normalização dos dois lados (v1.66.0): ligaduras desfeitas e "o" marcador descontado
+-    pdf_txt = nfc(' '.join(p.get_text() for p in doc).translate(LIGADURAS))
++    pdf_txt = nfc(' '.join(p.get_text() for p in doc if not PAGINAS or PAGINAS[0] <= p.number + 1 <= PAGINAS[1]).translate(LIGADURAS))
+     plain = re.sub(r'^#+ |^\s*- ', '', md, flags=re.M)
+     a, b = words(pdf_txt) - words(nfc(' '.join(REMOVED).translate(LIGADURAS))), words(plain)
+     a['o'] -= MARCADORES_O[0]
+@@ -241,12 +463,18 @@
+ 
+ if __name__ == '__main__':
+     pdf, out = sys.argv[1], sys.argv[2]
++    if '--paginas' in sys.argv:
++        a, b = sys.argv[sys.argv.index('--paginas') + 1].split('-')
++        PAGINAS[:] = [int(a), int(b)]
++    CABE[0] = '--quebra-autor' in sys.argv
+     md, doc = extract(pdf)
+     md = nfc(md)
+     open(out, 'w', encoding='utf-8').write(md)
+     open(out + '.removidos', 'w', encoding='utf-8').write('\n'.join(REMOVED) + '\n')
+     n, falta, sobra = conferir(doc, md)
+-    print(f'paginas={doc.page_count} palavras_pdf={n} faltando={sum(falta.values())} sobrando={sum(sobra.values())} '
++    print(f'paginas={doc.page_count} tabelas_grade={TABELAS[0]} continuacoes={CONTINUACOES[0]} palavras_pdf={n} faltando={sum(falta.values())} sobrando={sum(sobra.values())} '
+           f'cabecalho_rodape_retirados={len(REMOVED)}')
++    if CABES:
++        open(out + '.quebras', 'w').write('\n'.join(f'p{a}: ...{b!r} || {c!r}...' for a, b, c in CABES) + '\n')
+     if falta: print('faltando:', dict(falta.most_common(20)))
+     if sobra: print('sobrando:', dict(sobra.most_common(20)))

@@ -1,0 +1,492 @@
+--- ferramentas/onda6_sei.py
++++ grupo3/onda6_wk_g3.py
+@@ -1,252 +1,240 @@
+-#!/usr/bin/env python3
+-"""Extrator de notas técnicas e informativas do SEI-GDF impressas pelo navegador (Onda 6).
+-
+-Uso:
+-    python3 ferramentas/onda6_sei.py <arquivo.pdf> <saida_corpo.md> [--relatorio]
+-
+-As linhas retiradas (cabeçalho e rodapé de impressão) ficam em <saida_corpo.md>.removidos e
+-saem também do PDF na conferência.
+-
+-Gera o corpo (Seção 4 da skill de transcrição) e confere palavra a palavra com o PDF.
+-Família: documentos do SEI-GDF abertos no visualizador do SEI e impressos pelo Chrome
+-(producer "Skia/PDF"). Regras:
+-- cabeçalho e rodapé de impressão do Chrome saem do corpo: na faixa de cima (linha que termina
+-  até 27 pt do topo), a data e hora ("11/11/2019", "01/12/2026 10:22", "1/12/26, 10:22 AM") e,
+-  na mesma página, o título da página ao lado dela; na faixa de baixo (linha que começa a menos
+-  de 30 pt do pé), o endereço ("https://…", "file://…", "about:blank") e o contador "n/N".
+-  O texto do documento do SEI (brasão, cabeçalho institucional, assinaturas, conferência de
+-  autenticidade, rodapé do SEI) não é tocado;
+-- linhas visuais: trechos na mesma altura (±2 pt) formam uma linha; trechos a mais de 60 pt
+-  de distância na mesma altura viram linhas separadas (ex.: número da nota e data);
+-- parágrafo novo quando o espaço entre linhas passa de 3 pt, quando a linha começa por
+-  numeração (1., 5.3.1.), por marcador de lista (quadrado ou bolinha desenhados, de 1 a 4,5 pt,
+-  quase tão largos quanto altos, à esquerda do começo da linha, a até 120 pt dele, na altura dela — o SEI separa marcador e texto por tabulação larga; v1.56.0), quando
+-  divide a mesma altura com a linha anterior (salvo número de item sozinho, como "1.", que se junta ao texto da mesma altura; v1.56.0) ou quando é centralizada e não alinhada à
+-  esquerda com a anterior (o bloco de assinaturas do SEI é alinhado à esquerda no meio da
+-  página); nos demais casos a linha continua o parágrafo, com espaço (sem espaço depois de
+-  "?" e "&", para não partir o endereço de conferência do SEI); linha terminada em " -"
+-  (traço com espaço antes) continua com espaço; linha curta (termina antes de 60 pt da
+-  margem direita) e terminada em : . ; fecha o parágrafo (campos de formulário);
+-- hífen no fim da linha é hífen real (impressão do navegador): junta sem espaço e mantém;
+-- numeração seguida de texto todo em negrito vira título (### no 1º nível, #### abaixo);
+-  linha isolada em negrito começando por "Anexo" vira ###;
+-- quebra de página: a primeira linha continua o parágrafo anterior, salvo numeração,
+-  marcador, título ou parágrafo anterior terminado em . : ;
+-- brasão do topo e selos de assinatura (imagens) não são transcritos;
+-- (v1.66.0, decisão EXTRATOR-ONDA6-L2) ligaduras que a fonte Calibri do SEI exporta como
+-  caractere errado são desfeitas: Ɵ = ti, Ʃ = tt, İ = fí ("diİcil" = difícil), ﬁ = fi, ﬂ = fl
+-  (e ﬀ, ﬃ, ﬄ); a conferência palavra a palavra desfaz as ligaduras também no texto do PDF;
+-- (v1.66.0) marcador de lista escrito como caractere no começo da linha (•, ●, ▪, ■, ❖, ➢, ✓,
+-  ►, marcadores Symbol/Wingdings U+F0B7, U+F0A7, U+F0D8, U+F0FC, U+F076, U+F0D7, U+F0A8) vira
+-  item "- "; ◦, ○ e o "o" em Courier (segundo nível do Word colado no SEI) viram "  - ". O "o"
+-  marcador sai do texto e é descontado do PDF na conferência (não é palavra);
+-- (v1.66.0) linha que começa por minúscula, depois de parágrafo sem pontuação final (. : ; ! ?),
+-  continua o parágrafo quando não é numeração, marcador nem título: na quebra de página (antes
+-  a linha recuada, como a do bloco de assinaturas, abria parágrafo) e, na mesma página, quando
+-  começa na mesma margem da linha anterior (listas com entrelinha dupla).
+-"""
+-import re, sys, unicodedata
+-from collections import Counter
+-import pymupdf
+-
+-NUM = re.compile(r'^(\d+(?:\.\d+)*\.)\s')
+-# ligaduras sem caractere próprio na fonte do SEI (v1.66.0, EXTRATOR-ONDA6-L2)
+-LIGADURAS = str.maketrans({'Ɵ': 'ti', 'Ʃ': 'tt', 'İ': 'fí', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl'})
+-# marcadores de lista escritos como caractere (v1.66.0)
+-MARC1 = re.compile('^[•●▪■❖➢✓►\uf0b7\uf0a7\uf0d8\uf0fc\uf076\uf0d7\uf0a8]\\s*')
+-MARC2 = re.compile('^[◦○]\\s*')
+-MARCADORES_O = [0]  # "o" de segundo nível retirados do texto (descontados do PDF na conferência)
+-# acentos compostos (v1.71.0, decisão UNICODE-ONDA6-L4): o PDF às vezes grava a letra e o acento
+-# separados (NFD: 'ça' + '̃o'; 'ı' sem ponto + '́'); o texto sai em NFC e 'ı' + acento vira 'í'
+-def nfc(s):
+-    return unicodedata.normalize('NFC', re.sub('\u0131(?=[\u0300-\u036f])', 'i', s))
+-
+-
+-def continua(paras, t, num, is_bullet, heading):
+-    """Linha que começa por minúscula e continua parágrafo sem pontuação final (v1.66.0)."""
+-    if not paras or num or is_bullet or heading or paras[-1]['kind'] == 'h':
+-        return False
+-    return t[:1].islower() and re.search(r'[.:;!?]$', paras[-1]['text'].rstrip()) is None
+-
+-
+-def same_row_num(paras, prev, ln, t):
+-    # número de item sozinho ("1.") seguido, na mesma altura, do texto separado por tabulação larga
+-    return bool(paras) and prev is not None and ln['y0'] < prev['y1'] - 1 and ln['x0'] > prev['x1'] and re.fullmatch(r'\d+(\.\d+)*\.', paras[-1]['text'].strip()) is not None
+-
+-
+-def visual_lines(page):
+-    spans = []
+-    for b in page.get_text('dict')['blocks']:
+-        for l in b.get('lines', []):
+-            for s in l['spans']:
+-                if s['text'].strip() or s['text'] == '\xa0':
+-                    spans.append(s)
+-    spans.sort(key=lambda s: (round(s['bbox'][1]), s['bbox'][0]))
+-    rows = []
+-    for s in spans:
+-        y = s['bbox'][1]
+-        for r in rows:
+-            if abs(r['y0'] - y) <= 2 and s['bbox'][0] - r['x1'] < 60:
+-                r['spans'].append(s); r['x1'] = max(r['x1'], s['bbox'][2]); r['y1'] = max(r['y1'], s['bbox'][3])
+-                break
+-        else:
+-            rows.append({'y0': y, 'y1': s['bbox'][3], 'x0': s['bbox'][0], 'x1': s['bbox'][2], 'spans': [s]})
++# Rotina do grupo 3, lote noturno de 2026-12-09 da Onda 6 (cópia de /home/claude/onda6/g3/comum.py): rotinas comuns das obras do grupo 3, inclusive junção wkhtmltopdf pela margem e trocas de ligadura (importada como 'comum').
++# Não altera ferramentas/onda6_sei.py; roda depois dele. Os scripts por obra (R6-NNNN.py) ficam em revisoes/onda6-lotes/2026-12-09/extratores/grupo3/obras/ se a coordenadora os guardar.
++import re, sys, os
++sys.path.insert(0, '/home/claude/onda6/g3')
++from ferr import tabela, md_tabela
++from montar import montar, milhar
++PDFS = '/mnt/user-data/uploads/00-entrada/onda-6-ses-df'
++
++def ler(r6):
++    c = open(f'/home/claude/onda6/g3/{r6}-corpo.md', encoding='utf-8').read().replace('​', '')
++    rem = [l for l in open(f'/home/claude/onda6/g3/{r6}-corpo.md.removidos', encoding='utf-8').read().split('\n') if l]
++    return c, rem
++
++def titulos(c, h3=(), h4=(), h5=()):
++    ps = c.split('\n\n')
+     out = []
+-    for r in rows:
+-        r['spans'].sort(key=lambda s: s['bbox'][0])
+-        txt = ''
+-        prev = None
+-        for s in r['spans']:
+-            t = s['text']
+-            if prev is not None and s['bbox'][0] - prev['bbox'][2] > 1.5 and not txt.endswith(' ') and not t.startswith(' '):
+-                txt += ' '
+-            txt += t
+-            prev = s
+-        txt = txt.replace('\xa0', ' ')
+-        txt = re.sub(r' {2,}', ' ', txt).strip().translate(LIGADURAS)
+-        if not txt:
++    for p in ps:
++        s = p.strip()
++        if s in h3: p = '### ' + s
++        elif s in h4: p = '#### ' + s
++        elif s in h5: p = '##### ' + s
++        out.append(p)
++    falt = [x for x in list(h3) + list(h4) + list(h5) if x not in [o.strip() for o in ps]]
++    if falt: print('TITULOS NAO ACHADOS:', falt)
++    return '\n\n'.join(out)
++
++def trocar_trecho(c, ini, fim, novo, incl_fim=False):
++    """troca do parágrafo que começa por ini até antes do parágrafo que começa por fim"""
++    a = c.index('\n\n' + ini) + 2 if not c.startswith(ini) else 0
++    b = c.index('\n\n' + fim, a) + 2
++    if incl_fim:
++        b = c.index('\n\n', b) + 2 if '\n\n' in c[b:] else len(c)
++    return c[:a] + novo.strip() + '\n\n' + c[b:]
++
++def sub1(c, a, b):
++    assert c.count(a) == 1, (c.count(a), a)
++    return c.replace(a, b)
++
++import json
++GRUPO = json.load(open('/home/claude/onda6/grupo3.json'))['obras']
++OB = {o['id']: o for o in GRUPO}
++
++def obs_fonte(r6, secao, sei, processo, impresso, extra=''):
++    o = OB[r6]
++    return (f"- **Fonte:** PDF publicado no site da SES-DF (página Notas Técnicas, seção \"{secao}\"), baixado em 01/12/2026 pelo computador do Victor "
++            f"para a pasta `00-entrada/onda-6-ses-df/` como `{r6}.pdf` (item {r6} do `revisoes/ONDA-6-MANIFESTO.tsv`), com "
++            f"{milhar(int(o['bytes']))} bytes e SHA-256 `{o['sha256']}`. O arquivo é o documento SEI nº {sei} (processo {processo}) {impresso}; "
++            f"não é publicação no DODF.{extra}")
++
++METODO_SEI = ('- **Método:** `ferramentas/onda6_sei.py` (extrator da família "documento do SEI impresso pelo navegador", §WEB da skill): '
++              'linhas visuais pela altura, parágrafo pelo espaço entre linhas, hífen no fim da linha mantido, marcadores de lista desenhados '
++              'convertidos em "- ", ligaduras da fonte do SEI desfeitas, sem marcadores de página. Não houve cópia ajustada do extrator.')
++
++def obs_sei(despachos, nass):
++    return (f"- **Conteúdo do SEI mantido:** cabeçalho institucional, número e data da nota, elaboradores, blocos de assinatura e despachos ({despachos}), "
++            f"as {nass} assinaturas eletrônicas, o texto de conferência de autenticidade, o rodapé institucional e o número do processo fazem parte do documento do SEI e foram transcritos como estão.")
++
++GESSF_H3 = ['ASSUNTO:', 'DO OBJETIVO:', 'DA JUSTIFICATIVA:', 'CONTEÚDO:', 'CONSIDERAÇÕES FINAIS:', 'DA VIGÊNCIA DA NOTA TÉCNICA:']
++
++ASS6_2022 = ('seis assinaturas eletrônicas: Gerente de Serviços de Saúde Funcional, Diretor(a) de Atenção Secundária e Integração de Serviços substituto(a), '
++             'Coordenador(a) de Atenção Secundária e Integração de Serviços, Subsecretário(a) de Atenção Integral à Saúde, Secretário(a) Adjunto(a) de '
++             'Assistência à Saúde e Coordenador(a) de Atenção Primária à Saúde substituto(a)')
++AUTOR_GESSF = ('Gerência de Serviços de Saúde Funcional (GESSF) da SES-DF; elaboradores nomeados no documento; assinada também pela DASIS, '
++               'pela COASIS, pela COAPS, pela SAIS e pela Secretaria Adjunta de Assistência à Saúde')
++INST_GESSF = 'Secretaria de Estado de Saúde do Distrito Federal — SES-DF (Gerência de Serviços de Saúde Funcional — GESSF/DASIS/COASIS/SAIS)'
++DESP_2022 = '"De acordo.", "De acordo, e encaminha-se para o Gabinete do SAA/SES para autorização da implementação da Nota Técnica.", "Autorizo, e que proceda ampla divulgação a Nota Técnica."'
++
++def obs_titulos(h3, h4):
++    return ('- **Títulos (D11):** as partes em negrito e caixa alta (' + ', '.join(f'"{x}"' for x in h3) + ') com `###`; os subtítulos em negrito ('
++            + ', '.join(f'"{x}"' for x in h4) + ') com `####`.')
++
++ZWSP = '- **Outras correções manuais:** retirado o espaço de largura zero (U+200B) gravado depois de "DO OBJETIVO" (invisível; impedia a busca pelo título); '
++
++def dasis2018(c):
++    """Correções do modelo das notas DASIS de 2018 (critérios de encaminhamento em pediatria)."""
++    log = []
++    c2 = re.sub(r'^(Brasília-DF, [^\n]+?) (Nota Técnica SEI-GDF n\.º [^\n]+)$', r'\2\n\n\1', c, flags=re.M)
++    if c2 != c: log.append('número e data reordenados')
++    c = c2
++    # Assunto partido
++    m = re.search(r'^(Assunto: [^\n]+)\n\n(?!DO OBJETIVO)([^\n]+)\n\nDO OBJETIVO', c, flags=re.M)
++    if m:
++        c = c.replace(m.group(0), m.group(1) + ' ' + m.group(2) + '\n\nDO OBJETIVO'); log.append('assunto unido')
++    # motivo colado ao "Condições clínicas"
++    c2 = re.sub(r'^(\d+\. [^\n]{2,80}?) (Condições cl[ií]nicas que indicam)', r'\1\n\n\2', c, flags=re.M)
++    if c2 != c: log.append('motivo separado de "Condições clínicas"')
++    c = c2
++    ps = c.split('\n\n')
++    dentro = False
++    out = []
++    for p in ps:
++        s = re.sub(r'^#+ ', '', p.strip())
++        if s in ('DO OBJETIVO', 'DOS MOTIVOS DE ENCAMINHAMENTO', 'DA CONCLUSÃO', 'DOS MOTIVOS DO ENCAMINHAMENTO'):
++            dentro = s.startswith('DOS MOTIVOS')
++            out.append('### ' + s); continue
++        if dentro and re.match(r'^\d+\. \S', s) and len(s) < 90 and not re.search(r'[.;:]$', s):
++            out.append('#### ' + s); continue
++        out.append(p)
++    return '\n\n'.join(out), log
++
++INST_DASIS = ('Secretaria de Estado de Saúde do Distrito Federal — SES-DF (Subsecretaria de Atenção Integral à Saúde — SAIS; Coordenação de Atenção '
++              'Secundária e Integração de Serviços — COASIS; Diretoria de Atenção Secundária e Integração de Serviços — DASIS)')
++AUTOR_DASIS = ('Diretoria de Atenção Secundária e Integração de Serviços (DASIS) e Coordenação de Atenção Secundária e Integração de Serviços (COASIS) '
++               'da SES-DF; elaboradores nomeados no documento')
++
++def dasis_meta(r6, id_, num, assunto, sei, nass, ass_desc, secao, obs_extra, fidel, data_ass='16/10/2018 a 24/10/2018', paginas=None, temas=None):
++    o = OB[r6]
++    pag = paginas or o['paginas']
++    m = dict(r6=r6, id=id_,
++      titulo=f'Nota Técnica SEI-GDF n.º {num}/2018 - SES/SAIS/COASIS/DASIS — {assunto}',
++      instituicao=INST_DASIS, autor=AUTOR_DASIS,
++      autor_ficha=AUTOR_DASIS + f'; {nass} assinaturas eletrônicas ({ass_desc})',
++      data_criacao='2018-10-16', data_publicacao='2018-10-24', paginas=pag, url=o['url'], unidade='SES/SAIS/COASIS/DASIS',
++      pub_ficha=f'2018-10-24 (última assinatura eletrônica; assinaturas de {data_ass}); publicada no site da SES-DF, sem publicação no DODF',
++      temas=temas or ['regulacao-do-acesso', 'saude-da-crianca-e-do-adolescente', 'atencao-ambulatorial-especializada'],
++      subtemas=['acesso-ambulatorial-eletivo'],
++      status=f'Vigente — sem prazo de validade declarado; assinaturas de {data_ass}; publicada no site da SES-DF, página Notas Técnicas (seção {secao}), consultada em 01/12/2026',
++      vigencia=dict(situacao='vigente', inicio='2018-10-24', fonte='Texto da própria nota (sem prazo de validade) e página Notas Técnicas do site da SES-DF'),
++      obs=[obs_fonte(r6, secao, sei, '00060-00479866/2018-63', 'aberto no SEI-GDF e impresso pelo Chrome em 25/10/2018 (metadados `Chrome/64` e `Skia/PDF m64`)'),
++           METODO_SEI,
++           f'- **Saiu do corpo:** cabeçalho e rodapé de impressão do navegador em cada página — data "25/10/2018", título "SEI/GDF - {sei} - Nota Técnica" e endereço de impressão do SEI seguido de "N/{pag}" —, {3*pag} linhas.',
++           obs_sei('"De acordo.", "De acordo. Encaminhe-se ao Gabinete da SAA/SES/DF para autorização da implementação da proposta acima.", "Autorizo. Divulgue-se."', nass)]
++          + obs_extra + [f'- **Fidelidade:** grafias do original mantidas, como {fidel}.'])
++    return m
++
++ASS6_2023 = ('seis assinaturas eletrônicas: Gerente de Serviços de Saúde Funcional, Diretor(a) de Atenção Secundária e Integração de Serviços, '
++             'Coordenador(a) de Atenção Secundária e Integração de Serviços, Secretário(a) Adjunto(a) de Assistência à Saúde, Subsecretário(a) de '
++             'Atenção Integral à Saúde e Coordenador(a) de Atenção Primária à Saúde')
++DESP_2023 = '"De acordo,", "De acordo, e encaminha-se para o Gabinete do SAA/SES para autorização da implementação da Nota Técnica.", "Autorizo, e que proceda ampla divulgação a Nota Técnica."'
++
++def tabela_grade(pdf, pno, idx=0):
++    import pymupdf
++    from ferr import grade
++    d = pymupdf.open(pdf); p = d[pno]
++    t = p.find_tables().tables[idx]
++    return grade(p, t)
++
++def titulos_num(c, h3=(), h4=()):
++    """Títulos que começam pelo texto dado (prefixo), com ou sem ### do extrator."""
++    ps = c.split('\n\n'); out = []
++    achados = set()
++    for p in ps:
++        s = re.sub(r'^#+ ', '', p.strip())
++        hit = None
++        for x in h3:
++            if s == x: hit = '### '; achados.add(x)
++        for x in h4:
++            if s == x: hit = '#### '; achados.add(x)
++        out.append(hit + s if hit else p)
++    falt = [x for x in list(h3) + list(h4) if x not in achados]
++    if falt: print('TITULOS NAO ACHADOS:', falt)
++    return '\n\n'.join(out)
++
++TERM = re.compile(r'[.;:!?]$')
++def eh_titulo(p):
++    return bool(re.match(r'^#+ ', p)) or bool(re.match(r'^\d+(\.\d+)*\.\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ][A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9 ,\-–/()]+$', p))
++def juntar_wk(c, ini, fim, log=None):
++    """wkhtmltopdf: junta os parágrafos partidos (primeira linha recuada separada do resto, quebra de página,
++    lista quebrada) entre os parágrafos que começam por ini e fim."""
++    a = c.index(ini); b = c.index(fim, a)
++    ps = c[a:b].split('\n\n')
++    out = []
++    n = 0
++    for p in ps:
++        s = p.strip()
++        if not s:
+             continue
+-        fs = [s for s in r['spans'] if s['text'].strip()]
+-        r['o_courier'] = len(fs) > 1 and fs[0]['text'].strip() == 'o' and 'Courier' in fs[0]['font']
+-        bold = [('Bold' in s['font'] or s['flags'] & 16) for s in r['spans'] if s['text'].strip()]
+-        r['text'] = txt
+-        r['bold_tail'] = all(bold[1:]) if len(bold) > 1 else all(bold)
+-        r['all_bold'] = all(bold)
+-        out.append(r)
+-    out.sort(key=lambda r: (r['y0'], r['x0']))
+-    return out
+-
+-
+-def bullets(page):
+-    """Marcadores de lista desenhados: quadrados ou bolinhas de 1 a 4,5 pt (o SEI usa 2,1 a 3,75 pt)."""
+-    out = []
+-    for d in page.get_drawings():
+-        rc = d['rect']
+-        if 1.0 <= rc.width <= 4.5 and 1.0 <= rc.height <= 4.5 and abs(rc.width - rc.height) <= 0.8:
+-            out.append(rc)
+-    return out
+-
+-
+-DATA_HORA = re.compile(r'^\d{1,2}/\d{1,2}/\d{2,4}(,?\s+\d{1,2}:\d{2}(:\d{2})?(\s*[AaPp]\.?\s?[Mm]\.?)?)?$')
+-ENDERECO = re.compile(r'^(https?://|file://|about:blank)')
+-CONTADOR = re.compile(r'^\d+\s*/\s*\d+$')
+-
+-
+-def chrome_hf(lines, H):
+-    """Linhas do cabeçalho e do rodapé de impressão do Chrome (data e hora, título, endereço, n/N)."""
+-    top = [ln for ln in lines if ln['y1'] <= 27]
+-    bot = [ln for ln in lines if ln['y0'] >= H - 30]
+-    out = []
+-    if any(DATA_HORA.match(ln['text']) for ln in top):
+-        out += top  # a data e o título da página, lado a lado na faixa de cima
+-    out += [ln for ln in bot if ENDERECO.match(ln['text']) or CONTADOR.match(ln['text'])]
+-    return out
+-
+-
+-REMOVED = []
+-
+-
+-def extract(pdf):
+-    doc = pymupdf.open(pdf)
+-    paras = []  # dicts: kind, text
+-    left = 36
+-    right = 560
+-    for pno, page in enumerate(doc):
+-        lines = visual_lines(page)
+-        hf = chrome_hf(lines, page.rect.height)
+-        REMOVED.extend(ln['text'] for ln in hf)
+-        lines = [ln for ln in lines if not any(ln is x for x in hf)]
+-        bys = bullets(page)
+-        prev = None
+-        for ln in lines:
+-            t = ln['text']
+-            nivel = 0  # marcador escrito como caractere: 1 = "- ", 2 = "  - "
+-            if MARC1.match(t):
+-                t, nivel = MARC1.sub('', t), 1
+-            elif MARC2.match(t):
+-                t, nivel = MARC2.sub('', t), 2
+-            elif ln.get('o_courier'):
+-                t, nivel = t[1:].lstrip(), 2
+-                MARCADORES_O[0] += 1
+-            is_bullet = nivel > 0 or any(ln['y0'] - 1 <= (b.y0 + b.y1) / 2 <= ln['y1'] + 1 and b.x1 <= ln['x0'] + 1 and ln['x0'] - b.x1 < 120
+-                            for b in bys)
+-            num = NUM.match(t + ' ')
+-            centered = ln['x0'] > left + 80 and (ln['x1'] < right - 40)
+-            heading = None
+-            if num and ln['bold_tail'] and len(ln['spans']) > 1:
+-                lvl = num.group(1).count('.')
+-                heading = '###' if lvl == 1 else '####'
+-            elif ln['all_bold'] and re.match(r'^Anexo\b', t, re.I):
+-                heading = '###'
+-            if prev is None:
+-                if pno == 0 or not paras:
+-                    new = True
++        if out:
++            prev = out[-1]
++            novo_bloco = eh_titulo(s) or s.startswith(('- ', '|', '#', '**', '> [', '![', '_Texto')) or re.match(r'^\d+\.\s', s)
++            prev_bloco = eh_titulo(prev) or prev.startswith(('|', '#', '**', '> [', '![', '_Texto'))
++            cont = (not prev_bloco and not novo_bloco and (not TERM.search(prev) or re.match(r'^[a-zà-ú0-9(]', s)))
++            if cont:
++                sep = '' if prev.endswith('-') and not prev.endswith(' -') else ' '
++                out[-1] = prev + sep + s; n += 1
++                if log is not None: log.append((prev[-30:], s[:30]))
++                continue
++        out.append(s)
++    print('juntados:', n)
++    return c[:a] + '\n\n'.join(out) + '\n\n' + c[b:]
++
++WK54 = [('>', 'ti'), ('^', 'tí'), ('esquelé ca', 'esquelética'), ('exame Bsico', 'exame físico')]
++
++def marcar_titulos_num(c, ini, fim):
++    a = c.index(ini); b = c.index(fim, a)
++    ps = c[a:b].split('\n\n'); out = []; tit = []
++    for p in ps:
++        s = p.strip()
++        m_ = re.match(r'^(\d+(?:\.\d+)*)\.\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ][A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9 ,\-–/():]+$', s)
++        if m_ and not s.startswith('#'):
++            lvl = m_.group(1).count('.')
++            p = ('### ' if lvl == 0 else '#### ') + s; tit.append(s)
++        out.append(p)
++    return c[:a] + '\n\n'.join(out) + '\n\n' + c[b:], tit
++
++def mapa_x0(pdf, trocas):
++    """Prefixo normalizado de cada linha do PDF -> lista de x0 (margem esquerda da linha)."""
++    import pymupdf
++    from ferr import linhas
++    d = pymupdf.open(pdf)
++    mp = {}
++    for p in d:
++        for l in linhas(p.get_text('words')):
++            from ferr import LIG, nfc
++            t = nfc(l['t'].translate(LIG))
++            for a, b in trocas: t = t.replace(a, b)
++            k = re.sub(r'\W', '', t)[:22]
++            mp.setdefault(k, []).append(l['w'][0][0])
++    return mp
++
++def juntar_wk_geo(c, ini, fim, pdf, trocas, margem=100, log=None):
++    """wkhtmltopdf: une o parágrafo cuja primeira linha começa na margem esquerda (continuação do anterior:
++    o extrator separa a primeira linha recuada de cada parágrafo do resto e parte na quebra de página)."""
++    mp = mapa_x0(pdf, trocas)
++    a = c.index(ini); b = c.index(fim, a)
++    ps = [p.strip() for p in c[a:b].split('\n\n') if p.strip()]
++    out = []; n = 0; amb = []
++    for s in ps:
++        if out:
++            prev = out[-1]
++            novo_bloco = eh_titulo(s) or s.startswith(('- ', '|', '#', '**', '> [', '![', '_Texto')) or re.match(r'^\d+(\.\d+)*\.\s', s)
++            prev_bloco = eh_titulo(prev) or prev.startswith(('|', '#', '**', '> [', '![', '_Texto'))
++            if not novo_bloco and not prev_bloco:
++                k = re.sub(r'\W', '', s)[:22]
++                xs = mp.get(k, [])
++                if xs and all(x < margem for x in xs):
++                    cont = True
++                elif xs and all(x >= margem for x in xs):
++                    cont = False
+                 else:
+-                    last = paras[-1]['text']
+-                    new = bool(num or is_bullet or heading or centered or re.search(r'[.:;]$', last) or paras[-1]['kind'] == 'h')
+-                    if continua(paras, t, num, is_bullet, heading):
+-                        new = False  # parágrafo partido na quebra de página (v1.66.0)
+-            else:
+-                gap = ln['y0'] - prev['y1']
+-                same_row = ln['y0'] < prev['y1'] - 1 and ln['x0'] > prev['x1']
+-                same_block = abs(ln['x0'] - prev['x0']) <= 0.3
+-                centered_break = centered and not same_block
+-                short_end = prev['x1'] < right - 60 and re.search(r'[:.;]$', prev['text'])
+-                new = (gap > 3 or same_row or short_end or bool(num) or is_bullet or centered_break or heading is not None
+-                       or paras[-1]['kind'] == 'h' or (paras[-1].get('centered') and not same_block))
+-                if new and not same_row and same_block and continua(paras, t, num, is_bullet, heading):
+-                    new = False  # mesma margem, começa por minúscula e o anterior não fechou a frase (v1.66.0)
+-            if new and same_row_num(paras, prev, ln, t):
+-                paras[-1]['text'] += ' ' + t; prev = ln; continue
+-            if new:
+-                kind = 'h' if heading else ('li2' if nivel == 2 else ('li' if is_bullet else 'p'))
+-                paras.append({'kind': kind, 'level': heading, 'text': t, 'centered': centered})
+-            else:
+-                cur = paras[-1]
+-                if cur['text'].endswith(('-', '?', '&')) and not cur['text'].endswith(' -'):
+-                    cur['text'] += t
+-                else:
+-                    cur['text'] += ' ' + t
+-            prev = ln
+-    md = []
+-    for p in paras:
+-        t = p['text'].strip()
+-        if p['kind'] == 'h':
+-            md.append(f"{p['level']} {t}")
+-        elif p['kind'] == 'li':
+-            md.append(f"- {t}")
+-        elif p['kind'] == 'li2':
+-            md.append(f"  - {t}")
+-        else:
+-            md.append(t)
+-    return '\n\n'.join(md) + '\n', doc
+-
+-
+-def words(s):
+-    s = unicodedata.normalize('NFC', s).lower()
+-    return Counter(re.findall(r'\w+', s))
+-
+-
+-def conferir(doc, md):
+-    # normalização dos dois lados (v1.66.0): ligaduras desfeitas e "o" marcador descontado
+-    pdf_txt = nfc(' '.join(p.get_text() for p in doc).translate(LIGADURAS))
+-    plain = re.sub(r'^#+ |^\s*- ', '', md, flags=re.M)
+-    a, b = words(pdf_txt) - words(nfc(' '.join(REMOVED).translate(LIGADURAS))), words(plain)
+-    a['o'] -= MARCADORES_O[0]
+-    a = +a
+-    falta = a - b
+-    sobra = b - a
+-    return sum(a.values()), falta, sobra
+-
+-
+-if __name__ == '__main__':
+-    pdf, out = sys.argv[1], sys.argv[2]
+-    md, doc = extract(pdf)
+-    md = nfc(md)
+-    open(out, 'w', encoding='utf-8').write(md)
+-    open(out + '.removidos', 'w', encoding='utf-8').write('\n'.join(REMOVED) + '\n')
+-    n, falta, sobra = conferir(doc, md)
+-    print(f'paginas={doc.page_count} palavras_pdf={n} faltando={sum(falta.values())} sobrando={sum(sobra.values())} '
+-          f'cabecalho_rodape_retirados={len(REMOVED)}')
+-    if falta: print('faltando:', dict(falta.most_common(20)))
+-    if sobra: print('sobrando:', dict(sobra.most_common(20)))
++                    cont = (not TERM.search(prev) or re.match(r'^[a-zà-ú0-9(]', s)) is not None and True
++                    amb.append((s[:40], xs))
++                if cont:
++                    sep = '' if prev.endswith('-') and not prev.endswith(' -') else ' '
++                    out[-1] = prev + sep + s; n += 1
++                    if log is not None: log.append((prev[-30:], s[:30]))
++                    continue
++        out.append(s)
++    print('juntados:', n, 'ambíguos:', amb)
++    return c[:a] + '\n\n'.join(out) + '\n\n' + c[b:]
