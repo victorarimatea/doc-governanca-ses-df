@@ -6,7 +6,7 @@
 
 ---
 
-Uma linha por documento do acervo (544 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
+Uma linha por documento do acervo (545 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
 
 | Coluna | Conteúdo |
 |---|---|
@@ -384,6 +384,7 @@ Uma linha por documento do acervo (544 linhas, inclusive a nota comparativa do P
 | `PROTOCOLO-SESDF-2026-FIBROSE-PULMONAR-IDIOPATICA` | 1.0 | 2026-12-02 | v1.14 | `PROTOCOLO-SESDF-2026-FIBROSE-PULMONAR-IDIOPATICA.pdf` · 1189 KB · `c335816c88f30a14` | 2026-12-02 (página da CPPAS e portaria de aprovação) | 2028-04-15 |
 | `PROTOCOLO-SESDF-2026-ORTODONTIA-DEFORMIDADE-DENTOFACIAL-APNEIA-OBSTRUTIVA-SONO` | 1.0 | 2026-12-02 | v1.14 | `PROTOCOLO-SESDF-2026-ORTODONTIA-DEFORMIDADE-DENTOFACIAL-APNEIA-OBSTRUTIVA-SONO.pdf` · 946 KB · `b28ddc0206959805` | 2026-12-02 (página da CPPAS e portaria de aprovação) | 2028-04-22 |
 | `PROTOCOLO-SESDF-2026-PROTESE-DENTARIA` | 1.1 | 2026-12-02 | v1.14 | `PROTOCOLO-SESDF-2026-PROTESE-DENTARIA.pdf` · 1468 KB · `9d932f772e240fdd` | 2026-12-02 (página da CPPAS e portaria de aprovação) | 2028-03-19 |
+| `MANUAL-SESDF-2024-AQUISICAO-E-PRESTACAO-DE-CONTAS-PDPAS` | 1.0 | 2026-12-10 | v1.19 | `MANUAL-SESDF-2024-AQUISICAO-E-PRESTACAO-DE-CONTAS-PDPAS.pdf` · 1931 KB · `c68ef32b8e2d2da7` | 2026-12-10 (sem vigência normativa: manual de processo sem portaria de aprovação) | — |
 
 ## 11-atos-ordinatorios/
 

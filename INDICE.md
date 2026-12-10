@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-09 (Onda 6: 48 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 588 (543 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-10 (Manual do PDPAS — aquisições e prestação de contas — na pasta 10)
+**Total de arquivos:** 589 (544 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -266,7 +266,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (364 documentos)
+## 10-protocolos-e-notas-tecnicas/ (365 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -636,6 +636,7 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `NOTA-TECNICA-SESDF-8-2023-GESSF-ENCAMINHAMENTO-TERAPIA-OCUPACIONAL-ADULTO.md` | Critérios de encaminhamento para Terapia Ocupacional – Adulto (NT 8/2023 GESSF) | ~310 |
 | `NOTA-TECNICA-SESDF-9-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-NEUROLOGIA-INFANTIL.md` | Critérios de encaminhamento para Fisioterapia em Neurologia Infantil e Estimulação Precoce (NT 9/2022 GESSF) | ~249 |
 | `NOTA-TECNICA-SESDF-9-2023-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-REABILITACAO-CARDIOVASCULAR.md` | NT 9/2023 GESSF — critérios de encaminhamento para Fisioterapia em Reabilitação Cardiovascular Adulto | ~211 |
+| `MANUAL-SESDF-2024-AQUISICAO-E-PRESTACAO-DE-CONTAS-PDPAS.md` | Manual descritivo dos processos de aquisição de materiais e serviços e de prestação de contas pelo PDPAS (Escritório de Processos, v2.0 de 03/09/2024; 2 diagramas BPMN) | ~496 |
 
 ---
 

@@ -2,6 +2,29 @@
 
 ---
 
+## v1.78.0 — 2026-12-10
+
+**Tipo de alteração:** transcrição nova (manual de processo da SES-DF com dois fluxogramas BPMN)
+**Autorizado por:** `AUTONOMIA.md` §1 (transcrição nova com conferência palavra a palavra); pedido do Victor na conversa de 10/12/2026 ("testar a ferramenta de transcrição com esse documento")
+**Status:** ativo
+**Exposição de motivos:** o Victor enviou o Manual Descritivo do Processo de Aquisição pelo PDPAS (Escritório de Processos, v2.0 de 03/09/2024) para testar a skill em documento com fluxogramas, que se repetem em muitos documentos da SES-DF.
+
+### Alterações
+- `10-protocolos-e-notas-tecnicas/MANUAL-SESDF-2024-AQUISICAO-E-PRESTACAO-DE-CONTAS-PDPAS.md` (v1.0, skill v1.19): capa, equipes, siglas, sumário (D3), normativos, os dois descritivos de processo (35 e 11 linhas de tabela, 7 colunas, cabeçalho repetido das páginas de continuação retirado) e o controle de versão. `natureza: gestao`, `vigencia.situacao: sem-vigencia-normativa`, `publicacao_oficial.publicado: false` (nenhuma portaria de aprovação citada), tema `financiamento-e-descentralizacao`.
+- Dois diagramas BPMN guardados em `assets/MANUAL-SESDF-2024-AQUISICAO-E-PRESTACAO-DE-CONTAS-PDPAS/` (0,43 MB): o da página 8 é vetorial, com o texto em curvas (sem letra extraível), recortado em 400 dpi; o da página 19 é PNG, guardado no original. O texto de cada um foi transcrito em forma estruturada (quadro de identificação, raias, fases e tabela dos elementos na ordem do fluxo, com tipo do símbolo BPMN, raia, anotações e setas de saída com rótulos), com referências editoriais A01–A45 e P01–P15 para escrever as setas e os retornos por evento de link.
+- Conferência palavra a palavra: 5.140 palavras no PDF e 4.975 na transcrição; as 167 faltando são as 12 repetições do cabeçalho da tabela, e as 2 sobrando são do cabeçalho do Sumário (D3). `onda6_consolidar.py --auditar`: sem erro nem aviso.
+- `INDICE.md` (pasta 10 com 365 documentos; 544 documentos no total), `REVISAO-CONTROLE.md` (545 linhas) e `README.md`.
+
+### Checagens
+- YAML lido sem erro nos 545 arquivos de documento; tema da taxonomia; `relacoes` vazio. `python3 ferramentas/hierarquia.py`: 545. `python3 ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos conferidos. Nenhum arquivo apagado.
+
+### Pendências
+- Proposta à skill (caixa de decisões, reservada ao Victor): regra própria para fluxogramas BPMN e diagramas vetoriais com texto em curvas, a partir deste documento.
+- Guardar o PDF na `00-entrada` com o nome-base do Markdown, se ainda não estiver lá.
+- `INDICE.md`, linha "Total de arquivos": a contagem de imagens em `assets/` (273 arquivos, 12,5 MB) está desatualizada desde a Onda 6 (1.283 arquivos em 10/12/2026); corrigir na próxima revisão semanal.
+
+---
+
 ## v1.77.0 — 2026-12-10
 
 **Tipo de alteração:** skill de transcrição v1.17 salva e v1.18 proposta; taxonomia v2.3 (quatro temas novos); situação de vigência `suspensa`; decisão sobre notas técnicas com protocolo posterior
