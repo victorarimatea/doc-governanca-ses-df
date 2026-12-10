@@ -1,0 +1,7 @@
+[["(?<=[a-záéíóúâêôãõçÉ])E(?=[a-záéíóúâêôãõçﬁﬂ])", "ti"],
+ ["compaMvel", "compatível"],
+ ["\\bPsicas\\b", "físicas"],
+ ["Sche_no", "Schettino"],
+ ["Polí-cas", "Políticas"],
+ ["\\bar-go\\b", "artigo"],
+ ["ins-tuído", "instituído"]]

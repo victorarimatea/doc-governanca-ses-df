@@ -24,7 +24,8 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Texto da própria nota (item 9, vigência até a revisão) e página Notas Técnicas do site da SES-DF"
-relacoes: []
+relacoes:
+  - {tipo: edicao-posterior-de, referencia: "Nota Técnica nº 17/2020 - SES/SAIS/CATES/DUAEC/GESCIR, 2020", alvo: "NOTA-TECNICA-SESDF-17-2020-GESCIR-REGULACAO-CIRURGIAS-ELETIVAS-ORTOPEDIA"}
 publicacao_oficial:
   publicado: false
   veiculo: publicacao-institucional
@@ -61,6 +62,7 @@ acesso: publico
 - **Imagens:** brasão do GDF (página 1), selos de assinatura eletrônica (páginas 14 e 15) e código QR de conferência (página 15); nenhum guardado (critério da Trilha I).
 - **Fidelidade:** erros e repetições do original mantidos, como "Procediemntos", "SWALIS(Surgical Wai3ng List Informa3on System)" (ligaduras "ti" trocadas por "3" no PDF), "CONGÊNNITO", "SQUELA", "MÉDIO | MÉDIA" trocados em duas linhas da tabela, "VERMELHO" em lugar de "VERMELHA" na linha do pé torto congênito, a linha 04.08.06.028-0 repetida na prioridade amarela, a célula de prioridade vazia em 04.08.05.014-4 e as palavras "GRANDE ALTA" que transbordam para a coluna de descrição em seis linhas da página 6.
 - **Conferência palavra a palavra:** 5.809 palavras no PDF (sem o cabeçalho e o rodapé de impressão) e 5.810 na transcrição, contadas separando letras de algarismos; 3 faltando e 4 sobrando, todas explicadas: no texto do PDF, os títulos de coluna vizinhos do cabeçalho da tabela grande saem colados ("COMPLEXIDADEPORTE" e "PRIORIDADECID"), contados como 2 palavras faltando e 4 sobrando ("COMPLEXIDADE", "PORTE", "PRIORIDADE", "CID"); e a letra "Ê" solta no pé da página 9 é o pedaço de "TRÊS NIVEIS" cortado pela quebra de página da impressão, que se repete inteiro no alto da página 10, e foi retirada (1 faltando).
+- **Relação de edição (09/12/2026):** a edição anterior desta nota, `NOTA-TECNICA-SESDF-17-2020-GESCIR-REGULACAO-CIRURGIAS-ELETIVAS-ORTOPEDIA.md`, entrou no acervo no lote noturno de 09/12/2026 da Onda 6; gravada aqui a relação `edicao-posterior-de` (par de `edicao-anterior-de` naquela), sem afirmar revogação (`CONCEITOS.md`).
 
 ---
 

@@ -1,0 +1,829 @@
+[
+ {
+  "id": "R6-0424",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-11-2018-DASIS-ENCAMINHAMENTO-PEDIATRIA-GERAL.md",
+  "titulo_curto": "Critérios de encaminhamento para consulta de Pediatria Geral (NT 11/2018 DASIS)",
+  "linhas": 322,
+  "temas": [
+   "regulacao-do-acesso",
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 228474,
+  "pdf_sha256": "6ab638311997a3a0fe83b749b171cb5037920ab6c09b40f31a9755dad92ca1c2",
+  "palavras_pdf": 2117,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Número da nota e data, na mesma linha, invertidos pelo extrator; reordenados.",
+   "Títulos: DO OBJETIVO / DOS MOTIVOS DE ENCAMINHAMENTO / DA CONCLUSÃO com ### e motivos numerados com #### (extrator marcara só alguns, pelo negrito), como na NT 16/2018 DASIS já publicada.",
+   "Anexo 1 (QUESTIONÁRIO SNAP-IV, com grade não detectada pelo find_tables) montado à mão como uma tabela só de 5 colunas, com as colunas de resposta vazias como no formulário.",
+   "Listas dos motivos 5 e 8 mantidas num só nível (marcadores na mesma margem no PDF)."
+  ],
+  "erros": [
+   "Assinatura de Fabio Vinicius Pires Micas da Silva partida na quebra das páginas 6/7; unida.",
+   "Itens 1 e 2 do SNAP-IV colados pelo extrator; separados."
+  ],
+  "inconsistencias": [
+   "Manifesto (título do site) só dá número/ano/unidade; PDF confere (SES/SAIS/COASIS/DASIS, 16/10/2018). Sem edição posterior do mesmo assunto no acervo nem no manifesto."
+  ]
+ },
+ {
+  "id": "R6-0426",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-13-2018-DASIS-ENCAMINHAMENTO-GASTROENTEROLOGIA-PEDIATRICA.md",
+  "titulo_curto": "Critérios de encaminhamento para Gastroenterologia Pediátrica (NT 13/2018 DASIS)",
+  "linhas": 300,
+  "temas": [
+   "regulacao-do-acesso",
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 212966,
+  "pdf_sha256": "2554d8098bbabdf85ac6f1a22581e4de07cebad5813922dad8a3c10b0e901af4",
+  "palavras_pdf": 1599,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Número da nota e data, na mesma linha, invertidos pelo extrator; reordenados.",
+   "Títulos: DO OBJETIVO / DOS MOTIVOS DE ENCAMINHAMENTO / DA CONCLUSÃO com ### e motivos numerados com #### (extrator marcara só alguns, pelo negrito), como na NT 16/2018 DASIS já publicada."
+  ],
+  "erros": [
+   "\"Assunto:\" partido antes de \"Pediátrica\"; unido.",
+   "Título do item 7 colado a \"Condições clínicas…\"; separado."
+  ],
+  "inconsistencias": [
+   "Manifesto (título do site) só dá número/ano/unidade; PDF confere (SES/SAIS/COASIS/DASIS, 16/10/2018). Sem edição posterior do mesmo assunto no acervo nem no manifesto.",
+   "Conclusão fala em \"Pediatria Geral\" numa nota de Gastroenterologia Pediátrica; elaboradora \"Celina XXXX\" com nome incompleto e sem assinatura eletrônica (mantidos)."
+  ]
+ },
+ {
+  "id": "R6-0427",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-17-2018-DASIS-ENCAMINHAMENTO-PNEUMOLOGIA-PEDIATRICA.md",
+  "titulo_curto": "Critérios de encaminhamento para Pneumologia Pediátrica (NT 17/2018 DASIS)",
+  "linhas": 346,
+  "temas": [
+   "regulacao-do-acesso",
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 150071,
+  "pdf_sha256": "3463ba321ebc7846f8847c54c251466f957530968cf2db35e12eea3b436560ff",
+  "palavras_pdf": 1748,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Número da nota e data, na mesma linha, invertidos pelo extrator; reordenados.",
+   "Títulos: DO OBJETIVO / DOS MOTIVOS DE ENCAMINHAMENTO / DA CONCLUSÃO com ### e motivos numerados com #### (extrator marcara só alguns, pelo negrito), como na NT 16/2018 DASIS já publicada.",
+   "\"8. Alterações em exame de imagem Atelectasia\" mantido numa linha, como no PDF."
+  ],
+  "erros": [
+   "\"Subsecretária\" (fim da p. 4) e \"Autorizo. Divulgue-se.\" (p. 5) colados pelo extrator; separados."
+  ],
+  "inconsistencias": [
+   "Manifesto (título do site) só dá número/ano/unidade; PDF confere (SES/SAIS/COASIS/DASIS, 16/10/2018). Sem edição posterior do mesmo assunto no acervo nem no manifesto."
+  ]
+ },
+ {
+  "id": "R6-0428",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-15-2018-DASIS-ENCAMINHAMENTO-ENDOCRINOLOGIA-PEDIATRICA.md",
+  "titulo_curto": "Critérios de encaminhamento para Endocrinologia Pediátrica (NT 15/2018 DASIS)",
+  "linhas": 373,
+  "temas": [
+   "regulacao-do-acesso",
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 224228,
+  "pdf_sha256": "5a28d6d6a1a13c3ada389cdca2c74b38e225e5d3d4c2d5edf017d894c6ac7955",
+  "palavras_pdf": 1903,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Número da nota e data, na mesma linha, invertidos pelo extrator; reordenados.",
+   "Títulos: DO OBJETIVO / DOS MOTIVOS DE ENCAMINHAMENTO / DA CONCLUSÃO com ### e motivos numerados com #### (extrator marcara só alguns, pelo negrito), como na NT 16/2018 DASIS já publicada."
+  ],
+  "erros": [
+   "\"Assunto:\" partido antes de \"Pediátrica\"; unido."
+  ],
+  "inconsistencias": [
+   "Manifesto (título do site) só dá número/ano/unidade; PDF confere (SES/SAIS/COASIS/DASIS, 16/10/2018). Sem edição posterior do mesmo assunto no acervo nem no manifesto.",
+   "Item 7 remete ao \"ítem 2, anexo II\", que não existe no documento SEI publicado (mantido e anotado)."
+  ]
+ },
+ {
+  "id": "R6-0433",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-GESTI-CANULA-NASAL-ALTO-FLUXO-PEDIATRIA.md",
+  "titulo_curto": "Critérios de uso de cânula nasal de alto fluxo em UTI e emergência pediátricas (NT 1/2023 GESTI)",
+  "linhas": 369,
+  "temas": [
+   "terapia-intensiva",
+   "urgencia-e-emergencia",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": "até atualização de novo documento oficial (sem data)",
+  "pdf_bytes": 193786,
+  "pdf_sha256": "9f9d3aec5a8261d974b2dafaae0a9700d94573b8133dabf8eef61f8f336d3c1b",
+  "palavras_pdf": 2598,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [
+   "assets/NOTA-TECNICA-SESDF-1-2023-GESTI-CANULA-NASAL-ALTO-FLUXO-PEDIATRIA/p003-figura-1.png"
+  ],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "wkhtmltopdf: trocas de ligadura por arquivo aplicadas aos dois lados da conferência, junção dos parágrafos partidos pela margem esquerda da linha no PDF, separação dos CIDs e títulos numerados (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_wk_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Fluxograma (PNG com máscara) guardado com a máscara aplicada e achatado sobre fundo branco; texto lido por leitura visual entre <!-- leitura-visual -->.",
+   "Tabela Respiratory Clinical Score pela grade (find_tables) + última linha da p. 3 lida pelas posições com as colunas da p. 2; linhas de grupo em negrito.",
+   "Temas terapia-intensiva (principal), urgencia-e-emergencia (subtema condutas-assistenciais-em-urgencia) e saude-da-crianca-e-do-adolescente.",
+   "Referências que o extrator marcou como título (negrito inicial) voltaram a parágrafo."
+  ],
+  "erros": [
+   "Ligaduras do wkhtmltopdf: \"ti\" como \"?\" (19) e como \"F\" (referências), \"tí\" como \"O\", \"fí\" como \"E\", \"tt\" como \"Y\" (\"RoYa\" = Rotta); trocadas palavra a palavra; o \"?\" do endereço php?acao preservado (a primeira tentativa por regex o estragou e foi corrigida)."
+  ],
+  "inconsistencias": [
+   "Assinatura eletrônica da Diretora da DASIS sem bloco de assinatura; \"Mirando\" (bloco) × \"MIRANDA\" (assinatura); \"Coordenada de Atenção Especializada\".",
+   "Manifesto põe a obra em \"Pediatria\", mas a unidade é a GESTI/DSINT (terapia intensiva)."
+  ]
+ },
+ {
+  "id": "R6-0448",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-UROGINECOLOGICA.md",
+  "titulo_curto": "Critérios de encaminhamento para Fisioterapia Uroginecológica (NT 8/2022 GESSF)",
+  "linhas": 258,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia",
+   "saude-da-mulher"
+  ],
+  "vigencia_fim_declarada": "até a publicação de protocolo ou outro documento normativo (sem data)",
+  "pdf_bytes": 176879,
+  "pdf_sha256": "25f1347342ca4ad342df3319efe271259a0306f7555103dbcbcb3876164bfbee",
+  "palavras_pdf": 1208,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Títulos: partes em caixa alta com ###; subtítulos em negrito com ####.",
+   "Tabela sem grade do SEI montada pelas posições das palavras (coluna pela margem esquerda; linha pela sobreposição vertical das células), porque o onda6_sei.py a leu em linhas soltas. Tabela de duas páginas unida; \"*Descartar ITU\" separado com <br>."
+  ],
+  "erros": [
+   "Espaço de largura zero (U+200B) depois de \"DO OBJETIVO\" retirado (PDF regravado pelo Chrome/PDFium; o onda6_sei.py não o retira).",
+   "Despacho da COAPS centralizado e partido em duas linhas (\"… da Nota\" / \"Técnica.\") unido à mão."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0449",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-9-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-NEUROLOGIA-INFANTIL.md",
+  "titulo_curto": "Critérios de encaminhamento para Fisioterapia em Neurologia Infantil e Estimulação Precoce (NT 9/2022 GESSF)",
+  "linhas": 248,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": "até a finalização do protocolo ou outro documento normativo (sem data)",
+  "pdf_bytes": 166510,
+  "pdf_sha256": "3c3c625514a89bd0ab720fc1e14b81e5e329f4ef0b90fbec042ccf18d38b2fe1",
+  "palavras_pdf": 1247,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Reforça a proposta em aberto \"Saúde da pessoa com deficiência\" (TEMAS-ONDA6-L6/L7): reabilitação infantil e estimulação precoce; ficou em reabilitacao-e-fisioterapia + saude-da-crianca-e-do-adolescente."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Títulos: partes em caixa alta com ###; subtítulos em negrito com ####. \"ASSUNTO: …\" na mesma linha ficou parágrafo.",
+   "Tabela sem grade do SEI montada pelas posições das palavras (coluna pela margem esquerda; linha pela sobreposição vertical das células), porque o onda6_sei.py a leu em linhas soltas. Faixas etárias em negrito na 1ª coluna; dois itens \"- \" de uma célula separados com <br>."
+  ],
+  "erros": [
+   "Espaço de largura zero (U+200B) depois de \"DO OBJETIVO\" retirado (PDF regravado pelo Chrome/PDFium; o onda6_sei.py não o retira).",
+   "\"IGES - DF\" e \"Condições clínicas…\" colados na quebra de página; separados.",
+   "Despacho da COAPS (alto da p. 4) colado ao nome da unidade (p. 3); separado e unido.",
+   "Endereço do rodapé e número do processo colados; separados."
+  ],
+  "inconsistencias": [
+   "O protocolo de fisioterapia em neurologia do acervo (2025) é só do adulto; não substitui esta nota."
+  ]
+ },
+ {
+  "id": "R6-0450",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-10-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-GERONTOLOGIA.md",
+  "titulo_curto": "Critérios de encaminhamento para Fisioterapia em Gerontologia (NT 10/2022 GESSF)",
+  "linhas": 244,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia",
+   "saude-da-pessoa-idosa"
+  ],
+  "vigencia_fim_declarada": "até a finalização do protocolo ou outro documento normativo (sem data)",
+  "pdf_bytes": 151301,
+  "pdf_sha256": "d94230b5436bb531c54d066c45fd033542cbc052eab8eaed3583fb81ca414c0b",
+  "palavras_pdf": 1111,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Títulos: partes em caixa alta com ###; subtítulos em negrito com ####.",
+   "Tabela sem grade do SEI montada pelas posições das palavras (coluna pela margem esquerda; linha pela sobreposição vertical das células), porque o onda6_sei.py a leu em linhas soltas."
+  ],
+  "erros": [
+   "Espaço de largura zero (U+200B) depois de \"DO OBJETIVO\" retirado (PDF regravado pelo Chrome/PDFium; o onda6_sei.py não o retira)."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0451",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-11-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-ONCOLOGIA.md",
+  "titulo_curto": "Critérios de encaminhamento para Fisioterapia em Oncologia (NT 11/2022 GESSF)",
+  "linhas": 274,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia",
+   "atencao-oncologica"
+  ],
+  "vigencia_fim_declarada": "até a finalização do protocolo ou outro documento normativo (sem data)",
+  "pdf_bytes": 168833,
+  "pdf_sha256": "1e4945399ff12b19b37f4ca013e0bc6734a873d84c78ed6f954c93f44fee46e5",
+  "palavras_pdf": 1219,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Títulos: partes em caixa alta com ###; subtítulos em negrito com ####.",
+   "Tabela sem grade do SEI montada pelas posições das palavras (coluna pela margem esquerda; linha pela sobreposição vertical das células), porque o onda6_sei.py a leu em linhas soltas. Hífen de fim de linha na célula mantido sem espaço."
+  ],
+  "erros": [
+   "Espaço de largura zero (U+200B) depois de \"DO OBJETIVO\" retirado (PDF regravado pelo Chrome/PDFium; o onda6_sei.py não o retira).",
+   "Despacho da COAPS centralizado e partido em duas linhas (\"… da Nota\" / \"Técnica.\") unido à mão.",
+   "Marcador de lista vazio no fim das \"Ações complementares\" não transcrito."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0452",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-12-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-REABILITACAO-PULMONAR.md",
+  "titulo_curto": "Critérios de encaminhamento para Fisioterapia em Reabilitação Pulmonar (NT 12/2022 GESSF)",
+  "linhas": 279,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia",
+   "doencas-cronicas-nao-transmissiveis"
+  ],
+  "vigencia_fim_declarada": "até a finalização do protocolo ou outro documento normativo (sem data)",
+  "pdf_bytes": 273735,
+  "pdf_sha256": "e485e0d98348f3b16992f13b11df53995228d64946c594aae608e8c63e3d4f04",
+  "palavras_pdf": 1642,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Títulos: partes em caixa alta com ###; subtítulos em negrito com ####.",
+   "Escala PCFS (texto colado em Times, sem grade) como tabela de 2 colunas: grau | nome em negrito <br> descrição; OBSERVAÇÃO como última linha.",
+   "Escala MRC e quadro de classificação de risco pelas posições das palavras.",
+   "Três subitens da \"Justificativa para o encaminhamento\" (marcador vazado e recuo maior) no 2º nível."
+  ],
+  "erros": [
+   "Espaço de largura zero (U+200B) depois de \"DO OBJETIVO\" retirado (PDF regravado pelo Chrome/PDFium; o onda6_sei.py não o retira).",
+   "Despacho da COAPS centralizado e partido em duas linhas (\"… da Nota\" / \"Técnica.\") unido à mão.",
+   "Primeira tentativa da tabela MRC com faixa vertical errada perdeu a linha Grau I (17 palavras faltando na conferência); refeita."
+  ],
+  "inconsistencias": [
+   "PDF impresso em 21/02/2024 (data e título do navegador no cabeçalho), um ano depois das outras notas GESSF de 2022."
+  ]
+ },
+ {
+  "id": "R6-0453",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-21-2021-GESSF-ENCAMINHAMENTO-FONOAUDIOLOGIA-LINGUAGEM-FLUENCIA.md",
+  "titulo_curto": "Critérios de encaminhamento para Fonoaudiologia em linguagem oral, escrita e fluência (NT 21/2021 GESSF)",
+  "linhas": 259,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia"
+  ],
+  "vigencia_fim_declarada": "1 ano (venceu em 2022-10-06) ou até o protocolo de regulação",
+  "pdf_bytes": 231108,
+  "pdf_sha256": "a9ae24ec50ee69657c919bcb4f7442c29ba7981c131278319c695c6b912979f7",
+  "palavras_pdf": 1842,
+  "faltando": 1,
+  "sobrando": 2,
+  "explicacao_diferencas": "\"CLASSIFICAÇÃOCONDIÇÃO\" (rótulos das duas colunas colados no PDF) separado no cabeçalho da tabela em \"CLASSIFICAÇÃO\" e \"CONDIÇÃO\": 1 faltando e 2 sobrando. As 6 marcas da linha cortada repetida pelo wkhtmltopdf no alto da p. 2 (\"ç p p p q p ,\") foram retiradas do PDF antes da conferência.",
+  "figuras_guardadas": [
+   "assets/NOTA-TECNICA-SESDF-21-2021-GESSF-ENCAMINHAMENTO-FONOAUDIOLOGIA-LINGUAGEM-FLUENCIA/p003-figura-1.jpeg"
+  ],
+  "leituras_pendentes": [
+   "p. 3, fluxograma \"FLUXO DE ENCAMINHAMENTO CONSULTA DE FONOAUDIOLOGIA – LINGUAGEM E FLUÊNCIA SES/DF\": dois quadros de critérios com ~350 palavras (atenção primária; atenção secundária, prioridades média e alta) — Trilha I"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Títulos \"1 ASSUNTO\" … \"9 COLABORADORES\" (sem negrito) com ###.",
+   "Tabela de critérios pela grade (find_tables); título em negrito acima.",
+   "Fluxograma guardado no formato original (JPEG); leitura visual deixada pendente pelo critério de ~200 palavras."
+  ],
+  "erros": [
+   "Linha cortada repetida pelo wkhtmltopdf no alto da p. 2 (restos \"ç p\", \"p p q p\", \",\"); retirada e parágrafo unido.",
+   "\"6 DAS CONSIDERAÇÕES FINAIS\" colado ao parágrafo da página seguinte; separado.",
+   "Referência 4 partida na quebra de página; unida."
+  ],
+  "inconsistencias": [
+   "Assinatura eletrônica da SAIS é da substituta (Aline Helou Cupertino de Barros), não de Marina da Silveira Araújo, nomeada no bloco; a RTD de Fonoaudiologia assinou sem bloco.",
+   "O selo da 4ª assinatura aparece de novo, cortado, no alto da p. 5 (7 ocorrências de selo para 6 assinaturas)."
+  ]
+ },
+ {
+  "id": "R6-0454",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2022-GESSF-ENCAMINHAMENTO-FONOAUDIOLOGIA-DISFONIAS.md",
+  "titulo_curto": "Critérios de encaminhamento para Fonoaudiologia nas disfonias (NT 4/2022 GESSF)",
+  "linhas": 389,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia"
+  ],
+  "vigencia_fim_declarada": "1 ano (venceu em 2023-06-01) ou até o protocolo de regulação",
+  "pdf_bytes": 96403,
+  "pdf_sha256": "434588dd58b23ca6331aa2831d25bfc43db2d3642eda792b57c9ee3e7c18f9f5",
+  "palavras_pdf": 3026,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "wkhtmltopdf: trocas de ligadura por arquivo aplicadas aos dois lados da conferência, junção dos parágrafos partidos pela margem esquerda da linha no PDF, separação dos CIDs e títulos numerados (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_wk_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Junção dos parágrafos partidos do wkhtmltopdf pela margem esquerda da linha no PDF (68), não pela pontuação: a primeira tentativa pela pontuação juntava frases que no original são parágrafos separados e separava continuações que começam por maiúscula.",
+   "No item 4.1, três parágrafos recuados para uma frase só mantidos como no original (2 avisos do --auditar, conferidos).",
+   "CIDs (23) um por parágrafo, como no original (uma linha cada).",
+   "Tabela I pela grade, com <br> entre as linhas da coluna CONDIÇÃO DE ENCAMINHAMENTO."
+  ],
+  "erros": [
+   "Ligaduras do wkhtmltopdf: \"ti\" como \">\" (46), \"tí\" como \"^\" (1), \"fí\" como \"B\" (\"exame Bsico\"), \"ti\" como espaço (\"músculo-esquelé ca\"); trocadas, e a troca de \">\" chegou a estragar o \"<br>\" das tabelas numa primeira passagem (corrigido aplicando a troca antes de montar as células)."
+  ],
+  "inconsistencias": [
+   "\"Danielle Moreira de Casto Lima\" (bloco) × \"CASTRO\" (assinatura); \"Ocânia da Costa Vale\" × \"OCANIA DA COSTA VALE OLIVEIRA\".",
+   "Título do 13.1 cortado na margem direita da página pelo wkhtmltopdf (\"(ESF\" sem fechamento)."
+  ]
+ },
+ {
+  "id": "R6-0455",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2022-GESSF-ENCAMINHAMENTO-FONOAUDIOLOGIA-REABILITACAO-ADULTO.md",
+  "titulo_curto": "Critérios de encaminhamento para Fonoaudiologia em reabilitação do adulto (NT 5/2022 GESSF)",
+  "linhas": 460,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia"
+  ],
+  "vigencia_fim_declarada": "1 ano (venceu em 2023-06-01) ou até o protocolo de regulação",
+  "pdf_bytes": 82760,
+  "pdf_sha256": "3bb8c23665e08d0593d9e30f36beef2e00c6d757ad53b436c0c6ba0a40432a09",
+  "palavras_pdf": 3244,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "wkhtmltopdf: trocas de ligadura por arquivo aplicadas aos dois lados da conferência, junção dos parágrafos partidos pela margem esquerda da linha no PDF, separação dos CIDs e títulos numerados (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_wk_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Junção pela margem (48) como no R6-0454; 4.1.1 e 4.1.2 (sem negrito) ficaram parágrafos; CIDs (47) um por parágrafo.",
+   "Relação revoga (alvo null) para \"Esta Nota Técnica substitui a Nota Técnica de Disfagia\" (substituição expressa, como R6-0325/0326 da v1.74.0)."
+  ],
+  "erros": [
+   "Ligaduras: \"ti\" como \">\" (49), \"fí\" como \"C\" (\"exame Csico\"); trocadas.",
+   "Referências 4 e 5 coladas pelo extrator; separadas.",
+   "\"interação social.\" (alto da p. 6) devolvido à célula VERDE da Tabela I."
+  ],
+  "inconsistencias": [
+   "A \"Nota Técnica de Disfagia\" substituída não tem número nem data e não está no acervo nem no manifesto.",
+   "\"REABILTIAÇÃO ADULTO\" no quadro de nomenclatura do SISREG (mantido)."
+  ]
+ },
+ {
+  "id": "R6-0456",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-18-2022-GESSF-ENCAMINHAMENTO-FONOAUDIOLOGIA-REABILITACAO-INFANTIL.md",
+  "titulo_curto": "Critérios de encaminhamento para Fonoaudiologia em reabilitação infantil (NT 18/2022 GESSF)",
+  "linhas": 371,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": "1 ano (venceu em 2023-12-26) ou até o protocolo de regulação",
+  "pdf_bytes": 310131,
+  "pdf_sha256": "fc45e740529f7f39cd7ac4bf6b12562478bde13a44951ef35a11e010b2e47652",
+  "palavras_pdf": 3744,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "Reforça a proposta em aberto \"Saúde da pessoa com deficiência\" (TEMAS-ONDA6-L6/L7): reabilitação infantil e estimulação precoce; ficou em reabilitacao-e-fisioterapia + saude-da-crianca-e-do-adolescente."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Quatro tabelas pela grade (find_tables) por página; título e faixa etária de cada tabela em negrito acima; cabeçalho mesclado das 2 primeiras colunas na 1ª coluna.",
+   "Subitens 5.1 a 9.1 (caixa alta sem negrito) com ####."
+  ],
+  "erros": [
+   "Linha \"entre 15 e 18 meses\" da Tabela II partida entre p. 4 e p. 5 (parte da p. 5 acima da área detectada): unida e lida pelas posições.",
+   "Dois últimos itens da linha BAIXA PRIORIDADE da Tabela III no alto da p. 7: devolvidos à célula (60 palavras faltavam na primeira montagem)."
+  ],
+  "inconsistencias": [
+   "\"entre 24 e 30 meses\" repetido em duas linhas seguidas da Tabela II (a segunda deveria ser 30 a 36 meses).",
+   "Bloco da SAIS em nome de Eddi Sofia… e assinatura eletrônica da substituta Fabiana Loureiro Binda do Vale."
+  ]
+ },
+ {
+  "id": "R6-0457",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-19-2022-GESSF-ENCAMINHAMENTO-FONOAUDIOLOGIA-GERONTOLOGIA.md",
+  "titulo_curto": "Critérios de encaminhamento para Fonoaudiologia em gerontologia (NT 19/2022 GESSF)",
+  "linhas": 327,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia",
+   "saude-da-pessoa-idosa"
+  ],
+  "vigencia_fim_declarada": "1 ano (venceu em 2023-12-26) ou até o protocolo de regulação",
+  "pdf_bytes": 215306,
+  "pdf_sha256": "53a26b3bde9bfb7530a5ad982aac08e6bcd7bb3319f366d94e8e2d7329177674",
+  "palavras_pdf": 2660,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Tabela I pela grade (find_tables) nas pp. 2 e 3, como uma só; título em negrito acima.",
+   "Subitens 5.1, 5.2, 6.1, 6.2 com ####; itens escritos com \"- \" no texto como lista."
+  ],
+  "erros": [
+   "Último item da célula \"Limitação Física\" no alto da p. 3; devolvido à célula.",
+   "\"5.1. PARA ASSISTÊNCIA FONOAUDIOLÓGICA\" colado ao parágrafo da p. 2; separado.",
+   "Título do item 9 e despacho da COAPS partidos; unidos."
+  ],
+  "inconsistencias": [
+   "Bloco da SAIS em nome de Eddi Sofia… e assinatura eletrônica da substituta Fabiana Loureiro Binda do Vale."
+  ]
+ },
+ {
+  "id": "R6-0458",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-7-2023-GESSF-ENCAMINHAMENTO-TERAPIA-OCUPACIONAL-GERONTOLOGIA.md",
+  "titulo_curto": "Critérios de encaminhamento para Terapia Ocupacional em Gerontologia (NT 7/2023 GESSF)",
+  "linhas": 310,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia",
+   "saude-da-pessoa-idosa"
+  ],
+  "vigencia_fim_declarada": "substituição pelo protocolo em até 2 anos (venceu em 2025-05-22)",
+  "pdf_bytes": 264501,
+  "pdf_sha256": "4bf9dc77373b59231dbb053f49d215da2dd0ace01db3158c141796b06d093c1f",
+  "palavras_pdf": 2363,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Quadro de estratificação sem grade montado pelas posições (uma linha por prioridade, itens com marcador separados por <br>); notas ¹ e ² como parágrafos abaixo."
+  ],
+  "erros": [
+   "Espaço de largura zero (U+200B) depois de \"DO OBJETIVO\" retirado (PDF regravado pelo Chrome/PDFium; o onda6_sei.py não o retira).",
+   "Primeira montagem do quadro perdeu os marcadores (área da célula começava à direita deles); corrigida."
+  ],
+  "inconsistencias": [
+   "Mesmo processo SEI da NT 8/2023 (R6-0459); bloco da CATES sem assinatura eletrônica; referências 7=9 e 8=10 repetidas."
+  ]
+ },
+ {
+  "id": "R6-0459",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2023-GESSF-ENCAMINHAMENTO-TERAPIA-OCUPACIONAL-ADULTO.md",
+  "titulo_curto": "Critérios de encaminhamento para Terapia Ocupacional – Adulto (NT 8/2023 GESSF)",
+  "linhas": 309,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia"
+  ],
+  "vigencia_fim_declarada": "substituição pelo protocolo em até 2 anos (venceu em 2025-05-22)",
+  "pdf_bytes": 241013,
+  "pdf_sha256": "b0be14879ccd1328f54e21b51331f6020f083ec6bf68eb459df38a27296a604d",
+  "palavras_pdf": 2300,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotinas do grupo 3 depois do extrator: tabelas sem grade pelas posições das palavras, células de tabelas com grade pelas palavras e marcadores, conferência palavra a palavra do .md final contra o PDF.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_tabelas_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Montagem das cinco seções do .md e validação do YAML (rotina do grupo 3).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_montar_g3.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Quadro de estratificação pela grade (find_tables).",
+   "Remissão à nota de TO – Ortopedia MMSS (R6-0538, ainda pendente no manifesto) só anotada; sem relação (não altera nem revoga)."
+  ],
+  "erros": [
+   "Espaço de largura zero (U+200B) depois de \"DO OBJETIVO\" retirado (PDF regravado pelo Chrome/PDFium; o onda6_sei.py não o retira).",
+   "\"(COASIS)\" e \"De acordo,\" colados; separados."
+  ],
+  "inconsistencias": [
+   "Bloco da CATES sem assinatura eletrônica."
+  ]
+ }
+]

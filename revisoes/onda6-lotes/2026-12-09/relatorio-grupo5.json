@@ -1,0 +1,460 @@
+[
+ {
+  "linhas": 246,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Títulos numerados em negrito marcados com ### à mão (o extrator não os reconheceu: número em letra comum e texto em negrito em trechos separados).",
+   "Numeração dupla \"1.1. a.\" mantida como no PDF."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Documento datado de 05/12/2023, assinaturas de 18 a 22/04/2024 (data de publicação = última assinatura)."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "id": "R6-0504",
+  "titulo_curto": "NT 23/2023 GEDIAG — encaminhamento para iodoterapia por hipertireoidismo",
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 183216,
+  "pdf_sha256": "a6d22596e0b3a4ad836da16adf3bb479e9bd07cf4c14da1b4d398235b41cf77e",
+  "palavras_pdf": 1395,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-23-2023-GEDIAG-ENCAMINHAMENTO-IODOTERAPIA-HIPERTIREOIDISMO.md"
+ },
+ {
+  "linhas": 273,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Títulos em negrito marcados à mão (### e #### em 3.5).",
+   "Ponto médio \"·\" digitado depois da numeração automática mantido.",
+   "Asteriscos de BRAF+*/TERT+** escapados para o Markdown."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Documento datado de 05/12/2023, assinaturas de 18 a 22/04/2024.",
+   "O item 5.2 remete a \"Item 4 – Documentação obrigatória e Item 5 – Classificação de Risco\", mas no documento são os itens 3.5 e 4 (mantido)."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "id": "R6-0505",
+  "titulo_curto": "NT 24/2023 GEDIAG — encaminhamento para iodoterapia no carcinoma diferenciado de tireoide",
+  "temas": [
+   "regulacao-do-acesso",
+   "apoio-diagnostico",
+   "atencao-oncologica",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 186933,
+  "pdf_sha256": "4384b743911e5a02335fdc08bf3d8976b7d37bfd0c60c0d467d97034745cc5f4",
+  "palavras_pdf": 1567,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-24-2023-GEDIAG-ENCAMINHAMENTO-IODOTERAPIA-CARCINOMA-TIREOIDE.md"
+ },
+ {
+  "linhas": 209,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "13 chamadas de referência sobrescritas recolocadas como <sup>(n)</sup> e parágrafos reunidos.",
+   "Seções em negrito sem número com ###."
+  ],
+  "erros": [
+   "Extrator pôs as chamadas sobrescritas em parágrafos soltos, partindo os parágrafos; corrigido à mão contra a imagem.",
+   "Primeira assinatura eletrônica colada ao cargo do Secretário Adjunto; separada."
+  ],
+  "inconsistencias": [],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "id": "R6-0517",
+  "titulo_curto": "NT 14/2020 GESCIR — morfina 0,1 e 0,2 mg/ml na anestesia raquidiana",
+  "temas": [
+   "cuidado-perioperatorio",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "enquanto houver as duas apresentações de morfina no rol de medicamentos padronizados (não conferido)",
+  "pdf_bytes": 195415,
+  "pdf_sha256": "f6a77aef157eeee140745d8dcd64f49272ad35a5cade797a3966fd56c2743f3d",
+  "palavras_pdf": 1430,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-14-2020-GESCIR-MORFINA-ANESTESIA-RAQUIDIANA.md"
+ },
+ {
+  "linhas": 276,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Relação \"revoga\" (alvo null) para \"Substitui a Circular 01/2011 da SES/SAS/DIASE/GEAD/NUAC\", como nas substituições expressas dos lotes anteriores."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A URL de origem tem no nome a NT 5/2021 GESES (vacinação extramuros), mas o arquivo é a NT 2/2021 GEDIAG (título já corrigido no manifesto pela coordenadora).",
+   "O bloco de assinatura do Diretor da DUAEC no texto não traz o nome (só o cargo); a assinatura eletrônica é de Oronides Urbano Filho."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "id": "R6-0513",
+  "titulo_curto": "NT 2/2021 GEDIAG — exames anatomopatológicos de placentas e necropsias fetais/neonatais (nota conjunta com o Comitê de Óbitos)",
+  "temas": [
+   "apoio-diagnostico",
+   "atencao-materna-e-infantil",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "até a elaboração de novo documento normativo",
+  "pdf_bytes": 204851,
+  "pdf_sha256": "65da06b6143dd4b2952550b039148026109ea2274f352aa3326b77dd3c1827a6",
+  "palavras_pdf": 1731,
+  "faltando": 1,
+  "sobrando": 2,
+  "explicacao_diferencas": "Ordinal \"1ª\" da referência 1: o PDF grava \"1\" + \"a\" sobrescrito (\"1a\" na extração); a transcrição usa 1<sup>a</sup> (falta \"1a\", sobram \"1\" e \"a\").",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2021-GEDIAG-ANATOMOPATOLOGICO-PLACENTA-NECROPSIA-FETAL.md"
+ },
+ {
+  "linhas": 274,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nota da vigilância sanitária da própria SES-DF (SVS/DIVISA), não do MS nem da ANVISA: transcrita.",
+   "Vigência gravada como \"vigente\" com ressalva no status_documental (orientações para o período da emergência da COVID-19), como na Circular 2/2020 COASIS; a coordenadora pode preferir \"exaurida\" (pendência VIG-ONDA6).",
+   "Relações: \"altera\" a NT 2/2021 GESES (alvo null) e \"fundamenta-se-em\" RDC 197/2017, IN 12/2021 e IN 26/2021.",
+   "Nove rótulos de seção em maiúsculas sem negrito marcados com ### (D11)."
+  ],
+  "erros": [],
+  "inconsistencias": [],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "id": "R6-0514",
+  "titulo_curto": "NT 5/2021 SVS/DIVISA/GESES — serviços de vacinação humana, extramuros e drive-thru, na COVID-19",
+  "temas": [
+   "funcionamento-e-infraestrutura-de-servicos",
+   "vigilancia-em-saude",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": "enquanto durar a emergência de saúde pública pela COVID-19 (fim não conferido)",
+  "pdf_bytes": 195925,
+  "pdf_sha256": "52a227f0dbdc059ab2d5473e1f7dced8ea7e1c2aaa4f2dc70e0cd93521d656de",
+  "palavras_pdf": 2431,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2021-GESES-SERVICOS-VACINACAO-EXTRAMUROS-COVID-19.md"
+ },
+ {
+  "linhas": 258,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina g2_wk.py do grupo 2 do lote de 08/12/2026 (notas exportadas pelo SEI com wkhtmltopdf: parágrafo pela margem direita, rodapé '/ pg. N' retirado, tabela de trocas por arquivo), usada sem mudança numa cópia do grupo 5",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Tabela de trocas de ligadura do wkhtmltopdf para o R6-0516 ('=' e '0' = ti, 'F' = tí, '\\\\' = fí), aplicada ao corpo e ao texto do PDF na conferência",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/R6-0516-trocas.json",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "PDF do wkhtmltopdf: o onda6_sei.py partia todos os parágrafos linha a linha; usada a rotina g2_wk.py do lote de 08/12 (cópia g5_wk.py) com tabela de trocas própria.",
+   "H⁺–K⁺–ATPase reescrito com <sup>+</sup> conforme a imagem (o PDF grava os \"+\" fora de ordem)."
+  ],
+  "erros": [
+   "Ligaduras trocadas: \"ti\" como \"=\" e \"0\", \"tí\" como \"F\", \"fí\" como \"\\\"; desfeitas e conferidas com pyspellchecker.",
+   "A rotina g2_wk.py não leu as bolinhas dos três medicamentos do item 4; itens \"- \" restaurados à mão."
+  ],
+  "inconsistencias": [],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "id": "R6-0516",
+  "titulo_curto": "NT 4/2020 GCBAF — omeprazol e pantoprazol injetáveis nas UBS no recolhimento da ranitidina",
+  "temas": [
+   "assistencia-farmaceutica",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": "até o restabelecimento dos estoques centrais de cloridrato de ranitidina (não conferido)",
+  "pdf_bytes": 76368,
+  "pdf_sha256": "7fe96bc174baab67b178c69257c5091cbb8fd541608ce21c741a1501c9cdd291",
+  "palavras_pdf": 1877,
+  "faltando": 1,
+  "sobrando": 0,
+  "explicacao_diferencas": "Um \"p\" solto no alto da p. 5 (resto da linha \"Camila Carloni Gaspar\" cortada na quebra de página e repetida pelo wkhtmltopdf, invisível) retirado. Contagem feita com a mesma tabela de trocas de ligadura aplicada ao PDF.",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2020-GCBAF-OMEPRAZOL-PANTOPRAZOL-INJETAVEIS-UBS.md"
+ },
+ {
+  "linhas": 297,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Situação \"exaurida\" com fim 18/06/2024 (publicação do Protocolo de prevenção e tratamento do sobrepeso e obesidade, Portaria SES-DF nº 279/2024, já no acervo), seguindo a vigência condicional declarada e o precedente da NT 1/2024 DASIS (liraglutida); o protocolo não cita a nota nem a sibutramina, por isso nenhuma relação gravada — a coordenadora pode preferir \"vigente\" com ressalva.",
+   "Status \"Conversão com OCR\"."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O bloco do Secretário Adjunto (Ricardo Tavares Mendes) não tem assinatura eletrônica.",
+   "A lista \"Das exigências para prescrição\" salta do item 2 para o 4 (original)."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "id": "R6-0519",
+  "titulo_curto": "NT 5/2020 DASIS — tratamento medicamentoso da obesidade com sibutramina (digitalizada)",
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "assistencia-farmaceutica",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": "até a publicação do protocolo da linha de cuidado do sobrepeso e obesidade (publicado em 18/06/2024)",
+  "pdf_bytes": 1180830,
+  "pdf_sha256": "64da382a3ddfedb40929afb8009dc7fbae110e5ea8c71d6ea2655f38bd4e937d",
+  "palavras_pdf": 2140,
+  "faltando": 72,
+  "sobrando": 34,
+  "explicacao_diferencas": "PDF só de imagens: conferência contra o OCR bruto sem cabeçalho e rodapé de impressão (2.140 palavras). Diferenças = correções do OCR: \"≥\" lido como \"2\", romanos da tabela, \"n°\" lido como \"nº\", expoentes, matrículas, endereços do SEI e da CONITEC recompostos, \"crônica\"/\"crõnica\" e 30 palavras de ruído dos selos, QR e brasão.",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2020-DASIS-TRATAMENTO-OBESIDADE-SIBUTRAMINA.md"
+ },
+ {
+  "linhas": 247,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Validade de 2 anos vencida em 11/08/2022: situação \"vigente\" com o vencimento anotado, como as notas GEO de 2024.",
+   "Entidades \"&lt;\" e \"&gt;\" impressas como texto pelo SEI mantidas, escapadas."
+  ],
+  "erros": [
+   "Ligadura \"tí\" como \"ơ\" não desfeita pelo extrator (2 palavras)."
+  ],
+  "inconsistencias": [
+   "Nome da gerente \"HIMMEN\" no bloco de assinatura e \"HIMMEM\" na assinatura eletrônica."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "id": "R6-0520",
+  "titulo_curto": "NT 5/2020 GENASAM — planejamento de atividades de prevenção do suicídio",
+  "temas": [
+   "saude-mental"
+  ],
+  "vigencia_fim_declarada": "2022-08-11",
+  "pdf_bytes": 112233,
+  "pdf_sha256": "6502d620250ea94e394d77aaa5ccdb49e3ce154450b59fed98fbd7c2e786a0f6",
+  "palavras_pdf": 2256,
+  "faltando": 2,
+  "sobrando": 2,
+  "explicacao_diferencas": "\"escruơnio\" e \"conơnuas\" (\"tí\" gravado como \"ơ\") corrigidos para \"escrutínio\" e \"contínuas\".",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2020-GENASAM-PLANEJAMENTO-ATIVIDADES-PREVENCAO-SUICIDIO.md"
+ },
+ {
+  "linhas": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "repetida: 10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2020-GENASAM-PLANEJAMENTO-ATIVIDADES-PREVENCAO-SUICIDIO.md (mesma NT do R6-0520: mesmo documento SEI 44707099, mesmas quatro assinaturas de 05 a 11/08/2020 e mesmo código CRC 18916DE2; o R6-0521 é a impressão do mesmo documento pelo navegador, com cabeçalho e rodapé, regravada como PDF de imagens em 17/03/2025; OCR das 5 páginas com 2.139 das 2.256 palavras do R6-0520 em comum, o resto ruído de selos e QR)"
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Não transcrita: repetição do R6-0520 (marcar \"ja-no-acervo\" no manifesto)."
+  ],
+  "erros": [],
+  "inconsistencias": [],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "id": "R6-0521",
+  "titulo_curto": "NT 5/2020 GENASAM — prevenção do suicídio (PDF de imagens)",
+  "temas": [
+   "saude-mental"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1245631,
+  "pdf_sha256": "f40925e7cfe6def0715c15e1abb4d06d504b5fcefc4b9bab58060a1748c24066",
+  "palavras_pdf": 0,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "arquivo_md": null
+ },
+ {
+  "linhas": 652,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina própria das tabelas do R6-0524: grade lida dos traços desenhados, palavras de get_text('words') atribuídas pelo centro, linhas partidas entre páginas reunidas e células de CID mescladas na primeira linha (find_tables perdia a última linha de cada página e a coluna CID da p. 9)",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_tabelas_r0524.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Par de edições: gravado {tipo: edicao-anterior-de, alvo: NOTA-TECNICA-SESDF-23-2023-GESCIR-REGULACAO-CIRURGIAS-ELETIVAS-ORTOPEDIA}; a coordenadora deve gravar a relação inversa edicao-posterior-de (referência \"Nota Técnica nº 17/2020 - SES/SAIS/CATES/DUAEC/GESCIR, 2020\", alvo NOTA-TECNICA-SESDF-17-2020-GESCIR-REGULACAO-CIRURGIAS-ELETIVAS-ORTOPEDIA) na NT 23/2023 GESCIR.",
+   "Vigência \"nao-verificada\" (prazo de 2 anos vencido e edição posterior sem revogação expressa), como nas NT 34 e 35/2024 GEO.",
+   "Formato das tabelas igual ao da NT 23/2023 GESCIR (cabeçalho de dois níveis reunido; CID mesclado na primeira linha que cobre)."
+  ],
+  "erros": [
+   "find_tables() perdia a última linha de cada página (sem traço de baixo) e a coluna CID da p. 9; resolvido pela grade dos traços.",
+   "Palavras abaixo do corte do rodapé (y > H-30) ficavam fora na 1ª versão da rotina (\"POSTERIOR C1-C2\", \"Q74 - MALFORMAÇÕES\"); corte ajustado para o topo da palavra e conferência zerada."
+  ],
+  "inconsistencias": [
+   "Arilene de Souza Luis aparece no bloco de texto como coordenadora da CATES, mas assina eletronicamente como SAIS substituta; o bloco de Alexandre Garcia Barbosa (SAIS) não tem assinatura eletrônica."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "id": "R6-0524",
+  "titulo_curto": "NT 17/2020 GESCIR — regulação de cirurgias eletivas de ortopedia",
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": "2022-12-15",
+  "pdf_bytes": 1258565,
+  "pdf_sha256": "a721b8680c5241fc0417eb37e7e1eb5727540041334e523c7dedccf7044aeadd",
+  "palavras_pdf": 7803,
+  "faltando": 17,
+  "sobrando": 32,
+  "explicacao_diferencas": "Cabeçalhos de coluna colados no texto do PDF (\"COMPLEXIDADEPORTE\" ×8, \"PRIORIDADECID\") e células transbordadas coladas (\"PEQUENOVERDE\" ×5, \"PEQUENOAMARELA\" ×2), separados nas colunas (16 faltando, 32 sobrando); letra \"Ê\" solta no pé da p. 15 (pedaço de \"CONGÊNITAS\" repetido na p. 16) retirada (1 faltando).",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-17-2020-GESCIR-REGULACAO-CIRURGIAS-ELETIVAS-ORTOPEDIA.md"
+ },
+ {
+  "linhas": 342,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Linhas recuadas com hífen digitado sob os itens de CID passaram a segundo nível de lista.",
+   "Quadro de uma coluna do Anexo 1 transcrito em blocos com o código em negrito.",
+   "Temas na ordem usada para a NT 2/2020 GESAMB (regulação + ambulatorial + HIV)."
+  ],
+  "erros": [],
+  "inconsistencias": [],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "id": "R6-0528",
+  "titulo_curto": "NT 5/2020 GESAMB — encaminhamento à consulta especializada de pessoas vivendo com HIV/AIDS",
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "ist-hiv-e-hepatites-virais"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 342006,
+  "pdf_sha256": "22c73d81e0db9188fe92c320603fcb5c2b000fd494cdfd413a08e43997f2f541",
+  "palavras_pdf": 2430,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2020-GESAMB-ENCAMINHAMENTO-PESSOAS-VIVENDO-COM-HIV-AIDS.md"
+ },
+ {
+  "linhas": 501,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Candidatos a quebra de parágrafo (linha terminada em . ; : seguida de linha que começa por maiúscula ou número, colada pelo extrator) e aplicação das quebras confirmadas",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_aplicar_quebras.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Listagem dos candidatos a quebra usada pela rotina de aplicação",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_quebras.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Junção de parágrafos partidos por chamada de referência sobrescrita solta, recolocada como <sup>",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_juntar_sobrescritos.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Situação \"exaurida\" com fim 18/06/2024: o Protocolo de manejo da diabetes com análogos de insulina e MCG (Portaria SES-DF nº 279/2024, no acervo) reproduz trechos da nota; sem relação gravada (o protocolo não a cita); precedente da NT 1/2024 DASIS.",
+   "Quadro \"CRITÉRIOS | Sim | Não\" em tabela; traços de formulário com \"\\_\"."
+  ],
+  "erros": [
+   "Extrator colou linhas de listas e formulários (Times sem recuo nem espaço entre parágrafos) e pôs as chamadas sobrescritas em parágrafos soltos; corrigido com rotinas auxiliares e à mão contra as imagens."
+  ],
+  "inconsistencias": [],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "id": "R6-0531",
+  "titulo_curto": "NT 16/2020 DASIS — monitorização contínua de glicose no diabetes tipo 1",
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "assistencia-farmaceutica",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": "até a publicação do protocolo clínico do diabetes na SES/DF (protocolo de 2024 publicado em 18/06/2024)",
+  "pdf_bytes": 375709,
+  "pdf_sha256": "50684bdf92421236635e6b93c8ec0a26ef5499ca8f043d998909d00f0ed9a9d7",
+  "palavras_pdf": 4312,
+  "faltando": 1,
+  "sobrando": 2,
+  "explicacao_diferencas": "Cabeçalho \"Sim\"/\"Não\" do quadro do Anexo 1 gravado sem espaço no PDF (\"SimNão\"); na tabela, em colunas separadas.",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-16-2020-DASIS-MONITORIZACAO-CONTINUA-GLICOSE-DM1.md"
+ },
+ {
+  "linhas": 1018,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tema principal urgencia-e-emergencia (organização da RUE), com subtemas organizacao-da-rede-de-urgencias e condutas-assistenciais-em-urgencia; dengue em doencas-infecciosas-e-transmissiveis.",
+   "12 figuras com leitura visual feita (Quadros 1 a 4 e tabelas em imagem em tabela Markdown); 6 de texto extenso deixadas pendentes para a Trilha I.",
+   "Não é edição da NT 8/2022 GASF (dengue na APS): outra unidade e outro escopo, sem citação mútua."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A \"FIGURA 1\" cita o \"Anexo 130563040\" do SEI para impressão, que não faz parte do PDF; o link do vídeo instrucional aponta para um arquivo do Google Drive."
+  ],
+  "figuras_guardadas": 18,
+  "leituras_pendentes": [
+   "p. 6 — Fluxograma 1 \"Suspeita de dengue\" do Ministério da Saúde (página inteira, mais de 600 palavras): assets/NOTA-TECNICA-SESDF-2-2024-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p006-figura-1.png",
+   "pp. 8 a 11 — quadros \"Dengue: estadiamento clínico e conduta\" dos Grupos A, B, C e D (300 a 400 palavras cada, com doses): p008-figura-1.png, p009-figura-1.png, p010-figura-1.png, p011-figura-1.png",
+   "p. 15 — Cartão de Acompanhamento do Paciente com Suspeita de Dengue (formulário inteiro): p015-figura-1.png"
+  ],
+  "id": "R6-0503",
+  "titulo_curto": "NT 2/2024 SAIS — organização da Rede de Urgências e Emergências (UBS, UPA e SHE) para o enfrentamento à dengue e outras arboviroses",
+  "temas": [
+   "urgencia-e-emergencia",
+   "doencas-infecciosas-e-transmissiveis",
+   "atencao-primaria-a-saude",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "até nova revisão",
+  "pdf_bytes": 6808368,
+  "pdf_sha256": "d650b458135f9344ff3f1123d97fa207f0346d191f76f4f91a0747fb3918209f",
+  "palavras_pdf": 9238,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2024-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES.md"
+ }
+]

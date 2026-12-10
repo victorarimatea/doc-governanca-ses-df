@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-08 (Onda 6: 47 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 540 (495 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-09 (Onda 6: 48 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 588 (543 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -266,7 +266,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (316 documentos)
+## 10-protocolos-e-notas-tecnicas/ (364 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -588,6 +588,54 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `NOTA-TECNICA-SESDF-SN-2019-DSINT-ENCAMINHAMENTO-INTERNACAO-HEMATOLOGIA.md` | Hematologia: critérios de encaminhamento para internação no IHB e HCB (nota DSINT 2019, sem número) | ~171 |
 | `NOTA-TECNICA-SESDF-SN-2019-DSINT-PROCEDIMENTOS-AMBULATORIAIS-HEMATOLOGIA.md` | Hematologia: marcação de mielograma e biópsia de medula óssea (nota DSINT 2019, sem número) | ~136 |
 | `PROTOCOLO-SESDF-2019-ENCAMINHAMENTO-ATENCAO-BASICA-HEMATOLOGIA.md` | Protocolo de encaminhamento da atenção básica para a atenção especializada em hematologia (DSINT, 2019) | ~709 |
+| `NOTA-TECNICA-SESDF-1-2019-GPSI-DIRETRIZES-PSICOLOGIA-TERAPIA-INTENSIVA.md` | NT 1/2019 GPSI — diretrizes de atuação da Psicologia nos serviços de terapia intensiva | ~516 |
+| `NOTA-TECNICA-SESDF-1-2021-GCBAF-DISPENSACAO-HALOPERIDOL-ZUCLOPENTIXOL-INJETAVEIS.md` | NT 1/2021 GCBAF — dispensação do haloperidol decanoato e do zuclopentixol injetáveis nas UBS | ~247 |
+| `NOTA-TECNICA-SESDF-1-2023-GESTI-CANULA-NASAL-ALTO-FLUXO-PEDIATRIA.md` | Critérios de uso de cânula nasal de alto fluxo em UTI e emergência pediátricas (NT 1/2023 GESTI) | ~370 |
+| `NOTA-TECNICA-SESDF-1-2024-GASPVP-ATENCAO-SAUDE-BENEFICIARIOS-BOLSA-FAMILIA.md` | NT 1/2024 GASPVP — atenção à saúde da população beneficiária do Programa Bolsa Família na APS | ~569 |
+| `NOTA-TECNICA-SESDF-10-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-GERONTOLOGIA.md` | Critérios de encaminhamento para Fisioterapia em Gerontologia (NT 10/2022 GESSF) | ~245 |
+| `NOTA-TECNICA-SESDF-10-2023-DUAEC-REGULACAO-CONSULTAS-OBSTETRICIA.md` | NT 10/2023 DUAEC — critérios de regulação de consultas em Obstetrícia (com os Anexos 1 a 7, R6-0365 a R6-0371) | ~5133 |
+| `NOTA-TECNICA-SESDF-10-2026-GEVIST-VULNERABILIDADE-SOCIAL-TRANSMISSAO-VERTICAL-HIV-HTLV-SIFILIS-HEPATITES.md` | NT 10/2026 GEVIST — vulnerabilidade social e transmissão vertical do HIV/aids, HTLV, sífilis e hepatites virais | ~234 |
+| `NOTA-TECNICA-SESDF-11-2018-DASIS-ENCAMINHAMENTO-PEDIATRIA-GERAL.md` | Critérios de encaminhamento para consulta de Pediatria Geral (NT 11/2018 DASIS) | ~323 |
+| `NOTA-TECNICA-SESDF-11-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-ONCOLOGIA.md` | Critérios de encaminhamento para Fisioterapia em Oncologia (NT 11/2022 GESSF) | ~275 |
+| `NOTA-TECNICA-SESDF-11-2023-GESSF-ENCAMINHAMENTO-TERAPIA-OCUPACIONAL-REABILITACAO-INFANTIL.md` | NT 11/2023 GESSF — critérios de encaminhamento para Terapia Ocupacional - Reabilitação Infantil | ~320 |
+| `NOTA-TECNICA-SESDF-12-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-REABILITACAO-PULMONAR.md` | Critérios de encaminhamento para Fisioterapia em Reabilitação Pulmonar (NT 12/2022 GESSF) | ~280 |
+| `NOTA-TECNICA-SESDF-12-2023-GESSF-ENCAMINHAMENTO-TERAPIA-OCUPACIONAL-ORTOPEDIA-MMSS.md` | NT 12/2023 GESSF — critérios de encaminhamento para Terapia Ocupacional - Ortopedia MMSS | ~299 |
+| `NOTA-TECNICA-SESDF-13-2018-DASIS-ENCAMINHAMENTO-GASTROENTEROLOGIA-PEDIATRICA.md` | Critérios de encaminhamento para Gastroenterologia Pediátrica (NT 13/2018 DASIS) | ~301 |
+| `NOTA-TECNICA-SESDF-14-2018-DASIS-ENCAMINHAMENTO-CARDIOLOGIA-PEDIATRICA.md` | NT 14/2018 DASIS — critérios de encaminhamento para consulta de Cardiologia Pediátrica | ~246 |
+| `NOTA-TECNICA-SESDF-14-2020-GESCIR-MORFINA-ANESTESIA-RAQUIDIANA.md` | NT 14/2020 GESCIR — morfina 0,1 e 0,2 mg/ml na anestesia raquidiana | ~210 |
+| `NOTA-TECNICA-SESDF-15-2018-DASIS-ENCAMINHAMENTO-ENDOCRINOLOGIA-PEDIATRICA.md` | Critérios de encaminhamento para Endocrinologia Pediátrica (NT 15/2018 DASIS) | ~374 |
+| `NOTA-TECNICA-SESDF-16-2020-DASIS-MONITORIZACAO-CONTINUA-GLICOSE-DM1.md` | NT 16/2020 DASIS — monitorização contínua de glicose no diabetes tipo 1 | ~502 |
+| `NOTA-TECNICA-SESDF-16-2024-GRF-VACINA-HPV-DOSE-UNICA.md` | NT 16/2024 GRF — dose única da vacina HPV, resgate até 19 anos e papilomatose respiratória recorrente | ~374 |
+| `NOTA-TECNICA-SESDF-17-2018-DASIS-ENCAMINHAMENTO-PNEUMOLOGIA-PEDIATRICA.md` | Critérios de encaminhamento para Pneumologia Pediátrica (NT 17/2018 DASIS) | ~347 |
+| `NOTA-TECNICA-SESDF-17-2020-GESCIR-REGULACAO-CIRURGIAS-ELETIVAS-ORTOPEDIA.md` | NT 17/2020 GESCIR — regulação de cirurgias eletivas de ortopedia | ~653 |
+| `NOTA-TECNICA-SESDF-18-2022-GESSF-ENCAMINHAMENTO-FONOAUDIOLOGIA-REABILITACAO-INFANTIL.md` | Critérios de encaminhamento para Fonoaudiologia em reabilitação infantil (NT 18/2022 GESSF) | ~372 |
+| `NOTA-TECNICA-SESDF-19-2022-GESSF-ENCAMINHAMENTO-FONOAUDIOLOGIA-GERONTOLOGIA.md` | Critérios de encaminhamento para Fonoaudiologia em gerontologia (NT 19/2022 GESSF) | ~328 |
+| `NOTA-TECNICA-SESDF-2-2021-GEDIAG-ANATOMOPATOLOGICO-PLACENTA-NECROPSIA-FETAL.md` | NT 2/2021 GEDIAG — exames anatomopatológicos de placentas e necropsias fetais/neonatais (nota conjunta com o Comitê de Óbitos) | ~277 |
+| `NOTA-TECNICA-SESDF-2-2023-GASF-EQUIPES-MULTIPROFISSIONAIS-EMULTI-APS.md` | NT 2/2023 GASF — diretrizes para organização das equipes multiprofissionais (eMulti) na APS | ~238 |
+| `NOTA-TECNICA-SESDF-2-2024-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-RESPIRATORIA-PEDIATRICA.md` | NT 2/2024 GESSF — critérios de encaminhamento para consulta em Fisioterapia Respiratória Pediátrica | ~231 |
+| `NOTA-TECNICA-SESDF-2-2024-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES.md` | NT 2/2024 SAIS — organização da Rede de Urgências e Emergências (UBS, UPA e SHE) para o enfrentamento à dengue e outras arboviroses | ~1019 |
+| `NOTA-TECNICA-SESDF-2-2026-SAIS-FEBRE-AMARELA-REDE-ASSISTENCIAL-CONDUCAO-CLINICA.md` | NT 2/2026 SAIS — organização da rede assistencial e condução clínica de casos suspeitos de febre amarela | ~292 |
+| `NOTA-TECNICA-SESDF-20-2018-DASIS-ENCAMINHAMENTO-REUMATOLOGIA-ADULTO.md` | NT 20/2018 DASIS — critérios de encaminhamento para Reumatologia Adulto e urgência/emergência | ~442 |
+| `NOTA-TECNICA-SESDF-21-2021-GESSF-ENCAMINHAMENTO-FONOAUDIOLOGIA-LINGUAGEM-FLUENCIA.md` | Critérios de encaminhamento para Fonoaudiologia em linguagem oral, escrita e fluência (NT 21/2021 GESSF) | ~260 |
+| `NOTA-TECNICA-SESDF-23-2023-GEDIAG-ENCAMINHAMENTO-IODOTERAPIA-HIPERTIREOIDISMO.md` | NT 23/2023 GEDIAG — encaminhamento para iodoterapia por hipertireoidismo | ~247 |
+| `NOTA-TECNICA-SESDF-24-2023-GEDIAG-ENCAMINHAMENTO-IODOTERAPIA-CARCINOMA-TIREOIDE.md` | NT 24/2023 GEDIAG — encaminhamento para iodoterapia no carcinoma diferenciado de tireoide | ~274 |
+| `NOTA-TECNICA-SESDF-3-2020-GCBAF-DISPENSACAO-CICLOBENZAPRINA-CELECOXIBE.md` | NT 3/2020 GCBAF — fluxo de dispensação da ciclobenzaprina 10 mg e do celecoxibe 200 mg | ~275 |
+| `NOTA-TECNICA-SESDF-3-2020-GESAMB-CONCESSAO-OPME-AMBULATORIAL-MEIOS-AUXILIARES-LOCOMOCAO.md` | NT 3/2020 GESAMB — concessão de OPME ambulatorial e meios auxiliares de locomoção (NAOPME e NUPOP) | ~298 |
+| `NOTA-TECNICA-SESDF-3-2024-DUAEC-REGULACAO-CONSULTAS-OBSTETRICIA.md` | NT 3/2024 DUAEC — critérios de regulação de consultas em Obstetrícia (pré-natal de risco intermediário e alto risco, medicina fetal, emergência), com o Anexo 1 (planilha) e o Anexo 2 | ~2590 |
+| `NOTA-TECNICA-SESDF-4-2020-GCBAF-OMEPRAZOL-PANTOPRAZOL-INJETAVEIS-UBS.md` | NT 4/2020 GCBAF — omeprazol e pantoprazol injetáveis nas UBS no recolhimento da ranitidina | ~259 |
+| `NOTA-TECNICA-SESDF-4-2022-GESSF-ENCAMINHAMENTO-FONOAUDIOLOGIA-DISFONIAS.md` | Critérios de encaminhamento para Fonoaudiologia nas disfonias (NT 4/2022 GESSF) | ~390 |
+| `NOTA-TECNICA-SESDF-5-2020-DASIS-TRATAMENTO-OBESIDADE-SIBUTRAMINA.md` | NT 5/2020 DASIS — tratamento medicamentoso da obesidade com sibutramina (digitalizada) | ~298 |
+| `NOTA-TECNICA-SESDF-5-2020-GENASAM-PLANEJAMENTO-ATIVIDADES-PREVENCAO-SUICIDIO.md` | NT 5/2020 GENASAM — planejamento de atividades de prevenção do suicídio | ~248 |
+| `NOTA-TECNICA-SESDF-5-2020-GESAMB-ENCAMINHAMENTO-PESSOAS-VIVENDO-COM-HIV-AIDS.md` | NT 5/2020 GESAMB — encaminhamento à consulta especializada de pessoas vivendo com HIV/AIDS | ~343 |
+| `NOTA-TECNICA-SESDF-5-2021-GESES-SERVICOS-VACINACAO-EXTRAMUROS-COVID-19.md` | NT 5/2021 SVS/DIVISA/GESES — serviços de vacinação humana, extramuros e drive-thru, na COVID-19 | ~275 |
+| `NOTA-TECNICA-SESDF-5-2022-GESSF-ENCAMINHAMENTO-FONOAUDIOLOGIA-REABILITACAO-ADULTO.md` | Critérios de encaminhamento para Fonoaudiologia em reabilitação do adulto (NT 5/2022 GESSF) | ~461 |
+| `NOTA-TECNICA-SESDF-7-2023-GESSF-ENCAMINHAMENTO-TERAPIA-OCUPACIONAL-GERONTOLOGIA.md` | Critérios de encaminhamento para Terapia Ocupacional em Gerontologia (NT 7/2023 GESSF) | ~311 |
+| `NOTA-TECNICA-SESDF-7-2025-GEMEC-AGONISTAS-GLP-1-DISPENSACAO-MANIPULACAO.md` | NT 7/2025 GEMEC — medicamentos agonistas GLP-1: dispensação e manipulação | ~210 |
+| `NOTA-TECNICA-SESDF-8-2021-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-ORTOPEDIA-TRAUMATOLOGIA-REUMATOLOGIA.md` | NT 8/2021 GESSF — critérios de encaminhamento para consulta fisioterapêutica em Ortopedia, Traumatologia e Reumatologia (com os fluxogramas R6-0446 e R6-0447) | ~300 |
+| `NOTA-TECNICA-SESDF-8-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-UROGINECOLOGICA.md` | Critérios de encaminhamento para Fisioterapia Uroginecológica (NT 8/2022 GESSF) | ~259 |
+| `NOTA-TECNICA-SESDF-8-2023-GESSF-ENCAMINHAMENTO-TERAPIA-OCUPACIONAL-ADULTO.md` | Critérios de encaminhamento para Terapia Ocupacional – Adulto (NT 8/2023 GESSF) | ~310 |
+| `NOTA-TECNICA-SESDF-9-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-NEUROLOGIA-INFANTIL.md` | Critérios de encaminhamento para Fisioterapia em Neurologia Infantil e Estimulação Precoce (NT 9/2022 GESSF) | ~249 |
+| `NOTA-TECNICA-SESDF-9-2023-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-REABILITACAO-CARDIOVASCULAR.md` | NT 9/2023 GESSF — critérios de encaminhamento para Fisioterapia em Reabilitação Cardiovascular Adulto | ~211 |
 
 ---
 
