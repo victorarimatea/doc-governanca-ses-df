@@ -7,18 +7,18 @@ autor: "Conselho Federal de Medicina (José Hiran da Silva Gallo, Presidente; Di
 data_criacao: "2024-06-21"
 data_publicacao: "2024-09-06"
 idioma: "Português (Brasil)"
-status_documental: "Suspensa segundo a busca de normas do CFM (06/12/2026: situação 'Suspensa', ementa com '(RESOLUÇÃO SUSPENSA)'), por decisão judicial (Processo nº 1087770-91.2024.4.01.3400), conforme nota no PDF do CFM; o acervo não tem valor de situação para norma suspensa (item SUSPENSA-CFM da caixa de decisões), por isso fica nao-verificada; o teor e a vigência da decisão não foram conferidos"
+status_documental: "Suspensa segundo a busca de normas do CFM (06/12/2026: situação 'Suspensa', ementa com '(RESOLUÇÃO SUSPENSA)'), por decisão judicial (Processo nº 1087770-91.2024.4.01.3400), conforme nota no PDF do CFM; situação `suspensa` desde a versão 1.2 (valor aprovado pelo Victor em 10/12/2026, item SUSPENSA-CFM da caixa de decisões); o teor e a vigência da decisão não foram conferidos"
 arquivo_original: "RESOLUCAO-CFM-2382-2024-ATESTADOS-MEDICOS-ATESTA-CFM.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2024/2382_2024.pdf"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [documentos-medicos]
 esfera: federal
 orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:
-  situacao: nao-verificada
+  situacao: suspensa
   inicio: "2024-11-05"
   fim: null
   verificada_em: "2026-12-06"
@@ -81,6 +81,7 @@ acesso: publico
 - **Método:** extração com `pdftotext -bbox-layout` (Poppler 24.02); novo parágrafo pelo espaçamento vertical, em cada marcador jurídico e depois de linha terminada em dois-pontos; demais linhas unidas com espaço. Correções manuais: as assinaturas, lado a lado, postas em sequência (nome, cargo); o nome e o cargo do relator, separados.
 - **Grafia do original preservada:** "RESOLUÇÃO CFM nº 2.382/2024" no título; "Processo n°" com o sinal de grau; "Secretária-geral" com inicial minúscula; o ponto final no título da exposição de motivos.
 - **Conferência de vigência (versão 1.1, 06/12/2026):** busca de normas do portal do CFM (https://portal.cfm.org.br/buscar-normas-cfm-e-crm/), consultada em 07/12/2026, às 01h55 (UTC), ainda no ciclo da revisão semanal de 06/12/2026: situação "Suspensa". Revisão de conformidade: o PDF do CFM baixado de novo nesta revisão tem o mesmo SHA-256 registrado no `REVISAO-CONTROLE.md` para o PDF-fonte guardado, e a conferência palavra a palavra refeita (PDF sem o rodapé e o cabeçalho do CFM × Conteúdo Integral Transcrito) deu 4.037 palavras nos dois, zero faltando e zero sobrando. O texto transcrito não mudou.
+- **Revisão (versão 1.2, 10/12/2026):** `vigencia.situacao` passa de `nao-verificada` a `suspensa`, valor criado pela decisão do Victor sobre o item SUSPENSA-CFM (norma inteira suspensa por decisão judicial; `CONCEITOS.md` §1). Situação na busca de normas do CFM e texto transcrito sem mudança desde a versão 1.1.
 
 ---
 

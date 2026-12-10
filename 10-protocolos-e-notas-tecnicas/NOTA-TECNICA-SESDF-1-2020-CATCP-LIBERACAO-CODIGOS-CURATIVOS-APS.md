@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-1-2020-CATCP-LIBERACAO-CODIGOS-CURATIVOS-A
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/cdcb156b-774a-ed32-a398-05fcc75f13f9"
 data_transcricao: "2026-12-07"
 versao_transcricao: "1.0"
-temas: [atencao-primaria-a-saude, assistencia-farmaceutica, atencao-ambulatorial-especializada]
+temas: [cuidados-com-a-pele-e-feridas, atencao-primaria-a-saude, assistencia-farmaceutica, atencao-ambulatorial-especializada]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SAIS/COASIS/DIENF/CATCP"

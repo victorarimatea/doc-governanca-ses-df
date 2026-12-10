@@ -2,6 +2,30 @@
 
 ---
 
+## v1.77.0 — 2026-12-10
+
+**Tipo de alteração:** skill de transcrição v1.17 salva e v1.18 proposta; taxonomia v2.3 (quatro temas novos); situação de vigência `suspensa`; decisão sobre notas técnicas com protocolo posterior
+**Autorizado por:** victorarimatea, na conversa de 10/12/2026 (itens SKILL-1-17, SUSPENSA-CFM, TEMAS-ONDA6-L6, TEMAS-ONDA6-L7, TEMAS-ONDA6-L8 e VIG-ONDA6-L6 da caixa de decisões)
+**Status:** ativo
+**Exposição de motivos:** a conta continuava com a skill v1.15, e as pendências de taxonomia e de vigência acumuladas desde 06/12 seguiam reservadas ao Victor. Ele pediu para atualizar a skill pelo celular e decidiu as pendências na mesma conversa.
+
+### Alterações
+- **Skill de transcrição v1.17 (item SKILL-1-17):** a conversa de 06/12 não estava acessível, então a v1.17 foi refeita a partir do registro do acervo (`HIERARQUIA.md`, `CONCEITOS.md`, Memorando Circular nº 27/2026 - SES/SETIS, `ONDA6-INSTRUCOES-AGENTE.md`) sobre a v1.15 salva, mostrada ao Victor como cartão e salva por ele: §SEI; `orgao_emissor` e `unidade_emissora`; espécies novas; natureza `ordinatoria`; relações `aprovado-por` e `edicao-anterior-de` / `edicao-posterior-de`; `fundamenta-se-em` alinhado ao `CONCEITOS.md` §5; NFC na ETAPA 5; itens 1 a 3 do SKILL-1-13; revisão editorial (pymupdf, filas no roadmap e no manifesto, pendências na caixa de decisões, histórico em ordem). Conferido: a cópia salva na conta é igual ao arquivo preparado.
+- **Skill v1.18 proposta (cartão mostrado ao Victor):** itens 4 (normalização de listas, ligaduras e parágrafos partidos) e 5 (rastro de extrator ajustado) do SKILL-1-13, que faltaram na v1.17; situação `suspensa`; busca de normas do CFM como fonte de vigência e continuação do parágrafo na troca de página nos PDFs do CFM (SUSPENSA-CFM). Os lotes não foram afetados pela falta dos itens 4 e 5, que já estavam em `ferramentas/ONDA6-INSTRUCOES-AGENTE.md`.
+- **Taxonomia v2.3 (TEMAS-ONDA6-L6, L7 e L8):** B27 Saúde da pessoa com deficiência, B28 Neurologia, B29 Cuidados com a pele e feridas e B30 Imunização e vacinação em `taxonomia-temas.yml` e `TAXONOMIA.md`; revisão da classificação (regra 9) em 19 documentos, 10 com o tema novo como principal e 9 como outro tema, descrita no histórico da `TAXONOMIA.md`; quatro documentos ficam sem mudança pelo limite de quatro temas (R6-0449, R6-0456, R6-0264 e a NT 7/2020 GESAMB). No protocolo de epilepsia (R6-0185), sai `regulacao-do-acesso` e, com ele, o subtema de acesso ambulatorial eletivo (C1.2 passa de 133 a 132). Distribuição recontada sobre 544 arquivos; `README.md` (v2.3, 55 temas); orientação aos agentes em `ONDA6-INSTRUCOES-AGENTE.md`. Os documentos não mudam de versão (campo analítico).
+- **Situação `suspensa` (SUSPENSA-CFM):** `CONCEITOS.md` v1.3, §1; Res. CFM nº 2.382/2024 passa a `suspensa` (versão 1.2, com a linha "Revisão" nas Observações e a versão no `REVISAO-CONTROLE.md`).
+- **Notas técnicas com protocolo posterior do mesmo assunto (VIG-ONDA6-L6):** por decisão do Victor, a NT 1/2024 GEDIAG (PET-CT, R6-0344) e a NT 6/2025 GEDIAG (cintilografia, R6-0345) continuam `vigente`, com o protocolo de 2025 já citado no `status_documental`; R6-0318 continua `exaurida`; R6-0280 e R6-0289 continuam `vigente`. Regra registrada para os próximos lotes em `ONDA6-INSTRUCOES-AGENTE.md`.
+
+### Checagens
+- YAML lido sem erro nos 544 documentos; `temas` só da taxonomia v2.3, no máximo quatro; subtemas dentro dos temas; todo `alvo` aponta para arquivo existente ou é `null`. Totais de `INDICE.md` e `REVISAO-CONTROLE.md` inalterados (544). `python3 ferramentas/hierarquia.py`: 544 documentos. `python3 ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos conferidos. Nenhum arquivo apagado.
+
+### Pendências
+- Dados pessoais (POP-DADOS-L6 e DADOS-CPF-L7): o Victor escolheu "transcrever tudo"; antes de pôr CPF, CNS e dados de usuários num repositório público, a confirmação foi pedida a ele na conversa (os itens seguem pendentes, sem aplicação por prazo).
+- Salvar a skill v1.18 (cartão mostrado na conversa de 10/12/2026).
+- Biblioteca SES-DF: conferir se a página mostra a situação `suspensa` e os quatro temas novos com rótulo legível.
+
+---
+
 ## v1.76.0 — 2026-12-09
 
 **Tipo de alteração:** Onda 6 — oitavo lote noturno (48 notas técnicas da SES-DF, lote 4) e correção do manifesto

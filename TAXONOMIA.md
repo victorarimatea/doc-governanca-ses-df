@@ -1,6 +1,6 @@
 # Taxonomia de Gestão em Saúde — governanca-ses-df
 
-**Versão:** v2.2 — 2026-12-06 (aprovada por victorarimatea na conversa de 06/12/2026, itens TEMAS-ONDA6-L4 e TEMAS-ONDA6-L5 da caixa de decisões)
+**Versão:** v2.3 — 2026-12-10 (aprovada por victorarimatea na conversa de 10/12/2026, itens TEMAS-ONDA6-L6, TEMAS-ONDA6-L7 e TEMAS-ONDA6-L8 da caixa de decisões)
 **Arquivo de dados:** `taxonomia-temas.yml`
 **Mantenedor:** victorarimatea
 
@@ -8,7 +8,7 @@
 
 ## Temas e distribuição do acervo
 
-6 eixos e 51 temas. Contagem em 09/12/2026 sobre os 544 arquivos do acervo, depois do lote noturno da Onda 6 de 09/12/2026 (48 notas técnicas da SES-DF) (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
+6 eixos e 55 temas. Contagem em 10/12/2026 sobre os 544 arquivos do acervo, depois da revisão da classificação aberta pela v2.3 (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
 
 | Código | Tema | Slug | O que reúne | Tema principal | Total |
 |---|---|---|---|---|---|
@@ -23,19 +23,19 @@
 | B2 | Urgência e emergência | `urgencia-e-emergencia` | Portas de urgência, componente hospitalar da RUE, atendimento pré-hospitalar, unidades de pronto atendimento e funcionamento dos prontos-socorros | 23 | 48 |
 | B3 | Saúde mental | `saude-mental` | Fluxos e serviços da atenção psicossocial | 13 | 21 |
 | B4 | Assistência farmacêutica | `assistencia-farmaceutica` | Fornecimento, dispensação e controle de medicamentos | 17 | 74 |
-| B5 | Vigilância em saúde | `vigilancia-em-saude` | Notificação compulsória e vigilância epidemiológica e sanitária | 5 | 23 |
+| B5 | Vigilância em saúde | `vigilancia-em-saude` | Notificação compulsória e vigilância epidemiológica e sanitária | 4 | 23 |
 | B6 | Atenção materna e infantil | `atencao-materna-e-infantil` | Gestação (pré-natal e intercorrências), parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano | 23 | 42 |
 | B7 | Terapia intensiva | `terapia-intensiva` | Unidades de terapia intensiva adulto, pediátrica e neonatal (admissão, alta, funcionamento e cuidado intensivo) | 6 | 19 |
 | B8 | Cuidados paliativos | `cuidados-paliativos` | Cuidados paliativos, terminalidade, diretivas antecipadas de vontade e controle de sintomas | 5 | 8 |
 | B9 | Atenção domiciliar | `atencao-domiciliar` | Serviço de atenção domiciliar, desospitalização e cuidado no domicílio | 5 | 14 |
 | B10 | Atenção oncológica | `atencao-oncologica` | Diagnóstico, estadiamento, tratamento e acompanhamento do câncer | 19 | 41 |
-| B11 | Saúde bucal | `saude-bucal` | Atenção odontológica na atenção primária, especializada, hospitalar e de urgência | 21 | 39 |
+| B11 | Saúde bucal | `saude-bucal` | Atenção odontológica na atenção primária, especializada, hospitalar e de urgência | 20 | 39 |
 | B12 | Saúde da criança e do adolescente | `saude-da-crianca-e-do-adolescente` | Atenção à criança e ao adolescente além do período neonatal, inclusive pediatria especializada | 5 | 38 |
-| B13 | Reabilitação e fisioterapia | `reabilitacao-e-fisioterapia` | Fisioterapia, terapia ocupacional, fonoaudiologia e demais cuidados de reabilitação | 8 | 29 |
+| B13 | Reabilitação e fisioterapia | `reabilitacao-e-fisioterapia` | Fisioterapia, terapia ocupacional, fonoaudiologia e demais cuidados de reabilitação | 7 | 29 |
 | B14 | Apoio diagnóstico | `apoio-diagnostico` | Exames de imagem, medicina nuclear, endoscopia, métodos gráficos e laboratório | 2 | 29 |
 | B15 | Práticas integrativas e complementares | `praticas-integrativas-e-complementares` | Acupuntura e demais práticas integrativas e complementares em saúde (PICS) | 2 | 3 |
-| B16 | Atenção primária à saúde | `atencao-primaria-a-saude` | Organização da atenção primária, unidades básicas e equipes de saúde da família, acesso, acolhimento e cuidado longitudinal na APS | 23 | 66 |
-| B17 | Atenção ambulatorial especializada | `atencao-ambulatorial-especializada` | Ambulatórios e centros de especialidades, consultas e procedimentos ambulatoriais especializados e critérios de encaminhamento da APS à atenção secundária (o processo regulatório fica em C1) | 4 | 139 |
+| B16 | Atenção primária à saúde | `atencao-primaria-a-saude` | Organização da atenção primária, unidades básicas e equipes de saúde da família, acesso, acolhimento e cuidado longitudinal na APS | 21 | 65 |
+| B17 | Atenção ambulatorial especializada | `atencao-ambulatorial-especializada` | Ambulatórios e centros de especialidades, consultas e procedimentos ambulatoriais especializados e critérios de encaminhamento da APS à atenção secundária (o processo regulatório fica em C1) | 2 | 139 |
 | B18 | Cuidado perioperatório | `cuidado-perioperatorio` | Anestesia, cirurgia segura e cuidados pré, intra e pós-operatórios | 4 | 6 |
 | B19 | Saúde prisional | `saude-prisional` | Atenção à saúde das pessoas privadas de liberdade no sistema prisional | 2 | 6 |
 | B20 | IST, HIV e hepatites virais | `ist-hiv-e-hepatites-virais` | Prevenção (PrEP e PEP), diagnóstico, tratamento, assistência e notificação das infecções sexualmente transmissíveis, do HIV e das hepatites virais | 5 | 13 |
@@ -45,7 +45,11 @@
 | B24 | Hematologia e hemoterapia | `hematologia-e-hemoterapia` | Doenças do sangue, hemoterapia, transfusão de hemocomponentes e serviços de sangue | 4 | 12 |
 | B25 | Saúde do homem | `saude-do-homem` | Atenção à saúde do homem, andrologia, hipogonadismo, disfunção sexual masculina e doenças da próstata (o câncer de próstata tem B10 como tema principal) | 2 | 4 |
 | B26 | Doenças infecciosas e transmissíveis | `doencas-infecciosas-e-transmissiveis` | Tuberculose, arboviroses e demais doenças infecciosas e transmissíveis, infecções relacionadas à assistência, uso de antimicrobianos e antifúngicos e resistência antimicrobiana; IST, HIV e hepatites virais ficam em B20 | 8 | 18 |
-| C1 | Regulação do acesso | `regulacao-do-acesso` | Política e operação da regulação de consultas, exames e leitos | 142 | 190 |
+| B27 | Saúde da pessoa com deficiência | `saude-da-pessoa-com-deficiencia` | Cuidado à pessoa com deficiência física, auditiva, visual, intelectual ou múltipla: reabilitação nos CER, órteses, próteses e meios auxiliares de locomoção, odontologia e cuidados específicos | 3 | 7 |
+| B28 | Neurologia | `neurologia` | Doenças neurológicas do adulto e da criança (epilepsia, cefaleias, doenças neuromusculares e degenerativas) e acesso à neurologia; AVC agudo fica em B2 | 1 | 4 |
+| B29 | Cuidados com a pele e feridas | `cuidados-com-a-pele-e-feridas` | Prevenção e tratamento de lesões de pele e feridas: lesão por pressão, lesões complexas e pé diabético, curativos e coberturas | 2 | 5 |
+| B30 | Imunização e vacinação | `imunizacao-e-vacinacao` | Vacinas, calendário e estratégias de vacinação, salas e serviços de vacinação; a vigilância das doenças fica em B5 | 2 | 3 |
+| C1 | Regulação do acesso | `regulacao-do-acesso` | Política e operação da regulação de consultas, exames e leitos | 142 | 189 |
 | C2 | Classificação de risco | `classificacao-de-risco` | Acolhimento e classificação de risco nas portas de entrada | 3 | 10 |
 | C3 | Transferências e capacidade | `transferencias-e-capacidade` | Transferências inter-hospitalares, giro de leitos, escalonamento operacional e centros de comando | 16 | 32 |
 | D1 | Jornada e escalas | `jornada-e-escalas` | Regime jurídico dos servidores, horários, escalas de serviço, frequência e dimensionamento de equipes | 3 | 10 |
@@ -56,7 +60,7 @@
 | E2 | Documentos médicos | `documentos-medicos` | Atestados, declarações de óbito, assinaturas eletrônicas e demais documentos emitidos pelo médico | 5 | 5 |
 | E3 | Prescrição e receituário | `prescricao-e-receituario` | Regras de prescrição, receitas de controle especial e receituário eletrônico | 3 | 9 |
 | E4 | Segurança do paciente | `seguranca-do-paciente` | Núcleos de segurança do paciente, notificação de eventos e qualidade | 12 | 27 |
-| E5 | Funcionamento e infraestrutura de serviços | `funcionamento-e-infraestrutura-de-servicos` | Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde | 11 | 13 |
+| E5 | Funcionamento e infraestrutura de serviços | `funcionamento-e-infraestrutura-de-servicos` | Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde | 10 | 13 |
 | E6 | Nutrição clínica | `nutricao-clinica` | Avaliação e terapia nutricional, enteral e parenteral, de pacientes internados e ambulatoriais | 10 | 15 |
 | F1 | Telessaúde | `telessaude` | Telemedicina, teleconsulta e procedimentos de telessaúde | 9 | 12 |
 | F2 | Estratégia de saúde digital | `estrategia-de-saude-digital` | Estratégias, programas e índices de maturidade em saúde digital | 6 | 10 |
@@ -66,7 +70,7 @@
 
 ## Subtemas
 
-Terceiro nível, opcional (regras 11 a 15). Contagem em 09/12/2026; o documento pode ter mais de um subtema, e o de um tema com subtemas que não se encaixa em nenhum fica em "Outros documentos do tema".
+Terceiro nível, opcional (regras 11 a 15). Contagem em 10/12/2026; o documento pode ter mais de um subtema, e o de um tema com subtemas que não se encaixa em nenhum fica em "Outros documentos do tema".
 
 | Código | Subtema | Slug | Tema | O que reúne | Documentos |
 |---|---|---|---|---|---|
@@ -75,7 +79,7 @@ Terceiro nível, opcional (regras 11 a 15). Contagem em 09/12/2026; o documento 
 | B2.3 | UPA 24h e portas hospitalares de urgência | `upa-e-portas-hospitalares-de-urgencia` | B2 Urgência e emergência | Unidades de pronto atendimento, serviços de urgência 24 horas e componente hospitalar da rede | 5 |
 | B2.4 | Condutas assistenciais em urgência | `condutas-assistenciais-em-urgencia` | B2 Urgência e emergência | Protocolos de conduta clínica nas urgências, em qualquer componente da rede | 20 |
 | C1.1 | Política e organização da regulação | `politica-e-organizacao-da-regulacao` | C1 Regulação do acesso | Políticas nacional e distrital de regulação, complexos e centrais de regulação e qualificação do processo regulatório | 6 |
-| C1.2 | Acesso ambulatorial eletivo | `acesso-ambulatorial-eletivo` | C1 Regulação do acesso | Protocolos de acesso a consultas, exames e terapias ambulatoriais eletivos | 133 |
+| C1.2 | Acesso ambulatorial eletivo | `acesso-ambulatorial-eletivo` | C1 Regulação do acesso | Protocolos de acesso a consultas, exames e terapias ambulatoriais eletivos | 132 |
 | C1.3 | Acesso cirúrgico eletivo | `acesso-cirurgico-eletivo` | C1 Regulação do acesso | Protocolos de acesso a cirurgias eletivas | 31 |
 | C1.4 | Acesso em urgência e internação | `acesso-em-urgencia-e-internacao` | C1 Regulação do acesso | Regulação de eventos agudos e de leitos de internação | 19 |
 | C3.1 | Transferências inter-hospitalares | `transferencias-inter-hospitalares` | C3 Transferências e capacidade | Coordenação e regulação de transferências entre hospitais | 15 |
@@ -108,7 +112,7 @@ Terceiro nível, opcional (regras 11 a 15). Contagem em 09/12/2026; o documento 
 
 ## Propostas em aberto
 
-Os nove temas propostos nos lotes noturnos da Onda 6 de 01, 02 e 03/12/2026 com dois ou mais documentos foram aprovados na v2.1; Saúde do homem e Doenças infecciosas e transmissíveis (que reuniu as propostas de infectologia e antimicrobianos, tuberculose e controle de infecção), dos lotes de 04 e 05/12, na v2.2. Ficam abertas, à espera de mais documentos (regra 6), as propostas com um documento só; até lá, o documento fica no tema mais próximo.
+Os nove temas propostos nos lotes noturnos da Onda 6 de 01, 02 e 03/12/2026 com dois ou mais documentos foram aprovados na v2.1; Saúde do homem e Doenças infecciosas e transmissíveis (que reuniu as propostas de infectologia e antimicrobianos, tuberculose e controle de infecção), dos lotes de 04 e 05/12, na v2.2; Saúde da pessoa com deficiência, Neurologia, Cuidados com a pele e feridas e Imunização e vacinação, dos lotes de 05 a 09/12, na v2.3. Ficam abertas, à espera de mais documentos (regra 6), as propostas com um documento só; até lá, o documento fica no tema mais próximo.
 
 | Proposta | Documento que a sustenta |
 |---|---|
@@ -117,11 +121,7 @@ Os nove temas propostos nos lotes noturnos da Onda 6 de 01, 02 e 03/12/2026 com 
 | Saúde da população LGBTQIA+ | R6-0022 (afirmação de gênero de pessoas trans adultas) |
 | Dermatologia | R6-0021 (dupilumabe na dermatite atópica grave); R6-0316 (critérios de encaminhamento à dermatologia geral), lote de 07/12, classificado em C1 e B17 — dois documentos, levada à caixa no item TEMAS-ONDA6-L6 |
 | Atenção às pessoas em situação de violência | R6-0144 (queixas ginecológicas e planejamento reprodutivo; anexo de violência sexual, notificação e PEP), lote de 04/12 |
-| Saúde da pessoa com deficiência | R6-0199 (atendimento odontológico às pessoas com deficiência), lote de 05/12; R6-0327 (cateter hidrofílico no cateterismo vesical intermitente, usuários com bexiga neurogênica e lesão medular do CER II), lote de 07/12 — dois documentos, levada à caixa no item TEMAS-ONDA6-L6; R6-0299 (critérios de encaminhamento aos Centros Especializados em Reabilitação e saúde auditiva, NT 10/2023 GESSF, em C1, B17 e B13), lote de 08/12, com as notas de odontologia para PcD R6-0404, R6-0409 e R6-0413 (em C1, B17 e B11) — passa a três documentos ou mais, reforçada no item TEMAS-ONDA6-L7; R6-0462 (concessão de órteses, próteses e meios auxiliares de locomoção, NT 3/2020 GESAMB), R6-0449 (fisioterapia em neurologia infantil) e R6-0456 (fonoaudiologia na reabilitação infantil), lote de 09/12, em B13 e C1 — reforçada no item TEMAS-ONDA6-L8 |
-| Neurologia | R6-0185 (atendimento ao paciente com epilepsia), lote de 05/12; R6-0388 (critérios de encaminhamento à neurologia no adulto, NT 6/2018 DASIS) e R6-0389 (neurologia pediátrica, NT 8/2024 DASIS), lote de 08/12, classificados em C1 e B17 — três documentos, levada à caixa no item TEMAS-ONDA6-L7 |
-| Cuidados com a pele e feridas | R6-0320 (polihexanida na limpeza de lesões), R6-0322 (ambulatórios de enfermagem em lesões complexas) e R6-0323 (códigos de curativos na APS), lote de 07/12 — três documentos, levada à caixa no item TEMAS-ONDA6-L6 |
 | Doenças raras e genética médica | R6-0348 (critérios de encaminhamento à genética médica), lote de 07/12; R6-0418 (encaminhamento à oncogenética, NT 4/2025 DASIS), lote de 08/12, em C1, B17 e B10 — dois documentos, levada à caixa no item TEMAS-ONDA6-L7 |
-| Imunização e vacinação | R6-0500 (dose única da vacina HPV, NT 16/2024 GRF, em B5, B20 e B12) e R6-0514 (serviços de vacinação extramuros na COVID-19, NT 5/2021 GESES, em E5, B5 e B26), lote de 09/12; a febre amarela (R6-0496, NT 2/2026 SAIS) trata também da vacinação — dois documentos, levada à caixa no item TEMAS-ONDA6-L8 |
 | Doenças reumatológicas e musculoesqueléticas | R6-0438 (critérios de encaminhamento à reumatologia no adulto, NT 20/2018 DASIS, em C1 e B17) e R6-0445 (fisioterapia em ortopedia, traumatologia e reumatologia, NT 8/2021 GESSF, em C1, B17 e B13), lote de 09/12 — dois documentos, levada à caixa no item TEMAS-ONDA6-L8 |
 | Oftalmologia | R6-0201 (acompanhamento de pacientes com estrabismo), lote de 05/12; R6-0328 (teste do reflexo vermelho), lote de 07/12 — dois documentos, levada à caixa no item TEMAS-ONDA6-L6; os protocolos de regulação de cirurgias oftalmológicas de 2019 ficaram em C1 e B17 |
 
@@ -141,3 +141,5 @@ Os nove temas propostos nos lotes noturnos da Onda 6 de 01, 02 e 03/12/2026 com 
 | v2.1 — revisão | 2026-12-04 | Revisão da classificação aberta pela v2.1 (regra 9), no mesmo ato da aprovação, a pedido do Victor: 65 documentos reclassificados (64 com tema novo; a encefalopatia hepática passa a ter B1 como principal; a Portaria SES-DF 632/2025 e a PNAES passam a ter B17 como principal). Por tema novo (total de documentos): B17 32 (notas e protocolos de critérios de encaminhamento e de acesso a consultas especializadas, mais a Portaria SES-DF 632/2025, a PNAES e a Portaria de Consolidação SAES/MS 1/2022), B21 10, B16 9, B22 5, B18 4, B19 4, B23 4, B20 3, B24 3 (inclusive a Portaria de Consolidação GM/MS 5/2017, pelo regulamento técnico de procedimentos hemoterápicos). Os protocolos de regulação de cirurgias e de exames ficam em C1 e B14, sem B17. Ficam sem mudança, pelo limite de quatro temas (regra 1), as Portarias de Consolidação GM/MS 2/2017 (que contém a PNAB, a PNAISP e as políticas da mulher e da pessoa idosa) e 3/2017; a navegação por dispositivo da Biblioteca leva a esses anexos. Nenhum subtema foi retirado |
 | v2.2 | 2026-12-06 | Aprovada por victorarimatea na conversa de 06/12/2026 (itens TEMAS-ONDA6-L4 e TEMAS-ONDA6-L5 da caixa de decisões), conforme a recomendação dos dois itens: B25 Saúde do homem e B26 Doenças infecciosas e transmissíveis, este como um tema só para as propostas de infectologia e antimicrobianos, tuberculose e controle de infecção e resistência antimicrobiana; IST, HIV e hepatites continuam em B20. Ficam abertas, com um documento só, as propostas de violência, pessoa com deficiência, neurologia e oftalmologia |
 | v2.2 — revisão | 2026-12-06 | Revisão da classificação aberta pela v2.2 (regra 9), no mesmo ato da aprovação: 10 documentos reclassificados. **Documentos que sustentam os temas novos (5), com o tema novo como principal:** terapia oral da disfunção erétil (R6-0023) e déficit androgênico do envelhecimento masculino (R6-0233) em B25; cuidado farmacêutico na tuberculose (R6-0035), anfotericina B (R6-0181) e antimicrobianos contra Gram-negativos multirresistentes (R6-0182) em B26. **Busca no acervo pelos termos dos temas novos (5), com o tema novo como outro tema:** câncer de próstata (R6-0210) ganha B25; sepse nas primeiras 6 horas (R6-0060), infecção do trato urinário na gestação (R6-0161), SRAG e bronquiolite no recém-nascido (R6-0466) e doenças respiratórias de crianças na sazonalidade (R6-0273) ganham B26. Ficam sem mudança, pelo limite de quatro temas (regra 1), a nota de enfrentamento à dengue na APS (R6-0279) e o protocolo de acesso ambulatorial em infecções congênitas (R6-0068). Os protocolos de regulação de cirurgia urológica ficam em C1 (atendem homens e mulheres). Nenhum subtema mudou |
+| v2.3 | 2026-12-10 | Aprovada por victorarimatea na conversa de 10/12/2026 (itens TEMAS-ONDA6-L6, TEMAS-ONDA6-L7 e TEMAS-ONDA6-L8 da caixa de decisões): quatro temas novos no eixo B — B27 Saúde da pessoa com deficiência, B28 Neurologia, B29 Cuidados com a pele e feridas e B30 Imunização e vacinação (este com dois documentos, aprovado por escolha do Victor). Ficam abertas Dermatologia, Oftalmologia, Doenças raras e genética médica e Doenças reumatológicas e musculoesqueléticas (dois documentos cada) |
+| v2.3 — revisão | 2026-12-10 | Revisão da classificação aberta pela v2.3 (regra 9), no mesmo ato da aprovação: 19 documentos. **Tema novo como principal (10):** B27 no atendimento odontológico às pessoas com deficiência (R6-0199, sai atenção primária pelo limite de quatro temas), no cateter hidrofílico (R6-0327) e na concessão de órteses, próteses e meios auxiliares de locomoção (R6-0462); B28 no protocolo de epilepsia (R6-0185, sai regulação do acesso e, com ela, o subtema de acesso ambulatorial eletivo); B29 na polihexanida (R6-0320) e nos códigos de curativos na APS (R6-0323); B30 na vacina HPV em dose única (R6-0500) e na vacinação extramuros na COVID-19 (R6-0514). **Tema novo como outro tema (9):** B27 nos critérios de encaminhamento aos CER (R6-0299) e nas três notas de odontologia para pessoas com deficiência (R6-0404, R6-0409, R6-0413); B28 nos critérios de encaminhamento à neurologia no adulto (R6-0388) e na pediátrica (R6-0389) e no protocolo de regulação da fisioterapia em neurologia do adulto; B29 no encaminhamento aos ambulatórios de lesões complexas (R6-0322), no protocolo de prevenção de lesão por pressão e no de regulação da lesão tissular no pé diabético; B30 na febre amarela (R6-0496). Ficam sem mudança, pelo limite de quatro temas: fisioterapia em neurologia infantil (R6-0449), fonoaudiologia na reabilitação infantil (R6-0456), e-SUS Vacinação (R6-0264) e encaminhamento do pé diabético (NT 7/2020 GESAMB) |

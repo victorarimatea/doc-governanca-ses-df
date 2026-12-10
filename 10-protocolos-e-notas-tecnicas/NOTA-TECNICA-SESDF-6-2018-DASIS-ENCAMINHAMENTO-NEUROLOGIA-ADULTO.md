@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-6-2018-DASIS-ENCAMINHAMENTO-NEUROLOGIA-ADU
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/03751636-1880-6507-55a8-57300ab5ea2a"
 data_transcricao: "2026-12-08"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, atencao-primaria-a-saude]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, atencao-primaria-a-saude, neurologia]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

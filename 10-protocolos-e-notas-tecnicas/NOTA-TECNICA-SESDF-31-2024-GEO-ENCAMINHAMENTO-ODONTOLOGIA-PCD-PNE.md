@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-31-2024-GEO-ENCAMINHAMENTO-ODONTOLOGIA-PCD
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/9c634b78-bc19-53d3-879e-86c06c0c139b"
 data_transcricao: "2026-12-08"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal, saude-da-pessoa-com-deficiencia]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

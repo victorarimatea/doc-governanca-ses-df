@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2024-PREVENCAO-LESAO-POR-PRESSAO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/a167ca09-8703-1d10-45aa-c37455a7f07c"
 data_transcricao: "2026-12-02"
 versao_transcricao: "1.0"
-temas: [seguranca-do-paciente, atencao-hospitalar, atencao-domiciliar]
+temas: [seguranca-do-paciente, atencao-hospitalar, atencao-domiciliar, cuidados-com-a-pele-e-feridas]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

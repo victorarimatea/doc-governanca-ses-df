@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-3-2020-GESAMB-CONCESSAO-OPME-AMBULATORIAL-
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/fc908804-37a5-e462-7b13-f657c8da2d99"
 data_transcricao: "2026-12-09"
 versao_transcricao: "1.0"
-temas: [reabilitacao-e-fisioterapia, atencao-ambulatorial-especializada]
+temas: [saude-da-pessoa-com-deficiencia, reabilitacao-e-fisioterapia, atencao-ambulatorial-especializada]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SAIS/COASIS/DASIS/GESAMB"

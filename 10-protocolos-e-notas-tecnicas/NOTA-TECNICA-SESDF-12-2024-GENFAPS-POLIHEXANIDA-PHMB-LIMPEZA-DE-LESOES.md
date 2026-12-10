@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-12-2024-GENFAPS-POLIHEXANIDA-PHMB-LIMPEZA-
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/9b764e90-7076-3a5b-43f9-345fc0acf662"
 data_transcricao: "2026-12-07"
 versao_transcricao: "1.0"
-temas: [atencao-primaria-a-saude, assistencia-farmaceutica, atencao-ambulatorial-especializada]
+temas: [cuidados-com-a-pele-e-feridas, atencao-primaria-a-saude, assistencia-farmaceutica, atencao-ambulatorial-especializada]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SAIS/COASIS/DIENF/GENFAPS"

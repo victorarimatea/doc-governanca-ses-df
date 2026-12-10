@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-8-2020-GENFAPS-CATETER-HIDROFILICO-CATETER
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/6456d3bb-b5b3-1629-7996-e6b852073088"
 data_transcricao: "2026-12-07"
 versao_transcricao: "1.0"
-temas: [atencao-ambulatorial-especializada, assistencia-farmaceutica, atencao-primaria-a-saude]
+temas: [saude-da-pessoa-com-deficiencia, atencao-ambulatorial-especializada, assistencia-farmaceutica, atencao-primaria-a-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SAIS/COASIS/DIENF/GENFAPS"
