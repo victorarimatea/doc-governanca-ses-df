@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-16-2024-GRF-VACINA-HPV-DOSE-UNICA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/e3c19869-9845-2e94-3b8a-5e40b428306a"
 data_transcricao: "2026-12-09"
 versao_transcricao: "1.0"
-temas: [vigilancia-em-saude, ist-hiv-e-hepatites-virais, saude-da-crianca-e-do-adolescente]
+temas: [imunizacao-e-vacinacao, vigilancia-em-saude, ist-hiv-e-hepatites-virais, saude-da-crianca-e-do-adolescente]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SVS/DIVEP/GRF"

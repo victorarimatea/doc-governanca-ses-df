@@ -1,5 +1,5 @@
-versao: '2.2'
-data: '2026-12-06'
+versao: '2.3'
+data: '2026-12-10'
 aprovada_por: victorarimatea
 eixos:
   - codigo: A
@@ -160,6 +160,22 @@ eixos:
         slug: doencas-infecciosas-e-transmissiveis
         nome: Doenças infecciosas e transmissíveis
         descricao: Tuberculose, arboviroses e demais doenças infecciosas e transmissíveis, infecções relacionadas à assistência, uso de antimicrobianos e antifúngicos e resistência antimicrobiana; IST, HIV e hepatites virais ficam em B20
+      - codigo: B27
+        slug: saude-da-pessoa-com-deficiencia
+        nome: Saúde da pessoa com deficiência
+        descricao: 'Cuidado à pessoa com deficiência física, auditiva, visual, intelectual ou múltipla: reabilitação nos CER, órteses, próteses e meios auxiliares de locomoção, odontologia e cuidados específicos'
+      - codigo: B28
+        slug: neurologia
+        nome: Neurologia
+        descricao: Doenças neurológicas do adulto e da criança (epilepsia, cefaleias, doenças neuromusculares e degenerativas) e acesso à neurologia; AVC agudo fica em B2
+      - codigo: B29
+        slug: cuidados-com-a-pele-e-feridas
+        nome: Cuidados com a pele e feridas
+        descricao: 'Prevenção e tratamento de lesões de pele e feridas: lesão por pressão, lesões complexas e pé diabético, curativos e coberturas'
+      - codigo: B30
+        slug: imunizacao-e-vacinacao
+        nome: Imunização e vacinação
+        descricao: Vacinas, calendário e estratégias de vacinação, salas e serviços de vacinação; a vigilância das doenças fica em B5
   - codigo: C
     nome: Acesso e fluxo de pacientes
     temas:

@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-5-2021-GESES-SERVICOS-VACINACAO-EXTRAMUROS
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/7488bef2-db35-510a-0b35-0a82d2b0c3e3"
 data_transcricao: "2026-12-09"
 versao_transcricao: "1.0"
-temas: [funcionamento-e-infraestrutura-de-servicos, vigilancia-em-saude, doencas-infecciosas-e-transmissiveis]
+temas: [imunizacao-e-vacinacao, funcionamento-e-infraestrutura-de-servicos, vigilancia-em-saude, doencas-infecciosas-e-transmissiveis]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SVS/DIVISA/GESES"

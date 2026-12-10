@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-2-2026-SAIS-FEBRE-AMARELA-REDE-ASSISTENCIA
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/sei_193009359_nota_tecnica_2-pdf"
 data_transcricao: "2026-12-09"
 versao_transcricao: "1.0"
-temas: [doencas-infecciosas-e-transmissiveis, vigilancia-em-saude]
+temas: [doencas-infecciosas-e-transmissiveis, vigilancia-em-saude, imunizacao-e-vacinacao]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SEAS/SAIS"

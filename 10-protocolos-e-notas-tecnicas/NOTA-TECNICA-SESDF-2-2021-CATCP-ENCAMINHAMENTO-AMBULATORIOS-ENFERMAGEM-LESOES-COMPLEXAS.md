@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-2-2021-CATCP-ENCAMINHAMENTO-AMBULATORIOS-E
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/cdbcab89-b7d4-7fc3-ac3d-05fa50b66b5c"
 data_transcricao: "2026-12-07"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, atencao-primaria-a-saude]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, atencao-primaria-a-saude, cuidados-com-a-pele-e-feridas]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

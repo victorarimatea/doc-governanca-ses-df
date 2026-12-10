@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2023-ATENDIMENTO-ODONTOLOGICO-PESSOAS-COM-DEF
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-atendimento-odontologico-as-pessoas-com-deficiencia-2-pdf"
 data_transcricao: "2026-12-05"
 versao_transcricao: "1.0"
-temas: [saude-bucal, atencao-ambulatorial-especializada, regulacao-do-acesso, atencao-primaria-a-saude]
+temas: [saude-da-pessoa-com-deficiencia, saude-bucal, atencao-ambulatorial-especializada, regulacao-do-acesso]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

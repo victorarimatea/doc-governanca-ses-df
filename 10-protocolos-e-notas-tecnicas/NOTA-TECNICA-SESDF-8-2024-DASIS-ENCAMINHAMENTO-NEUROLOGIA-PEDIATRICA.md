@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-8-2024-DASIS-ENCAMINHAMENTO-NEUROLOGIA-PED
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/80ffc170-e68d-bbdf-ea6a-cb59202f6c7e"
 data_transcricao: "2026-12-08"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-da-crianca-e-do-adolescente]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-da-crianca-e-do-adolescente, neurologia]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

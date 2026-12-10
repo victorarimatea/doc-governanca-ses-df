@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-10-2023-GESSF-ENCAMINHAMENTO-CER-SAUDE-AUD
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/ba35933f-5111-4fcb-57d2-8f1a3cbaba1e"
 data_transcricao: "2026-12-08"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, reabilitacao-e-fisioterapia]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, reabilitacao-e-fisioterapia, saude-da-pessoa-com-deficiencia]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

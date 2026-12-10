@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-36-2024-GEO-AVALIACAO-ODONTOLOGIA-PCD-ANES
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/46f883ee-ebf8-8ac0-2102-0bf7723d7627"
 data_transcricao: "2026-12-08"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal, saude-da-pessoa-com-deficiencia]
 subtemas: [acesso-ambulatorial-eletivo, acesso-cirurgico-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

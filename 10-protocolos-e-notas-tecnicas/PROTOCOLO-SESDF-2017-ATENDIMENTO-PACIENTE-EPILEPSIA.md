@@ -12,8 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2017-ATENDIMENTO-PACIENTE-EPILEPSIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/aa1ba69c-abd4-b174-ec41-bfede3c6dea5"
 data_transcricao: "2026-12-05"
 versao_transcricao: "1.0"
-temas: [atencao-ambulatorial-especializada, assistencia-farmaceutica, atencao-primaria-a-saude, regulacao-do-acesso]
-subtemas: [acesso-ambulatorial-eletivo]
+temas: [neurologia, atencao-ambulatorial-especializada, assistencia-farmaceutica, atencao-primaria-a-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: protocolo

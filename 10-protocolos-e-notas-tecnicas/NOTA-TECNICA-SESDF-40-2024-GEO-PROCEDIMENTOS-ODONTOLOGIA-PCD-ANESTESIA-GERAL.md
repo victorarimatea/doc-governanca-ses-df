@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-40-2024-GEO-PROCEDIMENTOS-ODONTOLOGIA-PCD-
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/3308d16c-76ed-5cf4-d5ed-9a42becede4e"
 data_transcricao: "2026-12-08"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, saude-bucal, saude-da-pessoa-com-deficiencia]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade
