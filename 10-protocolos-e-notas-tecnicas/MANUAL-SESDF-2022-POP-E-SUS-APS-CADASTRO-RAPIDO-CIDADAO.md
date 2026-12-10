@@ -11,7 +11,7 @@ status_documental: "Vigente — documento sem data, sem prazo de validade e sem 
 arquivo_original: "MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-RAPIDO-CIDADAO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/c69ad207-9294-b05f-6c62-b7d26af4ed6c"
 data_transcricao: "2026-12-07"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [atencao-primaria-a-saude, cadastros-e-sistemas-de-informacao]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -61,6 +61,7 @@ acesso: publico
 - **Imagens:** 9 capturas de tela (p. 3 a 11), todas guardadas em `assets/MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-RAPIDO-CIDADAO/` (`p003-figura-1.png` a `p011-figura-1.png`, 1,6 MB no total), recortadas da página em 150 dpi com os números e setas desenhados por cima; as telas mostram registros de teste ("Criança Teste", "Jose Teste", "Maria Teste"). Abaixo de cada uma, o texto da tela que serve à instrução (títulos, avisos, campos apontados); os dados dos registros de teste não foram transcritos. Nas p. 9 e 10, o texto explicativo da lâmina fica sobre a borda da tela e entra em parte no recorte; ele está transcrito no corpo. Ficaram de fora os elementos decorativos (capa, lâmina 2, megafones das p. 5, 7 e 8 e sinais de alerta das p. 7 e 10).
 - **Fidelidade:** grafias do original mantidas, como "DIGITAR O PREFERENCIALMENTE O NOME", "CNS,DATA" (sem espaço), "REPASSAR A GERÊNCIA", "FOR LOCALIZADO CADASTROS DUPLICADOS" e "VINCULAÇÃO MANUAL A EQUIPE".
 - **Conferência palavra a palavra:** 420 palavras no PDF; na transcrição (sem os marcadores e o texto das figuras), nenhuma faltando e 7 sobrando: os números das etapas (1, 2, 3, 5 e 6 uma vez e 4 duas vezes), desenhados em vetor e lidos na imagem.
+- **Revisão (versão 1.1, 10/12/2026): proteção de dados pessoais (LGPD).** Por decisão do Victor de 10/12/2026 (itens POP-DADOS-L6 e DADOS-CPF-L7), as imagens guardadas foram tarjadas: 5 telas (p. 4 a 8): CNS, datas de nascimento, datas de atualização e telefones dos cadastros de exemplo, inclusive os da base nacional ("Maria Teste"), que mostram CNS definitivo. Os números e datas não foram copiados para nenhum registro. O texto transcrito não mudou, e a conferência palavra a palavra não é afetada (a imagem já saía dela).
 
 ---
 

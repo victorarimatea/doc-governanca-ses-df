@@ -11,7 +11,7 @@ status_documental: "Vigente — aprovado pela Portaria SES-DF nº 594, de 03/07/
 arquivo_original: "MANUAL-SESDF-2026-ORGANIZACAO-ATENCAO-PRIMARIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-de-organizacao-da-atencao-primaria-a-saude-1-pdf"
 data_transcricao: "2026-12-03"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [atencao-primaria-a-saude, regulacao-do-acesso, classificacao-de-risco, cadastros-e-sistemas-de-informacao]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
@@ -64,6 +64,7 @@ acesso: publico
 - **Conferência palavra a palavra:** 32.242 palavras no PDF (sem o rodapé) e na transcrição (sem marcadores, linhas de imagem, texto das figuras e âncoras do Sumário), nenhuma faltando e nenhuma sobrando.
 - **Revisão 1.1 (04/12/2026):** só as Observações mudam (decisão RASTRO-ONDA6-L3, caixa de decisões, aprovada por victorarimatea em 04/12/2026; `backlog-versoes.md` v1.66.0): o método acima remetia ao "relatório do lote" e à cópia em `/tmp/grupo1/`, fora do acervo. O relatório JSON do grupo e a cópia ajustada do extrator usadas em 03/12/2026 não foram guardados (ficavam em `/home/claude/onda6/` e `/tmp/`, apagados no fim da sessão); os ajustes foram reconstituídos a partir do `backlog-versoes.md` (v1.64.0, "Pendências") e das Observações das obras do mesmo grupo, e estão em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`. O texto transcrito e a conferência palavra a palavra não mudam.
 - **Ajustes de extrator usados (grupo 1 de 03/12/2026, reconstituídos em `revisoes/onda6-lotes/2026-12-03/AJUSTES.md`):** os sete descritos no Método acima, numerados de (1) a (7); o (1), espaço U+200B como espaço, entrou no extrator do repositório na v1.64.0, e o (5) entrou em parte na v1.66.0 (linha que começa por minúscula continua o parágrafo na quebra de página).
+- **Revisão (versão 1.2, 10/12/2026): proteção de dados pessoais (LGPD).** Por decisão do Victor de 10/12/2026 (itens POP-DADOS-L6 e DADOS-CPF-L7), as imagens guardadas foram tarjadas: 2 telas (p. 24 e 25): telefones dos cidadãos dos exemplos de agenda e de lista de espera. Os números e datas não foram copiados para nenhum registro. O texto transcrito não mudou, e a conferência palavra a palavra não é afetada (a imagem já saía dela).
 
 ---
 

@@ -93,6 +93,36 @@ def _resumo(rotulo, linhas):
     return f'{rotulo}: {len(linhas)} (linhas {mostra})'
 
 
+def _cpf_valido(d):
+    if len(d) != 11 or len(set(d)) == 1:
+        return False
+    for k in (9, 10):
+        r = (sum(int(d[i]) * (k + 1 - i) for i in range(k)) * 10) % 11 % 10
+        if r != int(d[k]):
+            return False
+    return True
+
+
+def _cns_valido(d):
+    return len(d) == 15 and d[0] in '12789' and sum(int(c) * (15 - i) for i, c in enumerate(d)) % 11 == 0
+
+
+CPF_RE = re.compile(r'(?<![\d.])(\d{3})\.?(\d{3})\.?(\d{3})-?(\d{2})(?!\d)')
+CNS_RE = re.compile(r'(?<!\d)(\d{3}\s?\d{4}\s?\d{4}\s?\d{4})(?!\d)')
+
+
+def checar_dados_pessoais(txt):
+    """Aviso de CPF ou CNS com dígito verificador válido no Conteúdo (LGPD, decisão de 10/12/2026).
+    Número de registro na ANVISA pode passar no teste do CPF: confira e, se for dado pessoal, troque por [número omitido]."""
+    c, off = corpo(txt)
+    linhas = []
+    for i, l in enumerate(c.split('\n')):
+        if any(_cpf_valido(''.join(m.groups())) for m in CPF_RE.finditer(l)) or \
+           any(_cns_valido(re.sub(r'\s', '', m.group(1))) for m in CNS_RE.finditer(l)):
+            linhas.append(off + i + 1)
+    return [_resumo('possível CPF ou CNS (dígito verificador válido); dado pessoal não entra no acervo (LGPD)', linhas)] if linhas else []
+
+
 def checar_corpo(txt):
     """Erros e avisos do Conteúdo: marcadores como texto, ligaduras, parágrafos partidos."""
     c, off = corpo(txt)
@@ -122,6 +152,7 @@ def checar_corpo(txt):
         erros.append(_resumo('ligadura sem caractere (Ɵ, Ʃ, İ, ﬁ, ﬂ)', lig))
     if part:
         avisos.append(_resumo('possível parágrafo partido (sem pontuação final, seguinte em minúscula)', part))
+    avisos += checar_dados_pessoais(txt)
     return erros, avisos
 
 

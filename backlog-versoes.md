@@ -4,8 +4,8 @@
 
 ## v1.77.0 — 2026-12-10
 
-**Tipo de alteração:** skill de transcrição v1.17 salva e v1.18 proposta; taxonomia v2.3 (quatro temas novos); situação de vigência `suspensa`; decisão sobre notas técnicas com protocolo posterior
-**Autorizado por:** victorarimatea, na conversa de 10/12/2026 (itens SKILL-1-17, SUSPENSA-CFM, TEMAS-ONDA6-L6, TEMAS-ONDA6-L7, TEMAS-ONDA6-L8 e VIG-ONDA6-L6 da caixa de decisões)
+**Tipo de alteração:** skill de transcrição v1.17 salva e v1.18 e v1.19 propostas; taxonomia v2.3 (quatro temas novos); situação de vigência `suspensa`; decisão sobre notas técnicas com protocolo posterior; proteção de dados pessoais (LGPD)
+**Autorizado por:** victorarimatea, na conversa de 10/12/2026 (itens SKILL-1-17, SUSPENSA-CFM, TEMAS-ONDA6-L6, TEMAS-ONDA6-L7, TEMAS-ONDA6-L8, VIG-ONDA6-L6, POP-DADOS-L6 e DADOS-CPF-L7 da caixa de decisões); na LGPD, depois do alerta sobre a primeira resposta ("transcrever tudo"), o Victor pediu "uma correção para ficarmos mais alinhados à luz da LGPD"
 **Status:** ativo
 **Exposição de motivos:** a conta continuava com a skill v1.15, e as pendências de taxonomia e de vigência acumuladas desde 06/12 seguiam reservadas ao Victor. Ele pediu para atualizar a skill pelo celular e decidiu as pendências na mesma conversa.
 
@@ -14,14 +14,15 @@
 - **Skill v1.18 proposta (cartão mostrado ao Victor):** itens 4 (normalização de listas, ligaduras e parágrafos partidos) e 5 (rastro de extrator ajustado) do SKILL-1-13, que faltaram na v1.17; situação `suspensa`; busca de normas do CFM como fonte de vigência e continuação do parágrafo na troca de página nos PDFs do CFM (SUSPENSA-CFM). Os lotes não foram afetados pela falta dos itens 4 e 5, que já estavam em `ferramentas/ONDA6-INSTRUCOES-AGENTE.md`.
 - **Taxonomia v2.3 (TEMAS-ONDA6-L6, L7 e L8):** B27 Saúde da pessoa com deficiência, B28 Neurologia, B29 Cuidados com a pele e feridas e B30 Imunização e vacinação em `taxonomia-temas.yml` e `TAXONOMIA.md`; revisão da classificação (regra 9) em 19 documentos, 10 com o tema novo como principal e 9 como outro tema, descrita no histórico da `TAXONOMIA.md`; quatro documentos ficam sem mudança pelo limite de quatro temas (R6-0449, R6-0456, R6-0264 e a NT 7/2020 GESAMB). No protocolo de epilepsia (R6-0185), sai `regulacao-do-acesso` e, com ele, o subtema de acesso ambulatorial eletivo (C1.2 passa de 133 a 132). Distribuição recontada sobre 544 arquivos; `README.md` (v2.3, 55 temas); orientação aos agentes em `ONDA6-INSTRUCOES-AGENTE.md`. Os documentos não mudam de versão (campo analítico).
 - **Situação `suspensa` (SUSPENSA-CFM):** `CONCEITOS.md` v1.3, §1; Res. CFM nº 2.382/2024 passa a `suspensa` (versão 1.2, com a linha "Revisão" nas Observações e a versão no `REVISAO-CONTROLE.md`).
+- **Proteção de dados pessoais (POP-DADOS-L6 e DADOS-CPF-L7):** dado pessoal não entra no acervo, mesmo quando o documento-fonte o publica. Regra nas instruções dos agentes (`ONDA6-INSTRUCOES-AGENTE.md`) e na skill v1.19 (cartão mostrado ao Victor). As omissões já feitas ficam (CPF de 7 médicos na NT 4/2022 GEDIAG; telas com dados de usuários reais do R6-0281 e do R6-0501, não guardadas). Varredura do acervo: no texto dos 544 documentos, nenhum CPF ou CNS com dígito verificador válido (quatro acertos falsos, o registro ANVISA nº 80274190001 na NT 1/2022 DUAEC); nas 1.281 imagens guardadas, por OCR, 11 telas tarjadas em quatro documentos, que sobem de versão com a linha "Revisão" nas Observações: cadastro rápido do cidadão (5 telas: CNS, datas de nascimento e de atualização e telefones, inclusive CNS definitivo de registros da base nacional), cadastro individual (3 telas: CNS e datas de nascimento de cadastros de teste), cadastro domiciliar e territorial (1 tela: CEP e complemento dos domicílios) e Manual de Organização da APS 2026 (2 telas: telefones). Os valores não foram copiados para nenhum registro. `ferramentas/onda6_consolidar.py` passa a avisar CPF ou CNS com dígito verificador válido no Conteúdo (`checar_dados_pessoais`).
 - **Notas técnicas com protocolo posterior do mesmo assunto (VIG-ONDA6-L6):** por decisão do Victor, a NT 1/2024 GEDIAG (PET-CT, R6-0344) e a NT 6/2025 GEDIAG (cintilografia, R6-0345) continuam `vigente`, com o protocolo de 2025 já citado no `status_documental`; R6-0318 continua `exaurida`; R6-0280 e R6-0289 continuam `vigente`. Regra registrada para os próximos lotes em `ONDA6-INSTRUCOES-AGENTE.md`.
 
 ### Checagens
 - YAML lido sem erro nos 544 documentos; `temas` só da taxonomia v2.3, no máximo quatro; subtemas dentro dos temas; todo `alvo` aponta para arquivo existente ou é `null`. Totais de `INDICE.md` e `REVISAO-CONTROLE.md` inalterados (544). `python3 ferramentas/hierarquia.py`: 544 documentos. `python3 ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos conferidos. Nenhum arquivo apagado.
 
 ### Pendências
-- Dados pessoais (POP-DADOS-L6 e DADOS-CPF-L7): o Victor escolheu "transcrever tudo"; antes de pôr CPF, CNS e dados de usuários num repositório público, a confirmação foi pedida a ele na conversa (os itens seguem pendentes, sem aplicação por prazo).
-- Salvar a skill v1.18 (cartão mostrado na conversa de 10/12/2026).
+- Histórico do Git: as versões anteriores das 11 telas continuam no histórico público do repositório. Tirá-las exige reescrever o histórico e forçar o envio, o que só o Victor pode decidir.
+- Salvar a skill v1.19 (cartão mostrado na conversa de 10/12/2026); a v1.18 já foi salva.
 - Biblioteca SES-DF: conferir se a página mostra a situação `suspensa` e os quatro temas novos com rótulo legível.
 
 ---

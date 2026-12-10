@@ -11,7 +11,7 @@ status_documental: "Vigente — documento sem data, sem prazo de validade e sem 
 arquivo_original: "MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-INDIVIDUAL.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/379c401d-978d-eba3-98a4-89e7efc3512d"
 data_transcricao: "2026-12-07"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [atencao-primaria-a-saude, cadastros-e-sistemas-de-informacao]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -61,6 +61,7 @@ acesso: publico
 - **Imagens:** 9 capturas de tela (p. 3 a 11), todas guardadas em `assets/MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-INDIVIDUAL/` (`p003-figura-1.png` a `p011-figura-1.png`, 0,9 MB no total), recortadas da página em 150 dpi com os números e destaques desenhados por cima; as telas mostram só registros de teste ("PACIENTE TESTE", "TESTE TESTE TESTE"). Abaixo de cada uma, o texto da tela apontado pelas etapas; os dados de teste preenchidos não foram transcritos. **Leitura visual pendente (Trilha I):** p. 10, quadro "Questionário autorreferido de condições / situações de saúde" (cerca de 40 perguntas e opções). Ficaram de fora os elementos decorativos (capa, lâmina 2, megafones das p. 4 e 9 e sinais de visto da p. 9). Na p. 5, o número 8 fica parcialmente fora do recorte, junto ao botão "Adicionar".
 - **Fidelidade:** grafias do original mantidas, como "SERÁ LOCALIZADO TODOS OS CADASTROS", "MICROAREA", "NUMERO", "PERTENCE A EQUIPE" e "VERIFICAR TODOS OS DADOS PREENCHIDOS AUTOMATICAMENTE ESTÃO CORRETOS".
 - **Conferência palavra a palavra:** 507 palavras no PDF; na transcrição (sem os marcadores e o texto das figuras), nenhuma faltando e 16 sobrando: os números das etapas (1 a 8, duas vezes cada), desenhados em vetor e lidos na imagem.
+- **Revisão (versão 1.1, 10/12/2026): proteção de dados pessoais (LGPD).** Por decisão do Victor de 10/12/2026 (itens POP-DADOS-L6 e DADOS-CPF-L7), as imagens guardadas foram tarjadas: 3 telas (p. 5, 8 e 9): CNS e datas de nascimento dos cadastros de teste. Os números e datas não foram copiados para nenhum registro. O texto transcrito não mudou, e a conferência palavra a palavra não é afetada (a imagem já saía dela).
 
 ---
 

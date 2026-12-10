@@ -11,7 +11,7 @@ status_documental: "Vigente — documento sem data, sem prazo de validade e sem 
 arquivo_original: "MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-DOMICILIAR-TERRITORIAL.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/79d0c5da-77b2-f219-619d-dd7bef100283"
 data_transcricao: "2026-12-07"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [atencao-primaria-a-saude, cadastros-e-sistemas-de-informacao]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -61,6 +61,7 @@ acesso: publico
 - **Imagens:** 5 capturas de tela. Guardada 1 (p. 3, tela "Ficha de cadastro domiciliar e territorial" com as etapas 1 a 6 sobrepostas), recortada da página em 150 dpi com os números desenhados por cima (`assets/MANUAL-SESDF-2022-POP-E-SUS-APS-CADASTRO-DOMICILIAR-TERRITORIAL/p003-figura-1.png`, 333 KB), com o texto da tela apontado pelas etapas transcrito abaixo dela; as linhas da lista de domicílios da tela (datas, complementos, CEP, bairros) não foram transcritas. **As outras 4 capturas (p. 4 a 7) não foram guardadas:** mostram dados pessoais de um usuário (CPF com dígitos verificadores válidos, data de nascimento, endereço, telefone) e o CNS de um profissional, só em parte ocultados pelos autores na p. 5. Ficam como marcador, com a descrição da tela e dos campos apontados, sem os dados; a guarda depende de decisão do Victor (levada à caixa de decisões). Ficaram de fora também os elementos decorativos da capa e da lâmina 2.
 - **Fidelidade:** grafias do original mantidas, como "CICLAR NO BOTÃO", "CADASTADO", "DETINADO", "IDETIFICAÇÃO", "INFORMAQUE", "INDIVIDUO", "DOMÍCILIO", "NESTE CAMPOS" e "ESTAR NO MESMO DOMICÍLIO".
 - **Conferência palavra a palavra:** 361 palavras no PDF; na transcrição (sem os marcadores e o texto da figura), nenhuma faltando e 16 sobrando: os números das etapas (1 a 8, duas vezes cada), desenhados em vetor e lidos na imagem.
+- **Revisão (versão 1.1, 10/12/2026): proteção de dados pessoais (LGPD).** Por decisão do Victor de 10/12/2026 (itens POP-DADOS-L6 e DADOS-CPF-L7), as imagens guardadas foram tarjadas: 1 tela (p. 3): colunas de CEP e complemento da lista de domicílios. Os números e datas não foram copiados para nenhum registro. O texto transcrito não mudou, e a conferência palavra a palavra não é afetada (a imagem já saía dela).
 
 ---
 
