@@ -1,0 +1,225 @@
+[
+ {
+  "id": "R6-0694",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-11-2024-GEVIST-INTENSIFICACAO-VIGILANCIA-MPOX.md",
+  "titulo_curto": "Nota Informativa 11/2024 GEVIST — intensificação da vigilância de casos de mpox",
+  "linhas": 173,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 65365,
+  "pdf_sha256": "1155512abad017174fa94c2db834af8b9eae28e8caa751a8157fa29d63e4c5ee",
+  "palavras_pdf": 1297,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "onda6_sei_g6_wk.py: cópia sem mudança do onda6_sei_g5_wk.py do grupo 5 (mesmo lote), que tira o rodapé do SEI '<documento> (<nº SEI>) SEI <processo> / pg. N' dos PDFs exportados pelo SEI (wkhtmltopdf, PDFium) e lê o texto sem o corte na borda da página",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/onda6_sei_g6_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "g6_ligaduras.py: script auxiliar novo que troca as ligaduras da Calibri gravadas pelo SEI como algarismo ou letra (R6-0694: '3' = ti, 'F' = tí; R6-0680: '2' e '1' = ti), só entre letras minúsculas ou no começo da palavra quando o resultado está no dicionário português, nunca em endereços nem em códigos com maiúsculas; aplicado ao .md e, na conferência, ao texto do PDF",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/g6_ligaduras.py",
+    "base": ""
+   },
+   {
+    "descricao": "g6_conferir.py: cópia do g5_conferir.py do grupo 5 (rotina de revisão, não extrator) com duas opções novas: --mapa aplica ao texto do PDF a troca de ligaduras do g6_ligaduras.py, e --hifen-condicional retira do PDF o U+00AD e junta as partes da palavra, como no .md",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/g6_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Seções 1. a 5. (negrito) marcadas com ### (D11); rótulo 'ASSUNTO:' em negrito.",
+   "Nota informativa nomeada NOTA-INFORMATIVA-SESDF-11-2024-GEVIST-..., espécie nota-tecnica, como as notas informativas já no acervo.",
+   "Vigência 'vigente' (sem prazo declarado, sem revogação); a NI 6/2026 da mesma gerência trata de outro assunto e não a cita.",
+   "Sem relações: o texto não cita ato normativo como base."
+  ],
+  "erros": [
+   "Extrator (onda6_sei.py e cópia do grupo 5): ligaduras 'ti'/'tí' da Calibri gravadas como '3' e 'F' (29 trocas) — resolvidas com g6_ligaduras.py, mesma troca no PDF na conferência.",
+   "Extrator: número da nota e data numa linha só e seis parágrafos partidos numa troca de linha (itens 1.1, 2.1, 2.2, 2.3 e 4.1) — corrigidos à mão.",
+   "O onda6_sei.py do repositório não retira o rodapé '/ pg. N' do SEI exportado (PDFium); usada a cópia do grupo 5."
+  ],
+  "inconsistencias": [
+   "Metadados do PDF (PDFium, 04/09/2024) posteriores às assinaturas (27 e 28/08/2024).",
+   "'a OMS declara , mais uma vez', 'à junho de 2024', 'precedido ou não de febre' — mantidos."
+  ]
+ },
+ {
+  "id": "R6-0693",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-6-2026-GEVIST-PREVENCAO-MPOX-FESTAS-E-EVENTOS.md",
+  "titulo_curto": "Nota Informativa 6/2026 GEVIST — prevenção da mpox em festas e eventos",
+  "linhas": 217,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 68323,
+  "pdf_sha256": "ee7476b3e8389b4fb19b04e2de4e4207d89b1148ceb8441133b742a675dc9e99",
+  "palavras_pdf": 1918,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "onda6_sei_g6_wk.py: cópia sem mudança do onda6_sei_g5_wk.py do grupo 5 (mesmo lote), que tira o rodapé do SEI '<documento> (<nº SEI>) SEI <processo> / pg. N' dos PDFs exportados pelo SEI (wkhtmltopdf, PDFium) e lê o texto sem o corte na borda da página",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/onda6_sei_g6_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "g6_conferir.py: cópia do g5_conferir.py do grupo 5 (rotina de revisão, não extrator) com duas opções novas: --mapa aplica ao texto do PDF a troca de ligaduras do g6_ligaduras.py, e --hifen-condicional retira do PDF o U+00AD e junta as partes da palavra, como no .md",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/g6_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Seções 1. a 6., sem negrito no original, marcadas com ### só para navegação (D11), registrado nas Observações.",
+   "Relações fundamenta-se-em: Portaria SES-DF nº 88/2024 (não está no acervo, alvo null) e Lei Distrital nº 5.321/2014, art. 7º (LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF), citadas como base das exigências e da atuação da Vigilância Sanitária.",
+   "Vigência 'vigente', sem prazo declarado; não cita nem revoga a NI 11/2024."
+  ],
+  "erros": [
+   "Extrator: número da nota e data numa linha só — separados à mão."
+  ],
+  "inconsistencias": [
+   "Nota datada de 18/11/2026, assinaturas de 19 a 23/11/2026.",
+   "'Gerência de Serviço de Saúde – GESES' (item 6.3) × cargo 'Gerente de Serviços de Saúde' na assinatura; 'após o Evento'; 'nº 5.321/2014 )' — mantidos."
+  ]
+ },
+ {
+  "id": "R6-0680",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-3-2021-GCBAF-FLUXO-OSELTAMIVIR-ZANAMIVIR-INFLUENZA.md",
+  "titulo_curto": "Nota Informativa 3/2021 GCBAF — fluxo de oseltamivir e zanamivir (influenza)",
+  "linhas": 222,
+  "temas": [
+   "assistencia-farmaceutica",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 77203,
+  "pdf_sha256": "7e210fcebdb6b4b114364d7785451506530d5433d6149dcff5f291137165f88d",
+  "palavras_pdf": 1906,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "onda6_sei_g6_wk.py: cópia sem mudança do onda6_sei_g5_wk.py do grupo 5 (mesmo lote), que tira o rodapé do SEI '<documento> (<nº SEI>) SEI <processo> / pg. N' dos PDFs exportados pelo SEI (wkhtmltopdf, PDFium) e lê o texto sem o corte na borda da página",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/onda6_sei_g6_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "g6_ligaduras.py: script auxiliar novo que troca as ligaduras da Calibri gravadas pelo SEI como algarismo ou letra (R6-0694: '3' = ti, 'F' = tí; R6-0680: '2' e '1' = ti), só entre letras minúsculas ou no começo da palavra quando o resultado está no dicionário português, nunca em endereços nem em códigos com maiúsculas; aplicado ao .md e, na conferência, ao texto do PDF",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/g6_ligaduras.py",
+    "base": ""
+   },
+   {
+    "descricao": "g6_conferir.py: cópia do g5_conferir.py do grupo 5 (rotina de revisão, não extrator) com duas opções novas: --mapa aplica ao texto do PDF a troca de ligaduras do g6_ligaduras.py, e --hifen-condicional retira do PDF o U+00AD e junta as partes da palavra, como no .md",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/g6_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Documento da DIASF/SES-DF (fluxo distrital), não do MS: transcrito.",
+   "Quadro 'ATENÇÃO!' (caixa de uma célula) transcrito como dois parágrafos; Tabela 1 pela grade desenhada.",
+   "Negritos do original repostos; itálico e sublinhado não reproduzidos (registrado).",
+   "Endereços dos links (protocolo de influenza, unidades de referência, Parecer Técnico 199/2020) só nas Observações.",
+   "Data de publicação = data do documento (17/02/2021): o PDF não tem assinatura eletrônica; sem relações (a Portaria nº 250/2014 só aparece nas referências).",
+   "E-mail do item 5 é o contato da gerência (institucional), mantido."
+  ],
+  "erros": [
+   "Extrator: ligadura 'ti' da Calibri gravada como '2' (texto comum) e '1' (negrito) — 31 trocas com g6_ligaduras.py.",
+   "Extrator: número da nota e data numa linha só; referência da Portaria nº 250/2014 colada à da OMS — separadas à mão."
+  ],
+  "inconsistencias": [
+   "Documento de 17/02/2021 sem assinatura eletrônica; PDF exportado em 25/02/2021.",
+   "Tabela 1 fala em 'comprimidos' para cápsulas; 'INALAÇAO'; referência de 2017 datada de 2018 — mantidos."
+  ]
+ },
+ {
+  "id": "R6-0559",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/MANUAL-SESDF-2024-PRESCRICAO-MIP-ATENCAO-PRIMARIA.md",
+  "titulo_curto": "Guia orientativo para prescrição de MIP na APS (SES/SULOG/DIASF, 2024)",
+  "linhas": 2415,
+  "temas": [
+   "prescricao-e-receituario",
+   "assistencia-farmaceutica",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1198536,
+  "pdf_sha256": "ee48230a5f5e86613177cc1bf5c5a30367fb19e1d8cda4ba74294f92de5b4b7f",
+  "palavras_pdf": 14523,
+  "faltando": 4,
+  "sobrando": 6,
+  "explicacao_diferencas": "Sobrando 'Item', 'Página', 'PDF' (cabeçalho editorial do sumário, D3); 'minuto' (sobrando) = 'mi' + número da página '71' + 'nuto' no PDF (palavra hifenizada entre as páginas 70 e 71; faltando 'mi71' e 'nuto'); chamadas de nota do guaco gravadas como algarismo comum em corpo menor ('anos1', '1A', faltando) ficaram sobrescritas ('anos¹', '¹A', sobrando). PDF contado sem números de página, sem a camada de texto escondida da capa e as linhas sem Unicode, com os 211 hífens condicionais retirados; o título da capa lido na imagem fica fora da conferência.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "g6_guia_mip.py: extrator novo para o PDF do InDesign do Guia de MIPs: texto na ordem do conteúdo dentro da linha (desfaz as letras deslocadas nas células), hífen condicional retirado, tabelas pela grade de traços escuros com células mescladas (inclusive as de uma linha só que o find_tables não acha), parágrafos pelo espaço típico da página, níveis de lista pelo recuo, títulos pelo corpo de 30 pt e pela numeração em maiúsculas, tabela continuada entre páginas unida e tabelas empilhadas de três colunas voltando a duas",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/g6_guia_mip.py",
+    "base": ""
+   },
+   {
+    "descricao": "g6_conferir.py: cópia do g5_conferir.py do grupo 5 (rotina de revisão, não extrator) com duas opções novas: --mapa aplica ao texto do PDF a troca de ligaduras do g6_ligaduras.py, e --hifen-condicional retira do PDF o U+00AD e junta as partes da palavra, como no .md",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/g6_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "R6-0559-capa-oculta.txt: lista das linhas da camada de texto escondida da capa do R6-0559 (texto preto sob as molduras e branco sob os logotipos), descontadas do PDF na conferência palavra a palavra (--descontar)",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/R6-0559-capa-oculta.txt",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Guia orientativo → espécie manual, nome MANUAL-SESDF-2024-PRESCRICAO-MIP-ATENCAO-PRIMARIA (ano da 1ª edição; PDF de 16/07/2024).",
+   "Ligação com a NT 3/2024 COAPS (10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2024-COAPS-PRESCRICAO-MEDICAMENTOS-ISENTOS-DE-PRESCRICAO-APS.md): o item 2.1.6 da nota cita este guia como 'material complementar' (documento SEI 146090915, o mesmo do manifesto); o guia não cita a nota. Nenhum tipo de relação do acervo cabe ('material complementar de'); a ligação ficou no status_documental e nas Observações, sem entrada em relacoes. Sugestão à coordenadora: anotar na NT 3/2024 (Observações) que o guia está no acervo, e avaliar se a taxonomia de relações deve ganhar um tipo para material complementar.",
+   "Relações fundamenta-se-em: Lei nº 7.498/1986 (LEI-FEDERAL-7498-1986-EXERCICIO-DA-ENFERMAGEM) e IN ANVISA nº 120/2022 (alvo null), citadas na Apresentação como amparo.",
+   "Extrator novo (g6_guia_mip.py) em vez do onda6_word.py: lê na ordem do conteúdo (fim das letras deslocadas), retira os hífens condicionais e lê as 20 tabelas pela grade de traços; com ele a conferência caiu de 44 faltando/62 sobrando (teste do grupo 2) para 4/6, todas explicadas.",
+   "Títulos: ### para sumário, apresentação, os 20 medicamentos e referências; #### para as seções numeradas; ##### para 3.1 Protocolo(s) SES. Numeração do original mantida (Confrei '1. ESQUEMA', Dexclorfeniramina com seções até 16).",
+   "Tabelas: faixas 'Crianças'/'Adultos' como linhas com a segunda célula vazia; primeira linha como cabeçalho Markdown; notas de rodapé de dentro da tabela como linha; dipirona (pp. 27–28) unida; sulfato ferroso (duas tabelas empilhadas com divisas diferentes) com duas colunas. Cada tabela conferida contra a imagem da página; doses vêm da camada de texto, sem redigitação.",
+   "Capa: camada de texto escondida (preta sob as molduras; branca sob os logotipos) fora do corpo e da conferência; título visível, em fonte sem Unicode, lido na imagem e transcrito como texto da figura. Contracapa só com marcador.",
+   "Onde a justificação cola palavras na imagem ('vezes/diaconforme', 'dosemáxima', 'casoseja'), ficou a camada de texto, que tem o espaço.",
+   "O guia tem 20 medicamentos (o pedido e o diagnóstico anterior falavam em 21; o sumário tem 22 itens contando Apresentação e Referências).",
+   "Status 'Conversão Revisada' (título da capa por leitura visual e correções manuais)."
+  ],
+  "erros": [
+   "Diagnóstico do grupo 2 confirmado: onda6_word.py ordena os caracteres por x e desloca o espaço nas células ('casos eja', 'D ose'); find_tables não acha as tabelas de uma linha (babosa, cloreto de sódio, confrei, neomicina); 'Protocolos SES' e seções com dois-pontos não viravam título — resolvidos no g6_guia_mip.py.",
+   "Primeira versão do script tomou sublinhados ('Uso tópico', 'Uso intravaginal', miconazol p. 53) como grade e engoliu as seções 7 e 8 na tabela — corrigido (traço horizontal fora da altura dos verticais não conta).",
+   "Regra testada e desligada: quebra na célula por maiúscula depois de linha sem pontuação (falsos positivos 'SES.', 'Sistêmica', 'Reiter'); o único caso real (loratadina, 'Dose diária máxima de 10 mg') foi marcado à mão.",
+   "Continuação de item de lista depois de ponto ('Suspender em caso de suspeita;', paracetamol) abria parágrafo — corrigido pelo alinhamento ao texto do item.",
+   "Referências 10 e 13 ('Disponível em:' em linha própria) e endereço 'https://online.lexi.com' partido — juntados à mão."
+  ],
+  "inconsistencias": [
+   "Babosa (Aloe vera) lista os códigos SES 33420 e 33419 de cordia verbenacea (erva baleeira), os mesmos da seção Erva baleeira.",
+   "Título 'BABOSA (Aloe Vera)' × sumário '(Aloe vera)'.",
+   "Confrei: esquema numerado '1.'; Dexclorfeniramina: item 11 com o título repetido 'ASPECTOS FARMACOCINÉTICOS…' e texto de conservação.",
+   "Lactulose com grupo farmacológico 'Antifúngicos para uso tópico'; Cetoconazol (item 13) repete texto do butilbrometo; Erva baleeira (item 13) fala do confrei; Guaco com faixa 'Processos inflamatórios localizados'.",
+   "Apresentação cita a IN nº 120/2022 como lista de MIPs; a NT 3/2024 COAPS cita a IN nº 285/2024.",
+   "Número SEI 146090915 vem do manifesto e da NT 3/2024; não aparece no PDF.",
+   "Itens fundidos nas listas da dipirona e erros de digitação ('Fluxogram', 'SES- DF', 'terceiro semestre', 'topenilalanina', 'www.www.dynamed.com') — mantidos."
+  ]
+ }
+]

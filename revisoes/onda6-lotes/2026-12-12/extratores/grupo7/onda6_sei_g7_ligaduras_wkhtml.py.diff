@@ -1,0 +1,52 @@
+--- ferramentas/onda6_sei.py
++++ grupo7/onda6_sei_g7_ligaduras_wkhtml.py
+@@ -74,11 +74,39 @@
+     return bool(paras) and prev is not None and ln['y0'] < prev['y1'] - 1 and ln['x0'] > prev['x1'] and re.fullmatch(r'\d+(\.\d+)*\.', paras[-1]['text'].strip()) is not None
+ 
+ 
++# (grupo7, lote 2026-12-12) PDF do SEI exportado pelo wkhtmltopdf com Calibri: as ligaduras
++# "ti", "tí", "ft" e "fí" saem no texto como "F", "G", "W" e "`" (ToUnicode errado da fonte).
++# A ligadura se reconhece pela largura do glifo (em unidades do corpo da fonte): "F" legítimo
++# tem 0,456 e a ligadura "ti" 0,553; "G" legítimo 0,626-0,632 e "tí" 0,553; "W" legítimo 0,883
++# e "ft" 0,611; "`" não aparece no texto como acento grave. Na Calibri itálica, a ligadura "ti"
++# sai como o caractere de controle U+0015.
++def lig_wk(ch, w):
++    if ch == '\x15': return 'ti'
++    if ch == 'F' and 0.52 <= w <= 0.58: return 'ti'
++    if ch == 'G' and 0.52 <= w <= 0.58: return 'tí'
++    if ch == 'W' and 0.58 <= w <= 0.64: return 'ft'
++    if ch == '`': return 'fí'
++    return ch
++
++
++def span_text_wk(s):
++    return ''.join(lig_wk(c['c'], (c['bbox'][2] - c['bbox'][0]) / s['size']) for c in s['chars'])
++
++
++def page_text_wk(page):
++    out = []
++    for b in page.get_text('rawdict')['blocks']:
++        for l in b.get('lines', []):
++            out.append(''.join(span_text_wk(s) for s in l['spans']))
++    return '\n'.join(out)
++
++
+ def visual_lines(page):
+     spans = []
+-    for b in page.get_text('dict')['blocks']:
++    for b in page.get_text('rawdict')['blocks']:
+         for l in b.get('lines', []):
+             for s in l['spans']:
++                s['text'] = span_text_wk(s)
+                 if s['text'].strip() or s['text'] == '\xa0':
+                     spans.append(s)
+     spans.sort(key=lambda s: (round(s['bbox'][1]), s['bbox'][0]))
+@@ -229,7 +257,7 @@
+ 
+ def conferir(doc, md):
+     # normalização dos dois lados (v1.66.0): ligaduras desfeitas e "o" marcador descontado
+-    pdf_txt = nfc(' '.join(p.get_text() for p in doc).translate(LIGADURAS))
++    pdf_txt = nfc(' '.join(page_text_wk(p) for p in doc).translate(LIGADURAS))
+     plain = re.sub(r'^#+ |^\s*- ', '', md, flags=re.M)
+     a, b = words(pdf_txt) - words(nfc(' '.join(REMOVED).translate(LIGADURAS))), words(plain)
+     a['o'] -= MARCADORES_O[0]

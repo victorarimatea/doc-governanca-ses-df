@@ -1,0 +1,784 @@
+[
+ {
+  "id": "R6-0665",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-1-2025-GEVIST-REGISTRO-TESTES-RAPIDOS-HEPATITES-B-C-ESUS.md",
+  "titulo_curto": "Nota Informativa nº 1/2025 GEVIST — registro de testes rápidos de hepatites B e C no e-SUS",
+  "linhas": 234,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "atencao-primaria-a-saude",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 380608,
+  "pdf_sha256": "edd640ebc3d8e70276c34972fa35e57673e208d3151f3c2a60fbdebc7d23a8a3",
+  "palavras_pdf": 811,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 5,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Nota Informativa tratada como especie nota-tecnica e nome NOTA-INFORMATIVA-SESDF-…, como as notas informativas já no acervo.",
+   "Cinco telas do PEC e-SUS APS guardadas (sem dado de cidadão; só datas e resultado de exame de teste) com texto transcrito por leitura visual; texto alternativo das imagens editorial (o documento não tem legendas).",
+   "Itens 1.1 a 1.3 mantidos como parágrafos numerados, sem título Markdown (rótulo em negrito seguido de texto)."
+  ],
+  "erros": [
+   "Extrator juntou número da nota e data na mesma linha; separados à mão."
+  ],
+  "inconsistencias": [
+   "Texto diz 'Gerência de Vigilância das Infecções Sexualmente Transmissíveis' e o cabeçalho 'de Infecções'; 'regente' por 'reagente' no item 1.2 (mantidos)."
+  ]
+ },
+ {
+  "id": "R6-0666",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-4-2024-GEVIST-NOTIFICACAO-GESTANTE-CRIANCA-EXPOSTA-HEPATITES-VIRAIS.md",
+  "titulo_curto": "Nota Informativa nº 4/2024 GEVIST — notificação de gestante com hepatites virais e criança exposta",
+  "linhas": 183,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "vigilancia-em-saude",
+   "atencao-materna-e-infantil"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 148422,
+  "pdf_sha256": "7947dd16230a77d52ed91cba239131a965043fdaa777abf6d8855a632f032c7c",
+  "palavras_pdf": 858,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Relação fundamenta-se-em com a Portaria SES-DF nº 508/2023 (Lista de Notificação Compulsória do DF), que a nota cita como origem da notificação; alvo null (não está no acervo).",
+   "Títulos 1 a 4 marcados com ### (D11)."
+  ],
+  "erros": [
+   "Extrator juntou número da nota e data na mesma linha e não marcou os títulos numerados; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "O texto usa 'HVC' e 'HCV' para o vírus da hepatite C (mantido)."
+  ]
+ },
+ {
+  "id": "R6-0672",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-7-2022-GEVIST-NOTIFICACAO-HEPATITE-B-PREVENCAO-REATIVACAO-VIRAL.md",
+  "titulo_curto": "Nota Informativa nº 7/2022 GEVIST — notificação de hepatite B em profilaxia de reativação viral",
+  "linhas": 209,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 255896,
+  "pdf_sha256": "59723c4d41d50f58738fff6cdc0087e72810bbc4d8f18ca7ee8e240d3ffaf77a",
+  "palavras_pdf": 1277,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Marcadores HBsAg, anti-HBc IgM e HBV-DNA, recuados e sem marcador no original, passados a segundo nível de lista.",
+   "Figura 1 (recorte da ficha do Sinan em branco) guardada com leitura visual."
+  ],
+  "erros": [
+   "Extrator juntou número da nota e data; separados à mão."
+  ],
+  "inconsistencias": [
+   "Impresso pelo Microsoft Edge (Edg/105), não pelo Chrome."
+  ]
+ },
+ {
+  "id": "R6-0676",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2020-GEVIST-PREVENCAO-TRANSMISSAO-VERTICAL-HEPATITE-B.md",
+  "titulo_curto": "Nota Técnica nº 3/2020 GEVIST — prevenção da transmissão vertical da hepatite B",
+  "linhas": 339,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "atencao-materna-e-infantil"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 225186,
+  "pdf_sha256": "e92aadf29328e03f85218c6dd9df1e2c324800f7d70391839c5f318b5e916905",
+  "palavras_pdf": 2266,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Relações fundamenta-se-em com a Portaria SES-DF nº 355/2016 (exames do pré-natal), a PRC GM/MS nº 4/2017 (alvo no acervo) e a Portaria SES-DF nº 140/2016 (notificação), citadas no texto como base das condutas.",
+   "Fluxograma do Anexo 1 guardado e transcrito em lista (§FLUXO, fluxograma simples).",
+   "Anexo 2 (centros de referência) mantido com endereços e telefones: são dados institucionais."
+  ],
+  "erros": [
+   "Extrator colou o título 3) ao primeiro parágrafo, o telefone do HRC ao nome do HRS e a fonte da figura (p. 4) à legenda (p. 3); partiu duas referências; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "PCDT de PEP citado como de 2018 no texto e de 2017 nas referências; 'HbsAg' e 'HBsAg' alternados (mantidos)."
+  ]
+ },
+ {
+  "id": "R6-0677",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-3-2024-GEVIST-DEFINICAO-CASO-NOTIFICACAO-HTLV.md",
+  "titulo_curto": "Nota Informativa nº 3/2024 GEVIST — definição de caso para notificação de HTLV (com retificação pelo Memorando Circular nº 8/2024)",
+  "linhas": 241,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "vigilancia-em-saude",
+   "atencao-materna-e-infantil"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 112370,
+  "pdf_sha256": "724eb5d094f3a0ac488873f2cda1792af65a6abcb999dd111a814b773d5e8427",
+  "palavras_pdf": 1339,
+  "faltando": 0,
+  "sobrando": 1,
+  "explicacao_diferencas": "1 sobrando: 'NO' do título 2, gravado no PDF além da margem direita (lido pelo extrator wk, fora da área de página que a conferência lê).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Extrator dos PDFs exportados pelo SEI com wkhtmltopdf: cópia sem mudança de onda6_sei_g5_wk.py (grupo 5, mesmo lote), que retira o rodapé do SEI em cada página, lê o texto além da margem direita e as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/onda6_sei_g10_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Tabela de trocas de ligadura do R6-0677 (':' entre letras e U+0015 = 'ti'), aplicada ao corpo e ao texto do PDF na conferência; não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/R6-0677-trocas.json"
+   },
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Varredura de palavras suspeitas de ligadura trocada (cópia sem mudança da rotina g4_suspeitos.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_suspeitos.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_suspeitos.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "O PDF reúne a nota (pp. 1-3) e o Memorando Circular nº 8/2024 GEVIST que a retifica (p. 4): transcritos juntos no mesmo .md, com marcador editorial antes do memorando; relação alterada-por com o memorando (dispositivo: CID-10 da infecção pelo HTLV). O texto da nota fica com o CID original.",
+   "Memorando Circular nº 8/2024 não transcrito como obra própria (é só a retificação desta nota); a coordenadora pode decidir separá-lo para 11-atos-ordinatorios/.",
+   "Relação fundamenta-se-em com a Portaria GM/MS nº 3.148/2024."
+  ],
+  "erros": [
+   "Ligaduras do wkhtmltopdf: ':' = ti (34) e U+0015 = ti no negrito (2); trocadas e conferidas.",
+   "Extrator abriu parágrafo no fim de 13 linhas com recuo de primeira linha; reunidas à mão."
+  ],
+  "inconsistencias": [
+   "Data de criação do PDF (06/06/2024) anterior à data e à assinatura do memorando incluído (07/06/2024).",
+   "Dois rodapés do SEI sobrepostos nas pp. 1-3 (a nota aparece com os nºs SEI 140194478 e 142771457)."
+  ]
+ },
+ {
+  "id": "R6-0678",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-14-2020-GEVIST-DISPENSACAO-FORMULA-INFANTIL-CRIANCA-EXPOSTA-HIV-HTLV.md",
+  "titulo_curto": "Nota Técnica nº 14/2020 GEVIST — dispensação de fórmula infantil para criança exposta ao HIV e HTLV",
+  "linhas": 240,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "assistencia-farmaceutica",
+   "atencao-materna-e-infantil",
+   "nutricao-clinica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 286778,
+  "pdf_sha256": "4abdca641b7fa7b9e331e0b75acdc3c4a1c1fa243c117379d4e87150fc1268d1",
+  "palavras_pdf": 1279,
+  "faltando": 7,
+  "sobrando": 0,
+  "explicacao_diferencas": "7 faltando ('QNM 27 – Área Especial nº 1 - Ceilândia'): endereço da linha da tabela do Anexo 3 partida na quebra de página, desenhado duas vezes pelo wkhtmltopdf (pé da p. 3 e alto da p. 4); transcrito uma vez.",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Extrator dos PDFs exportados pelo SEI com wkhtmltopdf: cópia sem mudança de onda6_sei_g5_wk.py (grupo 5, mesmo lote), que retira o rodapé do SEI em cada página, lê o texto além da margem direita e as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/onda6_sei_g10_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Tabela de trocas de ligadura do R6-0678 ('?' e ';' entre letras = 'ti', fora do endereço php?acao), aplicada ao corpo e ao texto do PDF na conferência; não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/R6-0678-trocas.json"
+   },
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Varredura de palavras suspeitas de ligadura trocada (cópia sem mudança da rotina g4_suspeitos.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_suspeitos.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_suspeitos.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Relação revoga com a Nota Técnica SEI-GDF nº 4/2018 - SES/SVS/DIVEP/GEDST (revogação expressa no texto; alvo null, não está no acervo).",
+   "Relações fundamenta-se-em com as Portarias SES-DF nº 355/2016, 277/2012 e 37/2008.",
+   "Fluxograma do Anexo 1 e as duas tabelas em imagem do Anexo 2 guardados e transcritos.",
+   "E-mail e telefones de contato da área técnica mantidos como dados institucionais."
+  ],
+  "erros": [
+   "Ligaduras do wkhtmltopdf: '?' = ti (29) e ';' = ti no negrito (2); a primeira tentativa trocou também o '?' do endereço php?acao, corrigido e excluído na tabela de trocas.",
+   "Extrator pôs o rodapé do SEI da p. 3 dentro da tabela do Anexo 3 e partiu a linha da Policlínica II de Ceilândia; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Tabela de 07-12 meses traz o código 17684, e o texto indica a fórmula de seguimento 17685 para 6 a 12 meses; item 1 chama o documento de 'Nota Técnica Conjunta' (mantidos).",
+   "PDF gerado pelo SEI em 23/06/2023, quase três anos depois das assinaturas; o código CRC está vazio no original."
+  ]
+ },
+ {
+  "id": "R6-0682",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2020-NEPAV-NEGLIGENCIA-ABANDONO-PREVENCAO-ACIDENTES-APS.md",
+  "titulo_curto": "Nota Técnica 02/2020 NEPAV e GVDANTPS — negligência/abandono e prevenção de acidentes (causas externas)",
+  "linhas": 337,
+  "temas": [
+   "vigilancia-em-saude",
+   "atencao-primaria-a-saude",
+   "saude-da-crianca-e-do-adolescente",
+   "saude-da-pessoa-idosa"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 685523,
+  "pdf_sha256": "e58769ce3660eb7998fd7aff276228160af290607bf8e7ec2fe3b9ad1aba3d1d",
+  "palavras_pdf": 1921,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   "Atenção às pessoas em situação de violência (proposta já aberta em TAXONOMIA.md com R6-0144): violência interpessoal e autoprovocada, notificação de violências, atenção e profilaxias após violência sexual, prevenção de acidentes e causas externas"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Número 2/2020 e sigla NEPAV tirados do título do documento ('NOTA TÉCNICA 02/2020 - NEPAV E GVDANTPS'); título editorial a partir do objetivo, pois o documento não tem assunto.",
+   "Tabelas 1 a 3 refeitas à mão (células mescladas por grupo etário vazias nas linhas seguintes; cor dos grupos não reproduzida).",
+   "Relações fundamenta-se-em com o Decreto nº 39.546/2018 (Regimento Interno, alvo no acervo), o ECA e o Estatuto do Idoso.",
+   "Não é edição de nenhuma outra nota do NEPAV do grupo (assuntos distintos)."
+  ],
+  "erros": [
+   "onda6_word.py espalhou os valores das tabelas com células mescladas em colunas vazias e leu o quadro final como um parágrafo; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto e página do site chamam a obra 'Nota Técnica Causas Externas 2020'; o documento se intitula 'NOTA TÉCNICA 02/2020 - NEPAV E GVDANTPS'.",
+   "Período das intoxicações: texto 'desde 01/01/2007', Tabela 2 'janeiro de 2009'."
+  ]
+ },
+ {
+  "id": "R6-0683",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2019-NEPAV-PREVENCAO-GRAVIDEZ-ADOLESCENCIA.md",
+  "titulo_curto": "Nota Técnica nº 3/2019 NEPAV — prevenção da gravidez na adolescência e notificação de violência sexual",
+  "linhas": 310,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "saude-da-mulher",
+   "vigilancia-em-saude",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 99033,
+  "pdf_sha256": "21086c4f2677495e287de548313b8bf8a080ffa1c10d6602dcbe26d789b9f9fa",
+  "palavras_pdf": 4443,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   "Atenção às pessoas em situação de violência (proposta já aberta em TAXONOMIA.md com R6-0144): violência interpessoal e autoprovocada, notificação de violências, atenção e profilaxias após violência sexual, prevenção de acidentes e causas externas"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Extrator dos PDFs exportados pelo SEI com wkhtmltopdf: cópia sem mudança de onda6_sei_g5_wk.py (grupo 5, mesmo lote), que retira o rodapé do SEI em cada página, lê o texto além da margem direita e as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/onda6_sei_g10_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Varredura de palavras suspeitas de ligadura trocada (cópia sem mudança da rotina g4_suspeitos.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_suspeitos.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_suspeitos.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Relações fundamenta-se-em com o ECA, a Portaria GM/MS nº 104/2011 e as Leis nº 13.715/2018 e 13.718/2018, citados como base (alvo null).",
+   "Edições do mesmo assunto conferidas entre as quatro notas do NEPAV do grupo (R6-0682, R6-0683, R6-0684, R6-0685): os assuntos são distintos (negligência e acidentes; gravidez na adolescência; atendimento médico após violência sexual; fluxo de notificação imediata), sem edição anterior ou posterior entre elas nem no acervo; nenhuma relação de edição gravada.",
+   "Títulos I a VIII com ###."
+  ],
+  "erros": [
+   "Extrator (cópia wk) partiu o nome da gerência e a data de uma assinatura, colou título II e alínea a), e juntou sem espaço 'adolescência?' e o endereço seguinte (regra de não pôr espaço depois de '?'); corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Remissão ao 'item 7.2 b)' inexistente no documento; 'Hellen Duar Altoé' (elaboradores) × 'HELEN ALTOE DUAR BASTOS' (assinatura); 'GVDANTPS' nas listas × 'GVDANT' no cabeçalho (mantidos)."
+  ]
+ },
+ {
+  "id": "R6-0684",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2018-NEPAV-ATENDIMENTO-MEDICO-APOS-VIOLENCIA-SEXUAL-PEP.md",
+  "titulo_curto": "Nota Técnica nº 1/2018 NEPAV — atendimento médico após violência sexual (PEP)",
+  "linhas": 342,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "urgencia-e-emergencia",
+   "saude-da-mulher"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 370586,
+  "pdf_sha256": "cd346d463449ca29a563c7af3196d2ae6a6ef615696862ef14f1fc90f6056e27",
+  "palavras_pdf": 1803,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 5,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   "Atenção às pessoas em situação de violência (proposta já aberta em TAXONOMIA.md com R6-0144): violência interpessoal e autoprovocada, notificação de violências, atenção e profilaxias após violência sexual, prevenção de acidentes e causas externas"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Extrator dos PDFs exportados pelo SEI com wkhtmltopdf: cópia sem mudança de onda6_sei_g5_wk.py (grupo 5, mesmo lote), que retira o rodapé do SEI em cada página, lê o texto além da margem direita e as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/onda6_sei_g10_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Varredura de palavras suspeitas de ligadura trocada (cópia sem mudança da rotina g4_suspeitos.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_suspeitos.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_suspeitos.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Cinco tabelas em imagem (esquemas de PEP, hepatite B, hepatite C, IST) guardadas e transcritas em tabela Markdown sob _Texto da figura_, com os cabeçalhos agrupados repetidos em cada coluna.",
+   "Vigência mantida 'vigente': a NT 12/2022 DASIS (no acervo) organiza depois a rede de PEP, mas não cita nem revoga esta nota; registrado no status_documental (regra análoga à VIG-ONDA6-L6).",
+   "Subtema condutas-assistenciais-em-urgencia (primeiro atendimento da PEP nas unidades de urgência).",
+   "SIM/NÃO das questões 1 a 4 passados a segundo nível de lista."
+  ],
+  "erros": [
+   "Extrator colou títulos e parágrafos em quatro pontos e deixou SIM/NÃO no primeiro nível; corrigido à mão. As duas tabelas vetoriais (pp. 6 e 7) saíram certas pela grade."
+  ],
+  "inconsistencias": [
+   "PDF sem o rodapé de página do SEI, embora exportado pelo SEI (wkhtmltopdf)."
+  ]
+ },
+ {
+  "id": "R6-0685",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2024-NEPAV-NOTIFICACAO-IMEDIATA-VIOLENCIA-SEXUAL-TENTATIVA-SUICIDIO.md",
+  "titulo_curto": "Nota Técnica nº 3/2024 NEPAV — notificação imediata de violência sexual e tentativa de suicídio",
+  "linhas": 193,
+  "temas": [
+   "vigilancia-em-saude",
+   "saude-mental",
+   "ist-hiv-e-hepatites-virais"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 165878,
+  "pdf_sha256": "ec1391dc43c0bd00488ee9234888a0fcc5ddf5035dc6b9eaae7045faf1e6d50c",
+  "palavras_pdf": 1140,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   "Atenção às pessoas em situação de violência (proposta já aberta em TAXONOMIA.md com R6-0144): violência interpessoal e autoprovocada, notificação de violências, atenção e profilaxias após violência sexual, prevenção de acidentes e causas externas"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Relação fundamenta-se-em com a Portaria GM/MS nº 2.010/2023 (item 53b, notificação imediata); a NT 12/2022 DASIS citada no texto fica só nas Observações (não há tipo de relação entre notas).",
+   "Fluxograma simples guardado e transcrito em lista."
+  ],
+  "erros": [
+   "Extrator partiu o nome da gerência e a data de uma assinatura e não marcou os títulos; corrigido à mão."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0695",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2026-GRSS-MONITORAMENTO-NOTIFICACAO-BACTERIAS-MULTIRRESISTENTES.md",
+  "titulo_curto": "Nota Técnica nº 3/2026 GRSS — monitoramento e notificação de bactérias multirresistentes de interesse nos hospitais",
+  "linhas": 375,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude",
+   "seguranca-do-paciente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 217736,
+  "pdf_sha256": "5b46443dc0b3fff9e80ffc7c50a7f2cffd704d02e0f5c2afc21b8624581f3f24",
+  "palavras_pdf": 3158,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Extrator dos PDFs exportados pelo SEI com wkhtmltopdf: cópia sem mudança de onda6_sei_g5_wk.py (grupo 5, mesmo lote), que retira o rodapé do SEI em cada página, lê o texto além da margem direita e as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/onda6_sei_g10_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Varredura de palavras suspeitas de ligadura trocada (cópia sem mudança da rotina g4_suspeitos.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_suspeitos.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_suspeitos.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Relação edicao-posterior-de com a Nota Técnica N.º 1/2024 GRSS (SEI 132091198), que a nota declara atualizar; alvo null (não está no acervo). Se a NT 1/2024 vier a ser transcrita, gravar nela edicao-anterior-de.",
+   "Duas telas da planilha de notificação (em branco) guardadas e transcritas; a Foto 2 tem quatro blocos iguais, descritos uma vez.",
+   "Relação fundamenta-se-em com a Portaria GM/MS nº 2.616/1998."
+  ],
+  "erros": [
+   "Extrator juntou as legendas Foto 1 e Foto 2 e os dez nomes da elaboração num parágrafo e partiu a referência 11.7; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Cabeçalho do SEI 'SES/SEAS/SVS/DIVISA/GRSS' × título interno 'SVS/DIVISA/GRSS'."
+  ]
+ },
+ {
+  "id": "R6-0696",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/ALERTA-SESDF-1-2024-GRSS-MICOBACTERIAS-NAO-TUBERCULOSAS-CRESCIMENTO-RAPIDO.md",
+  "titulo_curto": "Alerta nº 01/2024 GRSS (atualização mar/2025) — micobactérias não tuberculosas de crescimento rápido",
+  "linhas": 306,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "funcionamento-e-infraestrutura-de-servicos",
+   "seguranca-do-paciente",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 981751,
+  "pdf_sha256": "b974792fc5188ee8e0892c336751a6195f4bbbdaef159a6f78d4ef7899600f6c",
+  "palavras_pdf": 2929,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Espécie do 'Alerta': especie outro (a lista da skill não tem 'alerta'), tipo_documental 'Alerta', natureza assistencial; nome do arquivo ALERTA-SESDF-1-2024-GRSS-…, com o ano do número do alerta (2024), embora o texto seja a atualização de março/2025. Se a coordenadora preferir nota-tecnica ou comunicado, só o campo especie muda.",
+   "Vigência início = data de geração do PDF (02/04/2025), por falta de data exata da atualização.",
+   "Dois cartazes OMS/Anvisa de higiene das mãos guardados e transcritos (passos comuns descritos uma vez).",
+   "Relações fundamenta-se-em com as RDC Anvisa nº 8/2009 e 15/2012 (alvo null; não estão no acervo)."
+  ],
+  "erros": [
+   "onda6_word.py retirou como rodapé o '2025' que fecha a referência 7 (p. 8); devolvido ao texto e mantido no PDF da conferência.",
+   "Extrator partiu oito trechos em parágrafos e colou o parágrafo 'Esses agentes…'; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Título 'Alerta nº 01/2024' com 'Atualização: março/2025'; cabeçalho de página 'Micobactéria de Crescimento Rápido (MCR)' × título 'Micobactérias Não Tuberculosas de Crescimento Rápido (MNT/MCR)'.",
+   "Manifesto: 'Alerta nº 01/2024 SVS/DIVISA/GRSS'; documento sem assinatura nem número SEI."
+  ]
+ },
+ {
+  "id": "R6-0697",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-1-2025-GRSS-DESOSPITALIZACAO-PACIENTES-COLONIZADOS-MULTIRRESISTENTES.md",
+  "titulo_curto": "Nota Informativa nº 1/2025 GRSS — desospitalização de pacientes colonizados por microrganismos multirresistentes",
+  "linhas": 316,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "seguranca-do-paciente",
+   "atencao-domiciliar",
+   "saude-da-pessoa-idosa"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 708875,
+  "pdf_sha256": "5357c58fc2845fe042952d4b164dd2c523731b237315f2d6ee4544377db8cb9a",
+  "palavras_pdf": 2879,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 6,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Extrator dos PDFs exportados pelo SEI com wkhtmltopdf: cópia sem mudança de onda6_sei_g5_wk.py (grupo 5, mesmo lote), que retira o rodapé do SEI em cada página, lê o texto além da margem direita e as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/onda6_sei_g10_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Varredura de palavras suspeitas de ligadura trocada (cópia sem mudança da rotina g4_suspeitos.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_suspeitos.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_suspeitos.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Quadro de uma coluna do Anexo (pp. 4-7) transcrito como texto (título do quadro com ####, tópicos e marcadores como no original), não como tabela Markdown de uma coluna.",
+   "12 chamadas de nota sobrescritas, que o extrator pôs em linhas próprias, devolvidas ao lugar como sobrescrito Unicode.",
+   "Seis imagens do Anexo guardadas (Figura 1 em duas partes, Figura 2 em três, Figura 3) com leitura visual.",
+   "Relações fundamenta-se-em com as RDC 63/2011, 36/2013 e 917/2024 (no acervo) e 502/2021."
+  ],
+  "erros": [
+   "Extrator: chamadas de nota em linhas próprias partindo parágrafos; rodapés do SEI das pp. 4 e 5 dentro do quadro do Anexo; quadro lido como tabela de uma coluna; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Texto cita 'RDC n°42/2011' (mantido); legenda 'Meus 5 momentos' para figura com quatro momentos.",
+   "Processo com prefixo 04016 (não 00060)."
+  ]
+ },
+ {
+  "id": "R6-0642",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2026-GECAMP-FEBRES-HEMORRAGICAS-VIRAIS-EBOLA.md",
+  "titulo_curto": "Nota Técnica nº 1/2026 GECAMP — vigilância e atendimento de casos suspeitos de febres hemorrágicas virais (Ebola/Bundibugyo)",
+  "linhas": 728,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude",
+   "urgencia-e-emergencia"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 853066,
+  "pdf_sha256": "e8e9d0fffb01810505b2280620c346a8d940ff24702709b0af3406bb0a2e4424",
+  "palavras_pdf": 6850,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 4,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Extrator dos PDFs exportados pelo SEI com wkhtmltopdf: cópia sem mudança de onda6_sei_g5_wk.py (grupo 5, mesmo lote), que retira o rodapé do SEI em cada página, lê o texto além da margem direita e as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/onda6_sei_g10_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Varredura de palavras suspeitas de ligadura trocada (cópia sem mudança da rotina g4_suspeitos.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_suspeitos.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_suspeitos.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "R6-0644 (mesmo SHA-256) é duplicata desta obra no manifesto; transcrita uma vez.",
+   "Quadro 2 (em imagem, ~350 palavras) transcrito em tabela Markdown; mapa, algoritmo e embalagem tripla guardados com leitura visual.",
+   "Questionários dos Anexos 2 a 4 (pt, en, fr) em branco transcritos como texto; nome/telefone fictícios do desenho da embalagem não transcritos.",
+   "Itens de lista nas células do Anexo 1 separados com <br>, sem os marcadores ● → ➢.",
+   "Subtema condutas-assistenciais-em-urgencia; relação fundamenta-se-em com a RDC Anvisa nº 222/2018."
+  ],
+  "erros": [
+   "Extrator marcou como título o item 12 da lista do 10.4, leu o rodapé do SEI da p. 6 como tabela, partiu a lista de contactantes do Anexo 4 e quatro assinaturas; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Item 6.1 remete à 'Figura 1' para os estágios do Quadro 2; item 14.3.1 remete à 'Figura 2' para a embalagem da Figura 3; legenda da Figura 3 'WHO, 2012' × imagem 'OMS, 2011'; numeração repetida (21, 22) na desparamentação."
+  ]
+ },
+ {
+  "id": "R6-0662",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2025-GECAMP-INFLUENZA-AVIARIA-ALTA-PATOGENICIDADE-CASOS-HUMANOS.md",
+  "titulo_curto": "Nota Técnica nº 2/2025 GECAMP — vigilância e assistência a casos humanos de influenza aviária (IAAP)",
+  "linhas": 433,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 225061,
+  "pdf_sha256": "06f98775b0c9ac07bb1089b48fc65fd89d62dd1c91fcbc0f7ac2a90b562d5427",
+  "palavras_pdf": 5209,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Extrator dos PDFs exportados pelo SEI com wkhtmltopdf: cópia sem mudança de onda6_sei_g5_wk.py (grupo 5, mesmo lote), que retira o rodapé do SEI em cada página, lê o texto além da margem direita e as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/onda6_sei_g10_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Conferência palavra a palavra do .md pronto contra o PDF (cópia sem mudança da rotina g4_conferir.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Varredura de palavras suspeitas de ligadura trocada (cópia sem mudança da rotina g4_suspeitos.py do grupo 4, lote 2026-12-09); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_suspeitos.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_suspeitos.py"
+   },
+   {
+    "descricao": "Montagem do .md (cabeçalho escrito à mão + corpo revisado + Controle de Integridade, em NFC, com validação do YAML); não é extrator.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Dois fluxogramas guardados e transcritos em lista na ordem do fluxo (§FLUXO).",
+   "Itens de lista dentro das células dos Quadros 1 e 2 separados com <br>; Quadro 1 sem cabeçalho no original (primeira linha ocupa o cabeçalho Markdown).",
+   "relacoes [] (a nota não cita ato normativo como base; as portarias só nas referências).",
+   "Não é edição da NT 1/2025 CEREST (influenza aviária, trabalhadores), já no acervo; assuntos e unidades distintos."
+  ],
+  "erros": [
+   "Extrator partiu o item SISBRAVET, a legenda da Figura 1, os títulos 8 e 8.1, duas datas de assinatura e uma referência; corrigido à mão."
+  ],
+  "inconsistencias": []
+ }
+]
