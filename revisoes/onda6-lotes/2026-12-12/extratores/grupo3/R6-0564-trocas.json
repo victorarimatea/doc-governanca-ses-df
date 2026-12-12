@@ -1,0 +1,3 @@
+[["(?<=[A-Za-zÀ-ú])(?<!php)[?\u0018]|(?<!php)[?\u0018](?=[A-Za-zÀ-ú])", "ti"],
+ ["compaVv", "compatív"],
+ ["\\bVtulos\\b", "títulos"]]

@@ -1,0 +1,492 @@
+[
+ {
+  "vigencia_fim_declarada": "Até a finalização do protocolo ou outro documento normativo (item Da Vigência)",
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia da g4_conferir.py do lote de 09/12/2026 com um ajuste — o bloco do texto de figura continua quando a linha seguinte começa outra tabela ou lista.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de montagem (não é extrator): junta cabeçalho, corpo revisado e Controle de Integridade, aplica NFC e retira o espaço de largura zero U+200B.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Vigência: a nota declara vigência até 'a finalização do protocolo ou outro documento normativo', e o Protocolo de Regulação para Acesso à Consulta em Fisioterapia Vascular (Portaria SES-DF nº 784/2026, PROTOCOLO-SESDF-2026-REGULACAO-CONSULTA-FISIOTERAPIA-VASCULAR) já está no acervo e não a cita nem revoga; apliquei a decisão VIG-ONDA6-L6 (nota fica vigente, status cita o protocolo). Como a própria nota condiciona a vigência à finalização do protocolo, a coordenadora pode preferir 'exaurida' ou 'nao-verificada' — ponto para decisão.",
+   "Temas: regulacao-do-acesso + atencao-ambulatorial-especializada + reabilitacao-e-fisioterapia (critérios de encaminhamento), subtema acesso-ambulatorial-eletivo.",
+   "Rótulos de seção em caixa alta marcados com ### (D11); tabela de classificação de risco montada a partir de find_tables() e da imagem da página."
+  ],
+  "erros": [
+   "onda6_sei.py leu a tabela de classificação de risco (sem grade) em linhas soltas; refeita à mão.",
+   "Espaço de largura zero U+200B depois de 'DO OBJETIVO' retirado na montagem."
+  ],
+  "inconsistencias": [
+   "Despachos citam Fernando Erick Damasceno Moreira (COAPS) e Mauricio Gomes Fiorenza (SAIS), mas as assinaturas eletrônicas são de Adriano de Oliveira (COAPS substituto) e Eddi Sofia de La Santisima Trinidad Sericia Mejias Medrei (SAIS); mantido e registrado.",
+   "Data do documento 15/08/2022; assinaturas de 20/09 a 15/12/2022."
+  ],
+  "figuras_guardadas": [
+   "assets/NOTA-TECNICA-SESDF-13-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-VASCULAR/p001-tabela-1.png"
+  ],
+  "id": "R6-0598",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-13-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-VASCULAR.md",
+  "titulo_curto": "NT 13/2022 GESSF — encaminhamento para Fisioterapia Vascular",
+  "linhas": 247,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia"
+  ],
+  "pdf_bytes": 209114,
+  "pdf_sha256": "54bbe57d025637a2fd75990d162bb243e338b8c4ebeaedda5be6b549e19a67e4",
+  "palavras_pdf": 1131,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença; o texto do Quadro 1 (imagem) sai da conferência."
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): retira o rodapé de exportação do SEI \"… / pg. N\" por padrão de texto e une a frase partida por ele.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_rodape.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras suspeitas de ligadura trocada pelo wkhtmltopdf ou de erro de OCR, com o corretor pyspellchecker.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_suspeitos.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia da g4_conferir.py do lote de 09/12/2026 com um ajuste — o bloco do texto de figura continua quando a linha seguinte começa outra tabela ou lista.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de montagem (não é extrator): junta cabeçalho, corpo revisado e Controle de Integridade, aplica NFC e retira o espaço de largura zero U+200B.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nota da SES-DF (GRF/DIVEP/SVS), não federal: transcrita.",
+   "Títulos 1 a 8 com ###; lista numerada do item 8 mantida."
+  ],
+  "erros": [
+   "onda6_sei.py deixou o rodapé de exportação do wkhtmltopdf 'Nota Técnica 30 (147352132) SEI … / pg. N' colado ao texto (5 vezes), partindo duas frases; retirado com g3_rodape.py e frases unidas."
+  ],
+  "inconsistencias": [
+   "O item 3 cita o ANEXO 1 (SEI 147419708), lista das UBS de referência, que não está no PDF nem publicado com a nota.",
+   "A NT 29/2024 GRF (SEI 147351650), citada no item 4, não está no acervo nem neste lote."
+  ],
+  "figuras_guardadas": [],
+  "id": "R6-0605",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-30-2024-GRF-ENCAMINHAMENTO-CRIE-VIRTUAL.md",
+  "titulo_curto": "NT 30/2024 GRF — encaminhamento ao CRIE/DF virtual",
+  "linhas": 241,
+  "temas": [
+   "imunizacao-e-vacinacao",
+   "atencao-primaria-a-saude",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 67593,
+  "pdf_sha256": "1e4f26b4280af29dbfe62e762ab00f7088cbd1720ca34b799d928f14489e50e0",
+  "palavras_pdf": 2086,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença (PDF sem as 5 linhas do rodapé de exportação do SEI)."
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [
+   "promocao-da-saude — Promoção da saúde (PNPS, determinantes sociais, ações intersetoriais e projetos de promoção da saúde): nenhum tema atual cobre; usei contratualizacao-e-parcerias como principal (análise de planos de trabalho de OSC financiados por emendas)."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia da g4_conferir.py do lote de 09/12/2026 com um ajuste — o bloco do texto de figura continua quando a linha seguinte começa outra tabela ou lista.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de montagem (não é extrator): junta cabeçalho, corpo revisado e Controle de Integridade, aplica NFC e retira o espaço de largura zero U+200B.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "natureza: gestao (critérios para análise de planos de trabalho de emendas parlamentares, não orientação clínica).",
+   "Títulos 1 a 5 com ### e 1.1 a 1.4 e 2.1 com ####."
+  ],
+  "erros": [
+   "onda6_sei.py colou o título '2. CRITÉRIOS DE ANÁLISE' ao parágrafo seguinte e a legenda do Quadro 1 ao parágrafo da página seguinte (partindo-o em 'vivem,'); separado e reunido à mão.",
+   "Referências BRASIL 2018 e 2021 coladas; separadas."
+  ],
+  "inconsistencias": [
+   "Legenda do Quadro 1 no texto diz 'Fonte: BRASIL, 2021' e a nota da imagem diz 'Adaptado com base em Czeresnia, 1999; Santos et al., 2006, Coutinho et al., 2013 e campanhas do Ministério da Saúde'; as duas mantidas."
+  ],
+  "figuras_guardadas": [
+   "assets/NOTA-TECNICA-SESDF-1-2024-CCPS-PROMOCAO-DA-SAUDE-EMENDAS-PARLAMENTARES/p002-tabela-1.png",
+   "assets/NOTA-TECNICA-SESDF-1-2024-CCPS-PROMOCAO-DA-SAUDE-EMENDAS-PARLAMENTARES/p003-figura-1.png"
+  ],
+  "id": "R6-0610",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2024-CCPS-PROMOCAO-DA-SAUDE-EMENDAS-PARLAMENTARES.md",
+  "titulo_curto": "NT 1/2024 CCPS — avaliação de projetos de promoção da saúde de emendas parlamentares",
+  "linhas": 297,
+  "temas": [
+   "contratualizacao-e-parcerias",
+   "financiamento-e-descentralizacao",
+   "planejamento-em-saude"
+  ],
+  "pdf_bytes": 814451,
+  "pdf_sha256": "7b24f84475601d17d4b20f4560da304de0966af2d89a8275d0b33cbb20b7e4aa",
+  "palavras_pdf": 2660,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença (PDF sem as 12 linhas de cabeçalho e rodapé de impressão); textos do Quadro 1 e da Figura 1 (imagens) fora da conferência."
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia da g4_conferir.py do lote de 09/12/2026 com um ajuste — o bloco do texto de figura continua quando a linha seguinte começa outra tabela ou lista.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de montagem (não é extrator): junta cabeçalho, corpo revisado e Controle de Integridade, aplica NFC e retira o espaço de largura zero U+200B.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "orgao_emissor: sesdf-gabinete (nota do Gabinete, assinada pela Secretária de Saúde e pelos Secretários de Educação e da Pessoa com Deficiência; conjunta).",
+   "A lista de informações mínimas do relatório (item 4), que o extrator marcou como títulos ###, voltou a lista numerada com subitens '  - '.",
+   "relacoes: [] — a nota se apoia na Resolução CFM nº 2.381/2024 (no acervo: RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS), mas não tem preâmbulo; não gravei fundamenta-se-em."
+  ],
+  "erros": [
+   "onda6_sei.py colou o título 3 ao parágrafo, o item 8 da lista de normativas à primeira assinatura e o endereço de conferência e o rodapé institucional; separados."
+  ],
+  "inconsistencias": [
+   "Listada no site na seção 'Notas Técnicas SAIS', mas é do Gabinete (SES/GAB).",
+   "PDF gerado em 21/08/2025, oito meses depois da última assinatura (13/01/2025)."
+  ],
+  "figuras_guardadas": [],
+  "id": "R6-0553",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2024-GAB-RELATORIOS-MEDICOS-PCD-TEA-EDUCACAO-INCLUSIVA.md",
+  "titulo_curto": "NT 4/2024 SES/GAB — relatórios médicos circunstanciados para PcD e TEA na educação inclusiva",
+  "linhas": 281,
+  "temas": [
+   "saude-da-pessoa-com-deficiencia",
+   "documentos-medicos",
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-primaria-a-saude"
+  ],
+  "pdf_bytes": 210270,
+  "pdf_sha256": "bd37861eb5dc84e7af4a092b40067c768468418a791390955efb7571358ef74a",
+  "palavras_pdf": 2884,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença."
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência do texto final contra o OCR bruto do Tesseract, para PDFs sem camada de texto utilizável.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_conferir_ocr.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de montagem (não é extrator): junta cabeçalho, corpo revisado e Controle de Integridade, aplica NFC e retira o espaço de largura zero U+200B.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "OCR revisado linha a linha contra a imagem (Tesseract por, psm 6, 300 dpi), como pediu a coordenadora.",
+   "Nota informativa da SES-DF (GRF), não federal: transcrita; nome NOTA-INFORMATIVA-SESDF-… e especie nota-tecnica, como os precedentes do acervo.",
+   "natureza: ordinatoria (orienta a rotina de acesso das unidades ao sistema)."
+  ],
+  "erros": [
+   "Camada de texto do PDF inutilizável (fontes do Ghostscript sem ToUnicode); usado OCR.",
+   "OCR não leu o rodapé cinza '… / pg. N' (saiu do corpo de qualquer modo)."
+  ],
+  "inconsistencias": [
+   "Metadados: PDF regravado pelo PDF24/Ghostscript em 01/06/2026 a partir do arquivo 'SEI_201928680_Nota_Informativa_29 (2).pdf'; documento de 04/05/2026 assinado em 29/05/2026.",
+   "Campo 'autor' dos metadados com identificador numérico de usuário, não transcrito."
+  ],
+  "figuras_guardadas": [],
+  "id": "R6-0607",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-29-2026-GRF-ACESSO-SI-PNI-SCPA.md",
+  "titulo_curto": "NI 29/2026 GRF — acesso ao SI-PNI pelo SCPA",
+  "linhas": 163,
+  "temas": [
+   "imunizacao-e-vacinacao",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "pdf_bytes": 62965,
+  "pdf_sha256": "75c4dece8e6d0f62661925807066703b57794bfa83ebbcb4718fbc3872c9fdcc",
+  "palavras_pdf": 763,
+  "faltando": 34,
+  "sobrando": 18,
+  "explicacao_diferencas": "Conferência contra o OCR bruto (o PDF regravado pelo Ghostscript não tem tabela Unicode). Faltando 34 e sobrando 18, todas de correções do OCR (números de item '11'/'211'/'32'/'42' = 1.1./2.1.1./3.2./4.2.; SI-PND/SI-PNN = SI-PNI; SAUDE = SAÚDE; CRC D3D7IACE = D3D71ACE; 'nº' lido no lugar de 'n°') e ruído do brasão, selo e QR retirado."
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência do texto final contra o OCR bruto do Tesseract, para PDFs sem camada de texto utilizável.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_conferir_ocr.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de montagem (não é extrator): junta cabeçalho, corpo revisado e Controle de Integridade, aplica NFC e retira o espaço de largura zero U+200B.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "OCR revisado linha a linha contra a imagem.",
+   "relacoes fundamenta-se-em para os quatro atos dos considerandos do item 1 (RDC ANVISA 197/2017, Lei 14.675/2023, Lei Distrital 5.321/2014 — alvo LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF — e IN DIVISA 26/2021).",
+   "Marcadores '•' e '·' (e o '.' usado como marcador no último item de 5.5 e 7.4) convertidos em '- '."
+  ],
+  "erros": [
+   "Camada de texto do PDF inutilizável (Ghostscript sem ToUnicode); usado OCR."
+  ],
+  "inconsistencias": [
+   "A nota se chama 'Nota Informativa' no cabeçalho e 'Nota Técnica' nos itens 1.8, 7.1 e 11.",
+   "O item 4.2 lista quatro tipos de parecer, o quarto 'Provisório', e o título 8 diz 'Renovação – Provisório'.",
+   "PDF regravado pelo PDF24/Ghostscript em 23/05/2026; URL do site termina em '-copia-pdf'."
+  ],
+  "figuras_guardadas": [],
+  "id": "R6-0608",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-33-2026-GRF-PARECER-EPIDEMIOLOGICO-SERVICOS-PRIVADOS-VACINACAO.md",
+  "titulo_curto": "NI 33/2026 GRF — parecer epidemiológico dos serviços privados de vacinação",
+  "linhas": 329,
+  "temas": [
+   "imunizacao-e-vacinacao",
+   "funcionamento-e-infraestrutura-de-servicos",
+   "cadastros-e-sistemas-de-informacao",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 194893,
+  "pdf_sha256": "3905597ba2cc634c2ae0bc17b8c0851bd4cd76577b6505ace932b4be72dd644f",
+  "palavras_pdf": 3450,
+  "faltando": 46,
+  "sobrando": 22,
+  "explicacao_diferencas": "Conferência contra o OCR bruto. Faltando 46 e sobrando 22, todas de correções do OCR (números de item 'l.'/'71'/'74'/'E).'/'l1'; SI-PND/SI-PNN/SI-PNJ = SI-PNI; ESAVT/ESA VI = ESAVI; Unico = Único; EPIDEMIOLOGICO; O (zero) = 0; II = III; e-mail; '°' e 'º' conferidos na imagem) e ruído do brasão, selo e QR retirado."
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia da g4_conferir.py do lote de 09/12/2026 com um ajuste — o bloco do texto de figura continua quando a linha seguinte começa outra tabela ou lista.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de montagem (não é extrator): junta cabeçalho, corpo revisado e Controle de Integridade, aplica NFC e retira o espaço de largura zero U+200B.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nota de gestão (contratação de vigilância patrimonial), não assistencial: natureza gestao e vigência sem-vigencia-normativa, como a NOTA-INFORMATIVA-SESDF-1-2024-GD (respostas a questionamentos de licitação).",
+   "Dados pessoais: os títulos 3.3 a 3.6 nomeiam quatro participantes da audiência pública (Dr. Paulo Dini, Sr. Alexandre da empresa IPANEMA, engenheiro Bruno Rodrigues, Sr. Silas Amorim da Engeploy), sem outro dado pessoal. Mantive os nomes por serem registro público da audiência e não dados de usuário do SUS; se a coordenadora entender que a regra POP-DADOS-L6 os alcança, basta trocar os quatro nomes por '[nome omitido]' (não mudam a conferência das demais palavras)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Nota técnica numerada '1/2023 - SES/SINFRA' publicada na página de participação social (audiência pública), não na de notas técnicas."
+  ],
+  "figuras_guardadas": [
+   "assets/NOTA-TECNICA-SESDF-1-2023-SINFRA-AUDIENCIA-PUBLICA-VIGILANCIA-PATRIMONIAL/p008-figura-1.png"
+  ],
+  "id": "R6-0588",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-SINFRA-AUDIENCIA-PUBLICA-VIGILANCIA-PATRIMONIAL.md",
+  "titulo_curto": "NT 1/2023 SINFRA — respostas à Audiência Pública 01/2023 (vigilância patrimonial)",
+  "linhas": 452,
+  "temas": [
+   "contratualizacao-e-parcerias",
+   "funcionamento-e-infraestrutura-de-servicos"
+  ],
+  "pdf_bytes": 372705,
+  "pdf_sha256": "0b1fe3cec1ee4020b74957fccc62705f58907297c8a46ceadffdfcf06c270a19",
+  "palavras_pdf": 5535,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença (PDF sem as 33 linhas de cabeçalho e rodapé de impressão); texto do trecho do Termo de Referência em imagem fora da conferência."
+ },
+ {
+  "vigencia_fim_declarada": "Até nova revisão (item 18.1)",
+  "leituras_pendentes": [
+   "p006-figura-1.jpg — Fluxograma 1 'Suspeita de dengue' do MS (página inteira, >600 palavras) — Trilha I",
+   "p008-figura-1.jpg — quadro de estadiamento e conduta Grupo A (doses) — Trilha I",
+   "p009-figura-1.png — Grupo B (doses) — Trilha I",
+   "p010-figura-1.png — Grupo C (doses) — Trilha I",
+   "p011-figura-1.png — Grupo D (doses) — Trilha I"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): lista palavras suspeitas de ligadura trocada pelo wkhtmltopdf ou de erro de OCR, com o corretor pyspellchecker.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_suspeitos.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Tabela de trocas das ligaduras do wkhtmltopdf no R6-0564 (\"?\" e U+0018 = ti; \"compaVv\" = compatív; \"Vtulos\" = títulos), aplicada ao corpo e ao texto do PDF na conferência.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/R6-0564-trocas.json",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia da g4_conferir.py do lote de 09/12/2026 com um ajuste — o bloco do texto de figura continua quando a linha seguinte começa outra tabela ou lista.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de montagem (não é extrator): junta cabeçalho, corpo revisado e Controle de Integridade, aplica NFC e retira o espaço de largura zero U+200B.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Relação com a NT 2/2024 SAIS (NOTA-TECNICA-SESDF-2-2024-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES): mesmo processo SEI 00060-00620353/2023-10, mesmo assunto e quase o mesmo texto; a NT 2/2024 (SEI 130465334, de 03/01/2024) é a edição posterior, assinada a partir de 05/01/2024, três dias depois da última assinatura da NT 5/2023. Ao contrário do que diz o pedido, o texto da NT 2/2024 no acervo NÃO cita a NT 5/2023 (nem pelo número nem pelo SEI 130237270): a ligação é só pelo processo. Nenhuma revoga a outra expressamente. Gravei na NT 5/2023 {tipo: edicao-anterior-de, alvo: NOTA-TECNICA-SESDF-2-2024-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES} e vigência nao-verificada (CONCEITOS §4, precedente das notas GESAD/GESCIR); a coordenadora deve gravar a inversa {tipo: edicao-posterior-de, referencia: 'Nota Técnica N.º 5/2023 - SES/SAIS, de 28/12/2023', alvo: NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES} na NT 2/2024.",
+   "Não é repetição: outro número, outro documento SEI e diferenças de conteúdo (Quadro 1 com erro corrigido em 2024, Portaria 1061/2020 x GM/MS 2.010/2023 no item 12.3, fluxograma do diagnóstico e roteiro 'Como tratar a dengue em casa' só em 2024, numeração 9.6.9/9.6.10 x 9.6.11/9.6.12).",
+   "15 das 16 imagens são pixel a pixel as da NT 2/2024; as nove leituras visuais já feitas lá foram conferidas contra a imagem desta nota e reaproveitadas; feitas leituras novas do Quadro 1 (diferente) e do Cartão de Acompanhamento; ficaram pendentes as mesmas cinco imagens longas (Fluxograma 1 e Grupos A a D), como na NT 2/2024.",
+   "Imagens guardadas no formato original (JPEG ou PNG)."
+  ],
+  "erros": [
+   "Ligaduras do wkhtmltopdf: 'ti' como '?' e U+0018 (151 vezes) e 'tí' como 'V' (3 vezes); corrigidas com tabela de trocas revista com corretor e com o vocabulário da NT 2/2024.",
+   "onda6_sei.py: título 15 partido, alíneas b) e c) de 13.5.1 coladas, subitens de 13.3.4 no primeiro nível, continuação de itens de lista separada (8.3 e 15.7.2); corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "Erro achado na NT 2/2024 já no acervo: os arquivos assets/NOTA-TECNICA-SESDF-2-2024-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p015-figura-1.png (que é o fluxo do APH para SHE e UPAs) e p016-figura-1.png (que é o Cartão de Acompanhamento) estão trocados em relação aos marcadores e textos daquele documento (o marcador da p. 15 descreve o cartão e o da p. 16 o fluxo do APH). Precisa de correção na NT 2/2024 (versão 1.1) — não mexi, por ser arquivo de outro lote.",
+   "Quadro 1 desta edição: Eritrócitos / 15 dias = '17,0 ± 3,0' (repete a hemoglobina); corrigido para '5,2± 0,8' na edição de 2024. Mantido como na fonte.",
+   "O pedido diz que a NT 5/2023 é citada pela NT 2/2024; no texto transcrito da NT 2/2024 não há citação, só o mesmo processo SEI."
+  ],
+  "figuras_guardadas": [
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p002-figura-1.jpg",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p005-figura-1.jpg",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p006-figura-1.jpg",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p007-tabela-1.png",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p008-figura-1.jpg",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p009-figura-1.png",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p010-figura-1.png",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p011-figura-1.png",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p011-figura-2.png",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p012-figura-1.png",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p013-tabela-1.jpg",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p015-figura-1.jpg",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p016-figura-1.png",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p016-figura-2.jpg",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p017-figura-1.png",
+   "assets/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p018-tabela-1.png"
+  ],
+  "id": "R6-0564",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES.md",
+  "titulo_curto": "NT 5/2023 SAIS — RUE no enfrentamento à dengue e arboviroses (edição anterior da NT 2/2024)",
+  "linhas": 964,
+  "temas": [
+   "urgencia-e-emergencia",
+   "doencas-infecciosas-e-transmissiveis",
+   "atencao-primaria-a-saude",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 2449472,
+  "pdf_sha256": "2c153bfdc9980af7cfeb49e85b0efc988560bb404c51d5a2697d8e610f69cff8",
+  "palavras_pdf": 8279,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença, com as ligaduras desfeitas pela mesma tabela de trocas nos dois lados; textos das figuras fora da conferência."
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência do texto final contra o OCR bruto do Tesseract, para PDFs sem camada de texto utilizável.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_conferir_ocr.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): separa, na conferência contra o OCR bruto, o ruído do OCR das palavras reais a explicar.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_conferir_ocr_filtro.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de montagem (não é extrator): junta cabeçalho, corpo revisado e Controle de Integridade, aplica NFC e retira o espaço de largura zero U+200B.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_montar.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Transcrito o PDF publicado inteiro (20 páginas), que é só o começo do manual de 169 páginas; o título, o status_documental e a Ficha dizem 'páginas 1 a 20'. Se a coordenadora preferir esperar o manual completo, a obra pode voltar à fila; o restante não foi procurado em outra fonte.",
+   "natureza: gestao (manual de gerenciamento local), especie manual, sem ato de aprovação: vigente com inicio null (só mês de edição, outubro de 2021), como os manuais sem portaria do acervo.",
+   "Sumário em tabela (D3) com 115 itens; âncora só nos cinco itens presentes no arquivo.",
+   "Quatro recortes das páginas guardados (mapa, dois diagramas, infográfico); legenda do mapa e princípios do infográfico mantidos no corpo (texto corrido); textos dos diagramas das p. 16 e 17 em '_Texto da figura:_'.",
+   "Nomes de servidores e colaboradores da ficha técnica e da bibliotecária (CRB) mantidos (autoria institucional)."
+  ],
+  "erros": [
+   "OCR misturou as três colunas de nomes da ficha técnica e as duas colunas de texto; texto montado coluna a coluna a partir da imagem.",
+   "OCR leu mal o Sumário (linhas pontilhadas) e números de página; relido inteiro na imagem."
+  ],
+  "inconsistencias": [
+   "Ficha catalográfica: 169 p.; PDF publicado: 20 páginas (termina no meio do item 'Política de Atenção Primária à Saúde do DF').",
+   "Metadados do PDF: criado em 17/03/2025, sem programa gerador; manual de outubro de 2021.",
+   "No próprio manual: 'Diretoria de Saúde do Trabalho (DISAT)' no Sumário x 'Diretoria de Saúde do Trabalhador' nas siglas; 'Gerência da/de Estratégia Saúde da Família'; 'Gerência de Qualidade da/na Atenção Primária'."
+  ],
+  "figuras_guardadas": [
+   "assets/MANUAL-SESDF-2021-GERENCIAMENTO-LOCAL-APS-MANUAL-GSAP/p014-figura-1.jpg",
+   "assets/MANUAL-SESDF-2021-GERENCIAMENTO-LOCAL-APS-MANUAL-GSAP/p016-figura-1.jpg",
+   "assets/MANUAL-SESDF-2021-GERENCIAMENTO-LOCAL-APS-MANUAL-GSAP/p017-figura-1.jpg",
+   "assets/MANUAL-SESDF-2021-GERENCIAMENTO-LOCAL-APS-MANUAL-GSAP/p020-figura-1.jpg"
+  ],
+  "id": "R6-0587",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/MANUAL-SESDF-2021-GERENCIAMENTO-LOCAL-APS-MANUAL-GSAP.md",
+  "titulo_curto": "Manual GSAP — Manual de Gerenciamento Local da APS do DF (2021), páginas 1 a 20",
+  "linhas": 813,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "estrutura-da-ses-df",
+   "organizacao-do-sus"
+  ],
+  "pdf_bytes": 3552964,
+  "pdf_sha256": "17c76972d415317c07bf5857f36bcfb29349848bdedd2ffe31b1b1855f5d046b",
+  "palavras_pdf": 5305,
+  "faltando": 805,
+  "sobrando": 299,
+  "explicacao_diferencas": "PDF digitalizado sem camada de texto; conferência contra o OCR bruto das 20 páginas (5.305 palavras; texto final 4.799). Faltando 805 = 485 de ruído do OCR (linhas pontilhadas do Sumário, capa, fotos, logotipos) + 320 de pedaços de palavras hifenizadas, palavras de dicionário formadas pelo ruído, texto dos dois diagramas (fora da conferência), texto de logotipos e leituras erradas corrigidas. Sobrando 299 = as formas corretas dessas palavras, números e títulos do Sumário que o OCR não leu e cabeçalhos editoriais (Item, Página, PDF, Função, Descrição). Cada linha foi revista na imagem."
+ }
+]

@@ -1,0 +1,350 @@
+[
+ {
+  "id": "R6-0577",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2022-GVDANT-DUVIDAS-DISPOSITIVOS-ELETRONICOS-PARA-FUMAR.md",
+  "titulo_curto": "Nota Técnica nº 02/2022 - SES/SVS/DIVEP/GVDANT — Dúvidas mais frequentes sobre os dispositivos eletrônicos para fumar",
+  "linhas": 133,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 126330,
+  "pdf_sha256": "f6f6e3368faeede55652cc266f062b510eab36d4ffa6955bae0c0ef38346a764",
+  "palavras_pdf": 904,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "1.061 palavras no PDF; descontadas as três repetições do cabeçalho institucional e do rodapé com endereço (157 palavras), transcritos uma vez.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   "promocao-da-saude-e-controle-do-tabagismo — tabagismo, dispositivos eletrônicos para fumar, álcool, alimentação e atividade física (fatores de risco); hoje classificado em doencas-cronicas-nao-transmissiveis + vigilancia-em-saude"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Transcrição montada à mão a partir do texto do PyMuPDF (PDF24/Ghostscript, nem Word nem SEI); perguntas numeradas em negrito marcadas com ###.",
+   "Número e unidade (Nota Técnica nº 02/2022 - SES/SVS/DIVEP/GVDANT) tirados do título do site, porque o PDF não traz número, data completa nem assinatura; data de criação = data do PDF (05/12/2022).",
+   "Cabeçalho institucional e rodapé repetidos nas 4 páginas transcritos uma vez."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O PDF não traz o número da nota; o site da SES-DF a lista como Nota Técnica nº 02/2022 - SES/SVS/DIVEP/GVDANT na seção Notas Técnicas SAIS, embora seja da SVS."
+  ]
+ },
+ {
+  "id": "R6-0593",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2022-GESNUT-FORMULAS-NUTRICIONAIS-EPIDERMOLISE-BOLHOSA-HUB.md",
+  "titulo_curto": "Nota Técnica N.º 1/2022 - SES/SAIS/COASIS/DASIS/GESNUT — Dispensação das fórmulas nutricionais do PTNED na Farmácia Escola do HUB para pacientes com epidermólise bolhosa",
+  "linhas": 281,
+  "temas": [
+   "nutricao-clinica",
+   "atencao-domiciliar",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 185115,
+  "pdf_sha256": "b1167ab1e06255df716220a4ffd0cf3da4fe2f1197b74ddbc5476805e23fa0c3",
+  "palavras_pdf": 2148,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extraída com ferramentas/onda6_sei.py sem ajuste; Tabela 1 (códigos SES) montada à mão.",
+   "Vigência gravada como nao-verificada: a nota vale 'conforme vigência do Contrato de Cooperação Técnica entre SES/DF e HUB', não consultado.",
+   "relacoes: fundamenta-se-em Portaria SES/DF nº 478/2017 (regulamento do PTNED citado na justificativa), alvo null.",
+   "publicacao_oficial.veiculo = documento-interno (documento do SEI sem DODF), como no §SEI regra 7."
+  ],
+  "erros": [
+   "Espaço de largura zero (U+200B) depois de 'DO OBJETIVO' que o extrator não retirou; retirado na montagem."
+  ],
+  "inconsistencias": [
+   "A nota cita a Portaria SES/DF nº 478/2017 como regulamento atual do PTNED; no acervo, a NT nº 3/2024 - GESNUT registra o PTNED regulamentado pela Portaria SES-DF nº 374/2023. Sem revogação expressa desta nota."
+  ]
+ },
+ {
+  "id": "R6-0562",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2023-GENFAPS-MANEJO-AFECCOES-DERMATOLOGICAS-APS-PRISIONAL.md",
+  "titulo_curto": "Nota Técnica N.º 3/2023 - SES/SAIS/COASIS/DIENF/GENFAPS — Manejo de afecções dermatológicas por enfermeiro e médico na APS prisional",
+  "linhas": 438,
+  "temas": [
+   "saude-prisional",
+   "cuidados-com-a-pele-e-feridas",
+   "doencas-infecciosas-e-transmissiveis",
+   "prescricao-e-receituario"
+  ],
+  "vigencia_fim_declarada": "2025-06-18",
+  "pdf_bytes": 992920,
+  "pdf_sha256": "d8ad7c9d10cdcfbb0eee8e7bdcd480d44169219a5c181aa33b98e589a585a70b",
+  "palavras_pdf": 2204,
+  "faltando": 2,
+  "sobrando": 2,
+  "explicacao_diferencas": "'tinea'→'tínea' (glifo 'tí' conferido na imagem) e '81fica'→'81tica' (endereço do CONASS), correções manuais da resolução automática de glifos.",
+  "figuras_guardadas": 9,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_sei.py que retira o cabeçalho e o rodapé de impressão do Firefox (título e endereço no alto; 'n of N' e data e hora no pé) e resolve, palavra a palavra pelo dicionário português e pelas palavras do documento, as ligaduras do Calibri gravadas como caracteres de controle U+0001 a U+001F (também no texto do PDF da conferência), com registro das escolhas em <saida>.glifos.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_sei_g2_glifos_firefox.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "O ANEXO é feito de 9 imagens (quadros e fluxogramas de escabiose, tinea pedis, cruris, corporis, pitiríase versicolor, furúnculo, legendas e referências); todas guardadas e transcritas por leitura visual, com cada dose relida na imagem ampliada e as chamadas ¹/² de prescritor mantidas.",
+   "Vigência nao-verificada: item 4 fixa 2 anos prorrogáveis (venceu em 18/06/2025, contados da última assinatura), sem prorrogação achada; continua no site.",
+   "Temas: saude-prisional (principal), cuidados-com-a-pele-e-feridas, doencas-infecciosas-e-transmissiveis e prescricao-e-receituario (prescrição por enfermeiro)."
+  ],
+  "erros": [
+   "Ligaduras do Calibri gravadas pelo Firefox como caracteres de controle (U+0001 a U+0006), que o get_text() perde ('objevo', 'nea pedis'); resolvidas pela cópia ajustada do extrator, com dois casos corrigidos à mão na imagem ('tínea', '81tica').",
+   "O extrator do repositório não reconhecia o cabeçalho e o rodapé de impressão do Firefox; tratado na cópia ajustada."
+  ],
+  "inconsistencias": [
+   "O texto chama a afecção de 'Tinea corpis localizada' e os quadros do anexo, de 'Tinea corporis localizada'; a assinatura traz 'MEDREI' e o bloco de elaboradores 'Medre'."
+  ]
+ },
+ {
+  "id": "R6-0540",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/CARTEIRA-DE-SERVICOS-SESDF-2023-ORTOPEDIA.md",
+  "titulo_curto": "Anexo I - Carteira de Serviços Ortopedia SES-DF (consultas ambulatoriais e cirurgias eletivas por hospital)",
+  "linhas": 497,
+  "temas": [
+   "carteira-de-servicos",
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 344703,
+  "pdf_sha256": "3b4f46310085755a5a4eb707a12a9498d38ee15e8951f914e4939d158d50b1f1",
+  "palavras_pdf": 4133,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "4.174 palavras no PDF, descontados os 41 'o' do marcador de segundo nível do Word.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   "ortopedia-e-traumatologia — especialidade sem tema próprio na taxonomia (notas GESCIR de encaminhamento, cirurgias eletivas e retaguarda de urgência em ortopedia)"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Transcrita como obra própria (publicada em PDF separado), com o nome CARTEIRA-DE-SERVICOS-SESDF-2023-ORTOPEDIA, especie 'outro' e natureza 'gestao', por não haver padrão de nome para carteira de serviços nas instruções; a coordenadora pode preferir outro nome.",
+   "LIGAÇÃO PARA A COORDENADORA: é o 'Anexo I' de nota técnica de ortopedia da GESCIR de 2023, provavelmente a NOTA-TECNICA-SESDF-23-2023-GESCIR-REGULACAO-CIRURGIAS-ELETIVAS-ORTOPEDIA (Anexo I SEI 123108536, 'carteira de serviços ofertados por cada Unidade'; criada em 25/09/2023, mesma data do PDF), ou a NOTA-TECNICA-SESDF-21-2023-GESCIR-ENCAMINHAMENTO-ORTOPEDIA-TRAUMATOLOGIA ('CARTEIRAS DE SERVIÇO ATUALIZADAS DOS SERVIÇOS - ANEXO I'). As duas registram no acervo que o Anexo I não veio no PDF publicado. Não gravei relação em `relacoes` (não está expressa no documento); se a coordenadora confirmar, pode citar este arquivo nas Observações da nota-mãe.",
+   "Extração legível pelo onda6_word.py; não foi preciso OCR.",
+   "Autor: 'Campo não encontrado no documento' (o PDF não traz unidade nem assinatura)."
+  ],
+  "erros": [
+   "Tabela do HRG com o cabeçalho sozinho no pé da página 9: o extrator leu o cabeçalho como título e a primeira linha de dados como cabeçalho; refeita à mão.",
+   "O extrator colou o título 'Cirurgias Eletivas' ao último item da lista do HRT; separado."
+  ],
+  "inconsistencias": [
+   "O manifesto e o site chamam a obra de 'Carteira de Serviços de Ortopedia da SES' (seção Outras Notas Técnicas), sem dizer de que nota é anexo."
+  ]
+ },
+ {
+  "id": "R6-0560",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2024-GESSP-CADASTRO-PEC-E-SUS-APS-PRIVADOS-DE-LIBERDADE.md",
+  "titulo_curto": "Nota Técnica N.º 3/2024 - SES/SAIS/COAPS/DAEAP/GESSP (conjunta GESSP/DAEAP e GEQUALI/DESF) — Cadastro no PEC e-SUS APS de pessoas privadas de liberdade",
+  "linhas": 372,
+  "temas": [
+   "saude-prisional",
+   "cadastros-e-sistemas-de-informacao",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": "2027-05-13",
+  "pdf_bytes": 963645,
+  "pdf_sha256": "9a9133cceb8c409890662f0dabd8b5052215056e01c45d298ab5fe95bf614880",
+  "palavras_pdf": 4114,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_sei.py que retira o cabeçalho e o rodapé de impressão do Firefox (título e endereço no alto; 'n of N' e data e hora no pé) e resolve, palavra a palavra pelo dicionário português e pelas palavras do documento, as ligaduras do Calibri gravadas como caracteres de controle U+0001 a U+001F (também no texto do PDF da conferência), com registro das escolhas em <saida>.glifos.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_sei_g2_glifos_firefox.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Quadro 1 (estrutura e cadastro, páginas 2 a 4) montado à mão com células mescladas vazias nas linhas seguintes; totais conferidos (13358 e 27723).",
+   "Fluxograma do anexo (JPEG gravado girado 90° e partido entre as páginas 10 e 11) guardado uma vez e transcrito em lista na ordem do fluxo.",
+   "Vigência: 36 meses após as assinaturas (fim declarado calculado a partir da última assinatura, 13/05/2024 → 13/05/2027).",
+   "relacoes: fundamenta-se-em Portaria Interministerial nº 1/2014, Portaria GM/MS nº 2.298/2021, Portaria GM/MS nº 2.436/2017 e Portaria SES-DF nº 77/2017 (considerandos da base legal), todas com alvo null."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O texto diz '09 (nove) Unidades Básicas de Saúde Prisionais' e o Quadro 1 totaliza 10 UBSP.",
+   "A Portaria SES-DF nº 77/2017 aparece com três datas: 14 de fevereiro de 2017 (item 1), 14/07/2017 (item 4) e 14 de Setembro de 2017 (referências)."
+  ]
+ },
+ {
+  "id": "R6-0561",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2022-GESSP-MANEJO-DENGUE-SISTEMA-PRISIONAL.md",
+  "titulo_curto": "Nota Técnica N.º 2/2022 - SES/SAIS/COAPS/DAEAP/GESSP — Organização do processo de trabalho para o manejo da dengue no sistema prisional do DF",
+  "linhas": 407,
+  "temas": [
+   "saude-prisional",
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 549300,
+  "pdf_sha256": "e803f10d785886076d2ed3d86193370e0e99c130ff7d274b0d1c099e77961a21",
+  "palavras_pdf": 4209,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_sei.py que retira o cabeçalho e o rodapé de impressão do Firefox (título e endereço no alto; 'n of N' e data e hora no pé) e resolve, palavra a palavra pelo dicionário português e pelas palavras do documento, as ligaduras do Calibri gravadas como caracteres de controle U+0001 a U+001F (também no texto do PDF da conferência), com registro das escolhas em <saida>.glifos.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_sei_g2_glifos_firefox.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Duas tabelas montadas à mão (UBSP com células mescladas lidas pelos retângulos desenhados; organização do serviço por classificação de risco, unida entre as páginas 4 e 5).",
+   "Quadro 1 (tipos de depósitos do Aedes aegypti) em imagem guardado e transcrito em tabela por leitura visual.",
+   "Vigência: vigente até nova versão ou normativa posterior que a suplante; a NT nº 2/2024 - SAIS/RUE (dengue e arboviroses), já no acervo, não a cita nem a revoga."
+  ],
+  "erros": [
+   "Mesmas ligaduras em caracteres de controle do Firefox (6 casos sem palavra no dicionário, todos 'ti', conferidos na imagem)."
+  ],
+  "inconsistencias": [
+   "O texto 'De acordo, e encaminha-se para o Gabinete do SAA/SES' e 'Autorizo' do Secretário-Adjunto Marcus Antônio Costa não têm assinatura eletrônica correspondente no PDF (só 4 assinaturas, até o Subsecretário)."
+  ]
+ },
+ {
+  "id": "R6-0586",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2022-GESSP-FLUXO-ATENCAO-INTEGRAL-PRIVADOS-DE-LIBERDADE.md",
+  "titulo_curto": "Nota Técnica N.º 1/2022 - SES/SAIS/COAPS/DAEAP/GESSP — Fluxo da Atenção Integral à Saúde da Pessoa Privada de Liberdade",
+  "linhas": 451,
+  "temas": [
+   "saude-prisional",
+   "atencao-primaria-a-saude",
+   "organizacao-do-sus"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 192609,
+  "pdf_sha256": "b2018ce2c1fee69cb7c93defd65c7d6e0902f6a2397a8330e7a50791d1787585",
+  "palavras_pdf": 6742,
+  "faltando": 18,
+  "sobrando": 11,
+  "explicacao_diferencas": "'benepcio(s)' (9) e 'psica' (1): o texto do PDF lê o glifo 'fí' como 'P' (transcrito 'benefício(s)', 'física'); 'polí'+'ca' (ligadura lida como vírgula) = 'política'; 'g', 'j', 'ç' = traços de descendentes soltos no alto da página 8; 'urd', 's', 'e' = linha 'URD´s e' repetida pela quebra de página do wkhtmltopdf no Anexo III, transcrita uma vez.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_word.py que resolve, palavra a palavra pelo dicionário português e pelas palavras do documento, as ligaduras do Calibri que o wkhtmltopdf do SEI gravou como ':' entre letras, U+FFFD, '\\r' ou caractere de controle (também no texto do PDF da conferência), com registro das escolhas em <saida>.glifos.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_word_g2_glifos.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Nº 1/2022 tirado do próprio documento (o site não traz o número).",
+   "Tabelas dos Anexos II e III montadas à mão (o extrator as partiu); cabeçalho de dois níveis do Anexo II em duas linhas e títulos de órgão/região em negrito na primeira coluna; células mescladas vazias nas linhas seguintes.",
+   "Fluxograma do Anexo I (vetor, Bizagi) recortado em 200 dpi e transcrito em lista com raias e anotações.",
+   "Dois-pontos depois dos títulos em negrito das definições mantidos como estão no texto do PDF, embora não apareçam na imagem (mesmo código do glifo de ligadura)."
+  ],
+  "erros": [
+   "O extrator repetiu a linha da referência à Portaria Conjunta N° 07/2022 (cortada na quebra de página); retirada a repetição.",
+   "Linha vazia criada na tabela das UBSP pela quebra de página; retirada."
+  ],
+  "inconsistencias": [
+   "A tabela do item 4.4.1 lista 'UBSP 20 São Sebastião' para CDP I e II, e o Anexo II e o fluxograma também a 'UBSP 21'."
+  ]
+ },
+ {
+  "id": "R6-0606",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-4-2025-COAPS-CHIKUNGUNYA-MANEJO-CLINICO.md",
+  "titulo_curto": "Nota Informativa n.º 4/2025 - SES/SAIS/COAPS — Chikungunya (apresentações clínicas, diagnóstico, manejo e vigilância)",
+  "linhas": 823,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "atencao-primaria-a-saude",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1989458,
+  "pdf_sha256": "1eee39e07e8cfa27e61708738eac876880c2f091f928a4113ca3a5f176d871b3",
+  "palavras_pdf": 5372,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Contagem sobre o texto do PDF lido sem o recorte da página: no item 9.2 cinco linhas longas saem da margem e foram cortadas pelo wkhtmltopdf; com o recorte padrão, o PDF tem 5.368 palavras e as palavras cortadas aparecem mais curtas.",
+  "figuras_guardadas": 18,
+  "leituras_pendentes": 2,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Obra estadual/distrital (SES/SAIS/COAPS com GVDT/SVS), não federal, embora reproduza quadros e fluxogramas do Ministério da Saúde (fonte DEDT/SVSA/MS); transcrita.",
+   "Nome NOTA-INFORMATIVA-SESDF-4-2025-COAPS-..., especie nota-tecnica, como as outras notas informativas do acervo.",
+   "Marcadores de lista desenhados lidos pelos desenhos da página (o onda6_word.py não os reconhece).",
+   "Quadros de medicamentos 2, 3 (quatro imagens) e 4 e Quadro 6 transcritos em tabela, com cada dose relida na imagem ampliada; fluxogramas das fases aguda, pós-aguda e crônica do adulto em lista.",
+   "Leituras pendentes (Trilha I): Figura 3/Fluxograma 1 (classificação de casos e de risco) e Anexo 2/Fluxograma 3 (manejo na criança, com doses pediátricas), com mais de 200 palavras em letra pequena.",
+   "Duas imagens que o extrator não pôs no corpo (escala EVA da Figura 4 e escore do DN4) foram acrescentadas; figuras renumeradas na ordem do documento (p001-figura-1 a p014-figura-18)."
+  ],
+  "erros": [
+   "O onda6_word.py não reconheceu os marcadores de lista desenhados nem colocou duas imagens pequenas com informação; resolvido à mão.",
+   "Quadro 1 do corpo saiu com nome do sistema e texto misturados em quatro linhas; refeito."
+  ],
+  "inconsistencias": [
+   "O manifesto dá a esta obra o documento SEI 209032204; o PDF é o documento SEI nº 170273002 (processo 00060-00242171/2025-57).",
+   "Sob a legenda 'Quadro 5. Efeitos adversos próprios das classes terapêuticas…' o PDF traz as notas (1) a (4) dos fluxogramas e o quadro de fisioterapia, não um quadro de efeitos adversos.",
+   "Item 9.2 com cinco linhas cortadas na margem direita do PDF (texto perdido na fonte)."
+  ]
+ },
+ {
+  "id": "R6-0559",
+  "arquivo_md": "",
+  "titulo_curto": "Guia orientativo para prescrição de Medicamentos Isentos de Prescrição (MIP) na APS (SES/SULOG/DIASF, 2024)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1198536,
+  "pdf_sha256": "ee48230a5f5e86613177cc1bf5c5a30367fb19e1d8cda4ba74294f92de5b4b7f",
+  "palavras_pdf": 14748,
+  "faltando": 44,
+  "sobrando": 62,
+  "explicacao_diferencas": "Resultado da extração de teste com o onda6_word.py, não de transcrição concluída.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "Não concluída com qualidade no tempo do lote; .md não gravado. Diagnóstico para quem retomar: PDF do InDesign (81 páginas, 21 medicamentos com as mesmas 16 seções, quadros de doses por faixa etária e indicação); a extração de teste com ferramentas/onda6_word.py lê bem o texto e a maior parte dos quadros de dose (find_tables), mas exige: (1) retirar 208 hífens condicionais U+00AD seguidos de espaço ('impor (hífen condicional)  tante'); (2) corrigir letras deslocadas pelo espaçamento de caractere nas células ('desbridamentod e', 'e nxaguar', 'p or via oral', 'D ose máxima', 'infal matórias', 'mgdeferro/kgpordia' — 44 faltando e 62 sobrando na conferência); (3) refazer os esquemas de administração sem tabela detectada (Babosa, Cloreto de sódio, Confrei e outros em que o rótulo 'Adultos' entrou no meio do texto) e só 16 das 21 seções 'ESQUEMA(S) DE ADMINISTRAÇÃO' foram achadas pelo texto; (4) marcar títulos (só 91 dos ~330 títulos numerados saíram como ###) e o nome de cada medicamento; (5) a capa traz o título em fonte sem Unicode (linha de caracteres ilegíveis no texto); (6) reler cada dose dos 21 quadros contra o PDF. Nomear como MANUAL-SESDF-2024-PRESCRICAO-MIP-ATENCAO-PRIMARIA (ou GUIA, conforme a coordenadora). Inconsistência já vista: a seção BABOSA (Aloe vera) lista os códigos SES de 'cordia verbenacea gel 10% (erva baleeira)', como no original."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Deixada por último, como pedido; devolvida em problemas por não caber com qualidade no lote (dose a dose em 21 quadros)."
+  ],
+  "erros": [
+   "Aviso de processo (todo o grupo): por engano, um comando de contagem de linhas incluiu `git status --porcelain` (só leitura, saída descartada); nenhum outro comando git foi usado e nada do repositório foi alterado por ele."
+  ],
+  "inconsistencias": []
+ }
+]

@@ -25,6 +25,8 @@ vigencia:
   verificada_em: 2026-12-09
   fonte_verificacao: "Página de notas técnicas do site da SES-DF (seção Outras Notas Técnicas), consultada em 01/12/2026; a nota não declara prazo de validade"
 relacoes:
+  - {tipo: edicao-posterior-de, referencia: "Nota Técnica nº 7/2018 - COAPS (atenção à saúde dos beneficiários do Programa Bolsa Família), 17/10/2018", alvo: NOTA-TECNICA-SESDF-7-2018-COAPS-ATENCAO-SAUDE-BENEFICIARIOS-BOLSA-FAMILIA}
+  - {tipo: edicao-anterior-de, referencia: "Nota Técnica nº 2/2024 - SES/SAIS/COAPS/DAEAP/GASPVP (Bolsa Família), 29/05/2024", alvo: NOTA-TECNICA-SESDF-2-2024-GASPVP-ATENCAO-SAUDE-BENEFICIARIOS-BOLSA-FAMILIA}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 14.601, de 19/06/2023 (Programa Bolsa Família)", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Nota Técnica nº 257 – Ofício-Circular nº 20/2018/CGAN/DAB/SAS/MS", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 2.436, de 21/09/2017 (Política Nacional de Atenção Básica)", alvo: null}
@@ -66,6 +68,7 @@ acesso: publico
 - **Fidelidade:** grafias do original mantidas ("(CRAS) ,", "em saúde .", "‘Meu INSS’ ,", "e-Gestordo pelo sistema", "brasileiro,a notificação", "aprecerá", "atribuido", "pré- natal", "e- mail", "clique no ícone . ..", "BPF" por "PBF" na tabela do Anexo VI, "DOS SISTEMA PRISIONAL", "Estatura em cm (B" e "Segue o fluxo" nas figuras).
 - **Rotinas de revisão:** a conferência palavra a palavra foi feita com `g4_conferir.py` (só o Conteúdo Integral, sem marcação Markdown, imagens e texto das figuras, contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas e NFKC nos dois lados) e as ligaduras trocadas foram procuradas com `g4_suspeitos.py` (caractere de controle, maiúscula ou algarismo no meio de palavra minúscula e palavra fora do dicionário do `pyspellchecker`), rotinas de revisão do grupo 4 do lote de 08/12/2026 reutilizadas sem mudança (não são extratores); cópias guardadas em `revisoes/onda6-lotes/2026-12-09/extratores/grupo4/`.
 - **Conferência palavra a palavra:** 3.946 palavras no PDF e na transcrição (sem o texto lido das figuras), nenhuma faltando e nenhuma sobrando.
+- **Edições (12/12/2026):** gravadas as relações com as duas notas do mesmo assunto transcritas no lote de 12/12/2026: `edicao-posterior-de` a Nota Técnica nº 7/2018 COAPS (mesma estrutura e boa parte do texto igual) e `edicao-anterior-de` a Nota Técnica nº 2/2024 GASPVP (de 29/05/2024, que reorganiza o texto). Nenhuma cita ou revoga esta nota, cuja vigência não muda (CONCEITOS.md §4; `backlog-versoes.md` v1.79.0). O Anexo V da NT 2/2024 traz as mesmas 14 telas deixadas aqui como leitura pendente, lá transcritas.
 
 ---
 

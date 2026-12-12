@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-10 (Manual do PDPAS — aquisições e prestação de contas — na pasta 10)
-**Total de arquivos:** 589 (544 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-12 (Onda 6: 42 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 631 (586 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -266,7 +266,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (365 documentos)
+## 10-protocolos-e-notas-tecnicas/ (407 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -637,6 +637,48 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `NOTA-TECNICA-SESDF-9-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-NEUROLOGIA-INFANTIL.md` | Critérios de encaminhamento para Fisioterapia em Neurologia Infantil e Estimulação Precoce (NT 9/2022 GESSF) | ~249 |
 | `NOTA-TECNICA-SESDF-9-2023-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-REABILITACAO-CARDIOVASCULAR.md` | NT 9/2023 GESSF — critérios de encaminhamento para Fisioterapia em Reabilitação Cardiovascular Adulto | ~211 |
 | `MANUAL-SESDF-2024-AQUISICAO-E-PRESTACAO-DE-CONTAS-PDPAS.md` | Manual descritivo dos processos de aquisição de materiais e serviços e de prestação de contas pelo PDPAS (Escritório de Processos, v2.0 de 03/09/2024; 2 diagramas BPMN) | ~496 |
+| `CARTEIRA-DE-SERVICOS-SESDF-2023-ORTOPEDIA.md` | Anexo I - Carteira de Serviços Ortopedia SES-DF (consultas ambulatoriais e cirurgias eletivas por hospital) | ~497 |
+| `MANUAL-SESDF-2021-GERENCIAMENTO-LOCAL-APS-MANUAL-GSAP.md` | Manual GSAP — Manual de Gerenciamento Local da APS do DF (2021), páginas 1 a 20 | ~813 |
+| `NOTA-INFORMATIVA-SESDF-10-2024-GCBAF-MEDICAMENTOS-TRATAMENTO-QUIMIOPROFILAXIA-COQUELUCHE.md` | Nota Informativa 10/2024 GCBAF — fluxo de medicamentos para tratamento e quimioprofilaxia da coqueluche | ~327 |
+| `NOTA-INFORMATIVA-SESDF-29-2026-GRF-ACESSO-SI-PNI-SCPA.md` | NI 29/2026 GRF — acesso ao SI-PNI pelo SCPA | ~163 |
+| `NOTA-INFORMATIVA-SESDF-3-2025-GASPVP-CADASTRO-EQUIDADE-PEC-ESUS-APS.md` | Nota Informativa 3/2025 GASPVP — campos de equidade nos cadastros do PEC e-SUS APS | ~822 |
+| `NOTA-INFORMATIVA-SESDF-33-2026-GRF-PARECER-EPIDEMIOLOGICO-SERVICOS-PRIVADOS-VACINACAO.md` | NI 33/2026 GRF — parecer epidemiológico dos serviços privados de vacinação | ~329 |
+| `NOTA-INFORMATIVA-SESDF-4-2025-COAPS-CHIKUNGUNYA-MANEJO-CLINICO.md` | Nota Informativa n.º 4/2025 - SES/SAIS/COAPS — Chikungunya (apresentações clínicas, diagnóstico, manejo e vigilância) | ~823 |
+| `NOTA-INFORMATIVA-SESDF-5-2021-GAFAE-MEDICAMENTOS-BRUCELOSE-HUMANA.md` | Nota Informativa nº 5/2021 - SES/SAIS/CATES/DIASF/GAFAE — medicamentos para brucelose humana | ~258 |
+| `NOTA-INFORMATIVA-SESDF-6-2021-GAFAE-MEDICAMENTOS-COLERA.md` | Nota Informativa nº 6/2021 - SES/SAIS/CATES/DIASF/GAFAE — medicamentos para cólera | ~208 |
+| `NOTA-TECNICA-SESDF-1-2015-SAPS-IMPLANTACAO-CADERNETA-DA-GESTANTE.md` | NT SES-DF 1/2015 SAPS e NUSM — implantação e utilização da Caderneta da Gestante | ~224 |
+| `NOTA-TECNICA-SESDF-1-2022-GESNUT-FORMULAS-NUTRICIONAIS-EPIDERMOLISE-BOLHOSA-HUB.md` | Nota Técnica N.º 1/2022 - SES/SAIS/COASIS/DASIS/GESNUT — Dispensação das fórmulas nutricionais do PTNED na Farmácia Escola do HUB para pacientes com epidermólise bolhosa | ~281 |
+| `NOTA-TECNICA-SESDF-1-2022-GESSP-FLUXO-ATENCAO-INTEGRAL-PRIVADOS-DE-LIBERDADE.md` | Nota Técnica N.º 1/2022 - SES/SAIS/COAPS/DAEAP/GESSP — Fluxo da Atenção Integral à Saúde da Pessoa Privada de Liberdade | ~451 |
+| `NOTA-TECNICA-SESDF-1-2023-GESAD-FLUXO-ATENCAO-DOMICILIAR-ALTA-COMPLEXIDADE.md` | NT 1/2023 GESAD — fluxo do Serviço de Atenção Domiciliar de Alta Complexidade (SAD-AC) | ~574 |
+| `NOTA-TECNICA-SESDF-1-2023-GESSP-ACOLHIMENTO-PESSOAS-PRIVADAS-DE-LIBERDADE.md` | NT 1/2023 GESSP — acolhimento das pessoas privadas de liberdade no sistema prisional do DF | ~359 |
+| `NOTA-TECNICA-SESDF-1-2023-SINFRA-AUDIENCIA-PUBLICA-VIGILANCIA-PATRIMONIAL.md` | NT 1/2023 SINFRA — respostas à Audiência Pública 01/2023 (vigilância patrimonial) | ~452 |
+| `NOTA-TECNICA-SESDF-1-2024-CCPS-PROMOCAO-DA-SAUDE-EMENDAS-PARLAMENTARES.md` | NT 1/2024 CCPS — avaliação de projetos de promoção da saúde de emendas parlamentares | ~297 |
+| `NOTA-TECNICA-SESDF-10-2018-COAPS-ATENDIMENTO-IMIGRANTE-REFUGIADO-APS.md` | Nota Técnica SEI-GDF nº 10/2018 - SES/SAIS/COAPS — atendimento ao imigrante ou refugiado na APS | ~217 |
+| `NOTA-TECNICA-SESDF-13-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-VASCULAR.md` | NT 13/2022 GESSF — encaminhamento para Fisioterapia Vascular | ~247 |
+| `NOTA-TECNICA-SESDF-2-2017-COAPS-PORTARIA-77-2017-MAIS-MEDICOS.md` | Nota Técnica nº 02/2017 – COAPS/SAIS/SES-DF — Portaria SES-DF nº 77/2017 aplicada ao Programa Mais Médicos | ~180 |
+| `NOTA-TECNICA-SESDF-2-2022-GESSP-MANEJO-DENGUE-SISTEMA-PRISIONAL.md` | Nota Técnica N.º 2/2022 - SES/SAIS/COAPS/DAEAP/GESSP — Organização do processo de trabalho para o manejo da dengue no sistema prisional do DF | ~407 |
+| `NOTA-TECNICA-SESDF-2-2022-GVDANT-DUVIDAS-DISPOSITIVOS-ELETRONICOS-PARA-FUMAR.md` | Nota Técnica nº 02/2022 - SES/SVS/DIVEP/GVDANT — Dúvidas mais frequentes sobre os dispositivos eletrônicos para fumar | ~133 |
+| `NOTA-TECNICA-SESDF-2-2024-GASPVP-ATENCAO-SAUDE-BENEFICIARIOS-BOLSA-FAMILIA.md` | NT 2/2024 GASPVP — atenção à saúde da população beneficiária do Programa Bolsa Família (com o Anexo I, R6-0555) | ~710 |
+| `NOTA-TECNICA-SESDF-2-2026-GASF-IMPLANTE-SUBDERMICO-ETONOGESTREL-APS.md` | NT 2/2026 GASF — implante subdérmico de etonogestrel (LARC) na APS | ~786 |
+| `NOTA-TECNICA-SESDF-3-2018-COAPS-ANEXO-LISTA-UNIDADES-ASSISTENCIA-SOCIAL.md` | Lista de CRAS, CREAS, Centros POP, COSE, unidades de acolhimento e Nusef (SEDESTMIDH) — anexo da Nota Técnica nº 3/2018 - COAPS | ~184 |
+| `NOTA-TECNICA-SESDF-3-2020-ARAS-TRIAGEM-NEONATAL-TESTE-DO-PEZINHO.md` | NT 3/2020 ARAS — Triagem Neonatal Biológica (Teste do Pezinho) | ~273 |
+| `NOTA-TECNICA-SESDF-3-2020-GESAD-FLUXO-ATENCAO-DOMICILIAR-ALTA-COMPLEXIDADE.md` | NT 3/2020 GESAD — fluxo do Serviço de Atenção Domiciliar de Alta Complexidade (SAD-AC) | ~592 |
+| `NOTA-TECNICA-SESDF-3-2023-GENFAPS-MANEJO-AFECCOES-DERMATOLOGICAS-APS-PRISIONAL.md` | Nota Técnica N.º 3/2023 - SES/SAIS/COASIS/DIENF/GENFAPS — Manejo de afecções dermatológicas por enfermeiro e médico na APS prisional | ~438 |
+| `NOTA-TECNICA-SESDF-3-2024-COAPS-PRESCRICAO-MEDICAMENTOS-ISENTOS-DE-PRESCRICAO-APS.md` | NT 3/2024 COAPS — prescrição de medicamentos isentos de prescrição (MIP) na APS | ~284 |
+| `NOTA-TECNICA-SESDF-3-2024-GESSP-CADASTRO-PEC-E-SUS-APS-PRIVADOS-DE-LIBERDADE.md` | Nota Técnica N.º 3/2024 - SES/SAIS/COAPS/DAEAP/GESSP (conjunta GESSP/DAEAP e GEQUALI/DESF) — Cadastro no PEC e-SUS APS de pessoas privadas de liberdade | ~372 |
+| `NOTA-TECNICA-SESDF-3-2026-COAPS-TELEDIAGNOSTICO-RETINA-APS.md` | Nota Técnica nº 3/2026 - SES/SEAS/SAIS/COAPS — Projeto Piloto de Telediagnóstico de Retina na APS | ~1039 |
+| `NOTA-TECNICA-SESDF-30-2024-GRF-ENCAMINHAMENTO-CRIE-VIRTUAL.md` | NT 30/2024 GRF — encaminhamento ao CRIE/DF virtual | ~241 |
+| `NOTA-TECNICA-SESDF-4-2024-GAB-RELATORIOS-MEDICOS-PCD-TEA-EDUCACAO-INCLUSIVA.md` | NT 4/2024 SES/GAB — relatórios médicos circunstanciados para PcD e TEA na educação inclusiva | ~281 |
+| `NOTA-TECNICA-SESDF-4-2026-GVAZ-IMPLOSAO-TORRE-PALACE-RISCO-BIOLOGICO.md` | NT 4/2026 GVAZ — recomendações de saúde pública para a implosão do edifício Torre Palace | ~243 |
+| `NOTA-TECNICA-SESDF-5-2023-GCBAF-FLUXO-MEDICAMENTOS-HANSENIASE.md` | Nota Técnica nº 5/2023 - SES/SAIS/CATES/DIASF/GCBAF — fluxo de distribuição e fornecimento dos medicamentos da hanseníase | ~397 |
+| `NOTA-TECNICA-SESDF-5-2023-GERPIS-ATENDIMENTO-MEDICINA-ANTROPOSOFICA.md` | NT 5/2023 GERPIS — atendimento e encaminhamento de Medicina Antroposófica | ~287 |
+| `NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES.md` | NT 5/2023 SAIS — RUE no enfrentamento à dengue e arboviroses (edição anterior da NT 2/2024) | ~964 |
+| `NOTA-TECNICA-SESDF-5-2024-COAPS-INDICE-VULNERABILIDADE-TERRITORIAL-APS.md` | Nota Técnica nº 5/2024 - SES/SAIS/COAPS — Índice de Vulnerabilidade Territorial da APS (IVT-APSDF), com o Anexo 4 | ~1302 |
+| `NOTA-TECNICA-SESDF-7-2018-COAPS-ATENCAO-SAUDE-BENEFICIARIOS-BOLSA-FAMILIA.md` | NT 7/2018 COAPS — atenção à saúde dos beneficiários do Programa Bolsa Família (com Anexo I, R6-0579) | ~528 |
+| `NOTA-TECNICA-SESDF-7-2023-GERPIS-USO-DE-OLEOS-NA-SHANTALA.md` | NT 7/2023 GERPIS — uso de óleos na pele durante a prática da Shantala | ~297 |
+| `NOTA-TECNICA-SESDF-8-2020-GEO-ODONTOLOGIA-PREVENCAO-CONTROLE-COVID-19.md` | NT 8/2020 GEO (NT GEO 01/2020) — Odontologia: prevenção e controle na assistência a casos de COVID-19 | ~498 |
+| `NOTA-TECNICA-SESDF-8-2020-GESTI-CUIDADOS-PALIATIVOS-PANDEMIA-COVID-19.md` | NT 8/2020 GESTI — cuidados paliativos na pandemia de COVID-19 (comunicação, decisão, sintomas e autocuidado) | ~856 |
+| `NOTA-TECNICA-SESDF-8-2025-CATES-PALIVIZUMABE-TRANSICAO-NIRSEVIMABE.md` | Nota Técnica nº 8/2025 - SES/SEAS/SAIS/CATES — palivizumabe na transição para o nirsevimabe (sazonalidade 2026) | ~285 |
 
 ---
 
