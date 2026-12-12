@@ -1,0 +1,289 @@
+[
+ {
+  "id": "R6-0614",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-1-2023-GEVITHA-TRATAMENTO-QUIMIOPROFILAXIA-COQUELUCHE.md",
+  "titulo_curto": "Nota Informativa nº 1/2023 GEVITHA — tratamento e quimioprofilaxia da coqueluche",
+  "linhas": 212,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 425891,
+  "pdf_sha256": "b58a0e0a5b7b050f633f392694e3d803df5e1fc8917bc215ae4effb4fbe2d846",
+  "palavras_pdf": 1168,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome NOTA-INFORMATIVA-SESDF-… (convenção do acervo para nota informativa), especie nota-tecnica.",
+   "Seções 1 a 6 marcadas como ### à mão (o extrator não marcou: número em coluna à parte).",
+   "Quadro de esquemas terapêuticos (imagem) transcrito em tabela; gráfico de áreas transcrito com eixos, categorias, legenda e fonte (valores semanais não rotulados ficam só na imagem).",
+   "Status Conversão Revisada por causa da leitura visual.",
+   "E-mails gmail das áreas técnicas mantidos (contato de unidade, não de pessoa)."
+  ],
+  "erros": [
+   "Extrator colou as duas legendas ao parágrafo seguinte e pôs o símbolo de telefone depois do número; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "A legenda do quadro de esquemas terapêuticos é 'Gráfico 1.' no PDF, mas o texto o chama de 'Quadro 1'.",
+   "Referência 1 com 'Acesso em: 03/05/2021', anterior à nota (2023)."
+  ]
+ },
+ {
+  "id": "R6-0615",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-7-2024-GEVITHA-ALERTA-AUMENTO-GLOBAL-COQUELUCHE.md",
+  "titulo_curto": "Nota Informativa nº 7/2024 GEVITHA — alerta sobre o aumento global de coqueluche",
+  "linhas": 401,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude",
+   "imunizacao-e-vacinacao"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 237848,
+  "pdf_sha256": "ffed4b3404f56258be3f23ada7a6cb572db3ff31153ce8bf476f0f062303d937",
+  "palavras_pdf": 4179,
+  "faltando": 9,
+  "sobrando": 8,
+  "explicacao_diferencas": "Oito chamadas de referência sobrescritas escritas como ¹ ² ³ colados à palavra; o PDF junta o número à palavra em sete casos ('coqueluche1' etc.) e separa em um ('saúde' + '1').",
+  "figuras_guardadas": 6,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia de onda6_sei.py que lê o texto caractere a caractere (rawdict) e troca 'F', 'G', 'W' e '`' pelas ligaduras 'ti', 'tí', 'ft' e 'fí' quando a largura do glifo é a da ligadura (PDF do SEI exportado pelo wkhtmltopdf com Calibri), e o caractere de controle U+0015 da Calibri itálica por 'ti'; aplica a mesma troca ao texto do PDF na conferência.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo7/onda6_sei_g7_ligaduras_wkhtml.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Cópia ajustada do onda6_sei.py para as ligaduras trocadas do wkhtmltopdf (largura do glifo).",
+   "Subtítulos sem número em negrito como ####; itens de bolinha vazada como segundo nível.",
+   "Tabela 1 (texto) montada em tabela de três colunas.",
+   "Imagem da Figura 3 com máscara de transparência aplicada e salva em PNG."
+  ],
+  "erros": [
+   "Extrator original dava 'parFr', 'susceGveis', 'diWeria', '`sico' e 'Prevenon' (ligaduras da Calibri no wkhtmltopdf); resolvido pela cópia ajustada.",
+   "Chamadas sobrescritas saíam em linha própria e partiam parágrafos; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Link do PDF para o manual dos CRIE tem espaços e '=' no nome do arquivo."
+  ]
+ },
+ {
+  "id": "R6-0641",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-8-2024-GEVITHA-INTOXICACAO-ALIMENTAR-NOTIFICACAO-INTOXICACAO-EXOGENA.md",
+  "titulo_curto": "Nota Informativa nº 8/2024 GEVITHA — intoxicação alimentar x intoxicação exógena (notificação)",
+  "linhas": 143,
+  "temas": [
+   "vigilancia-em-saude",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 209981,
+  "pdf_sha256": "37fbcc569d37dd8a07c54463f5f6c327c155bef4117f07dec34cb0ddce4b7cc0",
+  "palavras_pdf": 673,
+  "faltando": 2,
+  "sobrando": 2,
+  "explicacao_diferencas": "Números sobrescritos das referências 3 e 4 escritos como '³.' e '⁴.' (PDF: '3' e '4').",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome do arquivo descreve o assunto (notificação de intoxicação alimentar como intoxicação exógena); título mantido como no original."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Título 'INTOXICAÇÃO ALIMENTAR x INVESTIGAÇÃO EXÓGENA' enquanto o texto trata de intoxicação exógena.",
+   "Anexo citado no item 4 (doc. SEI 148915651) não acompanha o PDF publicado."
+  ]
+ },
+ {
+  "id": "R6-0617",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-4-2024-GEVITHA-FLUXO-DISPENSACAO-SORO-ANTIDIFTERICO.md",
+  "titulo_curto": "Nota Informativa nº 4/2024 GEVITHA — fluxo de dispensação do soro antidiftérico",
+  "linhas": 229,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude",
+   "imunizacao-e-vacinacao"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 250891,
+  "pdf_sha256": "a9e262c10095df47d9782ac66db78495ea5f74aa129052d30ad148326e99e1c3",
+  "palavras_pdf": 1906,
+  "faltando": 1,
+  "sobrando": 1,
+  "explicacao_diferencas": "'Portaria N⁰ 508' com zero sobrescrito escrito como caractere (PDF: 'N0').",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Relação 'revoga' para a nota técnica de 2020 sobre o SAD (doc. SEI 34508749), pela frase 'o instrumento normativo anterior (34508749) perde vigência'; alvo null (fora do acervo).",
+   "Quadros 1 e 2 (tabelas desenhadas) montados à mão como tabelas."
+  ],
+  "erros": [
+   "Extrator deu os quadros célula a célula e partiu 'Portaria N⁰ 508' em três parágrafos; corrigido."
+  ],
+  "inconsistencias": [
+   "Nota datada de 15/02/2024, assinaturas de 15/03/2024 e referência com 'Acesso em: 13/03/2024'."
+  ]
+ },
+ {
+  "id": "R6-0653",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-9-2021-GAFAE-MEDICAMENTOS-FILARIOSE-LINFATICA.md",
+  "titulo_curto": "Nota Informativa nº 9/2021 GAFAE — medicamentos para filariose linfática",
+  "linhas": 192,
+  "temas": [
+   "assistencia-farmaceutica",
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 152781,
+  "pdf_sha256": "5b020c457ee645bf14807284bc1fabee36929b1598b1ad8d502fff86226b265c",
+  "palavras_pdf": 818,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Mesmo padrão das NI 5/2021 e 6/2021 da GAFAE já no acervo (nome, temas, títulos).",
+   "Seções 1 a 7 como ### e 'DIETILCARBAMAZINA' como #### à mão."
+  ],
+  "erros": [
+   "Quebra de página juntou dois itens de lista do item 4; separados."
+  ],
+  "inconsistencias": [
+   "Nota datada de 03/09/2021 e assinada em 07/10/2021."
+  ]
+ },
+ {
+  "id": "R6-0659",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2024-GEVITHA-SURTO-SINDROME-GRIPAL.md",
+  "titulo_curto": "Nota Técnica nº 4/2024 GEVITHA — surto de síndrome gripal",
+  "linhas": 304,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 242540,
+  "pdf_sha256": "cf93d58995bff11839c961d9796675c6ee8762426b63ccca90d427bcf94931be",
+  "palavras_pdf": 2659,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Relação 'revoga' para a Nota Técnica N.º 12/2022 - SES/SVS/DIVEP/GEVITHA ('Esta nota substitui…'); alvo null (fora do acervo).",
+   "Referência 3 é nota técnica da ANVISA apenas citada; não transcrita."
+  ],
+  "erros": [
+   "Número '1.' da referência 1 caiu no meio do texto; recolocado. U+200B retirado do fim de um endereço."
+  ],
+  "inconsistencias": [
+   "Link do e-mail do CIEVS aponta para notificadf@gmail.com, texto diz notificadf@saude.df.gov.br.",
+   "Item 2.2 termina em 'São considerados, para esse fim,' sem continuação; subitens do item 6 numerados 4.1 a 4.3.",
+   "Nota datada de 29/04/2024 e assinada em 16/05/2024."
+  ]
+ },
+ {
+  "id": "R6-0660",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-SN-2025-GEVITHA-VIGILANCIA-SENTINELA-SINDROME-GRIPAL.md",
+  "titulo_curto": "Nota Técnica (sem número) GEVITHA, jan. 2025 — vigilância sentinela da síndrome gripal no DF",
+  "linhas": 555,
+  "temas": [
+   "vigilancia-em-saude",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1123745,
+  "pdf_sha256": "217107afe1be0cbd0329d3fd8b2e25d2017f4d39a67fcbe676de0fce0eab9572",
+  "palavras_pdf": 3519,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "26 'o' de marcador de segundo nível do Word descontados do PDF (3.545 → 3.519).",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nota sem número: nome NOTA-TECNICA-SESDF-SN-2025-GEVITHA-… seguindo o precedente das notas SN-2019-DSINT.",
+   "data_criacao '2025-01' (capa: janeiro de 2025); data_publicacao 2025-01-31 (geração do PDF); sem assinatura eletrônica.",
+   "Capa em imagem de página inteira só com marcador (não guardada).",
+   "Oito códigos QR não guardados: endereço decodificado com OpenCV (cv2.QRCodeDetector) e escrito no marcador.",
+   "Painel do InfoSaúde (Figura 1) guardado: só dados agregados, sem pessoa identificável.",
+   "Fluxograma (imagem) transcrito em lista na ordem das setas (§FLUXO, fluxograma simples)."
+  ],
+  "erros": [
+   "Extrator marcou como título o título da página 2 e parte de uma frase em destaque, deu o Quadro 1 com seis colunas e juntou classificações de encerramento e referências; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Numeração repetida '4. DIAGNÓSTICO' e '4. FLUXO…'.",
+   "Texto fala em 12 indicadores e lista 13.",
+   "Link do e-mail gripedf aponta para 'saude.df.gob.br'."
+  ]
+ },
+ {
+  "id": "R6-0616",
+  "arquivo_md": null,
+  "titulo_curto": "Nota Técnica nº 1/2020 SES/SAIS/COAPS — COVID-19 na APS, versão 4 (03/09/2020)",
+  "linhas": 0,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1574351,
+  "pdf_sha256": "6ba064e479e9b98429780f3dddf6f00554ac644dc61a2d23c20b5fc5da722a38",
+  "palavras_pdf": 27170,
+  "faltando": 10,
+  "sobrando": 8,
+  "explicacao_diferencas": "Primeira extração (onda6_word.py, sem revisão): chamadas sobrescritas coladas ('respiratório7', 'sintomas8', 'motivo9'), palavras partidas na letra capitular/negrito ('o'+'rientações', 'f'+'luxogramas') e '121' de um número de processo com nota.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "Não transcrita nesta execução (sem .md gravado): não coube com qualidade no restante do lote, depois das sete notas menores e de uma interrupção pelo limite de uso. Diagnóstico para quem retomar: PDF do Google Docs (Skia/PDF m87, U+200B), 62 páginas, 27.170 palavras; onda6_word.py extrai o texto com conferência quase limpa (faltando 10, sobrando 8, 126 linhas de cabeçalho/rodapé 'Nota Técnica Nº 01/2020 … Página N de 62' retiradas), mas a revisão é longa: (1) sumário de duas páginas sai metade em tabela e metade em parágrafos e precisa virar tabela D3 com âncoras; (2) níveis de título errados em dezenas de pontos (subtítulos em caixa alta viram ###, títulos 4.2, 5.2.1, 5.2.2 e 5.3 partidos em duas linhas, nomes dos signatários como ###); (3) Quadros 1 a 9 com células mescladas e listas dentro das células (Quadros 3, 4, 5 e 7 com 2 a 3 colunas e marcadores, Quadro 8 em caixa) precisam ser remontados contra a página; (4) listas de vários níveis com itens partidos na quebra de linha e alíneas fora do nível; (5) figuras: Figura 1 (p. 20, escalonamento de O2), Apêndice I (p. 37, fluxograma colorido girado, >300 palavras), Apêndice XII (pp. 55-56, formulários de referência e contrarreferência em imagem) e Apêndice XIV (p. 58, quadro girado da cadeia de constatação de óbitos) — os três últimos são candidatos a 'LEITURA VISUAL PENDENTE — Trilha I'; (6) 15 páginas com traços vetoriais (13, 14, 17, 19, 20, 24-27, 44, 45, 47, 49, 59, 60): tabelas do Apêndice IV (IOT/RCP, com doses de medicamentos a reler), formulário do Apêndice VIII e checklists do Apêndice XV (6 eixos com caixas de seleção); (7) Apêndice XVI tem formulário 'Relatório de saúde' em branco (sem dado pessoal). Não há outra versão desta nota no acervo (busca por COAPS e COVID em 10-protocolos-e-notas-tecnicas/): não é repetição nem edição; a NOTA-TECNICA-SESDF-9-2022-COAPS-NIVEIS-DE-RESPOSTA-APS-COVID-19 a cita como documento orientador ('Versão 4 (ou posterior)') sem revogá-la. Sugestão: dar a obra sozinha a um agente, com nome NOTA-TECNICA-SESDF-1-2020-COAPS-COVID-19-APS-VERSAO-4, temas atencao-primaria-a-saude + doencas-infecciosas-e-transmissiveis, e trabalhar por blocos de páginas (corpo pp. 3-36, apêndices pp. 37-62)."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Obra devolvida sem .md, conforme a regra de obra que não cabe com qualidade."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O rodapé usa 'Nota Técnica Nº 01/2020 COAPS/SAIS/SES' e a capa 'Nota Técnica Nº 01/2020 SES/SAIS/COAPS'."
+  ]
+ }
+]

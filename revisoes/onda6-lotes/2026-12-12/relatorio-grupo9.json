@@ -1,0 +1,559 @@
+[
+ {
+  "id": "R6-0632",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-GVDT-TRANSMISSAO-VERTICAL-DOENCA-DE-CHAGAS.md",
+  "titulo_curto": "NT 1/2023 GVDT — transmissão vertical da doença de Chagas",
+  "linhas": 250,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude",
+   "atencao-materna-e-infantil"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 294201,
+  "pdf_sha256": "a8ec29f6afcc4069e4a63c72d6390f2c266f243b5f365c56f9ffd7814190d807",
+  "palavras_pdf": 2187,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator SEI (a partir da cópia do grupo 6 do mesmo lote, que lê tabelas pela grade e retira o rodapé do wkhtmltopdf) que põe as figuras de conteúdo no fluxo do texto com marcador, link e espaço para leitura visual, continua o parágrafo quando a linha chega à margem direita (--linha-cheia, referências em corpo 10) e não transforma em tabela a moldura de uma célula só.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Seções em algarismos romanos marcadas como ### e subseções A) e B) como #### (D11).",
+   "Fluxograma da Figura 1 transcrito em lista (§FLUXO).",
+   "Sem relação gravada: as notas de Chagas da GVDT (1/2023, 4/2024, 12/2024, 4/2026) tratam de recortes diferentes e se complementam; nenhuma é edição de outra nem revoga outra."
+  ],
+  "erros": [
+   "Extrator SEI do repositório não lia figuras nem tabelas e partia as referências a cada linha; resolvido com a cópia ajustada."
+  ],
+  "inconsistencias": [
+   "O original tem dois títulos numerados 'II)' (mantido)."
+  ]
+ },
+ {
+  "id": "R6-0633",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2024-GVDT-VIGILANCIA-DOENCA-DE-CHAGAS-AGUDA-E-CRONICA.md",
+  "titulo_curto": "NT 4/2024 GVDT — vigilância da doença de Chagas aguda e crônica",
+  "linhas": 379,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 635408,
+  "pdf_sha256": "c095640e0d1925edcb67b6248c1b4dbd5675c2226c5854721287db42afea8b01",
+  "palavras_pdf": 3661,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 4,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator SEI (a partir da cópia do grupo 6 do mesmo lote, que lê tabelas pela grade e retira o rodapé do wkhtmltopdf) que põe as figuras de conteúdo no fluxo do texto com marcador, link e espaço para leitura visual, continua o parágrafo quando a linha chega à margem direita (--linha-cheia, referências em corpo 10) e não transforma em tabela a moldura de uma célula só.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Quadros 1 e 3 (duas colunas com listas, atravessando a página) e células com listas dos Quadros 2, 4 e 7 montados à mão com <br> e '- '.",
+   "Item 6.4 (negrito) devolvido de título a parágrafo.",
+   "Figura 1 (quadro em imagem) transcrita em tabela; Figuras 2 a 4 em lista."
+  ],
+  "erros": [
+   "Extrator marcou o item 6.4 como título e partiu duas assinaturas na quebra de página; corrigido."
+  ],
+  "inconsistencias": [
+   "Quadro 6 traz duas linhas 'Adultos < 50 anos' (a segunda provavelmente ≥ 50; mantido).",
+   "Título '10. 5 REFERÊNCIAS BIBLIOGRÁFICAS' e '2.2' seguido de '2.3' no original."
+  ]
+ },
+ {
+  "id": "R6-0634",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-12-2024-GVDT-DOENCA-DE-CHAGAS-MULHERES-IDADE-FERTIL-E-GESTANTES.md",
+  "titulo_curto": "NT 12/2024 GVDT — doença de Chagas em mulheres em idade fértil e gestantes",
+  "linhas": 342,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude",
+   "atencao-materna-e-infantil",
+   "saude-da-mulher"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 344277,
+  "pdf_sha256": "f998cf014b1a6af322f5aeeddcf77d53b3ae3f8d30ca7547e6f85aa23005a71f",
+  "palavras_pdf": 3477,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator SEI (a partir da cópia do grupo 6 do mesmo lote, que lê tabelas pela grade e retira o rodapé do wkhtmltopdf) que põe as figuras de conteúdo no fluxo do texto com marcador, link e espaço para leitura visual, continua o parágrafo quando a linha chega à margem direita (--linha-cheia, referências em corpo 10) e não transforma em tabela a moldura de uma célula só.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Remete às NT 1/2023 e 4/2024 da GVDT (no acervo) sem alterá-las; nenhuma relação gravada (remissão não é tipo de relação).",
+   "Itens 3.3 e 5.2 (negrito) devolvidos de título a parágrafo.",
+   "Segundo 'Quadro 2' (moldura de uma célula) mantido como texto com listas."
+  ],
+  "erros": [
+   "Espaço de largura zero (U+200B) depois de 'AGUDO' retirado à mão."
+  ],
+  "inconsistencias": [
+   "Dois quadros numerados 'Quadro 2' no original.",
+   "'Imediata (até 24 horas' sem parêntese de fechamento."
+  ]
+ },
+ {
+  "id": "R6-0636",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2026-GVDT-TRIATOMINEOS-POSITIVOS-TRYPANOSOMA-CRUZI.md",
+  "titulo_curto": "NT 4/2026 GVDT — triatomíneos positivos para T. cruzi",
+  "linhas": 332,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 1137739,
+  "pdf_sha256": "1be1e289a710988ad4545b57a9734c2acbb1776e0df53a1631104469721caea9",
+  "palavras_pdf": 2492,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 4,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator SEI (a partir da cópia do grupo 6 do mesmo lote, que lê tabelas pela grade e retira o rodapé do wkhtmltopdf) que põe as figuras de conteúdo no fluxo do texto com marcador, link e espaço para leitura visual, continua o parágrafo quando a linha chega à margem direita (--linha-cheia, referências em corpo 10) e não transforma em tabela a moldura de uma célula só.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Tabela 1 (sem grade) montada à mão pela posição das colunas; somas das linhas e colunas conferidas com os totais.",
+   "Figura 1 (mapa): legenda, escala, fonte e lista das 35 RAs transcritas; pontos só na imagem.",
+   "Etapa 6 remete à NT 4/2024; sem relação de edição (assuntos diferentes)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "'insetos.Entre' sem espaço no original (mantido)."
+  ]
+ },
+ {
+  "id": "R6-0650",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2026-GVDT-FEBRE-MACULOSA-E-OUTRAS-RIQUETSIOSES.md",
+  "titulo_curto": "NT 3/2026 GVDT — febre maculosa e outras riquetsioses",
+  "linhas": 390,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 821441,
+  "pdf_sha256": "c424d2832dcf8e60c5bd7db8f1f2f10d62efdcb106570a6d843f703448feb507",
+  "palavras_pdf": 3439,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 4,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator SEI (a partir da cópia do grupo 6 do mesmo lote, que lê tabelas pela grade e retira o rodapé do wkhtmltopdf) que põe as figuras de conteúdo no fluxo do texto com marcador, link e espaço para leitura visual, continua o parágrafo quando a linha chega à margem direita (--linha-cheia, referências em corpo 10) e não transforma em tabela a moldura de uma célula só.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Gravada relação edicao-posterior-de para a NT 2/2024 GVDT (mesma gerência, mesmo assunto e estrutura, dados atualizados, sem citação nem revogação): a coordenadora deve conferir; a relação inversa já foi gravada na NT 2/2024 (transcrita neste mesmo lote).",
+   "Quadro 1: marcadores '●' dentro das células convertidos em '- ' após <br>.",
+   "Itens 2.7 e 5.3 devolvidos de título a parágrafo; títulos das seções 2 e 4 reunidos."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "'Brasil, 2024ª' com ª; 'autoctónes'."
+  ]
+ },
+ {
+  "id": "R6-0651",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2024-GVDT-FEBRE-MACULOSA-ASPECTOS-CLINICOS-E-AMBIENTAIS.md",
+  "titulo_curto": "NT 2/2024 GVDT — febre maculosa: aspectos clínicos e ambientais",
+  "linhas": 401,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 837516,
+  "pdf_sha256": "1e00905c16bb762be9ce64541e6ad5dfaf26bd06f4423cf2f6d3f9c60808bb07",
+  "palavras_pdf": 3999,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 4,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator SEI (a partir da cópia do grupo 6 do mesmo lote, que lê tabelas pela grade e retira o rodapé do wkhtmltopdf) que põe as figuras de conteúdo no fluxo do texto com marcador, link e espaço para leitura visual, continua o parágrafo quando a linha chega à margem direita (--linha-cheia, referências em corpo 10) e não transforma em tabela a moldura de uma célula só.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Gravada relação edicao-anterior-de para a NT 3/2026 GVDT; sem revogação expressa, vigência 'nao-verificada' (CONCEITOS.md), embora o site ainda a publique.",
+   "Quadro 1 montado à mão com listas; Quadro 3 (moldura de uma célula) como texto.",
+   "Figura 2 (fluxograma com três ramos e retornos) transcrita em lista com as setas cruzadas indicadas."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Item 2.1 diz 'não houve casos confirmados desde 2007'; a Nota Informativa 2/2023 diz 'desde 2006'.",
+   "Letras 'C)' e 'D)' repetidas no item 5."
+  ]
+ },
+ {
+  "id": "R6-0652",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-2-2023-GVDT-NOTIFICACAO-FEBRE-MACULOSA-BRASILEIRA.md",
+  "titulo_curto": "NI 2/2023 GVDT — notificações de febre maculosa brasileira em 2023",
+  "linhas": 205,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 312097,
+  "pdf_sha256": "2aadbf1ea14f3ba8b8f66805ade108c31a0991642871f48165cfa300b95f73fd",
+  "palavras_pdf": 1305,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator SEI (a partir da cópia do grupo 6 do mesmo lote, que lê tabelas pela grade e retira o rodapé do wkhtmltopdf) que põe as figuras de conteúdo no fluxo do texto com marcador, link e espaço para leitura visual, continua o parágrafo quando a linha chega à margem direita (--linha-cheia, referências em corpo 10) e não transforma em tabela a moldura de uma célula só.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nota informativa nomeada pela convenção NOTA-INFORMATIVA-SESDF-… com especie nota-tecnica.",
+   "Informe pontual de 2023: sem relação de edição com as NT 2/2024 e 3/2026.",
+   "Gráficos sem rótulos de dados: eixos, legenda, categorias e anotações transcritos; valores só na imagem."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Item 9 chama de 'figura 1' o gráfico das semanas epidemiológicas, que é a Figura 2 (mantido)."
+  ]
+ },
+ {
+  "id": "R6-0686",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-10-2024-GVDT-INVESTIGACAO-LEPTOSPIROSE.md",
+  "titulo_curto": "NT 10/2024 GVDT — investigação de leptospirose",
+  "linhas": 345,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 629152,
+  "pdf_sha256": "6d6783e4a0dce0a6152c825a32d58a3da016430b514a771c3b4b945cfbc338d4",
+  "palavras_pdf": 2590,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator SEI (a partir da cópia do grupo 6 do mesmo lote, que lê tabelas pela grade e retira o rodapé do wkhtmltopdf) que põe as figuras de conteúdo no fluxo do texto com marcador, link e espaço para leitura visual, continua o parágrafo quando a linha chega à margem direita (--linha-cheia, referências em corpo 10) e não transforma em tabela a moldura de uma célula só.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Contato 'zoonosesdf@gmail.com' mantido: é o canal indicado para a GVAZ (unidade), não dado pessoal.",
+   "Aviso de parágrafo partido do --auditar (segundo e-mail da GVAZ em linha própria) conferido no PDF e mantido."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Referência 'COURA … 2013' citada no texto como 'Coura, 2018'.",
+   "'Noticação' no topo da Figura 1."
+  ]
+ },
+ {
+  "id": "R6-0631",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2025-CEREST-INFLUENZA-AVIARIA-TRABALHADORES.md",
+  "titulo_curto": "NT 1/2025 CEREST — influenza aviária: recomendações a empregadores e trabalhadores",
+  "linhas": 282,
+  "temas": [
+   "vigilancia-em-saude",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 67104,
+  "pdf_sha256": "3d4b5c9ac40979c3a800e32bee9fc9c881ca6bf22d92b4551a33cbc136feb57d",
+  "palavras_pdf": 1891,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "saude-do-trabalhador",
+    "nome": "Saúde do trabalhador",
+    "descricao": "Vigilância e atenção à saúde do trabalhador: acidentes de trabalho (inclusive exposição a material biológico), riscos ocupacionais, CEREST e DISAT, medicina e enfermagem do trabalho",
+    "justificativa": "NT 1/2019 DISAT e NT 1/2025 CEREST, além do Manual de Enfermagem do Trabalho já no acervo, não têm tema próprio na taxonomia"
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator SEI (a partir da cópia do grupo 6 do mesmo lote, que lê tabelas pela grade e retira o rodapé do wkhtmltopdf) que põe as figuras de conteúdo no fluxo do texto com marcador, link e espaço para leitura visual, continua o parágrafo quando a linha chega à margem direita (--linha-cheia, referências em corpo 10) e não transforma em tabela a moldura de uma célula só.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Sem linha 'Assunto': título da transcrição formado pela abertura 'Influenza Aviária de Alta Patogenicidade (IAAP)' e pelas seções de recomendações.",
+   "Quatro seções sem número em negrito marcadas como ###.",
+   "Taxonomia sem tema de saúde do trabalhador: usados vigilancia-em-saude e doencas-infecciosas-e-transmissiveis; proposta de tema no relatório (ver R6-0630)."
+  ],
+  "erros": [
+   "O ajuste --linha-cheia juntou o rótulo 'Restrições de acesso:' ao endereço longo anterior; desfeito à mão."
+  ],
+  "inconsistencias": [
+   "'<-block>' antes de três endereços eletrônicos está no próprio PDF (mantido).",
+   "CEP '7071904-0' no rodapé do SEI."
+  ]
+ },
+ {
+  "id": "R6-0628",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2017-NEPAV-NOTIFICACAO-TENTATIVA-DE-SUICIDIO.md",
+  "titulo_curto": "NT 1/2017 NEPAV — notificação de tentativa de suicídio",
+  "linhas": 203,
+  "temas": [
+   "saude-mental",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 215498,
+  "pdf_sha256": "c4c63a54c92151a116076d1ace611cab29929fe19ea5642060b99b50574b0066",
+  "palavras_pdf": 1267,
+  "faltando": 2,
+  "sobrando": 1,
+  "explicacao_diferencas": "Faltam 'alơssimo' (ligadura 'ơ' da fonte do SEI, grafada 'altíssimo', que sobra) e um caractere solto 'Í' quase invisível no pé da página 2, retirado.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator SEI (a partir da cópia do grupo 6 do mesmo lote, que lê tabelas pela grade e retira o rodapé do wkhtmltopdf) que põe as figuras de conteúdo no fluxo do texto com marcador, link e espaço para leitura visual, continua o parágrafo quando a linha chega à margem direita (--linha-cheia, referências em corpo 10) e não transforma em tabela a moldura de uma célula só.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "O 'anexo' R6-0629 do manifesto é outro documento (Parecer Técnico 3/2019 SEE/SUBEB, sobre encaminhamento de estudantes); não entrou no fim desta nota e foi transcrito como obra própria (ver R6-0629).",
+   "Portarias dos 'Considerando' gravadas como fundamenta-se-em.",
+   "Ligadura 'ơ' = 'tí' desfeita (não está na lista do extrator)."
+  ],
+  "erros": [
+   "Ligadura 'ơ' (U+01A1) não tratada pelos extratores; corrigida à mão."
+  ],
+  "inconsistencias": [
+   "Manifesto liga R6-0629 a esta nota como anexo, mas os documentos não têm relação (órgão, ano e assunto diferentes)."
+  ]
+ },
+ {
+  "id": "R6-0629",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PARECER-TECNICO-SEEDF-3-2019-SUBEB-ENCAMINHAMENTO-ESTUDANTES-SAUDE-MENTAL-APRENDIZAGEM.md",
+  "titulo_curto": "Parecer Técnico 3/2019 SEE/SUBEB — encaminhamento de estudantes com demandas de saúde mental ou de aprendizagem",
+  "linhas": 259,
+  "temas": [
+   "saude-mental",
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 205951,
+  "pdf_sha256": "ca35df5e03d0246fccc581034bf193b36407372ca76a9fb579c2baaf0c820d7f",
+  "palavras_pdf": 1408,
+  "faltando": 1,
+  "sobrando": 1,
+  "explicacao_diferencas": "Falta 'compaơvel' (ligadura 'ơ' da fonte do SEI), grafada 'compatível', que sobra.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator SEI (a partir da cópia do grupo 6 do mesmo lote, que lê tabelas pela grade e retira o rodapé do wkhtmltopdf) que põe as figuras de conteúdo no fluxo do texto com marcador, link e espaço para leitura visual, continua o parágrafo quando a linha chega à margem direita (--linha-cheia, referências em corpo 10) e não transforma em tabela a moldura de uma célula só.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Anexo do manifesto tratado como obra própria: parecer técnico da Secretaria de Educação, coassinado pela SES/SAIS, publicado no site da SES-DF.",
+   "orgao_emissor governo-do-df ('outras secretarias', hierarquia.yml), especie parecer, unidade_emissora SEE/SUBEB, pasta 10 (padroniza fluxo SEE–SES e se chama 'Nota Técnica' na conclusão); nome PARECER-TECNICO-SEEDF-3-2019-SUBEB-… (coordenadora pode preferir outro padrão).",
+   "Ficha do Anexo I (formulário em branco) reconstruída: campos justificados reunidos, grade 'Demanda de aprendizagem' reunida entre páginas."
+  ],
+  "erros": [
+   "Grade da ficha partida na quebra de página (três linhas fora da tabela); corrigida à mão."
+  ],
+  "inconsistencias": [
+   "O item 11 cita o Anexo II (Guia de Encaminhamento), ausente do PDF.",
+   "Manifesto registra este arquivo como anexo de R6-0628; também a duplicata R6-0429 (área Pediatria) aponta para ele."
+  ]
+ },
+ {
+  "id": "R6-0656",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2019-GSS-DIREITOS-CRIANCAS-ADOLESCENTES-SERVICOS-DE-SAUDE.md",
+  "titulo_curto": "NT 1/2019 GSS — direitos de crianças e adolescentes usuários dos serviços de saúde",
+  "linhas": 245,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 188703,
+  "pdf_sha256": "e3e3a8f174e93539958ee4cd7648adcc21d6a8e2645b6c37b2da2855b9f48e87",
+  "palavras_pdf": 2693,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Zero com a normalização NFKC do extrator; sem ela, os dois '1' da chamada e da nota de rodapé aparecem como '¹'.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extraída com ferramentas/onda6_word.py sem ajuste (documento do Word impresso pelo PDFium, sem SEI).",
+   "CF art. 227, ECA, Lei 8.662/1993 e Decreto 9.278/2018 gravados como fundamenta-se-em."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Sem número SEI nem assinatura eletrônica; PDF gerado em 2021 para um texto de 28/02/2019."
+  ]
+ },
+ {
+  "id": "R6-0664",
+  "arquivo_md": "",
+  "titulo_curto": "Memorando Circular nº 14/2024 GEVITHA — alerta epidemiológico sobre hepatite A",
+  "linhas": 0,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 449407,
+  "pdf_sha256": "e3c04e02e8fcea7b7b77520aba95948c462bc424b3f68de22f7f589ef68793a9",
+  "palavras_pdf": 1722,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "Obra é o Memorando Circular Nº 14/2024 - SES/SVS/DIVEP/GEVITHA (doc. SEI 142134641, 6 páginas, 4 gráficos), ato ordinatório que vai para 11-atos-ordinatorios/ (como o Memorando Circular 27/2026 SETIS), fora da pasta em que o agente pode gravar; a Nota Técnica sobre hepatite A (doc. SEI 142762199) citada no memorando não está no PDF. Extração conferida (1.722 palavras, zero diferença) — transcrição viável em lote com permissão para a pasta 11; buscar também a Nota Técnica 142762199 no site."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Não gravado: a obra é ato ordinatório (memorando circular), cuja pasta é 11-atos-ordinatorios/, fora dos arquivos que este agente pode criar."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Manifesto descreve a obra como 'Nota Técnica — Hepatite A e Memorando Circular nº 14/2024', mas o PDF só tem o memorando; a Nota Técnica (doc. SEI 142762199) e o infográfico (142536055) que ele encaminha não estão no arquivo."
+  ]
+ },
+ {
+  "id": "R6-0630",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2019-DISAT-ACIDENTE-TRABALHO-MATERIAL-BIOLOGICO.md",
+  "titulo_curto": "NT 1/2019 DISAT — acidente de trabalho com exposição a material biológico",
+  "linhas": 409,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "vigilancia-em-saude",
+   "urgencia-e-emergencia"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 1634382,
+  "pdf_sha256": "79700a8165cde0d2ce87389733721d316aa9a5fdc594c042e8463201fdf84ca3",
+  "palavras_pdf": 1866,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 9,
+  "leituras_pendentes": 4,
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "saude-do-trabalhador",
+    "nome": "Saúde do trabalhador",
+    "descricao": "Vigilância e atenção à saúde do trabalhador: acidentes de trabalho (inclusive exposição a material biológico), riscos ocupacionais, CEREST e DISAT, medicina e enfermagem do trabalho",
+    "justificativa": "NT 1/2019 DISAT e NT 1/2025 CEREST, além do Manual de Enfermagem do Trabalho já no acervo, não têm tema próprio na taxonomia"
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extraída com ferramentas/onda6_word.py sem ajuste (Word em papel timbrado, texto extraível; não há páginas digitalizadas).",
+   "Papel timbrado (imagem de página inteira nas 20 páginas) sem marcador; a cópia guardada pelo extrator na página 20 foi apagada.",
+   "Fluxogramas recortados da página em 200 dpi (a imagem embutida com máscara perdia as setas).",
+   "Quadro 1 (profilaxia da hepatite B) transcrito em tabela e relido célula a célula.",
+   "Anexos 1 a 4 (formulário SICLOM e ficha SINAN, em branco) guardados com leitura pendente — Trilha I; status 'Conversão Parcial'.",
+   "Colunas vazias dos Quadros 2 a 5 retiradas.",
+   "Tema principal ist-hiv-e-hepatites-virais (PEP HIV/hepatites), com subtema condutas-assistenciais-em-urgencia; falta tema de saúde do trabalhador (proposta)."
+  ],
+  "erros": [
+   "Imagens dos fluxogramas com transparência ficavam com fundo preto e sem setas ao serem extraídas; refeitas por recorte da página."
+  ],
+  "inconsistencias": [
+   "Duplicata R6-0690 (área Medicamentos IST/aids) com o mesmo SHA-256.",
+   "'NOTIFIAÇÃO' num quadro do fluxograma de HIV; nota (a)/(b) do Quadro 1 ausentes."
+  ]
+ }
+]

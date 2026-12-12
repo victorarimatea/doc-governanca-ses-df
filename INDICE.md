@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-12 (Onda 6: 42 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 631 (586 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-12 (Onda 6: 48 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 679 (634 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -266,7 +266,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (407 documentos)
+## 10-protocolos-e-notas-tecnicas/ (455 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -679,6 +679,54 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `NOTA-TECNICA-SESDF-8-2020-GEO-ODONTOLOGIA-PREVENCAO-CONTROLE-COVID-19.md` | NT 8/2020 GEO (NT GEO 01/2020) — Odontologia: prevenção e controle na assistência a casos de COVID-19 | ~498 |
 | `NOTA-TECNICA-SESDF-8-2020-GESTI-CUIDADOS-PALIATIVOS-PANDEMIA-COVID-19.md` | NT 8/2020 GESTI — cuidados paliativos na pandemia de COVID-19 (comunicação, decisão, sintomas e autocuidado) | ~856 |
 | `NOTA-TECNICA-SESDF-8-2025-CATES-PALIVIZUMABE-TRANSICAO-NIRSEVIMABE.md` | Nota Técnica nº 8/2025 - SES/SEAS/SAIS/CATES — palivizumabe na transição para o nirsevimabe (sazonalidade 2026) | ~285 |
+| `ALERTA-SESDF-1-2024-GRSS-MICOBACTERIAS-NAO-TUBERCULOSAS-CRESCIMENTO-RAPIDO.md` | Alerta nº 01/2024 GRSS (atualização mar/2025) — micobactérias não tuberculosas de crescimento rápido | ~306 |
+| `MANUAL-SESDF-2024-PRESCRICAO-MIP-ATENCAO-PRIMARIA.md` | Guia orientativo para prescrição de MIP na APS (SES/SULOG/DIASF, 2024) | ~2415 |
+| `NOTA-INFORMATIVA-SESDF-1-2023-GEVITHA-TRATAMENTO-QUIMIOPROFILAXIA-COQUELUCHE.md` | Nota Informativa nº 1/2023 GEVITHA — tratamento e quimioprofilaxia da coqueluche | ~212 |
+| `NOTA-INFORMATIVA-SESDF-1-2025-GEVIST-REGISTRO-TESTES-RAPIDOS-HEPATITES-B-C-ESUS.md` | Nota Informativa nº 1/2025 GEVIST — registro de testes rápidos de hepatites B e C no e-SUS | ~234 |
+| `NOTA-INFORMATIVA-SESDF-1-2025-GRSS-DESOSPITALIZACAO-PACIENTES-COLONIZADOS-MULTIRRESISTENTES.md` | Nota Informativa nº 1/2025 GRSS — desospitalização de pacientes colonizados por microrganismos multirresistentes | ~316 |
+| `NOTA-INFORMATIVA-SESDF-11-2024-GEVIST-INTENSIFICACAO-VIGILANCIA-MPOX.md` | Nota Informativa 11/2024 GEVIST — intensificação da vigilância de casos de mpox | ~173 |
+| `NOTA-INFORMATIVA-SESDF-14-2025-GASPVP-SAUDE-POPULACOES-INDIGENAS-APS.md` | NI 14/2025 GASPVP — acesso e atenção integral à saúde de populações indígenas na APS do DF | ~289 |
+| `NOTA-INFORMATIVA-SESDF-17-2025-GRF-VACINACAO-COVID-19-REGISTRO-SISTEMAS.md` | NI 17/2025 GRF — vacinação contra a Covid-19: imunizantes por faixa etária e registro nos sistemas | ~229 |
+| `NOTA-INFORMATIVA-SESDF-2-2023-GRF-IMUNOGLOBULINA-HUMANA-ANTI-HEPATITE-B.md` | NI 2/2023 GRF — recomendações para o uso da imunoglobulina humana anti-hepatite B | ~169 |
+| `NOTA-INFORMATIVA-SESDF-2-2023-GVDT-NOTIFICACAO-FEBRE-MACULOSA-BRASILEIRA.md` | NI 2/2023 GVDT — notificações de febre maculosa brasileira em 2023 | ~206 |
+| `NOTA-INFORMATIVA-SESDF-2-2026-GAFAE-ANTIFUNGICOS-MICOSES-SISTEMA-MICOSIS.md` | NI 2/2026 GAFAE — antifúngicos para micoses endêmicas e oportunistas pelo sistema MICOSIS | ~371 |
+| `NOTA-INFORMATIVA-SESDF-3-2021-GCBAF-FLUXO-OSELTAMIVIR-ZANAMIVIR-INFLUENZA.md` | Nota Informativa 3/2021 GCBAF — fluxo de oseltamivir e zanamivir (influenza) | ~222 |
+| `NOTA-INFORMATIVA-SESDF-3-2024-GEVIST-DEFINICAO-CASO-NOTIFICACAO-HTLV.md` | Nota Informativa nº 3/2024 GEVIST — definição de caso para notificação de HTLV (com retificação pelo Memorando Circular nº 8/2024) | ~241 |
+| `NOTA-INFORMATIVA-SESDF-4-2024-GEVIST-NOTIFICACAO-GESTANTE-CRIANCA-EXPOSTA-HEPATITES-VIRAIS.md` | Nota Informativa nº 4/2024 GEVIST — notificação de gestante com hepatites virais e criança exposta | ~183 |
+| `NOTA-INFORMATIVA-SESDF-4-2024-GEVITHA-FLUXO-DISPENSACAO-SORO-ANTIDIFTERICO.md` | Nota Informativa nº 4/2024 GEVITHA — fluxo de dispensação do soro antidiftérico | ~229 |
+| `NOTA-INFORMATIVA-SESDF-4-2025-GASPVP-SAUDE-BUCAL-ADOLESCENTES-SOCIOEDUCATIVO.md` | NI Conjunta 4/2025 GASPVP — cuidado em saúde bucal de adolescentes em medida socioeducativa | ~288 |
+| `NOTA-INFORMATIVA-SESDF-6-2026-GEVIST-PREVENCAO-MPOX-FESTAS-E-EVENTOS.md` | Nota Informativa 6/2026 GEVIST — prevenção da mpox em festas e eventos | ~217 |
+| `NOTA-INFORMATIVA-SESDF-7-2022-GEVIST-NOTIFICACAO-HEPATITE-B-PREVENCAO-REATIVACAO-VIRAL.md` | Nota Informativa nº 7/2022 GEVIST — notificação de hepatite B em profilaxia de reativação viral | ~209 |
+| `NOTA-INFORMATIVA-SESDF-7-2024-GEVITHA-ALERTA-AUMENTO-GLOBAL-COQUELUCHE.md` | Nota Informativa nº 7/2024 GEVITHA — alerta sobre o aumento global de coqueluche | ~401 |
+| `NOTA-INFORMATIVA-SESDF-8-2024-GEVITHA-INTOXICACAO-ALIMENTAR-NOTIFICACAO-INTOXICACAO-EXOGENA.md` | Nota Informativa nº 8/2024 GEVITHA — intoxicação alimentar x intoxicação exógena (notificação) | ~143 |
+| `NOTA-INFORMATIVA-SESDF-9-2021-GAFAE-MEDICAMENTOS-FILARIOSE-LINFATICA.md` | Nota Informativa nº 9/2021 GAFAE — medicamentos para filariose linfática | ~192 |
+| `NOTA-TECNICA-SESDF-1-2017-NEPAV-NOTIFICACAO-TENTATIVA-DE-SUICIDIO.md` | NT 1/2017 NEPAV — notificação de tentativa de suicídio | ~204 |
+| `NOTA-TECNICA-SESDF-1-2018-NEPAV-ATENDIMENTO-MEDICO-APOS-VIOLENCIA-SEXUAL-PEP.md` | Nota Técnica nº 1/2018 NEPAV — atendimento médico após violência sexual (PEP) | ~342 |
+| `NOTA-TECNICA-SESDF-1-2019-DISAT-ACIDENTE-TRABALHO-MATERIAL-BIOLOGICO.md` | NT 1/2019 DISAT — acidente de trabalho com exposição a material biológico | ~410 |
+| `NOTA-TECNICA-SESDF-1-2019-GSS-DIREITOS-CRIANCAS-ADOLESCENTES-SERVICOS-DE-SAUDE.md` | NT 1/2019 GSS — direitos de crianças e adolescentes usuários dos serviços de saúde | ~246 |
+| `NOTA-TECNICA-SESDF-1-2020-DIASF-DISTRIBUICAO-ALCOOL-GEL-GLICERINADO.md` | NT 1/2020 DIASF — distribuição de álcool 70% em gel doado e álcool glicerinado 80% do HRT | ~273 |
+| `NOTA-TECNICA-SESDF-1-2023-GVDT-TRANSMISSAO-VERTICAL-DOENCA-DE-CHAGAS.md` | NT 1/2023 GVDT — transmissão vertical da doença de Chagas | ~251 |
+| `NOTA-TECNICA-SESDF-1-2025-CEREST-INFLUENZA-AVIARIA-TRABALHADORES.md` | NT 1/2025 CEREST — influenza aviária: recomendações a empregadores e trabalhadores | ~283 |
+| `NOTA-TECNICA-SESDF-1-2026-GECAMP-FEBRES-HEMORRAGICAS-VIRAIS-EBOLA.md` | Nota Técnica nº 1/2026 GECAMP — vigilância e atendimento de casos suspeitos de febres hemorrágicas virais (Ebola/Bundibugyo) | ~728 |
+| `NOTA-TECNICA-SESDF-10-2024-GVDT-INVESTIGACAO-LEPTOSPIROSE.md` | NT 10/2024 GVDT — investigação de leptospirose | ~346 |
+| `NOTA-TECNICA-SESDF-12-2024-GVDT-DOENCA-DE-CHAGAS-MULHERES-IDADE-FERTIL-E-GESTANTES.md` | NT 12/2024 GVDT — doença de Chagas em mulheres em idade fértil e gestantes | ~343 |
+| `NOTA-TECNICA-SESDF-14-2020-GEVIST-DISPENSACAO-FORMULA-INFANTIL-CRIANCA-EXPOSTA-HIV-HTLV.md` | Nota Técnica nº 14/2020 GEVIST — dispensação de fórmula infantil para criança exposta ao HIV e HTLV | ~240 |
+| `NOTA-TECNICA-SESDF-2-2020-NEPAV-NEGLIGENCIA-ABANDONO-PREVENCAO-ACIDENTES-APS.md` | Nota Técnica 02/2020 NEPAV e GVDANTPS — negligência/abandono e prevenção de acidentes (causas externas) | ~337 |
+| `NOTA-TECNICA-SESDF-2-2024-GVDT-FEBRE-MACULOSA-ASPECTOS-CLINICOS-E-AMBIENTAIS.md` | NT 2/2024 GVDT — febre maculosa: aspectos clínicos e ambientais | ~402 |
+| `NOTA-TECNICA-SESDF-2-2025-GECAMP-INFLUENZA-AVIARIA-ALTA-PATOGENICIDADE-CASOS-HUMANOS.md` | Nota Técnica nº 2/2025 GECAMP — vigilância e assistência a casos humanos de influenza aviária (IAAP) | ~433 |
+| `NOTA-TECNICA-SESDF-3-2019-NEPAV-PREVENCAO-GRAVIDEZ-ADOLESCENCIA.md` | Nota Técnica nº 3/2019 NEPAV — prevenção da gravidez na adolescência e notificação de violência sexual | ~310 |
+| `NOTA-TECNICA-SESDF-3-2020-GEVIST-PREVENCAO-TRANSMISSAO-VERTICAL-HEPATITE-B.md` | Nota Técnica nº 3/2020 GEVIST — prevenção da transmissão vertical da hepatite B | ~339 |
+| `NOTA-TECNICA-SESDF-3-2024-NEPAV-NOTIFICACAO-IMEDIATA-VIOLENCIA-SEXUAL-TENTATIVA-SUICIDIO.md` | Nota Técnica nº 3/2024 NEPAV — notificação imediata de violência sexual e tentativa de suicídio | ~193 |
+| `NOTA-TECNICA-SESDF-3-2026-GRSS-MONITORAMENTO-NOTIFICACAO-BACTERIAS-MULTIRRESISTENTES.md` | Nota Técnica nº 3/2026 GRSS — monitoramento e notificação de bactérias multirresistentes de interesse nos hospitais | ~375 |
+| `NOTA-TECNICA-SESDF-3-2026-GVDT-FEBRE-MACULOSA-E-OUTRAS-RIQUETSIOSES.md` | NT 3/2026 GVDT — febre maculosa e outras riquetsioses | ~391 |
+| `NOTA-TECNICA-SESDF-4-2024-GEVITHA-SURTO-SINDROME-GRIPAL.md` | Nota Técnica nº 4/2024 GEVITHA — surto de síndrome gripal | ~304 |
+| `NOTA-TECNICA-SESDF-4-2024-GVDT-VIGILANCIA-DOENCA-DE-CHAGAS-AGUDA-E-CRONICA.md` | NT 4/2024 GVDT — vigilância da doença de Chagas aguda e crônica | ~380 |
+| `NOTA-TECNICA-SESDF-4-2026-GVDT-TRIATOMINEOS-POSITIVOS-TRYPANOSOMA-CRUZI.md` | NT 4/2026 GVDT — triatomíneos positivos para T. cruzi | ~333 |
+| `NOTA-TECNICA-SESDF-6-2020-DIASF-CLOROQUINA-COVID-19-HOSPITAIS.md` | NT 6/2020 DIASF — cloroquina em pacientes internados com COVID-19, com a Portaria SES nº 237/2020 (DODF) | ~455 |
+| `NOTA-TECNICA-SESDF-6-2026-SUSAM-FLUXO-ENCAMINHAMENTO-RAPS-APOS-UPA-E-INTERNACAO.md` | NT 6/2026 SUSAM — fluxo de encaminhamento à RAPS após atendimento em UPA e internação em leito de saúde mental | ~206 |
+| `NOTA-TECNICA-SESDF-8-2024-GRF-VACINA-DENGUE-ATENUADA-INCORPORACAO.md` | NT 8/2024 GRF — incorporação da vacina dengue (atenuada) no SUS | ~527 |
+| `NOTA-TECNICA-SESDF-SN-2025-GEVITHA-VIGILANCIA-SENTINELA-SINDROME-GRIPAL.md` | Nota Técnica (sem número) GEVITHA, jan. 2025 — vigilância sentinela da síndrome gripal no DF | ~555 |
+| `PARECER-TECNICO-SEEDF-3-2019-SUBEB-ENCAMINHAMENTO-ESTUDANTES-SAUDE-MENTAL-APRENDIZAGEM.md` | Parecer Técnico 3/2019 SEE/SUBEB — encaminhamento de estudantes com demandas de saúde mental ou de aprendizagem | ~260 |
 
 ---
 

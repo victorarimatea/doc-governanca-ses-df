@@ -1,0 +1,477 @@
+[
+ {
+  "id": "R6-0692",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-2-2026-GAFAE-ANTIFUNGICOS-MICOSES-SISTEMA-MICOSIS.md",
+  "titulo_curto": "NI 2/2026 GAFAE — antifúngicos para micoses endêmicas e oportunistas pelo sistema MICOSIS",
+  "linhas": 370,
+  "temas": [
+   "assistencia-farmaceutica",
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 225111,
+  "pdf_sha256": "04cfe957e886a2a22f88f27b619dfa1a136ceb2f2ec3172fc8a97dc2b5c524cf",
+  "palavras_pdf": 2396,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g1_wk.py do grupo 1, lote 2026-12-09, sem mudança de código): tira o rodapé do SEI, lê tabelas pela grade desenhada e aceita --paginas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/onda6_sei_g8_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Conferência palavra a palavra do Markdown pronto contra o PDF (só a seção Conteúdo, sem marcadores, imagens e texto de figura), com linhas retiradas, tabela de trocas de ligadura, páginas e recortes de página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g8_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nome NOTA-INFORMATIVA-SESDF-… (convenção do acervo para notas informativas) com especie nota-tecnica.",
+   "Dois fluxogramas do MS (Aba Casos e Aba Medicamentos do MICOSIS) transcritos em lista na ordem do fluxo.",
+   "Itens de segundo nível da lista do item 5.4 passados a \"  - \"."
+  ],
+  "erros": [
+   "Extrator pôs número da nota e data na mesma linha; separados à mão."
+  ],
+  "inconsistencias": [
+   "O item 7.2 chama o próprio documento de \"Nota Técnica\", embora seja Nota Informativa.",
+   "Unidade emissora SES/SEGEA/SULOG/DIASF/GAFAE (DIASF já sob a SULOG em 2026), diferente das notas de 2021 (SES/SAIS/CATES/DIASF/GAFAE)."
+  ]
+ },
+ {
+  "id": "R6-0681",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2020-DIASF-DISTRIBUICAO-ALCOOL-GEL-GLICERINADO.md",
+  "titulo_curto": "NT 1/2020 DIASF — distribuição de álcool 70% em gel doado e álcool glicerinado 80% do HRT",
+  "linhas": 272,
+  "temas": [
+   "assistencia-farmaceutica",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 348323,
+  "pdf_sha256": "fbf2a5d1f6c20851d79b59088829ba9e4f92bffc9fed1050c11785d84671bb8e",
+  "palavras_pdf": 1390,
+  "faltando": 0,
+  "sobrando": 22,
+  "explicacao_diferencas": "Sobram 22 palavras dos três títulos editoriais de anexo (### Anexo — <título do rodapé SEI> (<nº SEI>)). Com a tabela de troca das ligaduras; sem ela, faltam também 24 palavras com ligadura trocada e sobram as 24 corrigidas.",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g1_wk.py do grupo 1, lote 2026-12-09, sem mudança de código): tira o rodapé do SEI, lê tabelas pela grade desenhada e aceita --paginas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/onda6_sei_g8_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina g1_juntar.py do grupo 1 (lote 2026-12-09), sem mudança: une as linhas que o wkhtmltopdf grava como parágrafos separados, com lista de exceções.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g1_juntar.py",
+    "base": ""
+   },
+   {
+    "descricao": "Rotina g1_ligaduras_wk.py do grupo 1 (lote 2026-12-09), sem mudança: aplica a tabela de troca das ligaduras da Calibri por arquivo e lista palavras suspeitas com o pyspellchecker.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g1_ligaduras_wk.py",
+    "base": ""
+   },
+   {
+    "descricao": "Conferência palavra a palavra do Markdown pronto contra o PDF (só a seção Conteúdo, sem marcadores, imagens e texto de figura), com linhas retiradas, tabela de trocas de ligadura, páginas e recortes de página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g8_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Os três documentos SEI das páginas 5 a 7 (formulário 37547725, modelo de rótulo 37548042 e fluxograma 37550823), citados pela nota, transcritos no fim como anexos.",
+   "Fluxograma BPMN (Bizagi) transcrito na forma estruturada do §FLUXO, com Ref. F01 a F12 editorial.",
+   "Nota em caixa depois do item 2.3 transcrita como citação (>).",
+   "Nome e CRF da farmacêutica responsável no modelo de rótulo mantidos (dado profissional no exercício da função)."
+  ],
+  "erros": [
+   "Ligadura \"ti\" gravada como \"B\" (e \"3\" no negrito) e \"tí\" como \"E\" (\"EElico\"); 24 trocas revistas.",
+   "Extrator não reconheceu os títulos em negrito desta fonte e marcou o item 2.2 como título partido; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Nenhuma divergência entre fontes."
+  ]
+ },
+ {
+  "id": "R6-0679",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2020-DIASF-CLOROQUINA-COVID-19-HOSPITAIS.md",
+  "titulo_curto": "NT 6/2020 DIASF — cloroquina em pacientes internados com COVID-19, com a Portaria SES nº 237/2020 (DODF)",
+  "linhas": 454,
+  "temas": [
+   "assistencia-farmaceutica",
+   "doencas-infecciosas-e-transmissiveis",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 644287,
+  "pdf_sha256": "243c474fac122dddb0761e57764289b6fd39dc4c82c8943a12693585234c1131",
+  "palavras_pdf": 2916,
+  "faltando": 0,
+  "sobrando": 42,
+  "explicacao_diferencas": "Sobram 42 palavras dos títulos editoriais (portaria 18, nota 10, dois anexos 12, \"Anexo II\" 2, este último dentro da imagem no original). Do DODF só entrou a coluna da portaria na conferência (recorte da página 1). Com a tabela de troca das ligaduras; sem ela, faltam e sobram também as 12 palavras trocadas.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g1_wk.py do grupo 1, lote 2026-12-09, sem mudança de código): tira o rodapé do SEI, lê tabelas pela grade desenhada e aceita --paginas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/onda6_sei_g8_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina g1_juntar.py do grupo 1 (lote 2026-12-09), sem mudança: une as linhas que o wkhtmltopdf grava como parágrafos separados, com lista de exceções.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g1_juntar.py",
+    "base": ""
+   },
+   {
+    "descricao": "Rotina g1_ligaduras_wk.py do grupo 1 (lote 2026-12-09), sem mudança: aplica a tabela de troca das ligaduras da Calibri por arquivo e lista palavras suspeitas com o pyspellchecker.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g1_ligaduras_wk.py",
+    "base": ""
+   },
+   {
+    "descricao": "Conferência palavra a palavra do Markdown pronto contra o PDF (só a seção Conteúdo, sem marcadores, imagens e texto de figura), com linhas retiradas, tabela de trocas de ligadura, páginas e recortes de página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g8_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Do DODF nº 52 Edição Extra (13/04/2020) transcritos só a Portaria nº 237/2020 e seus Anexos I (tabela) e II (formulário em imagem); o restante do diário (decretos, atos de pessoal, expediente) ficou de fora, como pediu a coordenação.",
+   "Transcrição na ordem do PDF: portaria, nota técnica, termo de consentimento (38854822) e formulário de solicitação (38855422), com títulos ### editoriais; seções da nota com ####.",
+   "Vigência nao-verificada: nota de uso experimental de cloroquina na COVID-19 (abril/2020) que prevê mudança conforme a evidência; provável perda de objeto não confirmada (sem revogação encontrada).",
+   "Relação fundamenta-se-em com a Portaria SES-DF nº 237/2020 (considerando 2.4 da nota), alvo null.",
+   "A Portaria nº 237/2020 (ato do Secretário, sesdf-gabinete) não tem transcrição própria no acervo; pode merecer obra própria em 02-legislacao-distrital."
+  ],
+  "erros": [
+   "Ligadura \"ti\" como \"@\", \"ft\" como \"Q\" e \"ti\" como caractere de controle U+0019 (\"Consen…mento\"); 12 trocas revistas.",
+   "Índices de SpO2/PaO2/FiO2 do formulário saíram em linhas soltas; recolocados."
+  ],
+  "inconsistencias": [
+   "A portaria cita a Nota Informativa nº 5/2020-DAF/SCTIE/MS e a nota, no mesmo considerando, a Nota Informativa nº 6/2020-DAF/SCTIE/MS.",
+   "O Anexo II da portaria (DODF) é da \"Subsecretaria de Atenção Especializada à Saúde\"; o formulário SEI 38855422 e o termo trazem outras denominações (Subsecretaria de Atenção/Assistência Integral à Saúde).",
+   "Referência 4 do termo datada de \"08 de abril de 2019\" para diretrizes de COVID-19."
+  ]
+ },
+ {
+  "id": "R6-0645",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-17-2025-GRF-VACINACAO-COVID-19-REGISTRO-SISTEMAS.md",
+  "titulo_curto": "NI 17/2025 GRF — vacinação contra a Covid-19: imunizantes por faixa etária e registro nos sistemas",
+  "linhas": 228,
+  "temas": [
+   "imunizacao-e-vacinacao",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 143939,
+  "pdf_sha256": "423d74ffb933341cfc42debdb3b5a493afd4ec47ad55f4bdb164a765678c6ec0",
+  "palavras_pdf": 826,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Conferência palavra a palavra do Markdown pronto contra o PDF (só a seção Conteúdo, sem marcadores, imagens e texto de figura), com linhas retiradas, tabela de trocas de ligadura, páginas e recortes de página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g8_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Três tabelas em imagem do item 2.4 (registro no Novo SI-PNI e e-SUS AB) guardadas e transcritas por leitura visual em tabela.",
+   "Item 3.4 (todo em negrito) mantido como parágrafo com negrito, não como título."
+  ],
+  "erros": [
+   "PDF regravado pelo PDFium a partir da exportação do SEI: o extrator do repositório não tirou o rodapé \"Nota Informativa 17 (…) SEI … / pg. N\" e colou um deles no meio do item 3.4; retirados à mão (5 linhas).",
+   "Quadro do item 2.1 lido como parágrafos soltos; montado à mão."
+  ],
+  "inconsistencias": [
+   "Nenhuma divergência entre fontes."
+  ]
+ },
+ {
+  "id": "R6-0646",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2024-GRF-VACINA-DENGUE-ATENUADA-INCORPORACAO.md",
+  "titulo_curto": "NT 8/2024 GRF — incorporação da vacina dengue (atenuada) no SUS",
+  "linhas": 526,
+  "temas": [
+   "imunizacao-e-vacinacao",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 618738,
+  "pdf_sha256": "d206ff075271d2d7a7e1ed30aa69a4dcb5283af4779a0089eae0ddb770522f5b",
+  "palavras_pdf": 4942,
+  "faltando": 1,
+  "sobrando": 0,
+  "explicacao_diferencas": "Falta só um \"ç\" solto no alto da página 8 (resto de edição do SEI, fora da margem), retirado de propósito. Contagem com a tabela de troca das ligaduras; sem ela, o PDF conta 5.014 palavras (cada palavra trocada se parte em dois pedaços): faltam 151 pedaços e sobram as 78 palavras corrigidas.",
+  "figuras_guardadas": 8,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g1_wk.py do grupo 1, lote 2026-12-09, sem mudança de código): tira o rodapé do SEI, lê tabelas pela grade desenhada e aceita --paginas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/onda6_sei_g8_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina g1_juntar.py do grupo 1 (lote 2026-12-09), sem mudança: une as linhas que o wkhtmltopdf grava como parágrafos separados, com lista de exceções.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g1_juntar.py",
+    "base": ""
+   },
+   {
+    "descricao": "Rotina g1_ligaduras_wk.py do grupo 1 (lote 2026-12-09), sem mudança: aplica a tabela de troca das ligaduras da Calibri por arquivo e lista palavras suspeitas com o pyspellchecker.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g1_ligaduras_wk.py",
+    "base": ""
+   },
+   {
+    "descricao": "Conferência palavra a palavra do Markdown pronto contra o PDF (só a seção Conteúdo, sem marcadores, imagens e texto de figura), com linhas retiradas, tabela de trocas de ligadura, páginas e recortes de página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g8_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Oito imagens guardadas: Tabela 1, Figura 1 (gráfico de áreas sem valores escritos, descrito com escalas e séries), Quadro 1 (com máscara aplicada, PNG), duas figuras de reconstituição em tabela Desenho | Instrução, dois quadros de alerta e Quadro 2.",
+   "Títulos das seções 1 a 9 marcados com ###."
+  ],
+  "erros": [
+   "Ligadura \"ti\" como \">\", \"fí\" como \"D\" e \"ti\" como caracteres de controle U+000C e U+001E (o extrator os tratava como espaço); 78 trocas revistas.",
+   "A rotina de junção não uniu parágrafos partidos que continuavam com número (\"30.305 eram\", \"2.890 casos\", \"29 dias.\", \"2018 e\"); unidos à mão."
+  ],
+  "inconsistencias": [
+   "O item 2.1.6 remete a \"tabela 6\", que não existe na nota.",
+   "Registro Anvisa escrito \"1.0639.0307\" no texto e \"106390307\" no Quadro 1.",
+   "O item 9.3 cita \"RDC n.º 197, supracitada\", não citada antes.",
+   "O item 11.1 fala em \"Gerência de Imunização e Rede de Frio\" (a unidade é a Gerência de Rede de Frio)."
+  ]
+ },
+ {
+  "id": "R6-0667",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-2-2023-GRF-IMUNOGLOBULINA-HUMANA-ANTI-HEPATITE-B.md",
+  "titulo_curto": "NI 2/2023 GRF — recomendações para o uso da imunoglobulina humana anti-hepatite B",
+  "linhas": 168,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "imunizacao-e-vacinacao"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 168679,
+  "pdf_sha256": "faeddd16a6ca8a738c3c9a46a1d2b6e8e440713b38020dfb09d66301d58c16af",
+  "palavras_pdf": 1100,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Conferência palavra a palavra do Markdown pronto contra o PDF (só a seção Conteúdo, sem marcadores, imagens e texto de figura), com linhas retiradas, tabela de trocas de ligadura, páginas e recortes de página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g8_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Extrator do repositório (onda6_sei.py) sem ajuste; número da nota e data separados."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Sigla \"IGHAB\" no último parágrafo e \"IGHAHB\" no restante do texto; mantidas."
+  ]
+ },
+ {
+  "id": "R6-0654",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-14-2025-GASPVP-SAUDE-POPULACOES-INDIGENAS-APS.md",
+  "titulo_curto": "NI 14/2025 GASPVP — acesso e atenção integral à saúde de populações indígenas na APS do DF",
+  "linhas": 288,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "direitos-dos-usuarios-e-equidade",
+   "saude-prisional"
+  ],
+  "vigencia_fim_declarada": "24 meses a partir da data de assinatura (item 8.1): 30/10/2027 contados da primeira assinatura ou 11/12/2027 contados da última",
+  "pdf_bytes": 71082,
+  "pdf_sha256": "b354a6885f33da2650e933953e18419d62e551e53680f57e66453f2fc0b39e59",
+  "palavras_pdf": 2806,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "saude-dos-povos-indigenas",
+    "nome": "Saúde dos povos indígenas",
+    "motivo": "Primeira nota do acervo centrada na população indígena em contexto urbano e rural; hoje fica em direitos-dos-usuarios-e-equidade, junto com migrantes, população em situação de rua e outros grupos da GASPVP. Talvez melhor um tema 'populacoes-em-situacao-de-vulnerabilidade' que reúna as notas da GASPVP."
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g1_wk.py do grupo 1, lote 2026-12-09, sem mudança de código): tira o rodapé do SEI, lê tabelas pela grade desenhada e aceita --paginas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/onda6_sei_g8_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Conferência palavra a palavra do Markdown pronto contra o PDF (só a seção Conteúdo, sem marcadores, imagens e texto de figura), com linhas retiradas, tabela de trocas de ligadura, páginas e recortes de página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g8_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Títulos das seções 1 a 9 marcados com ### (o extrator marcou só 10 a 12).",
+   "vigencia.fim null (não revogada nem exaurida); o prazo declarado vai no status_documental."
+  ],
+  "erros": [
+   "Nome da gerência no cabeçalho e título do assunto partidos em dois parágrafos; unidos."
+  ],
+  "inconsistencias": [
+   "Referência 10.1: \"BRASIL (2010). Decreto no 8.072, de 20 de junho de 1910\".",
+   "Referências 10.14 e 10.15 repetem o Ofício nº 471/2023/SESAI."
+  ]
+ },
+ {
+  "id": "R6-0655",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-4-2025-GASPVP-SAUDE-BUCAL-ADOLESCENTES-SOCIOEDUCATIVO.md",
+  "titulo_curto": "NI Conjunta 4/2025 GASPVP — cuidado em saúde bucal de adolescentes em medida socioeducativa",
+  "linhas": 287,
+  "temas": [
+   "saude-bucal",
+   "saude-da-crianca-e-do-adolescente",
+   "saude-prisional",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 232317,
+  "pdf_sha256": "6b1fa8586659045b7fe04e114e95ee2be2661f3ef690c97c4eb514a7f6ea9696",
+  "palavras_pdf": 2601,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 5,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g1_wk.py do grupo 1, lote 2026-12-09, sem mudança de código): tira o rodapé do SEI, lê tabelas pela grade desenhada e aceita --paginas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/onda6_sei_g8_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Conferência palavra a palavra do Markdown pronto contra o PDF (só a seção Conteúdo, sem marcadores, imagens e texto de figura), com linhas retiradas, tabela de trocas de ligadura, páginas e recortes de página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g8_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nome com a unidade do número SEI (GASPVP); \"Conjunta\" registrado no título e no tipo documental.",
+   "Tema saude-prisional para adolescentes em internação e semiliberdade (privação de liberdade).",
+   "Cinco recortes de tela do PEC e-SUS APS guardados (sem dado de pessoa) e transcritos em lista.",
+   "Quadro do Anexo (item 6) montado à mão pela grade da página 3 com o cabeçalho da página 2."
+  ],
+  "erros": [
+   "Extrator marcou o item 4.2 como título por causa do negrito; voltou a parágrafo.",
+   "Quadro do anexo lido como linhas soltas; montado à mão."
+  ],
+  "inconsistencias": [
+   "Documento numerado no SEI como \"Nota Informativa n.º 4/2025 - SES/SAIS/COAPS/DAEAP/GASPVP\" e intitulado \"Nota Informativa Conjunta n.º 4/2025\"; o manifesto usa o segundo.",
+   "Asterisco em \"Gerência de Semiliberdade Metropolitana*\" sem nota correspondente.",
+   "Referências 7.4 e 7.5 idênticas."
+  ]
+ },
+ {
+  "id": "R6-0623",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2026-SUSAM-FLUXO-ENCAMINHAMENTO-RAPS-APOS-UPA-E-INTERNACAO.md",
+  "titulo_curto": "NT 6/2026 SUSAM — fluxo de encaminhamento à RAPS após atendimento em UPA e internação em leito de saúde mental",
+  "linhas": 205,
+  "temas": [
+   "saude-mental",
+   "urgencia-e-emergencia",
+   "regulacao-do-acesso"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 122250,
+  "pdf_sha256": "7adeb406192a7b0853f497be19e77e70e704722a57b8a459bb58c5b028f72640",
+  "palavras_pdf": 2025,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g1_wk.py do grupo 1, lote 2026-12-09, sem mudança de código): tira o rodapé do SEI, lê tabelas pela grade desenhada e aceita --paginas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/onda6_sei_g8_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Conferência palavra a palavra do Markdown pronto contra o PDF (só a seção Conteúdo, sem marcadores, imagens e texto de figura), com linhas retiradas, tabela de trocas de ligadura, páginas e recortes de página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo8/g8_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Subtemas upa-e-portas-hospitalares-de-urgencia e acesso-em-urgencia-e-internacao.",
+   "Fluxograma do Anexo I transcrito em lista na ordem do fluxo.",
+   "Anexos II e III (formulários SEI 198791699 e 198791818), citados no texto, não estão no PDF; registrado no status e nas Observações."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A CERIH é \"Central de Regulação da Internação Hospitalar\" no texto e \"Central de Regulação de Leitos Hospitalares\" no fluxograma.",
+   "CEP \"7071904-0\" no rodapé institucional."
+  ]
+ },
+ {
+  "id": "R6-0674",
+  "arquivo_md": null,
+  "titulo_curto": "NI 2/2021 GAFAE — mudança dos medicamentos para hepatites virais do CEAF para o CESAF (processo SEI completo)",
+  "linhas": 0,
+  "temas": [
+   "assistencia-farmaceutica",
+   "ist-hiv-e-hepatites-virais"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1639763,
+  "pdf_sha256": "eca6dab7d039e0f56f746842868f244f403a3d09d4ec6660d0a1cdc3818fbe14",
+  "palavras_pdf": 10805,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "Não transcrita (sem .md) por falta de capacidade restante nesta sessão para fazê-la com qualidade. Diagnóstico: o PDF (38 páginas, wkhtmltopdf de 19/08/2021) é a exportação do processo SEI 00060-00319580/2021-25 com 9 documentos: a Nota Informativa n.º 2/2021 (SEI 65849868, pp. 1-4); o 'Relatório de atividades — Projeto Hepatites Virais MS/OPAS/UNIVILLE — Distrito Federal' (SEI 65886135, pp. 5-28), que a nota cita como relatório final e é, portanto, anexo, com sumário pontilhado (D3), cerca de 25 tabelas lidas pela grade e 10 imagens (pp. 5, 9, 12, 13, 14, 16, 27) a ler; o Memorando nº 33/2021-GAFAE (SEI 65886988, pp. 29-30); e seis despachos de tramitação ao Colegiado de Gestão (CGSES, 7ª Reunião Ordinária de 11/08/2021; SEI 66209447, 66786039, 66830484, 66890540, 66981532, 67005501; pp. 31-38). Problemas já levantados: (1) a ligadura 'ti' sai como algarismo diferente por página ('1', '2', '4', '5', '6', '7') e como U+0018 ('Execu…va'), o que exige tabela de troca por página, restrita a algarismo entre minúsculas; (2) o rodapé dos despachos ('Despacho SES/SAIS 66209447 SEI … / pg. N', sem parênteses) não é retirado pela cópia onda6_sei_g8_wk.py (só 30 de 38 linhas saíram); falta ajustar a regex RODAPE_SEI; (3) a capa do relatório traz três e-mails pessoais (gmail) de pessoas nomeadas, a omitir como [dado pessoal omitido]; (4) as linhas do texto justificado saem como parágrafos (g1_juntar.py); (5) o extrator deu 10.805 palavras e conferência zero antes da revisão. Sugestão: fazer numa sessão própria, começando pelas pp. 1-4 e 29-38 (curtas) e depois o relatório, tabela a tabela."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [],
+  "erros": [],
+  "inconsistencias": []
+ }
+]
