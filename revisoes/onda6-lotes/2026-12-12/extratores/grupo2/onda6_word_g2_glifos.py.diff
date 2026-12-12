@@ -1,0 +1,116 @@
+--- ferramentas/onda6_word.py
++++ grupo2/onda6_word_g2_glifos.py
+@@ -1,5 +1,14 @@
+ #!/usr/bin/env python3
+ """Extrator de protocolos e manuais da CPPAS/SES-DF gerados pelo Word (Onda 6, §WORD da skill).
++
++CÓPIA AJUSTADA DO GRUPO 2 (lote de 12/12/2026), base ferramentas/onda6_word.py:
++- (g2-c) glifos de ligadura do Calibri sem caractere próprio, gravados pelo wkhtmltopdf do SEI como
++  ":" entre duas letras ("par:culares", "Polí:ca"), como U+FFFD, como "\r" ou como caractere de
++  controle: cada ocorrência é resolvida pela palavra, testando "ti", "tí", "tt", "fi", "fí", "ft" e
++  "tti" contra o dicionário português (pyspellchecker) e as palavras do próprio documento
++  ("http"/"https" para endereços); escolhas e casos sem solução vão para <saida>.glifos para
++  conferência visual; a mesma resolução vale no texto do PDF da conferência. Os dois-pontos com
++  espaço depois, os de endereço ("https://") e os de hora ("10:47") não são tocados.
+ 
+ Uso:
+     python3 ferramentas/onda6_word.py <arquivo.pdf> <saida_corpo.md> [--id ID_DOCUMENTO] [--assets DIR] [--grade]
+@@ -89,6 +98,58 @@
+     return unicodedata.normalize('NFC', re.sub('\u0131(?=[\u0300-\u036f])', 'i', s))
+ 
+ 
++# (g2-c) glifos de ligadura sem caractere próprio
++GLIFO = '\x07'
++CTRL = re.compile('[\x01-\x08\x0b\x0c\x0d\x0e-\x1f\ufffd]')
++COLON = re.compile(r'(?<=[^\W\d_]):(?=[^\W\d_])')
++CANDIDATOS = ['ti', 'tí', 'tt', 'fi', 'fí', 'ft', 'tti']
++VOCAB = set()
++GLIFOS_LOG = []
++_SPELL = []
++
++
++def _sp():
++    if not _SPELL:
++        from spellchecker import SpellChecker
++        _SPELL.append(SpellChecker(language='pt'))
++    return _SPELL[0]
++
++
++def _valida(w):
++    w = w.lower()
++    return w in VOCAB or w in ('http', 'https') or w in _sp()
++
++
++def glifos(t, log=True):
++    t = COLON.sub(GLIFO, CTRL.sub(GLIFO, t))
++    if GLIFO not in t:
++        return t
++    import itertools
++    def rep(m):
++        w = m.group(0)
++        partes = w.split(GLIFO)
++        validos = []
++        for comb in itertools.product(CANDIDATOS, repeat=len(partes) - 1):
++            cand = partes[0] + ''.join(c + partes[i + 1] for i, c in enumerate(comb))
++            if all(_valida(x) for x in re.findall(r'[^\W\d_]+', cand) if len(x) > 1):
++                validos.append(cand)
++        if validos:
++            cand = max(validos, key=lambda c: (sum(c.lower() == v for v in VOCAB), max(_sp().word_usage_frequency(x.lower()) for x in re.findall(r'[^\W\d_]+', c) or [''])))
++            if log: GLIFOS_LOG.append(f'{w!r} -> {cand}' + (f'  (outras: {", ".join(v for v in validos if v != cand)})' if len(validos) > 1 else ''))
++            return cand
++        cand = w.replace(GLIFO, 'ti')
++        if log: GLIFOS_LOG.append(f'SEM SOLUÇÃO {w!r} -> {cand}')
++        return cand
++    return re.sub(r'[\w/.:<-]*\x07[\w\x07]*', rep, t)
++
++
++def carregar_vocab(doc):
++    for p in doc:
++        for w in re.split(r'\s+', p.get_text().translate(LIGADURAS)):
++            if not CTRL.search(w) and not COLON.search(w):
++                VOCAB.update(x.lower() for x in re.findall(r'[^\W\d_]+', w))
++
++
+ SUPTXT = re.compile(r'[\d,;\-–.\s*†‡]{1,16}')
+ 
+ 
+@@ -148,7 +209,7 @@
+             txt += t; prev = s
+         txt = re.sub(r'\s+', ' ', txt.replace('\xa0', ' ').replace('\u200b', ' ').replace('\uf020', ' ')).strip()
+         # marcadores das fontes Symbol/Wingdings e "o" de segundo nível em Courier viram item de lista (v1.64.0)
+-        txt = txt.translate(LIGADURAS)
++        txt = glifos(txt.translate(LIGADURAS))
+         txt = re.sub(r'^[\uf0b7\uf0a7\uf0d8\uf0fc\uf076\uf0d7\uf0a8•●▪■❖➢✓►]\s*', '- ', txt)
+         txt = re.sub(r'^[◦○]\s*', '  - ', txt)
+         _fs = [x for x in r['spans'] if x['text'].strip()]
+@@ -211,7 +272,7 @@
+ 
+ def cell_text(raw, page, bbox, bars):
+     """Une as linhas da célula com espaço; ` <br> ` antes de marcador ou na barra de fração."""
+-    lines = [l.strip() for l in (raw or '').split('\n') if l.strip()]
++    lines = [glifos(l.strip().translate(LIGADURAS)) for l in (raw or '').split('\n') if l.strip()]
+     if not lines:
+         return ''
+     frac = set()
+@@ -321,6 +382,7 @@
+     adir = sys.argv[sys.argv.index('--assets') + 1] if '--assets' in sys.argv else None
+     grade = '--grade' in sys.argv  # tabelas pela grade de traços, ignorando sombreamento
+     doc = pymupdf.open(pdf)
++    carregar_vocab(doc)  # (g2-c)
+     W, H = doc[0].rect.width, doc[0].rect.height
+     allpages = [lines_of(p) for p in doc]
+     npg = len(doc)
+@@ -574,11 +636,12 @@
+     body = nfc('\n\n'.join(md) + '\n')
+     open(out, 'w', encoding='utf-8').write(body)
+     open(out + '.removidos', 'w', encoding='utf-8').write('\n'.join(removed) + '\n')
++    open(out + '.glifos', 'w', encoding='utf-8').write('\n'.join(GLIFOS_LOG) + '\n')
+     # conferência
+     def words(s):
+         return Counter(re.findall(r'\w+', unicodedata.normalize('NFKC', s).lower()))
+     # normalização dos dois lados (v1.66.0): ligaduras desfeitas e "o" marcador descontado
+-    pdf_txt = nfc(' '.join(p.get_text() for p in doc).translate(LIGADURAS))
++    pdf_txt = nfc(glifos(' '.join(p.get_text() for p in doc).translate(LIGADURAS), log=False))
+     a = words(pdf_txt) - words(nfc(' '.join(removed).translate(LIGADURAS)))
+     a['o'] -= MARCADORES_O[0]
+     a = +a

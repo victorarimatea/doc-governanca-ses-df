@@ -32,8 +32,26 @@ def chave_nota(t):
     m = re.search(r'nota\s+(t[eé]cnica|informativa)[^0-9]{0,25}?(\d+)\s*[/\-_]\s*(\d{4})', t, re.I)
     if not m:
         return None
-    unid = re.findall(r'\b([A-Z]{3,}[A-Z0-9]*)\b', t[m.end():])
-    return (m.group(1)[0].lower(), int(m.group(2)), m.group(3), unid[-1] if unid else '')
+    resto = re.split(r'\s[—–]\s|\(|:', t[m.end():])[0]  # v1.79.0: só a assinatura da unidade, sem o assunto
+    unid = re.findall(r'\b([A-Z]{3,}[A-Z0-9]*)\b', resto)
+    # v1.79.0: siglas próprias da unidade, sem as genéricas da estrutura (SES, SAIS, SVS...):
+    # "NT 01/2019 DISAT/SVS/SES-DF" e "NT 1/2019 SES/SAIS/COASIS" tinham a mesma última sigla (SES)
+    # e eram dadas como a mesma nota (R6-0630, lote de 12/12/2026).
+    proprias = [u for u in unid if u not in GENERICAS]
+    return (m.group(1)[0].lower(), int(m.group(2)), m.group(3), unid[-1] if unid else '',
+            frozenset(proprias), proprias[-1] if proprias else '')
+
+
+GENERICAS = {'SES', 'GDF', 'SEI', 'SEAS', 'SAIS', 'SVS', 'NOTA', 'ANEXO'}
+
+
+def mesma_nota(a, b):
+    if not a or not b or a[:3] != b[:3]:
+        return False
+    if a[5] and b[5]:
+        # a sigla mais específica de cada uma aparece na outra (COAPS/DAEAP/GASPVP x COAPS/DAEAP/GESSP: não)
+        return a[5] in b[4] and b[5] in a[4]
+    return bool(a[3]) and a[3] == b[3]  # sem sigla nenhuma não há como afirmar (R6-0705 x NT 1/2015 SAPS)
 
 
 def acervo():
@@ -61,7 +79,7 @@ def ja_transcrita(r, docs, ctrl):
     k = chave_nota(r['titulo'])
     if k:
         for d in docs:
-            if chave_nota(d['titulo']) == k:
+            if mesma_nota(chave_nota(d['titulo']), k):
                 return d['path'], 'mesma nota (espécie, número, ano e unidade)'
     elif 'versão anterior' in r['titulo'].lower() or r.get('grupo') == 'PR':
         # v1.69.0: edição anterior ou revogada é outra obra, mesmo com o título igual ao da vigente

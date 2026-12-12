@@ -1,0 +1,387 @@
+[
+ {
+  "id": "R6-0556",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2024-COAPS-INDICE-VULNERABILIDADE-TERRITORIAL-APS.md",
+  "titulo_curto": "Nota Técnica nº 5/2024 - SES/SAIS/COAPS — Índice de Vulnerabilidade Territorial da APS (IVT-APSDF), com o Anexo 4",
+  "linhas": 1302,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "planejamento-em-saude",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 4255138,
+  "pdf_sha256": "5a0402caacb55b587b74385789b3b49157dd11d56bbaad535828d2a0149bde0a",
+  "palavras_pdf": 24423,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nota: 4.798 palavras no PDF (sem as 48 linhas de impressão do Chrome) e na transcrição, zero diferença. Anexo 4 (R6-0557): 19.625 palavras no PDF (sem as 7 repetições do título e do cabeçalho da planilha) e na transcrição, zero diferença. Texto das figuras fora da conferência.",
+  "figuras_guardadas": 14,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Script novo (não é cópia de extrator do repositório) que lê a planilha do Excel impressa pelo Microsoft Print to PDF pela grade desenhada (19 colunas, 636 linhas) e põe cada palavra na célula que contém o seu centro; usado no Anexo 4 (R6-0557).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/onda6_grade_xlsx_g1.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Anexo 4 (R6-0557, planilha do Excel impressa em 8 páginas, ~18 mil palavras) transcrito por inteiro no fim do documento-mãe, sob \"### Anexo — Anexo 4: …\", como uma só tabela de 19 colunas e 636 linhas, extraída da camada de texto pela grade desenhada; não precisou de Trilha I.",
+   "O Anexo IV da nota são 8 imagens da mesma planilha (linhas 1 a 636): guardadas, com _Texto da figura:_ remetendo à transcrição do Anexo 4, sem nova leitura visual; igualdade conferida por amostra (linhas 1-15, 325-336, 589-636) e pelas faixas de linhas de cada imagem.",
+   "Anexos I a IV, que estão dentro da seção \"9. ANEXOS\", marcados com ####; seções 1 a 11 com ###.",
+   "Seis figuras e quadros em imagem (Figura 1 com os 19 indicadores do IVS-DF, Figura 2, Critérios de ponderação, faixas do IVT, Anexos I e II) transcritos por leitura visual, inclusive a Figura 1 com cerca de 450 palavras, por ser legível.",
+   "Fórmula do item 6 (fração) escrita em uma linha com colchetes e \"÷\".",
+   "Temas: atencao-primaria-a-saude, planejamento-em-saude, direitos-dos-usuarios-e-equidade (índice de vulnerabilidade para expansão equitativa da ESF)."
+  ],
+  "erros": [
+   "onda6_sei.py tomou \"2021.\" e \"2024.\" no começo da linha por numeração e partiu dois parágrafos; reunidos à mão.",
+   "onda6_sei.py juntou \"Pedro Henrique Borges - Assessor Especial …\" (início da página 16) à linha de Juliana Estanislau; separado à mão.",
+   "O extrator do SEI não trata imagens: as 14 imagens foram extraídas e posicionadas à mão pela ordem das páginas."
+  ],
+  "inconsistencias": [
+   "Nos Anexos I e II (imagens), Candangolândia aparece como \"XIV. Candangolândia\", com o mesmo numeral de São Sebastião; mantido.",
+   "A nota é de 04/07/2024 e o Anexo 4 foi impresso em 08/07/2024; o item 8 prevê atualização anual do índice, e a lista publicada é a de 2024 (dados do SISAB de 01/2024).",
+   "O texto alterna \"IVT-APS\", \"IVT-APSDF\" e \"IVT - APSDF\"; o cabeçalho do Anexo 4 traz \"Pano de Saúde\" por \"Plano de Saúde\"."
+  ]
+ },
+ {
+  "id": "R6-0544",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2026-COAPS-TELEDIAGNOSTICO-RETINA-APS.md",
+  "titulo_curto": "Nota Técnica nº 3/2026 - SES/SEAS/SAIS/COAPS — Projeto Piloto de Telediagnóstico de Retina na APS",
+  "linhas": 1039,
+  "temas": [
+   "telessaude",
+   "atencao-primaria-a-saude",
+   "regulacao-do-acesso",
+   "doencas-cronicas-nao-transmissiveis"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 894093,
+  "pdf_sha256": "63cc09b129cd56c38dce94f0d2f02d7ddd1019c2a4050631b11d05801182082a",
+  "palavras_pdf": 9456,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "9.456 palavras no PDF e na transcrição (sem marcadores de imagem e sem o texto das 14 telas), zero diferença.",
+  "figuras_guardadas": 14,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Script auxiliar novo (não é cópia de extrator do repositório) que lê o texto de uma célula de tabela do SEI em linhas pela altura e em parágrafos pelo espaço entre linhas, linha curta com pontuação e marcador desenhado; usado para montar as tabelas e as fichas de indicadores.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/onda6_celulas_sei_g1.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Fichas dos dois indicadores (item 12), tabelas de duas colunas com tabelas dentro das células (Tabelas 1 a 3), transcritas como blocos verticais (estratégia D1): rótulo em negrito numa linha e conteúdo abaixo, com as tabelas internas no lugar.",
+   "Texto cortado na margem direita das páginas 15 a 18 (tabela mais larga que a página na impressão do Chrome; a camada de texto também termina ali) transcrito como está, sem completar, com exemplos nas Observações.",
+   "Itens 2.2 e 10.17.11, inteiros em negrito, voltaram de título para parágrafo em negrito.",
+   "14 telas do PEC e-SUS APS e do cadastro do Telessaúde UFG guardadas: sem dado de usuário; nas Figuras 6 e 7 o nome do profissional já vem tarjado na fonte; a Figura 14 é formulário em branco.",
+   "Temas: telessaude (principal), atencao-primaria-a-saude, regulacao-do-acesso (subtema acesso-ambulatorial-eletivo), doencas-cronicas-nao-transmissiveis."
+  ],
+  "erros": [
+   "onda6_sei.py entregou as tabelas (unidades, CID, quadro resumo e fichas de indicadores) em linhas soltas, com os rótulos da coluna esquerda misturados ao texto; tabelas montadas pela grade.",
+   "onda6_sei.py marcou como título (####) os itens 2.2 e 10.17.11, que são parágrafos em negrito partidos; corrigido."
+  ],
+  "inconsistencias": [
+   "CNES da UBS 1 – Asa Sul: \"0011150\" na tabela do item 2.3 e \"0010693\" na Tabela 1 do indicador 12.27.",
+   "Numeração automática do SEI contínua entre seções (8.7 a 8.12, 9.13, 10.14…, 13.32.44) e item 7.6.2 começando em 7.6.2.2; mantida.",
+   "PDF impresso em 26/08/2026, quatro meses depois das assinaturas (24/04 a 04/05/2026)."
+  ]
+ },
+ {
+  "id": "R6-0546",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2025-CATES-PALIVIZUMABE-TRANSICAO-NIRSEVIMABE.md",
+  "titulo_curto": "Nota Técnica nº 8/2025 - SES/SEAS/SAIS/CATES — palivizumabe na transição para o nirsevimabe (sazonalidade 2026)",
+  "linhas": 285,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "assistencia-farmaceutica",
+   "imunizacao-e-vacinacao",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": "2026-07-31",
+  "pdf_bytes": 92754,
+  "pdf_sha256": "ab9f78e13823c8ed8d704ea94172507b4107e03552236aa9acef5ef526180ba3",
+  "palavras_pdf": 3040,
+  "faltando": 10,
+  "sobrando": 6,
+  "explicacao_diferencas": "3.040 palavras no PDF (sem as 9 linhas de rodapé do SEI) e 3.036 na transcrição; as 10 faltando e 6 sobrando são os 2 e-mails nominais omitidos (5 palavras cada no PDF) trocados por \"[dado pessoal omitido]\" (3 palavras cada).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Script auxiliar novo (não é cópia de extrator do repositório) que lê o texto de uma célula de tabela do SEI em linhas pela altura e em parágrafos pelo espaço entre linhas, linha curta com pontuação e marcador desenhado; usado para montar as tabelas e as fichas de indicadores.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/onda6_celulas_sei_g1.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Dados pessoais: 2 endereços de e-mail nominais de funcionárias do Hospital da Criança de Brasília (célula da Região Central, item 9) trocados por \"[dado pessoal omitido]\"; ficaram os telefones e e-mails de unidades (inclusive contas Gmail de serviço e um celular com WhatsApp informado como telefone do Núcleo de Epidemiologia do HRS). A coordenadora pode rever se os e-mails funcionais nominais devem voltar.",
+   "Vigência: situacao exaurida, fim 2026-07-31 — o objeto é o fluxo do palivizumabe na sazonalidade de fevereiro a julho de 2026, sem prorrogação (itens 2.1, 4.2 e 6.2); o item 12 fixa vigência \"até documento normativo definitivo\", não verificado. Decisão de classificação a confirmar.",
+   "Trecho do Ofício Conjunto nº 85/2025/CGAFME/DAF/SECTICS/MS no item 1.3 marcado como citação (>); a numeração 1.3 a 1.8 dentro dela é a do ofício.",
+   "Tabela do item 9 (Região de Saúde | Local), que atravessa as páginas 3 a 7, como uma só tabela com parágrafos por <br>; quadros de uma linha dos itens 3 e 8 como tabelas de uma linha.",
+   "É nota da SES-DF (CATES), não do Ministério da Saúde; o ofício do MS é só citado.",
+   "Temas: saude-da-crianca-e-do-adolescente, assistencia-farmaceutica, imunizacao-e-vacinacao, doencas-infecciosas-e-transmissiveis."
+  ],
+  "erros": [
+   "onda6_sei.py deixou no texto as 9 linhas do rodapé do SEI exportado (wkhtmltopdf), partindo frases; retiradas e partes reunidas.",
+   "onda6_sei.py não marcou como título as seções 1 a 9 e 14 e marcou como título o item 7.3 (parágrafo em negrito); corrigido."
+  ],
+  "inconsistencias": [
+   "Elaboradora \"Debora Franke da Silva\" (item 13) e signatária \"DEBORAH FRANKE DA SILVA\".",
+   "Item 2.1 fala em idade gestacional \"< 29 semanas\" e o item 3, em \"até 28 semanas e 6 dias\" (equivalentes); o ofício citado usa \"≤28 semanas\"."
+  ]
+ },
+ {
+  "id": "R6-0573",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2023-GCBAF-FLUXO-MEDICAMENTOS-HANSENIASE.md",
+  "titulo_curto": "Nota Técnica nº 5/2023 - SES/SAIS/CATES/DIASF/GCBAF — fluxo de distribuição e fornecimento dos medicamentos da hanseníase",
+  "linhas": 397,
+  "temas": [
+   "assistencia-farmaceutica",
+   "doencas-infecciosas-e-transmissiveis",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": "2025-05-17",
+  "pdf_bytes": 111320,
+  "pdf_sha256": "3468d78bf46ef3d57089f52760f10df2bd644df18eabac44c25da4cf4ba4eea4",
+  "palavras_pdf": 3642,
+  "faltando": 6,
+  "sobrando": 12,
+  "explicacao_diferencas": "3.642 palavras no PDF e 3.648 na transcrição, com as ligaduras desfeitas dos dois lados; as 6 faltando e 12 sobrando são as chamadas de nota: no PDF o algarismo sobrescrito vem colado à palavra (\"ROM1\", \"mg2\", \"MS3\", \"1Esquema\", \"2Disponibilizado\", \"3A\") e na transcrição vira ¹ ² ³ contado à parte.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Script auxiliar novo (não é cópia de extrator do repositório) que refaz o fluxo de texto do PDF exportado pelo wkhtmltopdf: linhas pela linha de base, parágrafo pelo espaço entre linhas maior que 6 pt e chamadas de nota sobrescritas como ¹ ² ³.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/onda6_fluxo_wkhtml_g1.py",
+    "base": ""
+   },
+   {
+    "descricao": "Script auxiliar novo (não é cópia de extrator do repositório) que desfaz a ligadura \"ti\" gravada como \"E\" ou \".\" pela fonte Calibri do SEI no wkhtmltopdf, só dentro de palavras e fora de endereços eletrônicos.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/onda6_ligadura_wkhtml_g1.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Corpo refeito a partir das linhas do PDF (parágrafo pelo espaço entre linhas), porque o extrator partia os parágrafos depois da primeira linha (recuo do wkhtmltopdf); bloco de assinaturas tirado do extrator.",
+   "65 ligaduras \"ti\" gravadas como \"E\" ou \".\" (45 grafias) desfeitas, conferidas na imagem e no dicionário; \"Epo 2\" = \"tipo 2\".",
+   "Vigência: vigente com o vencimento anotado (2 anos, vencidos em 17/05/2025, contados da última assinatura), conforme CONCEITOS.md.",
+   "Relação \"revoga\" com a Nota Técnica nº 04/2019 (processo 00060-00508494/2019-71), alvo null (não está no acervo; a NT 4/2019 do acervo é outra, da DUAEC).",
+   "Notas em quadro (páginas 2, 3, 5 e 7) como parágrafos comuns; chamadas sobrescritas como ¹ ² ³.",
+   "Temas: assistencia-farmaceutica, doencas-infecciosas-e-transmissiveis, atencao-primaria-a-saude."
+  ],
+  "erros": [
+   "onda6_sei.py partia quase todos os parágrafos depois da primeira linha e misturava as colunas da tabela de medicamentos; corpo refeito.",
+   "Fonte Calibri do SEI no wkhtmltopdf grava a ligadura \"ti\" como \"E\" ou \".\" (caso não coberto pelos extratores, que tratam Ɵ, Ʃ, İ, ﬁ, ﬂ)."
+  ],
+  "inconsistencias": [
+   "Item 1 cita \"Protocolo Clínico e Diretrizes Clínicas da Hanseníase\" e o item 3, \"Diretrizes Terapêuticas\".",
+   "Item 7 escreve \"NFL\" por \"NLF\"; item 5.4 escreve \"UDT\" por \"UPDT\".",
+   "Os Anexos I a VI citados no item 9 são outros documentos SEI e não foram publicados com a nota."
+  ]
+ },
+ {
+  "id": "R6-0582",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2018-COAPS-ANEXO-LISTA-UNIDADES-ASSISTENCIA-SOCIAL.md",
+  "titulo_curto": "Lista de CRAS, CREAS, Centros POP, COSE, unidades de acolhimento e Nusef (SEDESTMIDH) — anexo da Nota Técnica nº 3/2018 - COAPS",
+  "linhas": 184,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 716442,
+  "pdf_sha256": "fe28b5037c8903bd81ee1f9acddee8c11f4a08fc6923473a08716bd7b504e043",
+  "palavras_pdf": 1254,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "PDF digitalizado, sem texto: conferência contra o OCR revisado, que é a própria transcrição (1.254 palavras, mais 3 repetições do cabeçalho). Contra o OCR bruto (1.188 palavras): faltam 157 e sobram 301, todas leituras erradas do Tesseract nas tabelas, conferidas na imagem.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   "assistencia-social-e-intersetorialidade — rede socioassistencial (CRAS, CREAS, Centro POP) e articulação intersetorial da saúde com a assistência social; hoje os documentos ficam em atencao-primaria-a-saude e direitos-dos-usuarios-e-equidade"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Transcrito como obra própria: o arquivo é só o anexo da NT 3/2018 - COAPS, cuja nota principal não está no manifesto nem no acervo.",
+   "Espécie e título conforme o próprio documento: lista sem título geral, número, data nem assinatura, do Governo de Brasília / SEDESTMIDH / Subsecretaria de Assistência Social; título editorial com os títulos das seis tabelas e a origem; especie outro, orgao_emissor governo-do-df, natureza referencia-externa, vigencia sem-vigencia-normativa.",
+   "Nome do arquivo ligado à nota a que pertence (NOTA-TECNICA-SESDF-3-2018-COAPS-ANEXO-LISTA-UNIDADES-ASSISTENCIA-SOCIAL), como no acervo se fez com anexos publicados à parte; a coordenadora pode preferir outro prefixo.",
+   "OCR (tesseract -l por, 3x) revisado linha a linha contra a imagem em faixas ampliadas; tabelas montadas da imagem.",
+   "Endereços, telefones (inclusive um celular de CREAS) e e-mails institucionais das unidades mantidos: não são dado pessoal.",
+   "Duas linhas partidas entre páginas reunidas (CRAS Samambaia Expansão e CREAS Taguatinga)."
+  ],
+  "erros": [
+   "OCR bruto inutilizável nas tabelas (colunas misturadas, \"@\" lido como \"O\"); tudo relido na imagem."
+  ],
+  "inconsistencias": [
+   "Nota Técnica nº 3/2018 - COAPS (nota principal) ausente do manifesto da Onda 6 e do acervo; só o anexo foi publicado/baixado. No acervo existe outra NT 3/2018 (DASIS, densitometria), sem relação.",
+   "Manifesto chama o arquivo de \"lista de Centros de Referência de Assistência Social\", mas ele traz também CREAS, Centros POP, COSE, unidades de acolhimento e o Núcleo de Serviços Funerários.",
+   "Documento sem data; o PDF digitalizado tem data de criação de 17/03/2025; a SEDESTMIDH e os domínios de e-mail citados são da estrutura de 2015 a 2018 (dados possivelmente desatualizados)."
+  ]
+ },
+ {
+  "id": "R6-0584",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2017-COAPS-PORTARIA-77-2017-MAIS-MEDICOS.md",
+  "titulo_curto": "Nota Técnica nº 02/2017 – COAPS/SAIS/SES-DF — Portaria SES-DF nº 77/2017 aplicada ao Programa Mais Médicos",
+  "linhas": 180,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "jornada-e-escalas",
+   "funcionamento-e-infraestrutura-de-servicos"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 555803,
+  "pdf_sha256": "84e0780ef40c07b0539cdd7f53402d83bc3062da64f07539014deb78512b3615",
+  "palavras_pdf": 1078,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "PDF digitalizado, sem texto: conferência contra o OCR revisado, que é a própria transcrição (1.078 palavras, mais 3 repetições do cabeçalho e do rodapé). Contra o OCR bruto (1.221 palavras): faltam 58 e sobram 29 (leituras erradas, ruídos do brasão, das rubricas e das assinaturas), conferidas na imagem.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "OCR (tesseract -l por, 3x) revisado linha a linha contra a imagem em faixas ampliadas.",
+   "Cabeçalho e rodapé timbrados, repetidos nas 4 páginas, transcritos uma vez; rubricas e assinaturas manuscritas não transcritas (os nomes impressos sim).",
+   "Trechos citados da Portaria SES-DF nº 77/2017, da Lei nº 12.871/2013 e da PNAB marcados como citação (>), com o negrito (\"grifo nosso\").",
+   "Nota distrital (COAPS/SES-DF); a Portaria nº 77/2017 do assunto é a Portaria SES-DF nº 77/2017.",
+   "relacoes: [] (seção \"DA BASE LEGAL\" seguiu o precedente da NT 8/2018 - COAPS, também sem relações).",
+   "Temas: atencao-primaria-a-saude, jornada-e-escalas, funcionamento-e-infraestrutura-de-servicos."
+  ],
+  "erros": [
+   "OCR leu numerais romanos e números de itens como \"|\", \"H\", \"l\", \">\", \"hi\", \"I0\", \"§\" como \"$\" ou \"S\", e cortou os nomes dos signatários sob as assinaturas; corrigido pela imagem."
+  ],
+  "inconsistencias": [
+   "A nota cita os \"modelos em anexo\" de escala (item 7, alínea b), mas o PDF publicado tem só as 4 páginas da nota.",
+   "Sem número SEI nem processo (documento em papel, anterior ao SEI); assinatura manuscrita."
+  ]
+ },
+ {
+  "id": "R6-0604",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-5-2021-GAFAE-MEDICAMENTOS-BRUCELOSE-HUMANA.md",
+  "titulo_curto": "Nota Informativa nº 5/2021 - SES/SAIS/CATES/DIASF/GAFAE — medicamentos para brucelose humana",
+  "linhas": 258,
+  "temas": [
+   "assistencia-farmaceutica",
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 314749,
+  "pdf_sha256": "385d3260802a813576c846cd79f1e8d1200a8680aae771d75b074b4a186a76f0",
+  "palavras_pdf": 1084,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "1.084 palavras no PDF (sem as 12 linhas de impressão) e na transcrição (sem marcadores e sem o texto das figuras), zero diferença.",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome NOTA-INFORMATIVA-SESDF-… e especie nota-tecnica, como as notas informativas já no acervo.",
+   "Dois fluxogramas (transmissão e diagnóstico) transcritos em lista na ordem do fluxo; quadro de esquemas terapêuticos em tabela, com as doses relidas contra a imagem ampliada.",
+   "E-mail de contato do item 6 mantido: é o da referência técnica de vigilância (unidade), não de pessoa.",
+   "Temas: assistencia-farmaceutica, doencas-infecciosas-e-transmissiveis, vigilancia-em-saude."
+  ],
+  "erros": [
+   "onda6_sei.py pôs número e data da nota na mesma linha; separados."
+  ],
+  "inconsistencias": [
+   "No quadro dos esquemas, o esquema pediátrico aparece como \"CRIANÇA 7 ANOS\" (sem sinal de menor) e há um traço de cursor dentro de \"SMZ-TMP*\", ambos na imagem.",
+   "O texto alterna \"doxicilina\" e \"doxiciclina\"."
+  ]
+ },
+ {
+  "id": "R6-0609",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-6-2021-GAFAE-MEDICAMENTOS-COLERA.md",
+  "titulo_curto": "Nota Informativa nº 6/2021 - SES/SAIS/CATES/DIASF/GAFAE — medicamentos para cólera",
+  "linhas": 208,
+  "temas": [
+   "assistencia-farmaceutica",
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 561201,
+  "pdf_sha256": "8eb72da47b0cf17566def26972f9c8fe68c00f7e09598eb9a80bd0361edce3ed",
+  "palavras_pdf": 736,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "736 palavras no PDF (sem as 12 linhas de impressão) e na transcrição (sem marcadores, sem o texto da tabela lida da imagem e sem os dois avisos de leitura pendente), zero diferença.",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 2,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Anexo I (Ficha de Investigação de Cólera do SINAN, em branco, frente e verso): formulário inteiro; imagens guardadas e leitura visual deixada como [LEITURA VISUAL PENDENTE — Trilha I].",
+   "Quadro de esquemas de antibióticos transcrito em tabela, doses relidas contra a imagem ampliada.",
+   "Nome NOTA-INFORMATIVA-SESDF-… e especie nota-tecnica.",
+   "Temas: assistencia-farmaceutica, doencas-infecciosas-e-transmissiveis, vigilancia-em-saude."
+  ],
+  "erros": [
+   "onda6_sei.py pôs a data antes do número da nota e juntou dois itens da lista do item 4 na quebra de página; corrigido."
+  ],
+  "inconsistencias": [
+   "\"Anexo l\" (letra l) no item 8.1.",
+   "A ficha do SINAN anexada é a versão de 04/10/2006 (Ministério da Saúde)."
+  ]
+ },
+ {
+  "id": "R6-0578",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-10-2018-COAPS-ATENDIMENTO-IMIGRANTE-REFUGIADO-APS.md",
+  "titulo_curto": "Nota Técnica SEI-GDF nº 10/2018 - SES/SAIS/COAPS — atendimento ao imigrante ou refugiado na APS",
+  "linhas": 217,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 214817,
+  "pdf_sha256": "40a7336b4bf580a41bd384c12aed23beabdc9c1b9730c41055d4f0f7cf45d98c",
+  "palavras_pdf": 1792,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "1.792 palavras no PDF (sem as 12 linhas de impressão, com 2 ligaduras desfeitas) e na transcrição, zero diferença.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigente, com anotação no status_documental de que a NT 1/2023 - GASPVP (no acervo, mesmo assunto, posterior) não a cita nem a revoga (analogia com a decisão VIG-ONDA6-L6, que trata de nota × protocolo).",
+   "Ligaduras \"ơ\" (= \"tí\", em \"contínuo\") e \"Ō\" (= \"ft\", em \"difteria\") desfeitas à mão, conferidas na imagem.",
+   "Linhas de cargo do bloco impresso (\"- Gerente -\" etc.) com o traço protegido (\\-) para não virarem lista.",
+   "Temas: atencao-primaria-a-saude, direitos-dos-usuarios-e-equidade."
+  ],
+  "erros": [
+   "onda6_sei.py pôs a data antes do número da nota; corrigido.",
+   "Ligaduras \"ơ\" e \"Ō\" não cobertas pelos extratores (que tratam Ɵ, Ʃ, İ, ﬁ, ﬂ); corrigidas à mão."
+  ],
+  "inconsistencias": [
+   "Possível sobreposição com a NT 1/2023 - GASPVP (migrantes e refugiados na APS), que não revoga expressamente esta nota; a coordenadora pode levar à área técnica.",
+   "\"Secretaria Adjunto de Assistência à Saúde\" no bloco de nomes."
+  ]
+ }
+]

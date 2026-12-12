@@ -1,0 +1,320 @@
+[
+ {
+  "vigencia_fim_declarada": null,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Anexo I (R6-0579) entrou no fim do documento-mãe sob '### Anexo — ANEXO I …'; o PDF do anexo traz os Anexos I, II, III e V, com II, III e V como '####'.",
+   "Anexos I a III (quadro e dois fluxogramas BPMN) guardados como imagem de página inteira e transcritos por leitura visual (lista e fluxo).",
+   "14 telas do sistema do Anexo V guardadas com '[LEITURA VISUAL PENDENTE — Trilha I]', como no tratamento das telas da NT 1/2024 GASPVP.",
+   "Dados pessoais: 4 telas do Anexo V (páginas 10, 11, 12 e 13 do anexo) com nome, NIS, data de nascimento, endereço e código familiar de beneficiários não foram guardadas e os dados não foram transcritos (só marcador descritivo); não foi possível confirmar se os dados são fictícios. Nenhum valor copiado para o relatório.",
+   "Relação edicao-anterior-de gravada para NOTA-TECNICA-SESDF-1-2024-GASPVP-ATENCAO-SAUDE-BENEFICIARIOS-BOLSA-FAMILIA (mesmo assunto, mesma estrutura e texto em grande parte igual, sem revogação expressa); vigência nao-verificada. A coordenadora deve gravar a relação inversa (edicao-posterior-de → NOTA-TECNICA-SESDF-7-2018-COAPS-ATENCAO-SAUDE-BENEFICIARIOS-BOLSA-FAMILIA) na nota de 2024.",
+   "Nomes de imagem com prefixo 'anexo-pNNN' (página do PDF do anexo) para não confundir com as páginas da nota.",
+   "Ícones pequenos colados ao texto do Anexo V descritos entre colchetes ('[ícone de edição]' etc.), registrado nas Observações."
+  ],
+  "erros": [
+   "OCR do tesseract trocou ordinais (1ª → 12/1º, 2ª → 22), 'ANEXO I' por 'ANEXO |', '@' por '(O', 'l.' por '1.'; tudo corrigido na leitura da imagem."
+  ],
+  "inconsistencias": [
+   "O PDF do anexo pula o Anexo IV (de III para V).",
+   "Bloco de autoridades: 'Mariana Sampaio' e 'Aline Fernanda de Sá Reis'; assinaturas: 'MARIANNA DO PRADO SAMPAIO' e 'ALINE FERNANDA DE SA REIS'.",
+   "A Subsecretária Martha Gonçalves Vieira consta do bloco de autoridades, mas não assina eletronicamente; a última assinatura é do Secretário Adjunto de Assistência à Saúde."
+  ],
+  "figuras_guardadas": 17,
+  "leituras_pendentes": 14,
+  "id": "R6-0580",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-7-2018-COAPS-ATENCAO-SAUDE-BENEFICIARIOS-BOLSA-FAMILIA.md",
+  "titulo_curto": "NT 7/2018 COAPS — atenção à saúde dos beneficiários do Programa Bolsa Família (com Anexo I, R6-0579)",
+  "linhas": 528,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "direitos-dos-usuarios-e-equidade",
+   "atencao-materna-e-infantil"
+  ],
+  "pdf_bytes": 1637960,
+  "pdf_sha256": "69130d5cf75e7c18181817e2bec95ec035cb928e87948ee632004ddaa2cebc23",
+  "palavras_pdf": 2752,
+  "faltando": 64,
+  "sobrando": 22,
+  "explicacao_diferencas": "PDF digitalizado sem camada de texto: conferência da nota contra o OCR bruto (2.752 palavras) — a transcrição (2.710) é o OCR revisado na imagem; as diferenças são ruído de selos, brasão e QR, ordinais 1ª/2ª lidos como 12/22, n° do Decreto, ANEXO | → I, e-mail, CRC e endereço de conferência. Texto do Anexo V (516 palavras) todo no OCR do anexo, salvo letras de item e a palavra editorial 'edição' dos colchetes de ícone. Texto das figuras dos Anexos I a III fora da conferência."
+ },
+ {
+  "vigencia_fim_declarada": "até que se declare encerrada a pandemia pelas autoridades competentes (item 5; sem data)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Verificado antes: nem o SEI 41986824, nem a 'Nota Técnica GEO N° 01/2020', nem a NT 8/2020 GEO estão no acervo.",
+   "Nome do arquivo pelo número do documento SEI (Nota Técnica N.º 8/2020 - SES/SAIS/COASIS/DASIS/GEO), com a NT GEO 01/2020 no título.",
+   "4 ilustrações (Fonte: SL Mandic) recortadas da página e guardadas, com o texto transcrito abaixo; na repetida cortada pela margem, letras escondidas entre colchetes.",
+   "Vigência: 'vigente' com ressalva (fim da pandemia não conferido), seguindo o precedente da NT 5/2021 GESES."
+  ],
+  "erros": [
+   "OCR bruto ruim (baixa resolução): corrigido na leitura de cada página em recortes ampliados; o '_' escondido pelo sublinhado dos endereços foi lido no contexto (um caso deduzido, registrado nas Observações)."
+  ],
+  "inconsistencias": [
+   "Texto da NT GEO 01/2020 diz 'Publicada em 18 de maio de 2020'; o documento SEI é de 17/06/2020 e as assinaturas vão de 17/06 a 01/07/2020.",
+   "Cabeçalho do SEI: 'Gerência de Serviços de Odontologia'; texto: 'Gerência de Odontologia'; segundo cabeçalho: 'Subsecretaria de Assistência Integral à Saúde'.",
+   "Gerente de Risco em Serviços de Saúde listada entre as autoridades, sem assinatura eletrônica."
+  ],
+  "figuras_guardadas": 4,
+  "leituras_pendentes": 0,
+  "id": "R6-0534",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2020-GEO-ODONTOLOGIA-PREVENCAO-CONTROLE-COVID-19.md",
+  "titulo_curto": "NT 8/2020 GEO (NT GEO 01/2020) — Odontologia: prevenção e controle na assistência a casos de COVID-19",
+  "linhas": 498,
+  "temas": [
+   "saude-bucal",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "pdf_bytes": 1863109,
+  "pdf_sha256": "65f91be71d5f020c2ec982cffc8224e728f158b9dd3e9d8429c440f73e9572a6",
+  "palavras_pdf": 5766,
+  "faltando": 223,
+  "sobrando": 66,
+  "explicacao_diferencas": "PDF digitalizado em baixa resolução (1000×1415): a transcrição (5.609 palavras sem o texto das figuras) é o OCR revisado linha a linha na imagem; as 223/66 diferenças contra o OCR bruto (5.766) são ruído do OCR nas ilustrações, selos e QR, marcadores lidos como aspas, e correções de leitura (H2O2, PVPI, ml, España, acentos, n°, data 19/06/2020, CRC FE5B48D6, endereços com '_'). Nenhum trecho [ilegível]."
+ },
+ {
+  "vigencia_fim_declarada": "após finalização do protocolo de desospitalização ou outro documento normativo do SAD-AC (sem data)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "A NT 1/2023 GESAD (R6-0575, mesmo processo SEI) repete o texto desta nota e muda só as seções de admissão (avaliação pelo CRDF, SISLeitos) e retira o fluxo de solicitações externas; não cita nem revoga a de 2020. Gravado edicao-anterior-de nesta e edicao-posterior-de na de 2023 (as duas transcritas neste lote); vigência desta: nao-verificada.",
+   "Tabela ABEMID do Anexo III montada à mão a partir da página (células mescladas vazias)."
+  ],
+  "erros": [
+   "Extrator deixou a tabela ABEMID como uma célula por parágrafo e juntou os itens do Anexo II num parágrafo; corrigido à mão. Espaço de largura zero (U+200B) em 'DO OBJETIVO' retirado."
+  ],
+  "inconsistencias": [
+   "Endereço da SES-DF no Anexo I: 'bloco A sala 25' e, nos contatos, 'bloco A sala 18'.",
+   "Elaboradora 'Arilene de Sousa Luis' assina como 'ARILENE DE SOUZA LUIS'.",
+   "Decreto nº 38.982/2018 atribuído à 'Secretaria de Estado de Saúde'."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "id": "R6-0532",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2020-GESAD-FLUXO-ATENCAO-DOMICILIAR-ALTA-COMPLEXIDADE.md",
+  "titulo_curto": "NT 3/2020 GESAD — fluxo do Serviço de Atenção Domiciliar de Alta Complexidade (SAD-AC)",
+  "linhas": 592,
+  "temas": [
+   "atencao-domiciliar",
+   "transferencias-e-capacidade"
+  ],
+  "pdf_bytes": 386327,
+  "pdf_sha256": "c5115cce7f15a7acafc4fac3cc80ec0167bd5b01a7fba76fb94b6d2b1c4e3af7",
+  "palavras_pdf": 4574,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": ""
+ },
+ {
+  "vigencia_fim_declarada": "após finalização do protocolo de desospitalização ou outro documento normativo do SAD-AC (sem data)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Não revoga nem cita a NT 3/2020 GESAD: relação edicao-posterior-de (par gravado nas duas). Vigente (sem revogação e sem data de fim); o Protocolo de Desospitalização (Portaria SES-DF nº 109/2023) é anterior a esta nota e não a cita (status_documental registra).",
+   "Subtemas: acesso-em-urgencia-e-internacao e gestao-de-leitos-e-fluxo-interno (regulação pelo CRDF/SISLeitos)."
+  ],
+  "erros": [
+   "Mesmas correções da nota de 2020 (tabela ABEMID, itens do Anexo II, U+200B)."
+  ],
+  "inconsistencias": [
+   "Fluxo novo atribui a avaliação ao CRDF, mas os Anexos I e II mantidos ainda indicam a GESAD/Comissão Executora como contato e parecer.",
+   "Nome da Subsecretária grafado de dois modos (despacho e assinatura)."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "id": "R6-0575",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-GESAD-FLUXO-ATENCAO-DOMICILIAR-ALTA-COMPLEXIDADE.md",
+  "titulo_curto": "NT 1/2023 GESAD — fluxo do Serviço de Atenção Domiciliar de Alta Complexidade (SAD-AC)",
+  "linhas": 574,
+  "temas": [
+   "atencao-domiciliar",
+   "regulacao-do-acesso",
+   "transferencias-e-capacidade"
+  ],
+  "pdf_bytes": 366230,
+  "pdf_sha256": "64d804dc608c8b4c534d80b80b304f1178e31365521e6b9d505e5abc0b7ccafc",
+  "palavras_pdf": 4397,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": ""
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Quadro 3 (uma tabela com 4 faixas) dividido em 4 tabelas 'Idade | Posologia' com o título da faixa em negrito; doses relidas contra a imagem.",
+   "Quadro 4 (tabela em imagem) guardado e transcrito em tabela.",
+   "Relação 'revoga' gravada para a Nota Informativa n.º 5/2021 - SES/SAIS/CATES/DIASF/GCBAF (item 6: 'perde a vigência'); alvo null (não está no acervo)."
+  ],
+  "erros": [
+   "find_tables devolveu 'hipertrofai' numa célula; corrigido pelo texto do PDF."
+  ],
+  "inconsistencias": [
+   "Documento datado de 20/07/2024 e assinado em 11 e 12/09/2024.",
+   "Duas referências numeradas '3.' e nenhuma '10'; NT 92/2024 atribuída à CGAFME e 'DNPI' na referência, 'CGICI/DPNI' no texto."
+  ],
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "id": "R6-0612",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-10-2024-GCBAF-MEDICAMENTOS-TRATAMENTO-QUIMIOPROFILAXIA-COQUELUCHE.md",
+  "titulo_curto": "Nota Informativa 10/2024 GCBAF — fluxo de medicamentos para tratamento e quimioprofilaxia da coqueluche",
+  "linhas": 327,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "assistencia-farmaceutica"
+  ],
+  "pdf_bytes": 284962,
+  "pdf_sha256": "8717a8fc2b5c6a59d9e3599dcaeea6d8ed6e35126923d478d42542e72d6d1494",
+  "palavras_pdf": 3087,
+  "faltando": 4,
+  "sobrando": 8,
+  "explicacao_diferencas": "Chamadas sobrescritas 'a' e 'b' coladas à palavra no PDF (claritromicinaa, macrolídeob, aapresentação, bdroga) e separadas em <sup> na transcrição."
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Telefones e WhatsApp do SRTN e senha genérica do portal de resultados mantidos: são dados de serviço publicados pelo documento, não dados pessoais (registrado nas Observações)."
+  ],
+  "erros": [
+   "Extrator colou quatro títulos à primeira frase da seção e juntou data e segundo cabeçalho; separados à mão."
+  ],
+  "inconsistencias": [
+   "Item 2 de 'DO RESULTADO DO EXAME' cita um 'Anexo 1' que não está no PDF publicado.",
+   "Elaboradora 'Juliana de Vasconcellos Thomas' assina 'JULIANA DE VASCONCELOS THOMAS'."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "id": "R6-0536",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2020-ARAS-TRIAGEM-NEONATAL-TESTE-DO-PEZINHO.md",
+  "titulo_curto": "NT 3/2020 ARAS — Triagem Neonatal Biológica (Teste do Pezinho)",
+  "linhas": 273,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "pdf_bytes": 252472,
+  "pdf_sha256": "dd8f0fbe4be70652cb827ed4cc6dd2a879b5126f47c3e4f9eb80f5f469e1879f",
+  "palavras_pdf": 2630,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": ""
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Gravada como 'vigente' (sem prazo declarado), mas o objeto é um evento único (implosão de 25/01/2026 e semanas seguintes). Sugestão à coordenadora: avaliar 'exaurida' — não aplicada porque o texto não fixa data de fim."
+  ],
+  "erros": [
+   "Rodapé do SEI exportado (wkhtmltopdf) mantido pelo extrator e duas linhas partidas; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Unidade emissora GVAZ (Zoonoses), mas a primeira assinatura é da Gerente de Vigilância Ambiental de Fatores não Biológicos."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "id": "R6-0596",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2026-GVAZ-IMPLOSAO-TORRE-PALACE-RISCO-BIOLOGICO.md",
+  "titulo_curto": "NT 4/2026 GVAZ — recomendações de saúde pública para a implosão do edifício Torre Palace",
+  "linhas": 243,
+  "temas": [
+   "vigilancia-em-saude",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "pdf_bytes": 63435,
+  "pdf_sha256": "b85b82a7cb6b1d250162c37ae9cf158e0ac188ab9b6d0c3656b2a50cd1bccb66",
+  "palavras_pdf": 1281,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "1.325 palavras no PDF, menos 44 das 4 linhas do rodapé que o SEI grava em cada página (retiradas e descontadas)."
+ },
+ {
+  "vigencia_fim_declarada": "até a elaboração do Manual Multiprofissional da Saúde Prisional no DF (item 5; sem data)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Quadro do Protocolo de Acesso da APS (imagem) guardado e transcrito em tabela de 4 colunas; cores das células descritas no marcador.",
+   "Endereço cortado pela margem completado com o link do próprio PDF (registrado)."
+  ],
+  "erros": [
+   "Extrator colou '5. VIGÊNCIA' ao parágrafo e juntou legenda e fonte da figura; separados à mão."
+  ],
+  "inconsistencias": [
+   "R6-0776 (manifesto) é duplicata do mesmo arquivo (mesmo SHA-256), já marcada como duplicata de R6-0576.",
+   "Despacho da COAPS por 'Adriano de Oliveira, Coordenador Substituto', mas a assinatura eletrônica é de Rama de Oliveira Cardoso Celani.",
+   "Resolução CNPCP nº 11 'de 07 de dezembro de 2006' com 'CNPCP, 2016'."
+  ],
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "id": "R6-0576",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-GESSP-ACOLHIMENTO-PESSOAS-PRIVADAS-DE-LIBERDADE.md",
+  "titulo_curto": "NT 1/2023 GESSP — acolhimento das pessoas privadas de liberdade no sistema prisional do DF",
+  "linhas": 359,
+  "temas": [
+   "saude-prisional",
+   "atencao-primaria-a-saude",
+   "classificacao-de-risco"
+  ],
+  "pdf_bytes": 390239,
+  "pdf_sha256": "ab335b56066a28f73810ad8f5e80f2cc009df45286314b34a50aa6321b59c3c2",
+  "palavras_pdf": 3272,
+  "faltando": 0,
+  "sobrando": 29,
+  "explicacao_diferencas": "Sobrando: 23 palavras da nota de rodapé que está dentro da imagem do quadro (transcrita em <sub> depois da tabela) e 6 trechos do endereço completo do Protocolo de Acesso que a impressão cortou na margem (endereço tirado do link do PDF)."
+ },
+ {
+  "vigencia_fim_declarada": "indeterminada (item 3.1.1)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tabela 1 (2 páginas) montada como uma só tabela pelo find_tables; '3. CONCLUSÃO' marcado como ### pelo paralelismo (no original não está em negrito)."
+  ],
+  "erros": [
+   "find_tables devolveu 'nicotni a'; corrigido pelo texto do PDF. Extrator deixou a tabela como parágrafos com linhas coladas; refeita."
+  ],
+  "inconsistencias": [
+   "Item 1.3.3 cita a IN nº 285/2024 e as referências trazem a IN nº 120/2022.",
+   "Item 2.1.6 cita um Guia orientativo (SEI 146090915) que não acompanha o PDF."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "id": "R6-0558",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2024-COAPS-PRESCRICAO-MEDICAMENTOS-ISENTOS-DE-PRESCRICAO-APS.md",
+  "titulo_curto": "NT 3/2024 COAPS — prescrição de medicamentos isentos de prescrição (MIP) na APS",
+  "linhas": 284,
+  "temas": [
+   "prescricao-e-receituario",
+   "assistencia-farmaceutica",
+   "atencao-primaria-a-saude"
+  ],
+  "pdf_bytes": 260053,
+  "pdf_sha256": "cf3190182b756e02bfe867ff0e067dd964209b1da59031f8738fcc020218982f",
+  "palavras_pdf": 2726,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": ""
+ }
+]

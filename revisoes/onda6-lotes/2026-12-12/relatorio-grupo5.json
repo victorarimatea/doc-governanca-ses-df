@@ -1,0 +1,361 @@
+[
+ {
+  "id": "R6-0572",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2023-GERPIS-ATENDIMENTO-MEDICINA-ANTROPOSOFICA.md",
+  "titulo_curto": "NT 5/2023 GERPIS — atendimento e encaminhamento de Medicina Antroposófica",
+  "linhas": 286,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "praticas-integrativas-e-complementares"
+  ],
+  "vigencia_fim_declarada": "validade de 01 ano (item V), vencida em agosto de 2024 contada da última assinatura; substituição prevista por protocolo de encaminhamento",
+  "pdf_bytes": 237744,
+  "pdf_sha256": "3c2850c679cb4c7746792a79878b10824b66f91e2df9b2fbab52b0c2934c68da",
+  "palavras_pdf": 1581,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "g5_conferir.py: conferência palavra a palavra do .md final (só o Conteúdo Integral, sem marcadores de imagem nem texto das figuras) contra o texto do PDF sem as linhas retiradas pelo extrator, com opções para ler o PDF sem o corte na borda (--sem-corte), ler os sobrescritos do .md como algarismos (--sobrescritos) e aplicar ao PDF a tabela de ligaduras do arquivo (--fixar); rotina de revisão, não extrator",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Corpo todo em negrito no original: o extrator marcou cada item numerado como título; os itens voltaram a parágrafos '1. …' com a continuação reunida; seções I a VI com ### e títulos numerados da seção III com #### (D11).",
+   "Tabela de fatores agravantes (sem grade, lida em linhas soltas) refeita como tabela de duas colunas com a coluna 'Presente' vazia, como no formulário.",
+   "Vigência: 'vigente' com o vencimento da validade de 1 ano anotado no status_documental (prática dos lotes anteriores); não há protocolo de encaminhamento de Medicina Antroposófica no acervo.",
+   "Subtema acesso-ambulatorial-eletivo (regulação de consultas, Panorama 1)."
+  ],
+  "erros": [
+   "Extrator: linhas '05 Cansaço…' e '06 Tontura…' coladas na quebra de página; '6º do Decreto' e '1978.' partidos; espaço de largura zero em 'I. DO OBJETIVO:' — corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "Número SEI 'Nota Técnica N.º 5/2023 - SES/SAIS/COAPS/DAEAP/GERPIS' × título interno 'NOTA TÉCNICA CONJUNTA N.º 01/2023 COAPS E COASIS'; mantidos os dois.",
+   "Documento datado de 13/07/2023, assinaturas de 17 a 25/08/2023."
+  ]
+ },
+ {
+  "id": "R6-0565",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-7-2023-GERPIS-USO-DE-OLEOS-NA-SHANTALA.md",
+  "titulo_curto": "NT 7/2023 GERPIS — uso de óleos na pele durante a prática da Shantala",
+  "linhas": 296,
+  "temas": [
+   "praticas-integrativas-e-complementares",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 234075,
+  "pdf_sha256": "c65e78dacab826fa5d4b26179de62cd3c591c55273fecf435dffdca7a004adb4",
+  "palavras_pdf": 3216,
+  "faltando": 2,
+  "sobrando": 2,
+  "explicacao_diferencas": "O 'o' sobrescrito de 'RDC nº26/2015' e 'PORTARIA Nº 849' sai no PDF como letra comum ('no26', 'No'); na transcrição, 'nº26' e 'Nº'.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "g5_conferir.py: conferência palavra a palavra do .md final (só o Conteúdo Integral, sem marcadores de imagem nem texto das figuras) contra o texto do PDF sem as linhas retiradas pelo extrator, com opções para ler o PDF sem o corte na borda (--sem-corte), ler os sobrescritos do .md como algarismos (--sobrescritos) e aplicar ao PDF a tabela de ligaduras do arquivo (--fixar); rotina de revisão, não extrator",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Títulos 1.0, 2.0, 3.0 e Referências com ### (D11).",
+   "'o' sobrescrito escrito como 'º' colado ao n/N, como aparece na página.",
+   "Sem relações: a nota não tem base normativa expressa (só cita a RDC nº 26/2015 e a Portaria nº 849/2017 no texto e nas referências)."
+  ],
+  "erros": [
+   "Extrator: o 'o' sobrescrito saiu em linha própria (2 vezes); 'Referências' colado à primeira referência na quebra de página; quatro referências partidas antes do ano — corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "Documento datado de 21/08/2023, assinaturas de 29 a 31/08/2023."
+  ]
+ },
+ {
+  "id": "R6-0585",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2015-SAPS-IMPLANTACAO-CADERNETA-DA-GESTANTE.md",
+  "titulo_curto": "NT SES-DF 1/2015 SAPS e NUSM — implantação e utilização da Caderneta da Gestante",
+  "linhas": 223,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 947946,
+  "pdf_sha256": "19a004b280581a87ed9b61c13c2508ae85c0530fde0134b11fb7ca22b1ebe35f",
+  "palavras_pdf": 1500,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "PDF digitalizado, sem camada de texto: a conferência foi feita contra o OCR revisado (1.500 palavras, mais 24 traços '_' do autor repetido nas referências). O OCR bruto (Tesseract, por, 300 dpi) tinha 1.575 palavras; as diferenças são o cabeçalho repetido nas páginas 2 a 4 (54 palavras), o texto dos carimbos levado aos marcadores e o ruído do OCR, descritos nas Observações.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "g5_conferir.py: conferência palavra a palavra do .md final (só o Conteúdo Integral, sem marcadores de imagem nem texto das figuras) contra o texto do PDF sem as linhas retiradas pelo extrator, com opções para ler o PDF sem o corte na borda (--sem-corte), ler os sobrescritos do .md como algarismos (--sobrescritos) e aplicar ao PDF a tabela de ligaduras do arquivo (--fixar); rotina de revisão, não extrator",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "OCR com Tesseract (-l por, psm 6, 300 dpi; páginas 5 e 6 giradas 90°) e revisão linha a linha contra a imagem; status 'Conversão com OCR'.",
+   "Cabeçalho institucional repetido nas páginas 2 a 4 transcrito uma vez.",
+   "Assinaturas manuscritas e carimbos em marcadores com o texto do carimbo; nome do Subsecretário mantido nas duas grafias (datilografado 'Nunam', carimbo 'Nunan').",
+   "As duas planilhas anexas (formulários em branco) transcritas como tabelas com as seis linhas vazias; nenhuma imagem guardada.",
+   "Vigência 'vigente' (sem prazo nem revogação encontrada); o protocolo de pré-natal de 2024 (Portaria SES-DF nº 182/2024) usa a Caderneta da Gestante, mas não cita nem revoga a nota (VIG-ONDA6-L6). Início 2015-03-01, pela distribuição prevista a partir de março de 2015.",
+   "Nome com a última sigla de unidade do cabeçalho: SAPS."
+  ],
+  "erros": [
+   "OCR: '18.0'/'19.0s'/'22.0'/'23.0' por '18. O'/'19. Os'/'22. O'/'23. O'; ':' por ';' nos itens 4 e 13 b); e-mail 'nusm.sesdf(d) gmail.com'; coluna 'Matrícula' da segunda planilha não lida — corrigidos pela imagem."
+  ],
+  "inconsistencias": [
+   "O documento não tem data, número de processo nem número SEI; data_criacao só com o ano (2015) e data_publicacao 'Campo não encontrado no documento'.",
+   "Nome do Subsecretário: 'Berardo Augusto Nunam' (datilografado) × 'Berardo Augusto Nunan' (carimbo).",
+   "Item 24 cita 'duas planilha' anexas: as duas estão nas páginas 5 e 6 do mesmo PDF."
+  ]
+ },
+ {
+  "id": "R6-0547",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2026-GASF-IMPLANTE-SUBDERMICO-ETONOGESTREL-APS.md",
+  "titulo_curto": "NT 2/2026 GASF — implante subdérmico de etonogestrel (LARC) na APS",
+  "linhas": 785,
+  "temas": [
+   "saude-da-mulher",
+   "atencao-primaria-a-saude",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 415417,
+  "pdf_sha256": "fa18629a4dcd248c2f146f1bdcef46b1dcae70cf7e829de73734e9dd02fff0a7",
+  "palavras_pdf": 6533,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Conferência com o PDF lido sem o corte na borda da página (6.533 palavras). Com a leitura padrão (6.415 palavras), apareceriam 118 palavras a mais e 6 pedaços a menos: o fim das nove linhas que o wkhtmltopdf gravou além da margem direita, recuperado do texto do PDF.",
+  "figuras_guardadas": 11,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "onda6_sei_g5_wk.py: cópia do onda6_sei_g1_wk.py do grupo 1 (lote 2026-12-09, rodapé '/ pg. N' do wkhtmltopdf) que lê o texto sem o corte na borda da página (TEXT_MEDIABOX_CLIP desligado e clip infinito), para recuperar o fim das linhas que o wkhtmltopdf grava além da margem direita",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_sei_g5_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "g5_conferir.py: conferência palavra a palavra do .md final (só o Conteúdo Integral, sem marcadores de imagem nem texto das figuras) contra o texto do PDF sem as linhas retiradas pelo extrator, com opções para ler o PDF sem o corte na borda (--sem-corte), ler os sobrescritos do .md como algarismos (--sobrescritos) e aplicar ao PDF a tabela de ligaduras do arquivo (--fixar); rotina de revisão, não extrator",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "g5_ligaduras_wk.py: cópia sem mudança do g1_ligaduras_wk.py (grupo 1, lote 2026-12-09), usada só para listar as palavras fora do dicionário português (pyspellchecker) na busca de ligaduras trocadas",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_ligaduras_wk.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Transcrito só o R6-0547 (sete assinaturas); o R6-0548 (mesmo documento SEI 191412378, exportado em 27/01/2026, com cinco assinaturas) citado nas Observações com tamanho e SHA-256, conforme a coordenadora; não entra neste relatório como obra.",
+   "Texto das nove linhas que passam da borda da página transcrito por inteiro a partir da camada de texto do PDF (na página impressa aparecem cortadas).",
+   "11 figuras guardadas (Figura 1, fluxograma da Figura 2, Quadro 1 em imagem e oito telas de exemplo do PEC e-SUS APS) com leitura visual completa; a imagem dos códigos SIGTAP, repetida nas páginas 7 e 8, guardada uma vez e ligada nos dois lugares.",
+   "Materiais da inserção (item 5.5.3) no segundo nível da lista; materiais da retirada (item 7.6), sem marcador no original, como parágrafos.",
+   "Relação fundamenta-se-em com a Portaria SES-DF nº 250/2014 (requisitos da prescrição, item 4.2), com a anotação de que foi revogada pela Portaria SES-DF nº 117/2026 (art. 58) — fato do acervo."
+  ],
+  "erros": [
+   "Extrator do repositório e cópia do grupo 1 cortavam o texto na borda da página ('(aproximad', 'estoq', 'método contrac'); resolvido com a cópia onda6_sei_g5_wk.py.",
+   "Neste PDF do wkhtmltopdf as ligaduras da Calibri não foram trocadas (conferido com o corretor ortográfico)."
+  ],
+  "inconsistencias": [
+   "A coordenadora indicou que o R6-0548 não tem 'a última assinatura'; na comparação, faltam as duas últimas (Diretor de Assistência Farmacêutica substituto, 27/01/2026 15:38, e Subsecretário de Logística em Saúde, 11/02/2026 14:34): o R6-0548 foi gerado em 27/01/2026 às 07:11.",
+   "Documento datado de 08/01/2026, assinaturas de 08/01 a 11/02/2026; a oferta do implante começou em dezembro de 2025 (item 1.2).",
+   "A nota cita o ANEXO A (TCLE), a lista de unidades habilitadas (documento SEI 191436003) e 'o anexo' da grade de distribuição; nenhum está no PDF nem publicado à parte.",
+   "Grafia 'Etonorgestrel' no item 10.3 e nas telas × 'etonogestrel' no restante."
+  ]
+ },
+ {
+  "id": "R6-0549",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-3-2025-GASPVP-CADASTRO-EQUIDADE-PEC-ESUS-APS.md",
+  "titulo_curto": "Nota Informativa 3/2025 GASPVP — campos de equidade nos cadastros do PEC e-SUS APS",
+  "linhas": 821,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "direitos-dos-usuarios-e-equidade",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1300069,
+  "pdf_sha256": "978d8ccbd7aa9eeca888f716e91eb6ce6ebcd15f72a0c8229db3d41be567bc7b",
+  "palavras_pdf": 8550,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 18,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "g5_conferir.py: conferência palavra a palavra do .md final (só o Conteúdo Integral, sem marcadores de imagem nem texto das figuras) contra o texto do PDF sem as linhas retiradas pelo extrator, com opções para ler o PDF sem o corte na borda (--sem-corte), ler os sobrescritos do .md como algarismos (--sobrescritos) e aplicar ao PDF a tabela de ligaduras do arquivo (--fixar); rotina de revisão, não extrator",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nota Informativa com especie nota-tecnica e tipo_documental 'Nota Informativa', como as demais notas informativas do acervo; nome NOTA-INFORMATIVA-SESDF-3-2025-GASPVP-….",
+   "18 telas de cadastro do PEC e-SUS APS (campos vazios) e o mapa do PDOT guardados, com o texto lido abaixo de cada figura; ícones de alerta não guardados.",
+   "Tipos de domicílio (item 4.5.1) no segundo nível da lista; citações recuadas como parágrafos comuns.",
+   "Sem relações: a nota não tem base normativa no preâmbulo; as normas citadas no texto ficaram só no corpo.",
+   "Números da linha 'Criado por … versão … por …' do SEI mantidos: são identificadores de login (dígitos verificadores de CPF conferidos: não são CPF)."
+  ],
+  "erros": [
+   "Extrator: número da nota e data na mesma linha; título em caixa alta partido; citação do art. 1º da Portaria 344/2017 colada ao parágrafo seguinte; referências 6.1 e 6.17 e uma assinatura partidas — corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "Documento datado de 31/01/2025, assinaturas de 30/05 a 02/06/2025.",
+   "Figuras 17 e 18 com a mesma legenda ('Localização rural'); a 17 é o mapa do PDOT.",
+   "Remissões internas a itens que não existem com esse número ('item 4.1.3', 'itens 4.2.2, 4.2.3 e 4.2.3.1') — mantidas.",
+   "'Lei Distrital nº 6.842' no texto × 'Lei nº 6.759' na referência 6.17; 'Angélica Daes' × 'DASS, Angélica'."
+  ]
+ },
+ {
+  "id": "R6-0554",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2024-GASPVP-ATENCAO-SAUDE-BENEFICIARIOS-BOLSA-FAMILIA.md",
+  "titulo_curto": "NT 2/2024 GASPVP — atenção à saúde da população beneficiária do Programa Bolsa Família (com o Anexo I, R6-0555)",
+  "linhas": 709,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "direitos-dos-usuarios-e-equidade",
+   "atencao-materna-e-infantil",
+   "saude-prisional"
+  ],
+  "vigencia_fim_declarada": "três anos (item 4.1), até outubro de 2027 contados das assinaturas de 09 a 11/10/2024",
+  "pdf_bytes": 225251,
+  "pdf_sha256": "777035694c39ed2d343b28985b45d94e9cec061522bdfdf02dbaa98f603e8736",
+  "palavras_pdf": 4391,
+  "faltando": 0,
+  "sobrando": 16,
+  "explicacao_diferencas": "Palavras dos dois PDFs (nota, 3.303, e anexo R6-0555, 1.088). As 16 sobrando são o título editorial do anexo ('Anexo — Anexo I (NT 2/2024 GASPVP): Anexos I a VI, documento SEI 142184254 (PDF separado)').",
+  "figuras_guardadas": 18,
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "g5_conferir.py: conferência palavra a palavra do .md final (só o Conteúdo Integral, sem marcadores de imagem nem texto das figuras) contra o texto do PDF sem as linhas retiradas pelo extrator, com opções para ler o PDF sem o corte na borda (--sem-corte), ler os sobrescritos do .md como algarismos (--sobrescritos) e aplicar ao PDF a tabela de ligaduras do arquivo (--fixar); rotina de revisão, não extrator",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Anexo R6-0555 (16 páginas, Anexos I a VI) transcrito no fim, sob '### Anexo — …', com os rótulos internos em #### e #####.",
+   "O R6-0555 é idêntico às páginas 7 a 22 do PDF da NT 1/2024 GASPVP (R6-0501, já no acervo): imagens iguais byte a byte e texto que confere palavra a palavra; reaproveitados o texto e a leitura visual dos Anexos I a IV daquela transcrição, conferidos contra as imagens; as 14 telas do Anexo V, lá pendentes, foram lidas nesta transcrição. Imagens copiadas para a pasta própria (anexo-pNNN-figura-N), sem ligar às da outra obra.",
+   "Relação edicao-posterior-de com a NT 1/2024 GASPVP (mesmo assunto e título, outro número, texto reorganizado, sem revogação expressa). Pedido à coordenadora: gravar a relação inversa edicao-anterior-de na NOTA-TECNICA-SESDF-1-2024-GASPVP-ATENCAO-SAUDE-BENEFICIARIOS-BOLSA-FAMILIA e rever a vigência dela (hoje 'vigente').",
+   "Dados pessoais: seis telas dos EXEMPLOS do Anexo V com dados de beneficiárias e crianças reais (CNS, nascimento) não guardadas nem transcritas (só marcador); na tela da página 11 do anexo, o número de registro do beneficiário no endereço do sistema foi tarjado na imagem e trocado por '[número omitido]' no texto da figura (1 omissão); nome do usuário logado no sistema (telas das páginas 9 e 10) não transcrito.",
+   "Títulos 1 a 8 da nota marcados com ### à mão."
+  ],
+  "erros": [
+   "Extrator: nome da gerência partido no cabeçalho e uma assinatura partida — corrigidos."
+  ],
+  "inconsistencias": [
+   "Mesmo PDF também no manifesto como R6-0602 (duplicata).",
+   "Documento datado de 29/05/2024, assinaturas de 09 a 11/10/2024; o anexo foi gerado em 29/05/2024.",
+   "'BPF' por 'PBF' no Anexo VI e 'DOS SISTEMA PRISIONAL' — mantidos."
+  ]
+ },
+ {
+  "id": "R6-0533",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2020-GESTI-CUIDADOS-PALIATIVOS-PANDEMIA-COVID-19.md",
+  "titulo_curto": "NT 8/2020 GESTI — cuidados paliativos na pandemia de COVID-19 (comunicação, decisão, sintomas e autocuidado)",
+  "linhas": 855,
+  "temas": [
+   "cuidados-paliativos",
+   "doencas-infecciosas-e-transmissiveis",
+   "terapia-intensiva"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1580956,
+  "pdf_sha256": "eaa2c739703ef2decbd28c25fe4d98e1d74d28b3b242c7a00110137f44db3aa5",
+  "palavras_pdf": 12361,
+  "faltando": 6,
+  "sobrando": 3,
+  "explicacao_diferencas": "PDF lido sem o corte na borda e com a tabela de ligaduras do arquivo aplicada; sobrescritos do .md lidos como algarismos. As 6 faltando e 3 sobrando se compensam: em três chamadas o PDF separa a chamada da palavra por espaço ('2012 14', 'UTI 8', 'vasoativa 25') e a transcrição a cola em sobrescrito ('2012¹⁴', 'UTI⁸', 'vasoativa²⁵').",
+  "figuras_guardadas": 7,
+  "leituras_pendentes": [
+   "Figura 2 (p. 6): formulário SPICT-BR, página inteira, ~450 palavras — [LEITURA VISUAL PENDENTE — Trilha I]",
+   "Figura 3 (p. 7): instrumento NECPAL CCOMS-ICO, ~500 palavras com campos SIM/NÃO — [LEITURA VISUAL PENDENTE — Trilha I]"
+  ],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "R6-0732 (NT 8/2020 GESTI na seção Orientações Covid-19, mesmo documento SEI 39364535 no endereço, 2.631.426 bytes, SHA-256 254aa788…6cd356) não estava na pasta deste lote e não foi comparado: conferir e marcar 'ja-no-acervo: 10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2020-GESTI-CUIDADOS-PALIATIVOS-PANDEMIA-COVID-19.md' se for o mesmo texto."
+  ],
+  "ajustes_extrator": [
+   {
+    "descricao": "onda6_sei_g5_wk.py: cópia do onda6_sei_g1_wk.py do grupo 1 (lote 2026-12-09, rodapé '/ pg. N' do wkhtmltopdf) que lê o texto sem o corte na borda da página (TEXT_MEDIABOX_CLIP desligado e clip infinito), para recuperar o fim das linhas que o wkhtmltopdf grava além da margem direita",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_sei_g5_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "onda6_sei_g5_wk_sobrescrito.py: base onda6_sei_g5_wk.py; chamadas de referência em sobrescrito (letra menor que 85% do corpo, só algarismos, vírgulas e hífens, colada até 6 pt depois de um trecho do corpo) viram algarismos sobrescritos colados à palavra, na linha do corpo, e a opção --gap N muda o espaço entre linhas que abre parágrafo (usado --gap 6, porque as linhas com sobrescrito têm entrelinha maior)",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_sei_g5_wk_sobrescrito.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "g5_ampliar_pdf.py: cópia do PDF com as páginas ampliadas 2 vezes (show_pdf_page), porque o wkhtmltopdf gravou o R6-0533 em escala 1:2 (corpo de 5,5 pt) e os limites em pontos do extrator não valiam",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_ampliar_pdf.py",
+    "base": ""
+   },
+   {
+    "descricao": "g5_ligaduras_r0533.py: tabela de troca das ligaduras do wkhtmltopdf deste arquivo ('8', '%' e U+0014 = ti; 'C' = fí; 'M' = tí; '<' e 'Cedom W' = tti; 'q' sem u = tt), fora dos endereços, aplicada ao .md e, na conferência, ao texto do PDF",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_ligaduras_r0533.py",
+    "base": ""
+   },
+   {
+    "descricao": "g5_conferir.py: conferência palavra a palavra do .md final (só o Conteúdo Integral, sem marcadores de imagem nem texto das figuras) contra o texto do PDF sem as linhas retiradas pelo extrator, com opções para ler o PDF sem o corte na borda (--sem-corte), ler os sobrescritos do .md como algarismos (--sobrescritos) e aplicar ao PDF a tabela de ligaduras do arquivo (--fixar); rotina de revisão, não extrator",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "g5_ligaduras_wk.py: cópia sem mudança do g1_ligaduras_wk.py (grupo 1, lote 2026-12-09), usada só para listar as palavras fora do dicionário português (pyspellchecker) na busca de ligaduras trocadas",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_ligaduras_wk.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Transcrito o R6-0533; não é obra federal (documento SEI da GESTI/SES-DF).",
+   "402 palavras com ligadura trocada corrigidas pela tabela do arquivo, cada tipo conferido no contexto e com o corretor ortográfico; 'Cedom W' (referências) lido como 'Cedotti W', o mesmo sobrenome grafado 'Cedo<' (Cedotti) no texto.",
+   "148 chamadas de referência em sobrescrito convertidas pelo extrator em algarismos sobrescritos colados à palavra e mais 9 à mão (nomes dos sintomas do Quadro 3, 'Gomes⁷', 'Libanês²⁵', 'dia²⁵'); chamadas em letra normal mantidas.",
+   "Subtítulos que no original começam pelo caractere '#' marcados com ###### e o '#' escapado ('\\\\#').",
+   "Quadros 3 e 4 com os itens das células separados por <br> e linhas continuadas na página seguinte reunidas; Quadro 5 com a linha partida reunida.",
+   "Figuras 4 (SOFA) e 5 (PPS) transcritas como tabelas; Figuras 6 e 7 (fluxogramas) em lista na ordem do fluxo, doses relidas na imagem; Figura 1 com os rótulos dos pictogramas; Figuras 2 (SPICT) e 3 (NECPAL), formulários com ~450 e ~500 palavras, deixadas como pendência da Trilha I.",
+   "Vigência 'vigente' com a ressalva de que a nota foi feita para o contexto da pandemia de COVID-19 (não declara prazo).",
+   "Relações fundamenta-se-em só com os atos dos considerandos (Decreto distrital nº 40.583/2020 e Ordem de Serviço nº 54/2020); a Resolução CFM nº 1.995/2012 e a Diretriz SES-DF de cuidados paliativos em UTI (2018), citadas no texto e no acervo, não viraram relação."
+  ],
+  "erros": [
+   "PDF em escala 1:2: o extrator do repositório partia parágrafos e linhas (limites em pontos); resolvido com a cópia ampliada 2x.",
+   "Sobrescritos viravam linha própria e partiam parágrafos; resolvido na cópia onda6_sei_g5_wk_sobrescrito.py (--gap 6).",
+   "Ligaduras do wkhtmltopdf trocadas por '8', '%', U+0014, 'C', 'M', '<', 'q' e 'm'; corrigidas pela tabela do arquivo.",
+   "Chamadas soltas ('7', '25') e referências partidas reunidas à mão."
+  ],
+  "inconsistencias": [
+   "Documento datado de 29/04/2020, assinaturas de 29 e 30/04/2020; PDF gerado em 15/06/2020.",
+   "Item 'Fonte' da Figura 6 traz 'Hospital Sírio Libanês25' em letra normal e o da Figura 7 a mesma chamada em sobrescrito.",
+   "Figura 4 (SOFA) com doses em 'mg/kg/min' — mantido como na imagem.",
+   "Numeração das listas da comunicação de óbito pula o item 4 (1, 2, 3, 5, 6, 7) — mantida."
+  ]
+ }
+]

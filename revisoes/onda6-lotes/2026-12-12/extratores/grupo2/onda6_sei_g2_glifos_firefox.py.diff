@@ -1,0 +1,121 @@
+--- ferramentas/onda6_sei.py
++++ grupo2/onda6_sei_g2_glifos_firefox.py
+@@ -1,5 +1,14 @@
+ #!/usr/bin/env python3
+ """Extrator de notas técnicas e informativas do SEI-GDF impressas pelo navegador (Onda 6).
++
++CÓPIA AJUSTADA DO GRUPO 2 (lote de 12/12/2026), base ferramentas/onda6_sei.py:
++- (g2-a) impressão pelo Firefox (producer "cairo"): título da página e endereço na faixa de cima
++  (linha que termina até 12 pt do topo) e "n of N" e data e hora na faixa de baixo saem do corpo;
++- (g2-b) glifos de ligadura gravados como caractere de controle (U+0001 a U+001F, inclusive \r) pelo
++  Calibri exportado pelo Firefox: cada ocorrência é resolvida pela palavra, testando "ti", "tí",
++  "tt", "fi", "fí", "ft" e "tti" contra o dicionário português (pyspellchecker) e as palavras do
++  próprio documento ("http"/"https" para os endereços); escolhas e casos sem solução vão para
++  <saida>.glifos para conferência visual; a mesma resolução vale no texto do PDF da conferência.
+ 
+ Uso:
+     python3 ferramentas/onda6_sei.py <arquivo.pdf> <saida_corpo.md> [--relatorio]
+@@ -62,6 +71,48 @@
+     return unicodedata.normalize('NFC', re.sub('\u0131(?=[\u0300-\u036f])', 'i', s))
+ 
+ 
++CTRL = re.compile('[\x01-\x08\x0b\x0c\x0d\x0e-\x1f]')
++CANDIDATOS = ['ti', 'tí', 'tt', 'fi', 'fí', 'ft', 'tti']
++VOCAB = set()
++GLIFOS_LOG = []
++_SPELL = []
++
++
++def _valida(w):
++    w = w.lower()
++    if w in VOCAB or w in ('http', 'https'):
++        return True
++    if not _SPELL:
++        from spellchecker import SpellChecker
++        _SPELL.append(SpellChecker(language='pt'))
++    return w in _SPELL[0]
++
++
++def glifos(t, log=True):
++    """(g2-b) resolve os caracteres de controle de ligadura palavra a palavra."""
++    if not CTRL.search(t):
++        return t
++    def rep(m):
++        w = m.group(0)
++        partes = CTRL.split(w)
++        n = len(partes) - 1
++        import itertools
++        validos = []
++        for comb in itertools.product(CANDIDATOS, repeat=n):
++            cand = partes[0] + ''.join(c + partes[i + 1] for i, c in enumerate(comb))
++            if all(_valida(x) for x in re.findall(r'[^\W\d_]+', cand) if len(x) > 1):
++                validos.append(cand)
++        if validos:
++            # o mais frequente: no documento primeiro, depois no dicionário
++            cand = max(validos, key=lambda c: (sum(c.lower() == v for v in VOCAB), max((_SPELL[0].word_usage_frequency(x.lower()) if _SPELL else 0) for x in re.findall(r'[^\W\d_]+', c) or [''])))
++            if log: GLIFOS_LOG.append(f'{w!r} -> {cand}' + (f'  (outras: {", ".join(v for v in validos if v != cand)})' if len(validos) > 1 else ''))
++            return cand
++        cand = CTRL.sub('ti', w)
++        if log: GLIFOS_LOG.append(f'SEM SOLUÇÃO {w!r} -> {cand}')
++        return cand
++    return re.sub(r'[\w\x01-\x08\x0b-\x1f:/.<-]*[\x01-\x08\x0b\x0c\x0d\x0e-\x1f][\w\x01-\x08\x0b-\x1f]*', rep, t)
++
++
+ def continua(paras, t, num, is_bullet, heading):
+     """Linha que começa por minúscula e continua parágrafo sem pontuação final (v1.66.0)."""
+     if not paras or num or is_bullet or heading or paras[-1]['kind'] == 'h':
+@@ -103,7 +154,7 @@
+             txt += t
+             prev = s
+         txt = txt.replace('\xa0', ' ')
+-        txt = re.sub(r' {2,}', ' ', txt).strip().translate(LIGADURAS)
++        txt = re.sub(r' {2,}', ' ', glifos(txt.translate(LIGADURAS))).strip()
+         if not txt:
+             continue
+         fs = [s for s in r['spans'] if s['text'].strip()]
+@@ -140,6 +191,12 @@
+     if any(DATA_HORA.match(ln['text']) for ln in top):
+         out += top  # a data e o título da página, lado a lado na faixa de cima
+     out += [ln for ln in bot if ENDERECO.match(ln['text']) or CONTADOR.match(ln['text'])]
++    # (g2-a) Firefox: título e endereço no alto (até 12 pt), "n of N" e data e hora no pé
++    top_ff = [ln for ln in lines if ln['y1'] <= 12]
++    if any(ENDERECO.match(ln['text']) for ln in top_ff):
++        out += [ln for ln in top_ff if not any(ln is x for x in out)]
++    bot_ff = [ln for ln in lines if ln['y0'] >= H - 12]
++    out += [ln for ln in bot_ff if (re.match(r'^\d+ of \d+$', ln['text']) or DATA_HORA.match(ln['text'])) and not any(ln is x for x in out)]
+     return out
+ 
+ 
+@@ -229,9 +286,9 @@
+ 
+ def conferir(doc, md):
+     # normalização dos dois lados (v1.66.0): ligaduras desfeitas e "o" marcador descontado
+-    pdf_txt = nfc(' '.join(p.get_text() for p in doc).translate(LIGADURAS))
++    pdf_txt = nfc(glifos(' '.join(p.get_text() for p in doc).translate(LIGADURAS), log=False))
+     plain = re.sub(r'^#+ |^\s*- ', '', md, flags=re.M)
+-    a, b = words(pdf_txt) - words(nfc(' '.join(REMOVED).translate(LIGADURAS))), words(plain)
++    a, b = words(pdf_txt) - words(nfc(glifos(' '.join(REMOVED), log=False).translate(LIGADURAS))), words(plain)
+     a['o'] -= MARCADORES_O[0]
+     a = +a
+     falta = a - b
+@@ -241,10 +298,20 @@
+ 
+ if __name__ == '__main__':
+     pdf, out = sys.argv[1], sys.argv[2]
++    _d = pymupdf.open(pdf)
++    for _p in _d:
++        for _w in re.findall(r'[^\W\d_]+', _p.get_text()):
++            pass
++    # vocabulário do próprio documento: palavras inteiras (sem caractere de controle colado)
++    for _p in _d:
++        for _w in re.split(r'\s+', _p.get_text()):
++            if not CTRL.search(_w):
++                VOCAB.update(x.lower() for x in re.findall(r'[^\W\d_]+', _w.translate(LIGADURAS)))
+     md, doc = extract(pdf)
+     md = nfc(md)
+     open(out, 'w', encoding='utf-8').write(md)
+     open(out + '.removidos', 'w', encoding='utf-8').write('\n'.join(REMOVED) + '\n')
++    open(out + '.glifos', 'w', encoding='utf-8').write('\n'.join(GLIFOS_LOG) + '\n')
+     n, falta, sobra = conferir(doc, md)
+     print(f'paginas={doc.page_count} palavras_pdf={n} faltando={sum(falta.values())} sobrando={sum(sobra.values())} '
+           f'cabecalho_rodape_retirados={len(REMOVED)}')

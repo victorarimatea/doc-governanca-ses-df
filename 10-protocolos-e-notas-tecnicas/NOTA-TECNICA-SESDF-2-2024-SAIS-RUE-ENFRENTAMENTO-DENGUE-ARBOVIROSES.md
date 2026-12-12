@@ -11,7 +11,7 @@ status_documental: "Vigente segundo o site da SES-DF — vigência declarada \"a
 arquivo_original: "NOTA-TECNICA-SESDF-2-2024-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/sei_gdf-130465334-nota-tecnica-2-2024-ses-sais-1-pdf"
 data_transcricao: "2026-12-09"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [urgencia-e-emergencia, doencas-infecciosas-e-transmissiveis, atencao-primaria-a-saude, vigilancia-em-saude]
 subtemas: [organizacao-da-rede-de-urgencias, condutas-assistenciais-em-urgencia]
 esfera: distrital
@@ -25,7 +25,8 @@ vigencia:
   fim: null
   verificada_em: 2026-12-09
   fonte_verificacao: "Texto da própria nota (item 18.1: vigência até nova revisão) e página Notas Técnicas do site da SES-DF (seção Outras Notas Técnicas), consultada em 01/12/2026"
-relacoes: []
+relacoes:
+  - {tipo: edicao-posterior-de, referencia: "Nota Técnica nº 5/2023 - SES/SAIS, de 28/12/2023 (mesmo processo SEI 00060-00620353/2023-10)", alvo: NOTA-TECNICA-SESDF-5-2023-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES}
 publicacao_oficial:
   publicado: false
   veiculo: publicacao-institucional
@@ -61,6 +62,7 @@ acesso: publico
 - **Leituras visuais:** feitas para 12 imagens (texto abaixo de cada uma, em lista na ordem do fluxo ou em tabela; os números dos Quadros 1 e 2 e as doses foram relidos contra a imagem ampliada). Ficam pendentes (Trilha I), com o marcador `[LEITURA VISUAL PENDENTE — Trilha I]`, seis imagens de texto extenso: o Fluxograma 1 "Suspeita de dengue" do Ministério da Saúde (p. 6, página inteira com mais de 600 palavras), os quatro quadros "Dengue: estadiamento clínico e conduta" dos Grupos A, B, C e D (pp. 8 a 11, cerca de 300 a 400 palavras cada, com doses de analgésicos, antieméticos e volumes de hidratação) e o Cartão de Acompanhamento do Paciente com Suspeita de Dengue (p. 15, formulário inteiro).
 - **Tabelas:** nenhuma tabela em texto; as quatro tabelas do documento estão em imagem e foram transcritas por leitura visual (acima).
 - **Conferência palavra a palavra:** 9.238 palavras no PDF e na transcrição (sem os textos lidos das figuras e sem os marcadores), nenhuma faltando e nenhuma sobrando.
+- **Revisão 1.1 (12/12/2026):** (1) as duas figuras das páginas 15 e 16 estavam com o marcador e a descrição trocados: o arquivo `p015-figura-1.png` é o fluxo de atendimento dos pacientes transportados pelo APH (página 15, logo depois do item 9.6.12, que remete a ele) e o `p016-figura-1.png` é o Cartão de Acompanhamento do Paciente com Suspeita de Dengue (página 16, depois do item 10.1.1); os dois blocos voltaram à posição e à imagem certas, sem mudança no texto (erro apontado pelo grupo 3 do lote de 12/12/2026; `backlog-versoes.md` v1.79.0). A conferência palavra a palavra acima continua valendo (só a ordem de dois blocos de figura mudou). (2) Relação `edicao-posterior-de` gravada para a Nota Técnica nº 5/2023 - SES/SAIS, transcrita no mesmo lote: mesmo assunto e mesmo processo SEI; nenhuma das duas cita ou revoga a outra (CONCEITOS.md §4).
 
 ---
 # Conteúdo Integral Transcrito
@@ -545,23 +547,9 @@ ATENÇÃO: A reposição volêmica deve ser mantida durante todo o transporte do
 
 9.6.12. Usuários em transferência pelo transporte sanitário terão prioridade no acolhimento a fim de dar fluxo no serviço e disponibilizar a viatura para novas remoções, e as equipes deverão seguir o fluxo de Atendimento de Pacientes Transportados pelo APH para SHE e UPAs Memorando Nº 12/2023 - SES/SAIS/ARAS/GCDRUE (112291290) abaixo:
 
-> [Imagem identificada na página 15 — Cartão de Acompanhamento do Paciente com Suspeita de Dengue (SUS, Secretaria de Saúde, GDF): sinais de alarme, recomendações, soro caseiro, identificação, coletas de exames e controle de sinais vitais — formulário inteiro]
+> [Imagem identificada na página 15 — fluxograma do atendimento de pacientes transportados pelo APH para SHE e UPAs]
 
-![Cartão de acompanhamento do paciente com suspeita de dengue](../assets/NOTA-TECNICA-SESDF-2-2024-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p015-figura-1.png)
-
-_Texto da figura:_
-
-[LEITURA VISUAL PENDENTE — Trilha I]
-
-### 10. REGISTRO
-
-#### 10.1. Cartão de Acompanhamento do Paciente com Suspeita de Dengue
-
-10.1.1. O cartão de acompanhamento específico para pacientes com suspeita de dengue tem como objetivo garantir a continuidade do monitoramento dos sinais e sintomas da doença. Ele contempla informações como a data dos primeiros sintomas, resultados de exames laboratoriais, prova do laço e controle dos sinais vitais. Além disso, o cartão inclui orientações para os pacientes, as quais devem ser lidas e esclarecidas aos usuários no momento do preenchimento.
-
-> [Imagem identificada na página 16 — fluxograma do atendimento de pacientes transportados pelo APH para SHE e UPAs]
-
-![Fluxo de atendimento de pacientes transportados pelo APH para SHE e UPAS](../assets/NOTA-TECNICA-SESDF-2-2024-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p016-figura-1.png)
+![Fluxo de atendimento de pacientes transportados pelo APH para SHE e UPAS](../assets/NOTA-TECNICA-SESDF-2-2024-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p015-figura-1.png)
 
 _Texto da figura:_
 
@@ -571,6 +559,20 @@ _Texto da figura:_
 - Os dois ramos → Anotação do número de passagem do paciente, SUS/SES ou SAME na ficha de atendimento pelo APH → Liberação da equipe e maca do APH → Finalização do atendimento pelo APH
 - GLOSSÁRIO: SHE - Serviço Hospitalar de Emergência; UPA - Unidade de Pronto Atendimento; APH - Atendimento Pré-hospitalar; SUS/SES - Número de cadastro no Sistema SES/DF; SAME - Serviço de Arquivo Médico e Estatística
 - \*Nível de gravidade de acordo com a classificação realizada pelo Complexo Regulador em Saúde do Distrito Federal
+
+### 10. REGISTRO
+
+#### 10.1. Cartão de Acompanhamento do Paciente com Suspeita de Dengue
+
+10.1.1. O cartão de acompanhamento específico para pacientes com suspeita de dengue tem como objetivo garantir a continuidade do monitoramento dos sinais e sintomas da doença. Ele contempla informações como a data dos primeiros sintomas, resultados de exames laboratoriais, prova do laço e controle dos sinais vitais. Além disso, o cartão inclui orientações para os pacientes, as quais devem ser lidas e esclarecidas aos usuários no momento do preenchimento.
+
+> [Imagem identificada na página 16 — Cartão de Acompanhamento do Paciente com Suspeita de Dengue (SUS, Secretaria de Saúde, GDF): sinais de alarme, recomendações, soro caseiro, identificação, coletas de exames e controle de sinais vitais — formulário inteiro]
+
+![Cartão de acompanhamento do paciente com suspeita de dengue](../assets/NOTA-TECNICA-SESDF-2-2024-SAIS-RUE-ENFRENTAMENTO-DENGUE-ARBOVIROSES/p016-figura-1.png)
+
+_Texto da figura:_
+
+[LEITURA VISUAL PENDENTE — Trilha I]
 
 #### 10.2. Registro pela APS
 
