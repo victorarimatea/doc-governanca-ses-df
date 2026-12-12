@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v1.21 — 2026-12-07
+**Versão:** v1.22 — 2026-12-12
 **Mantenedor:** victorarimatea
 
 ---
@@ -201,6 +201,31 @@ Candidatos de prioridade alta do 2º ciclo da busca temática (`revisoes/BUSCA-T
 | R7-19 | Portaria SES-DF nº 182/2026 — Comitê Distrital de Controle da Tuberculose | 3 | B5, B26 | Item médio do 1º ciclo | `02-legislacao-distrital/PORTARIA-SESDF-182-2026-COMITE-DISTRITAL-TUBERCULOSE.md` | Aprovada pelo Victor em 04/12/2026 (BT2612-M7); depende do Diário Oficial do DF (computador do Victor, P-24) |
 
 Achados do ciclo para a revisão: a PRC 2 do acervo já traz o Anexo XLV (Portaria 11.527/2026, R5-02), mas não o XLVI (R5-01) nem a Portaria GM/MS nº 12.555/2026 (Política Nacional de Atenção à Saúde dos Povos Indígenas, DOU 26/11/2026); detalhes no relatório. Na revisão semanal de 06/12/2026 a PRC 2 foi conferida no Saúde Legis (aberto no navegador do computador do Victor): o próprio Saúde Legis ainda não incorporou as duas portarias; o acervo está igual à página (versão 1.2). R7-11 a R7-19: itens de prioridade média aprovados pelo Victor em 04/12/2026 ("Os itens de prioridade média devem entrar"), incluídos em 06/12/2026.
+
+## Onda 8 — Pedido do projeto CICS - Bases de Dados: Agora Tem Especialistas, CMD e Tabela SUS
+
+Pedido do Victor de 12/12/2026, no projeto CICS - Bases de Dados (critério 3 de entrada). Uma pesquisa feita por resumos de terceiros levantou as normas por trás do Programa Agora Tem Especialistas (PATE), do Conjunto Mínimo de Dados (CMD) e da mudança anunciada na Tabela SUS (SIGTAP). Elas entram no acervo para serem lidas na íntegra, sem depender de resumo. Números, datas e ementas vêm da página de legislação do programa no gov.br (https://www.gov.br/saude/pt-br/composicao/saes/agora-tem-especialistas/legislacao) e de resumos de terceiros (Conass, Atlas Público, COSEMS-SP). Antes de transcrever, confira cada um no DOU ou no Saúde Legis.
+
+Já estão no acervo ou na fila, e o pedido os reforça: R5-03 (Decreto nº 12.560/2025, RNDS), R5-04 (Lei nº 15.233/2025, conversão da MP nº 1.301/2025), R5-05 (Portaria GM/MS nº 7.266/2025), R5-06 (Portaria GM/MS nº 11.952/2026, modelo de informação do CMD) e a Portaria GM/MS nº 7.495/2025 (SUS Digital Agora Tem Especialistas, já transcrita). As notícias usadas na pesquisa não são normas e ficam fora. Entre elas está a entrevista do ministro, de outubro de 2026, que promete "enterrar a tabela SUS"; o projeto acompanha o tema pela base SIGTAP.
+
+| ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
+|---|---|---|---|---|---|---|
+| R8-01 | Portaria GM/MS nº 12.511, de 16/11/2026 (DOU extra de 17/11/2026) — institui o Conjunto Mínimo de Dados da Atenção à Saúde (CMD) na Portaria de Consolidação GM/MS nº 1/2017 | 2 | F5, A4 | Prevê substituir BPA, APAC, RAAS, SISAIH01, CIHA01, SIA, SIH e CIHA02 em fases (art. 357-D e 357-L); muda a captação das bases SIA e SIH do projeto | `03-portarias-ministeriais/PORTARIA-GMMS-12511-2026-CONJUNTO-MINIMO-DE-DADOS.md` | Identificada; fonte localizada (lista do gov.br). Conferir antes se a PRC 1 compilada já traz o texto. Prioridade alta |
+| R8-02 | Portaria SAES/MS nº 3.245, de 09/09/2025 — rol de procedimentos cirúrgicos do Agora Tem Especialistas (Anexo I) | 2 | C1.3, B18, A4 | Define os códigos da Tabela SUS do componente cirúrgico | `03-portarias-ministeriais/PORTARIA-SAESMS-3245-2025-AGORA-TEM-ESPECIALISTAS-ROL-CIRURGICO.md` | Identificada (data a conferir: uma fonte traz 06/09/2025). Prioridade alta |
+| R8-03 | Portaria GM/MS nº 7.307, de 25/06/2025 — Componente Créditos Financeiros | 2 | A4, A6 | Base do registro da produção que gera crédito, pela regra 0013 da Tabela SUS | `03-portarias-ministeriais/PORTARIA-GMMS-7307-2025-CREDITOS-FINANCEIROS.md` | Identificada. Prioridade alta |
+| R8-04 | Portaria GM/MS nº 11.179/2026 (Termo de Recebimento de Serviços do Componente Créditos Financeiros) e Portaria GM/MS nº 12.681, de 09/12/2026, que a altera | 2 | A4, F5 | Identificação, registro e processamento da produção do programa | `03-portarias-ministeriais/PORTARIA-GMMS-11179-2026-CREDITOS-FINANCEIROS-TRS.md` e `PORTARIA-GMMS-12681-2026-ALTERA-PORTARIA-11179-2026.md` | Identificada (data da 11.179 a conferir). Prioridade alta |
+| R8-05 | Portaria SAES/MS nº 4.964, de 21/09/2026 — equipe de telessaúde em saúde mental no CNES e procedimentos atualizados na Tabela SUS e no CMD | 2 | F5, F1, B3 | Primeira norma de procedimentos que alcança o CMD | `03-portarias-ministeriais/PORTARIA-SAESMS-4964-2026-TELESSAUDE-SAUDE-MENTAL-CMD.md` | Identificada. Prioridade alta |
+| R8-06 | Portarias SAES/MS nº 3.199 e nº 3.200, de 02/09/2025 | 2 | A4, F5 | Citadas como regras de registro da produção do programa (COSEMS-SP, 2026) | `03-portarias-ministeriais/PORTARIA-SAESMS-3199-2025-….md` e `PORTARIA-SAESMS-3200-2025-….md` | Identificada; ementas a confirmar no DOU. Prioridade média |
+| R8-07 | Portaria SAES/MS nº 3.951, de 19/03/2026 — altera regras do programa e suspende a exigência de autorização na Modalidade 3 | 2 | A4, F5 | Muda o registro da produção | `03-portarias-ministeriais/PORTARIA-SAESMS-3951-2026-….md` | Identificada; ementa a confirmar. Prioridade média |
+| R8-08 | Portaria Conjunta MS/AGU nº 7.702, de 28/07/2025 — Componente Ressarcimento ao SUS | 2 | A4, A6 | Componente financeiro do programa | `03-portarias-ministeriais/PORTARIA-CONJUNTA-MS-AGU-7702-2025-RESSARCIMENTO.md` | Identificada. Prioridade média |
+| R8-09 | Portaria Conjunta PGFN/RFB nº 11, de 23/06/2025, e Portaria Interministerial MF/MS nº 67, de 19/10/2026 (limite anual de Certificados de Obrigação de Ressarcimento) | 2 | A4 | Regras fiscais dos créditos e do ressarcimento | `03-portarias-ministeriais/PORTARIA-CONJUNTA-PGFN-RFB-11-2025-….md` e `PORTARIA-INTERMINISTERIAL-MF-MS-67-2026-….md` | Identificada. Prioridade média |
+| R8-10 | Portarias GM/MS nº 9.037, de 01/12/2025 (parcela única e emendas), e nº 9.810/2025 (pagamentos do programa) | 2 | A4 | Repasses do programa | `03-portarias-ministeriais/PORTARIA-GMMS-9037-2025-….md` e `PORTARIA-GMMS-9810-2025-….md` | Identificada; data e ementa da 9.810 a confirmar. Prioridade média |
+| R8-11 | Portarias GM/MS nº 7.046, de 30/05/2025 (comitê), nº 7.061/2025 (urgência), nº 7.242, de 16/06/2025, e nº 7.565, de 11/07/2025 | 2 | A1, A4 | Atos de implantação do programa | uma transcrição por ato em `03-portarias-ministeriais/` | Identificada. Prioridade baixa |
+| R8-12 | Atos SAES/MS que alteram a Tabela SUS para o programa, listados na página de legislação (nº 4.940, 5.048, 5.109, 5.173, 5.331 e 5.480/2026) | 2 | A5, F5 | Mostram como o programa usa a Tabela SUS (grupo 09, atributos complementares 051 a 060) | uma transcrição por ato em `03-portarias-ministeriais/` | Identificada. Prioridade baixa: o conteúdo técnico já chega ao projeto pela base SIGTAP |
+| R8-13 | Ministério da Saúde — Manual de Operacionalização nos Sistemas de Informação: Créditos Financeiros (2025) | 5 | F5, A4 | Regras de registro (SIA/APAC, SIH/AIH, CMD, atributos da Tabela SUS) | `08-documentos-tecnicos/MS-2025-MANUAL-OPERACIONALIZACAO-SISTEMAS-CREDITOS-FINANCEIROS.md` | Fonte localizada: https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2025/manual-operacionalizacao-nos-sistemas-de-informacao-creditos-financeiros.pdf. Prioridade alta |
+| R8-14 | TCU — Revista Programa Agora Tem Especialistas (PATE) | 5 | A1, C1 | Avaliação externa do programa | `08-documentos-tecnicos/TCU-REVISTA-PROGRAMA-AGORA-TEM-ESPECIALISTAS.md` | Fonte localizada: https://portal.tcu.gov.br/publicacoes-institucionais/revista-ou-periodico/revista-programa-agora-tem-especialistas-pate. Prioridade baixa |
+
+A monitorar: o cronograma do CMD sai no "sítio eletrônico do CMD" (art. 357-G da Portaria GM/MS nº 12.511/2026), ainda sem endereço conhecido. Incluir na vigia temática (M-04) os termos "Conjunto Mínimo de Dados", "Agora Tem Especialistas" e "Tabela de Procedimentos".
 
 ## Trilhas permanentes
 

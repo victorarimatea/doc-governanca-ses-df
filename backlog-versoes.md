@@ -2,6 +2,21 @@
 
 ---
 
+## v1.81.0 — 2026-12-12
+
+**Tipo de alteração:** Roteiro do acervo — Onda 8 (pedido do projeto CICS - Bases de Dados)
+**Autorizado por:** `AUTONOMIA.md` §1 (correção do `ROADMAP-ACERVO.md`); pedido do Victor de 12/12/2026 no projeto CICS - Bases de Dados (critério 3 de entrada)
+**Status:** ativo
+**Exposição de motivos:** o projeto CICS - Bases de Dados estudou o Programa Agora Tem Especialistas, o Conjunto Mínimo de Dados e a mudança anunciada na Tabela SUS a partir de resumos de terceiros. O Victor pediu que as normas citadas entrem no acervo, para serem lidas na íntegra.
+
+### Alterações
+- `ROADMAP-ACERVO.md` v1.22: seção nova "Onda 8", com 14 itens (R8-01 a R8-14), prioridades e a lista dos itens que já estão no acervo ou na fila (R5-03 a R5-06 e Portaria GM/MS nº 7.495/2025). Nenhuma transcrição nova.
+
+### Checagens
+- Nenhum documento novo nem apagado; totais de `INDICE.md` e `REVISAO-CONTROLE.md` inalterados.
+
+---
+
 ## v1.80.0 — 2026-12-12
 
 **Tipo de alteração:** Onda 6 — décimo lote (segunda execução de 12/12/2026; 48 notas técnicas, notas informativas, um manual, um alerta e um parecer, lote 4)
