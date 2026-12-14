@@ -7,11 +7,11 @@ autor: "Gerência de Qualidade na Atenção Primária (GEQUALI/DESF/COAPS/SAIS) 
 data_criacao: "2023-11-22"
 data_publicacao: "2023-12-15"
 idioma: "Português (Brasil)"
-status_documental: "Vigente — vigência de 36 meses a partir das assinaturas declarada no item 5 (assinaturas de 08/12/2023 a 15/12/2023; vence em 15/12/2026, quando o documento deve ser revisto); publicada no site da SES-DF, página Notas Técnicas (seção Atenção Primária à Saúde), consultada em 01/12/2026, sob o rótulo \"Nota Técnica nº 3/2024 - SES/SAIS/COAPS/DAEAP/GESSP\", que não corresponde ao arquivo; o termo de compromisso e responsabilidade de acesso citado como anexo no item 6 não faz parte do PDF publicado"
+status_documental: "Vigente — vigência de 36 meses a partir das assinaturas declarada no item 5 (assinaturas de 08/12/2023 a 15/12/2023; vence em 15/12/2026, quando o documento deve ser revisto); em 14/12/2026 a página Notas Técnicas do site da SES-DF (atualizada em 01/12/2026) não trazia nova versão nem ato de revogação; publicada no site da SES-DF, página Notas Técnicas (seção Atenção Primária à Saúde), consultada em 01/12/2026, sob o rótulo \"Nota Técnica nº 3/2024 - SES/SAIS/COAPS/DAEAP/GESSP\", que não corresponde ao arquivo, e, em 14/12/2026, também sob o rótulo correto \"Nota Técnica Nº 03/2023 | SES/SAIS/COAPS/DESF/GEQUALI\" (arquivo com o mesmo documento SEI nº 127569997); o termo de compromisso e responsabilidade de acesso citado como anexo no item 6 não faz parte do PDF publicado"
 arquivo_original: "NOTA-TECNICA-SESDF-3-2023-GEQUALI-ACESSO-DADOS-SISAB-PROTECAO-DADOS.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/460bad96-a625-c150-2e8f-49f0509d0dde"
 data_transcricao: "2026-12-05"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [protecao-de-dados-e-acesso-a-informacao, cadastros-e-sistemas-de-informacao, atencao-primaria-a-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
@@ -22,7 +22,7 @@ vigencia:
   situacao: vigente
   inicio: 2023-12-15
   fim: null
-  verificada_em: 2026-12-05
+  verificada_em: 2026-12-14
   fonte_verificacao: "Texto da própria nota (item 5, vigência de 36 meses a partir das assinaturas) e página Notas Técnicas do site da SES-DF (seção Atenção Primária à Saúde)"
 relacoes: []
 publicacao_oficial:
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 4 |
 | Nome do Arquivo Original | NOTA-TECNICA-SESDF-3-2023-GEQUALI-ACESSO-DADOS-SISAB-PROTECAO-DADOS.pdf |
 | Link Externo de Acesso | https://www.saude.df.gov.br/documents/37101/460bad96-a625-c150-2e8f-49f0509d0dde |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -59,6 +59,7 @@ acesso: publico
 - **Correções manuais depois do extrator:** retirada do rodapé e junção de dois parágrafos partidos na quebra de página ("(controladores e operadores) dos" / "dados disponibilizados…"; "a inativação" / "dos acessos…"); o quadro do item 7 (sem título no original), montado em Markdown pela grade lida com `find_tables()` e conferido contra a página: a célula "Demais áreas técnicas da Administração Central" é mesclada em duas linhas e ficou vazia na segunda. O cabeçalho do quadro traz "INFORMAÇÃO" e "SOLICITADA" em colunas separadas, como no original. Os itens com hífen do item 2 são marcadores escritos no texto e viraram lista.
 - **Anexo não publicado:** o item 6 cita "o termo de compromisso e responsabilidade de acesso ao sistema, anexo a esta nota", que não faz parte do PDF publicado no site.
 - **Conferência palavra a palavra:** 3.056 palavras no PDF (sem o rodapé do "Gerar PDF") e na transcrição, nenhuma faltando e nenhuma sobrando.
+- **Conferência de vigência (versão 1.1, 14/12/2026, revisão semanal):** página Notas Técnicas do site da SES-DF (https://www.saude.df.gov.br/notas-tecnicas), aberta em 14/12/2026, às 04h20 (horário de Brasília), no navegador do aplicativo Claude no computador do Victor; a página diz "Atualizado em 01/12/26 às 11h03". Nenhuma nova versão desta nota nem ato que a revogue. A nota segue listada sob o rótulo trocado "Nota Técnica Nº 3/2024 - SES/SAIS/COAPS/DAEAP/GESSP" (mesmo arquivo da `fonte_externa`) e também sob o rótulo correto "Nota Técnica Nº 03/2023 | SES/SAIS/COAPS/DESF/GEQUALI", que aponta para outro arquivo do mesmo documento SEI (`SEI_127569997_Nota_Tecnica_3 (1).pdf`), não baixado nesta revisão. O prazo de 36 meses vence em 15/12/2026; a partir de 16/12/2026 a nota passa a "vigente com o vencimento anotado" (`CONCEITOS.md` §1), salvo nova versão. Texto transcrito sem mudança.
 
 ---
 

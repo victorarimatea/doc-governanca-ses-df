@@ -7,11 +7,11 @@ autor: Ministro de Estado da Saúde
 data_criacao: '2017-09-28'
 data_publicacao: '2017-10-03'
 idioma: Português (Brasil)
-status_documental: Vigente — texto compilado do Saúde Legis em 29/11/2026, conferido sem alteração em 06/12/2026; o Anexo XXVI (Política Nacional de Regulação) aparece tachado, revogado pela Portaria GM/MS nº 9.262/2025
+status_documental: Vigente — texto compilado do Saúde Legis em 29/11/2026, conferido sem alteração em 06/12/2026 e em 14/12/2026; o Anexo XXVI (Política Nacional de Regulação) aparece tachado, revogado pela Portaria GM/MS nº 9.262/2025
 arquivo_original: PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.pdf
 fonte_externa: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html
 data_transcricao: '2026-11-29'
-versao_transcricao: '1.2'
+versao_transcricao: '1.3'
 temas: [organizacao-do-sus, saude-mental, assistencia-farmaceutica, direitos-dos-usuarios-e-equidade]
 esfera: federal
 orgao_emissor: ministerio-da-saude
@@ -21,7 +21,7 @@ vigencia:
   situacao: parcialmente-revogada
   inicio: null
   fim: null
-  verificada_em: "2026-12-06"
+  verificada_em: "2026-12-14"
   fonte_verificacao: "Saúde Legis"
 relacoes:
   - {tipo: revogada-por, referencia: "Portaria GM/MS nº 9.262/2025", alvo: "PORTARIA-GMMS-9262-2025-POLITICA-NACIONAL-DE-REGULACAO", dispositivo: "Anexo XXVI"}
@@ -35,8 +35,8 @@ divisao:
   dividido: true
   motivo: "Arquivo acima de 1 MB, limite de leitura de arquivos pelo GitHub (API de conteúdo e conectores de agentes)"
   total_partes: 5
-  bytes_integral: 3166405
-  sha256_integral: 1ad6d0652c68c0d018953ac3203477fca0a7cc1d66ff026a99bfb025ff9f90c8
+  bytes_integral: 3167122
+  sha256_integral: bb90d95e1cadafb46cd09962ad2c53ac885d9feb33bea9a64aa3188e82bea09b
   regras: AGENTS.md (Documentos divididos)
   partes:
     - arquivo: PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS--PARTE-01-DE-05.md
@@ -80,7 +80,7 @@ divisao:
 | Número de Páginas | 703 |
 | Nome do Arquivo Original | PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS.pdf |
 | Link Externo de Acesso | https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html |
-| Versão da Transcrição | 1.2 |
+| Versão da Transcrição | 1.3 |
 
 ---
 
@@ -96,6 +96,7 @@ divisao:
 - **Imagens (v1.1, Trilha I, 29/11/2026):** 1 imagem(ns) de conteúdo baixada(s) do Saúde Legis no formato original e guardada(s) em `assets/PORTARIA-CONSOLIDACAO-GMMS-2-2017-POLITICAS-NACIONAIS/` (341 KB), ligada(s) ao marcador. Texto da figura transcrito por leitura visual em 0; nas demais (1), formulários e quadros extensos, a leitura visual fica pendente na Trilha I. Trechos lidos de imagem ficam fora da conferência palavra a palavra. Brasão no topo (não guardado).
 - **Conferência:** palavra a palavra, PDF e transcrição têm 489.518 palavras. A única diferença são 49 itens de listas numeradas que o HTML numera a partir de 2, 3, 4… (atributo `start`) e que o gerador de PDF numerou todos como 1; a transcrição segue o HTML.
 - **Conferência de vigência (versão 1.2, 06/12/2026):** a página da norma no Saúde Legis (mesmo endereço), aberta em 06/12/2026, às 22h56 (horário de Brasília), no navegador do app Claude no computador do Victor (da nuvem a página recusa a conexão), tem as mesmas notas do texto transcrito: 4.442 "Redação dada pel…", 93 "Incluído/a pel…" e 1.273 "Revogado/a pel…" nos dois; a nota mais recente nos dois é a da PRT GM/MS nº 12.236, de 25/09/2026. O Saúde Legis ainda não incorporou a Portaria GM/MS nº 12.301/2026 (Anexo XLVI, Política Nacional de Informação e Saúde Digital) nem a nº 12.555/2026 (Política Nacional de Atenção à Saúde dos Povos Indígenas, Anexo XIV), achados da busca temática; a conferência se repete quando a página for atualizada. O texto transcrito não mudou.
+- **Conferência de vigência (versão 1.3, 14/12/2026, revisão semanal):** a página da norma no Saúde Legis, aberta em 14/12/2026, às 04h00 (horário de Brasília), no navegador do app Claude no computador do Victor, tem as mesmas contagens de notas do texto transcrito (4.442 "Redação dada pel…", 93 "Incluído/a pel…", 1.273 "Revogado/a pel…"); a nota mais recente continua a da PRT GM/MS nº 12.236/2026, e a página ainda não traz as Portarias GM/MS nº 12.301/2026 nem nº 12.555/2026 (nenhuma ocorrência dos números). O texto transcrito não mudou.
 
 ---
 

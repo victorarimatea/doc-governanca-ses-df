@@ -7,11 +7,11 @@ autor: "Conselho Federal de Medicina (José Hiran da Silva Gallo, Presidente; Di
 data_criacao: "2024-06-20"
 data_publicacao: "2024-07-02"
 idioma: "Português (Brasil)"
-status_documental: "Em vigor segundo a busca de normas do CFM (06/12/2026), com o art. 3º em nova redação dada pela Resolução CFM nº 2.418/2024 (redação anterior tachada no PDF do CFM); revoga a Resolução CFM nº 1.658/2002 (art. 8º). A pauta da 11ª Sessão Plenária do CFM (24 a 27/11/2026) trouxe proposta de mudança nesta resolução; nada publicado até 06/12/2026"
+status_documental: "Em vigor segundo a busca de normas do CFM (14/12/2026). A Resolução CFM nº 2.475/2026 (DOU de 11/12/2026) revogou a Resolução CFM nº 2.418/2024 e devolveu ao art. 3º a redação original, que o PDF compilado do CFM marca como \"Repristinado\"; o parágrafo único incluído pela 2.418/2024 continua sem risco nesse PDF. Revoga a Resolução CFM nº 1.658/2002 (art. 8º)"
 arquivo_original: "RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2024/2381_2024.pdf"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [documentos-medicos]
 esfera: federal
 orgao_emissor: cfm
@@ -21,10 +21,11 @@ vigencia:
   situacao: vigente
   inicio: "2024-07-02"
   fim: null
-  verificada_em: "2026-12-06"
+  verificada_em: "2026-12-14"
   fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
 relacoes:
   - {tipo: alterada-por, referencia: "Resolução CFM nº 2.418/2024", alvo: "RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024", dispositivo: "art. 3º"}
+  - {tipo: alterada-por, referencia: "Resolução CFM nº 2.475/2026", alvo: "RESOLUCAO-CFM-2475-2026-REVOGA-RES-2418-2024-ALTERA-ART-3-RES-2381-2024", dispositivo: "art. 3º"}
   - {tipo: revoga, referencia: "Resolução CFM nº 1.658/2002", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
@@ -57,7 +58,7 @@ acesso: publico
 | Número de Páginas | 5 |
 | Nome do Arquivo Original | RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS.pdf |
 | Link Externo de Acesso | https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2024/2381_2024.pdf |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -65,7 +66,9 @@ acesso: publico
 
 - **Fonte:** PDF compilado do sistema de normas do CFM, baixado pelo Victor em 08/11/2026 (5 páginas; gerado no Microsoft Word 2021 em 14/02/2025; SHA-256 `f13b856f495ecce99cc72fa17356805c7561b957b393b9318624a4be6de37524`). Inclui a exposição de motivos (página 5).
 - **Data de criação:** a resolução não traz data de assinatura; foi usada a da sessão plenária citada no último "CONSIDERANDO" (20/06/2024).
-- **Tachado (Estratégia D9):** na página 2, a primeira redação do art. 3º aparece riscada e foi transcrita entre `~~`. Segue-se a nova redação, com a nota "(Redação dada pela Resolução CFM n. 2.418/2024)", sem tachado; o parágrafo único termina com "(NR)".
+- **Tachado (Estratégia D9), desde a versão 1.2:** no PDF compilado atual, a redação original do art. 3º vem sem risco, seguida da nota "(Repristinado pela Resolução CFM nº 2.475/2026)"; a redação dada pela Resolução CFM nº 2.418/2024 vem riscada e foi transcrita entre `~~`, com a nota "(Redação dada pela Resolução CFM n. 2.418/2024 – Revogada)" sem risco; o parágrafo único, incluído pela 2.418/2024, continua sem risco e termina com "(NR)". Transcrito como está no PDF: a Resolução CFM nº 2.475/2026 dá ao art. 3º redação sem parágrafo único, mas o CFM não riscou o parágrafo. Até a versão 1.1, a redação original aparecia riscada e a da 2.418/2024 sem risco.
+- **Atualização (versão 1.2, 14/12/2026, revisão semanal):** a busca de normas do portal do CFM, consultada em 14/12/2026, às 04h10 (horário de Brasília), listou a Resolução CFM nº 2.475/2026, que revoga a Resolução CFM nº 2.418/2024 e modifica esta resolução; situação desta resolução: "Em vigor". O PDF compilado foi baixado de novo do mesmo endereço em 14/12/2026, às 04h09: 5 páginas, gerado no Microsoft Word em 11/12/2026, SHA-256 `bd4f115f2987be46b24267e0b8d6d95e29489ae97b0de6e2a0213c2d8a21a292` (o anterior, de 08/11/2026, era `f13b856f…`). Só o bloco do art. 3º mudou: extração caractere a caractere (`rawdict`) com o risco detectado pelo traço preto no meio das letras (o sublinhado azul dos links não é risco). O PDF novo foi guardado na pasta `00-entrada` do Google Drive com o nome-base deste Markdown; o PDF anterior, de 08/11/2026, continua no lugar registrado no `REVISAO-CONTROLE.md` até a versão 1.1, sem ser apagado.
+- **Conferência palavra a palavra (versão 1.2):** PDF novo sem o cabeçalho e o rodapé do CFM × Conteúdo Integral Transcrito: 1.770 palavras nos dois, nenhuma faltando e nenhuma sobrando.
 - **Elementos fora do corpo:** o cabeçalho "CONSELHO FEDERAL DE MEDICINA", abaixo do brasão, em todas as páginas; o rodapé com o logotipo do CFM e o endereço "SGAS Quadra 616 Conjunto D, lote 115, L2 Sul | Fone: (61) 3445-5900 / Bairro: Asa Sul, Brasília/DF - CEP 70.200-760 | https://portal.cfm.org.br", em todas as páginas; e as imagens do brasão e do logotipo.
 - **Links do PDF (não transcritos como link):** 18 remissões, entre elas a nota de publicação (DOU), leis e decretos (Planalto), o Código de Ética Médica e as Resoluções CFM nº 2.314/2022, 2.056/2013, 2.153/2016, 2.418/2024 e 1.658/2002.
 - **Listas:** os numerais das listas, que a extração separa do texto, foram unidos aos seus itens pela posição na mesma linha da página.
@@ -143,9 +146,9 @@ VII - dados de contato profissional (telefone e/ou e-mail); e
 
 VIII - endereço profissional ou residencial do médico.
 
-~~Art. 3º É obrigatória a identificação dos interessados na obtenção de documento médico, tanto do examinado como de seu representante legal, que deve ser realizada a partir da conferência do documento de identidade oficial com foto e indicação do respectivo CPF, exigência que se aplica inclusive a indivíduos considerados incapazes pela legislação.~~
+Art. 3º É obrigatória a identificação dos interessados na obtenção de documento médico, tanto do examinado como de seu representante legal, que deve ser realizada a partir da conferência do documento de identidade oficial com foto e indicação do respectivo CPF, exigência que se aplica inclusive a indivíduos considerados incapazes pela legislação. (Repristinado pela Resolução CFM nº 2.475/2026)
 
-Art. 3° É obrigatória a identificação dos interessados na obtenção de documento médico, tanto do examinado como de seu representante legal, que deve ser realizada a partir da conferência do documento de identidade oficial com foto e indicação do respectivo CPF. (Redação dada pela Resolução CFM n. 2.418/2024)
+~~Art. 3° É obrigatória a identificação dos interessados na obtenção de documento médico, tanto do examinado como de seu representante legal, que deve ser realizada a partir da conferência do documento de identidade oficial com foto e indicação do respectivo CPF.~~ (Redação dada pela Resolução CFM n. 2.418/2024 – Revogada)
 
 Parágrafo único. Nos termos do Decreto Federal n° 9.462, de 8 de agosto de 2018, que deu nova redação ao Decreto Federal n° 6.214, de 26 de setembro de 2007, aos interessados/beneficiários menores de 16 (dezesseis) anos que sejam requerentes de benefício previdenciário assistencial, a identificação poderá ocorrer apenas com a apresentação da certidão de nascimento. (NR)
 
@@ -238,7 +241,7 @@ Conselheira Relatora
 - OCR utilizado: Não
 - Falhas de leitura: Não
 - Conteúdo parcialmente recuperado: Não
-- Conferência palavra a palavra (PDF sem o cabeçalho e o rodapé × corpo sem marcadores de título e de tachado): PDF 1761 · MD 1761 · faltando 0 · sobrando 0 · caracteres faltando 0 · sobrando 0
+- Conferência palavra a palavra (versão 1.2; PDF compilado de 11/12/2026 sem o cabeçalho e o rodapé × corpo sem marcadores de título, de página e de tachado): PDF 1.770 · MD 1.770 · faltando 0 · sobrando 0
 
 ## Status da Conversão
 

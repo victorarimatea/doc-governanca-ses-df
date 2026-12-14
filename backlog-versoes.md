@@ -2,6 +2,43 @@
 
 ---
 
+## v1.82.0 — 2026-12-14
+
+**Tipo de alteração:** Revisão semanal (Trilha M, M-02 e M-03) — três resoluções do CFM novas, duas normas da SES-DF refeitas pelo DODF e quatro conferências de vigência
+**Autorizado por:** `AUTONOMIA.md` §1 (transcrição nova ou refeita com conferência palavra a palavra; revisão de vigência e texto compilado; correção de metadados e controles); item P-06 da caixa de decisões (aprovado pelo Victor em 29/11/2026); itens R7-17 e R7-18 (BT2612-M7, aprovado em 04/12/2026)
+**Status:** ativo
+**Exposição de motivos:** terceira execução da tarefa agendada. O computador do Victor respondeu sem pasta ligada (P-24), mas o navegador do app abriu o DODF, o Saúde Legis e o site da SES-DF. O DODF digital publica cada ato também em HTML (a "matéria"): o texto passou do navegador à nuvem por cópia conferida por SHA-256, o que destravou a P-06. A busca de normas do CFM mostrou a Res. CFM nº 2.475/2026 (DOU de 11/12/2026), que mexe em duas resoluções do acervo.
+
+### Alterações
+- Novas (v1.0, skill v1.20, PDFs do CFM): Res. CFM nº 2.475/2026 (revoga a 2.418/2024 e devolve ao art. 3º da 2.381/2024 a redação original; 766 palavras), nº 2.460/2026 (R7-18; 1.250 palavras) e nº 2.462/2026 (R7-17, **suspensa** por decisão judicial; 1.923 palavras). Zero diferença nas três.
+- Res. CFM nº 2.418/2024 → v1.2, `revogada` desde 11/12/2026 (linha "Revogada pela…" do PDF novo transcrita). Res. CFM nº 2.381/2024 → v1.2, art. 3º do PDF compilado de 11/12/2026 ("Repristinado"; redação da 2.418 riscada; parágrafo único sem risco no PDF do CFM, anotado); relação `alterada-por` 2.475/2026.
+- IN SES-DF nº 01/2023 e Portaria SES-DF nº 513/2022 → v2.0 pela matéria do DODF (nº 243/2023 e nº 145/2022), com PDF gerado da matéria pelo WeasyPrint; texto igual ao da v1.0 (1.561 e 672 palavras); ambas `vigente`, conferidas no DODF (atos posteriores só as citam). Fecha a P-06 e os itens R5-18 e R5-19; `WORKFLOW-ESPECIFICACAO.md` §9, itens 11 e 17.
+- PRC GM/MS nº 2/2017 → v1.3 (só vigência; Saúde Legis igual, ainda sem as Portarias 12.301 e 12.555/2026); reintegrada e dividida de novo, partes sem mudança.
+- NT nº 3/2023 GEQUALI → v1.1 (só vigência; sem nova versão no site da SES-DF; prazo de 36 meses vence em 15/12/2026).
+- PDFs na `00-entrada` (Google Drive, pelo conector): sete, com o nome-base de cada Markdown. Os PDFs anteriores da 2.381 e da 2.418 continuam onde estavam.
+- Controles: `INDICE.md` (637 documentos; 03-resolucoes-cfm com 27), `REVISAO-CONTROLE.md` v1.3 (638 linhas), `TAXONOMIA.md` (contagem sobre 637: A6 11/16, D4 11/24, E2 6/7), `README.md` (contagem das pastas 02 a 05 posta em dia), `ROADMAP-ACERVO.md` v1.23 (R5-18, R5-19, R7-17, R7-18, M-02, M-03, P-17, P-24).
+- Rastro em `revisoes/revisao-2026-12-14/extratores/` (extrator de PDFs do CFM com detecção de risco, montagem dos parágrafos, conferência, montagem das normas do DODF e o texto das duas matérias). Relatório em `revisoes/REVISAO-2026-12-14.md`.
+- Caixa de decisões: P-06 e PUB-LEVE-2612-03 dados por feitos; itens novos R7-20-PORTARIA-542 (decisão, prazo 21/12/2026) e SKILL-1-21 (reservado).
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência palavra a palavra registrada nas Observações das 3 transcrições novas e das 4 refeitas ou atualizadas no texto; as 2 conferências só de vigência (PRC 2 e NT GEQUALI) registram a linha de vigência, sem mudança de texto (ETAPA 9, regra 6).
+2. YAML lido sem erro nos 638 arquivos com front matter (637 documentos e a nota comparativa); `temas` e `subtemas` só da taxonomia; esfera, natureza, situação e órgão emissor dentro dos valores controlados (a nota comparativa do PDS, que não é documento, tem órgão "Não identificado", como antes); todo `alvo` de `relacoes` aponta para documento existente ou é `null`.
+3. Totais: 637 documentos na soma das pastas do `INDICE.md`; 638 linhas no `REVISAO-CONTROLE.md` (com a nota comparativa); 638 arquivos com front matter.
+4. Nenhum arquivo apagado (`git diff --diff-filter=D` vazio); `ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos reintegrados com SHA-256 conferido.
+5. Esta entrada.
+
+### Lições
+- O DODF digital (desde maio de 2020) tem o texto de cada ato em HTML, sem colunas nem hifenização: para portarias da SES-DF é uma fonte melhor que a edição em PDF. A matéria só abre com o `slug` no endereço (`co_data` sozinho dá "Matéria não localizada"), e a busca do portal só funciona com todos os campos do formulário.
+- O texto pode passar do navegador do computador para a nuvem sem pasta ligada, desde que conferido por SHA-256 dos dois lados; serve para textos curtos, não para leis longas.
+- A busca de normas do CFM pode dizer "Em vigor" para uma resolução suspensa (marca só na ementa) e o PDF compilado pode deixar sem risco um dispositivo de norma revogada: os dois casos ficam anotados, não corrigidos.
+
+### Pendências
+- Ajustes da skill propostos no item SKILL-1-21 (reservado).
+- R7-20 (Portaria SES-DF nº 542/2025) à espera da decisão R7-20-PORTARIA-542.
+- Para a próxima revisão: R7-07, R7-08, R7-14 (AnvisaLegis e Cofen), R7-12, R7-13, R7-19 (DODF/Saúde Legis pelo navegador), pares IMDRF N10 e N12, EU AI Act; NT 3/2023 GEQUALI em 15/01/2027.
+
+---
+
 ## v1.81.0 — 2026-12-12
 
 **Tipo de alteração:** Roteiro do acervo — Onda 8 (pedido do projeto CICS - Bases de Dados)

@@ -8,7 +8,7 @@
 
 ## Temas e distribuição do acervo
 
-6 eixos e 55 temas. Contagem em 12/12/2026 sobre os 634 arquivos do acervo, depois da segunda execução do lote da Onda 6 de 12/12/2026 (v1.80.0) (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
+6 eixos e 55 temas. Contagem em 14/12/2026 sobre os 637 arquivos do acervo, depois da revisão semanal de 14/12/2026 (v1.81.0) (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
 
 | Código | Tema | Slug | O que reúne | Tema principal | Total |
 |---|---|---|---|---|---|
@@ -17,7 +17,7 @@
 | A3 | Planejamento em saúde | `planejamento-em-saude` | PDS, PAS, PPA e demais instrumentos de planejamento e seus colegiados | 8 | 20 |
 | A4 | Financiamento e descentralização | `financiamento-e-descentralizacao` | Repasse e execução descentralizada de recursos, incentivos financeiros e tabela SUS | 5 | 14 |
 | A5 | Carteira de serviços | `carteira-de-servicos` | RENASES e definição das ações e serviços ofertados | 4 | 15 |
-| A6 | Contratualização e parcerias | `contratualizacao-e-parcerias` | Licitações, contratos de gestão, convênios e parceiros que executam serviços | 10 | 14 |
+| A6 | Contratualização e parcerias | `contratualizacao-e-parcerias` | Licitações, contratos de gestão, convênios e parceiros que executam serviços | 11 | 16 |
 | A7 | Direitos dos usuários e equidade | `direitos-dos-usuarios-e-equidade` | Direitos e deveres dos usuários, ouvidoria, populações em situação de vulnerabilidade e decisões de direitos humanos aplicadas ao SUS | 6 | 26 |
 | B1 | Atenção hospitalar | `atencao-hospitalar` | Organização dos hospitais, da atenção especializada hospitalar e da alta, e condutas clínicas no hospital | 7 | 105 |
 | B2 | Urgência e emergência | `urgencia-e-emergencia` | Portas de urgência, componente hospitalar da RUE, atendimento pré-hospitalar, unidades de pronto atendimento e funcionamento dos prontos-socorros | 24 | 53 |
@@ -55,9 +55,9 @@
 | D1 | Jornada e escalas | `jornada-e-escalas` | Regime jurídico dos servidores, horários, escalas de serviço, frequência e dimensionamento de equipes | 3 | 11 |
 | D2 | Remuneração e incentivos | `remuneracao-e-incentivos` | TPD e demais formas de remuneração vinculadas à assistência | 3 | 4 |
 | D3 | Ensino em serviço | `ensino-em-servico` | Estágios, práticas curriculares e residências na rede | 4 | 4 |
-| D4 | Ética e exercício profissional | `etica-e-exercicio-profissional` | Deveres profissionais, códigos de ética, conselhos profissionais e limites da atuação das profissões de saúde | 10 | 21 |
+| D4 | Ética e exercício profissional | `etica-e-exercicio-profissional` | Deveres profissionais, códigos de ética, conselhos profissionais e limites da atuação das profissões de saúde | 11 | 24 |
 | E1 | Prontuário | `prontuario` | Conteúdo, guarda, digitalização e revisão do prontuário | 4 | 6 |
-| E2 | Documentos médicos | `documentos-medicos` | Atestados, declarações de óbito, assinaturas eletrônicas e demais documentos emitidos pelo médico | 5 | 6 |
+| E2 | Documentos médicos | `documentos-medicos` | Atestados, declarações de óbito, assinaturas eletrônicas e demais documentos emitidos pelo médico | 6 | 7 |
 | E3 | Prescrição e receituário | `prescricao-e-receituario` | Regras de prescrição, receitas de controle especial e receituário eletrônico | 5 | 12 |
 | E4 | Segurança do paciente | `seguranca-do-paciente` | Núcleos de segurança do paciente, notificação de eventos e qualidade | 12 | 30 |
 | E5 | Funcionamento e infraestrutura de serviços | `funcionamento-e-infraestrutura-de-servicos` | Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde | 10 | 17 |

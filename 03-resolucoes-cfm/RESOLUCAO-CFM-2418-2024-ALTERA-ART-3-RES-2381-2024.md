@@ -7,24 +7,25 @@ autor: "Conselho Federal de Medicina (José Hiran da Silva Gallo, Presidente; Al
 data_criacao: "2024-10-02"
 data_publicacao: "2024-10-09"
 idioma: "Português (Brasil)"
-status_documental: "Em vigor segundo a busca de normas do CFM (06/12/2026), desde a publicação (art. 2º); a nova redação do art. 3º já consta do texto compilado da Resolução CFM nº 2.381/2024. A pauta da 11ª Sessão Plenária do CFM (24 a 27/11/2026) trouxe proposta de revogação desta resolução; nada publicado até 06/12/2026"
+status_documental: "Revogada pela Resolução CFM nº 2.475/2026 (art. 1º), publicada no DOU de 11/12/2026 e em vigor na data da publicação; situação \"Revogada\" na busca de normas do CFM (14/12/2026). Vigorou de 09/10/2024 a 10/12/2026. O art. 3º da Resolução CFM nº 2.381/2024 voltou à redação original"
 arquivo_original: "RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024.pdf"
 fonte_externa: "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2024/2418_2024.pdf"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.1"
+versao_transcricao: "1.2"
 temas: [documentos-medicos]
 esfera: federal
 orgao_emissor: cfm
 especie: resolucao
 natureza: normativa
 vigencia:
-  situacao: vigente
+  situacao: revogada
   inicio: "2024-10-09"
-  fim: null
-  verificada_em: "2026-12-06"
-  fonte_verificacao: "Busca de normas do portal do CFM (situação da norma)"
+  fim: "2026-12-11"
+  verificada_em: "2026-12-14"
+  fonte_verificacao: "Busca de normas do portal do CFM (situação \"Revogada\") e Resolução CFM nº 2.475/2026, art. 1º"
 relacoes:
   - {tipo: altera, referencia: "Resolução CFM nº 2.381/2024", alvo: "RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS", dispositivo: "art. 3º"}
+  - {tipo: revogada-por, referencia: "Resolução CFM nº 2.475/2026", alvo: "RESOLUCAO-CFM-2475-2026-REVOGA-RES-2418-2024-ALTERA-ART-3-RES-2381-2024", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 3.268/1957", alvo: "LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 44.045/1958", alvo: "DECRETO-FEDERAL-44045-1958-REGULAMENTA-LEI-3268-1957", dispositivo: null}
 publicacao_oficial:
@@ -47,7 +48,7 @@ acesso: publico
 | Número de Páginas | 2 |
 | Nome do Arquivo Original | RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024.pdf |
 | Link Externo de Acesso | https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2024/2418_2024.pdf |
-| Versão da Transcrição | 1.1 |
+| Versão da Transcrição | 1.2 |
 
 ---
 
@@ -63,6 +64,7 @@ acesso: publico
 - **Método:** extração com `pdftotext -bbox-layout` (Poppler 24.02); novo parágrafo pelo espaçamento vertical e em cada marcador jurídico. Correção manual: as assinaturas, lado a lado, postas em sequência (nome, cargo).
 - **Grafia do original preservada:** "N°" e "n°" com o sinal de grau; "Secretário Geral" sem hífen; "Resolução CFM n° 2418/2024" sem ponto no título da exposição de motivos; "dispões" e "localizou-se algumas demandas".
 - **Conferência de vigência (versão 1.1, 06/12/2026):** busca de normas do portal do CFM (https://portal.cfm.org.br/buscar-normas-cfm-e-crm/), consultada em 07/12/2026, às 01h55 (UTC), ainda no ciclo da revisão semanal de 06/12/2026: situação "Em vigor". Revisão de conformidade: o PDF do CFM baixado de novo nesta revisão tem o mesmo SHA-256 registrado no `REVISAO-CONTROLE.md` para o PDF-fonte guardado, e a conferência palavra a palavra refeita (PDF sem o rodapé e o cabeçalho do CFM × Conteúdo Integral Transcrito) deu 750 palavras nos dois, zero faltando e zero sobrando. O texto transcrito não mudou.
+- **Revogação (versão 1.2, 14/12/2026, revisão semanal):** a busca de normas do portal do CFM, consultada em 14/12/2026, às 04h10 (horário de Brasília), dá a situação "Revogada"; a Resolução CFM nº 2.475, de 25/11/2026 (DOU de 11/12/2026, Edição 233, Seção 1, p. 215), revoga esta resolução no art. 1º e entra em vigor na data da publicação (art. 3º). O PDF do CFM foi baixado de novo em 14/12/2026, às 04h09: 2 páginas, gerado em 11/12/2026, SHA-256 `93c9199f5d33ff3ddf10e3fe590ff4f649460226d980bc9633f37321c6accd81`. O PDF novo foi guardado na pasta `00-entrada` do Google Drive com o nome-base deste Markdown; o anterior, de 08/11/2026, continua onde estava, sem ser apagado. A única mudança no texto é a linha "Revogada pela Resolução CFM nº 2475/2026", entre a nota de publicação e a ementa, agora transcrita no corpo; nada foi riscado. Conferência palavra a palavra (PDF novo sem o cabeçalho e o rodapé × Conteúdo Integral Transcrito): 757 palavras nos dois, nenhuma faltando e nenhuma sobrando.
 
 ---
 
@@ -73,6 +75,8 @@ acesso: publico
 RESOLUÇÃO CFM N° 2.418/2024, DE 2 DE OUTUBRO DE 2024
 
 Publicado em: 09/10/2024 | Edição: 196 | Seção: 1 | Página: 265
+
+Revogada pela Resolução CFM nº 2475/2026
 
 Altera a Resolução CFM n° 2.381/2024, que normatiza a emissão de documentos médicos e dá outras providências.
 
@@ -129,7 +133,7 @@ Conselheiro Relator
 - OCR utilizado: Não
 - Falhas de leitura: Não
 - Conteúdo parcialmente recuperado: Não
-- Conferência palavra a palavra (PDF sem o cabeçalho e o rodapé × corpo sem marcadores de título e de citação): PDF 750 · MD 750 · faltando 0 · sobrando 0 · caracteres faltando 0 · sobrando 0
+- Conferência palavra a palavra (versão 1.2; PDF de 11/12/2026 sem o cabeçalho e o rodapé × corpo sem marcadores de título, de página e de citação): PDF 757 · MD 757 · faltando 0 · sobrando 0
 
 ## Status da Conversão
 

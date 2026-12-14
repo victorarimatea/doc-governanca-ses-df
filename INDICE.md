@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-12 (Onda 6: 48 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 679 (634 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-14 (revisão semanal: três resoluções do CFM novas, a IN SES-DF 01/2023 e a Portaria SES-DF 513/2022 refeitas pelo DODF, vigência da Res. CFM 2.381 e 2.418/2024, da PRC 2 e da NT 3/2023 GEQUALI)
+**Total de arquivos:** 682 (637 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -86,8 +86,8 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF.md` | Lei distrital 5.321/2014 — Código de Saúde do DF (272 artigos: vigilância ambiental, epidemiológica, sanitária e de saúde do trabalhador, estabelecimentos, licença sanitária). Título III (infrações e processo administrativo) revogado pela Lei 5.547/2015; alteração mais recente anotada: Lei 6.345/2019. Fonte não oficial (Jusbrasil, cópia do texto compilado do SINJ-DF), conferida com a cópia da SEJUS-DF | ~2.933 |
 | `LEI-ORGANICA-DF-1993-CAPITULO-DA-SAUDE.md` | Lei Orgânica do DF (1993) — Capítulo II do Título VI (Da Saúde), arts. 204 a 216: SUS no DF, competências, saúde mental, saúde do trabalhador, Conferência, Conselho e Conselhos Regionais de Saúde (art. 215) e financiamento; texto da CLDF atualizado até a Emenda à Lei Orgânica nº 133 (08/01/2025) | ~253 |
 | `LEI-DISTRITAL-GDF-7215-2023-TELEMEDICINA-DF.md` | Lei distrital 7.215/2023 — Telemedicina no DF (v2.0, texto do DFLegis) | ~133 |
-| `PORTARIA-SESDF-513-2022-SERVICO-TELEMEDICINA-DF.md` | Portaria SESDF 513/2022 — Serviço de Telemedicina DF | ~132 |
-| `IN-SESDF-01-2023-TELEMEDICINA-DF.md` | IN SES-DF 01/2023 — Telemedicina DF | ~162 |
+| `PORTARIA-SESDF-513-2022-SERVICO-TELEMEDICINA-DF.md` | Portaria SES-DF 513/2022 — Cria o Serviço de Telemedicina da SES-DF (refeita pelo DODF, v2.0) | ~158 |
+| `IN-SESDF-01-2023-TELEMEDICINA-DF.md` | IN SES-DF 01/2023 — Regulamentação da prática de telemedicina no DF (refeita pelo DODF, v2.0) | ~194 |
 | `DECRETO-DISTRITAL-39048-2018-REGULAMENTA-TPD.md` | Decreto 39.048/2018 — Regulamenta a Lei 6.137/2018 (TPD) e a jornada nas unidades de saúde (texto compilado, alterado pelo Decreto 39.060/2018) | ~137 |
 | `DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF.md` | Decreto 39.546/2018 — Regimento Interno da SES-DF (texto compilado, 313 páginas) | ~16864 |
 | `DECRETO-DISTRITAL-44322-2023-PDPAS.md` | Decreto 44.322/2023 — Programa de Descentralização Progressiva de Ações de Saúde (PDPAS) (texto compilado) | ~207 |
@@ -152,7 +152,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 03-resolucoes-cfm/ (24 documentos)
+## 03-resolucoes-cfm/ (27 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -163,11 +163,11 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RESOLUCAO-CFM-2077-2014-SERVICOS-HOSPITALARES-DE-URGENCIA-E-EMERGENCIA.md` | Resolução CFM 2.077/2014 — Serviços hospitalares de urgência e emergência (ACCR obrigatório, permanência máxima de 24 h, passagem de plantão, vaga zero, dimensionamento da equipe) | ~311 |
 | `RESOLUCAO-CFM-2217-2018-CODIGO-DE-ETICA-MEDICA.md` | Código de Ética Médica — Res. CFM 2.217/2018, com as Res. 2.222/2018 e 2.226/2019 (edição de bolso de 2019, com índice remissivo e composição das comissões) | ~2332 |
 | `RESOLUCAO-CFM-2218-2018-REVOGA-ART-10-RES-1821-2007.md` | Resolução CFM 2.218/2018 — Revoga o art. 10 da Res. 1.821/2007 (selo SBIS-CFM) | ~107 |
-| `RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS.md` | Resolução CFM 2.381/2024 — Emissão de documentos médicos (conteúdo mínimo, art. 3º com a redação da Res. 2.418/2024) | ~215 |
+| `RESOLUCAO-CFM-2381-2024-DOCUMENTOS-MEDICOS.md` | Resolução CFM 2.381/2024 — Emissão de documentos médicos (conteúdo mínimo; art. 3º com a redação original, repristinada pela Res. 2.475/2026; v1.2) | ~248 |
 | `RESOLUCAO-CFM-2382-2024-ATESTADOS-MEDICOS-ATESTA-CFM.md` | Resolução CFM 2.382/2024 — Atestados médicos e plataforma Atesta CFM (suspensa por decisão judicial) | ~341 |
 | `RESOLUCAO-CFM-2227-2018-TELEMEDICINA.md` | Resolução CFM 2.227/2018 — Telemedicina (revogada pela Res. 2.228/2019; v2.0) | ~337 |
 | `RESOLUCAO-CFM-2314-2022-TELEMEDICINA.md` | Resolução CFM 2.314/2022 — Telemedicina (vigente; revoga a Res. 1.643/2002; v2.0) | ~316 |
-| `RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024.md` | Resolução CFM 2.418/2024 — Nova redação do art. 3º da Res. 2.381/2024 (identificação do examinado; certidão de nascimento para menores de 16 anos no BPC) | ~116 |
+| `RESOLUCAO-CFM-2418-2024-ALTERA-ART-3-RES-2381-2024.md` | Resolução CFM 2.418/2024 — Nova redação do art. 3º da Res. 2.381/2024 (certidão de nascimento para menores de 16 anos no BPC); revogada pela Res. 2.475/2026 (v1.2) | ~140 |
 | `RESOLUCAO-CFM-2454-2026-INTELIGENCIA-ARTIFICIAL.md` | Resolução CFM 2.454/2026 — Uso de IA na medicina (vigente desde 26/08/2026; art. 16 retificado; v2.0) | ~339 |
 | `RESOLUCAO-CFM-2110-2014-ATENDIMENTO-PRE-HOSPITALAR-MOVEL.md` | Resolução CFM 2.110/2014 — Serviços pré-hospitalares móveis de urgência e emergência (regulação médica, vaga zero, anexo e exposição de motivos; modificada pelas Res. 2.132/2015 e 2.139/2016) | ~265 |
 | `RESOLUCAO-CFM-2147-2016-DIRETORES-TECNICOS-E-CLINICOS.md` | Resolução CFM 2.147/2016 — Diretores técnicos, diretores clínicos e chefias de serviço (modificada pela Res. 2.448/2025, com dispositivos suspensos por decisão judicial de 2026, riscados como no PDF do CFM) | ~330 |
@@ -180,6 +180,9 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RESOLUCAO-CFM-1995-2012-DIRETIVAS-ANTECIPADAS-DE-VONTADE.md` | Resolução CFM 1.995/2012 — Diretivas antecipadas de vontade dos pacientes (registro no prontuário, representante, Comitê de Bioética; com exposição de motivos) | ~165 |
 | `RESOLUCAO-CFM-2171-2017-COMISSOES-DE-REVISAO-DE-OBITO.md` | Resolução CFM 2.171/2017 — Comissões de Revisão de Óbito obrigatórias em hospitais e UPAs (texto compilado com a Res. 2.469/2026, redação anterior riscada; considerandos apostilados) | ~236 |
 | `RESOLUCAO-CFM-2469-2026-ALTERA-RES-2171-2017-REVISAO-DE-OBITO.md` | Resolução CFM 2.469/2026 — Altera a Res. 2.171/2017: comissão obrigatória e mantida em todos os hospitais e UPAs, públicos e privados, multiprofissional com maioria médica, caráter educativo (em vigor desde 30/11/2026) | ~211 |
+| `RESOLUCAO-CFM-2460-2026-VANTAGEM-ECONOMICA-CONTRATACAO.md` | Resolução CFM 2.460/2026 — Veda vantagem econômica vinculada à contratação de médicos ou à indicação de serviços (devolução de honorários, "cashback", pagamento por vaga; com exposição de motivos) | ~158 |
+| `RESOLUCAO-CFM-2462-2026-ATRASO-DE-PAGAMENTO-INTERMEDIADORAS.md` | Resolução CFM 2.462/2026 — Medidas administrativas contra pessoas jurídicas prestadoras de serviços médicos em inadimplemento remuneratório (suspensa por decisão judicial) | ~209 |
+| `RESOLUCAO-CFM-2475-2026-REVOGA-RES-2418-2024-ALTERA-ART-3-RES-2381-2024.md` | Resolução CFM 2.475/2026 — Revoga a Res. 2.418/2024 e devolve ao art. 3º da Res. 2.381/2024 a exigência de documento com foto e CPF, inclusive para incapazes (DOU de 11/12/2026) | ~142 |
 
 ---
 
