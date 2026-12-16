@@ -1,0 +1,567 @@
+[
+ {
+  "id": "R6-0744",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-13-2020-GEMEC-MASCARAS-DE-TECIDO-FARMACIAS.md",
+  "titulo_curto": "NT 13/2020 GEMEC — venda de máscaras de tecido em farmácias e drogarias (covid-19)",
+  "linhas": 159,
+  "temas": [
+   "vigilancia-em-saude",
+   "assistencia-farmaceutica",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 97142,
+  "pdf_sha256": "5333eda06caab4ae73cad6633634da8cb8a4d7ec15585177d2a3c1162b9560d8",
+  "palavras_pdf": 636,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator: alinha palavra a palavra o corpo extraído com os trechos do PDF e marca com ** as sequências em negrito do original (§SEI, regra 3), sem mudar palavras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_negrito.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator (não altera extração): conferência palavra a palavra entre o texto do PDF (sem as linhas que casam com padrões dados, como o rodapé '/ pg. N' do SEI e o cabeçalho e rodapé de impressão do navegador) e o Conteúdo Integral do Markdown, com ligaduras desfeitas e marcação Markdown descontada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "vigencia.situacao nao-verificada: nota da covid-19 sem prazo de vigência e sem revogação expressa (regra do pedido).",
+   "relacoes fundamenta-se-em: Lei Distrital nº 4.353/2009, IN ANVISA nº 9/2009 e RDC ANVISA nº 44/2009 (nenhuma no acervo).",
+   "Títulos de seção marcados com ### à mão; negrito do original marcado com g4_negrito.py."
+  ],
+  "erros": [
+   "Extrator não retirou o cabeçalho e o rodapé de impressão do navegador em todas as páginas; descontados na conferência e verificados fora do corpo."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0721",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2024-GEMEC-MANIPULACAO-FORMULAS-ISENTAS-PRESCRICAO.md",
+  "titulo_curto": "NT 3/2024 GEMEC — manipulação de fórmulas magistrais isentas de prescrição",
+  "linhas": 186,
+  "temas": [
+   "assistencia-farmaceutica",
+   "prescricao-e-receituario",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 52527,
+  "pdf_sha256": "9e7372e0d1a8b40c112ba068e17bd6a0351cfedb5d3c7d9b820f0b3217271c58",
+  "palavras_pdf": 791,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator: alinha palavra a palavra o corpo extraído com os trechos do PDF e marca com ** as sequências em negrito do original (§SEI, regra 3), sem mudar palavras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_negrito.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator (não altera extração): conferência palavra a palavra entre o texto do PDF (sem as linhas que casam com padrões dados, como o rodapé '/ pg. N' do SEI e o cabeçalho e rodapé de impressão do navegador) e o Conteúdo Integral do Markdown, com ligaduras desfeitas e marcação Markdown descontada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "vigente: listada na página Notas Técnicas Vigentes da GEMEC, sem prazo declarado.",
+   "fundamenta-se-em RDC ANVISA nº 67/2007 e nº 882/2024; a IN nº 285/2024, citada só nas referências, não foi gravada.",
+   "Definições da RDC 67/2007 como bloco de citação."
+  ],
+  "erros": [
+   "Rodapé do SEI '/ pg. N' (wkhtmltopdf) não retirado pelo extrator e caído no meio do item 3.4 — retirado e frase reunida.",
+   "Extrator marcou o item 4.2 (negrito sublinhado) como título e o partiu em dois — voltou a parágrafo."
+  ],
+  "inconsistencias": [
+   "Grafias 'Luiz Geraldo Araújo Neto' (bloco) e 'ARAUJO' (assinatura eletrônica) — mantidas."
+  ]
+ },
+ {
+  "id": "R6-0723",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2024-GEMEC-MANIPULACAO-FENTERMINA.md",
+  "titulo_curto": "NT 6/2024 GEMEC — proibição da manipulação de fentermina",
+  "linhas": 200,
+  "temas": [
+   "assistencia-farmaceutica",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 60524,
+  "pdf_sha256": "69375156cb78e338e2134769bbd2aab19717511895d2a0e9f3f10fb50dcf016b",
+  "palavras_pdf": 1226,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator: alinha palavra a palavra o corpo extraído com os trechos do PDF e marca com ** as sequências em negrito do original (§SEI, regra 3), sem mudar palavras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_negrito.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator (não altera extração): conferência palavra a palavra entre o texto do PDF (sem as linhas que casam com padrões dados, como o rodapé '/ pg. N' do SEI e o cabeçalho e rodapé de impressão do navegador) e o Conteúdo Integral do Markdown, com ligaduras desfeitas e marcação Markdown descontada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "vigente: listada na página Notas Técnicas Vigentes da GEMEC.",
+   "fundamenta-se-em Lei nº 6.360/1976, RDC ANVISA nº 50/2014, RDC nº 204/2006 e Portaria SVS/MS nº 344/1998 (nenhuma no acervo).",
+   "Trechos de normas citados como bloco de citação."
+  ],
+  "erros": [
+   "Rodapé do SEI '/ pg. N' não retirado pelo extrator — retirado à mão e descontado na conferência."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0753",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-2-2024-GCEAF-ADALIMUMABE-BIOSSIMILAR.md",
+  "titulo_curto": "Nota Informativa 2/2024 GCEAF — substituição do adalimumabe originador pelo biossimilar",
+  "linhas": 231,
+  "temas": [
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "'por no mínimo 6 meses' e a depender da aquisição por pregão (item 1.5); sem data final",
+  "pdf_bytes": 182528,
+  "pdf_sha256": "737dec55f549388fe7444126c26ab73788bd642f425caae8c6c179473943fbab",
+  "palavras_pdf": 1825,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator: alinha palavra a palavra o corpo extraído com os trechos do PDF e marca com ** as sequências em negrito do original (§SEI, regra 3), sem mudar palavras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_negrito.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator (não altera extração): conferência palavra a palavra entre o texto do PDF (sem as linhas que casam com padrões dados, como o rodapé '/ pg. N' do SEI e o cabeçalho e rodapé de impressão do navegador) e o Conteúdo Integral do Markdown, com ligaduras desfeitas e marcação Markdown descontada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026; especie nota-tecnica com tipo_documental 'Nota Informativa'.",
+   "vigencia.situacao nao-verificada: medida temporária sem data final e sem revogação conhecida.",
+   "9 relações fundamenta-se-em, com alvo nas PRC GM/MS nº 2 e 6/2017 que estão no acervo.",
+   "Duas tabelas refeitas à mão; caracteres U+200B retirados."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0720",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2024-GEMEC-PRESCRICAO-DE-MEDICAMENTOS-POR-ENFERMEIRO.md",
+  "titulo_curto": "NT 2/2024 GEMEC — prescrição de medicamentos por enfermeiro (Lei Distrital 7.530/2024)",
+  "linhas": 232,
+  "temas": [
+   "prescricao-e-receituario",
+   "assistencia-farmaceutica",
+   "vigilancia-em-saude",
+   "etica-e-exercicio-profissional"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 179498,
+  "pdf_sha256": "c5af71413a321034c20545c86595602640fad0caed0fa3650b28b2741a76a1e3",
+  "palavras_pdf": 1925,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator: alinha palavra a palavra o corpo extraído com os trechos do PDF e marca com ** as sequências em negrito do original (§SEI, regra 3), sem mudar palavras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_negrito.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator (não altera extração): conferência palavra a palavra entre o texto do PDF (sem as linhas que casam com padrões dados, como o rodapé '/ pg. N' do SEI e o cabeçalho e rodapé de impressão do navegador) e o Conteúdo Integral do Markdown, com ligaduras desfeitas e marcação Markdown descontada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "vigente: listada na página Notas Técnicas Vigentes da GEMEC.",
+   "fundamenta-se-em Lei Distrital nº 7.530/2024, Lei nº 5.991/1973, RDC ANVISA nº 471/2021 e nº 22/2014 e Portaria SVS/MS nº 344/1998.",
+   "Linhas só de sublinhado escapadas (\\_) para não virarem régua horizontal no Markdown."
+  ],
+  "erros": [
+   "Cabeçalho e rodapé de impressão do navegador descontados na conferência; parágrafos partidos na quebra de página reunidos."
+  ],
+  "inconsistencias": [
+   "Nota datada de 19/07/2024 e assinada em 12/08/2024 — mantido e registrado."
+  ]
+ },
+ {
+  "id": "R6-0698",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-1-2024-GRSS-USO-DE-LUVAS-HIGIENIZACAO-DAS-MAOS.md",
+  "titulo_curto": "Nota Informativa 1/2024 GRSS — uso de luvas e higienização das mãos",
+  "linhas": 277,
+  "temas": [
+   "seguranca-do-paciente",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 927474,
+  "pdf_sha256": "c4616b58c3ed07c2a10cac7c8021ea17e9ad85303eb8cfd53a44878984735f66",
+  "palavras_pdf": 1940,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator: alinha palavra a palavra o corpo extraído com os trechos do PDF e marca com ** as sequências em negrito do original (§SEI, regra 3), sem mudar palavras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_negrito.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator (não altera extração): conferência palavra a palavra entre o texto do PDF (sem as linhas que casam com padrões dados, como o rodapé '/ pg. N' do SEI e o cabeçalho e rodapé de impressão do navegador) e o Conteúdo Integral do Markdown, com ligaduras desfeitas e marcação Markdown descontada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026; especie nota-tecnica com tipo_documental 'Nota Informativa'.",
+   "vigente: sem prazo declarado, publicada na página da GRSS.",
+   "relacoes []: a nota não cita ato normativo como fundamento.",
+   "3 figuras guardadas em assets/ (p001-figura-1, p003-figura-2, p003-figura-3) com o texto transcrito por leitura visual; Tabelas 1 e 2 refeitas.",
+   "Chamadas de nota sobrescritas como <sup>N</sup>."
+  ],
+  "erros": [
+   "Chamadas sobrescritas coladas à palavra no texto do PDF ('sabonete2') — marcadas com <sup> e contadas coladas na conferência."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0726",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-14-2021-CAT-COVID19-TESTE-RAPIDO-ANTIGENO-COVID-19.md",
+  "titulo_curto": "NT 14/2021 CAT-COVID19 — teste rápido de antígeno para covid-19",
+  "linhas": 263,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "apoio-diagnostico",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 250598,
+  "pdf_sha256": "40efefa51ae9bbd9080b716ca4e092fa87bf9dfa4aa1cc516dbec56789a95b33",
+  "palavras_pdf": 2927,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator: alinha palavra a palavra o corpo extraído com os trechos do PDF e marca com ** as sequências em negrito do original (§SEI, regra 3), sem mudar palavras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_negrito.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator (não altera extração): conferência palavra a palavra entre o texto do PDF (sem as linhas que casam com padrões dados, como o rodapé '/ pg. N' do SEI e o cabeçalho e rodapé de impressão do navegador) e o Conteúdo Integral do Markdown, com ligaduras desfeitas e marcação Markdown descontada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "vigencia.situacao nao-verificada (nota da covid-19 sem prazo e sem revogação expressa).",
+   "revoga: a nota substitui expressamente a NT 3/2021 - SES/SAIS/CAT-COVID19 (fora do acervo)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0727",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2021-CAT-COVID19-ANTICOAGULACAO-ESCASSEZ-HEPARINA.md",
+  "titulo_curto": "NT 5/2021 CAT-COVID19 — anticoagulação na covid-19 em cenário de escassez de heparina",
+  "linhas": 436,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "atencao-hospitalar",
+   "hematologia-e-hemoterapia",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 233923,
+  "pdf_sha256": "aeb4a835b99293bd2c76fd4f06be6ebd21151b487c131221976c8e11278ecc5c",
+  "palavras_pdf": 3787,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator: alinha palavra a palavra o corpo extraído com os trechos do PDF e marca com ** as sequências em negrito do original (§SEI, regra 3), sem mudar palavras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_negrito.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator (não altera extração): conferência palavra a palavra entre o texto do PDF (sem as linhas que casam com padrões dados, como o rodapé '/ pg. N' do SEI e o cabeçalho e rodapé de impressão do navegador) e o Conteúdo Integral do Markdown, com ligaduras desfeitas e marcação Markdown descontada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão só da R6-0727: remonta a lista de referências bibliográficas pela linha de base dos trechos do PDF (número da referência na margem esquerda), desfazendo a ligadura 'ƫ' (tti), porque o extrator misturava referências vizinhas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_refs_0727.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "vigencia.situacao nao-verificada; revoga a nota anterior do processo SEI 00060-00194291/2020-26 (item 2.4), sem número identificado.",
+   "O Protocolo de Uso de Anticoagulantes na SES-DF (2023, no acervo) é posterior e de assunto próximo, mas não cita nem revoga esta nota — só registrado no status_documental, sem relação.",
+   "Lista de referências remontada com g4_refs_0727.py; ligadura 'ƫ' desfeita como 'tti' (setting)."
+  ],
+  "erros": [
+   "Extrator misturou referências bibliográficas vizinhas — remontadas pela posição no PDF."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0742",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SEECDF-5-2020-GST-EPI-SERVIDORES-SAUDE-COVID-19.md",
+  "titulo_curto": "NT 5/2020 SEEC/GST — uso de EPI pelos servidores de saúde na covid-19",
+  "linhas": 551,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "seguranca-do-paciente"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 618219,
+  "pdf_sha256": "69b9bc2fb58c3fdaba3ec3a0ae987759b8e294b755bca57c3706249036d478a5",
+  "palavras_pdf": 3400,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   "saude-do-trabalhador — a nota trata de EPI e proteção dos servidores da saúde (saúde ocupacional); sem tema próprio na taxonomia, ficou em doencas-infecciosas-e-transmissiveis e seguranca-do-paciente."
+  ],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator: alinha palavra a palavra o corpo extraído com os trechos do PDF e marca com ** as sequências em negrito do original (§SEI, regra 3), sem mudar palavras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_negrito.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator (não altera extração): conferência palavra a palavra entre o texto do PDF (sem as linhas que casam com padrões dados, como o rodapé '/ pg. N' do SEI e o cabeçalho e rodapé de impressão do navegador) e o Conteúdo Integral do Markdown, com ligaduras desfeitas e marcação Markdown descontada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base NOTA-TECNICA-SEECDF-5-2020-GST-…, orgao_emissor governo-do-df e unidade_emissora 'SEEC/SEGEA/SUBSAUDE/DISPSS/GST' (decisão CLASSIF-ONDA6-L11 citada no pedido).",
+   "vigencia.situacao nao-verificada; revoga expressamente a NT 2/2020 SEEC/GST.",
+   "fundamenta-se-em Decretos DF nº 39.386/2018 e 40.475/2020, Portaria MS nº 188/2020 e Decreto nº 7.616/2011.",
+   "3 figuras guardadas com leitura visual; a figura 1 (baixa resolução) tem duas linhas de rodapé marcadas como [texto ilegível — …]."
+  ],
+  "erros": [
+   "Ligadura 'ơ' desfeita como 'tí' (gotículas)."
+  ],
+  "inconsistencias": [
+   "Nota datada de 27/03/2020 e assinada em 15/05/2020 — mantido.",
+   "O número que aparece no endereço do PDF (40529166) não consta do documento — registrado nas Observações."
+  ]
+ },
+ {
+  "id": "R6-0709",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2025-GEMEC-EXAMES-ANALISES-CLINICAS-FARMACIAS-DROGARIAS.md",
+  "titulo_curto": "NT 8/2025 GEMEC — exames de análises clínicas em farmácias e drogarias (RDC 978/2025)",
+  "linhas": 453,
+  "temas": [
+   "vigilancia-em-saude",
+   "assistencia-farmaceutica",
+   "apoio-diagnostico"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 137302,
+  "pdf_sha256": "17913c782fcad3140a3f4b32bdd6984f1972f9b8a32f3667f3614e62c9d07dc5",
+  "palavras_pdf": 4624,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator: alinha palavra a palavra o corpo extraído com os trechos do PDF e marca com ** as sequências em negrito do original (§SEI, regra 3), sem mudar palavras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_negrito.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina de revisão aplicada depois do extrator (não altera extração): conferência palavra a palavra entre o texto do PDF (sem as linhas que casam com padrões dados, como o rodapé '/ pg. N' do SEI e o cabeçalho e rodapé de impressão do navegador) e o Conteúdo Integral do Markdown, com ligaduras desfeitas e marcação Markdown descontada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base do lote de 14/12/2026 corrigido de 'DRAGARIAS' para 'DROGARIAS' (erro de digitação no nome daquela noite).",
+   "vigente: listada na página Notas Técnicas Vigentes da GEMEC, sem prazo declarado.",
+   "revoga a NT 5/2023 - SES/SVS/DIVISA/GEMEC (item 8.3; fora do acervo); fundamenta-se-em RDC ANVISA nº 978/2025 (alterada pela RDC 986/2025), RDC nº 44/2009, Lei nº 13.021/2014, Portaria nº 433/2024 (PBA; órgão não identificado no texto) e Lei nº 6.437/1977.",
+   "Tabela do item 7.11 (pp. 7 a 10, uma tabela com cinco faixas de título) refeita como cinco tabelas Markdown com o título em negrito; incisos nas células separados por <br>.",
+   "Trechos da RDC 978/2025 e da RDC 44/2009 (recuados no original) como bloco de citação."
+  ],
+  "erros": [
+   "Rodapé do SEI '/ pg. N' não retirado pelo extrator e caído no meio de frases (item 3.2 nº 4, 5.4, 7.7 e tabela) — retirado e frases reunidas.",
+   "Extrator partiu itens da lista do item 3.2 e uniu as alíneas c) e d) do art. 81 da RDC 44/2009 — corrigido.",
+   "Extrator desmontou a tabela do item 7.11 célula a célula — refeita."
+  ],
+  "inconsistencias": [
+   "Nota datada de 12/06/2025, mas cita a RDC nº 986, de 15/08/2025, e foi assinada de 05 a 09/09/2025.",
+   "A 'OBS:' do item 6.2 fala dos 'itens c e d do art. 70' da RDC 44/2009, mas o trecho citado é o art. 81.",
+   "Bloco de assinatura 'Diretor da Vigilância Sanitária' x assinatura eletrônica 'Diretor(a) de Vigilância Sanitária'; Gerente de Apoio à Fiscalização assina eletronicamente sem constar do bloco."
+  ]
+ },
+ {
+  "id": "R6-0756",
+  "arquivo_md": "",
+  "titulo_curto": "Nota Informativa (rubéola)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 178896,
+  "pdf_sha256": "44c7f5cf10516ffda362a36a9c54e9a948308318dc96134402b267edb587dc4f",
+  "palavras_pdf": 0,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "Fora do escopo: o PDF é a NOTA TÉCNICA Nº 34/2023-CGVDI/DPNI/SVSA/MS, do Ministério da Saúde (rubéola), apenas republicada no site da SES-DF. Pela decisão do ROADMAP (Onda 6 só documentos da SES-DF; notas do MS/ANVISA republicadas ficam fora, precedente R6-0597/R6-0599), não foi transcrita.",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Devolvida sem .md por estar fora do escopo da Onda 6."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0724",
+  "arquivo_md": "",
+  "titulo_curto": "Nota Técnica nº 10/2020 - SES/SAIS/CAT-COVID19 — diagnóstico e manejo clínico da covid-19 em pediatria",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 170226,
+  "pdf_sha256": "bbdcc9d8bee36d62738b9a530062b37ba6cbef39d47ab2274f062cd425e7012d",
+  "palavras_pdf": 0,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "Não coube com qualidade neste lote: 22 páginas e 7.220 palavras impressas pelo navegador (wkhtmltopdf) com fonte Calibri sem tabela de caracteres — 'ti', 'tí', 'fí' e 'tt' saem como 'E', ';', '>', '[', '?' e 'l' conforme o trecho (ex.: 'diagnósEco', 'diagnós;co', 'con[nuo', 'super?cies', 'Admiled' = 'Admitted'), parte só resolvível por leitura visual página a página (sobretudo nas 30 referências em inglês); além disso, tabelas A e B e de FiO2 desmontadas, listas de dois níveis fundidas e títulos de seção não reconhecidos. Recomenda-se lote próprio com conferência por leitura visual das 22 páginas.",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extração feita e diagnóstico registrado; nenhum .md gravado. Nome previsto (lote de 14/12/2026): NOTA-TECNICA-SESDF-10-2020-CAT-COVID19-MANEJO-CLINICO-COVID-19-PEDIATRIA."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0705",
+  "arquivo_md": "",
+  "titulo_curto": "Nota Técnica GRSS/DIVISA nº 01/2015",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 426206,
+  "pdf_sha256": "5594706c3ae91e6e8b39030ac5b37b6e77a7661ccb5362be1de428056c964e02",
+  "palavras_pdf": 0,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "Não coube com qualidade neste lote (tempo do grupo esgotado nas obras anteriores): 38 páginas, 9.291 palavras, PDF de 2015 gerado por PDFCreator/Ghostscript (sem o padrão do SEI, exige §WORD com ajuste), 46 imagens e 8 tabelas a refazer e conferir. Recomenda-se lote próprio.",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nenhum .md gravado. Nome previsto (lote de 14/12/2026, sigla GERIS do próprio documento): NOTA-TECNICA-SESDF-1-2015-GERIS-PREVENCAO-CONTROLE-BACTERIAS-MULTIRRESISTENTES."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0702",
+  "arquivo_md": "",
+  "titulo_curto": "Nota Técnica Conjunta nº 03/2022 (GRSS)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 1498232,
+  "pdf_sha256": "848ca6158b827868bee4255460f39c45fd8a933c256927b6da41d9beef85784a",
+  "palavras_pdf": 0,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "Não coube com qualidade neste lote (tempo do grupo esgotado nas obras anteriores): 25 páginas, 9.967 palavras, 21 imagens (1,5 MB) e glifo da fonte sem tabela de caracteres ('transmi=da' = transmitida) a resolver em todo o texto. Além disso, o documento SEI é a 'Nota Técnica N.º 3/2022 - SES/SVS/DIVEP/GECAMP' com o título 'NOTA TÉCNICA CONJUNTA Nº3/2022 - GECAMP/DIVEP, GEVITHA/DIVEP, GBM/LACEN, NVIR/LACEN, NURE/LACEN, COASIS/DASIS/RTD Infectologia, GRSS/DIVISA' (monkeypox), sem nome no lote de 14/12/2026 — sugestão: NOTA-TECNICA-SESDF-3-2022-GECAMP-MONKEYPOX-PREVENCAO-CONTROLE-SERVICOS-SAUDE. Recomenda-se lote próprio.",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nenhum .md gravado; nome sugerido no campo problemas."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ }
+]

@@ -1,0 +1,164 @@
+[
+ {
+  "id": "R6-0741",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2020-GEMEC-SUSPENSAO-RECEITAS-OUTROS-ESTADOS.md",
+  "titulo_curto": "NT 3/2020 GEMEC — suspensão do visto de receitas de outros estados (COVID-19)",
+  "linhas": 140,
+  "temas": [
+   "prescricao-e-receituario",
+   "vigilancia-em-saude",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "90 dias, prorrogáveis, sem data de início expressa",
+  "pdf_bytes": 131469,
+  "pdf_sha256": "cb9fa0f957f92c7decfa74ae9cb7674e56735826c784286157321af941bedf47",
+  "palavras_pdf": 436,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença; 6 linhas de impressão do navegador descontadas do PDF.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extraída com ferramentas/onda6_sei.py, sem cópia ajustada; status Conversão Completa (4 imagens do PDF são brasão, selos de assinatura e QR code, sem marcador).",
+   "vigencia.situacao nao-verificada: a suspensão vale 90 dias prorrogáveis, sem data de início da contagem; não foi procurado ato de prorrogação ou encerramento (provável exaurimento).",
+   "relacoes: []. A Circular n.º 18/2020 - SES/SVS/DIVISA/GEMEC, citada num considerando, não entrou como fundamenta-se-em (nota técnica não leva esse tipo, CONCEITOS.md §5); também não se usou complementa/complementado-por (v1.21): é a nota que se declara complementar à circular, e a circular não está no acervo; a menção ficou no status_documental."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Cargo escrito 'Gerente de Medicamento e Correlatos' no bloco de nome e 'Gerente de Medicamentos e Correlatos' na assinatura eletrônica; mantido como no original.",
+   "'a Circular' sem crase no original; mantido."
+  ]
+ },
+ {
+  "id": "R6-0725",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-12-2021-CAT-COVID19-URGENCIAS-SINTOMATICOS-RESPIRATORIOS-APS.md",
+  "titulo_curto": "NT 12/2021 CAT-COVID19 — urgências dos sintomáticos respiratórios na APS (versão 2)",
+  "linhas": 455,
+  "temas": [
+   "urgencia-e-emergencia",
+   "atencao-primaria-a-saude",
+   "doencas-infecciosas-e-transmissiveis",
+   "classificacao-de-risco"
+  ],
+  "vigencia_fim_declarada": "até novas normativas SAIS e SES que a suplantem ou atualizem (item 7)",
+  "pdf_bytes": 2082751,
+  "pdf_sha256": "08c112d73593a45f5bc78c7032afb7fe7d815ff11546d0f3994d869db74fb66f",
+  "palavras_pdf": 3877,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença; 21 linhas de impressão do Chrome descontadas; texto das 5 figuras fora da conferência (leitura visual).",
+  "figuras_guardadas": 5,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extraída com ferramentas/onda6_sei.py, sem cópia ajustada, e corrigida à mão (legendas dos fluxogramas, Quadro 1 refeito em duas colunas, subitens, nomes colados, assinatura e endereço de conferência partidos, títulos D11, asteriscos escapados).",
+   "relacoes: revoga a primeira versão da nota (documento SEI nº 46729650), com alvo null (não está no acervo).",
+   "A nota cita as 'Diretrizes de Apoio Clínico e Organizacional para a APS' (NT 1/2020 COAPS, R6-0616, transcrita neste lote); não há tipo de relação para simples citação, por isso não foi gravada relação.",
+   "Fluxograma 1 é a mesma imagem do Apêndice I da R6-0616."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Legenda 'Fluxograma 1 (Classificação de Risco…' sem o parêntese de fechamento; numeração '8. Taquipneia' depois do item 3 na coluna das crianças do Quadro 1; 'VERSÃO 2 (Junho de 2021)' no assunto e data da nota de 08/07/2021; 'Nota Técnica N º 5/2021 - SES/SAIS/CAT-COVID-19' com sigla diferente do cabeçalho. Tudo mantido como no original."
+  ]
+ },
+ {
+  "id": "R6-0700",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/ALERTA-SESDF-1-2023-GRSS-CANDIDA-AURIS.md",
+  "titulo_curto": "Alerta 1/2023 GRSS — Candida auris",
+  "linhas": 326,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "seguranca-do-paciente",
+   "vigilancia-em-saude",
+   "apoio-diagnostico"
+  ],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 1620177,
+  "pdf_sha256": "e8a1748c4abd1c5bcda4dc4802e2ea931567f1321c4dd9616c9fb99acc436575",
+  "palavras_pdf": 2456,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença; 48 linhas de cabeçalho e rodapé descontadas; texto das 3 figuras fora da conferência (leitura visual).",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Extraída com ferramentas/onda6_word.py, sem cópia ajustada, e corrigida à mão (título da seção de laboratórios, itens 1 a 9 como ####, 9 linhas partidas unidas, subitens ✓ e ➢ no segundo nível, notas do Quadro 3 separadas, 14 asteriscos escapados).",
+   "especie: outro (alerta); vigencia vigente desde 2023-08-09, sem prazo declarado; relacoes: [].",
+   "Figuras guardadas como recortes da página em 200 dpi (fluxo e Quadros 1 e 2 são várias imagens JPEG lado a lado ou empilhadas no PDF).",
+   "Telefones e e-mails do texto são contatos institucionais do LACEN-DF e da GRSS (um deles do Gmail), mantidos; nenhum dado pessoal."
+  ],
+  "erros": [
+   "ferramentas/onda6_word.py guardou 7 das 8 imagens do PDF: a primeira caixa do fluxo de encaminhamento ficou abaixo do seu limite de tamanho. Contornado com recortes da página; o extrator não foi alterado."
+  ],
+  "inconsistencias": [
+   "O título interno do arquivo Word (metadado do PDF) termina em 'MINUTA', mas o texto não tem marca de minuta e foi publicado no site; registrado no status_documental.",
+   "O campo de autor dos metadados do PDF é um número; não reproduzido."
+  ]
+ },
+ {
+  "id": "R6-0616",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2020-COAPS-COVID-19-APS-VERSAO-4.md",
+  "titulo_curto": "NT 1/2020 COAPS — Diretrizes de apoio clínico e organizacional para a APS na COVID-19 (versão 4)",
+  "linhas": 1592,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "doencas-infecciosas-e-transmissiveis",
+   "telessaude",
+   "urgencia-e-emergencia"
+  ],
+  "vigencia_fim_declarada": "até nova versão ou normativas SAIS e SES posteriores que a suplantem ou atualizem (item 6)",
+  "pdf_bytes": 1574351,
+  "pdf_sha256": "6ba064e479e9b98429780f3dddf6f00554ac644dc61a2d23c20b5fc5da722a38",
+  "palavras_pdf": 27160,
+  "faltando": 91,
+  "sobrando": 45,
+  "explicacao_diferencas": "Todas as 45 palavras sobrando são a soma de duas ou três partes faltando: palavras partidas pela largura da coluna e unidas (MODERADOS, CONTINGÊNCIA, NOTIFICADORAS, Teleatendimento etc.), endereços partidos e unidos (dez '2020' de '202'+'0' no Quadro 1 e endereços das referências) e chamadas de nota sobrescritas coladas à palavra (usuário², respiratório⁷, 2020-12¹ etc.). Rodapés (123 linhas) e o texto invisível 'ORI' do Apêndice V descontados do PDF; âncoras e cabeçalho do sumário D3 e texto das 5 figuras fora da conferência.",
+  "figuras_guardadas": 5,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   "saude-do-trabalhador — a nota trata de testagem e afastamento de servidores, do Comitê de monitoramento à saúde dos servidores e traz o Apêndice XVI (relatório e orientações para retorno ao trabalho); sem tema próprio na taxonomia, ficou só nos temas assistenciais"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "U+200B (espaço de largura zero que o Google Docs põe em cada troca de estilo, inclusive no meio da palavra) passa a ser apagado em vez de virar espaço (linha 152 da cópia)",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/onda6_word_g1_zwsp.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Extraída com a cópia ajustada onda6_word_g1_zwsp.py e remontada à mão em grande parte: sumário D3 com âncoras, Quadro 1 unido (partido entre páginas), títulos partidos unidos, rótulos do item 4.3 como ######, níveis de lista, referências refeitas do PDF uma por parágrafo, Apêndices IV, VIII e XV remontados, tabelas dos Apêndices II, III, V, VI, VII, IX, XI e XIII corrigidas.",
+   "Temas limitados a quatro (APS, doenças infecciosas, telessaúde, urgência, com subtema condutas-assistenciais-em-urgencia); vigilancia-em-saude também caberia (notificação, Quadro 7).",
+   "vigencia nao-verificada (nota da COVID-19 sem prazo e sem revogação expressa); data_publicacao = data da versão (03/09/2020), porque o PDF (Google Docs) não traz data de publicação nem assinatura.",
+   "relacoes: []. Nenhuma versão anterior desta nota está no acervo e o texto não revoga expressamente a versão 3. A NT 12/2021 CAT-COVID19 (R6-0725) cita estas Diretrizes, sem tipo de relação aplicável.",
+   "As 5 figuras foram transcritas por leitura visual: Figura 1 (escalonamento de O2) em lista; Apêndice I (fluxograma em raias) em tabela de elementos com Ref. editorial F01–F29; formulários de referência e contrarreferência (Apêndice XII, em branco) em lista de campos; quadro da cadeia de óbitos (Apêndice XIV) em tabela. Nenhuma pendência para a Trilha I.",
+   "Nenhum dado pessoal: formulários dos Apêndices VIII, XII e XVI em branco; telefones citados são institucionais (192, 193, 197).",
+   "Texto 'ORI' preto sobre fundo preto no título do quadro do Apêndice V (invisível na página) não foi transcrito e foi descontado da conferência."
+  ],
+  "erros": [
+   "ferramentas/onda6_word.py transforma U+200B em espaço; em PDF do Google Docs isso parte palavras no meio ('d e modo', 't odos'). Corrigido na cópia ajustada (ver ajustes_extrator); sugere-se levar o ajuste ao extrator do repositório.",
+   "O extrator misturou as referências (páginas 31 a 36) e juntou num só parágrafo os títulos de apêndice do sumário e títulos de apêndice com o título do quadro seguinte (Apêndices IV, VIII, X, XVI); corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Capa 'Nota Técnica Nº 01/2020 SES/SAIS/COAPS' e rodapé/item 1 'COAPS/SAIS/SES'.",
+   "Sumário sem o item 4.3.1.",
+   "Remissões que não conferem com a numeração: 'tópicos 4.4, 5.1, 5.2.8', 'vide seção 5.7' (Quadro 5), 'APÊNDICE I - Tipos Recomendados de EPI' (é o II), 'APÊNDICE VII Cuidados domésticos' (é o IX), 'vide APÊNDICE XI' para o SVO (é o XIV), 'fluxograma 2' no Apêndice IV.",
+   "Prazos de isolamento de 10 dias (itens 5.3.1 e Quadro 5) e de 14 dias (Quadro 8, atestado e contatos) em trechos diferentes.",
+   "Quadro 3: 'ou II.Cianose central' (II repetido) na coluna dos adultos e '.Saturação' sem o VII na coluna das crianças.",
+   "Referências: 'argo' e 'normava' (ligadura 'ti' ausente no próprio PDF), 'Conselho Federal de Medicina. RESOLUÇÃO COFEN Nº 634/2020', '<<http' e '<://www.uptodate'.",
+   "Item 8: 'Comunidade/ESCSComunidadedade/ESCS'."
+  ]
+ }
+]

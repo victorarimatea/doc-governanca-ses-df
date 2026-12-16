@@ -1,0 +1,12 @@
+--- ferramentas/onda6_sei.py
++++ grupo3/onda6_sei_g3_lig_ti.py
+@@ -51,7 +51,8 @@
+ 
+ NUM = re.compile(r'^(\d+(?:\.\d+)*\.)\s')
+ # ligaduras sem caractere próprio na fonte do SEI (v1.66.0, EXTRATOR-ONDA6-L2)
+-LIGADURAS = str.maketrans({'Ɵ': 'ti', 'Ʃ': 'tt', 'İ': 'fí', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl'})
++# (grupo 3, lote 2026-12-16) a fonte Calibri de alguns PDFs do SEI grava a ligadura 'tí' como 'ơ' (U+01A1): 'Anơgeno' = Antígeno, 'ơpica' = típica
++LIGADURAS = str.maketrans({'ơ': 'tí', 'Ɵ': 'ti', 'Ʃ': 'tt', 'İ': 'fí', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl'})
+ # marcadores de lista escritos como caractere (v1.66.0)
+ MARC1 = re.compile('^[•●▪■❖➢✓►\uf0b7\uf0a7\uf0d8\uf0fc\uf076\uf0d7\uf0a8]\\s*')
+ MARC2 = re.compile('^[◦○]\\s*')

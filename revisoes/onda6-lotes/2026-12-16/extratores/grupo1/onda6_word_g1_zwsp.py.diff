@@ -1,0 +1,21 @@
+--- ferramentas/onda6_word.py
++++ grupo1/onda6_word_g1_zwsp.py
+@@ -57,6 +57,9 @@
+   várias páginas (logotipos) são guardadas no formato original; as demais ficam de fora;
+ - páginas com muitos traços vetoriais fora de tabelas (possível fluxograma desenhado) são
+   apontadas no relatório para recorte e leitura visual;
++- (cópia do grupo 1, lote de 16/12/2026) o espaço de largura zero U+200B é apagado em vez de virar
++  espaço (no Google Docs ele marca a troca de estilo, inclusive no meio da palavra: "d\u200be modo",
++  "comorbidades\u200b."); os espaços reais vêm do próprio texto ou da distância entre trechos.
+ - (v1.64.0) espaço de largura zero U+200B (PDFs do Google Docs) e espaço U+F020 da fonte
+   Symbol viram espaço; marcador no começo da linha das fontes Symbol/Wingdings (U+F0B7,
+   U+F0A7, U+F0D8, U+F0FC, U+F076, U+F0D7, U+F0A8) ou •, ●, ▪ vira "- " e o "o" de segundo
+@@ -146,7 +149,7 @@
+             if prev is not None and s['bbox'][0] - prev['bbox'][2] > 1.2 and not txt.endswith(' ') and not t.startswith(' '):
+                 txt += ' '
+             txt += t; prev = s
+-        txt = re.sub(r'\s+', ' ', txt.replace('\xa0', ' ').replace('\u200b', ' ').replace('\uf020', ' ')).strip()
++        txt = re.sub(r'\s+', ' ', txt.replace('\xa0', ' ').replace('\u200b', '').replace('\uf020', ' ')).strip()  # g1 (16/12/2026): U+200B some sem virar espaço
+         # marcadores das fontes Symbol/Wingdings e "o" de segundo nível em Courier viram item de lista (v1.64.0)
+         txt = txt.translate(LIGADURAS)
+         txt = re.sub(r'^[\uf0b7\uf0a7\uf0d8\uf0fc\uf076\uf0d7\uf0a8•●▪■❖➢✓►]\s*', '- ', txt)

@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-14 (revisão semanal: três resoluções do CFM novas, a IN SES-DF 01/2023 e a Portaria SES-DF 513/2022 refeitas pelo DODF, vigência da Res. CFM 2.381 e 2.418/2024, da PRC 2 e da NT 3/2023 GEQUALI)
-**Total de arquivos:** 682 (637 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-16 (Onda 6: 43 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 725 (680 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -269,7 +269,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (455 documentos)
+## 10-protocolos-e-notas-tecnicas/ (498 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -730,6 +730,49 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `NOTA-TECNICA-SESDF-8-2024-GRF-VACINA-DENGUE-ATENUADA-INCORPORACAO.md` | NT 8/2024 GRF — incorporação da vacina dengue (atenuada) no SUS | ~527 |
 | `NOTA-TECNICA-SESDF-SN-2025-GEVITHA-VIGILANCIA-SENTINELA-SINDROME-GRIPAL.md` | Nota Técnica (sem número) GEVITHA, jan. 2025 — vigilância sentinela da síndrome gripal no DF | ~555 |
 | `PARECER-TECNICO-SEEDF-3-2019-SUBEB-ENCAMINHAMENTO-ESTUDANTES-SAUDE-MENTAL-APRENDIZAGEM.md` | Parecer Técnico 3/2019 SEE/SUBEB — encaminhamento de estudantes com demandas de saúde mental ou de aprendizagem | ~260 |
+| `ALERTA-SESDF-1-2023-GRSS-CANDIDA-AURIS.md` | Alerta 1/2023 GRSS — Candida auris | ~326 |
+| `INFORMATIVO-SESDF-SN-2020-GECAMP-INFORME-EPIDEMIOLOGICO-CORONAVIRUS-2019-NCOV.md` | Informativo GECAMP de 28/01/2020 — informe epidemiológico do coronavírus (2019-nCoV) | ~164 |
+| `NOTA-INFORMATIVA-SESDF-1-2024-GRSS-USO-DE-LUVAS-HIGIENIZACAO-DAS-MAOS.md` | Nota Informativa 1/2024 GRSS — uso de luvas e higienização das mãos | ~277 |
+| `NOTA-INFORMATIVA-SESDF-2-2024-GCEAF-ADALIMUMABE-BIOSSIMILAR.md` | Nota Informativa 2/2024 GCEAF — substituição do adalimumabe originador pelo biossimilar | ~231 |
+| `NOTA-INFORMATIVA-SESDF-SN-2020-COAPS-RETOMADA-ATIVIDADES-COLETIVAS-PRIVADOS-DE-LIBERDADE.md` | Nota Informativa COAPS (2020) — retomada de atividades coletivas para a população privada de liberdade | ~245 |
+| `NOTA-TECNICA-SEECDF-5-2020-GST-EPI-SERVIDORES-SAUDE-COVID-19.md` | NT 5/2020 SEEC/GST — uso de EPI pelos servidores de saúde na covid-19 | ~551 |
+| `NOTA-TECNICA-SESDF-1-2017-GRSS-CDL-FISTULA-ARTERIOVENOSA-HEMODIALISE.md` | NT 01/2017 GRSS/DIVISA (atualizada em 2019) — instalação de CDL e confecção de FAV para hemodiálise | ~144 |
+| `NOTA-TECNICA-SESDF-1-2018-GRSS-GERENCIAMENTO-USO-DE-ANTIMICROBIANOS.md` | NT 01/2018 GRSS/DIVISA — gerenciamento do uso de antimicrobianos em serviços de saúde | ~373 |
+| `NOTA-TECNICA-SESDF-1-2020-COAPS-COVID-19-APS-VERSAO-4.md` | NT 1/2020 COAPS — Diretrizes de apoio clínico e organizacional para a APS na COVID-19 (versão 4) | ~1592 |
+| `NOTA-TECNICA-SESDF-1-2020-GCCRC-CICLO-GRAVIDICO-PUERPERAL-COVID-19.md` | NT GCCRC 01/2020 — ciclo gravídico-puerperal e patologias ginecológicas no contexto da COVID-19 | ~488 |
+| `NOTA-TECNICA-SESDF-1-2021-CAT-COVID19-VACINACAO-PACIENTES-INTERNACAO-HOSPITALAR.md` | Nota Técnica nº 1/2021 - SES/SAIS/CAT-COVID19 — vacinação contra SARS-CoV-2: contraindicações, precauções e pacientes internados | ~230 |
+| `NOTA-TECNICA-SESDF-1-2022-CMSISS-ENCAMINHAMENTO-CEPAS-INVESTIGACAO-SURTOS.md` | NT 01/2022 CMSISS/DIVISA — encaminhamento de cepas à Sub-Rede de Resistência Microbiana e investigação de surtos | ~739 |
+| `NOTA-TECNICA-SESDF-1-2023-GEMEC-ETIQUETAS-AUTOADESIVAS-RECEITUARIOS.md` | NT 1/2023 GEMEC — etiquetas autoadesivas em receituários | ~183 |
+| `NOTA-TECNICA-SESDF-10-2020-COASIS-ENCAMINHAMENTO-AMBULATORIOS-EGRESSOS-COVID-19.md` | NT 10/2020 COASIS — encaminhamento de egressos de internação por COVID-19 aos ambulatórios especializados | ~263 |
+| `NOTA-TECNICA-SESDF-10-2021-GESSF-ENCAMINHAMENTO-REABILITACAO-PULMONAR.md` | NT 10/2021 GESSF — critérios de encaminhamento para a Reabilitação Pulmonar (com fluxograma) | ~283 |
+| `NOTA-TECNICA-SESDF-11-2024-GVDT-VIGILANCIA-FEBRE-DO-OROPOUCHE.md` | NT 11/2024 GVDT — vigilância da febre do Oropouche no DF | ~383 |
+| `NOTA-TECNICA-SESDF-11-2025-GEMEC-PRESCRICAO-POR-MEIO-ELETRONICO.md` | NT 11/2025 GEMEC — prescrição emitida por meio eletrônico | ~272 |
+| `NOTA-TECNICA-SESDF-12-2021-CAT-COVID19-URGENCIAS-SINTOMATICOS-RESPIRATORIOS-APS.md` | NT 12/2021 CAT-COVID19 — urgências dos sintomáticos respiratórios na APS (versão 2) | ~455 |
+| `NOTA-TECNICA-SESDF-13-2020-GEMEC-MASCARAS-DE-TECIDO-FARMACIAS.md` | NT 13/2020 GEMEC — venda de máscaras de tecido em farmácias e drogarias (covid-19) | ~159 |
+| `NOTA-TECNICA-SESDF-13-2023-GESCIR-ENCAMINHAMENTO-CIRURGIAS-ARTERIAIS.md` | Nota Técnica nº 13 (SAIS) - SES/SAIS/CATES/DUAEC/GESCIR — critérios de encaminhamento para cirurgias arteriais | ~327 |
+| `NOTA-TECNICA-SESDF-14-2021-CAT-COVID19-TESTE-RAPIDO-ANTIGENO-COVID-19.md` | NT 14/2021 CAT-COVID19 — teste rápido de antígeno para covid-19 | ~263 |
+| `NOTA-TECNICA-SESDF-2-2020-CATCP-LESOES-DE-PELE-APS-PANDEMIA-COVID-19.md` | Nota Técnica nº 2/2020 - SES/SAIS/COASIS/DIENF/CATCP — tratamento de lesões de pele na APS durante a pandemia de COVID-19 | ~218 |
+| `NOTA-TECNICA-SESDF-2-2020-GEMEC-DISPENSACAO-PRODUTOS-CANABIDIOL.md` | Nota Técnica nº 2/2020 - SES/SVS/DIVISA/GEMEC — dispensação de produtos derivados do canabidiol | ~148 |
+| `NOTA-TECNICA-SESDF-2-2021-CAT-COVID19-DISTRIBUICAO-PACIENTES-SG-E-SRAG.md` | NT 2/2021 CAT-COVID19 — distribuição de pacientes com SG e SRAG nas unidades da SES-DF | ~629 |
+| `NOTA-TECNICA-SESDF-2-2023-GEMEC-BALANCOS-BSPO-BMPO-CONTROLE-ESPECIAL.md` | Nota Técnica nº 2/2023 - SES/SVS/DIVISA/GEMEC — balanços BSPO e BMPO de substâncias e medicamentos sob controle especial | ~156 |
+| `NOTA-TECNICA-SESDF-2-2023-GRSS-NOTIFICACAO-FARMACOVIGILANCIA-VIGIMED.md` | NT 2/2023 GRSS — notificação de eventos adversos de farmacovigilância no VigiMed | ~301 |
+| `NOTA-TECNICA-SESDF-2-2024-GEMEC-PRESCRICAO-DE-MEDICAMENTOS-POR-ENFERMEIRO.md` | NT 2/2024 GEMEC — prescrição de medicamentos por enfermeiro (Lei Distrital 7.530/2024) | ~232 |
+| `NOTA-TECNICA-SESDF-2-2025-GEMEC-DISTRIBUICAO-NOTIFICACOES-DE-RECEITA.md` | Nota Técnica nº 2/2025 - SES/SVS/DIVISA/GEMEC — distribuição das Notificações de Receita A, B, B2 e C2 | ~361 |
+| `NOTA-TECNICA-SESDF-3-2020-GEMEC-SUSPENSAO-RECEITAS-OUTROS-ESTADOS.md` | NT 3/2020 GEMEC — suspensão do visto de receitas de outros estados (COVID-19) | ~140 |
+| `NOTA-TECNICA-SESDF-3-2024-GEMEC-MANIPULACAO-FORMULAS-ISENTAS-PRESCRICAO.md` | NT 3/2024 GEMEC — manipulação de fórmulas magistrais isentas de prescrição | ~186 |
+| `NOTA-TECNICA-SESDF-3-2025-GEMEC-VALIDADE-NACIONAL-PRESCRICOES-CONTROLE-ESPECIAL.md` | Nota Técnica nº 3/2025 - SES/SVS/DIVISA/GEMEC — validade nacional das prescrições de medicamentos sob controle especial | ~187 |
+| `NOTA-TECNICA-SESDF-4-2020-GASF-RETOMADA-ATIVIDADES-COLETIVAS-APS-COVID-19.md` | Nota Técnica N.º 4/2020 - SES/SAIS/COAPS/DESF/GASF — retomada das atividades coletivas na APS na pandemia de COVID-19 | ~397 |
+| `NOTA-TECNICA-SESDF-4-2024-GEMEC-TRANSFORMACAO-ADEQUACAO-DOSE-FARMACIAS-MANIPULACAO.md` | NT 4/2024 GEMEC — transformação/adequação de dose em farmácias com manipulação | ~163 |
+| `NOTA-TECNICA-SESDF-4-2025-GEMEC-SISTEMA-NACIONAL-CONTROLE-RECEITUARIOS.md` | NT 4/2025 GEMEC — Sistema Nacional de Controle de Receituários (SNCR) | ~252 |
+| `NOTA-TECNICA-SESDF-5-2021-CAT-COVID19-ANTICOAGULACAO-ESCASSEZ-HEPARINA.md` | NT 5/2021 CAT-COVID19 — anticoagulação na covid-19 em cenário de escassez de heparina | ~436 |
+| `NOTA-TECNICA-SESDF-6-2021-CAT-COVID19-DESOSPITALIZACAO-SEGURA-COVID-19.md` | Nota Técnica N.º 6/2021 - SES/SAIS/CAT-COVID19 — desospitalização segura do paciente com COVID-19 | ~466 |
+| `NOTA-TECNICA-SESDF-6-2024-GEMEC-MANIPULACAO-FENTERMINA.md` | NT 6/2024 GEMEC — proibição da manipulação de fentermina | ~200 |
+| `NOTA-TECNICA-SESDF-6-2024-GEPI-AIH-CID-DOENCAS-NOTIFICACAO-COMPULSORIA.md` | Nota Técnica N.º 6/2024 - SES/SUPLANS/CCONS/DICS/GEPI — avaliação das AIH com CID de doenças de notificação compulsória | ~470 |
+| `NOTA-TECNICA-SESDF-7-2020-GESTI-FLUXO-CUIDADOS-PALIATIVOS-COVID-19.md` | Nota Técnica nº 7/2020 - SES/SAIS/CATES/DSINT/GESTI — fluxo de cuidados paliativos com suspeita ou confirmação de COVID-19 | ~225 |
+| `NOTA-TECNICA-SESDF-7-2020-GEVITHA-CONCLUSAO-CASO-SRAG-HOSPITALIZADO.md` | Nota Técnica N.º 7/2020 - SES/SVS/DIVEP/GEVITHA — conclusão de caso de SRAG hospitalizado (SIVEP-Gripe 27/07/2020) | ~256 |
+| `NOTA-TECNICA-SESDF-8-2019-GEMEC-INTERCAMBIALIDADE-REFERENCIA-GENERICOS-SIMILARES.md` | NT 8/2019 GEMEC — intercambialidade entre medicamentos de referência, genéricos e similares | ~177 |
+| `NOTA-TECNICA-SESDF-8-2020-CAT-COVID19-SEDOANALGESIA-ESCASSEZ-MEDICAMENTOS.md` | NT 8/2020 CAT-COVID19 — sedoanalgesia na escassez de medicamentos (COVID-19) | ~269 |
+| `NOTA-TECNICA-SESDF-8-2025-GEMEC-EXAMES-ANALISES-CLINICAS-FARMACIAS-DROGARIAS.md` | NT 8/2025 GEMEC — exames de análises clínicas em farmácias e drogarias (RDC 978/2025) | ~453 |
 
 ---
 
