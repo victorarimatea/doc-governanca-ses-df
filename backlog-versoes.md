@@ -2,6 +2,29 @@
 
 ---
 
+## v1.84.0 — 2026-12-16
+
+**Tipo de alteração:** taxonomia v2.4 — tema novo B31 Saúde do trabalhador e revisão da classificação (regra 9)
+**Autorizado por:** victorarimatea, na conversa de 16/12/2026 ("Pode aprovar o tema Saúde do Trabalhador"), sobre a proposta dos itens TEMAS-ONDA6-L10 e TEMAS-ONDA6-L11 da caixa de decisões; `AUTONOMIA.md` §3 (tema novo só com o Victor) e §1 (classificação nos temas existentes)
+**Status:** ativo
+**Exposição de motivos:** a proposta "Saúde do trabalhador" chegou a cinco documentos nos lotes de 12 e 16/12/2026 (R6-0031, R6-0630, R6-0631, R6-0616 e R6-0742) e estava reservada ao Victor na caixa de decisões. Ele aprovou só este tema; as demais propostas dos dois itens (Atenção às pessoas em situação de violência, Saúde dos povos indígenas e Promoção da saúde) seguem na caixa.
+
+### Alterações
+- `taxonomia-temas.yml` (v2.4) e `TAXONOMIA.md`: B31 Saúde do trabalhador (`saude-do-trabalhador`) no eixo B; proposta retirada de "Propostas em aberto"; duas linhas no histórico (aprovação e revisão).
+- Revisão da classificação (regra 9): tema novo como principal em quatro documentos, sem retirar nenhum tema — `MANUAL-SESDF-2026-ENFERMAGEM-DO-TRABALHO` (R6-0031), `NOTA-TECNICA-SESDF-1-2019-DISAT-ACIDENTE-TRABALHO-MATERIAL-BIOLOGICO` (R6-0630), `NOTA-TECNICA-SESDF-1-2025-CEREST-INFLUENZA-AVIARIA-TRABALHADORES` (R6-0631) e `NOTA-TECNICA-SEECDF-5-2020-GST-EPI-SERVIDORES-SAUDE-COVID-19` (R6-0742). A NT 1/2020 COAPS (R6-0616) fica sem mudança pelo limite de quatro temas. Os documentos não mudam de versão (campo analítico).
+- Distribuição: B31 com 4 como tema principal e 4 no total; como tema principal, B5 de 16 a 15, B20 de 14 a 13, B26 de 34 a 33 e D4 de 11 a 10; totais por tema sem mudança.
+- `README.md` (v2.4, 56 temas); orientação aos agentes em `ferramentas/ONDA6-INSTRUCOES-AGENTE.md` (a NT 1/2020 GRSS de EPI, R6-0740, ainda na fila, entra com o tema na transcrição).
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Sem transcrição nova (só o campo `temas` de quatro documentos).
+2. YAML lido sem erro nos 704 arquivos com cabeçalho; `temas` só da taxonomia v2.4 (56 slugs), no máximo quatro; subtemas dentro dos temas do documento.
+3. Totais sem mudança: 680 documentos no `INDICE.md`; `python3 ferramentas/hierarquia.py`: 681.
+4. Nenhum arquivo apagado (`git diff --diff-filter=D` vazio).
+5. Esta entrada.
+
+### Pendências
+- Caixa de decisões: itens TEMAS-ONDA6-L10 e TEMAS-ONDA6-L11 atualizados para as propostas que restam.
+
 ## v1.83.0 — 2026-12-16
 
 **Tipo de alteração:** Onda 6 — décimo primeiro lote (43 notas técnicas, notas informativas, um alerta e um informativo, lote 4)
