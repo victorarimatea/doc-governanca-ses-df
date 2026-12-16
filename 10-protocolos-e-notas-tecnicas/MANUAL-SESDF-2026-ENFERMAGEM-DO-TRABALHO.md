@@ -12,7 +12,7 @@ arquivo_original: "MANUAL-SESDF-2026-ENFERMAGEM-DO-TRABALHO.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/manual-de-enfermagem-do-trabalho-da-ses-df-1-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.1"
-temas: [etica-e-exercicio-profissional, vigilancia-em-saude]
+temas: [saude-do-trabalhador, etica-e-exercicio-profissional, vigilancia-em-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 especie: manual

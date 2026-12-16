@@ -1,5 +1,5 @@
-versao: '2.3'
-data: '2026-12-10'
+versao: '2.4'
+data: '2026-12-16'
 aprovada_por: victorarimatea
 eixos:
   - codigo: A
@@ -176,6 +176,10 @@ eixos:
         slug: imunizacao-e-vacinacao
         nome: Imunização e vacinação
         descricao: Vacinas, calendário e estratégias de vacinação, salas e serviços de vacinação; a vigilância das doenças fica em B5
+      - codigo: B31
+        slug: saude-do-trabalhador
+        nome: Saúde do trabalhador
+        descricao: 'Saúde e segurança dos trabalhadores, inclusive os da saúde: vigilância em saúde do trabalhador, acidentes de trabalho, exposição a riscos biológicos, equipamentos de proteção individual, afastamento e retorno ao trabalho e enfermagem do trabalho'
   - codigo: C
     nome: Acesso e fluxo de pacientes
     temas:

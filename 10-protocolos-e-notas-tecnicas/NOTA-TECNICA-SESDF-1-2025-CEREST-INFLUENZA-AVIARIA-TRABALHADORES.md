@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-1-2025-CEREST-INFLUENZA-AVIARIA-TRABALHADO
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/85653252-d802-e6b5-b5b5-af54ce105362"
 data_transcricao: "2026-12-12"
 versao_transcricao: "1.0"
-temas: [vigilancia-em-saude, doencas-infecciosas-e-transmissiveis]
+temas: [saude-do-trabalhador, vigilancia-em-saude, doencas-infecciosas-e-transmissiveis]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SVS/DISAT/CEREST"

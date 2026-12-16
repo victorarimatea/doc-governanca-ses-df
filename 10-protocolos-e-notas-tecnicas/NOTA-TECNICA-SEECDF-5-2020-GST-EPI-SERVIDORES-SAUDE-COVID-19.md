@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SEECDF-5-2020-GST-EPI-SERVIDORES-SAUDE-COVID-19.
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/85026/Nota_Tecnica_40529166_SEI_GDF___Nota_Tecnica.pdf"
 data_transcricao: "2026-12-16"
 versao_transcricao: "1.0"
-temas: [doencas-infecciosas-e-transmissiveis, seguranca-do-paciente]
+temas: [saude-do-trabalhador, doencas-infecciosas-e-transmissiveis, seguranca-do-paciente]
 esfera: distrital
 orgao_emissor: governo-do-df
 unidade_emissora: "SEEC/SEGEA/SUBSAUDE/DISPSS/GST"

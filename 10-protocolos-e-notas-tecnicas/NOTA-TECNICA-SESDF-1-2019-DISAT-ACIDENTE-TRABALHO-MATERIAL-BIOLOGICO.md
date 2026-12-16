@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-1-2019-DISAT-ACIDENTE-TRABALHO-MATERIAL-BI
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/7e238235-a6fe-e2ba-e6bc-bbf3aa9e5f86"
 data_transcricao: "2026-12-12"
 versao_transcricao: "1.0"
-temas: [ist-hiv-e-hepatites-virais, vigilancia-em-saude, urgencia-e-emergencia]
+temas: [saude-do-trabalhador, ist-hiv-e-hepatites-virais, vigilancia-em-saude, urgencia-e-emergencia]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
 orgao_emissor: sesdf-unidade
