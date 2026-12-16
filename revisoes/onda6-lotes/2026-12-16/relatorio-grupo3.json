@@ -1,0 +1,180 @@
+[
+ {
+  "id": "R6-0736",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-10-2020-COASIS-ENCAMINHAMENTO-AMBULATORIOS-EGRESSOS-COVID-19.md",
+  "titulo_curto": "NT 10/2020 COASIS — encaminhamento de egressos de internação por COVID-19 aos ambulatórios especializados",
+  "linhas": 263,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "doencas-infecciosas-e-transmissiveis",
+   "reabilitacao-e-fisioterapia"
+  ],
+  "vigencia_fim_declarada": "enquanto perdurar a pandemia por COVID-19 (item 4; sem data)",
+  "pdf_bytes": 275856,
+  "pdf_sha256": "b37044eea84402d6102e35c0a72e58b4b23a225dda30422b688ec6bed66fc562",
+  "palavras_pdf": 1787,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Script auxiliar aplicado depois do extrator: alinha caractere a caractere o corpo com o PDF para marcar com ** o negrito do original, dar o nível dos itens de lista pela posição horizontal no PDF e escapar o asterisco literal, sem mudar palavras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_negrito_niveis.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026 (segue a regra: nº, ano, última sigla COASIS).",
+   "vigencia.situacao nao-verificada: validade 'pelo tempo que perdurar a pandemia', sem data e sem revogação expressa (regra do pedido para notas da COVID-19).",
+   "Títulos 1 a 7 com ### e 3.1 a 3.7 com #### marcados à mão (o extrator não reconheceu o negrito como título); nos itens 3.3 e 3.5 o título inclui o trecho não negrito da mesma linha.",
+   "Quadro 1 (tabela HTML partida entre as páginas 2 e 3) montado como tabela Markdown, com a linha de título como legenda em negrito; célula 'IGESDF:' com <br>.",
+   "Temas: regulacao-do-acesso + atencao-ambulatorial-especializada (critérios de encaminhamento), doencas-infecciosas-e-transmissiveis (COVID-19) e reabilitacao-e-fisioterapia (item 3.6); subtema acesso-ambulatorial-eletivo.",
+   "relacoes: [] — a nota não cita ato normativo. A NT 10/2021 GESSF (R6-0733, deste grupo) cita expressamente o item 3.6 desta nota ('está de acordo com'); não há tipo de relação para isso, fica só registrado nas Observações da R6-0733."
+  ],
+  "erros": [
+   "Extrator uniu o título 3.2 ao parágrafo seguinte na quebra de página — separado à mão.",
+   "Extrator tomou '93.' e '2020.' (continuação das referências 1 e 4) como itens numerados — reunidos à referência.",
+   "Extrator colou '7. ELABORADORES' ao primeiro nome — separado.",
+   "Extrator deixou o Quadro 1 célula a célula — montado como tabela."
+  ],
+  "inconsistencias": [
+   "Item 3.4 do original cita 'CID 34.2' (o código da CID-10 para infecção por coronavírus não especificada é B34.2) — mantido como no original."
+  ]
+ },
+ {
+  "id": "R6-0730",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2021-CAT-COVID19-DISTRIBUICAO-PACIENTES-SG-E-SRAG.md",
+  "titulo_curto": "NT 2/2021 CAT-COVID19 — distribuição de pacientes com SG e SRAG nas unidades da SES-DF",
+  "linhas": 629,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "transferencias-e-capacidade",
+   "terapia-intensiva",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 278399,
+  "pdf_sha256": "0740d1e4fff0424477d6e198a46d4761de6e4de8f92be039a4e8f77be9ddc35f",
+  "palavras_pdf": 6939,
+  "faltando": 1,
+  "sobrando": 2,
+  "explicacao_diferencas": "'8º' do item 11.1, A (8 com 'o' sobrescrito): o PDF dá uma palavra ('8o') e a transcrição escreve 8<sup>o</sup> (duas na contagem: '8' e 'o').",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Desfaz a ligadura 'tí' que a fonte Calibri de alguns PDFs do SEI grava como 'ơ' (U+01A1), no corpo e no texto do PDF usado na conferência.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_sei_g3_lig_ti.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Script auxiliar aplicado depois do extrator: alinha caractere a caractere o corpo com o PDF para marcar com ** o negrito do original, dar o nível dos itens de lista pela posição horizontal no PDF e escapar o asterisco literal, sem mudar palavras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/g3_negrito_niveis.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026 (unidade CAT-COVID19 como no número da nota).",
+   "vigencia.situacao nao-verificada: nota da COVID-19 sem prazo e sem revogação expressa (regra do pedido).",
+   "Títulos 1 a 12 com ### e subitens 6.1-6.3, 11.1, 11.2, 12.1-12.3 com ####; subitens com rótulo e texto na mesma linha e blocos A. a E. como parágrafos com o rótulo em negrito.",
+   "Molduras de uma célula do original (quadros de critérios, avisos, parâmetros) transcritas como parágrafos e listas, sem tabela.",
+   "Níveis de lista (•, ○, ▪) recuperados pela posição horizontal no PDF com o script g3_negrito_niveis.py; negrito do original marcado pelo mesmo script.",
+   "Temas: doencas-infecciosas-e-transmissiveis (COVID-19), transferencias-e-capacidade (distribuição de pacientes e vagas de UCI/UTI), terapia-intensiva e atencao-hospitalar; subtemas gestao-de-leitos-e-fluxo-interno e transferencias-inter-hospitalares.",
+   "relacoes: [] — a nota cita a Resolução CFM nº 2.271/2020 e a NT nº 141/2020 ANVISA no corpo do texto, não em preâmbulo; não gravadas como fundamenta-se-em."
+  ],
+  "erros": [
+   "A fonte Calibri grava a ligadura 'tí' como 'ơ' (17 ocorrências: Anơgeno, ơpica, goơculas, compaơvel...), que o extrator do repositório não desfazia — resolvido na cópia onda6_sei_g3_lig_ti.py.",
+   "O 'o' sobrescrito de '8º' (página 5) saiu como parágrafo à parte e partiu o item da lista — reunido à mão como 8<sup>o</sup>.",
+   "Extrator marcou como título só as seções 10 a 12 — demais marcadas à mão.",
+   "Título '(Atualização: Março/2021)' partido em dois parágrafos — unido.",
+   "Item com marcador '·' no 12.3 — convertido em '- '.",
+   "Número do processo colado ao endereço da unidade — separado."
+  ],
+  "inconsistencias": [
+   "Data do cabeçalho 02/03/2021 × fecho do texto 'Brasília, 03 de março de 2021'.",
+   "Lista de revisores × assinaturas: Ana Amelia Meneses Fialho Moreira assina sem constar da lista; José David Urbaez Brito, Marjan Maria de Medeiros Raulino e Julia Moreira de Souza Dantas constam e não assinam; grafias 'ARILENE DE SOUSA LUÍS' e 'CLÁUDIA NETO GONÇALVES' na lista × 'ARILENE DE SOUZA LUIS' e 'CLAUDIA NETO GONCALVES' nas assinaturas."
+  ]
+ },
+ {
+  "id": "R6-0733",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-10-2021-GESSF-ENCAMINHAMENTO-REABILITACAO-PULMONAR.md",
+  "titulo_curto": "NT 10/2021 GESSF — critérios de encaminhamento para a Reabilitação Pulmonar (com fluxograma)",
+  "linhas": 283,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia",
+   "doencas-cronicas-nao-transmissiveis"
+  ],
+  "vigencia_fim_declarada": "1 ano a partir da publicação (item 5; vencida por volta de abril de 2022)",
+  "pdf_bytes": 2079191,
+  "pdf_sha256": "c0b56198a2f454473c04022ee6cfe8fd6c191401fee4af617fcac401efc1c3c8",
+  "palavras_pdf": 0,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "PDF sem texto extraível (texto em curvas, impresso pelo 'Microsoft: Print To PDF', e página 5 em imagem): transcrição por leitura visual das páginas em 200 dpi; conferência palavra a palavra substituída por dupla leitura visual (1.066 palavras na nota e 408 no texto do fluxograma).",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026 (NOTA-TECNICA-SESDF-10-2021-GESSF-…): segue o documento (Nota Técnica N.º 10/2021 - SES/SAIS/COASIS/DASIS/GESSF), não o título do manifesto (10/2020, CATES).",
+   "Transcrição por leitura visual (renderização em 200 dpi, releitura dos trechos difíceis em 150 e 300 dpi); status 'Conversão Revisada'.",
+   "O fluxograma (documento SEI 57232466, página 5) entrou como '### Anexo — Fluxograma/Organograma FLUXOGRAMA ENCAMINHAMENTO (57232466)', com a imagem original guardada (JPEG 1280×720, 122 KB) e o texto transcrito em lista (§FLUXO).",
+   "vigencia: situacao vigente com o vencimento anotado no status_documental (prazo de 1 ano vencido, sem revogação; CONCEITOS.md).",
+   "Temas iguais aos da NT 12/2022 GESSF (reabilitação pulmonar) já no acervo; subtema acesso-ambulatorial-eletivo.",
+   "A NT 12/2022 - GESSF (NOTA-TECNICA-SESDF-12-2022-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-REABILITACAO-PULMONAR) trata do mesmo assunto sem citar esta nota; não foi gravada relação de edição (o par edicao-anterior-de/posterior-de é para protocolos) — fica para a coordenadora decidir.",
+   "Citação expressa do item 3.6 da NT 10/2020 COASIS (R6-0736) registrada só nas Observações: nenhum tipo de relação da skill v1.21 cobre 'está de acordo com' (complementa/complementado-por é para material de apoio sem força própria)."
+  ],
+  "erros": [
+   "Nenhum extrator aplicável: o texto das páginas 1 a 4 está em curvas (1.166 a 1.728 desenhos por página, 0 caracteres)."
+  ],
+  "inconsistencias": [
+   "Manifesto: 'Nota Técnica nº 10/2020 - SES/SAIS/CATES/DASIS/GESSF' × documento: 'Nota Técnica N.º 10/2021 - SES/SAIS/COASIS/DASIS/GESSF'.",
+   "Data do cabeçalho 23/03/2021 × fecho 'Brasília, 01 de março de 2021'.",
+   "Texto da nota (prioridade baixa): 'distância percorrida no teste abaixo de 450 metros' × fluxograma: 'acima de 450 metros'.",
+   "Terceiro nível de prioridade numerado 'NÍVEL II – PRIORIDADE BAIXA' (no texto e no fluxograma)."
+  ]
+ },
+ {
+  "id": "R6-0674",
+  "arquivo_md": null,
+  "titulo_curto": "Nota Informativa 2/2021 GAFAE — hepatites virais do CEAF para o CESAF (com relatório do Projeto Hepatites, memorando e despachos)",
+  "linhas": 0,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1639763,
+  "pdf_sha256": "eca6dab7d039e0f56f746842868f244f403a3d09d4ec6660d0a1cdc3818fbe14",
+  "palavras_pdf": 11133,
+  "faltando": null,
+  "sobrando": null,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "Devolvida sem .md: não coube com qualidade no tempo do grupo. O PDF (38 páginas, wkhtmltopdf) é o processo SEI 00060-00319580/2021-25 inteiro: Nota Informativa 2 (65849868, p. 1-4), relatório 'Projeto Hepatites Virais - MS/OPAS/UNIVILLE — Relatório de atividades' (65886135, p. 5-28, documento do Word com sumário, tabelas de cronograma coloridas, 7 gráficos do Google Forms em imagem, print de WhatsApp e cerca de 10 quadros de informativos com listas 'O ... OU'), Memorando 33/2021 (65886988, p. 29-30) e cinco despachos (p. 31-38). Problemas que exigem trabalho manual extenso: (1) a fonte grava a ligadura 'ti' como o algarismo '1' ('par1r', 'hepa1tes', 'norma1vo') e 'fí' como 'T' ('OTcio'), que não podem ser trocados por tabela sem rever cada ocorrência no contexto (há números reais no texto); (2) o onda6_sei.py não reconhece o rodapé do SEI do wkhtmltopdf ('Nota Informativa 2 (65849868) SEI … / pg. N' ficou no corpo) e deixa cada linha visual como parágrafo; a cópia onda6_sei_g8_wk.py e as rotinas g1_juntar.py/g1_ligaduras_wk.py do lote de 12/12/2026 não estão em /home/claude/onda6/extratores/; (3) as tabelas da nota (UDMs e endereços) e do relatório têm de ser montadas à mão e os gráficos, lidos por leitura visual; (4) dado pessoal a omitir: três e-mails pessoais (gmail) na capa do relatório. Sugestão: tratar como obra de um agente inteiro, decidindo antes se o relatório da UNIVILLE (24 p.) entra como anexo ou como obra própria e se o memorando e os despachos de pauta do CGSES entram (precedente: NT 6/2020 DIASF transcreveu todos os documentos do PDF).",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Não gravado .md nem assets (regra 5 do pedido). Diagnóstico registrado em problemas."
+  ],
+  "erros": [
+   "onda6_sei.py no PDF do wkhtmltopdf: rodapé do SEI não retirado (cabecalho_rodape_retirados=0), linhas visuais como parágrafos, ligaduras 'ti'→'1' e 'fí'→'T' não desfeitas."
+  ],
+  "inconsistencias": []
+ }
+]

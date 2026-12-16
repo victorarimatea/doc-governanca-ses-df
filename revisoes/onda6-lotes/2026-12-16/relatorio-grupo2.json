@@ -1,0 +1,630 @@
+[
+ {
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de montagem (não é extrator): cópia da g10_montar.py do grupo 10 (lote 2026-12-12) com a opção --ocr; junta cabeçalho, corpo revisado e Controle de Integridade em NFC e valida o YAML.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar.py",
+    "base": "revisoes/onda6-lotes/2026-12-12/extratores/grupo10/g10_montar.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia sem mudança da g4_conferir.py do grupo 4 (lote 2026-12-09).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026 (segue a regra: número 2, ano 2020, última sigla GEMEC).",
+   "Figura com os três modelos de receituário guardada e rótulos legíveis transcritos em lista, com o rótulo da seta de cada modelo; campos miúdos ilegíveis declarados.",
+   "Vigência 'vigente': a nota está na seção Notas Técnicas Vigentes da Vigilância Sanitária (GEMEC) do site e não declara prazo.",
+   "Temas assistencia-farmaceutica, prescricao-e-receituario e vigilancia-em-saude, como na NT 7/2025 GEMEC já no acervo."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O texto cita a \"RDC Nº 345, de 09 de 2020\" sem o mês; mantido como está."
+  ],
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferença; texto da figura (leitura visual) fora da conferência.",
+  "id": "R6-0715",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2020-GEMEC-DISPENSACAO-PRODUTOS-CANABIDIOL.md",
+  "titulo_curto": "Nota Técnica nº 2/2020 - SES/SVS/DIVISA/GEMEC — dispensação de produtos derivados do canabidiol",
+  "pdf_bytes": 173138,
+  "pdf_sha256": "305a2a922202c778e43a408e35e829fd32b6ab16422889eb0bf310ad918b7215",
+  "palavras_pdf": 378,
+  "faltando": 0,
+  "sobrando": 0,
+  "linhas": 148,
+  "temas": [
+   "assistencia-farmaceutica",
+   "prescricao-e-receituario",
+   "vigilancia-em-saude"
+  ]
+ },
+ {
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de montagem (não é extrator): cópia da g10_montar.py do grupo 10 (lote 2026-12-12) com a opção --ocr; junta cabeçalho, corpo revisado e Controle de Integridade em NFC e valida o YAML.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar.py",
+    "base": "revisoes/onda6-lotes/2026-12-12/extratores/grupo10/g10_montar.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia sem mudança da g4_conferir.py do grupo 4 (lote 2026-12-09).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "Títulos 1 a 3 marcados com ### (D11); item 2.2 desfeito de título (o extrator tomou a primeira frase em negrito por título) e reunido num só parágrafo.",
+   "Relação 'revoga' para a Nota Técnica N.º 1/2020 - SES/SVS/DIVISA/GEMEC (item 3.3), alvo null (não está no acervo).",
+   "Temas assistencia-farmaceutica e vigilancia-em-saude."
+  ],
+  "erros": [
+   "onda6_sei.py marcou o item 2.2 como título #### e partiu a frase na quebra de linha do negrito; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "O assunto da nota ('Notas Técnicas referentes a regulação sanitária de Medicamentos') é genérico; o conteúdo trata dos balanços BSPO e BMPO; o título do acervo acrescenta '(balanços BSPO e BMPO)' entre parênteses."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferença.",
+  "id": "R6-0718",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2023-GEMEC-BALANCOS-BSPO-BMPO-CONTROLE-ESPECIAL.md",
+  "titulo_curto": "Nota Técnica nº 2/2023 - SES/SVS/DIVISA/GEMEC — balanços BSPO e BMPO de substâncias e medicamentos sob controle especial",
+  "pdf_bytes": 113144,
+  "pdf_sha256": "57ed2f4a3445d6835f6a8edfabab9677fbd721ec5a7c20737a5ea8f7ef77f009",
+  "palavras_pdf": 840,
+  "faltando": 0,
+  "sobrando": 0,
+  "linhas": 156,
+  "temas": [
+   "assistencia-farmaceutica",
+   "vigilancia-em-saude"
+  ]
+ },
+ {
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de montagem (não é extrator): cópia da g10_montar.py do grupo 10 (lote 2026-12-12) com a opção --ocr; junta cabeçalho, corpo revisado e Controle de Integridade em NFC e valida o YAML.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar.py",
+    "base": "revisoes/onda6-lotes/2026-12-12/extratores/grupo10/g10_montar.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia sem mudança da g4_conferir.py do grupo 4 (lote 2026-12-09).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "Títulos 1 a 3 com ###; 12 parágrafos recuados de normas citadas marcados como citação (> ).",
+   "Relação 'revoga' para a 'Nota Técnica 6 (25898002)' (item 3.1), alvo null; o texto não diz o ano nem a unidade da NT 6.",
+   "Para a coordenadora: a NT 3/2025 registra que a RDC 873/2024 acabou com a apresentação de receitas de outras UFs para visto, o que diz respeito à NT 3/2020 GEMEC (suspensão temporária dessa apresentação, já no acervo como nao-verificada); não há relação expressa entre as duas e nada foi gravado."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Título do site cita 'SEI 166181656'; o PDF é o documento SEI 165813402."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferença.",
+  "id": "R6-0710",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2025-GEMEC-VALIDADE-NACIONAL-PRESCRICOES-CONTROLE-ESPECIAL.md",
+  "titulo_curto": "Nota Técnica nº 3/2025 - SES/SVS/DIVISA/GEMEC — validade nacional das prescrições de medicamentos sob controle especial",
+  "pdf_bytes": 127463,
+  "pdf_sha256": "c37eac9c49658e482b17f67dcb0dd39a0f9531f7f5c47903e54ecccf9af96746",
+  "palavras_pdf": 1177,
+  "faltando": 0,
+  "sobrando": 0,
+  "linhas": 187,
+  "temas": [
+   "prescricao-e-receituario",
+   "assistencia-farmaceutica",
+   "vigilancia-em-saude"
+  ]
+ },
+ {
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de montagem (não é extrator): cópia da g10_montar.py do grupo 10 (lote 2026-12-12) com a opção --ocr; junta cabeçalho, corpo revisado e Controle de Integridade em NFC e valida o YAML.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar.py",
+    "base": "revisoes/onda6-lotes/2026-12-12/extratores/grupo10/g10_montar.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia sem mudança da g4_conferir.py do grupo 4 (lote 2026-12-09).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Tabela de trocas das ligaduras do wkhtmltopdf no R6-0737 ('2' entre letras = ti; 'beneFcio' = benefício), aplicada ao corpo e ao texto do PDF na conferência.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/R6-0737-trocas.json",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "Vigência nao-verificada (nota da COVID-19 sem prazo e sem revogação expressa), conforme o pedido e CONCEITOS.md.",
+   "Temas cuidados-paliativos, doencas-infecciosas-e-transmissiveis e transferencias-e-capacidade (subtema transferencias-inter-hospitalares: fluxo de transferência para o HRAN).",
+   "Títulos em negrito com ### e '1. Critérios para o fluxo:' com ####; itens '- ' do original como lista, com segundo nível."
+  ],
+  "erros": [
+   "onda6_sei.py partiu cerca de 30 parágrafos com recuo de primeira linha exportados pelo wkhtmltopdf e juntou o endereço da unidade ao número do processo; reunidos e separados à mão.",
+   "Ligaduras do Calibri gravadas como '2' (ti) e 'F' (fí); corrigidas pela tabela R6-0737-trocas.json."
+  ],
+  "inconsistencias": [
+   "Título 'ESTABELECIMENTO DE FLUXO PARA PACIENTES EM CUIDADOS PALIATIV' cortado na margem no próprio PDF; mantido.",
+   "Nome 'Melissa Gebrim Ribeiro Nieto' na lista e 'MELISSA GEBRIM RIBEIRO' na assinatura eletrônica."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferença depois de desfazer as ligaduras do wkhtmltopdf ('2' = ti, 'F' = fí) nos dois lados.",
+  "id": "R6-0737",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-7-2020-GESTI-FLUXO-CUIDADOS-PALIATIVOS-COVID-19.md",
+  "titulo_curto": "Nota Técnica nº 7/2020 - SES/SAIS/CATES/DSINT/GESTI — fluxo de cuidados paliativos com suspeita ou confirmação de COVID-19",
+  "pdf_bytes": 64626,
+  "pdf_sha256": "8f1682d7723c32dc954a5b8a4e2897a50f8297691d93788146e0eade8b5a4624",
+  "palavras_pdf": 1734,
+  "faltando": 0,
+  "sobrando": 0,
+  "linhas": 225,
+  "temas": [
+   "cuidados-paliativos",
+   "doencas-infecciosas-e-transmissiveis",
+   "transferencias-e-capacidade"
+  ]
+ },
+ {
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de montagem (não é extrator): cópia da g10_montar.py do grupo 10 (lote 2026-12-12) com a opção --ocr; junta cabeçalho, corpo revisado e Controle de Integridade em NFC e valida o YAML.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar.py",
+    "base": "revisoes/onda6-lotes/2026-12-12/extratores/grupo10/g10_montar.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia sem mudança da g4_conferir.py do grupo 4 (lote 2026-12-09).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "Vigência nao-verificada: validade declarada 'enquanto durar a situação de emergência por COVID-19 no DF', sem conferência do encerramento da emergência; provável exaurimento.",
+   "Temas cuidados-com-a-pele-e-feridas, atencao-primaria-a-saude e doencas-infecciosas-e-transmissiveis.",
+   "Subtítulos em negrito que no original são itens de lista mantidos como itens; segundo nível só nos três itens com '◦'."
+  ],
+  "erros": [
+   "onda6_sei.py pôs o sobrescrito de O² numa linha própria (partindo o item) e partiu em palavras soltas uma linha justificada com endereço; corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "O item sobre usuários sintomáticos cita a 'nota técnica COAPS/SAIS/SES COVID-19 Nº 01/2020 - Versão 2 de 27/03/2020' e as Referências citam 'Nº 02/2020 – 27/03/2020', mesmo processo SEI."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferença (cabeçalho e rodapé de impressão do Chrome descontados do PDF).",
+  "id": "R6-0745",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2020-CATCP-LESOES-DE-PELE-APS-PANDEMIA-COVID-19.md",
+  "titulo_curto": "Nota Técnica nº 2/2020 - SES/SAIS/COASIS/DIENF/CATCP — tratamento de lesões de pele na APS durante a pandemia de COVID-19",
+  "pdf_bytes": 188737,
+  "pdf_sha256": "5062aad399a157d99e143570b0f3d282763005eb7b5f1ba97336deac37ab9332",
+  "palavras_pdf": 1856,
+  "faltando": 0,
+  "sobrando": 0,
+  "linhas": 218,
+  "temas": [
+   "cuidados-com-a-pele-e-feridas",
+   "atencao-primaria-a-saude",
+   "doencas-infecciosas-e-transmissiveis"
+  ]
+ },
+ {
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de montagem (não é extrator): cópia da g10_montar.py do grupo 10 (lote 2026-12-12) com a opção --ocr; junta cabeçalho, corpo revisado e Controle de Integridade em NFC e valida o YAML.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar.py",
+    "base": "revisoes/onda6-lotes/2026-12-12/extratores/grupo10/g10_montar.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia sem mudança da g4_conferir.py do grupo 4 (lote 2026-12-09).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026: número 13 do título do site e ano 2023 das assinaturas (o documento SEI é do tipo Fluxograma/Organograma, sem número nem data), como na NT 4 de Cirurgia Vascular já no acervo.",
+   "Quatro tabelas refeitas com find_tables(); tabelas continuadas na página seguinte viraram uma só; CIDs sem cabeçalho no original (primeira linha no lugar do cabeçalho).",
+   "Fluxograma em imagem guardado e transcrito em lista na ordem do fluxo (numeração editorial).",
+   "Vigente: vigência declarada até protocolo ou outro documento normativo, e não há protocolo posterior de Cirurgia Vascular para cirurgias arteriais no acervo.",
+   "Temas regulacao-do-acesso, atencao-hospitalar, atencao-ambulatorial-especializada; subtema acesso-cirurgico-eletivo."
+  ],
+  "erros": [
+   "onda6_sei.py achatou as quatro tabelas em linhas soltas e colou '4- CONTEÚDO' a '4.1- Encaminhadores:'; refeitos à mão."
+  ],
+  "inconsistencias": [
+   "O documento não tem número; o site o lista como 'Nota Técnica nº 13' na página SAIS — documentos técnicos.",
+   "Nomes nos blocos de assinatura ('Fabiana Loureiro Blinda do Vale', 'Eddi Sofia de La Santissima Trindad Serícia Mejias Medrei') diferem das assinaturas eletrônicas ('Binda', 'Santisima Trinidad Sericia').",
+   "Tabela SIGTAP repete os códigos 0406020434 e 0406020485."
+  ],
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferença; texto do fluxograma (leitura visual) fora da conferência.",
+  "id": "R6-0758",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-13-2023-GESCIR-ENCAMINHAMENTO-CIRURGIAS-ARTERIAIS.md",
+  "titulo_curto": "Nota Técnica nº 13 (SAIS) - SES/SAIS/CATES/DUAEC/GESCIR — critérios de encaminhamento para cirurgias arteriais",
+  "pdf_bytes": 333633,
+  "pdf_sha256": "6b072e1f941b49992a29cf8c7992ca59f44d7cb8764668c46aa4bac1b92cae5a",
+  "palavras_pdf": 1774,
+  "faltando": 0,
+  "sobrando": 0,
+  "linhas": 327,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-hospitalar",
+   "atencao-ambulatorial-especializada"
+  ]
+ },
+ {
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de montagem (não é extrator): cópia da g10_montar.py do grupo 10 (lote 2026-12-12) com a opção --ocr; junta cabeçalho, corpo revisado e Controle de Integridade em NFC e valida o YAML.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar.py",
+    "base": "revisoes/onda6-lotes/2026-12-12/extratores/grupo10/g10_montar.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia sem mudança da g4_conferir.py do grupo 4 (lote 2026-12-09).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Tabela de trocas da ligadura 'tí' gravada como 'ơ' no R6-0731 ('cienơﬁcos' = científicos), aplicada ao corpo e ao texto do PDF na conferência.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/R6-0731-trocas.json",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "Vigência nao-verificada (nota da COVID-19 sem prazo e sem revogação expressa).",
+   "Temas imunizacao-e-vacinacao, atencao-hospitalar, doencas-infecciosas-e-transmissiveis.",
+   "data_publicacao = última assinatura (15/03/2021), um mês depois das demais (09 a 11/02/2021)."
+  ],
+  "erros": [
+   "onda6_sei.py pôs o 'Ⓡ' de Covishield numa linha própria e tomou '2.' de 'SARSCoV-2.' por numeração, partindo parágrafos; corrigidos à mão.",
+   "Ligadura 'tí' gravada como 'ơ' ('cienơficos'); corrigida."
+  ],
+  "inconsistencias": [
+   "A última assinatura eletrônica (15/03/2021) é cinco semanas posterior às demais e à data da nota (08/02/2021)."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferença (cabeçalho e rodapé de impressão descontados; ligadura 'ơ' desfeita nos dois lados).",
+  "id": "R6-0731",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2021-CAT-COVID19-VACINACAO-PACIENTES-INTERNACAO-HOSPITALAR.md",
+  "titulo_curto": "Nota Técnica nº 1/2021 - SES/SAIS/CAT-COVID19 — vacinação contra SARS-CoV-2: contraindicações, precauções e pacientes internados",
+  "pdf_bytes": 253275,
+  "pdf_sha256": "73b5fcf5be467d1e4958dfaf9fde56a76e4cc98f83d7cb99b0bc9c29ba12f362",
+  "palavras_pdf": 2006,
+  "faltando": 0,
+  "sobrando": 0,
+  "linhas": 230,
+  "temas": [
+   "imunizacao-e-vacinacao",
+   "atencao-hospitalar",
+   "doencas-infecciosas-e-transmissiveis"
+  ]
+ },
+ {
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de montagem (não é extrator): cópia da g10_montar.py do grupo 10 (lote 2026-12-12) com a opção --ocr; junta cabeçalho, corpo revisado e Controle de Integridade em NFC e valida o YAML.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar.py",
+    "base": "revisoes/onda6-lotes/2026-12-12/extratores/grupo10/g10_montar.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia sem mudança da g4_conferir.py do grupo 4 (lote 2026-12-09).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "Organograma do Anexo I e quatro modelos de notificação do Anexo II guardados e transcritos por leitura visual (lista hierárquica no organograma; rótulos dos campos nos modelos).",
+   "Modelos de texto recuados (autorização, memorando, documentos, formulário de delegação, códigos do almoxarifado) marcados como citação.",
+   "Formulário de delegação com campos de CPF e RG em branco: não há dado pessoal a omitir.",
+   "Temas prescricao-e-receituario, assistencia-farmaceutica, vigilancia-em-saude.",
+   "Item 9.6 ('substitui qualquer outro documento') não gera relação: não cita ato."
+  ],
+  "erros": [
+   "onda6_sei.py tomou os itens 5.19 e 7.6 (todo em negrito) por títulos ####, partindo o 7.6; corrigidos.",
+   "A frase 'A arte final da notificação de receita para retinoicos…' só existe dentro da imagem do modelo C2; transcrita no texto da figura."
+  ],
+  "inconsistencias": [
+   "Bloco de assinatura 'Rodrigo Republicano' e assinatura eletrônica 'RODRIGO DE ASSIS REPUBLICANO SILVA'."
+  ],
+  "figuras_guardadas": 5,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferença; texto das 5 figuras (leitura visual) fora da conferência.",
+  "id": "R6-0712",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2025-GEMEC-DISTRIBUICAO-NOTIFICACOES-DE-RECEITA.md",
+  "titulo_curto": "Nota Técnica nº 2/2025 - SES/SVS/DIVISA/GEMEC — distribuição das Notificações de Receita A, B, B2 e C2",
+  "pdf_bytes": 671861,
+  "pdf_sha256": "cd1ac0853c50963e4a766efad4d743164bef5b15602c423c146c56203a5998aa",
+  "palavras_pdf": 2190,
+  "faltando": 0,
+  "sobrando": 0,
+  "linhas": 361,
+  "temas": [
+   "prescricao-e-receituario",
+   "assistencia-farmaceutica",
+   "vigilancia-em-saude"
+  ]
+ },
+ {
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de montagem (não é extrator): cópia da g10_montar.py do grupo 10 (lote 2026-12-12) com a opção --ocr; junta cabeçalho, corpo revisado e Controle de Integridade em NFC e valida o YAML.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar.py",
+    "base": "revisoes/onda6-lotes/2026-12-12/extratores/grupo10/g10_montar.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia sem mudança da g4_conferir.py do grupo 4 (lote 2026-12-09).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "Vigente: nota sem prazo nem revogação, publicada na página REVEH do site da SES-DF, sem nota posterior sobre o mesmo fluxo no acervo; início da vigência na última assinatura (10/07/2025).",
+   "Temas vigilancia-em-saude, cadastros-e-sistemas-de-informacao, atencao-hospitalar; sem subtema.",
+   "Oito relações fundamenta-se-em (alvo null) para as portarias do item 2 (Embasamento Legal), como na Nota Informativa nº 3/2024 GEVIST; o Manual Técnico Operacional do SIH não é ato normativo e ficou de fora.",
+   "Dois diagramas BPMN em imagem guardados e transcritos pelo §FLUXO (Ref. A01–A20 e B01–B28, editoriais).",
+   "Título do item 4 mantido com 'C O M O' espaçado, como no PDF."
+  ],
+  "erros": [
+   "onda6_sei.py não retirou o rodapé 'Nota Técnica 6 (157980833) SEI … / pg. N' (6 linhas, retirado por padrão) e achatou as tabelas dos Anexos I e II (refeitas com find_tables())."
+  ],
+  "inconsistencias": [
+   "'Manual Técnica Operacional' na referência 3 e 'Manual Técnico Operacional' no item 2.9.",
+   "Códigos CID 'A.92.3' (Febre do Nilo) e 'A107.8' (diarreia por ciclospora) e 'Malária (completar)' sem código próprio no Anexo II.",
+   "Referência 10 repete a Portaria GM/MS nº 1.694/2021 da referência 9; endereço da referência 7 cortado.",
+   "Na Figura 2, a tarefa B10 não tem seta de saída.",
+   "Nota datada de 06/12/2024 com assinaturas só de 30/05/2025 a 10/07/2025."
+  ],
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferença; rodapé do SEI (6 linhas) retirado do lado do PDF e texto dos dois diagramas (leitura visual) fora da conferência.",
+  "id": "R6-0755",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2024-GEPI-AIH-CID-DOENCAS-NOTIFICACAO-COMPULSORIA.md",
+  "titulo_curto": "Nota Técnica N.º 6/2024 - SES/SUPLANS/CCONS/DICS/GEPI — avaliação das AIH com CID de doenças de notificação compulsória",
+  "pdf_bytes": 273102,
+  "pdf_sha256": "3a842c82fa42f2d0d3aef07fc3051c1c427f052abe3bc8de9809aa422cfbaa10",
+  "palavras_pdf": 3682,
+  "faltando": 0,
+  "sobrando": 0,
+  "linhas": 470,
+  "temas": [
+   "vigilancia-em-saude",
+   "cadastros-e-sistemas-de-informacao",
+   "atencao-hospitalar"
+  ]
+ },
+ {
+  "propostas_tema": [
+   "promocao-da-saude-e-educacao-em-saude — a nota trata de atividades coletivas de promoção da saúde e educação em saúde na APS; sem tema próprio na taxonomia, ficou em atencao-primaria-a-saude."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de montagem (não é extrator): cópia da g10_montar.py do grupo 10 (lote 2026-12-12) com a opção --ocr; junta cabeçalho, corpo revisado e Controle de Integridade em NFC e valida o YAML.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar.py",
+    "base": "revisoes/onda6-lotes/2026-12-12/extratores/grupo10/g10_montar.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia sem mudança da g4_conferir.py do grupo 4 (lote 2026-12-09).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "Vigência nao-verificada: nota da COVID-19 com validade 'pelo tempo que perdurar a pandemia', sem data e sem revogação encontrada; vigencia_fim_declarada null por não haver data.",
+   "Temas atencao-primaria-a-saude e doencas-infecciosas-e-transmissiveis; sem subtema; tema de promoção da saúde proposto em propostas_tema.",
+   "Figura 2 (tabela de risco em imagem, só cor) transcrita numa tabela única com o risco por extenso e a coluna editorial 'Quadro' reunindo os quatro quadros; cores conferidas também por amostragem de pixels.",
+   "Numeração original mantida (sem item 4, 4.1 e 4.4): 4.2, 4.3 e 4.5 ficaram com #### abaixo do item 3, sem título editorial."
+  ],
+  "erros": [
+   "onda6_sei.py achatou a Tabela 1 em linhas soltas (colando 'Plantas medicinais / Fitoterapia' à linha anterior) e partiu a primeira assinatura eletrônica na quebra de página; refeitos à mão."
+  ],
+  "inconsistencias": [
+   "Falta o item 4 e os subitens 4.1 e 4.4 na numeração (3 → 4.2, 4.3, 4.5).",
+   "'Nota Técnica GASF/DESF/COAPS/SAIS nº xx/2020' no item 5 (número não preenchido).",
+   "'Matr.16803264' sem hífen na assinatura de Tamara Correia Alves Campos.",
+   "Cargos nos blocos de assinatura ('Apoio a Saúde', 'Diretor de Estratégia') diferem das assinaturas eletrônicas ('Apoio à Saúde', 'Diretor(a) da Estratégia')."
+  ],
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferença; cabeçalho e rodapé de impressão (21 linhas) retirados do lado do PDF e texto das duas figuras (leitura visual) fora da conferência.",
+  "id": "R6-0735",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2020-GASF-RETOMADA-ATIVIDADES-COLETIVAS-APS-COVID-19.md",
+  "titulo_curto": "Nota Técnica N.º 4/2020 - SES/SAIS/COAPS/DESF/GASF — retomada das atividades coletivas na APS na pandemia de COVID-19",
+  "pdf_bytes": 372160,
+  "pdf_sha256": "c04269fd0fb9bae4ac828e291e20b13975832d60d8e625c0a1b00365577c41bb",
+  "palavras_pdf": 3703,
+  "faltando": 0,
+  "sobrando": 0,
+  "linhas": 397,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "doencas-infecciosas-e-transmissiveis"
+  ]
+ },
+ {
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de montagem (não é extrator): cópia da g10_montar.py do grupo 10 (lote 2026-12-12) com a opção --ocr; junta cabeçalho, corpo revisado e Controle de Integridade em NFC e valida o YAML.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar.py",
+    "base": "revisoes/onda6-lotes/2026-12-12/extratores/grupo10/g10_montar.py"
+   },
+   {
+    "descricao": "Rotina de revisão (não é extrator): conferência palavra a palavra do Conteúdo contra o PDF, cópia sem mudança da g4_conferir.py do grupo 4 (lote 2026-12-09).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conferir.py",
+    "base": "revisoes/onda6-lotes/2026-12-09/extratores/grupo4/g4_conferir.py"
+   },
+   {
+    "descricao": "Tabela de trocas aplicada ao corpo e ao texto do PDF na conferência: 'anti nflamatórios' → 'antiinflamatórios' (letra perdida na ligadura da camada de texto).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/R6-0728-trocas.json",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "Vigência nao-verificada: nota da COVID-19 sem prazo e sem revogação encontrada.",
+   "Temas transferencias-e-capacidade (subtema gestao-de-leitos-e-fluxo-interno, que inclui desospitalização), atencao-hospitalar, doencas-infecciosas-e-transmissiveis, atencao-primaria-a-saude.",
+   "Trechos citados e recuados (critérios do POD no item 4 e Diretrizes no item 8) em blockquote; segundo nível de lista nos itens 4, 7.1 e 7.4 conforme a imagem.",
+   "Links internos registrados nas Observações; a referência à NT 4/2020 GASF aponta para a obra R6-0735 deste lote, sem relação formal (não é ato normativo nem revogação).",
+   "Relações vazias: a nota não tem embasamento legal próprio; a Portaria GM/MS nº 825/2016 só é citada no corpo."
+  ],
+  "erros": [
+   "onda6_sei.py não marcou os títulos 1 a 11, 3.x e 6.x, achatou o segundo nível das listas e não desfez a ligadura 'anti nflamatórios'; corrigidos à mão e pela tabela de trocas."
+  ],
+  "inconsistencias": [
+   "Formulário de Contrarreferência 'disposto nos anexos', mas o PDF não tem anexos (é um link).",
+   "'Nota Técnica Portaria GM/MS nº 825/2016' (mistura de espécies) no item 9.",
+   "Pequenos erros nas referências ('Qiubai Li 1', 'Toledoa', 'sequalae')."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferença; cabeçalho e rodapé de impressão (36 linhas) retirados do lado do PDF e ligadura 'anti nflamatórios' desfeita nos dois lados pela tabela de trocas.",
+  "id": "R6-0728",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2021-CAT-COVID19-DESOSPITALIZACAO-SEGURA-COVID-19.md",
+  "titulo_curto": "Nota Técnica N.º 6/2021 - SES/SAIS/CAT-COVID19 — desospitalização segura do paciente com COVID-19",
+  "pdf_bytes": 339088,
+  "pdf_sha256": "7a4d4bd4d0718d027677ab2a052dc1d6f12de93ecdb8c9d8f5a507c58c1f5633",
+  "palavras_pdf": 4268,
+  "faltando": 0,
+  "sobrando": 0,
+  "linhas": 466,
+  "temas": [
+   "transferencias-e-capacidade",
+   "atencao-hospitalar",
+   "doencas-infecciosas-e-transmissiveis",
+   "atencao-primaria-a-saude"
+  ]
+ },
+ {
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de montagem (não é extrator): cópia da g10_montar.py do grupo 10 (lote 2026-12-12) com a opção --ocr; junta cabeçalho, corpo revisado e Controle de Integridade em NFC e valida o YAML.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar.py",
+    "base": "revisoes/onda6-lotes/2026-12-12/extratores/grupo10/g10_montar.py"
+   }
+  ],
+  "decisoes": [
+   "Nome-base igual ao do lote de 14/12/2026.",
+   "Tratado como digitalizado (texto em curvas, sem caractere extraível): renderização a 200 dpi, leitura visual pela ferramenta Read, dupla leitura registrada nas Observações, montagem com --ocr e status Conversão Revisada; extrator não usado.",
+   "Vigência nao-verificada: nota da COVID-19 sem prazo e sem revogação encontrada.",
+   "Temas vigilancia-em-saude, doencas-infecciosas-e-transmissiveis, cadastros-e-sistemas-de-informacao.",
+   "Quadros com borda viraram parágrafos; a letra 'o' usada como marcador virou lista '- '.",
+   "Texto cortado na margem do quadro de definição de caso transcrito como aparece, sem completar, e registrado nas Observações."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Quadro da definição de caso cortado na margem direita do PDF depois de 'dispneia/desconforto'.",
+   "'Perteka' e 'Cleidiane Rodrigues de Carvalho' no bloco de assinatura; 'PETERKA' e 'CLEIDIANE SANTOS RODRIGUES DE CARVALHO' na assinatura eletrônica.",
+   "Nome da gerência no cabeçalho difere do usado no texto ('Vigilância Epidemiológica das Doenças…').",
+   "'critério de enceramento' no objetivo."
+  ],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "PDF sem camada de texto (Microsoft Print To PDF converteu o texto em curvas): conferência palavra a palavra impossível; substituída por dupla leitura visual das 3 páginas a 200 dpi (metades ampliadas e página inteira). A transcrição tem cerca de 1610 palavras.",
+  "id": "R6-0738",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-7-2020-GEVITHA-CONCLUSAO-CASO-SRAG-HOSPITALIZADO.md",
+  "titulo_curto": "Nota Técnica N.º 7/2020 - SES/SVS/DIVEP/GEVITHA — conclusão de caso de SRAG hospitalizado (SIVEP-Gripe 27/07/2020)",
+  "pdf_bytes": 2755284,
+  "pdf_sha256": "3ea27d1d0bf7ac1b1e8f78266a34f3fdcebeec54c5b4d233d89534f5d34671dd",
+  "palavras_pdf": 0,
+  "faltando": null,
+  "sobrando": null,
+  "linhas": 256,
+  "temas": [
+   "vigilancia-em-saude",
+   "doencas-infecciosas-e-transmissiveis",
+   "cadastros-e-sistemas-de-informacao"
+  ]
+ },
+ {
+  "propostas_tema": [
+   "saude-do-trabalhador — a nota trata de EPI e proteção dos profissionais de saúde; quando for transcrita, usar o tema mais próximo (doencas-infecciosas-e-transmissiveis, com seguranca-do-paciente ou atencao-hospitalar) e propor este tema."
+  ],
+  "problemas": [
+   "Devolvida sem gravar o .md: 62 páginas (Word impresso pelo Microsoft Print To PDF, 16.464 palavras), com cerca de 14 páginas de tabelas, 20 páginas com quadros desenhados em vetor, 9 figuras a ler visualmente (sequências de paramentação e desparamentação, anexos das pp. 56 a 58) e mais de 20 títulos quebrados pelo extrator (ex.: '2.1. PARA TRANSPORTE INTERINSTITUCIONAL OU ATENDIMENTO PRÉ-' / 'HOSPITALAR…'). O trabalho não cabia com qualidade no restante desta sessão, depois das outras 12 obras do grupo. Sugestão: transcrever em sessão própria, com onda6_word.py, tabelas pela grade dos traços (§WORD, regra 11) e leitura visual das 9 figuras. Nome-base previsto: NOTA-TECNICA-SESDF-1-2020-GRSS-EPI-SERVICOS-SAUDE-COVID-19."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Obra devolvida em problemas, conforme o pedido (obra que não couber com qualidade não grava .md)."
+  ],
+  "erros": [
+   "Avaliação com onda6_word.py: faltando 1 ('o2'), sobrando 2 ('2', 'o') e títulos de duas linhas partidos em #### + ###."
+  ],
+  "inconsistencias": [],
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Obra devolvida sem .md; a contagem é a do onda6_word.py na avaliação inicial.",
+  "id": "R6-0740",
+  "arquivo_md": null,
+  "titulo_curto": "Nota Técnica GRSS — uso de EPI nos serviços de saúde na COVID-19 (atualização 04, 26/10/2020)",
+  "linhas": 0,
+  "temas": [],
+  "pdf_bytes": 1621393,
+  "pdf_sha256": "4623555d9c821031358781e9097555e80a8430f54d4c515e80e4800570cb6374",
+  "palavras_pdf": 16464,
+  "faltando": null,
+  "sobrando": null
+ }
+]

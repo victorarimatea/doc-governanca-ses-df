@@ -1,0 +1,608 @@
+[
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferenças; o rodapé do SEI por página (2 linhas) foi descontado do PDF.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nome-base do lote de 14/12/2026 mantido (segue a regra).",
+   "Vigência 'vigente': a SES-DF lista a nota entre as Notas Técnicas Vigentes da GEMEC e ela não declara prazo.",
+   "Títulos de seção 1 a 5 (faixa cinza) com ###; negrito e sublinhado do corpo não marcados, como nas demais notas do SEI do acervo."
+  ],
+  "erros": [
+   "Extrator não reconhece o rodapé do SEI exportado (wkhtmltopdf) 'Nota Técnica 4 (158165665) SEI … / pg. N', que partiu o item 4.1 na quebra de página: retirado e item reunido à mão."
+  ],
+  "inconsistencias": [
+   "Fecho 'Diretor da Vigilância Sanitária' × assinatura eletrônica 'Diretor(a) de Vigilância Sanitária' (mantidos)."
+  ],
+  "id": "R6-0722",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2024-GEMEC-TRANSFORMACAO-ADEQUACAO-DOSE-FARMACIAS-MANIPULACAO.md",
+  "titulo_curto": "NT 4/2024 GEMEC — transformação/adequação de dose em farmácias com manipulação",
+  "linhas": 163,
+  "temas": [
+   "assistencia-farmaceutica",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 48856,
+  "pdf_sha256": "d67fef471f9eaed2f748fcf334c69338321fa7938049ea17dc4715cc551e848a",
+  "palavras_pdf": 681,
+  "faltando": 0,
+  "sobrando": 0
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferenças.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nome-base do lote de 14/12/2026 mantido.",
+   "Relação {tipo: revoga, referencia: Nota Técnica SEI-GDF nº 7/2019 - SES/SVS/DIVISA/GEMEC, alvo: null} pelo item 3.3; a NT 7/2019 não está no acervo.",
+   "R6-0716, R6-0717 e R6-0719 (duplicatas no manifesto, mesmo SHA-256) citados nas Observações; nada transcrito deles.",
+   "Linha '(...)' da citação do item 2.1 separada da alínea 'c.' como no original."
+  ],
+  "erros": [
+   "Extrator juntou '(...)' à alínea seguinte: separado à mão."
+  ],
+  "inconsistencias": [
+   "Título do site traz '(cópia 3)'; o mesmo arquivo está em quatro endereços do site.",
+   "'André Godoy Ramos' no fecho × 'ANDRE GODOY RAMOS' na assinatura eletrônica."
+  ],
+  "id": "R6-0714",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-GEMEC-ETIQUETAS-AUTOADESIVAS-RECEITUARIOS.md",
+  "titulo_curto": "NT 1/2023 GEMEC — etiquetas autoadesivas em receituários",
+  "linhas": 183,
+  "temas": [
+   "prescricao-e-receituario",
+   "assistencia-farmaceutica",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 132451,
+  "pdf_sha256": "48dfd58822cdf51c6e9425a2eaece233bfb9f2ec4f54ed024fdf5eb9feb52d60",
+  "palavras_pdf": 861,
+  "faltando": 0,
+  "sobrando": 0
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferenças; o texto do esquema (leitura visual) fica fora da conferência.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Esquema da intercambialidade guardado (p001-figura-1.png) com texto por leitura visual; dizeres miúdos das embalagens registrados como ilegíveis.",
+   "Número da nota e data separados em linhas próprias; 'LEGISLAÇÃO DE REFERÊNCIA' com ###.",
+   "Status 'Conversão Revisada' pela leitura visual da figura."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Data do documento 31/07/2019, assinatura da gerente 26/08/2019 e do diretor 14/02/2020 (vigência contada da última assinatura).",
+   "Mesmo processo SEI da NT 1/2023 GEMEC (00060-00315867/2019-61)."
+  ],
+  "id": "R6-0713",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2019-GEMEC-INTERCAMBIALIDADE-REFERENCIA-GENERICOS-SIMILARES.md",
+  "titulo_curto": "NT 8/2019 GEMEC — intercambialidade entre medicamentos de referência, genéricos e similares",
+  "linhas": 177,
+  "temas": [
+   "assistencia-farmaceutica",
+   "prescricao-e-receituario",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 290161,
+  "pdf_sha256": "4bbb69ef78906c165985d10de60fd79888c4b8a942e0eec71d1683b7f96983c0",
+  "palavras_pdf": 1026,
+  "faltando": 0,
+  "sobrando": 0
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferenças; cabeçalho e rodapé de impressão do Chrome (9 linhas) descontados do PDF; as chamadas sobrescritas ¹ ² valem 1 e 2 por NFKC, como no texto do PDF.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Escolha da caixa de decisões (CLASSIF-ONDA6-L11): Informativo SES/SVS/DIVEP/GECAMP sem número → INFORMATIVO-SESDF-SN-2020-GECAMP-…, especie outro.",
+   "Vigência nao-verificada (informe da COVID-19 sem prazo e sem revogação expressa; CONCEITOS.md).",
+   "Títulos 'Antecedentes', 'Definição de Caso…' e 'Recomendações' com ###; chamadas de nota recolocadas como sobrescrito."
+  ],
+  "erros": [
+   "Extrator deixou as chamadas sobrescritas '1' e '2' como linhas soltas, partiu a situação 2 e pôs o '2' da nota no meio de 'ficha de notificação'; corrigido à mão.",
+   "Extrator marcou o item 6 das recomendações (em negrito) como título; voltou a item."
+  ],
+  "inconsistencias": [
+   "Site publica o documento como 'Nota Técnica Coronavírus nº 01 (28/01/2020)'; o SEI o identifica como Informativo sem número.",
+   "Numeração '5.' repetida nas recomendações no original (mantida).",
+   "'CÁSSIO' no fecho × 'CASSIO' na assinatura eletrônica."
+  ],
+  "id": "R6-0743",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/INFORMATIVO-SESDF-SN-2020-GECAMP-INFORME-EPIDEMIOLOGICO-CORONAVIRUS-2019-NCOV.md",
+  "titulo_curto": "Informativo GECAMP de 28/01/2020 — informe epidemiológico do coronavírus (2019-nCoV)",
+  "linhas": 164,
+  "temas": [
+   "vigilancia-em-saude",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "pdf_bytes": 167302,
+  "pdf_sha256": "f541f4fa230185db239bd601a1031ea0ad5138e356cd35399a17c5a4d58896c1",
+  "palavras_pdf": 1360,
+  "faltando": 0,
+  "sobrando": 0
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferenças depois da troca das ligaduras 'ti' (3, 8 e U+000E) nos dois lados; texto do gráfico e da tabela em imagem fora da conferência.",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Documento único do SEI: Despacho - SES/SAIS/COAPS de 03/11/2020 seguido do texto da nota informativa; transcrito inteiro, título da nota com ###; nome-base do lote de 14/12 mantido (NOTA-INFORMATIVA-SESDF-SN-2020-COAPS-…), especie nota-tecnica como as demais notas informativas.",
+   "Vigência nao-verificada (nota da COVID-19 sem prazo e sem revogação expressa).",
+   "Gráfico 4 e lâmina de resultados guardados (JPEG original) com rótulos/tabela por leitura visual.",
+   "Aviso do auditor (linha 84, 'com cópias à DIRAPS…' após 'ASCOM') conferido no PDF: são linhas separadas do endereçamento, não parágrafo partido."
+  ],
+  "erros": [
+   "Ligadura 'ti' da Calibri gravada como '3', '8' e U+000E (41 ocorrências): trocada por 'ti' no corpo e na conferência.",
+   "Extrator inverteu a ordem 'Despacho - SES/SAIS/COAPS' / data e separou do item a linha 'pessoas com maior risco…'; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "A nota não traz número nem assinatura própria e fala em 'esta GESSP'; quem assina o documento é o chefe da AAP/COAPS.",
+   "Legenda do Gráfico 4 com 'casdos' (mantido)."
+  ],
+  "id": "R6-0746",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-SN-2020-COAPS-RETOMADA-ATIVIDADES-COLETIVAS-PRIVADOS-DE-LIBERDADE.md",
+  "titulo_curto": "Nota Informativa COAPS (2020) — retomada de atividades coletivas para a população privada de liberdade",
+  "linhas": 245,
+  "temas": [
+   "saude-prisional",
+   "atencao-primaria-a-saude",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "pdf_bytes": 214534,
+  "pdf_sha256": "4b622cbbdb03224b1dc677578b771c4b6d4ed0da043b6bc6dc52e5a59c203f97",
+  "palavras_pdf": 1253,
+  "faltando": 0,
+  "sobrando": 0
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "'ogcio' faltando (2) e 'ofício' sobrando (2): ligadura 'fí' gravada como 'G' no PDF, desfeita na transcrição. Texto do fluxograma (leitura visual) fora da conferência.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nome-base do lote de 14/12 mantido (última sigla CAT-COVID19).",
+   "Vigência nao-verificada (nota da COVID-19 sem prazo e sem revogação expressa).",
+   "Fluxograma em imagem de página inteira (p. 3) guardado e transcrito como lista na ordem do fluxo (§FLUXO 5).",
+   "'- Observações:' digitado no original escapado como '\\- Observações:' para não virar item de lista.",
+   "relacoes: fundamenta-se-em para o Decreto nº 40.475/2020 (DF) e a RDC ANVISA nº 389/2020, citados nos considerandos (alvo null); os Ofícios CONASS não são atos normativos."
+  ],
+  "erros": [
+   "Ligadura 'ti' gravada como '7' (23) e 'fí' como 'G' em 'OGcio' (2): trocadas.",
+   "U+200B colado a 'DO OBJETIVO' retirado (o onda6_sei.py não o converte)."
+  ],
+  "inconsistencias": [
+   "A nota e o fluxograma citam tabelas anexas de doses e diluições que não estão no PDF publicado.",
+   "Nome da Câmara diferente no cabeçalho e na linha 'Elaboradores'.",
+   "Fecho com 'Secretário' × assinatura 'Secretário(a) de Estado de Saúde do Distrito Federal-Interino(a)'."
+  ],
+  "id": "R6-0729",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-8-2020-CAT-COVID19-SEDOANALGESIA-ESCASSEZ-MEDICAMENTOS.md",
+  "titulo_curto": "NT 8/2020 CAT-COVID19 — sedoanalgesia na escassez de medicamentos (COVID-19)",
+  "linhas": 269,
+  "temas": [
+   "terapia-intensiva",
+   "assistencia-farmaceutica",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "pdf_bytes": 719199,
+  "pdf_sha256": "605a8453aaea46900e26b1596bbbb5d9e8458f053ad6c53252edc9c1cf4f8c2d",
+  "palavras_pdf": 1686,
+  "faltando": 2,
+  "sobrando": 2
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferenças; rodapé do SEI por página (4 linhas) descontado; texto das 7 imagens (leitura visual) fora da conferência.",
+  "figuras_guardadas": 7,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nome-base do lote de 14/12 mantido.",
+   "7 imagens guardadas (esquema, 2 tabelas em imagem, 4 telas do SNCR) com texto por leitura visual; tabelas em imagem refeitas em Markdown.",
+   "Dados pessoais: 1 CPF parcialmente mascarado de servidor na tela de resultado (p. 3) tarjado na imagem (regravada em PNG) e transcrito como [número omitido]; nome do servidor (signatário da nota) mantido."
+  ],
+  "erros": [
+   "Rodapé do SEI exportado em cada página não reconhecido pelo extrator: retirado à mão."
+  ],
+  "inconsistencias": [
+   "Site cita 'SEI 166181659' no título; o PDF é o documento SEI 165842260.",
+   "'Retinoicos' (item 1.2) × 'Retinóico' (item 2.6) × 'Retinóides' (tabela em imagem), mantidos."
+  ],
+  "id": "R6-0711",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-4-2025-GEMEC-SISTEMA-NACIONAL-CONTROLE-RECEITUARIOS.md",
+  "titulo_curto": "NT 4/2025 GEMEC — Sistema Nacional de Controle de Receituários (SNCR)",
+  "linhas": 252,
+  "temas": [
+   "prescricao-e-receituario",
+   "assistencia-farmaceutica",
+   "vigilancia-em-saude",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "pdf_bytes": 364490,
+  "pdf_sha256": "f701c317c2451226fe8af116a2b143c259f83cf54df27d649178c19804547e16",
+  "palavras_pdf": 731,
+  "faltando": 0,
+  "sobrando": 0
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferenças; rodapé do SEI por página (4 linhas) descontado.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nome-base do lote de 14/12 mantido (última sigla GEMEC); unidade_emissora com a sigla do cabeçalho, SES/SEAS/SVS/DIVISA/GEMEC.",
+   "Relação {tipo: revoga, referencia: Nota Técnica Nº 7/2021 - SES/SVS/DIVISA/GEMEC, alvo: null} pelo fecho 'Revoga-se…' (e itens 1.2 e 2.5).",
+   "Tabela do item 5 (pp. 2-3) refeita com find_tables() como uma só tabela, alíneas e incisos separados por <br>."
+  ],
+  "erros": [
+   "Extrator embaralhou a tabela do item 5 e marcou como título o item 4.3 (parágrafo em negrito), partindo-o; corrigido.",
+   "Rodapé do SEI exportado em cada página não reconhecido pelo extrator; 'art.' / '6º' partido na assinatura eletrônica; corrigidos."
+  ],
+  "inconsistencias": [
+   "Cabeçalho 'SES/SEAS/SVS/DIVISA/GEMEC' × título do site 'SES/SVS/DIVISA/GEMEC'.",
+   "Item 2.5 cita a 'Nota Técnica N° 7/2021 … de 30 de março de 2020' (ano da data diferente do número).",
+   "Data do documento 07/07/2025 × assinaturas de 31/08 e 01/09/2025."
+  ],
+  "id": "R6-0708",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-11-2025-GEMEC-PRESCRICAO-POR-MEIO-ELETRONICO.md",
+  "titulo_curto": "NT 11/2025 GEMEC — prescrição emitida por meio eletrônico",
+  "linhas": 272,
+  "temas": [
+   "prescricao-e-receituario",
+   "assistencia-farmaceutica",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 88448,
+  "pdf_sha256": "615001a7da60e2f91a2bc98f41f6376844916fde60b7b78f42d8ffcad3f80d0b",
+  "palavras_pdf": 2835,
+  "faltando": 0,
+  "sobrando": 0
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferenças; chamadas sobrescritas em Unicode valem os algarismos do PDF por NFKC; texto das figuras fora da conferência.",
+  "figuras_guardadas": 4,
+  "leituras_pendentes": 2,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nome-base do lote de 14/12 mantido.",
+   "Vigência 'vigente' (sem prazo e sem revogação encontrada), como a NT 10/2024 GVDT (leptospirose) já no acervo.",
+   "Figura 3 (ficha SINAN em branco, 2 imagens) guardada com destaques descritos no marcador e texto do formulário como LEITURA VISUAL PENDENTE — Trilha I (formulário inteiro).",
+   "Quadro 1 refeito como tabela de duas colunas sem cabeçalho (o original não tem).",
+   "Tema atencao-materna-e-infantil como terceiro tema pela seção de transmissão vertical."
+  ],
+  "erros": [
+   "Extrator soltou as chamadas sobrescritas em linhas próprias e partiu seis parágrafos; Quadro 1 em linhas soltas; dois nomes de colaboradores colados na quebra de página; corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "'aves6' em tamanho normal (provável chamada de nota não sobrescrita), mantido.",
+   "GVAZ com o mesmo número em Telefone e Whatsapp."
+  ],
+  "id": "R6-0750",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-11-2024-GVDT-VIGILANCIA-FEBRE-DO-OROPOUCHE.md",
+  "titulo_curto": "NT 11/2024 GVDT — vigilância da febre do Oropouche no DF",
+  "linhas": 383,
+  "temas": [
+   "vigilancia-em-saude",
+   "doencas-infecciosas-e-transmissiveis",
+   "atencao-materna-e-infantil"
+  ],
+  "pdf_bytes": 1436247,
+  "pdf_sha256": "b10002f229b4200a401a8f41dbbe8db985e343f4fa6ac44a8a50f69c59e48f25",
+  "palavras_pdf": 2836,
+  "faltando": 0,
+  "sobrando": 0
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Sem diferenças; cabeçalho repetido (5 linhas × 9 páginas) e números de página descontados do PDF.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Extraída com onda6_word.py (Word impresso por 'Microsoft: Print To PDF'), não com onda6_sei.py.",
+   "Nome-base do lote de 14/12 mantido.",
+   "Vigência 'vigente' (sem prazo; atualização de 28/02/2024), como os demais documentos da GRSS no acervo; início pela data da atualização.",
+   "Cinco tabelas das abas do VigiMed refeitas à mão, título de cada aba em parágrafo antes da tabela; quadro 'SISTEMAS UTILIZADOS…' como tabela de duas colunas.",
+   "Marcadores '»' (13) convertidos em '- ' (regra de listas da Onda 6)."
+  ],
+  "erros": [
+   "Extrator retirou só 'GOVERNO DO DISTRITO FEDERAL' do cabeçalho repetido; o resto (4 linhas por página) ficou no corpo e foi retirado à mão.",
+   "Extrator partiu e desalinhou as tabelas das abas, marcou o quadro 'SISTEMAS UTILIZADOS…' como dois títulos e pôs o quadro de texto do item 2.6 no meio de um parágrafo; corrigidos."
+  ],
+  "inconsistencias": [
+   "Documento sem assinatura nem número SEI; data 13/12/2023 e Atualização 1 em 28/02/2024.",
+   "Subitem '2.4' sem ponto, ao contrário dos demais."
+  ],
+  "id": "R6-0699",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2023-GRSS-NOTIFICACAO-FARMACOVIGILANCIA-VIGIMED.md",
+  "titulo_curto": "NT 2/2023 GRSS — notificação de eventos adversos de farmacovigilância no VigiMed",
+  "linhas": 301,
+  "temas": [
+   "seguranca-do-paciente",
+   "vigilancia-em-saude",
+   "assistencia-farmaceutica"
+  ],
+  "pdf_bytes": 990592,
+  "pdf_sha256": "b5effee1ce21ff26ab523c5bc5d9f1234c8347c53f48918947f90f032aae25d9",
+  "palavras_pdf": 2141,
+  "faltando": 0,
+  "sobrando": 0
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "PDF digitalizado (CamScanner), sem texto extraível: palavras_pdf=0. A conferência palavra a palavra foi substituída por dupla leitura visual das páginas em 200 dpi (432 palavras transcritas), sem diferença entre as leituras; registrado nas Observações.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Obra digitalizada: páginas renderizadas em 200 dpi e transcritas por leitura visual; status 'Conversão Revisada'.",
+   "Nome-base do lote de 14/12 mantido.",
+   "Vigência 'vigente' desde a atualização de 20/02/2019 (sem prazo; GRSS, como os precedentes do acervo).",
+   "fundamenta-se-em para os quatro atos dos considerandos (RDC 36/2013 e 63/2011 com alvo no acervo; RDC 11/2014 e IN 17/2017 DIVISA com alvo null).",
+   "Fora do corpo: cabeçalho repetido da p. 2, números de página, marca 'Scanned with CamScanner' e rubrica manuscrita da margem da p. 1."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Título 'NOTA TÉCNICA Nº 01 GRSS/DIVISA - ATUALIZADA' sem o ano; ano 2017 tirado da data.",
+   "Grafias 'DIVISA/SVS/SES-DF' e 'DIVISA/SVS/SES/DF' no mesmo documento."
+  ],
+  "id": "R6-0704",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2017-GRSS-CDL-FISTULA-ARTERIOVENOSA-HEMODIALISE.md",
+  "titulo_curto": "NT 01/2017 GRSS/DIVISA (atualizada em 2019) — instalação de CDL e confecção de FAV para hemodiálise",
+  "linhas": 144,
+  "temas": [
+   "seguranca-do-paciente",
+   "funcionamento-e-infraestrutura-de-servicos",
+   "doencas-cronicas-nao-transmissiveis",
+   "cuidado-perioperatorio"
+  ],
+  "pdf_bytes": 778544,
+  "pdf_sha256": "34ec221680b8c5765b1a7988987117f89c5c22c845278450bc56ece63ae9d49b",
+  "palavras_pdf": 0,
+  "faltando": 0,
+  "sobrando": 0
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Cabeçalho repetido (5 linhas × 12 páginas) descontado do PDF. Faltando 'ImplementinganAntibioticStewardshi' e 'pProgram', sobrando 'ImplementinganAntibioticStewardshipProgram': endereço da referência 9, partido em duas linhas no PDF, unido na transcrição.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Extraída com onda6_word.py (Word convertido pelo PDFCreator/Ghostscript).",
+   "Nome-base do lote de 14/12 mantido.",
+   "Vigência 'vigente' (sem prazo), como os demais documentos da GRSS no acervo.",
+   "Sem considerandos: registrados como fundamenta-se-em os dois atos que a Apresentação dá como base da obrigação (Portaria GM/MS 2.616/1998, alvo null; RDC 7/2010, alvo RDC-ANVISA-7-2010-UNIDADES-DE-TERAPIA-INTENSIVA).",
+   "Cabeçalho da capa tratado como cabeçalho repetido; expediente da p. 2 refeito com uma linha por nome e cargo."
+  ],
+  "erros": [
+   "Extrator retirou só 4 das 5 linhas do cabeçalho repetido e também a linha 'GOVERNO DO DISTRITO FEDERAL' do corpo da p. 2; corrigido.",
+   "Extrator colou os subtítulos 'Antifúngicos' e 'Antivirais' ao item anterior da lista e partiu o título 3.1; corrigido."
+  ],
+  "inconsistencias": [
+   "Documento sem assinatura nem número SEI.",
+   "'Lenght of therapy', 'wpcontent' e 'BiomérieuxR.' mantidos como no original."
+  ],
+  "id": "R6-0703",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2018-GRSS-GERENCIAMENTO-USO-DE-ANTIMICROBIANOS.md",
+  "titulo_curto": "NT 01/2018 GRSS/DIVISA — gerenciamento do uso de antimicrobianos em serviços de saúde",
+  "linhas": 373,
+  "temas": [
+   "seguranca-do-paciente",
+   "doencas-infecciosas-e-transmissiveis",
+   "assistencia-farmaceutica"
+  ],
+  "pdf_bytes": 61156,
+  "pdf_sha256": "018ec9559df675fc3838ebba57c5f5846d6b671952987810842a03944f76e446",
+  "palavras_pdf": 2465,
+  "faltando": 2,
+  "sobrando": 1
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Cabeçalho repetido (6 linhas × 36 páginas) e números de página descontados do PDF. Sobrando 4, editoriais: 'Item', 'Página' e 'PDF' do cabeçalho da tabela do Sumário (D3) e um 'Hospitais' da junção dos dois níveis do cabeçalho da Tabela 1. O texto lido das 6 imagens fica fora da conferência.",
+  "figuras_guardadas": 6,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Sigla CMSISS conferida: é a última sigla da unidade emissora na capa ('CMSISS/DIVISA/SVS/SES-DF'); nome-base do lote de 14/12 mantido.",
+   "unidade_emissora 'SES/SVS/DIVISA/CMSISS'.",
+   "Vigência 'vigente' (sem prazo), como os demais documentos da GRSS no acervo.",
+   "relacoes vazio: a nota não tem considerandos nem preâmbulo; a Portaria MS 2.616/1998 aparece só como competência da CCIH.",
+   "Seis imagens transcritas por leitura visual (2 fluxogramas em lista, captura de tela, 2 partes da planilha do Anexo II e o modelo do Anexo III); status 'Conversão Revisada'.",
+   "Tabela 1, Sumário, quadro de exemplo, quadro 'Relatório de Investigação' e formulário do Anexo I refeitos à mão."
+  ],
+  "erros": [
+   "Extrator desmontou a Tabela 1, o Sumário e os quadros das pp. 20 a 22 e 34; partiu títulos de dois níveis e pôs os números das notas da Tabela 1 em linhas próprias; corrigidos.",
+   "Extrator retirou a linha 'GOVERNO DO DISTRITO FEDERAL' do corpo da p. 2 e deixou restos do cabeçalho antes dos Anexos; corrigido."
+  ],
+  "inconsistencias": [
+   "Documento sem assinatura nem número SEI.",
+   "Segunda imagem do Anexo II cortada na borda direita (grupo 'FATORES DE RISC[O]').",
+   "E-mail nuiras.ses@gmail.com no item 1.2 e nuiras.geris@gmail.com nos demais trechos.",
+   "Erros do original mantidos: 'poliximina', 'metalo-belatactamase', 'ocorrênciado', 'prolemas', 'fagilidade'."
+  ],
+  "id": "R6-0701",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2022-CMSISS-ENCAMINHAMENTO-CEPAS-INVESTIGACAO-SURTOS.md",
+  "titulo_curto": "NT 01/2022 CMSISS/DIVISA — encaminhamento de cepas à Sub-Rede de Resistência Microbiana e investigação de surtos",
+  "linhas": 739,
+  "temas": [
+   "seguranca-do-paciente",
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 995861,
+  "pdf_sha256": "48fd9cea39499068a0683f6cb5cf715ded512ee4d61df9731e63cbb67d9ed2fc",
+  "palavras_pdf": 7533,
+  "faltando": 0,
+  "sobrando": 4
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "explicacao_diferencas": "Cabeçalho repetido (6 linhas × 25 páginas) e números de página descontados do PDF. 'gripal' + '9' faltando e 'gripal9' sobrando: chamada sobrescrita ⁹ separada da palavra no texto do PDF. Os outros 6 pedaços faltando e 3 sobrando: endereços das referências 3, 21 e 22, partidos em duas linhas no PDF e unidos na transcrição.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina de conferência palavra a palavra do grupo 5 (não é extrator): Conteúdo Integral sem marcação Markdown, imagens e texto de figura contra o texto do PDF sem as linhas retiradas, com ligaduras desfeitas, NFC/NFKC e, com --ti, troca por 'ti' dos caracteres que o wkhtmltopdf/Calibri grava no lugar da ligadura.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/g5_conferir.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Nota da COVID-19 sem prazo nem revogação: vigencia 'nao-verificada' (escolha da noite).",
+   "Nome-base do lote de 14/12 mantido; unidade_emissora 'SES/SAIS/GCCRC' (sigla do título da nota; não inventei siglas para as coordenações).",
+   "relacoes vazio: sem considerandos nem preâmbulo; as Portarias SES-DF 1.321/2018 e GM/MS 2.068/2016 aparecem só no corpo.",
+   "Quadro 1 e as duas caixas do Anexo II como tabelas de uma coluna.",
+   "Logotipos do cabeçalho (2 por página) sem marcador; nenhuma figura de conteúdo."
+  ],
+  "erros": [
+   "Extrator colou os subtítulos 7.1 e 7.2 ao texto e criou o falso item '- Polymerase Chain Reaction)'; não converteu as chamadas sobrescritas ⁹ e ²⁴; partiu o título 6.1; corrigidos."
+  ],
+  "inconsistencias": [
+   "Documento sem assinatura nem número SEI; capa '1ª Versão: 30.04.2020', arquivo 'versão 04.05.20', PDF de 05/05/2020.",
+   "Expediente 'Subsecretário de Atenção Especializada à Saúde' x cabeçalho 'Subsecretaria de Atenção Integral à Saúde'.",
+   "Referência 5 com endereço emendado ao texto da 6; endereços truncados nas refs. 19, 27 e 31."
+  ],
+  "id": "R6-0739",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2020-GCCRC-CICLO-GRAVIDICO-PUERPERAL-COVID-19.md",
+  "titulo_curto": "NT GCCRC 01/2020 — ciclo gravídico-puerperal e patologias ginecológicas no contexto da COVID-19",
+  "linhas": 488,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "pdf_bytes": 846842,
+  "pdf_sha256": "9bf33c932fbbe05925cc9804de3dd69bf9081aaf5586485f5765b139bd448060",
+  "palavras_pdf": 6037,
+  "faltando": 8,
+  "sobrando": 4
+ }
+]
