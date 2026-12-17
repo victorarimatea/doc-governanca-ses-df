@@ -1,0 +1,316 @@
+[
+ {
+  "id": "R6-0809",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-9-2025-GIASS-FLUXO-DECLARACAO-NASCIDO-VIVO-SINASC.md",
+  "titulo_curto": "NI 9/2025 GIASS — fluxo da Declaração de Nascido Vivo (DNV) e atribuições das DIRAPS no SINASC",
+  "linhas": 212,
+  "temas": [
+   "vigilancia-em-saude",
+   "cadastros-e-sistemas-de-informacao",
+   "documentos-medicos"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 58498,
+  "pdf_sha256": "39effdc240cc09d3353733017552406fc0c69b67ab24a22c5b43fc0be3f6438a",
+  "palavras_pdf": 1240,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Conferido no acervo antes de extrair (grep por 9/2025, GIASS, 184787343 e Declaração de Nascido Vivo): não estava transcrita.",
+   "R6-0807 e R6-0809 comparados: o R6-0807 é o Memorando nº 255/2025 - SES/SEAS/SVS/DIVEP/GIASS (doc. SEI 188072174, 1 página, que encaminha a nota aos NVEPI/DIRAPS) seguido da própria Nota Informativa nº 9/2025 (doc. SEI 184787343, páginas 2 a 4); o R6-0809 é só a nota. O texto da nota é idêntico linha a linha nas duas cópias (mesmo código CRC D8B9E341; só muda o número de página do rodapé do SEI); a diferença de SHA-256, de tamanho e de palavras vem do memorando de encaminhamento. Decisão: mesmo documento, transcrito uma vez, a partir do R6-0809 (cópia sem o memorando); o R6-0807 fica como repetição, e o memorando não foi transcrito (é ato de encaminhamento, não nota técnica).",
+   "Títulos 1 a 4 com ### e 3.1, 3.3 e 3.4 com #### (D11); número da nota e data separados.",
+   "Vigência vigente, início na data das assinaturas (26/11/2025); nome NOTA-INFORMATIVA-SESDF-… pela convenção do acervo para notas informativas, com especie nota-tecnica."
+  ],
+  "erros": [
+   "O onda6_sei.py deixou no corpo o rodapé do SEI \"Nota Informativa 9 (184787343) SEI … / pg. N\" (3 vezes), partindo \"no Distrito / Federal.\"; retirado à mão e frase unida."
+  ],
+  "inconsistencias": [
+   "A nota é datada de 17/10/2025, mas as quatro assinaturas são de 26/11/2025.",
+   "No site, o R6-0809 é chamado de \"outra cópia\" e o R6-0807 de original, mas o R6-0807 traz o memorando de encaminhamento antes da nota."
+  ]
+ },
+ {
+  "id": "R6-0788",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-7-2019-GEVIST-TRATAMENTO-PARCERIAS-SEXUAIS-GESTANTES-COM-SIFILIS.md",
+  "titulo_curto": "NT 7/2019 GEVIST — tratamento e seguimento das parcerias sexuais de gestantes com sífilis",
+  "linhas": 162,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "atencao-materna-e-infantil"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 143659,
+  "pdf_sha256": "527d2ea4dd2c1672d0df32bbdec48aa1b0f5b50cd00efee49a7584c62737b796",
+  "palavras_pdf": 1050,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Conferido no acervo antes de extrair (grep por 7/2019, GEVIST, 28004976 e parcerias sexuais): não estava transcrita; a Circular nº 1/2022 GEVIST (no acervo) se declara complementar a ela e a NT 10/2019 GEVIST remete a ela pelo número SEI.",
+   "Tabela de esquemas (2 colunas) montada à mão, conferida na imagem; alíneas a. e b. do monitoramento separadas; intertítulos sem número com ### (D11).",
+   "Vigência vigente (sem prazo nem revogação; a Circular 1/2022 a complementa sem revogar)."
+  ],
+  "erros": [
+   "O onda6_sei.py achatou a tabela de duas colunas em parágrafos intercalados e colou as alíneas a. e b. ao parágrafo anterior; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Impressão do Chrome de 14/01/2021 de nota assinada em 09-10/09/2019."
+  ]
+ },
+ {
+  "id": "R6-0814",
+  "arquivo_md": "",
+  "titulo_curto": "NT 2/2020 ARAS — genitália ambígua / DDS (repetida)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 182349,
+  "pdf_sha256": "6891c6fcee72fa341f4ce01c1409f18d00e668b8d3855acb4d686eb71745f570",
+  "palavras_pdf": 0,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "ja-no-acervo: 10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2020-ARAS-GENITALIA-AMBIGUA-DDS.md"
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Cabeçalho conferido: Nota Técnica SEI-GDF n.º 2/2020 - SES/SAIS/ARAS, documento SEI 39068501, assunto Distúrbio de Diferenciação Sexual (DDS) – genitália ambígua. Mesmo documento SEI da transcrição existente; conteúdo comparado palavra a palavra com ela: só diferem o cabeçalho/rodapé de impressão do Chrome e o bloco editorial da transcrição.",
+   "Não transcrita. A transcrição existente foi feita do R6-0530, PDF só em imagem (5 páginas sem camada de texto); o R6-0814 tem camada de texto (Chrome/81, 19/05/2020) e pode servir para revisar a transcrição existente, se a coordenadora quiser."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0807",
+  "arquivo_md": "",
+  "titulo_curto": "NI 9/2025 GIASS precedida do Memorando 255/2025 (repetida)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 99530,
+  "pdf_sha256": "7845690d335c290879fd2cbede96e43bc021d411c15642f493b0fb93cc6ca328",
+  "palavras_pdf": 0,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "repetida: mesma Nota Informativa nº 9/2025 - SES/SEAS/SVS/DIVEP/GIASS (doc. SEI 184787343) transcrita a partir do R6-0809 em 10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-9-2025-GIASS-FLUXO-DECLARACAO-NASCIDO-VIVO-SINASC.md; a página 1 do R6-0807 é o Memorando nº 255/2025 de encaminhamento (memorando, não transcrito)"
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Comparado com o R6-0809 (ver a entrada R6-0809): página 1 é o Memorando nº 255/2025 - SES/SEAS/SVS/DIVEP/GIASS (doc. SEI 188072174), que encaminha a nota; páginas 2 a 4 são a mesma Nota Informativa nº 9/2025 (doc. SEI 184787343, mesmo CRC), com texto idêntico. Não transcrita: repetida do R6-0809; o memorando de encaminhamento não é da pasta 10."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "SHA-256 e número de palavras diferentes do R6-0809 só por causa do memorando de encaminhamento (exportação do SEI de 20/05/2026, contra 09/01/2026 do R6-0809)."
+  ]
+ },
+ {
+  "id": "R6-0813",
+  "arquivo_md": "",
+  "titulo_curto": "NT 3/2020 ARAS — triagem neonatal / teste do pezinho (repetida)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 179349,
+  "pdf_sha256": "9bec9e5f75bfee23673ba153bdc9cc5c515cc11b21663fb1c0e34f963f9663b2",
+  "palavras_pdf": 0,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "ja-no-acervo: 10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-3-2020-ARAS-TRIAGEM-NEONATAL-TESTE-DO-PEZINHO.md"
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Cabeçalho conferido: Nota Técnica N.º 3/2020 - SES/SAIS/ARAS, documento SEI 39071979, assunto Triagem Neonatal Biológica – Teste do pezinho. Mesmo documento SEI da transcrição existente (feita do R6-0536, impressão de 05/06/2024); conteúdo comparado palavra a palavra: só diferem o cabeçalho/rodapé de impressão do Chrome e o bloco editorial. Não transcrita."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O R6-0813 é impressão do Chrome de 05/08/2020 (5 páginas); a do acervo, de 05/06/2024 (4 páginas); mesmo texto."
+  ]
+ },
+ {
+  "id": "R6-0795",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-2-2021-GEVIST-REGISTRO-TESTES-RAPIDOS-PENICILINA-SIFILIS-ESUS.md",
+  "titulo_curto": "NI 2/2021 GEVIST — registro de testes rápidos e administração de penicilina para sífilis no e-SUS",
+  "linhas": 279,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "cadastros-e-sistemas-de-informacao",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 712564,
+  "pdf_sha256": "635eb1da49b265d8c1ab6832c6b14cbb4b65474f20cbae6371318c2fc349dbb8",
+  "palavras_pdf": 902,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Textos das 8 telas lidos de imagem ficam fora da conferência.",
+  "figuras_guardadas": 8,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Conferido no acervo antes de extrair (grep por 2/2021, GEVIST, 66278886 e assunto): não estava transcrita.",
+   "8 telas do e-SUS AB PEC / e-SUS APS guardadas (formato original) e transcritas por leitura visual; postas na ordem da página (acima do texto de cada página).",
+   "Dados pessoais: as telas das páginas 7 e 8 mostram a idade de uma usuária em anos, meses e dias na data do atendimento (22/07/2021), o que permite deduzir a data de nascimento; a linha foi tarjada em preto nas duas imagens guardadas (2 tarjas) e não transcrita. Nome do cidadão e do profissional já vinham encobertos no original. Nenhum CPF/CNS.",
+   "Títulos 1. e 2. com ###; número da nota e data separados na ordem da página."
+  ],
+  "erros": [
+   "O onda6_sei.py inverteu a ordem do número da nota e da data na mesma linha e colou a frase da página 4 ao parágrafo da página 3; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "A nota é datada de 21/07/2021 e as assinaturas são de 23 a 26/07/2021.",
+   "O texto diz \"regente ou não reagente\" (grafia mantida)."
+  ]
+ },
+ {
+  "id": "R6-0816",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2023-GVDT-FLUXO-COLETA-IGRA-INFECCAO-LATENTE-TUBERCULOSE.md",
+  "titulo_curto": "NT 2/2023 GVDT — fluxo de coleta e encaminhamento para IGRA (infecção latente pela tuberculose)",
+  "linhas": 388,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "apoio-diagnostico",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 218699,
+  "pdf_sha256": "86a720f76e2241e75c999c103012e7534427a0e7478444094951454011b5ab82",
+  "palavras_pdf": 2693,
+  "faltando": 3,
+  "sobrando": 1,
+  "explicacao_diferencas": "Faltam \"O\", \"b\", \"s\" e sobra \"Obs\": o rótulo \"Obs.:\" das observações do Quadro 2 vem com letras espaçadas na camada de texto (\"O b s . :\") e foi escrito junto, como aparece na página. Textos dos 2 fluxogramas e da ilustração, lidos de imagem, ficam fora da conferência.",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Conferido no acervo antes de extrair (grep por 2/2023, GVDT, 105473090, IGRA, Quantiferon): não estava transcrita. É nota da SES-DF (as notas do MS aparecem só nas referências).",
+   "Quadro 1 (rotas do LACEN), Quadro 2 (tratamento da ILTB, células mescladas vazias nas linhas seguintes) e a ficha do Anexo I montados à mão em Markdown, conferidos na imagem das páginas; doses relidas contra a imagem.",
+   "No Quadro 2, \"(>10 anos)\" da camada de texto está sublinhado na página e aparece como \"≥\"; transcrito \"(≥10 anos)\".",
+   "Figuras 1 e 2 (PNG com máscara de transparência aplicada sobre fundo branco) e a ilustração da coleta (rótulo \"17-25°C\") guardadas e transcritas por leitura visual.",
+   "Nota de rodapé [1] mantida no lugar do original (parágrafo \"Referência: …\" depois das referências), sem o traço separador.",
+   "Títulos: itens 1-4, ANEXO I e REFERÊNCIAS com ###; intertítulos do item 4 com ####; subtítulos a.-d. com #####."
+  ],
+  "erros": [
+   "O onda6_sei.py deixou o rodapé do SEI no corpo (8 vezes), colando-o à \"Observação\" da página 2 e ao subtítulo \"b. Passo a passo da coleta:\", e partindo duas frases; achatou os dois quadros e a ficha do Anexo I; colou as alíneas b) e c). Tudo corrigido à mão."
+  ],
+  "inconsistencias": [
+   "O texto pede tubo de heparina de lítio, mas o código de material citado é de tubo \"C/HEPARINA SODICA\" (mantido).",
+   "A referência \"Nota Informativa nº 399/2021-CGAFME/DAF/SCTIE/MS\" aponta para endereço de \"nota-tecnica-no-399-2021\" (mantido).",
+   "Nota datada de 07/02/2023, com assinaturas de 07/02 a 07/03/2023; PDF exportado pelo SEI em 14/05/2025."
+  ]
+ },
+ {
+  "id": "R6-0797",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-GCDRC-MANEJO-CLINICO-SIFILIS-CONGENITA.md",
+  "titulo_curto": "NT 1/2023 GCDRC — manejo clínico da sífilis congênita no DF",
+  "linhas": 340,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "atencao-materna-e-infantil",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 674211,
+  "pdf_sha256": "0335270bf110678105f1c074a2b100c50958aa7ca3fad272d152740ee7244832",
+  "palavras_pdf": 3406,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Textos das 2 figuras e dos 3 quadros, lidos de imagem, ficam fora da conferência.",
+  "figuras_guardadas": 5,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Conferido no acervo antes de extrair (grep por 1/2023, GCDRC, 109384815, sífilis congênita): não estava transcrita.",
+   "Figura 1, Quadros 1 a 3 e Figura 2 são imagens; guardadas e transcritas por leitura visual (quadros em tabela, cada dose e intervalo relido contra a imagem ampliada; chamadas de nota como sobrescritos).",
+   "Relação \"altera\" com a Nota Técnica N.º 9/2020 - SES/SVS/DIVEP/GEVIST (alvo null, fora do acervo), porque o texto diz que esta nota atualiza as orientações daquela sobre o manejo clínico da sífilis congênita; vigência da NT 9/2020 não afirmada.",
+   "O sinal U+0336 (traço longo combinante, mostrado como travessão) do item 15 transcrito \"–\".",
+   "Item 11, que o extrator marcou como título e partiu, voltou a parágrafo; intertítulos sem número com ###."
+  ],
+  "erros": [
+   "O onda6_sei.py marcou o item 11 como título (### ) e o partiu em dois parágrafos, partiu a sexta assinatura na quebra de página e juntou as legendas dos Quadros 2 e 3; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "O item 16 repete o texto do item 12 (mantido).",
+   "Nota datada de 29/03/2023, assinaturas de 05 a 12/04/2023."
+  ]
+ },
+ {
+  "id": "R6-0777",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-4-2025-GESSP-DOACAO-TRANSPLANTE-ORGAOS-PRIVADOS-DE-LIBERDADE.md",
+  "titulo_curto": "NI 4/2025 GESSP — fluxo de doação e transplante de órgãos envolvendo pessoas privadas de liberdade",
+  "linhas": 411,
+  "temas": [
+   "saude-prisional",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 797693,
+  "pdf_sha256": "fcaad7bbd5cc6bf49f2974e22322ee5f5b45959a7c5eca8a4671eef7dde3bf96",
+  "palavras_pdf": 3738,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Textos do organograma e dos anexos b e c, lidos de imagem, ficam fora da conferência; anexos a, d (2 páginas), e e f pendentes de leitura visual (Trilha I).",
+  "figuras_guardadas": 8,
+  "leituras_pendentes": 5,
+  "dividido": false,
+  "propostas_tema": [
+   "Tema novo sugerido: doação e transplante de órgãos e tecidos (CET-DF, NOPO, banco de olhos); hoje sem tema próprio na taxonomia — usados saude-prisional e atencao-hospitalar."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Conferido no acervo antes de extrair (grep por 4/2025, GESSP, 178695917, doação e transplante): não estava transcrita.",
+   "Tabela das UBSP (região de saúde em células mescladas, vazias nas linhas seguintes) e tabela de duas colunas das etapas do item 7 (sem cabeçalho no original; cabeçalho vazio em Markdown) montadas à mão, conferidas na imagem.",
+   "Anexos a-f são imagens de formulários em branco: guardadas as 7 imagens; b (Declaração de União Estável) e c (Declaração de Recusa) transcritos por leitura visual; a, d (2 páginas), e e f são formulários inteiros ou carta extensa e ficaram com [LEITURA VISUAL PENDENTE — Trilha I] (5 leituras pendentes).",
+   "Organograma do item 6 guardado e transcrito em lista hierárquica.",
+   "Quatro unidades destinatárias separadas em linhas próprias; número da nota e data separados; intertítulos dos itens 8 e 9 com ####.",
+   "Dados pessoais: nenhum; formulários em branco; telefones e e-mails da CET/NOPO são institucionais."
+  ],
+  "erros": [
+   "O onda6_sei.py deixou o rodapé do SEI no corpo (14 vezes), partiu cerca de 13 parágrafos no meio da frase (linhas longas do texto justificado antes de palavra em maiúscula), achatou as duas tabelas e intercalou as células da tabela do item 7 no texto; tudo corrigido à mão e conferido."
+  ],
+  "inconsistencias": [
+   "No texto, as alas de segurança estão no \"Hospital Regional Leste(HRL)\"; na referência da mesma Portaria Conjunta nº 03/2014, \"Hospital Regional do Paranoá (HRP)\".",
+   "Na tabela das UBSP, a UBS 20 (CDP) tem o mesmo endereço SEI da UBS 14 (UBS14-SSB).",
+   "Referência com data \"06 de mail de 2014\" (mantida).",
+   "Nota datada de 13/08/2025, assinaturas de 13/08 a 05/09/2025."
+  ]
+ }
+]

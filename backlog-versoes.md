@@ -2,6 +2,51 @@
 
 ---
 
+## v1.85.0 — 2026-12-17
+
+**Tipo de alteração:** Onda 6 — décimo segundo lote (40 notas técnicas, notas informativas e uma circular, lote 4, com as quatro obras longas devolvidas em 16/12)
+**Autorizado por:** `AUTONOMIA.md` §1 (transcrição nova com conferência palavra a palavra; correção de metadados); tarefa agendada da Onda 6 (recriada em 15/12/2026 no projeto BIBLIOTECA - NORMATIVAS)
+**Status:** ativo
+**Exposição de motivos:** seguir a fila do R6-02. O push foi conferido antes de transcrever (`git push --dry-run`). Os 50 arquivos da fila vieram do ramo `entrada` e bateram com o SHA-256 do manifesto; o computador do Victor não foi usado. A caixa de decisões não tinha resposta nova sobre a Onda 6. Seguindo a lição da v1.83.0, cada uma das quatro obras longas devolvidas (R6-0740, R6-0674, R6-0705, R6-0724) teve um grupo próprio; as 44 obras curtas foram divididas em cinco grupos de 8 a 9, equilibrados por palavras e imagens (imagem como ~250 palavras), com os pares "outra cópia" do manifesto no mesmo grupo. Nove grupos em duas levas (cinco e quatro agentes). R6-0664 e R6-0805 (memorandos circulares, para `11-atos-ordinatorios/`) ficaram fora da distribuição.
+
+### Alterações
+- 40 transcrições novas em `10-protocolos-e-notas-tecnicas/` (pasta com 538 documentos), todas aprovadas por `ferramentas/onda6_consolidar.py`; 94 figuras guardadas em 21 pastas de `assets/` (9,9 MB). Da fila de 50: 40 transcritas, 8 repetidas achadas pelos agentes, 2 fora da distribuição (memorandos).
+  - Obras longas: EPI nos serviços de saúde na COVID-19, atualização 4 (R6-0740, NT 1/2020 GRSS, 16.494 palavras, 11 tabelas, 9 figuras; `saude-do-trabalhador` como tema principal); Nota Informativa 2/2021 GAFAE, hepatites virais do CEAF para o CESAF (R6-0674, com o processo SEI inteiro em anexo: relatório do Projeto Hepatites MS/OPAS/UNIVILLE, Memorando 33/2021 e seis despachos; três e-mails pessoais omitidos); prevenção e controle de bactérias multirresistentes (R6-0705, NT 1/2015 GERIS — o PDF diz GERIS, não GRSS; uma tela do TrakCare com dados de paciente não guardada); diagnóstico e manejo da COVID-19 na pediatria (R6-0724, NT 10/2020 CAT-COVID19, 190 ligaduras corrigidas no contexto).
+  - Sífilis, IST e tuberculose (GEVIST, GCDRC, GVDT, GESSP): NT 7, 9, 10 e 11/2019, NT 9, 10, 12 e 13/2020, NT 1/2021 e NI 2/2021 da GEVIST, Circular 1/2022 GEVIST (parcerias sexuais de gestantes com sífilis, `especie: circular`), NT 1/2023 GCDRC (manejo da sífilis congênita), NT 5/2026 GEVIST (penicilina benzatina com lidocaína), NI 14/2024 (testes rápidos de IST em ações extramuros), NI 9/2024 (LF-LAM), NT 2/2023 GVDT (IGRA) e NI 8/2025 GESSP (tuberculose no sistema prisional).
+  - Declarações e sistemas de informação (GIASS, GEVIST): NT 1/2022 e NT 1/2024 GIASS (declaração de óbito; doadores de órgãos e corpos), NI 1/2025 (seletor de causa básica do SIM, com o Ofício 208/2024 do MS e as listas da CID-10 em anexo), NI 7 e 9/2025 e NI 1 e 2/2026 (SIM, SINASC, DO e DNV; a NI 2/2026 com o Memorando Circular 4/2026 em anexo), NI 2/2025 (completitude da residência no SINAN NET).
+  - Outras: medicamentos do tracoma (R6-0812, NI 11/2021 GAFAE), insulinas análogas e medicamentos nas UBS do sistema prisional (R6-0778, R6-0780, GCBAF), doação e transplante de órgãos para privados de liberdade (R6-0777, NI 4/2025 GESSP), palivizumabe nas sazonalidades de 2024 e 2025 (R6-0767, R6-0766, ARAS, `exaurida`), ondas de calor (R6-0781, NI 1/2025 GVAFNB), quesito raça/cor (R6-0769, NT 1/2022 GASPVP), Caderneta de Saúde do Adolescente (R6-0770, NT 1/2016 GCV), SIGA-APS (R6-0818, NT 6/2024 COAPS) e encaminhamento à fisioterapia em neurologia adulto (R6-0772, NT 9/2021 GESSF).
+- Relação gravada pela coordenadora: na NT 1/2023 GCDRC (R6-0797), o `alvo` da relação `altera` passou de `null` para a NT 9/2020 GEVIST (R6-0790), transcrita no mesmo lote. Outras relações novas com `alvo: null`: R6-0786 `altera` a NT 6/2018 GEDST; R6-0780 `revoga` as NT 2/2020, 4/2023 e 14/2023; R6-0705 `fundamenta-se-em` a RDC 42/2010 e a NR 32.
+- Manifesto (`revisoes/ONDA-6-MANIFESTO.tsv`): a fila marcou "ja-no-acervo" R6-0768 e R6-0810; os agentes acharam R6-0759 (NT 1/2023 GESCIR, do R6-0305), R6-0763 (NT 1/2022 ASCCAN, do R6-0421), R6-0764 (NT 1/2022 DUAEC, do R6-0362), R6-0782 (NI 4/2025 GASPVP, do R6-0655), R6-0813 e R6-0814 (NT 3 e 2/2020 ARAS), R6-0817 (outra exportação do R6-0779) e R6-0807 (a mesma NI 9/2025 GIASS do R6-0809, com o memorando de encaminhamento na p. 1), marcados à mão com o caminho. O "outra cópia" do manifesto em R6-0763 e R6-0764 estava errado: são documentos diferentes, cada um já no acervo.
+- Rastro do lote em `revisoes/onda6-lotes/2026-12-17/` (nove relatórios, 20 ajustes listados no `AJUSTES.md`).
+- PDFs na `00-entrada` com o nome-base de cada Markdown: não copiados (o computador do Victor não foi ligado a esta execução); a lista dos 40 está no item COPIA-00ENTRADA-2026-12-17 da caixa de decisões.
+- `TAXONOMIA.md`: distribuição recontada sobre 720 documentos (B20 IST, HIV e hepatites de 13 a 28 como tema principal e de 23 a 39 no total; B5 vigilância de 15 a 22 e de 86 a 103; F5 cadastros e sistemas de informação de 6 a 8 e de 29 a 41; B19 saúde prisional de 8 a 12 e de 15 a 19; B6 de 54 a 65 no total; E2 documentos médicos de 7 a 13 no total; demais no histórico da página). Proposta nova: "Doação e transplante de órgãos e tecidos" (R6-0777), levada à caixa no item TEMAS-ONDA6-L12 (reservado).
+- `INDICE.md`, `README.md`, `REVISAO-CONTROLE.md` e o manifesto atualizados por `onda6_consolidar.py --aplicar`; `ROADMAP-ACERVO.md` (R6-02: 536 de 621 obras).
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência palavra a palavra registrada nas Observações das 40: 35 com zero diferença; R6-0705 (25 faltando, 14 sobrando em 8.304: cabeçalhos de tabela repetidos, "%" gravado no lugar do "x" das fórmulas, ligadura, endereço unido, marcadores), R6-0803 (30 e 9: cabeçalho de coluna repetido e título editorial do anexo), R6-0794 (8 e 5: ligaduras e letras espaçadas), R6-0806 (0 e 11: título do anexo), R6-0816 (3 e 1: "O b s" espaçado), todas explicadas. `--auditar` nos 40: nenhum erro, nenhum aviso.
+2. YAML lido sem erro; `temas` e `subtemas` só da taxonomia v2.4, no máximo quatro; os `alvo` das relações novas apontam para documento existente ou são `null`.
+3. Totais: 720 documentos no `INDICE.md`; `python3 ferramentas/hierarquia.py`: 721 (com a nota comparativa). `python3 ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos conferidos.
+4. Nenhum arquivo apagado (`git diff --diff-filter=D` vazio).
+5. Esta entrada. Dados pessoais: nenhum CPF nos 40 .md (varredura de padrão); telas com dados de pacientes reais não guardadas (R6-0705, R6-0800, R6-0815); idade exata de uma usuária tarjada em duas telas do e-SUS (R6-0795); três e-mails pessoais omitidos (R6-0674).
+
+### Lições do lote
+- Um grupo por obra longa funcionou: as quatro obras devolvidas em 16/12 fecharam, três delas com zero diferença na conferência.
+- O "outra cópia" do manifesto não é confiável: dos quatro pares desta fila, um era a mesma exportação (R6-0779/R6-0817), um tinha o memorando de encaminhamento a mais (R6-0807/R6-0809) e dois eram notas diferentes com o mesmo número (R6-0763/R6-0764). A comparação pelo número SEI e pelo CRC resolveu todos.
+- Seis repetições passaram pela fila (`onda6_fila.py`) porque o título do site não traz unidade nem número; a busca do agente pelo número do documento SEI pegou todas.
+- A cópia `onda6_sei_g8_wk.py` (rodapé do SEI nos PDFs do wkhtmltopdf/Qt) foi reaproveitada sem mudança por quatro grupos; é a candidata mais forte à incorporação no extrator do repositório.
+- A Calibri do wkhtmltopdf trocou ligaduras por mais caracteres que os já vistos (R6-0724: ">", "[", "?", "l", "f"; R6-0674: um algarismo diferente em cada documento do processo).
+
+### Pendências
+- Leituras visuais (Trilha I): R6-0777 (5: formulários em branco dos anexos a, d, e, f e uma carta extensa); R6-0794 (2: fichas do SINAN inteiras).
+- Ajustes de extrator propostos e não incorporados (nenhum testado em três obras já publicadas; rastro em `revisoes/onda6-lotes/2026-12-17/`): `onda6_sei_g*_wk.py` (cópia da g8 usada nos grupos 2, 4, 7 e 9 — candidata a incorporação, falta o teste em três obras publicadas), `onda6_sei_g9_ctl.py` (ligaduras gravadas como caracteres de controle pelo Firefox, R6-0778), rotinas de tabela por obra (`g6_tabelas_grade_R6-0791.py`, `g7_tabelas_colunas_r0818.py`, `g7_tabela_cid_r0803.py`) e de montagem e conferência dos grupos 2, 4 e 9. Somam-se aos pendentes das v1.56.0 a v1.83.0.
+- R6-0664 e R6-0805 (memorandos circulares) e R6-0819 (NT 5/2026 GVDANT, doença falciforme) seguem pendentes no lote 4; os dois memorandos pedem uma transcrição fora dos agentes, em `11-atos-ordinatorios/`.
+- Sugestões dos agentes, sem mudança nesta versão: versão 1.1 da NT 1/2022 DUAEC (Essure) com a 11ª assinatura eletrônica da impressão R6-0764; revisão da NT 2/2020 ARAS (genitália ambígua) pelo R6-0814, que tem camada de texto (a transcrição atual veio de PDF só em imagem); citar a NT 1/2022 GIASS (R6-0801) nas Observações da NT 1/2024 GIASS, que a complementa; R6-0796 é circular (ficou na pasta 10 pelo precedente da `CIRCULAR-SESDF-2-2020-COASIS`).
+- Para o Victor (caixa de decisões): tema novo (TEMAS-ONDA6-L12, reservado); cópia dos PDFs (COPIA-00ENTRADA-2026-12-17, reservado).
+- Relações sem tipo na skill, só nas Observações: R6-0740 citada pela NT 1/2020 COAPS (R6-0616); R6-0801 complementada pela NT 1/2024 GIASS; R6-0778 talvez revogada tacitamente pela R6-0780 (a NI 16/2025 revoga a NT 14/2023 "com seus documentos vinculados", sem citar a NI 6/2023).
+- Inconsistências do original (R6-0674: nota e relatório divergem no número de pacientes e na data do piloto; R6-0724: numeração do Sumário diferente do corpo) registradas nas Observações.
+
+---
+
 ## v1.84.0 — 2026-12-16
 
 **Tipo de alteração:** taxonomia v2.4 — tema novo B31 Saúde do trabalhador e revisão da classificação (regra 9)

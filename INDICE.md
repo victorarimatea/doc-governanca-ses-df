@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-16 (Onda 6: 43 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 725 (680 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-17 (Onda 6: 40 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 765 (720 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -269,7 +269,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (498 documentos)
+## 10-protocolos-e-notas-tecnicas/ (538 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -773,6 +773,46 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `NOTA-TECNICA-SESDF-8-2019-GEMEC-INTERCAMBIALIDADE-REFERENCIA-GENERICOS-SIMILARES.md` | NT 8/2019 GEMEC — intercambialidade entre medicamentos de referência, genéricos e similares | ~177 |
 | `NOTA-TECNICA-SESDF-8-2020-CAT-COVID19-SEDOANALGESIA-ESCASSEZ-MEDICAMENTOS.md` | NT 8/2020 CAT-COVID19 — sedoanalgesia na escassez de medicamentos (COVID-19) | ~269 |
 | `NOTA-TECNICA-SESDF-8-2025-GEMEC-EXAMES-ANALISES-CLINICAS-FARMACIAS-DROGARIAS.md` | NT 8/2025 GEMEC — exames de análises clínicas em farmácias e drogarias (RDC 978/2025) | ~453 |
+| `CIRCULAR-SESDF-1-2022-GEVIST-PARCERIAS-SEXUAIS-GESTANTES-COM-SIFILIS.md` | Circular 1/2022 GEVIST — tratamento e seguimento das parcerias sexuais de gestantes com sífilis | ~189 |
+| `NOTA-INFORMATIVA-SESDF-1-2025-GIASS-SELETOR-CAUSA-BASICA-SIM-CID-10.md` | NI 1/2025 GIASS — tabelas de decisão do Seletor de Causa Básica (SIM) e alterações da CID-10 | ~796 |
+| `NOTA-INFORMATIVA-SESDF-1-2025-GVAFNB-ONDAS-DE-CALOR-VIGIDESASTRES.md` | NI 1/2025 GVAFNB — ondas de calor (VIGIDESASTRES-DF) | ~167 |
+| `NOTA-INFORMATIVA-SESDF-1-2026-GIASS-PREENCHIMENTO-DECLARACAO-DE-OBITO.md` | Nota Informativa 1/2026 GIASS — preenchimento da Declaração de Óbito | ~274 |
+| `NOTA-INFORMATIVA-SESDF-11-2021-GAFAE-MEDICAMENTOS-TRACOMA.md` | Nota Informativa 11/2021 GAFAE — medicamentos para tratamento do tracoma | ~199 |
+| `NOTA-INFORMATIVA-SESDF-14-2024-GEVIST-TESTES-RAPIDOS-IST-ACOES-EXTRAMUROS.md` | Nota Informativa 14/2024 GEVIST — testes rápidos de IST em ações extramuros | ~200 |
+| `NOTA-INFORMATIVA-SESDF-16-2025-GCBAF-MEDICAMENTOS-UNIDADES-BASICAS-SAUDE-PRISIONAL.md` | NI 16/2025 GCBAF — medicamentos nas UBS prisionais | ~314 |
+| `NOTA-INFORMATIVA-SESDF-2-2021-GAFAE-HEPATITES-VIRAIS-CEAF-PARA-CESAF.md` | Nota Informativa 2/2021 GAFAE — hepatites virais do CEAF para o CESAF (com relatório do Projeto Hepatites MS/OPAS/UNIVILLE, Memorando 33/2021 e seis despachos) | ~1294 |
+| `NOTA-INFORMATIVA-SESDF-2-2021-GEVIST-REGISTRO-TESTES-RAPIDOS-PENICILINA-SIFILIS-ESUS.md` | NI 2/2021 GEVIST — registro de testes rápidos e administração de penicilina para sífilis no e-SUS | ~279 |
+| `NOTA-INFORMATIVA-SESDF-2-2025-GIASS-COMPLETITUDE-RESIDENCIA-SINAN-NET.md` | Nota Informativa 2/2025 GIASS — completitude dos dados de residência no Sinan NET | ~291 |
+| `NOTA-INFORMATIVA-SESDF-2-2026-GIASS-PREENCHIMENTO-DECLARACAO-NASCIDO-VIVO.md` | NI 2/2026 GIASS — preenchimento da Declaração de Nascido Vivo | ~414 |
+| `NOTA-INFORMATIVA-SESDF-4-2025-GESSP-DOACAO-TRANSPLANTE-ORGAOS-PRIVADOS-DE-LIBERDADE.md` | NI 4/2025 GESSP — fluxo de doação e transplante de órgãos envolvendo pessoas privadas de liberdade | ~411 |
+| `NOTA-INFORMATIVA-SESDF-6-2023-GCBAF-INSULINAS-ANALOGAS-DM2-SISTEMA-PRISIONAL.md` | NI 6/2023 GCBAF — insulinas análogas para DM2 no sistema prisional | ~195 |
+| `NOTA-INFORMATIVA-SESDF-7-2025-GIASS-CODIGOS-ARAPOANGA-AGUA-QUENTE-SIM-SINASC.md` | NI 7/2025 GIASS — códigos de Arapoanga e Água Quente no SIM/SINASC | ~170 |
+| `NOTA-INFORMATIVA-SESDF-8-2025-GESSP-TUBERCULOSE-SISTEMA-PRISIONAL.md` | Nota Informativa 8/2025 GESSP — atenção à tuberculose no sistema prisional do DF (intersetorial) | ~402 |
+| `NOTA-INFORMATIVA-SESDF-9-2024-GEVIST-TESTE-RAPIDO-LF-LAM-TUBERCULOSE-PVHA.md` | NI 9/2024 GEVIST — teste rápido LF-LAM para tuberculose em PVHA | ~261 |
+| `NOTA-INFORMATIVA-SESDF-9-2025-GIASS-FLUXO-DECLARACAO-NASCIDO-VIVO-SINASC.md` | NI 9/2025 GIASS — fluxo da Declaração de Nascido Vivo (DNV) e atribuições das DIRAPS no SINASC | ~212 |
+| `NOTA-TECNICA-SESDF-1-2015-GERIS-PREVENCAO-CONTROLE-BACTERIAS-MULTIRRESISTENTES.md` | Nota Técnica nº 01/2015 GERIS/DIVISA — prevenção e controle de bactérias multirresistentes | ~789 |
+| `NOTA-TECNICA-SESDF-1-2016-GCV-CADERNETA-SAUDE-ADOLESCENTES.md` | NT 1 GCV/DAEAP/COAPS/SAIS (2016) — Caderneta de Saúde de Adolescentes | ~229 |
+| `NOTA-TECNICA-SESDF-1-2020-GRSS-EPI-SERVICOS-SAUDE-COVID-19.md` | NT GRSS/DIVISA nº 01/2020 — EPI nos serviços de saúde na COVID-19 (atualização 4, 26/10/2020) | ~1570 |
+| `NOTA-TECNICA-SESDF-1-2021-GEVIST-VIGILANCIA-EPIDEMIOLOGICA-SIFILIS.md` | NT 1/2021 GEVIST — vigilância epidemiológica da sífilis (adquirida, gestante, congênita) | ~450 |
+| `NOTA-TECNICA-SESDF-1-2022-GASPVP-QUESITO-RACA-COR-ETNIA-AUTODECLARACAO.md` | NT 1/2022 GASPVP — quesito raça, cor e etnia e autodeclaração | ~199 |
+| `NOTA-TECNICA-SESDF-1-2022-GIASS-FLUXO-CONTRAFLUXO-DECLARACAO-DE-OBITO.md` | NT 1/2022 GIASS — fluxo e contrafluxo dos formulários de Declaração de Óbito | ~242 |
+| `NOTA-TECNICA-SESDF-1-2023-GCDRC-MANEJO-CLINICO-SIFILIS-CONGENITA.md` | NT 1/2023 GCDRC — manejo clínico da sífilis congênita no DF | ~340 |
+| `NOTA-TECNICA-SESDF-1-2024-GIASS-DECLARACAO-OBITO-DOADORES-ORGAOS-E-CORPOS.md` | NT 1/2024 GIASS — Declaração de Óbito de doadores de órgãos e de corpos | ~200 |
+| `NOTA-TECNICA-SESDF-10-2019-GEVIST-SIFILIS-EM-GESTANTE.md` | Nota Técnica 10/2019 GEVIST — sífilis em gestante (diagnóstico, conduta e notificação) | ~355 |
+| `NOTA-TECNICA-SESDF-10-2020-CAT-COVID19-DIAGNOSTICO-MANEJO-COVID-19-PEDIATRIA.md` | Nota Técnica 10/2020 CAT-COVID19 — diagnóstico e manejo clínico-farmacológico da COVID-19 em pediatria | ~896 |
+| `NOTA-TECNICA-SESDF-10-2020-GEVIST-QUALIDADE-DADOS-SIFILIS-GESTANTE-CONGENITA.md` | NT 10/2020 GEVIST — qualidade dos dados de sífilis em gestante e congênita no Sinan | ~258 |
+| `NOTA-TECNICA-SESDF-11-2019-GEVIST-NOTIFICACAO-SIFILIS-CONGENITA.md` | NT 11/2019 GEVIST — notificação de sífilis congênita | ~354 |
+| `NOTA-TECNICA-SESDF-12-2020-GEVIST-REGISTRO-SIFILIS-CADERNETAS-GESTANTE-CRIANCA.md` | NT 12/2020 GEVIST — registro da sífilis nas cadernetas da gestante e da criança | ~249 |
+| `NOTA-TECNICA-SESDF-13-2020-GEVIST-EXAMES-DIAGNOSTICO-SIFILIS.md` | Nota Técnica 13/2020 GEVIST — solicitação de exames para diagnóstico imunológico da sífilis | ~195 |
+| `NOTA-TECNICA-SESDF-2-2023-GVDT-FLUXO-COLETA-IGRA-INFECCAO-LATENTE-TUBERCULOSE.md` | NT 2/2023 GVDT — fluxo de coleta e encaminhamento para IGRA (infecção latente pela tuberculose) | ~388 |
+| `NOTA-TECNICA-SESDF-2-2025-ARAS-PALIVIZUMABE-SAZONALIDADE-2025.md` | NT 2/2025 ARAS — palivizumabe na sazonalidade de 2025 | ~279 |
+| `NOTA-TECNICA-SESDF-5-2024-ARAS-PALIVIZUMABE-SAZONALIDADE-2024.md` | NT 5/2024 ARAS — palivizumabe na sazonalidade de 2024 | ~263 |
+| `NOTA-TECNICA-SESDF-5-2026-GEVIST-PENICILINA-BENZATINA-COM-LIDOCAINA.md` | Nota Técnica 5/2026 GEVIST — penicilina benzatina associada à lidocaína 2% sem vasoconstritor | ~284 |
+| `NOTA-TECNICA-SESDF-6-2024-COAPS-SIGA-APS-NOTA-METODOLOGICA.md` | NT 6/2024 COAPS — SIGA APS, nota metodológica do painel | ~372 |
+| `NOTA-TECNICA-SESDF-7-2019-GEVIST-TRATAMENTO-PARCERIAS-SEXUAIS-GESTANTES-COM-SIFILIS.md` | NT 7/2019 GEVIST — tratamento e seguimento das parcerias sexuais de gestantes com sífilis | ~162 |
+| `NOTA-TECNICA-SESDF-9-2019-GEVIST-DESSENSIBILIZACAO-GESTANTES-SIFILIS-ALERGIA-PENICILINA.md` | NT 9/2019 GEVIST — dessensibilização de gestantes com sífilis alérgicas à penicilina | ~144 |
+| `NOTA-TECNICA-SESDF-9-2020-GEVIST-MANEJO-CLINICO-SIFILIS-CONGENITA.md` | NT 9/2020 GEVIST — manejo clínico da sífilis congênita | ~331 |
+| `NOTA-TECNICA-SESDF-9-2021-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-NEUROLOGIA-ADULTO.md` | NT 9/2021 GESSF — encaminhamento para fisioterapia em neurologia adulto | ~220 |
 
 ---
 

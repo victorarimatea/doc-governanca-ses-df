@@ -1,0 +1,79 @@
+[
+ {
+  "id": "R6-0674",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-2-2021-GAFAE-HEPATITES-VIRAIS-CEAF-PARA-CESAF.md",
+  "titulo_curto": "Nota Informativa 2/2021 GAFAE — hepatites virais do CEAF para o CESAF (com relatório do Projeto Hepatites MS/OPAS/UNIVILLE, Memorando 33/2021 e seis despachos)",
+  "linhas": 1293,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1639763,
+  "pdf_sha256": "eca6dab7d039e0f56f746842868f244f403a3d09d4ec6660d0a1cdc3818fbe14",
+  "palavras_pdf": 10421,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Zero diferença com as trocas de ligadura aplicadas aos dois lados. Do PDF saíram 38 linhas de rodapé do SEI, 46 linhas do cabeçalho repetido do relatório (páginas 6-28), 23 números de página, os 3 e-mails pessoais omitidos e os 71 círculos 'Ο' (ômicron grego) dos informativos, convertidos em '- '. Da transcrição saíram marcadores de imagem, texto das figuras (leitura visual), títulos editoriais de anexo e o cabeçalho 'Item | Página (PDF)' do Sumário.",
+  "figuras_guardadas": 9,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g8_wk.py do grupo 8, lote 2026-12-12, sem mudança de código): tira o rodapé do SEI e lê as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/onda6_sei_g2_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Rotina g1_juntar.py do grupo 1 (lote 2026-12-09), sem mudança: une as linhas que o wkhtmltopdf grava como parágrafos separados.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g1_juntar.py",
+    "base": ""
+   },
+   {
+    "descricao": "Primeira passada do R6-0674: desfaz a ligadura 'ti' gravada como algarismo entre minúsculas (1, 4, 7, 6, 5, 2 conforme o documento), 'OTcio' -> 'Ofício', 'Execu'+U+0018+'va' -> 'Executiva'; tira o rodapé dos despachos, o cabeçalho repetido do relatório e os números de página; junta marcador vazio; une parágrafos com o g1_juntar e uma lista de começos de linha que abrem parágrafo.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_montar_r0674.py",
+    "base": ""
+   },
+   {
+    "descricao": "Edição final do R6-0674: títulos, Sumário D3, cronogramas e tabelas 'Ações e Atividades' refeitos, quadros dos informativos (com g2_quadros_r0674.py), figuras e leituras visuais, e-mails omitidos, títulos de anexo e cabeçalhos dos despachos.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_editar_r0674.py",
+    "base": ""
+   },
+   {
+    "descricao": "Monta os quadros (informativos) das páginas 19 a 26 a partir das linhas do PDF (círculo 'Ο' e '●' viram '- ', 'OU'/'E' em linha própria, item partido na quebra de página reunido).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_quadros_r0674.py",
+    "base": ""
+   },
+   {
+    "descricao": "Conferência palavra a palavra do R6-0674 (só a seção Conteúdo; PDF sem rodapé, cabeçalho repetido, números de página, e-mails e círculos 'Ο'; ligaduras trocadas nos dois lados).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_conferir_r0674.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Estrutura: a Nota Informativa é o documento principal; os outros oito documentos do processo SEI 00060-00319580/2021-25 vêm no fim, na ordem do PDF, sob '### Anexo — <título> (<nº SEI>)': relatório do Projeto Hepatites Virais MS/OPAS/UNIVILLE (65886135), Memorando Nº 33/2021 (65886988) e seis despachos (66209447, 66786039, 66830484, 66890540, 66981532, 67005501), seguindo o pedido e o precedente da NT 6/2020 DIASF.",
+   "O relatório da UNIVILLE é documento de outra autoria (apoiadora técnica bolsista da Universidade da Região de Joinville, projeto MS/OPAS) e poderia ser obra independente; foi mantido como anexo porque a nota o cita pelo número SEI ('relatório final 65886135'), porque o PDF publicado pela SES-DF o reúne à nota e por decisão do pedido. Fica registrado para a coordenadora caso prefira separá-lo depois.",
+   "Nome do arquivo: NOTA-INFORMATIVA-SESDF-2-2021-GAFAE-HEPATITES-VIRAIS-CEAF-PARA-CESAF, na convenção das notas informativas já no acervo (Notas Informativas 5, 6 e 9/2021 GAFAE), com especie: nota-tecnica.",
+   "Dados pessoais: os três e-mails pessoais (contas gmail) da capa do relatório viraram '[dado pessoal omitido]' (3 ocorrências, página 5); os nomes ficaram (servidoras e apoiadora técnica no exercício da função). Telefones e e-mails do corpo são institucionais e ficaram.",
+   "Ligaduras corrigidas palavra a palavra só quando o algarismo está entre duas minúsculas, fora de endereços: 79 palavras (80 ligaduras 'ti'), mais 'OTcio' -> 'Ofício' e 'Execuva' (U+0018 no negrito) -> 'Executiva', conferido na imagem da página 37. Lista de todas as trocas revista; nenhum número real (CID, datas, doses, 'wl4', códigos do forms.gle) foi alterado.",
+   "Gráficos: os sete gráficos do Google Forms foram lidos visualmente (pergunta, número de respostas, percentuais por opção) e postos em tabela; '—' marca opção da legenda sem fatia/barra; rótulos cortados na própria imagem terminam em '…'. Os dois gráficos da página 14, que interrompem a frase do item no PDF, foram postos depois do item inteiro.",
+   "Quadros dos informativos e falas citadas transcritos como citação (>), um quadro por bloco; cronogramas e tabelas 'Ações e Atividades' refeitos à mão; Sumário em tabela D3 com a numeração impressa do relatório.",
+   "Vigência: 'vigente' (sem prazo e sem revogação encontrada), como as demais notas informativas GAFAE de 2021; relacoes: [] (nota sem preâmbulo; a Portaria GM/MS nº 1.537/2020 é citada só como contexto)."
+  ],
+  "erros": [
+   "onda6_sei (cópia g8) não reconheceu o rodapé dos despachos ('Despacho SES/SAIS 66209447 SEI ... / pg. N', sem parênteses): retirado no g2_montar_r0674.py (8 linhas).",
+   "O extrator juntou as duas colunas das tabelas 'Ações e Atividades' (páginas 11 e 18) numa só, deixou o cabeçalho 'Período/Atividade' e a primeira e a última linha dos cronogramas fora da tabela e pôs os quadros de texto como tabelas de uma célula: tudo refeito à mão.",
+   "O extrator separou dois parágrafos que no original são um só (páginas 7 e 9) por a linha anterior terminar em ponto perto da margem; unidos à mão. O g1_juntar uniria cabeçalhos institucionais e vocativos dos despachos; resolvido com a lista de começos de linha que abrem parágrafo.",
+   "O diagnóstico da tentativa anterior (relatorio-grupo3.json de 16/12/2026) falava em 'cinco despachos'; o PDF tem seis (páginas 31 a 38)."
+  ],
+  "inconsistencias": [
+   "A nota diz que 62 pacientes com hepatite C já foram atendidos pela Farmácia Escola; o relatório anexo diz 35 usuários.",
+   "A nota cita a 'Nota Técnica nº7319/2020-CGAHV/.DCCI/SVS/MS' e o relatório, a 'NOTA TÉCNICA Nº 319/2020-CGAHV/.DCCI/SVS/MS'.",
+   "O relatório diz que o projeto piloto do Siclom começou no DF 'em outubro de 2021'; a nota diz 13 de outubro de 2020 (e o próprio relatório fala do treinamento de setembro/outubro de 2020).",
+   "O Sumário do relatório não lista o '4. PRODUTO 04: RELATÓRIO FINAL' e grafa 'PRODURO 03'.",
+   "Metadados do PDF: criado em 19/08/2021 (exportação do processo), modificado em 14/07/2021 (data anterior à criação); autor '1697574X'."
+  ]
+ }
+]

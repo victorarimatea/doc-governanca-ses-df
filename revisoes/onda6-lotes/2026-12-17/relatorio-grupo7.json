@@ -1,0 +1,365 @@
+[
+ {
+  "id": "R6-0769",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2022-GASPVP-QUESITO-RACA-COR-ETNIA-AUTODECLARACAO.md",
+  "titulo_curto": "NT 1/2022 GASPVP — quesito raça, cor e etnia e autodeclaração",
+  "linhas": 199,
+  "temas": [
+   "direitos-dos-usuarios-e-equidade",
+   "cadastros-e-sistemas-de-informacao",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 471521,
+  "pdf_sha256": "df405589351de651346b8ef3db41a72b11125fdda343e4840b4567c3b37a3b5e",
+  "palavras_pdf": 1322,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Conferido no acervo (grep por 1/2022 GASPVP, 'quesito raça' e assunto): não estava transcrita.",
+   "PDF impresso do Word pela impressora virtual do Windows (Microsoft: Print To PDF), sem SEI: texto montado à mão a partir de get_text, sem extrator; revisado contra a imagem das 4 páginas.",
+   "Seções em negrito (DO OBJETIVO etc.) com ###; 'Profissionais de Saúde' e 'Gestores de Saúde' com ####; cartão de cores do item 19 como lista '- '.",
+   "Os nove atos da 'BASE LEGAL' registrados como fundamenta-se-em (todos fora do acervo).",
+   "Vigência 'vigente' desde 21/03/2022 (data da nota), sem prazo de validade; data_publicacao = data de geração do PDF (01/07/2022), por não haver assinatura."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O documento publicado não tem assinatura nem número SEI; só a lista de colaboradoras.",
+   "Cabeçalho com 'Coordenação de Atenção Primária à Saúd' (falta o 'e').",
+   "A Portaria nº 344/2017 é citada como 'Portaria nº 344/MS' (registrada como GM/MS)."
+  ]
+ },
+ {
+  "id": "R6-0808",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-7-2025-GIASS-CODIGOS-ARAPOANGA-AGUA-QUENTE-SIM-SINASC.md",
+  "titulo_curto": "NI 7/2025 GIASS — códigos de Arapoanga e Água Quente no SIM/SINASC",
+  "linhas": 170,
+  "temas": [
+   "cadastros-e-sistemas-de-informacao",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 57049,
+  "pdf_sha256": "9aaf64bc53692a68257b07523eb4b2b1102575b06ff964525137efe9c6eb646b",
+  "palavras_pdf": 1291,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g2_wk.py do grupo 2 deste lote, que vem das cópias dos grupos 8 e 1, sem mudança de código): tira o rodapé do SEI '<documento> (<nº SEI>) SEI <processo> / pg. N', lê as tabelas pela grade desenhada e junta a tabela que continua na página seguinte.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo7/onda6_sei_g7_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Conferido no acervo (grep por 7/2025 GIASS, Arapoanga): não estava transcrita (a NI 2/2025 GIASS cita Arapoanga, mas é outro assunto).",
+   "Títulos 1 a 5 marcados à mão com ### (o extrator não os viu em negrito); número e data separados; contatos em lista com rótulos em negrito.",
+   "Decreto distrital 37.515/2016, citado com link, registrado como fundamenta-se-em com alvo no acervo (DECRETO-DISTRITAL-37515-2016-GESTAO-REGIONAL-DA-SAUDE)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Título com 'ADMINITRATIVAS D E ARAPOANGA' no original (mantido)."
+  ]
+ },
+ {
+  "id": "R6-0759",
+  "arquivo_md": "",
+  "titulo_curto": "NT nº 1 GESCIR — cirurgias venosas (cópia já no acervo)",
+  "linhas": 0,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 297687,
+  "pdf_sha256": "b968cc796005257e8349ada5dbecec6774a7d672420203eda2d612128810c143",
+  "palavras_pdf": 1514,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "ja-no-acervo: 10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2023-GESCIR-ENCAMINHAMENTO-CIRURGIAS-VENOSAS.md (transcrita de R6-0305). R6-0759 é o mesmo documento SEI nº 104325332 (processo 00060-00349977/2019-27, Fluxograma/Organograma 'Nota Técnica nº1' SES/SAIS/CATES/DUAEC/GESCIR), impresso pelo Chrome em 22/02/2023, às 17:52 (a cópia do acervo é a mesma impressão regravada pelo PDFium); a comparação palavra a palavra do PDF (sem o cabeçalho e o rodapé de impressão do Chrome) com o corpo da transcrição do acervo deu 1.514 palavras, nenhuma faltando e nenhuma sobrando. Não transcrita."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Identificada pelo número SEI 104325332 no título de impressão e no código verificador (§SEI, regra 8)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0801",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2022-GIASS-FLUXO-CONTRAFLUXO-DECLARACAO-DE-OBITO.md",
+  "titulo_curto": "NT 1/2022 GIASS — fluxo e contrafluxo dos formulários de Declaração de Óbito",
+  "linhas": 242,
+  "temas": [
+   "vigilancia-em-saude",
+   "documentos-medicos",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 94737,
+  "pdf_sha256": "388daf2a3a562bd7542623b03f9a5e04fea311bd11d23ad0c4d152c395afe3c7",
+  "palavras_pdf": 2385,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g2_wk.py do grupo 2 deste lote, que vem das cópias dos grupos 8 e 1, sem mudança de código): tira o rodapé do SEI '<documento> (<nº SEI>) SEI <processo> / pg. N', lê as tabelas pela grade desenhada e junta a tabela que continua na página seguinte.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo7/onda6_sei_g7_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Conferido no acervo: não estava transcrita; a NT 1/2024 GIASS (doadores de órgãos e corpos), já no acervo, a complementa e cita como documento SEI 93888213 — mesmo número desta exportação; não há tipo de relação entre notas para 'complementa', por isso ficou só no status_documental desta nota. Sugestão: a coordenadora pode citar este id_documento nas Observações da NT 1/2024.",
+   "Títulos 1 a 5 marcados à mão com ###, 3.3 e 3.6 unidos; fórmula da Taxa de Registro (quadro de uma célula com fração) transcrita como linha citada '[numerador] / [denominador]', sem palavra nova; referências separadas no '_______.'.",
+   "Portaria SES-DF nº 918/2021 registrada como fundamenta-se-em (fora do acervo)."
+  ],
+  "erros": [
+   "O extrator leu o quadro da fórmula como tabela de uma célula e colou as duas referências num parágrafo; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Data de acesso '10 de agosto de 20222' nas referências; o endereço da primeira referência (manual do MS) é o da Portaria 918.",
+   "Fecho com 'Gerente de Informação e Análise da Situação de Saúde' e assinatura com 'de Situação em Saúde'.",
+   "PDF exportado em 26/12/2024, mais de dois anos depois da assinatura (26/08/2022)."
+  ]
+ },
+ {
+  "id": "R6-0815",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-9-2024-GEVIST-TESTE-RAPIDO-LF-LAM-TUBERCULOSE-PVHA.md",
+  "titulo_curto": "NI 9/2024 GEVIST — teste rápido LF-LAM para tuberculose em PVHA",
+  "linhas": 261,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "ist-hiv-e-hepatites-virais",
+   "apoio-diagnostico"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 278679,
+  "pdf_sha256": "bcfe14466c34b658b79fd179790ab5dbea78293470a202ec9dc15f682024e5a4",
+  "palavras_pdf": 2297,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Texto das duas figuras guardadas (fluxograma e quadro de esquemas ARV) fora da conferência, por ser leitura visual.",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g2_wk.py do grupo 2 deste lote, que vem das cópias dos grupos 8 e 1, sem mudança de código): tira o rodapé do SEI '<documento> (<nº SEI>) SEI <processo> / pg. N', lê as tabelas pela grade desenhada e junta a tabela que continua na página seguinte.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo7/onda6_sei_g7_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Conferido no acervo (grep por 9/2024 GEVIST e LF-LAM): não estava transcrita; a NI 8/2025 GESSP e o protocolo de cuidado farmacêutico em TB citam o LF-LAM, mas são outros documentos.",
+   "Tabelas de critérios e de coleta remontadas à mão (rodapé do SEI tirado de dentro das tabelas; itens separados por <br>); nota '**Define-se…' (quadro de uma célula) virou parágrafo com asteriscos escapados.",
+   "Fluxograma (p. 2) e quadro de esquemas ARV (p. 4) guardados no formato original e transcritos por leitura visual.",
+   "Dados pessoais: o 'modelo de laudo' da p. 3 é o laudo real de uma paciente (dados de identificação tarjados na fonte; sexo e datas legíveis); imagem não guardada, marcador sem os dados (POP-DADOS-L6 / DADOS-CPF-L7). 1 imagem omitida.",
+   "Portaria SCTIE/MS nº 02/2021 registrada como fundamenta-se-em; a NT 6/2023 GVDT, cujas orientações a nota 'atualiza' sem revogar expressamente, não está no acervo e ficou só no status_documental."
+  ],
+  "erros": [
+   "O extrator deixou o rodapé do SEI dentro de duas tabelas e colou a legenda do fluxograma num parágrafo; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "O fluxograma remete a um 'ANEXO I' que o documento não traz.",
+   "Item 8 escreve 'Sismaterias' e o 8.1 'SISMATERIAIS'."
+  ]
+ },
+ {
+  "id": "R6-0766",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-2-2025-ARAS-PALIVIZUMABE-SAZONALIDADE-2025.md",
+  "titulo_curto": "NT 2/2025 ARAS — palivizumabe na sazonalidade de 2025",
+  "linhas": 279,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "assistencia-farmaceutica",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": "2025-07-31",
+  "pdf_bytes": 91335,
+  "pdf_sha256": "98369cc89791bb69c758af432f2bc6397162521e4ba6a1ccc4ca8cd999f226ea",
+  "palavras_pdf": 3623,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g2_wk.py do grupo 2 deste lote, que vem das cópias dos grupos 8 e 1, sem mudança de código): tira o rodapé do SEI '<documento> (<nº SEI>) SEI <processo> / pg. N', lê as tabelas pela grade desenhada e junta a tabela que continua na página seguinte.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo7/onda6_sei_g7_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Conferido no acervo: não estava transcrita; a NT 8/2025 CATES (palivizumabe na transição para o nirsevimabe, sazonalidade de 2026) é outro documento e não cita esta.",
+   "Vigência 'exaurida' com fim 2025-07-31, como no precedente da NT 8/2025 CATES: a nota trata do encaminhamento 'no ano de 2025' e do fornecimento de fevereiro a julho de 2025, sem prorrogação.",
+   "Cinco tabelas remontadas à mão contra a imagem (uma linha do PDF ou parágrafo de célula por trecho com <br>); as linhas da Região Central e da Região Sudoeste, partidas entre páginas, unidas; a tabela do critério MS com a primeira coluna mesclada vazia nas linhas seguintes.",
+   "Títulos 1 a 11 marcados à mão com ###.",
+   "Portaria SES-DF nº 78/2020 e Portaria Conjunta SAS/SCTIE/MS nº 23/2018 registradas como fundamenta-se-em (fora do acervo)."
+  ],
+  "erros": [
+   "O extrator pôs o rodapé do SEI dentro de duas células da tabela de locais e partiu as linhas das regiões entre páginas; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "'DO CONTEÙDO' com acento grave no título 4.",
+   "Base científica com a referência 3 partida em dois itens numerados (3 e 4) e o item 18 continuando o 17.",
+   "Rodapé institucional com 'CEP 7071904-0'."
+  ]
+ },
+ {
+  "id": "R6-0782",
+  "arquivo_md": "",
+  "titulo_curto": "NI Conjunta 4/2025 GASPVP — saúde bucal de adolescentes em medida socioeducativa (cópia já no acervo)",
+  "linhas": 0,
+  "temas": [
+   "saude-bucal",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 232317,
+  "pdf_sha256": "e4893f816a733dfcd0aeddfd5fd299d843426380971a77fd7a4d081f50723ba2",
+  "palavras_pdf": 2601,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "ja-no-acervo: 10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-4-2025-GASPVP-SAUDE-BUCAL-ADOLESCENTES-SOCIOEDUCATIVO.md (transcrita de R6-0655). R6-0782 é o mesmo documento SEI nº 164351166 (processo 00060-00037294/2025-78), em outra exportação do SEI (26/03/2025, às 08:46; a do acervo é de 09/04/2025), com o mesmo tamanho (232.317 bytes) e SHA-256 diferente; a comparação palavra a palavra do PDF (sem o rodapé do SEI) com o corpo da transcrição do acervo deu 2.601 palavras, nenhuma faltando e nenhuma sobrando. Não transcrita."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Identificada pelo número SEI 164351166 (§SEI, regra 8). O site lista o documento na área 'Servidor'; é a mesma nota da área GASPVP."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0818",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-6-2024-COAPS-SIGA-APS-NOTA-METODOLOGICA.md",
+  "titulo_curto": "NT 6/2024 COAPS — SIGA APS, nota metodológica do painel",
+  "linhas": 372,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 327913,
+  "pdf_sha256": "e6f1255a9996f3e36f31d390bd17e379bcceac99f88075a60862c22b9d5794c4",
+  "palavras_pdf": 3386,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Texto das três figuras guardadas fora da conferência, por ser leitura visual.",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g2_wk.py do grupo 2 deste lote, que vem das cópias dos grupos 8 e 1, sem mudança de código): tira o rodapé do SEI '<documento> (<nº SEI>) SEI <processo> / pg. N', lê as tabelas pela grade desenhada e junta a tabela que continua na página seguinte.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo7/onda6_sei_g7_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Script auxiliar g7_tabelas_colunas_r0818.py (não substitui o extrator): monta as células das Tabelas 1 a 3, que não têm grade desenhada, pelas posições das palavras (coluna pela posição horizontal, linha pela faixa vertical definida à mão e conferida na imagem), parágrafos da célula separados por <br>.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo7/g7_tabelas_colunas_r0818.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Conferido no acervo (grep por 6/2024 COAPS e SIGA APS): não estava transcrita; as NT 5 e 6/2024 GEQUALI têm número igual, mas são de outra unidade e outro assunto.",
+   "Tabelas 1 (pp. 1-3) e 3 (pp. 3-4), que continuam na página seguinte, ficaram cada uma como uma só tabela; os títulos 'Página … do SIGA APS' acima de cada cabeçalho viraram parágrafo.",
+   "Figura 1 (sem legenda no documento), Figura 2 (regiões de saúde, em tabela) e Figura 3 (raias do fluxo semanal, em lista) guardadas e transcritas; a faixa com o logotipo SIGA APS da p. 1 ficou só com marcador (elemento ilustrativo).",
+   "Status 'Conversão Revisada' (figuras lidas e tabelas remontadas)."
+  ],
+  "erros": [
+   "O extrator leu as três tabelas sem grade como texto corrido com as colunas misturadas e colou a legenda da Figura 2 ao parágrafo seguinte; refeito com o script auxiliar e à mão."
+  ],
+  "inconsistencias": [
+   "O texto chama a faixa de filtros de 'Figura 1', mas ela não tem legenda.",
+   "Tabela 3: 'Código serviço = “03”' no denominador contra 'código serviço de apoio 003' na descrição.",
+   "'Por do Sol' no texto e 'Pôr do Sol' na Figura 2."
+  ]
+ },
+ {
+  "id": "R6-0803",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-1-2025-GIASS-SELETOR-CAUSA-BASICA-SIM-CID-10.md",
+  "titulo_curto": "NI 1/2025 GIASS — tabelas de decisão do Seletor de Causa Básica (SIM) e alterações da CID-10",
+  "linhas": 796,
+  "temas": [
+   "vigilancia-em-saude",
+   "cadastros-e-sistemas-de-informacao",
+   "documentos-medicos"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1941804,
+  "pdf_sha256": "49d058204a345f864012260013cfb69af2eae4a18aaf6c28f73888335697b936",
+  "palavras_pdf": 6538,
+  "faltando": 30,
+  "sobrando": 9,
+  "explicacao_diferencas": "Faltam 30 palavras: o cabeçalho de coluna 'CATEGORIA CÓDIGO / DESCRIÇÃO' repetido no alto das pp. 7 a 15 e 18 (10 vezes), retirado porque cada lista longa virou uma só tabela. Sobram 9: o título editorial '### Anexo — Ofício nº 208/2024/CGIAE/DAENT/SVSA/MS'.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do extrator do SEI para PDFs exportados pelo wkhtmltopdf (é a cópia onda6_sei_g2_wk.py do grupo 2 deste lote, que vem das cópias dos grupos 8 e 1, sem mudança de código): tira o rodapé do SEI '<documento> (<nº SEI>) SEI <processo> / pg. N', lê as tabelas pela grade desenhada e junta a tabela que continua na página seguinte.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo7/onda6_sei_g7_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Script auxiliar g7_tabela_cid_r0803.py (não substitui o extrator): lê as listas da CID-10 das pp. 6-15 e 17-18 caractere a caractere (rawdict), separa as colunas pela linha vertical da grade, junta a descrição em duas linhas à linha do código e marca em negrito os trechos em fonte negrita (o negrito indica código novo ou alterado).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo7/g7_tabela_cid_r0803.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "Conferido no acervo (grep por 1/2025 GIASS e 'Seletor de Causa'): não estava transcrita; a NI 1/2026 GIASS é outra nota (preenchimento da DO).",
+   "PDF de 18 páginas montado no iLovePDF: nota (pp. 1-2), Ofício nº 208/2024/CGIAE/DAENT/SVSA/MS anexo (pp. 3-4) e as quatro abas da planilha da CID-10 (pp. 5-18). Tudo transcrito num só arquivo, como anexos da nota: o ofício sob o título editorial '### Anexo — Ofício nº 208/2024/…' e cada lista sob o próprio título da aba. O ofício é documento de encaminhamento do MS anexado à nota, não nota técnica do MS, por isso não foi tratado como obra fora do escopo.",
+   "Negrito das listas mantido trecho a trecho (a lista diz que o negrito marca código novo ou alterado), inclusive negrito que começa no meio da palavra, conferido na imagem; destaque em laranja de U07.3 a U07.9 (p. 17), sem legenda, registrado só nas Observações.",
+   "Listas longas unidas numa tabela cada (446 e 98 linhas), sem os cabeçalhos repetidos por página.",
+   "Status 'Conversão Revisada'."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A nota cita o ofício como documento SEI-GDF 160284383; no PDF ele aparece com o número do SEI do MS (0044943612).",
+   "Lista de alterações com o código B96.5 repetido em duas linhas seguidas e A92.5 depois de A93.8.",
+   "'devida a causa obstétrica' na lista de inclusões (p. 5) e 'devido a causa obstétrica' na lista de alterações (p. 12)."
+  ]
+ }
+]
