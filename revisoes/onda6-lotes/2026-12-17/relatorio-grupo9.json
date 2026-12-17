@@ -1,0 +1,426 @@
+[
+ {
+  "id": "R6-0781",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-1-2025-GVAFNB-ONDAS-DE-CALOR-VIGIDESASTRES.md",
+  "titulo_curto": "NI 1/2025 GVAFNB — ondas de calor (VIGIDESASTRES-DF)",
+  "linhas": 166,
+  "temas": [
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 54002,
+  "pdf_sha256": "fab10c53df3a86531541a4926b6e2038b1780b55f010d4c0b421b44d46727dcc",
+  "palavras_pdf": 1192,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferença (rodapé do SEI descontado dos dois lados).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_sei_g2_wk.py do grupo 2 (mesmo lote), sem mudança de código: retira o rodapé do SEI (\"<Tipo> N (doc) SEI <processo> / pg. N\") dos PDFs exportados pelo SEI (wkhtmltopdf) e lê as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): conferência palavra a palavra PDF × Markdown, com linhas removidas, regex de cabeçalho/rodapé de impressão, ligaduras extras e exclusão dos marcadores e do texto das figuras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): monta o .md final (cabeçalho + corpo + Controle de Integridade), normaliza em NFC e valida o YAML e o id no nome do arquivo.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_montar.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Vigente: sem prazo de validade nem revogação encontrada.",
+   "Cinco subtítulos marcados com ### (D11)."
+  ],
+  "erros": [
+   "Extrator inverteu número e data da nota (mesma linha no PDF); corrigido à mão. \"2015.\" partido em linha própria, unido."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0772",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-9-2021-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-NEUROLOGIA-ADULTO.md",
+  "titulo_curto": "NT 9/2021 GESSF — encaminhamento para fisioterapia em neurologia adulto",
+  "linhas": 219,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia",
+   "neurologia"
+  ],
+  "vigencia_fim_declarada": "2022-04-20",
+  "pdf_bytes": 70874,
+  "pdf_sha256": "bee4cec1fc8678424ba1268943d238c588f6a1a5ea7c83333cca7ea43d3b614b",
+  "palavras_pdf": 1060,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferença.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_sei_g2_wk.py do grupo 2 (mesmo lote), sem mudança de código: retira o rodapé do SEI (\"<Tipo> N (doc) SEI <processo> / pg. N\") dos PDFs exportados pelo SEI (wkhtmltopdf) e lê as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): conferência palavra a palavra PDF × Markdown, com linhas removidas, regex de cabeçalho/rodapé de impressão, ligaduras extras e exclusão dos marcadores e do texto das figuras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): monta o .md final (cabeçalho + corpo + Controle de Integridade), normaliza em NFC e valida o YAML e o id no nome do arquivo.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_montar.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Vigência de 1 ano declarada no item 4 (vencida por volta de 20/04/2022): \"Vigente com o vencimento anotado\" (situacao vigente) e vigencia_fim_declarada 2022-04-20.",
+   "Subtema acesso-ambulatorial-eletivo."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O site da SES-DF lista a nota como \"Nota Técnica nº 09/2021 (Saúde do Adulto)\", mas é da GESSF (fisioterapia em neurologia adulto).",
+   "O PROTOCOLO-SESDF-2025-REGULACAO-FISIOTERAPIA-NEUROLOGIA (no acervo) cita esta nota nas referências sem revogá-la expressamente."
+  ]
+ },
+ {
+  "id": "R6-0778",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-6-2023-GCBAF-INSULINAS-ANALOGAS-DM2-SISTEMA-PRISIONAL.md",
+  "titulo_curto": "NI 6/2023 GCBAF — insulinas análogas para DM2 no sistema prisional",
+  "linhas": 194,
+  "temas": [
+   "saude-prisional",
+   "assistencia-farmaceutica",
+   "doencas-cronicas-nao-transmissiveis"
+  ],
+  "vigencia_fim_declarada": "2024-09-04",
+  "pdf_bytes": 250755,
+  "pdf_sha256": "a37ca00485271d2247a6ad8eafda8fb49bf1777f81964648a46a691ca55799ae",
+  "palavras_pdf": 957,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferença, com as ligaduras \\x01/\\x02 = ti e \\x03 = tt desfeitas no PDF e as 16 linhas de cabeçalho/rodapé de impressão do Firefox descontadas.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia de ferramentas/onda6_sei.py com a tabela LIGADURAS ampliada para os caracteres de controle que o Firefox/cairo grava no lugar das ligaduras (\\x01 e \\x02 = \"ti\", \\x03 = \"tt\"), e a conferência lendo o PDF pelo rawdict.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9_ctl.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): conferência palavra a palavra PDF × Markdown, com linhas removidas, regex de cabeçalho/rodapé de impressão, ligaduras extras e exclusão dos marcadores e do texto das figuras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): monta o .md final (cabeçalho + corpo + Controle de Integridade), normaliza em NFC e valida o YAML e o id no nome do arquivo.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_montar.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Validade de 1 ano (seção 6) vencida em 04/09/2024: \"Vigente com o vencimento anotado\".",
+   "Fluxo montado à mão como tabela com setas; 7 imagens do PDF (brasão, selos, QR, ícones) não guardadas."
+  ],
+  "erros": [
+   "Cabeçalho e rodapé de impressão do Firefox (não reconhecidos pelo extrator, que só trata o formato do Chrome) retirados à mão."
+  ],
+  "inconsistencias": [
+   "A NI 16/2025 GCBAF (no acervo) revoga a NT 14/2023 \"juntamente com seus documentos vinculados\"; esta NI 6/2023 anunciava inclusão na NT 14/2023, mas não é citada pela NI 16/2025 — revogação tácita possível, não confirmada."
+  ]
+ },
+ {
+  "id": "R6-0792",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-12-2020-GEVIST-REGISTRO-SIFILIS-CADERNETAS-GESTANTE-CRIANCA.md",
+  "titulo_curto": "NT 12/2020 GEVIST — registro da sífilis nas cadernetas da gestante e da criança",
+  "linhas": 248,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "atencao-materna-e-infantil"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 971198,
+  "pdf_sha256": "a2a0bcffa8374d13ba08be156609575af8c002c410ed024361509866482a2e07",
+  "palavras_pdf": 1517,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferença, com a ligadura \"ơ\" = \"tí\" desfeita e o cabeçalho/rodapé de impressão do Chrome descontado.",
+  "figuras_guardadas": 3,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Script auxiliar (não é extrator): conferência palavra a palavra PDF × Markdown, com linhas removidas, regex de cabeçalho/rodapé de impressão, ligaduras extras e exclusão dos marcadores e do texto das figuras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): monta o .md final (cabeçalho + corpo + Controle de Integridade), normaliza em NFC e valida o YAML e o id no nome do arquivo.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_montar.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Três figuras (páginas das cadernetas em branco) guardadas e transcritas por leitura visual; status Conversão Revisada."
+  ],
+  "erros": [
+   "\"cienơficas\" (ligadura não coberta pela tabela do extrator) corrigido para \"científicas\"."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0780",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-16-2025-GCBAF-MEDICAMENTOS-UNIDADES-BASICAS-SAUDE-PRISIONAL.md",
+  "titulo_curto": "NI 16/2025 GCBAF — medicamentos nas UBS prisionais",
+  "linhas": 313,
+  "temas": [
+   "saude-prisional",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 77614,
+  "pdf_sha256": "9e89273e5564803555cb9ac5eee61b8a4ddd930a8372ecbf4cdc4fbfd41eee76",
+  "palavras_pdf": 3343,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferença.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_sei_g2_wk.py do grupo 2 (mesmo lote), sem mudança de código: retira o rodapé do SEI (\"<Tipo> N (doc) SEI <processo> / pg. N\") dos PDFs exportados pelo SEI (wkhtmltopdf) e lê as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): conferência palavra a palavra PDF × Markdown, com linhas removidas, regex de cabeçalho/rodapé de impressão, ligaduras extras e exclusão dos marcadores e do texto das figuras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): monta o .md final (cabeçalho + corpo + Controle de Integridade), normaliza em NFC e valida o YAML e o id no nome do arquivo.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_montar.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "relacoes: revoga NT 2/2020, NT 4/2023 e NT 14/2023 (alvo null: não estão no acervo)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0767",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2024-ARAS-PALIVIZUMABE-SAZONALIDADE-2024.md",
+  "titulo_curto": "NT 5/2024 ARAS — palivizumabe na sazonalidade de 2024",
+  "linhas": 262,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "assistencia-farmaceutica",
+   "imunizacao-e-vacinacao",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "vigencia_fim_declarada": "2024-07-31",
+  "pdf_bytes": 305425,
+  "pdf_sha256": "b46a413a643e6267a804147086237a351bb252a0091ab88bd35ca5ba78abcfb0",
+  "palavras_pdf": 3456,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferença.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Script auxiliar (não é extrator): conferência palavra a palavra PDF × Markdown, com linhas removidas, regex de cabeçalho/rodapé de impressão, ligaduras extras e exclusão dos marcadores e do texto das figuras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): monta o .md final (cabeçalho + corpo + Controle de Integridade), normaliza em NFC e valida o YAML e o id no nome do arquivo.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_montar.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Exaurida (fim 2024-07-31): o objeto é a sazonalidade de 2024.",
+   "Cinco tabelas montadas à mão contra a imagem.",
+   "E-mails gmail das unidades hospitalares mantidos (institucionais, não pessoais).",
+   "relacoes fundamenta-se-em Portaria SES-DF 78/2020 e Portaria Conjunta SAS/SCTIE/MS 23/2018."
+  ],
+  "erros": [
+   "Espaço de largura zero (U+200B) retirado."
+  ],
+  "inconsistencias": [
+   "Há notas próprias para as sazonalidades seguintes (NT 2/2025 ARAS e NT 8/2025 CATES, no acervo) sem relação expressa com esta."
+  ]
+ },
+ {
+  "id": "R6-0790",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-9-2020-GEVIST-MANEJO-CLINICO-SIFILIS-CONGENITA.md",
+  "titulo_curto": "NT 9/2020 GEVIST — manejo clínico da sífilis congênita",
+  "linhas": 330,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "atencao-materna-e-infantil",
+   "saude-da-crianca-e-do-adolescente",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1073673,
+  "pdf_sha256": "eb51813c3fe592958f1658b1dd5e8951b3d2df503b1fa164c5ac50a11d988697",
+  "palavras_pdf": 2608,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferença, com a ligadura \"Ō\" = \"ft\" desfeita e o cabeçalho/rodapé do Chrome descontado.",
+  "figuras_guardadas": 6,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Script auxiliar (não é extrator): conferência palavra a palavra PDF × Markdown, com linhas removidas, regex de cabeçalho/rodapé de impressão, ligaduras extras e exclusão dos marcadores e do texto das figuras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): monta o .md final (cabeçalho + corpo + Controle de Integridade), normaliza em NFC e valida o YAML e o id no nome do arquivo.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_montar.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Seis figuras (fluxograma e quadros) guardadas e transcritas por leitura visual; quadro 5 (texto) montado como tabela à mão.",
+   "relacoes alterada-por NT 1/2023 SES/SAIS/ARAS/GCDRC (alvo NOTA-TECNICA-SESDF-1-2023-GCDRC-MANEJO-CLINICO-SIFILIS-CONGENITA)."
+  ],
+  "erros": [
+   "\"oŌalmológica\" (2 ocorrências) corrigido para \"oftalmológica\"."
+  ],
+  "inconsistencias": [
+   "O documento NOTA-TECNICA-SESDF-1-2023-GCDRC-MANEJO-CLINICO-SIFILIS-CONGENITA (no acervo) tem a relação \"altera\" com alvo null; a coordenação pode apontá-la para NOTA-TECNICA-SESDF-9-2020-GEVIST-MANEJO-CLINICO-SIFILIS-CONGENITA (arquivo compartilhado: não editado)."
+  ]
+ },
+ {
+  "id": "R6-0806",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-2-2026-GIASS-PREENCHIMENTO-DECLARACAO-NASCIDO-VIVO.md",
+  "titulo_curto": "NI 2/2026 GIASS — preenchimento da Declaração de Nascido Vivo",
+  "linhas": 413,
+  "temas": [
+   "vigilancia-em-saude",
+   "documentos-medicos",
+   "cadastros-e-sistemas-de-informacao",
+   "atencao-materna-e-infantil"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 161534,
+  "pdf_sha256": "44f19744308ede039380426368ac0657c0788d8666c586dec7eda244e0696e11",
+  "palavras_pdf": 4278,
+  "faltando": 0,
+  "sobrando": 11,
+  "explicacao_diferencas": "Sobram 11 palavras: o título editorial \"### Anexo — Memorando Circular Nº 4/2026 - SES/SEAS/SVS/DIVEP/GIASS\" que abre o memorando de encaminhamento.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_sei_g2_wk.py do grupo 2 (mesmo lote), sem mudança de código: retira o rodapé do SEI (\"<Tipo> N (doc) SEI <processo> / pg. N\") dos PDFs exportados pelo SEI (wkhtmltopdf) e lê as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): conferência palavra a palavra PDF × Markdown, com linhas removidas, regex de cabeçalho/rodapé de impressão, ligaduras extras e exclusão dos marcadores e do texto das figuras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): monta o .md final (cabeçalho + corpo + Controle de Integridade), normaliza em NFC e valida o YAML e o id no nome do arquivo.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_montar.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "O PDF reúne o Memorando Circular 4/2026 (doc. SEI 194711858, pp. 1-2) e a NI 2/2026 (doc. SEI 194783771, pp. 3-10): a nota é o documento principal e o memorando entra no fim como anexo. O memorando também poderia ser obra da pasta 11 (atos ordinatórios)."
+  ],
+  "erros": [
+   "Caracteres \\x00 (depois de ⚠ e antes das linhas de contato do memorando) retirados; itens 2.4, 2.8 e 2.9 marcados como #### pelo extrator voltaram a parágrafo; número e data invertidos corrigidos."
+  ],
+  "inconsistencias": [
+   "Memorando circular de encaminhamento juntado ao PDF da nota no site da SES-DF."
+  ]
+ },
+ {
+  "id": "R6-0794",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2021-GEVIST-VIGILANCIA-EPIDEMIOLOGICA-SIFILIS.md",
+  "titulo_curto": "NT 1/2021 GEVIST — vigilância epidemiológica da sífilis (adquirida, gestante, congênita)",
+  "linhas": 449,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "vigilancia-em-saude",
+   "cadastros-e-sistemas-de-informacao",
+   "atencao-materna-e-infantil"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 2198676,
+  "pdf_sha256": "3d50cac06eac2b62e0c91bd806d2505b84ee8d0017016522b63e0fd71df36687",
+  "palavras_pdf": 1913,
+  "faltando": 8,
+  "sobrando": 5,
+  "explicacao_diferencas": "Faltando \"7tulação\" (2), \"sirlides\", \"s\", \"i\", \"m\", \"4\", \"6\"; sobrando \"titulação\" (2), \"sifílides\", \"sim\", \"46\": ligaduras no começo da palavra (\"7\" = ti) e \"R\" = fí, que a troca automática da conferência não alcança, e o texto espaçado \"S I M\" / \"4 6\" escrito \"SIM\" / \"46\".",
+  "figuras_guardadas": 14,
+  "leituras_pendentes": 2,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia do onda6_sei_g2_wk.py do grupo 2 (mesmo lote), sem mudança de código: retira o rodapé do SEI (\"<Tipo> N (doc) SEI <processo> / pg. N\") dos PDFs exportados pelo SEI (wkhtmltopdf) e lê as tabelas pela grade desenhada.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/onda6_sei_g9_wk.py",
+    "base": "ferramentas/onda6_sei.py"
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): conferência palavra a palavra PDF × Markdown, com linhas removidas, regex de cabeçalho/rodapé de impressão, ligaduras extras e exclusão dos marcadores e do texto das figuras.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_conferir.py",
+    "base": ""
+   },
+   {
+    "descricao": "Script auxiliar (não é extrator): monta o .md final (cabeçalho + corpo + Controle de Integridade), normaliza em NFC e valida o YAML e o id no nome do arquivo.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo9/g9_montar.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Quatorze figuras (trechos das fichas do SINAN e Quadro 26) guardadas (3,9 MB); doze transcritas por leitura visual.",
+   "Figuras 1 e 3 (fichas do SINAN inteiras, texto muito extenso) com [LEITURA VISUAL PENDENTE — Trilha I].",
+   "Ligaduras \"ti\" gravadas como \"7\" pelo wkhtmltopdf (27 ocorrências) desfeitas; \"7\" verdadeiros mantidos.",
+   "relacoes []: as portarias do MS citadas são só contexto."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ }
+]

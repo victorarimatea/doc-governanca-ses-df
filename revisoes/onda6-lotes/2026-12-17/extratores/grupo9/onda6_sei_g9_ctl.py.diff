@@ -1,0 +1,48 @@
+--- ferramentas/onda6_sei.py
++++ grupo9/onda6_sei_g9_ctl.py
+@@ -1,5 +1,10 @@
+ #!/usr/bin/env python3
+-"""Extrator de notas técnicas e informativas do SEI-GDF impressas pelo navegador (Onda 6).
++"""CÓPIA AJUSTADA DO GRUPO 9 (lote 2026-12-17), base ferramentas/onda6_sei.py: para o PDF impresso pelo Firefox
++(producer cairo) com a fonte Calibri sem tabela de caracteres para as ligaduras, que saem como caracteres de
++controle: U+0001 e U+0002 = "ti", U+0003 = "tt" (somados à tabela LIGADURAS); na conferência, o texto do PDF
++é lido por rawdict (get_text() descarta os caracteres de controle). Nada mais muda.
++
++Extrator de notas técnicas e informativas do SEI-GDF impressas pelo navegador (Onda 6).
+ 
+ Uso:
+     python3 ferramentas/onda6_sei.py <arquivo.pdf> <saida_corpo.md> [--relatorio]
+@@ -51,7 +56,7 @@
+ 
+ NUM = re.compile(r'^(\d+(?:\.\d+)*\.)\s')
+ # ligaduras sem caractere próprio na fonte do SEI (v1.66.0, EXTRATOR-ONDA6-L2)
+-LIGADURAS = str.maketrans({'Ɵ': 'ti', 'Ʃ': 'tt', 'İ': 'fí', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl'})
++LIGADURAS = str.maketrans({'\x01': 'ti', '\x02': 'ti', '\x03': 'tt', 'Ɵ': 'ti', 'Ʃ': 'tt', 'İ': 'fí', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬀ': 'ff', 'ﬃ': 'ffi', 'ﬄ': 'ffl'})
+ # marcadores de lista escritos como caractere (v1.66.0)
+ MARC1 = re.compile('^[•●▪■❖➢✓►\uf0b7\uf0a7\uf0d8\uf0fc\uf076\uf0d7\uf0a8]\\s*')
+ MARC2 = re.compile('^[◦○]\\s*')
+@@ -222,6 +227,15 @@
+     return '\n\n'.join(md) + '\n', doc
+ 
+ 
++def texto_raw(page):
++    # g9: texto com os caracteres de controle (ligaduras do Firefox/cairo), que get_text() descarta
++    out = []
++    for b in page.get_text('rawdict')['blocks']:
++        for l in b.get('lines', []):
++            out.append(''.join(c['c'] for s in l['spans'] for c in s['chars']))
++    return '\n'.join(out)
++
++
+ def words(s):
+     s = unicodedata.normalize('NFC', s).lower()
+     return Counter(re.findall(r'\w+', s))
+@@ -229,7 +243,7 @@
+ 
+ def conferir(doc, md):
+     # normalização dos dois lados (v1.66.0): ligaduras desfeitas e "o" marcador descontado
+-    pdf_txt = nfc(' '.join(p.get_text() for p in doc).translate(LIGADURAS))
++    pdf_txt = nfc(' '.join(texto_raw(p) for p in doc).translate(LIGADURAS))
+     plain = re.sub(r'^#+ |^\s*- ', '', md, flags=re.M)
+     a, b = words(pdf_txt) - words(nfc(' '.join(REMOVED).translate(LIGADURAS))), words(plain)
+     a['o'] -= MARCADORES_O[0]

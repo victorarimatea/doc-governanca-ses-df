@@ -1,0 +1,52 @@
+[
+ {
+  "id": "R6-0724",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-10-2020-CAT-COVID19-DIAGNOSTICO-MANEJO-COVID-19-PEDIATRIA.md",
+  "titulo_curto": "Nota Técnica 10/2020 CAT-COVID19 — diagnóstico e manejo clínico-farmacológico da COVID-19 em pediatria",
+  "linhas": 896,
+  "temas": ["doencas-infecciosas-e-transmissiveis", "saude-da-crianca-e-do-adolescente", "terapia-intensiva", "atencao-hospitalar"],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 170226,
+  "pdf_sha256": "bbdcc9d8bee36d62738b9a530062b37ba6cbef39d47ab2274f062cd425e7012d",
+  "palavras_pdf": 7161,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Zero diferença, com as trocas de ligadura (E, ;, >, [, ?, l, f da fonte Calibri) aplicadas aos dois lados pela mesma função. Da transcrição saíram a marcação Markdown, as âncoras do Sumário e o cabeçalho editorial 'Item | Página (PDF)'. O PDF não tem rodapé do SEI por página; nada foi retirado dele. (O extrator conta 7.220 palavras com outra tokenização; a conferência do grupo, por \\w+, conta 7.161.)",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {"descricao": "Cópia do extrator do SEI para PDFs do wkhtmltopdf (é a cópia onda6_sei_g2_wk.py do grupo 2, mesmo lote, sem mudança de código; só o cabeçalho de rastro): rodapé do SEI, tabelas pela grade e junção de tabela entre páginas.", "arquivo_copia": "/home/claude/onda6/extratores/grupo4/onda6_sei_g4_wk.py", "base": "ferramentas/onda6_sei.py"},
+   {"descricao": "Rotina g1_juntar.py do grupo 1 (lote 2026-12-09), sem mudança: une as linhas que o wkhtmltopdf grava como parágrafos separados.", "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g1_juntar.py", "base": ""},
+   {"descricao": "Primeira passada do R6-0724: tira U+200B, desfaz os '###' postos por engano em itens numerados (Sumário, 7.4.2, 7.4.4 item 4, referências) e junta as linhas com g1_juntar, sem juntar o que o original separa (nomes e cargos, 'E' dos critérios da SIM-P, '·').", "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_montar_r0724.py", "base": ""},
+   {"descricao": "Desfaz as ligaduras da Calibri exportadas como caracteres comuns: E e ; = ti, > e [ = tí, ? = fí (fora de endereços), hlps = https, Admiled = Admitted, Carlof = Carlotti, Eragem = tiragem; usada nos dois lados da conferência.", "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_ligaduras.py", "base": ""},
+   {"descricao": "Edição final do R6-0724: títulos D11, Sumário em tabela D3 com âncoras, junções conferidas na imagem (título, 2.3, 7.2, 7.3.2, 7.5.1, 7.5.4, referências) e níveis de lista.", "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_editar_r0724.py", "base": ""},
+   {"descricao": "Conferência palavra a palavra do Conteúdo Integral contra o PDF, com ligaduras e NFC nos dois lados e sem o cabeçalho editorial do Sumário.", "arquivo_copia": "/home/claude/onda6/extratores/grupo4/g4_conferir_r0724.py", "base": ""}
+  ],
+  "decisoes": [
+   "Conferido no acervo: nenhum documento com o nº SEI 50484207 nem outra transcrição da Nota Técnica 10/2020 da CAT-COVID19 (as notas 10/2020 da COASIS e da GEVIST tratam de outros assuntos). Nota da SES-DF, não do MS nem da ANVISA.",
+   "Vigência nao-verificada: nota da COVID-19 sem prazo e sem revogação expressa (orientação do pedido); início pela última assinatura (19/11/2020).",
+   "Temas: doencas-infecciosas-e-transmissiveis (principal), saude-da-crianca-e-do-adolescente, terapia-intensiva e atencao-hospitalar; sem subtemas (nenhum tema com subtemas). relacoes: [] (a nota não cita ato normativo como fundamento; a Circular nº 10/2020 - SES/SAIS/COAPS é só remissão de fluxo).",
+   "Sumário em tabela D3 com '—' na coluna de página (o original não tem números); itens 5 e 6 do item 7 apontam para 7.4.4 e 7.5, onde estão no corpo.",
+   "Títulos: seções com ###, 2.1 a 7.5 com ####, 7.3.1 a 7.5.4 com #####; subitens numerados de 7.4.2 e itens de 7.4.4 como texto numerado.",
+   "Listas: hífens digitados sob Pré-Oxigenação, SRI, Intubação Orotraqueal e Pós-Intubação e os exames de 7.5.3 no segundo nível; '·' dos parâmetros iniciais no terceiro e os de 'Ventilação Mecânica Invasiva' no primeiro.",
+   "Rodapé institucional, processo e 'Doc. SEI/GDF' mantidos no fim do corpo, como nas demais notas do SEI do acervo.",
+   "Nenhum dado pessoal omitido; mantido o caminho de arquivo local da referência 26 (nome de pasta, não dado da lista)."
+  ],
+  "erros": [
+   "Extrator: marcou como ### os itens do Sumário, três subitens de 7.4.2, o item 4 de 7.4.4 e as 29 referências; não marcou as seções 1 a 8 no corpo. Corrigido em g4_montar/g4_editar.",
+   "Extrator: cada linha justificada do wkhtmltopdf saiu como parágrafo; unidas com g1_juntar e, nos casos que a regra não pegou (título, Doc. / SEI/GDF, referências, 7.5.4), à mão por script, conferindo na imagem.",
+   "PDF: ligaduras da Calibri gravadas como E, ;, >, [, ?, l e f; 190 palavras corrigidas e conferidas na imagem (referências em inglês lidas a 150 dpi).",
+   "O pedido previa o rodapé do SEI ('… SEI <processo> / pg. N') nas páginas; este PDF não o tem, nada a retirar."
+  ],
+  "inconsistencias": [
+   "Sumário × corpo: Sumário numera 'Tratamento medicamentoso' como 7.5 e a SIM-P como 7.6; no corpo são 7.4.4 e 7.5. O item 7.4.4 (anticoagulantes) remete ao 'item 7.6 (SIM-P)'; 7.1 a 7.3 remetem ao 'item 7.5' para o oseltamivir, cuja posologia está em 7.4.4.",
+   "Título 2.3 repetido ('2.3. 2.3.') e cortado ('em ing MIS-C)'); último item de 7.3 sem final ('… sazonais em').",
+   "Referência 15 continua na 16; referência 23 tem título de protocolo de cloroquina e endereço da AMIB sobre intubação pediátrica; referência 26 aponta para arquivo local.",
+   "Lista × assinaturas: 'ANA AMÉLIA' / 'ANA AMELIA'; Clayton Marcelo Prado de Campos 'Médico Intensivista -UTI HRL' / 'Médico(a) Intensivista Adulto(a)'; cinco pessoas da lista não assinaram.",
+   "Data da nota 10/11/2020, assinaturas 15 a 19/11/2020, PDF exportado em 08/02/2021."
+  ]
+ }
+]

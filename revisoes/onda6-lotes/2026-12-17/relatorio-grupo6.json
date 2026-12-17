@@ -1,0 +1,324 @@
+[
+ {
+  "id": "R6-0787",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-9-2019-GEVIST-DESSENSIBILIZACAO-GESTANTES-SIFILIS-ALERGIA-PENICILINA.md",
+  "titulo_curto": "NT 9/2019 GEVIST — dessensibilização de gestantes com sífilis alérgicas à penicilina",
+  "linhas": 144,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "atencao-materna-e-infantil"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 162453,
+  "pdf_sha256": "ace5e0b645dd8012abda43f3d9ce7fe4d400aab010ad65ad499fe7f4e01d2111",
+  "palavras_pdf": 795,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Conferido no acervo antes de extrair (grep por 9/2019, GEVIST, dessensibilização e penicilina): não estava transcrita.",
+   "Posologias que começam por hífen digitado no original saíram como itens '- '.",
+   "Vigência 'vigente' (sem prazo de validade nem revogação encontrada), início na última assinatura (11/03/2020)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A nota é datada de 11/11/2019, mas as três assinaturas são de 06 a 11/03/2020.",
+   "O texto chama o documento de 'Nota Técnica Conjunta', e o título é 'Nota Técnica SEI-GDF n.º 9/2019'."
+  ]
+ },
+ {
+  "id": "R6-0811",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-14-2024-GEVIST-TESTES-RAPIDOS-IST-ACOES-EXTRAMUROS.md",
+  "titulo_curto": "Nota Informativa 14/2024 GEVIST — testes rápidos de IST em ações extramuros",
+  "linhas": 200,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 58234,
+  "pdf_sha256": "a87a366705c9827710e6b1b838f540b3ed1d56acb5809ff2af1732ab639e3a3c",
+  "palavras_pdf": 1591,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Espécie Nota Informativa (como diz o PDF), nome NOTA-INFORMATIVA-SESDF-…, especie nota-tecnica no YAML, como as demais notas informativas do acervo.",
+   "Rodapé repetido do SEI retirado por padrão de texto; dois parágrafos partidos por ele foram unidos.",
+   "Subtítulos em negrito marcados ### e '####' para 'Em relação à/ao…'.",
+   "RDC ANVISA nº 786/2023 registrada como fundamenta-se-em (alvo null)."
+  ],
+  "erros": [
+   "O extrator deixou o rodapé do SEI no meio de dois parágrafos (quebras das pp. 1-2 e 2-3) e juntou número da nota e data na mesma linha; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "O site e o manifesto chamam a obra de 'Nota Técnica — testes rápidos para diagnóstico de IST'; o PDF é a Nota Informativa n.º 14/2024 - SES/SVS/DIVEP/GEVIST.",
+   "Datada de 12/12/2024, assinada em 17 e 24/01/2025."
+  ]
+ },
+ {
+  "id": "R6-0802",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2024-GIASS-DECLARACAO-OBITO-DOADORES-ORGAOS-E-CORPOS.md",
+  "titulo_curto": "NT 1/2024 GIASS — Declaração de Óbito de doadores de órgãos e de corpos",
+  "linhas": 200,
+  "temas": [
+   "vigilancia-em-saude",
+   "documentos-medicos",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 130061,
+  "pdf_sha256": "253f0f0f2ab5f717a8cb16e70fbeda6d8526af01b7cdd04e48739dd52294d187",
+  "palavras_pdf": 1489,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Fluxograma em imagem (p. 2) guardado como p002-figura-1.png e lido em lista na ordem do fluxo (§FLUXO simples); status Conversão Revisada.",
+   "Item 4.3 (negrito) desfeito como título e voltado a parágrafo numerado.",
+   "A nota complementa a NT 1/2022 GIASS (fora do acervo); não há tipo de relação entre notas, registrado no status_documental. Portaria SES-DF nº 918/2021 e Portaria Pró-Vida/MPDFT nº 1/2010 registradas como fundamenta-se-em (alvo null).",
+   "Telefones, WhatsApp e e-mail do Pró-Vida/MPDFT e da GIASS mantidos como dados institucionais."
+  ],
+  "erros": [
+   "O extrator marcou o item 4.3 como título, partiu o título 4 e a frase do 4.3, partiu 'o' / 'rientações' na segunda referência e colou a terceira e a quarta referências; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "A referência à Portaria nº 918/2021 a atribui a 'BRASIL. Secretaria de Estado de Saúde do Distrito Federal' e traz 'Acesso em 10 de agosto de 20222'.",
+   "O endereço da Resolução CFM nº 2.173/2017 sai cortado na margem da página; o link do PDF tem o endereço completo (registrado nas Observações)."
+  ]
+ },
+ {
+  "id": "R6-0770",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2016-GCV-CADERNETA-SAUDE-ADOLESCENTES.md",
+  "titulo_curto": "NT 1 GCV/DAEAP/COAPS/SAIS (2016) — Caderneta de Saúde de Adolescentes",
+  "linhas": 229,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 301182,
+  "pdf_sha256": "04a3c8179ccc75fea5127adc59fdb26428f9f4498e8884f325151e01120b4fc2",
+  "palavras_pdf": 1533,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "A nota não tem ano no número; o ano 2016 do nome vem da data ('Brasília, 26 de abril de 2016') e da aprovação de maio de 2016.",
+   "Documento do Word (onda6_word.py). Cabeçalho do timbre mantido uma vez no começo do corpo (identifica a unidade); repetições nas pp. 2 a 5 e o rodapé do timbre retirados e descontados do PDF.",
+   "Títulos I a III marcados ### como os IV a VI; siglas do quadro de aprovação desmarcadas como título.",
+   "Telefone e e-mail (Gmail) da área de Saúde de Adolescentes mantidos como contato institucional.",
+   "data_publicacao = data de geração do PDF (31/08/2017), por falta de data de publicação; vigencia.inicio = data da nota (26/04/2016)."
+  ],
+  "erros": [
+   "O extrator não marcou os títulos I a III, marcou como título as siglas do quadro de aprovação e partiu o item 2 do capítulo VI; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Siglas de estruturas diferentes no mesmo documento: título 'GCV/DAEAP/COAPS/SAIS', assinatura 'GCV/DCVPIS/SAPS/SES', rodapé 'DIGAPS/SAPS/SES-DF'.",
+   "Aprovação 'Em ____ de maio de 2016' sem o dia; PDF gerado em 31/08/2017.",
+   "Manifesto: 'Nota Técnica sobre o uso da Caderneta de Saúde do Adolescente (SES-DF)'; o documento diz 'Caderneta de Saúde de Adolescentes'."
+  ]
+ },
+ {
+  "id": "R6-0789",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-11-2019-GEVIST-NOTIFICACAO-SIFILIS-CONGENITA.md",
+  "titulo_curto": "NT 11/2019 GEVIST — notificação de sífilis congênita",
+  "linhas": 354,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "vigilancia-em-saude",
+   "atencao-materna-e-infantil"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 475722,
+  "pdf_sha256": "6a61a66d3cf198ecffac04551caca654554b94b9e13ab90db0690555fad0c1e0",
+  "palavras_pdf": 2854,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Fluxograma em imagem (p. 2) guardado como p002-figura-1.png e lido da imagem embutida, que está inteira (a impressão do Chrome cortou a margem direita); lista na ordem do fluxo; status Conversão Revisada.",
+   "Subtítulos em negrito marcados ### e ####; 'Situação 1-3' (sublinhados) ficaram como parágrafos.",
+   "Relações: PRC GM/MS 4/2017 (alvo no acervo) e Portaria SES-DF 140/2016 (fundamenta-se-em); portarias só da bibliografia não entraram.",
+   "A nota atualiza a NT SEI-GDF n.º 5/2018 - SES/SVS/DIVEP/GEDST (fora do acervo); registrado no status_documental."
+  ],
+  "erros": [
+   "O extrator deixou a chamada '(b,c)' em parágrafo próprio e não reconheceu um item de lista da Situação 2; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "O texto manda notificar a sífilis congênita na 'Ficha de Notificação/Investigação de Sífilis em Gestante'.",
+   "A imagem do fluxograma aparece cortada na margem direita da página impressa, mas está inteira no arquivo."
+  ]
+ },
+ {
+  "id": "R6-0791",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-10-2020-GEVIST-QUALIDADE-DADOS-SIFILIS-GESTANTE-CONGENITA.md",
+  "titulo_curto": "NT 10/2020 GEVIST — qualidade dos dados de sífilis em gestante e congênita no Sinan",
+  "linhas": 258,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "vigilancia-em-saude",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 301273,
+  "pdf_sha256": "e60550c09990014ead7de9d4e7e83c89efc680b7cac478f3c0d7b68e961390e8",
+  "palavras_pdf": 3206,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Rotina escrita para montar as duas tabelas do capítulo IV da NT 10/2020 GEVIST pela grade dos traços desenhados (limites das linhas pelos traços horizontais, divisa das colunas fixa por tabela, células continuadas na página seguinte reunidas); o extrator onda6_sei.py não foi alterado e foi usado para o texto corrido.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo6/g6_tabelas_grade_R6-0791.py",
+    "base": "ferramentas/onda6_sei.py"
+   }
+  ],
+  "decisoes": [
+   "As duas tabelas do capítulo IV (GESTANTES, 8 linhas; SÍFILIS CONGÊNITA, 21 linhas) foram montadas pela grade dos traços com a rotina g6_tabelas_grade_R6-0791.py e substituíram o trecho achatado pelo extrator; parágrafos da célula unidos por <br>; linhas partidas entre páginas reunidas.",
+   "Capítulos I a VII marcados ### e os rótulos das tabelas ####.",
+   "Relações: PRC GM/MS 4/2017 (no acervo), Portaria SES-DF 140/2016 e Portaria GM/MS 344/2017 como fundamenta-se-em."
+  ],
+  "erros": [
+   "onda6_sei.py achatou as tabelas em parágrafos, misturando o número do campo com o texto da coluna da direita, e colou as duas primeiras referências; resolvido com a rotina de tabelas e correção manual."
+  ],
+  "inconsistencias": [
+   "O campo 55 se chama 'Teste treponêmico no líquor', mas a instrução fala de teste não treponêmico.",
+   "Datada de 30/07/2020, assinada de 15 a 22/09/2020."
+  ]
+ },
+ {
+  "id": "R6-0800",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-2-2025-GIASS-COMPLETITUDE-RESIDENCIA-SINAN-NET.md",
+  "titulo_curto": "Nota Informativa 2/2025 GIASS — completitude dos dados de residência no Sinan NET",
+  "linhas": 291,
+  "temas": [
+   "cadastros-e-sistemas-de-informacao",
+   "vigilancia-em-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 529573,
+  "pdf_sha256": "9d90ba35bfde4eeaeb5a8c27898c3780372be0e3d48ff3750a35b56c4b9e7c54",
+  "palavras_pdf": 1456,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 4,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Das nove capturas de tela, quatro do Tabwin sem dado de pessoa foram guardadas e lidas (p002-figura-1 a 3, p003-figura-4); status Conversão Revisada.",
+   "Dados pessoais: cinco imagens não guardadas por trazerem dados de pessoas reais (planilha com 22 registros de notificação; consulta de notificações com 2 registros; três telas da ficha de um paciente com data de nascimento, sexo, idade, raça/cor, escolaridade e endereço). Ficou só o marcador, que descreve a tela sem os dados. Nenhum valor copiado.",
+   "A matrícula da gerente signatária aparece no caminho 'C:\\\\Users\\\\1711375x' da tela guardada; mantida (servidora no exercício da função, D054).",
+   "Telefone, WhatsApp institucional e e-mails da GIASS mantidos (dados institucionais)."
+  ],
+  "erros": [
+   "O extrator juntou número da nota e data na mesma linha; corrigido."
+  ],
+  "inconsistencias": [
+   "A nota chama a si mesma de 'nota técnica' nos itens 2.6 e 3.4, embora seja Nota Informativa.",
+   "Datada de 09/01/2025, assinada em 09 e 10/01/2025; o PDF foi gerado em 11/03/2025."
+  ]
+ },
+ {
+  "id": "R6-0763",
+  "arquivo_md": "",
+  "titulo_curto": "NT 1/2022 ASCCAN — regulação da braquiterapia (cópia já no acervo)",
+  "linhas": 0,
+  "temas": [
+   "atencao-oncologica",
+   "regulacao-do-acesso"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 167675,
+  "pdf_sha256": "9bb9883807df0922d351b6c48fb3afef18c53822ac5853d5c66b7f5578dcfee7",
+  "palavras_pdf": 940,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "ja-no-acervo: 10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2022-ASCCAN-REGULACAO-BRAQUITERAPIA.md (transcrita de R6-0421). R6-0763 é o mesmo documento SEI nº 83438499 (processo 00060-00162306/2022-59, CRC 497CEFC6), impresso pelo Chrome em 05/05/2022; a comparação palavra a palavra com o corpo da transcrição do acervo só diferiu nas 2 marcas <sup> do Markdown. Não transcrita."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "R6-0763 e R6-0764 NÃO são o mesmo documento nem um contém o outro: R6-0763 (3 p.) é a Nota Técnica N.º 1/2022 - SES/SAIS/ASCCAN (regulação da braquiterapia, 01/04/2022, SEI 83438499) e R6-0764 (21 p.) é a Nota Técnica N.º 1/2022 - SES/SAIS/CATES/DUAEC (sistema Essure, 16/02/2022, SEI 80291701). Só coincidem o número 1/2022 e a sigla SAIS; o 'outra cópia' do manifesto está errado. Como as duas já estão no acervo (por outros itens do manifesto), nenhuma foi transcrita."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Manifesto chama R6-0764 de 'outra cópia' de R6-0763; são notas diferentes de unidades diferentes (ASCCAN e DUAEC)."
+  ]
+ },
+ {
+  "id": "R6-0764",
+  "arquivo_md": "",
+  "titulo_curto": "NT 1/2022 DUAEC — sistema Essure (cópia já no acervo)",
+  "linhas": 0,
+  "temas": [
+   "saude-da-mulher"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 617200,
+  "pdf_sha256": "fb2784f8896f81fe04a209d22a7051bcc7971a0d9899e9b60945c7524cb8d348",
+  "palavras_pdf": 9016,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "ja-no-acervo: 10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2022-DUAEC-SISTEMA-ESSURE-CUIDADO-ACOMPANHAMENTO-REMOCAO.md (transcrita de R6-0362, exportação do SEI de 18/02/2022). R6-0764 é o mesmo documento SEI nº 80291701 (processo 00060-00400801/2021-91, mesmo CRC 3925C63D), impresso pelo Chrome em 07/03/2022, com o mesmo texto. Não transcrita."
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Não é cópia de R6-0763 (ver R6-0763). Comparada palavra a palavra com a transcrição do acervo: mesmo texto; a única diferença de conteúdo é uma 11ª assinatura eletrônica, de RICARDO SARAIVA AGUIAR (Matr. 1440055-3, Enfermeiro, em 04/03/2022, às 14:47), posterior à exportação usada no acervo (10 assinaturas); as demais diferenças são das figuras lidas e dos traços de sublinhado. Sugestão à coordenadora: versão 1.1 da transcrição do acervo com essa assinatura, citando R6-0764 como fonte da impressão posterior."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A transcrição do acervo (de R6-0362) tem 10 assinaturas; a impressão de 07/03/2022 (R6-0764) tem 11, com a de 04/03/2022 depois da exportação de 18/02/2022."
+  ]
+ }
+]

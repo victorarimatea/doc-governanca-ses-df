@@ -1,0 +1,44 @@
+[
+ {
+  "id": "R6-0705",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-1-2015-GERIS-PREVENCAO-CONTROLE-BACTERIAS-MULTIRRESISTENTES.md",
+  "titulo_curto": "Nota Técnica nº 01/2015 GERIS/DIVISA — prevenção e controle de bactérias multirresistentes",
+  "linhas": 789,
+  "temas": ["seguranca-do-paciente", "doencas-infecciosas-e-transmissiveis", "atencao-hospitalar"],
+  "vigencia_fim_declarada": "",
+  "pdf_bytes": 426206,
+  "pdf_sha256": "5594706c3ae91e6e8b39030ac5b37b6e77a7661ccb5362be1de428056c964e02",
+  "palavras_pdf": 8304,
+  "faltando": 25,
+  "sobrando": 14,
+  "explicacao_diferencas": "marcador e cálculo (9 cada): cabeçalho das três tabelas de marcadores desenhado 4 vezes no PDF (negrito simulado), transcrito uma vez; o (3): marcadores de segundo nível retirados; x (12 sobrando): sinal de multiplicação das fórmulas é '%' no texto do PDF (Cambria Math mal mapeada) e 'x' na página; identi + icado faltando / identificado sobrando: ligadura fi perdida no texto do PDF; endereço do Informe Técnico XXXVII partido na linha e unido (2 faltando, 1 sobrando).",
+  "figuras_guardadas": 7,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Conferido antes de transcrever: o PDF é a Nota Técnica n° 01/2015 da Gerência de Risco em Serviços de Saúde – GERIS/DIVISA (o site chama de GRSS/DIVISA); não há transcrição dela no acervo (grep por 01/2015, multirresistentes, Plano de Enfrentamento e GERIS em 10-protocolos-e-notas-tecnicas/). Nome com a sigla do próprio documento, GERIS, como previsto no lote de 14/12/2026.",
+   "Figura 4 (p. 14, tela do prontuário TrakCare de paciente real, com nome e data de nascimento tarjados só em parte na fonte) não guardada nem transcrita, por dado pessoal de usuário; fica o marcador descritivo e a legenda.",
+   "Imagens renomeadas pelo número da figura no documento (p014-figura-3, p022-figura-6, p023-figura-7, p024-figura-8, p035-figura-9); a figura sem legenda da p. 9 ficou p009-figura-1.",
+   "Leituras visuais das 7 figuras feitas (formulários em branco, abaixo de 200 palavras cada; grades de dias e turnos descritas, sem repetir células); nenhuma pendência da Trilha I.",
+   "Formulário da Figura 5 (p. 18) é texto do PDF: transcrito como texto e tabela, com nota de que é a Figura 5.",
+   "Frações dos indicadores (numerador sobre denominador) escritas em linha com parênteses e '/'.",
+   "Hierarquia de títulos: partes I-IV com ###, itens numerados com ####, subitens 2.1-2.3 com #####; listas em dois níveis pelo recuo do PDF.",
+   "Vigência: vigente (sem prazo nem revogação encontrada), no padrão das notas GRSS de 2017 e 2018 já no acervo; relações fundamenta-se-em RDC ANVISA 42/2010 e NR 32 citadas no corpo."
+  ],
+  "erros": [
+   "Extrator deixou os marcadores Wingdings (➢, ▪) como caractere inválido U+FFFD: convertidos à mão em '- ' / '  - ' pelo recuo.",
+   "Extrator criou colunas vazias nas tabelas (Quadro 1 e tabelas de marcadores, 6 colunas em vez de 2) e deixou as linhas d e e da tabela de IPCS-CVC (p. 35) fora da tabela: remontadas à mão.",
+   "Extrator juntou o cabeçalho da página 2 à data da capa, os créditos, o siglário e o título 'Sumário' num só parágrafo: separados.",
+   "Extrator partiu títulos e itens de lista em dois parágrafos e colou dois itens numa linha: corrigidos."
+  ],
+  "inconsistencias": [
+   "Unidade: o PDF diz GERIS/DIVISA; o título no site e no manifesto diz GRSS/DIVISA (nome posterior da gerência).",
+   "Metadados do PDF: título 'Nota Técnica n°01 - 2015 - REVISÃO', gerado em 21/10/2015; capa datada de 20/10/2015.",
+   "Manifesto conta 8 tabelas; na transcrição são 7 (a de IPCS-CVC atravessa as páginas 34 e 35).",
+   "No formulário da p. 9 a linha 29 vem antes da 28; Figura 1 sem legenda (o texto a chama de 'o exemplo acima')."
+  ]
+ }
+]

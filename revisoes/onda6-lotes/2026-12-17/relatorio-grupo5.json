@@ -1,0 +1,303 @@
+[
+ {
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "id": "R6-0812",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-11-2021-GAFAE-MEDICAMENTOS-TRACOMA.md",
+  "titulo_curto": "Nota Informativa 11/2021 GAFAE — medicamentos para tratamento do tracoma",
+  "temas": [
+   "assistencia-farmaceutica",
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 175000,
+  "pdf_sha256": "c518d3501fca0771afffda562ed5a089ff1d072aa9e98132dcec9d12d31f2a2d",
+  "palavras_pdf": 755,
+  "explicacao_diferencas": "Nenhuma diferença; 9 linhas de cabeçalho/rodapé de impressão descontadas do PDF; texto das figuras fora da conferência.",
+  "figuras_guardadas": [
+   "assets/NOTA-INFORMATIVA-SESDF-11-2021-GAFAE-MEDICAMENTOS-TRACOMA/p001-tabela-1.png",
+   "assets/NOTA-INFORMATIVA-SESDF-11-2021-GAFAE-MEDICAMENTOS-TRACOMA/p002-figura-1.png"
+  ],
+  "decisoes": [
+   "Espécie nota informativa, nome NOTA-INFORMATIVA-SESDF-… e especie nota-tecnica, como as Notas Informativas 5, 6 e 9/2021 GAFAE.",
+   "Quadro da azitromicina (imagem) transcrito em tabela; Anexo I (Boletim de Inquérito de Tracoma do Sinan, em branco) guardado e descrito em lista (campos, colunas e legendas), sem dados de pessoas.",
+   "Rótulo \"Anexo l\" com #### abaixo de \"### 8. ANEXOS\"."
+  ],
+  "erros": [
+   "Extrator juntou número da nota e data na mesma linha: separados.",
+   "Extrator partiu a frase da assinatura em \"conforme art.\" / \"6º do Decreto\" (linha que começa por número): unida."
+  ],
+  "inconsistencias": [
+   "\"Anexo l\" com letra ele no lugar do algarismo romano.",
+   "Quadro: \"** acima de 45kg\" sem nota correspondente."
+  ],
+  "linhas": 199
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "id": "R6-0796",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/CIRCULAR-SESDF-1-2022-GEVIST-PARCERIAS-SEXUAIS-GESTANTES-COM-SIFILIS.md",
+  "titulo_curto": "Circular 1/2022 GEVIST — tratamento e seguimento das parcerias sexuais de gestantes com sífilis",
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "atencao-materna-e-infantil"
+  ],
+  "pdf_bytes": 173721,
+  "pdf_sha256": "6b6b2eba83bd6932ea2942d07c1c5ddd7803c827274fc1e31c0e04c3df3d230c",
+  "palavras_pdf": 1329,
+  "explicacao_diferencas": "Nenhuma diferença; 18 linhas de impressão descontadas; texto do quadro em imagem fora da conferência.",
+  "figuras_guardadas": [
+   "assets/CIRCULAR-SESDF-1-2022-GEVIST-PARCERIAS-SEXUAIS-GESTANTES-COM-SIFILIS/p002-tabela-1.png"
+  ],
+  "decisoes": [
+   "A obra é uma Circular (n.º 1/2022), não nota técnica nem memorando circular. Transcrita em 10-protocolos-e-notas-tecnicas/ pelo mesmo critério da CIRCULAR-SESDF-2-2020-COASIS (lote de 08/12): conteúdo de conduta clínica, natureza assistencial; especie: circular (lista da skill v1.16+); nome CIRCULAR-SESDF-1-2022-GEVIST-…. PARA A COORDENADORA: se preferir circulares em 11-atos-ordinatorios/, mover o .md e a pasta de assets.",
+   "Quadro de divergências sorológicas (páginas 3-4) montado à mão como tabela de 3 colunas; última linha, que continua na página 4, reunida.",
+   "Quadro em imagem da página 2 (TelessaúdeRS-UFRGS) transcrito em tabela, repetindo nas linhas as células mescladas.",
+   "Complementa a Nota Técnica SEI-GDF n.º 7/2019 GEVIST, que não está no acervo: registrado só no status_documental, sem relação (não é alteração nem revogação)."
+  ],
+  "erros": [
+   "Extrator misturou as colunas do quadro das páginas 3-4 em parágrafos: refeito à mão.",
+   "Número da circular e data na mesma linha: separados."
+  ],
+  "inconsistencias": [
+   "\"Penicilina Benzatina 2.4000 UI\" (por 2.400.000 UI) em cinco células do quadro, mantido.",
+   "Site rotula \"Circular nº 01/2022\"; documento diz \"Circular n.º 1/2022\"."
+  ],
+  "linhas": 189
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "id": "R6-0793",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-13-2020-GEVIST-EXAMES-DIAGNOSTICO-SIFILIS.md",
+  "titulo_curto": "Nota Técnica 13/2020 GEVIST — solicitação de exames para diagnóstico imunológico da sífilis",
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "apoio-diagnostico",
+   "atencao-primaria-a-saude"
+  ],
+  "pdf_bytes": 271659,
+  "pdf_sha256": "7122499e356020bd5218e803719cb11c969de9f61ff7b1870a79f777d9022b4f",
+  "palavras_pdf": 1637,
+  "explicacao_diferencas": "Nenhuma diferença; 12 linhas de impressão descontadas; texto do fluxograma fora da conferência.",
+  "figuras_guardadas": [
+   "assets/NOTA-TECNICA-SESDF-13-2020-GEVIST-EXAMES-DIAGNOSTICO-SIFILIS/p002-figura-1.png"
+  ],
+  "decisoes": [
+   "Linhas em negrito (Contextualização, itens 1 e 2, Referências) marcadas com ###.",
+   "Fluxograma de diagnóstico transcrito em lista com ramos em sublistas."
+  ],
+  "erros": [
+   "Alínea \"b)\" do item 2 colada ao fim da alínea \"a)\" pelo extrator: separada."
+  ],
+  "inconsistencias": [
+   "Chamada de \"Nota Técnica Conjunta\" (GEVIST e Gerência de Serviços de Apoio Diagnóstico) com número só da GEVIST.",
+   "Asterisco de \"Treponêmico*\" no fluxograma sem nota correspondente."
+  ],
+  "linhas": 195
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "id": "R6-0783",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2026-GEVIST-PENICILINA-BENZATINA-COM-LIDOCAINA.md",
+  "titulo_curto": "Nota Técnica 5/2026 GEVIST — penicilina benzatina associada à lidocaína 2% sem vasoconstritor",
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "atencao-materna-e-infantil",
+   "assistencia-farmaceutica"
+  ],
+  "pdf_bytes": 97771,
+  "pdf_sha256": "a3bd32a27a722b582c9da54fa1eb4e9f899c1569c092aa2273b896659f5f8f26",
+  "palavras_pdf": 2688,
+  "explicacao_diferencas": "Nenhuma diferença; 6 linhas do rodapé do SEI (\"Nota Técnica 5 (197590913) SEI … / pg. N\") descontadas do PDF; texto da figura fora da conferência. A contagem difere do campo palavras_pdf do JSON do grupo (2.592) pelo método de contagem.",
+  "figuras_guardadas": [
+   "assets/NOTA-TECNICA-SESDF-5-2026-GEVIST-PENICILINA-BENZATINA-COM-LIDOCAINA/p003-figura-1.jpeg"
+  ],
+  "decisoes": [
+   "PDF exportado pelo SEI (wkhtmltopdf): rodapé do SEI retirado por padrão de texto (§SEI regra 6), frases partidas unidas.",
+   "Títulos de primeiro nível 1 a 8 (número em coluna à parte) marcados com ###."
+  ],
+  "erros": [
+   "onda6_sei.py não retira o rodapé \"… SEI <processo> / pg. N\" dos PDFs exportados pelo SEI (só o cabeçalho/rodapé do navegador): retirado à mão; data \"2015.\" separada da assinatura: unida."
+  ],
+  "inconsistencias": [
+   "\"tampa botulínica\" e \"tampa butílica\" no mesmo item; \"N a presença\" com letra separada; código SIGTAP citado sem número."
+  ],
+  "linhas": 284
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "id": "R6-0804",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-1-2026-GIASS-PREENCHIMENTO-DECLARACAO-DE-OBITO.md",
+  "titulo_curto": "Nota Informativa 1/2026 GIASS — preenchimento da Declaração de Óbito",
+  "temas": [
+   "vigilancia-em-saude",
+   "documentos-medicos",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "pdf_bytes": 93351,
+  "pdf_sha256": "e9668824817109ef0cb0bc57109d60b2d39dec0173aea08a1439bceaaddeb46f",
+  "palavras_pdf": 3125,
+  "explicacao_diferencas": "Nenhuma diferença; 6 linhas do rodapé do SEI descontadas do PDF. A contagem difere do campo palavras_pdf do JSON do grupo (3.080) pelo método de contagem.",
+  "figuras_guardadas": [],
+  "decisoes": [
+   "Nenhuma imagem guardada (só brasão, selos e QR).",
+   "Telefone, WhatsApp e e-mail do item 4 são canais institucionais da GIASS: mantidos (não são dados pessoais).",
+   "Itens 2.6, 2.7, 2.9 e 2.10 (primeira linha em negrito) voltaram a parágrafo; títulos 1 a 4 com ###; subitem \"Preenchimento em duas etapas\" no segundo nível da lista."
+  ],
+  "erros": [
+   "Extrator marcou 2.6, 2.7, 2.9 e 2.10 como #### e partiu o parágrafo: corrigido.",
+   "Rodapé do SEI no meio de frases (4 vezes) e \"2005.\" separado: unidos."
+  ],
+  "inconsistencias": [
+   "Bloco VII diz \"cinco (05) variáveis\" e lista seis."
+  ],
+  "linhas": 274
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "id": "R6-0786",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-10-2019-GEVIST-SIFILIS-EM-GESTANTE.md",
+  "titulo_curto": "Nota Técnica 10/2019 GEVIST — sífilis em gestante (diagnóstico, conduta e notificação)",
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "atencao-materna-e-infantil",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 370525,
+  "pdf_sha256": "8bb24fe13c61491439d6d1e11d9e83a3054dcd9727bcbf3a81840e87aa3b601c",
+  "palavras_pdf": 2897,
+  "explicacao_diferencas": "Nenhuma diferença; 24 linhas de impressão e 6 \"o\" de marcador de segundo nível descontados do PDF; texto dos fluxogramas fora da conferência.",
+  "figuras_guardadas": [
+   "assets/NOTA-TECNICA-SESDF-10-2019-GEVIST-SIFILIS-EM-GESTANTE/p001-figura-1.jpeg",
+   "assets/NOTA-TECNICA-SESDF-10-2019-GEVIST-SIFILIS-EM-GESTANTE/p002-figura-2.jpeg",
+   "assets/NOTA-TECNICA-SESDF-10-2019-GEVIST-SIFILIS-EM-GESTANTE/p006-figura-3.jpeg"
+  ],
+  "decisoes": [
+   "Quadro 1 (páginas 3-4) montado à mão como uma tabela de 4 colunas, com as linhas de cabeçalho repetidas \"(1º teste)/(2º teste)\" e nomes dos testes em negrito.",
+   "Relação {tipo: altera, referencia: Nota Técnica SEI-GDF n.º 6/2018 - SES/SVS/DIVEP/GEDST, alvo: null}, pela frase \"tem por finalidade atualizar a Nota Técnica…\"; a coordenadora pode rebaixar para só o status_documental.",
+   "Seis \"o\" (Courier) viraram \"  - \"; dois \"·\" viraram \"- \"; chamadas (a) e (b) em <sup>."
+  ],
+  "erros": [
+   "Extrator misturou as colunas do Quadro 1: refeito à mão.",
+   "\"Situação 2\" colada à frase seguinte; datas \"2017.\" e \"2016.\" e o endereço de conferência do SEI partidos: corrigidos."
+  ],
+  "inconsistencias": [
+   "\"CID 10 Sífilis em gestante: 098.1\" com zero no lugar da letra O (O98.1).",
+   "Cita \"nota técnica específica 28004976\" (documento SEI) sem número de nota."
+  ],
+  "linhas": 355
+ },
+ {
+  "vigencia_fim_declarada": null,
+  "faltando": 0,
+  "sobrando": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "leituras_pendentes": [],
+  "id": "R6-0779",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-8-2025-GESSP-TUBERCULOSE-SISTEMA-PRISIONAL.md",
+  "titulo_curto": "Nota Informativa 8/2025 GESSP — atenção à tuberculose no sistema prisional do DF (intersetorial)",
+  "temas": [
+   "saude-prisional",
+   "doencas-infecciosas-e-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 441749,
+  "pdf_sha256": "efa9607c72aeeaf48173f5f9d0de366122d0e5b6ad3c3649c4787b38a26d3789",
+  "palavras_pdf": 5796,
+  "explicacao_diferencas": "Nenhuma diferença; 12 linhas do rodapé do SEI descontadas do PDF; texto dos fluxogramas fora da conferência. A contagem difere do campo palavras_pdf do JSON do grupo (5.677) pelo método de contagem.",
+  "figuras_guardadas": [
+   "assets/NOTA-INFORMATIVA-SESDF-8-2025-GESSP-TUBERCULOSE-SISTEMA-PRISIONAL/p009-figura-1.png",
+   "assets/NOTA-INFORMATIVA-SESDF-8-2025-GESSP-TUBERCULOSE-SISTEMA-PRISIONAL/p010-figura-2.jpeg",
+   "assets/NOTA-INFORMATIVA-SESDF-8-2025-GESSP-TUBERCULOSE-SISTEMA-PRISIONAL/p011-figura-3.png"
+  ],
+  "decisoes": [
+   "R6-0779 e R6-0817 comparados: texto das 12 páginas idêntico (diff linha a linha vazio), mesmas imagens, arquivos diferem em 69 bytes (data de criação 29/09/2025 x 05/11/2025 e IDs internos do PDF). Transcrito só R6-0779 (o primeiro, área Saúde Prisional); R6-0817 registrado como ja-no-acervo.",
+   "Sete tabelas (Definições, Quadros 01 a 06) montadas a partir das células do PDF; tabelas sem cabeçalho no original ficaram com cabeçalho Markdown vazio; células mescladas dos Quadros 05 e 06 só na primeira linha (linhas seguintes vazias), com a abrangência descrita nas Observações.",
+   "Três fluxogramas do Anexo I transcritos em lista; setas vermelhas de atalho descritas no texto.",
+   "relacoes: [] (portarias citadas no texto e nas referências não entram como fundamenta-se-em numa nota informativa, CONCEITOS.md §5)."
+  ],
+  "erros": [
+   "Extrator misturou as colunas de todas as tabelas: refeitas.",
+   "Rodapé do SEI (12 vezes) e referências partidas em vários parágrafos: corrigidos."
+  ],
+  "inconsistencias": [
+   "Definição de TRM-TB escrita duas vezes com palavras diferentes.",
+   "Ala de Quarentena com 10 dias (nota do Quadro 04) e isolamento de 15 dias (Quadro 01).",
+   "Manifesto: R6-0817 chamado \"outra cópia\" com SHA-256 diferente — confirmada mesma redação, exportação diferente."
+  ],
+  "linhas": 402
+ },
+ {
+  "id": "R6-0817",
+  "arquivo_md": "",
+  "titulo_curto": "Nota Informativa 8/2025 GESSP (outra cópia, área Tuberculose) — mesma redação de R6-0779",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 441749,
+  "pdf_sha256": "6b693c192e676d76e69a4b7ee571b8914052288ff019790398573b1a19d1289f",
+  "palavras_pdf": 5796,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Texto idêntico ao de R6-0779 (comparação linha a linha sem diferença).",
+  "figuras_guardadas": [],
+  "leituras_pendentes": [],
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "ja-no-acervo: 10-protocolos-e-notas-tecnicas/NOTA-INFORMATIVA-SESDF-8-2025-GESSP-TUBERCULOSE-SISTEMA-PRISIONAL.md"
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Não transcrita: outra exportação pelo SEI (05/11/2025) do mesmo documento SEI 182252274 transcrito a partir de R6-0779 (exportação de 29/09/2025). Texto idêntico, mesmas imagens; os 441.749 bytes diferem em 69 bytes (data de criação e IDs do PDF). Marcar ja-no-acervo no manifesto; a existência da cópia está registrada nas Observações do .md."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Site chama de \"outra cópia\", mas o SHA-256 difere: é nova exportação, mesma redação."
+  ]
+ }
+]
