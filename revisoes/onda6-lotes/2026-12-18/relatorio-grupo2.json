@@ -1,0 +1,222 @@
+[
+ {
+  "id": "R6-0239",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2024-ANTIDEPRESSIVOS-IDOSOS-CITALOPRAM-MIRTAZAPINA.md",
+  "titulo_curto": "Protocolo Antidepressivos em idosos: Citalopram e Mirtazapina (2024)",
+  "linhas": 278,
+  "temas": [
+   "saude-da-pessoa-idosa",
+   "saude-mental",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "2026-09-19",
+  "pdf_bytes": 314760,
+  "pdf_sha256": "b84cb899d1ddeac068ba33cfa88be96c1aaa38a6df3c8b943a3d971a9193c598",
+  "palavras_pdf": 1884,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferenças; a marca 'REVOGADO' (7 páginas) foi retirada do PDF antes da conferência.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Retira do PDF, antes da extração, o último fluxo de conteúdo de cada página quando ele é só a marca d'água 'REVOGADO' (Calibri-Bold 100 pt girada 45°, laranja, acrescentada pelo iLovePDF nos PDFs 'marcados' da página de revogados da CPPAS); a extração com ferramentas/onda6_word.py, sem alteração, é feita sobre a cópia limpa. A diferença de texto entre original e cópia é só a palavra 'revogado' uma vez por página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_tirar_marca_revogado.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Vigência nao-verificada: a CPPAS lista o protocolo na página de revogados (inventário de 01/12/2026) e o PDF traz a marca 'REVOGADO', mas o ato de revogação não foi localizado; sem revogada-por e sem data de fim.",
+   "Sem portaria de aprovação no PDF: publicacao_oficial publicado false; vigência declarada prorrogada de 19/09/2024 a 19/09/2026 (processo SEI 00060-00424483/2024-04).",
+   "Não há outra edição do protocolo no acervo; relacoes vazia.",
+   "Nome com o ano de 2024 (início da vigência declarada).",
+   "Dados pessoais: nenhum no documento."
+  ],
+  "erros": [
+   "A marca d'água 'REVOGADO' entrava no texto ('REVOGADOA depressão' e letras dentro das tabelas); resolvido com a cópia limpa do PDF.",
+   "CID um código por linha, título da seção 4, referências e linha do total do Quadro corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "A vigência declarada terminou em 19/09/2026.",
+   "A seção 11 diz 'Fluxograma: Em anexo', mas a CPPAS não publica anexo deste protocolo."
+  ]
+ },
+ {
+  "id": "R6-0245",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2022-URGENCIAS-ODONTOLOGICAS.md",
+  "titulo_curto": "Protocolo Urgências Odontológicas (2022)",
+  "linhas": 464,
+  "temas": [
+   "saude-bucal",
+   "urgencia-e-emergencia",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "2024-07-14",
+  "pdf_bytes": 469797,
+  "pdf_sha256": "ea25a43be5448e40e48f8e42f9e51d1d20d3e879e63bfbef94c3bc0e19982155",
+  "palavras_pdf": 4295,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferenças; marca 'REVOGADO' (18 páginas) retirada do PDF; texto das figuras (leitura visual) fora da conferência.",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Retira do PDF, antes da extração, o último fluxo de conteúdo de cada página quando ele é só a marca d'água 'REVOGADO' (Calibri-Bold 100 pt girada 45°, laranja, acrescentada pelo iLovePDF nos PDFs 'marcados' da página de revogados da CPPAS); a extração com ferramentas/onda6_word.py, sem alteração, é feita sobre a cópia limpa. A diferença de texto entre original e cópia é só a palavra 'revogado' uma vez por página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_tirar_marca_revogado.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Vigência nao-verificada: a CPPAS lista o protocolo na página de revogados (inventário de 01/12/2026) e o PDF traz a marca 'REVOGADO', mas o ato de revogação não foi localizado; sem revogada-por e sem data de fim.",
+   "Edição diferente da que está no acervo: gravado edicao-anterior-de PROTOCOLO-SESDF-2026-URGENCIAS-ODONTOLOGICAS. A coordenadora deve gravar o inverso (edicao-posterior-de → PROTOCOLO-SESDF-2022-URGENCIAS-ODONTOLOGICAS) no arquivo de 2026.",
+   "Figuras: formulário em branco de Requisição de Exame (p. 16) e fluxograma (p. 18), guardados em assets e lidos visualmente.",
+   "Subtema condutas-assistenciais-em-urgencia; unidade_emissora SES/SAIS/CPPAS.",
+   "Dados pessoais: nenhum no documento."
+  ],
+  "erros": [
+   "Marca d'água 'REVOGADO' intercalada no texto; resolvido com a cópia limpa.",
+   "Asteriscos das tabelas escapados, Quadro 2 e tabela do Anexo I com a última linha reunida, título do Anexo IV unido, à mão."
+  ],
+  "inconsistencias": [
+   "O campo da portaria de aprovação está em branco na capa.",
+   "Os metadados do PDF são de 2020, mas a vigência declarada começa em 14/07/2022."
+  ]
+ },
+ {
+  "id": "R6-0256",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2019-TRATAMENTO-MEDICAMENTOSO-DPOC-ESTAVEL.md",
+  "titulo_curto": "Protocolo Tratamento Medicamentoso da DPOC Estável (2019)",
+  "linhas": 555,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": "2021-01-24",
+  "pdf_bytes": 601474,
+  "pdf_sha256": "0c020028f6710849c8fdff37ae8c709d2cf7c5960241d87493649b207f4174f3",
+  "palavras_pdf": 4896,
+  "faltando": 0,
+  "sobrando": 7,
+  "explicacao_diferencas": "As 7 palavras sobrando são o título editorial do Anexo (R6-0257, fluxograma) inserido no corpo; marca 'REVOGADO' (14 + 1 páginas) retirada do PDF; texto das figuras fora da conferência.",
+  "figuras_guardadas": 5,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Retira do PDF, antes da extração, o último fluxo de conteúdo de cada página quando ele é só a marca d'água 'REVOGADO' (Calibri-Bold 100 pt girada 45°, laranja, acrescentada pelo iLovePDF nos PDFs 'marcados' da página de revogados da CPPAS); a extração com ferramentas/onda6_word.py, sem alteração, é feita sobre a cópia limpa. A diferença de texto entre original e cópia é só a palavra 'revogado' uma vez por página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_tirar_marca_revogado.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Vigência nao-verificada: a CPPAS lista o protocolo na página de revogados (inventário de 01/12/2026) e o PDF traz a marca 'REVOGADO', mas o ato de revogação não foi localizado; sem revogada-por e sem data de fim.",
+   "Anexo R6-0257 (fluxograma) integrado ao mesmo arquivo, em lista com setas.",
+   "aprovado-por Portaria SES-DF nº 27, de 15/01/2019, DODF nº 17, de 24/01/2019 (publicado true).",
+   "Riscados do Termo de Esclarecimento e Responsabilidade marcados com ~~ ~~ (D9); o traço sobre a referência 19 é a borda da página, não riscado.",
+   "Não há outra edição do protocolo no acervo.",
+   "Dados pessoais: nenhum (formulários em branco)."
+  ],
+  "erros": [
+   "Marca d'água 'REVOGADO' intercalada no texto; resolvido com a cópia limpa.",
+   "Seção 4 do Relatório Médico refeita como texto com campos em branco."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0020",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/ANALISE-CONSULTA-PUBLICA-SESDF-2026-PROTOCOLO-REGULACAO-FISIOTERAPIA-RESPIRATORIA-INFANTIL.md",
+  "titulo_curto": "Análise da consulta pública do Protocolo de Regulação de Fisioterapia Respiratória Infantil (2026)",
+  "linhas": 666,
+  "temas": [
+   "regulacao-do-acesso",
+   "atencao-ambulatorial-especializada",
+   "reabilitacao-e-fisioterapia",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 189471,
+  "pdf_sha256": "507a8412e80dca8b94266476e1417f338d872adc3aeb62e05d838c368c52e24e",
+  "palavras_pdf": 2840,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Sem diferenças.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Documento de gestão (lote 6): natureza gestao, especie parecer (análise técnica das contribuições, a espécie mais próxima da lista), vigência sem-vigencia-normativa.",
+   "orgao_emissor sesdf-unidade e unidade_emissora SES/SAIS/CPPAS pela página de publicação.",
+   "Subtema acesso-ambulatorial-eletivo.",
+   "Dados pessoais: nenhum."
+  ],
+  "erros": [
+   "Linhas com o marcador 🔸 viraram subtítulos ###; terceiro nível de lista corrigido; frase partida unida, à mão."
+  ],
+  "inconsistencias": [
+   "O documento não tem data nem autor; o ano 2026 foi inferido dos metadados do PDF (Skia m148) e da citação da Resolução COFFITO nº 619/2025."
+  ]
+ },
+ {
+  "id": "R6-0241",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2017-ATENCAO-SAUDE-MULHER-PRE-NATAL-PUERPERIO-RECEM-NASCIDO.md",
+  "titulo_curto": "Protocolo Atenção à Saúde da Mulher no Pré-natal, Puerpério e Cuidados ao Recém-nascido (2017)",
+  "linhas": 2101,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "atencao-primaria-a-saude",
+   "saude-da-crianca-e-do-adolescente",
+   "ist-hiv-e-hepatites-virais"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 880577,
+  "pdf_sha256": "63ad13716aeed74b3523559b87e4150efbd984008a94405367658fbe7ec250a8",
+  "palavras_pdf": 22744,
+  "faltando": 0,
+  "sobrando": 16,
+  "explicacao_diferencas": "As 16 palavras sobrando são o título editorial do Anexo (R6-0242, fluxogramas) inserido no corpo; marca 'REVOGADO' (44 + 30 páginas) retirada do PDF; texto dos fluxogramas (leitura visual) fora da conferência.",
+  "figuras_guardadas": 17,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Retira do PDF, antes da extração, o último fluxo de conteúdo de cada página quando ele é só a marca d'água 'REVOGADO' (Calibri-Bold 100 pt girada 45°, laranja, acrescentada pelo iLovePDF nos PDFs 'marcados' da página de revogados da CPPAS); a extração com ferramentas/onda6_word.py, sem alteração, é feita sobre a cópia limpa. A diferença de texto entre original e cópia é só a palavra 'revogado' uma vez por página.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_tirar_marca_revogado.py",
+    "base": ""
+   },
+   {
+    "descricao": "Script próprio para o anexo de fluxogramas R6-0242: nas páginas com 5 ou mais caixas preenchidas, recorta o fluxograma em 200 dpi, escreve o marcador e lista o texto de cada caixa em ordem de leitura; nas páginas de notas, o número sobrescrito abre nota nova. Usado porque o onda6_word.py tomava os números de nota do topo da página como número de página (13 removidos).",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo2/g2_fluxogramas_anexo.py",
+    "base": ""
+   }
+  ],
+  "decisoes": [
+   "Vigência nao-verificada: a CPPAS lista o protocolo na página de revogados (inventário de 01/12/2026) e o PDF traz a marca 'REVOGADO', mas o ato de revogação não foi localizado; sem revogada-por e sem data de fim.",
+   "Comparado com PROTOCOLO-SESDF-2024-ATENCAO-SAUDE-MULHER-PRE-NATAL-PUERPERIO: é outra edição (Portaria 342/2017 contra 182/2024), não ja-no-acervo. Gravado edicao-anterior-de → PROTOCOLO-SESDF-2024-ATENCAO-SAUDE-MULHER-PRE-NATAL-PUERPERIO; a coordenadora deve gravar o inverso (edicao-posterior-de → PROTOCOLO-SESDF-2017-ATENCAO-SAUDE-MULHER-PRE-NATAL-PUERPERIO-RECEM-NASCIDO) no arquivo de 2024.",
+   "aprovado-por Portaria SES-DF nº 342, de 28/06/2017, DODF nº 124, de 30/06/2017.",
+   "Anexo R6-0242 integrado ao mesmo arquivo; 17 fluxogramas vetoriais recortados em 200 dpi e quantizados (96 cores, 1,4 MB no total).",
+   "Arquivo com 176.901 bytes; não precisou dividir.",
+   "Dados pessoais: nenhum."
+  ],
+  "erros": [
+   "Marca d'água 'REVOGADO' intercalada no texto; resolvido com a cópia limpa.",
+   "Marcador U+F02D convertido em '- ' e itens colados separados; Quadro 2, EPDS e referências (inclusive a 6) corrigidos à mão; Fluxograma 2 reordenado por coluna de trimestre."
+  ],
+  "inconsistencias": [
+   "A vigência declarada não consta da página da CPPAS nem do PDF."
+  ]
+ }
+]

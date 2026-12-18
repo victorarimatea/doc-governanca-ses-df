@@ -24,7 +24,9 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 91, de 11/03/2024", alvo: null}]
+relacoes:
+  - {tipo: aprovado-por, referencia: "Portaria SES-DF nº 91, de 11/03/2024", alvo: null}
+  - {tipo: edicao-posterior-de, referencia: "Protocolo de Atenção à Saúde — Manejo da Agitação Psicomotora Aguda, versão de 2024 (Portaria SES-DF nº 91/2024)", alvo: PROTOCOLO-SESDF-2024-AGITACAO-PSICOMOTORA-AGUDA}
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 91, de 11/03/2024, DODF nº 49, de 12/03/2024"

@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-17 (Onda 6: 40 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 765 (720 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-18 (Onda 6: 22 protocolos e notas técnicas da SES-DF na pasta 10)
+**Total de arquivos:** 787 (742 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -269,7 +269,7 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 
 ---
 
-## 10-protocolos-e-notas-tecnicas/ (538 documentos)
+## 10-protocolos-e-notas-tecnicas/ (560 documentos)
 
 Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `natureza: assistencial`), transcritos a partir dos PDFs do site da SES-DF listados em `revisoes/INVENTARIO-ASSISTENCIAL.md` e `revisoes/ONDA-6-MANIFESTO.tsv`.
 
@@ -813,6 +813,28 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 | `NOTA-TECNICA-SESDF-9-2019-GEVIST-DESSENSIBILIZACAO-GESTANTES-SIFILIS-ALERGIA-PENICILINA.md` | NT 9/2019 GEVIST — dessensibilização de gestantes com sífilis alérgicas à penicilina | ~144 |
 | `NOTA-TECNICA-SESDF-9-2020-GEVIST-MANEJO-CLINICO-SIFILIS-CONGENITA.md` | NT 9/2020 GEVIST — manejo clínico da sífilis congênita | ~331 |
 | `NOTA-TECNICA-SESDF-9-2021-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-NEUROLOGIA-ADULTO.md` | NT 9/2021 GESSF — encaminhamento para fisioterapia em neurologia adulto | ~220 |
+| `ANALISE-CONSULTA-PUBLICA-SESDF-2026-PROTOCOLO-REGULACAO-FISIOTERAPIA-RESPIRATORIA-INFANTIL.md` | Análise da consulta pública do Protocolo de Regulação de Fisioterapia Respiratória Infantil (2026) | ~666 |
+| `MANUAL-SESDF-2026-ASSISTENCIA-ENFERMAGEM-ALOJAMENTO-CONJUNTO-MINUTA-CONSULTA-PUBLICA.md` | Manual de Assistência de Enfermagem no Setor de Alojamento Conjunto (minuta em consulta pública, 2026) | ~3775 |
+| `MANUAL-SESDF-2026-PREP-PESSOAS-PRIVADAS-DE-LIBERDADE-MINUTA-CONSULTA-PUBLICA.md` | Minuta em consulta pública — Manual de Ampliação do Acesso à PrEP para Pessoas Privadas de Liberdade no DF (2026) | ~690 |
+| `NOTA-TECNICA-SESDF-5-2026-GVDANT-NOTIFICACAO-COMPULSORIA-DOENCA-FALCIFORME.md` | Nota Técnica nº 5/2026 - SES/SEAS/SVS/DIVEP/GVDANT — notificação compulsória da doença falciforme | ~393 |
+| `PROTOCOLO-SESDF-2016-CRITERIOS-ADMISSAO-ALTA-UNIDADES-NEONATAIS.md` | Critérios de Admissão e Alta nas Unidades Neonatais da SES/DF (2016, revogado na lista da CPPAS) | ~767 |
+| `PROTOCOLO-SESDF-2017-ATENCAO-SAUDE-MULHER-PRE-NATAL-PUERPERIO-RECEM-NASCIDO.md` | Protocolo Atenção à Saúde da Mulher no Pré-natal, Puerpério e Cuidados ao Recém-nascido (2017) | ~2101 |
+| `PROTOCOLO-SESDF-2018-ACESSO-ATENCAO-PRIMARIA.md` | Protocolo do Acesso na Atenção Primária à Saúde do DF (2018, revogado na lista da CPPAS) | ~994 |
+| `PROTOCOLO-SESDF-2018-CUIDADO-PES-PESSOAS-DIABETES-MELLITUS.md` | Protocolo de Cuidado com os Pés de Pessoas com Diabetes Mellitus (2018), com o anexo de fluxogramas R6-0238 | ~1100 |
+| `PROTOCOLO-SESDF-2019-SERVICO-SOCIAL-UPA-24H.md` | Protocolo de Atendimento do Serviço Social nas UPA 24h (2019) | ~327 |
+| `PROTOCOLO-SESDF-2019-TRATAMENTO-MEDICAMENTOSO-DPOC-ESTAVEL.md` | Protocolo Tratamento Medicamentoso da DPOC Estável (2019) | ~555 |
+| `PROTOCOLO-SESDF-2020-ENDODONTIA.md` | Protocolo de Endodontia (2020) | ~799 |
+| `PROTOCOLO-SESDF-2020-PERIODONTIA.md` | Protocolo de Periodontia (edição de 2020, revogada na lista da CPPAS) | ~817 |
+| `PROTOCOLO-SESDF-2021-ESTOMATOLOGIA.md` | Protocolo de Atenção à Saúde — Estomatologia (edição de 2021, sem portaria na capa) | ~1069 |
+| `PROTOCOLO-SESDF-2021-ORTODONTIA.md` | Protocolo de Ortodontia (2021) | ~547 |
+| `PROTOCOLO-SESDF-2022-RADIOLOGIA-ODONTOLOGICA-IMAGINOLOGIA.md` | Protocolo de Radiologia Odontológica e Imaginologia (edição de 2022, revogada na lista da CPPAS) | ~579 |
+| `PROTOCOLO-SESDF-2022-URGENCIAS-ODONTOLOGICAS.md` | Protocolo Urgências Odontológicas (2022) | ~464 |
+| `PROTOCOLO-SESDF-2023-ORTODONTIA-PREVENTIVA-INTERCEPTATIVA.md` | Protocolo de Ortodontia Preventiva e Interceptativa (2023) | ~497 |
+| `PROTOCOLO-SESDF-2023-PROTESE-DENTARIA.md` | Protocolo de Atenção à Saúde — Prótese Dentária (edição de 2023) | ~392 |
+| `PROTOCOLO-SESDF-2024-AGITACAO-PSICOMOTORA-AGUDA.md` | Protocolo de Manejo da Agitação Psicomotora Aguda (2024) | ~749 |
+| `PROTOCOLO-SESDF-2024-ANTIDEPRESSIVOS-IDOSOS-CITALOPRAM-MIRTAZAPINA.md` | Protocolo Antidepressivos em idosos: Citalopram e Mirtazapina (2024) | ~278 |
+| `PROTOCOLO-SESDF-2026-FIBROSE-PULMONAR-IDIOPATICA-MINUTA-CONSULTA-PUBLICA.md` | Minuta em consulta pública — Protocolo para Diagnóstico e Tratamento da Fibrose Pulmonar Idiopática (2026) | ~630 |
+| `PROTOCOLO-SESDF-2026-TERAPIA-PRESSAO-SUBATMOSFERICA-FERIDAS-MINUTA-CONSULTA-PUBLICA.md` | Minuta em consulta pública — Protocolo Assistencial para Terapia de Pressão Subatmosférica em Feridas (2026) | ~532 |
 
 ---
 

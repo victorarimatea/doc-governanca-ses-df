@@ -24,7 +24,9 @@ vigencia:
   fim: null
   verificada_em: 2026-12-04
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 182, de 03/05/2024", alvo: null}]
+relacoes:
+  - {tipo: aprovado-por, referencia: "Portaria SES-DF nº 182, de 03/05/2024", alvo: null}
+  - {tipo: edicao-posterior-de, referencia: "Atenção à Saúde da Mulher no Pré-natal, Puerpério e Cuidados ao Recém-nascido, 2017 (Portaria SES-DF nº 342/2017)", alvo: PROTOCOLO-SESDF-2017-ATENCAO-SAUDE-MULHER-PRE-NATAL-PUERPERIO-RECEM-NASCIDO}
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 182, de 03/05/2024, DODF nº 86, de 07/05/2024"

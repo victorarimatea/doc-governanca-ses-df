@@ -24,7 +24,9 @@ vigencia:
   fim: null
   verificada_em: 2026-12-04
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 79, de 02/02/2026", alvo: null}]
+relacoes:
+  - {tipo: aprovado-por, referencia: "Portaria SES-DF nº 79, de 02/02/2026", alvo: null}
+  - {tipo: edicao-posterior-de, referencia: "Protocolo de Estomatologia, 2021 (sem portaria na capa)", alvo: PROTOCOLO-SESDF-2021-ESTOMATOLOGIA}
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 79, de 02/02/2026, DODF nº 29, de 12/02/2026"

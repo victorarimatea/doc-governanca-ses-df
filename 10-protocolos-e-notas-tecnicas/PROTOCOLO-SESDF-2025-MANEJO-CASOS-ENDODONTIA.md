@@ -23,7 +23,9 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 518, de 17/11/2025", alvo: null}]
+relacoes:
+  - {tipo: aprovado-por, referencia: "Portaria SES-DF nº 518, de 17/11/2025", alvo: null}
+  - {tipo: edicao-posterior-de, referencia: "Protocolo de Endodontia, 2020 (sem portaria na capa)", alvo: PROTOCOLO-SESDF-2020-ENDODONTIA}
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 518, de 17/11/2025, DODF nº 220, de 19/11/2025"

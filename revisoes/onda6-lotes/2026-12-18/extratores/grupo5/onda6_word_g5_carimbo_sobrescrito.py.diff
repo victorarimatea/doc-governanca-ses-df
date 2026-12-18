@@ -1,0 +1,45 @@
+--- ferramentas/onda6_word.py
++++ grupo5/onda6_word_g5_carimbo_sobrescrito.py
+@@ -103,10 +103,20 @@
+     return max(x['size'] for x in r['spans']) < 7.5 or (bool(sp) and all(_span_sup(x) for x in sp))
+ 
+ 
++CARIMBO = set()  # ajuste g5: (página, texto, caixa) dos carimbos retirados
++
++
+ def lines_of(page):
+     spans = []
+     for b in page.get_text('dict', flags=pymupdf.TEXT_PRESERVE_WHITESPACE)['blocks']:
+         for l in b.get('lines', []):
++            # ajuste g5 (lote 2026-12-18): linha girada (diagonal) com fonte de 40 pt ou mais é o
++            # carimbo "REVOGADO" dos PDFs "marcados" da CPPAS: sai do corpo e é descontada do PDF
++            if abs(l['dir'][1]) > 0.1 and max(x['size'] for x in l['spans']) >= 40:
++                for x in l['spans']:
++                    if x['text'].strip():
++                        CARIMBO.add((page.number, x['text'], tuple(round(v) for v in x['bbox'])))
++                continue
+             for s in l['spans']:
+                 if s['text'].strip():
+                     spans.append(s)
+@@ -140,6 +150,12 @@
+         for s in r['spans']:
+             t = s['text']
+             sup = s.get('_sup') or (prev is not None and (s['size'] < 7.5 or _span_sup(s)) and s['origin'][1] < prev['origin'][1] - 1.5)
++            # ajuste g5 (lote 2026-12-18): chamada de nota em fonte de 7 pt sem elevação (sobrescrito
++            # simulado só pelo tamanho da fonte): número curto colado ao trecho anterior, com fonte
++            # pelo menos 3 pt menor que a dele, vira sobrescrito
++            if not sup and prev is not None and s['size'] < 7.5 and s['size'] <= prev['size'] - 3 \
++                    and re.fullmatch(r'[\d,\-]{1,8}', s['text'].strip() or 'x'):
++                sup = True
+             if sup:
+                 t = t.strip().translate(SUPT) if re.fullmatch(r'[\d,\-\s]+', t.strip()) else t.strip()
+                 txt = txt.rstrip() + t + (' ' if s['text'][-1:].isspace() else ''); prev = s; continue
+@@ -581,6 +597,8 @@
+     pdf_txt = nfc(' '.join(p.get_text() for p in doc).translate(LIGADURAS))
+     a = words(pdf_txt) - words(nfc(' '.join(removed).translate(LIGADURAS)))
+     a['o'] -= MARCADORES_O[0]
++    a = a - words(' '.join(x[1] for x in CARIMBO))  # ajuste g5
++    print(f'carimbos_retirados={len(CARIMBO)}')
+     a = +a
+     plain = re.sub(r'^#+ |^> \[Imagem.*$|^!\[.*$|^_Texto da figura:_.*$', '', body, flags=re.M)
+     plain = plain.replace('<br>', ' ')

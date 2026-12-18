@@ -1,0 +1,237 @@
+[
+ {
+  "id": "R6-0248",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-PROTESE-DENTARIA.md",
+  "titulo_curto": "Protocolo de Atenção à Saúde — Prótese Dentária (edição de 2023)",
+  "linhas": 392,
+  "temas": [
+   "saude-bucal",
+   "atencao-primaria-a-saude",
+   "atencao-ambulatorial-especializada",
+   "regulacao-do-acesso"
+  ],
+  "vigencia_fim_declarada": "2025-10-24",
+  "pdf_bytes": 339059,
+  "pdf_sha256": "9867c08ce21f0ce42405c8aaf6d61605ab57d036e85929d9d51e3b6f79d68a2a",
+  "palavras_pdf": 2707,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença: 2.707 palavras no PDF (sem o rodapé) e 2.707 na transcrição (sem o texto lido da figura e sem os sublinhados do formulário do Anexo 1).",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Comparado com R6-0247 (mesma edição, cópia com a marca REVOGADO) e com PROTOCOLO-SESDF-2026-PROTESE-DENTARIA (outra edição, Portaria SES-DF nº 118/2026, outro texto): transcrito só o R6-0248, sem a marca; R6-0247 devolvido como ja-no-acervo.",
+   "Vigência nao-verificada: a CPPAS lista o protocolo na página de revogados (inventário de 01/12/2026), mas o ato de revogação não foi localizado; a edição de 2026 não cita nem revoga a de 2023. Sem revogada-por e sem data de fim.",
+   "Relação edicao-anterior-de com alvo PROTOCOLO-SESDF-2026-PROTESE-DENTARIA. Pedido à coordenadora: registrar a relação inversa edicao-posterior-de (alvo PROTOCOLO-SESDF-2023-PROTESE-DENTARIA) no PROTOCOLO-SESDF-2026-PROTESE-DENTARIA.md.",
+   "Nome com o ano da portaria de aprovação (Portaria SES-DF nº 422, de 23/10/2023, DODF nº 199, de 24/10/2023); relação aprovado-por com alvo null.",
+   "Temas saude-bucal (principal), atencao-primaria-a-saude, atencao-ambulatorial-especializada e regulacao-do-acesso (subtema acesso-ambulatorial-eletivo), porque o protocolo trata do encaminhamento da APS ao CEO pela regulação.",
+   "Na seção 8, os itens com \"-\" abaixo de cada \"•\" foram postos no segundo nível de lista (etapas do item acima); títulos dos anexos como \"ANEXO 1 — …\" e \"ANEXO 2 — Fluxograma\" (D11).",
+   "Linhas de preenchimento do formulário do Anexo 1 representadas por \\_ (são traços desenhados, não texto)."
+  ],
+  "erros": [
+   "O extrator deixou o título da tabela da CID partido e os subitens da seção 8 no primeiro nível; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "Vigência declarada pela CPPAS até 24/10/2025 (título do manifesto \"Protocolo Prótese Dentária (até 24/10/2025)\"), mas a edição de 2026 só foi aprovada em 23/02/2026; não há ato de revogação expresso.",
+   "Metadados do PDF com autor pessoa física (nome de servidora), mantido nas Observações por ser dado funcional."
+  ]
+ },
+ {
+  "id": "R6-0247",
+  "arquivo_md": "",
+  "titulo_curto": "Protocolo de Atenção à Saúde — Prótese Dentária (edição de 2023, cópia marcada REVOGADO)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": "2025-10-24",
+  "pdf_bytes": 324301,
+  "pdf_sha256": "9d119bbdf42caa52c9713b9e9e00a19a4e3c387b0a6ff47defd87171f1f24e10",
+  "palavras_pdf": 2707,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Não transcrito. Mesmo texto do R6-0248, palavra a palavra (2.707 palavras sem o rodapé), e mesmo instante de geração pelo Word (24/10/2023, 08:56:39); a única diferença é a marca \"REVOGADO\" nas 11 páginas (11 palavras), descontada.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "ja-no-acervo: 10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-PROTESE-DENTARIA.md"
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Devolvido como repetição: é a mesma edição de 2023 do R6-0248, transcrito neste lote como PROTOCOLO-SESDF-2023-PROTESE-DENTARIA, em cópia com a marca REVOGADO (arquivo \"marcado\" da página de revogados da CPPAS)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R6-0017",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2026-TERAPIA-PRESSAO-SUBATMOSFERICA-FERIDAS-MINUTA-CONSULTA-PUBLICA.md",
+  "titulo_curto": "Minuta em consulta pública — Protocolo Assistencial para Terapia de Pressão Subatmosférica em Feridas (2026)",
+  "linhas": 532,
+  "temas": [
+   "cuidados-com-a-pele-e-feridas",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 876473,
+  "pdf_sha256": "b641941474e3e9dcd7db1923d7befcea6fcf4877de5b7e4433f7d866368daffe",
+  "palavras_pdf": 4725,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença: 4.725 palavras no PDF (sem o rodapé) e 4.725 na transcrição (descontados os cabeçalhos editoriais \"Item\", \"Página\" e \"PDF\" do Sumário em tabela).",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Minuta transcrita com o sufixo -MINUTA-CONSULTA-PUBLICA, publicado:false/publicacao-institucional, situacao sem-vigencia-normativa e relacoes []: o acervo não tem versão final deste protocolo (até 01/12/2026).",
+   "Temas cuidados-com-a-pele-e-feridas (principal) e atencao-hospitalar; unidade SES/SAIS/CPPAS.",
+   "Sumário (D3) tomado da extração com --grade, que não partia a linha 9; corpo da extração normal. Lista de abreviaturas sem as linhas vazias; Quadro 3 refeito à mão a partir da página.",
+   "A marca d'água \"MINUTA CPPAS\" é desenho vetorial, não texto: não entra no corpo nem na conferência. O documento não tem Quadro 1 (numeração do original começa no 2), mantido."
+  ],
+  "erros": [
+   "A junção automática de linhas de continuação quebrou o Quadro 3; refeito à mão. A extração normal partiu a linha 9 do Sumário; usado o Sumário da extração --grade.",
+   "Referências 1, 5, 6, 7, 10 e 12 partidas em dois parágrafos; reunidas.",
+   "Minha própria conferência contava as âncoras do Sumário como palavras; script corrigido para tirar os links ](#…)."
+  ],
+  "inconsistencias": [
+   "O Sumário não lista 8.4, 8.5 e subitens nem os indicadores 13.1 e 13.2; mantido como está e registrado."
+  ]
+ },
+ {
+  "id": "R6-0019",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2026-FIBROSE-PULMONAR-IDIOPATICA-MINUTA-CONSULTA-PUBLICA.md",
+  "titulo_curto": "Minuta em consulta pública — Protocolo para Diagnóstico e Tratamento da Fibrose Pulmonar Idiopática (2026)",
+  "linhas": 630,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "assistencia-farmaceutica",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1161628,
+  "pdf_sha256": "d99d016de56d0ddb0e89346f586b090ed3b19a0f8f21046eef1072e700e9da02",
+  "palavras_pdf": 6628,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença: 6.628 palavras no PDF (sem o rodapé) e 6.628 na transcrição (sem o texto lido das figuras e descontados os cabeçalhos editoriais \"Item\", \"Página\" e \"PDF\" do Sumário).",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Comparada antes com a versão final no acervo (PROTOCOLO-SESDF-2026-FIBROSE-PULMONAR-IDIOPATICA, Portaria SES-DF nº 265/2026): textos diferentes (indicador de resultado \"judicialização\" na minuta e \"sobrevida\" na final; \"Farmácia de Alto Custo\" × CEAF; a final acrescenta a documentação do CEAF, os elaboradores e o Apêndice I). Por isso a minuta foi transcrita.",
+   "Sufixo -MINUTA-CONSULTA-PUBLICA, publicado:false/publicacao-institucional, situacao sem-vigencia-normativa e relacoes [], conforme o pedido; a ligação com a versão final fica só no status_documental e nas Observações.",
+   "Extraída com --grade (tabelas pela grade). Figura 1 (p009) é byte a byte a mesma imagem da versão final; o texto da tabela lida foi reaproveitado da final e conferido. Fluxograma 1 (p010) é outro desenho e foi lido por mim.",
+   "Espaço antes de 13 chamadas de nota restaurado onde o PDF o tem (\"sobrevida ¹¹⁻¹³\", \"Figura 1 ⁹\").",
+   "Sumário: as âncoras dos itens 12 a 14 apontam para os títulos 13 a 15 do corpo (numeração diferente no original), registrado."
+  ],
+  "erros": [
+   "O extrator colou a Lista de Abreviaturas num parágrafo e partiu as referências 1, 5, 9, 11 e 15; corrigido à mão. A última linha do Quadro 2 (código 38856) saiu fora da tabela; reposta."
+  ],
+  "inconsistencias": [
+   "O Sumário numera as seções finais de forma diferente do corpo (itens 12 a 14 do Sumário = seções 13 a 15 do corpo).",
+   "O período da consulta pública não consta do documento nem do manifesto."
+  ]
+ },
+ {
+  "id": "R6-0018",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/MANUAL-SESDF-2026-PREP-PESSOAS-PRIVADAS-DE-LIBERDADE-MINUTA-CONSULTA-PUBLICA.md",
+  "titulo_curto": "Minuta em consulta pública — Manual de Ampliação do Acesso à PrEP para Pessoas Privadas de Liberdade no DF (2026)",
+  "linhas": 690,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "saude-prisional",
+   "atencao-primaria-a-saude",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1537737,
+  "pdf_sha256": "e682aa39e51f020f6c59122c7c5626731d76a5f0962b469bf8150bdf7936babc",
+  "palavras_pdf": 7813,
+  "faltando": 4,
+  "sobrando": 2,
+  "explicacao_diferencas": "Faltando \"gestã\" + \"o\" e \"acolhi\" + \"mento\" (palavras partidas no PDF dentro dos títulos 3.6 e 3.6.1), que sobram unidas como \"gestão\" e \"acolhimento\". Nenhuma outra diferença (sem o texto lido das figuras e descontados os cabeçalhos editoriais \"Item\", \"Página\" e \"PDF\" das listas em tabela).",
+  "figuras_guardadas": 6,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Comparada antes com a versão final no acervo (MANUAL-SESDF-2026-PREP-PESSOAS-PRIVADAS-DE-LIBERDADE, Portaria SES-DF nº 950/2026): textos muito diferentes (cerca de 8.200 × 12.500 palavras; introdução reescrita, seções renumeradas, itens novos, outra lista de elaboradores). Por isso a minuta foi transcrita.",
+   "Sufixo -MINUTA-CONSULTA-PUBLICA, especie manual, publicado:false/publicacao-institucional, situacao sem-vigencia-normativa e relacoes [].",
+   "Temas ist-hiv-e-hepatites-virais (principal), saude-prisional, atencao-primaria-a-saude e assistencia-farmaceutica; unidade SES/SEAS/SAIS/COAPS.",
+   "Quadro 2 (tabela de uma coluna no PDF) mantido como tabela de uma coluna; Quadro 4 (imagem) transcrito em tabela por leitura visual.",
+   "O primeiro item do Sumário fica sem âncora (não há título correspondente no corpo), registrado nas Observações."
+  ],
+  "erros": [
+   "O extrator colou num só parágrafo a Lista de Abreviaturas, a Lista de Quadros e as listas de elaboradores e revisores, e juntou e partiu as referências de forma irregular; tudo refeito a partir das linhas do PDF.",
+   "Na minha primeira redação das Observações havia uma frase errada sobre fidelidade; corrigida antes da auditoria."
+  ],
+  "inconsistencias": [
+   "A capa traz \"Portaria nº XX, de XX de setembro de XXXX\" em branco; o período da consulta não consta do documento nem do manifesto."
+  ]
+ },
+ {
+  "id": "R6-0250",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2021-ESTOMATOLOGIA.md",
+  "titulo_curto": "Protocolo de Atenção à Saúde — Estomatologia (edição de 2021, sem portaria na capa)",
+  "linhas": 1069,
+  "temas": [
+   "saude-bucal",
+   "atencao-ambulatorial-especializada",
+   "atencao-primaria-a-saude",
+   "atencao-oncologica",
+   "regulacao-do-acesso"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1210267,
+  "pdf_sha256": "7fadc14894926e6ae050d28c1ff6c9e4d1e827c7e26d986973b3d05c491268ba",
+  "palavras_pdf": 10583,
+  "faltando": 18,
+  "sobrando": 14,
+  "explicacao_diferencas": "Descontadas do PDF as 44 ocorrências da marca \"REVOGADO\" e o rodapé. Faltando 18 partes de nomes de medicamentos partidos pela coluna estreita nas Tabelas 4 e 5 (\"clavul\"+\"anato\", \"benzilpenicilinaben\"+\"zatina\", \"sulbact\"+\"an\", \"clavulanat\"+\"o\", \"benzilpenicilinabenzati\"+\"na\"), que sobram unidas (\"clavulanato\" 4, \"benzilpenicilinabenzatina\" 4, \"sulbactan\" 1); sobrando também os cabeçalhos editoriais das Tabelas 2 e 3, que não têm cabeçalho no PDF (\"Categoria\", \"Item\", \"Diagnóstico\", \"Fármaco\", \"s\"). Texto lido das 10 figuras fora da conferência.",
+  "figuras_guardadas": 10,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Retira da página, só na memória, o bloco de texto da marca diagonal \"REVOGADO\" (fonte de 100 pt com matriz girada 45°) antes da extração, para que as letras da marca não entrem no texto nem nas células das tabelas.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo4/onda6_word_g4_sem_marca_revogado.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Ano do nome = 2021, ano de criação do PDF (22/12/2021): a capa não traz portaria (\"Portaria SES-DF Nº 0000 de data\") e não há início de vigência. Sem aprovado-por; publicado:false/publicacao-institucional; vigencia.inicio null.",
+   "Vigência nao-verificada: a CPPAS lista o protocolo na página de revogados (inventário de 01/12/2026) e o PDF traz a marca REVOGADO, mas o ato de revogação não foi localizado; a edição de 2026 (Portaria SES-DF nº 79/2026) não cita nem revoga esta.",
+   "Relação edicao-anterior-de com alvo PROTOCOLO-SESDF-2026-ESTOMATOLOGIA-ODONTOLOGICA. Pedido à coordenadora: registrar a relação inversa edicao-posterior-de (alvo PROTOCOLO-SESDF-2021-ESTOMATOLOGIA) no PROTOCOLO-SESDF-2026-ESTOMATOLOGIA-ODONTOLOGICA.md.",
+   "Temas saude-bucal (principal), atencao-ambulatorial-especializada, atencao-primaria-a-saude, atencao-oncologica (diagnóstico precoce do câncer de boca) e regulacao-do-acesso (subtema acesso-ambulatorial-eletivo: encaminhamento ao CEO pelo SISREG).",
+   "Tabelas 1 a 5 montadas pelos traços da grade (regra 11 do §WORD), uma tabela por legenda; linhas de classe e cabeçalhos repetidos das Tabelas 4 e 5 mantidos em negrito dentro da tabela, para não perder palavras; cabeçalhos editoriais nas Tabelas 2 e 3, que não têm cabeçalho no PDF.",
+   "Lista da CID-10 como lista, um código por item; rótulos Antibióticos/Antifúngicos/Antivirais/Esclerosantes da seção 8.3.3 separados do parágrafo seguinte, como no PDF (sublinhados).",
+   "Formulário do Anexo 2 (cerca de 200 palavras) transcrito por inteiro em vez de deixá-lo pendente para a Trilha I, por ser legível; Anexo 1 é um formulário em branco (só rótulos).",
+   "Imagem da página 37 trocada por renderização da área em 200 dpi (p037-figura-4.png), porque a imagem extraída perdeu o fundo branco (máscara) e ficou ilegível."
+  ],
+  "erros": [
+   "Com o extrator do acervo, a marca diagonal \"REVOGADO\" (texto de 100 pt) entrava no meio das frases e das células das tabelas (letras soltas na vertical); resolvido com a cópia ajustada, que retira o bloco de texto da marca antes da extração.",
+   "As tabelas saíam achatadas tanto na extração normal como na --grade; refeitas com leitura própria da grade de traços, por página, e conferidas contra a imagem (doses da Tabela 5 relidas nas páginas 24 a 27).",
+   "Referências: o extrator partiu 3, 8, 11, 16, 18, 26, 27, 28, 30, 32 e 33 e colou a 4 ao fim da 3; corrigido à mão.",
+   "A chamada de nota \"ulceradas ¹⁶\" tinha perdido o espaço que o PDF tem; restaurado."
+  ],
+  "inconsistencias": [
+   "Capa sem número nem data de portaria (campo em branco \"0000\"), embora a CPPAS liste o protocolo como revogado, o que sugere que ele teve vigência; não foi possível identificar a portaria de aprovação.",
+   "Metadados do PDF: título interno \"TOPICOS:\" e autor \"PC\", sem relação com o documento.",
+   "Tabela 1, linha \"Verruga vulgar\": a coluna Indicação repete a descrição clínica da lesão em vez da conduta (erro do original, mantido)."
+  ]
+ }
+]
