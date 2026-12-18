@@ -23,7 +23,9 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 539, de 04/12/2025", alvo: null}]
+relacoes:
+  - {tipo: aprovado-por, referencia: "Portaria SES-DF nº 539, de 04/12/2025", alvo: null}
+  - {tipo: edicao-posterior-de, referencia: "Protocolo de Radiologia Odontológica e Imaginologia, 2022 (sem portaria na capa)", alvo: PROTOCOLO-SESDF-2022-RADIOLOGIA-ODONTOLOGICA-IMAGINOLOGIA}
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 539, de 04/12/2025, DODF nº 233, de 10/12/2025"

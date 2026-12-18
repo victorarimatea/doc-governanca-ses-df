@@ -1,0 +1,244 @@
+[
+ {
+  "id": "R6-0819",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/NOTA-TECNICA-SESDF-5-2026-GVDANT-NOTIFICACAO-COMPULSORIA-DOENCA-FALCIFORME.md",
+  "titulo_curto": "Nota Técnica nº 5/2026 - SES/SEAS/SVS/DIVEP/GVDANT — notificação compulsória da doença falciforme",
+  "linhas": 393,
+  "temas": [
+   "vigilancia-em-saude",
+   "hematologia-e-hemoterapia",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 265723,
+  "pdf_sha256": "a6ccfc38668c969b0ce884bf83d67f9108aa9c25bf5d4fbec4790f22cb29bcdb",
+  "palavras_pdf": 2772,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença; o rodapé de impressão do SEI (9 linhas, 99 palavras) foi descontado do PDF e o texto da figura (leitura visual) fica fora da conferência.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Lote 4: nota técnica tratada como vigente (vigencia.situacao: vigente, início 2026-08-10), relacoes [].",
+   "Extraída com ferramentas/onda6_sei.py, sem cópia ajustada; o Quadro 1 foi remontado à mão e as 12 assinaturas eletrônicas transcritas por inteiro (D054).",
+   "Figura 1 (página 3) guardada em assets/.../p003-figura-1.png e transcrita por leitura visual; status Conversão Revisada.",
+   "Nenhum dado pessoal omitido."
+  ],
+  "erros": [
+   "O rodapé do SEI \"Nota Técnica 5 (209665940) SEI … / pg. N\" não foi retirado pelo extrator (9 ocorrências, 5 coladas a parágrafos); retirado por padrão de texto, e os títulos 1 a 8 corrigidos para ### (alguns #### falsos)."
+  ],
+  "inconsistencias": [
+   "A sigla da unidade aparece como \"GVDANT\" no número da nota e como \"GVDANTPS\" no endereço do SEI e na fonte da Figura 1; mantidas as duas, nome do arquivo com GVDANT (número da nota)."
+  ]
+ },
+ {
+  "id": "R6-0243",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2016-CRITERIOS-ADMISSAO-ALTA-UNIDADES-NEONATAIS.md",
+  "titulo_curto": "Critérios de Admissão e Alta nas Unidades Neonatais da SES/DF (2016, revogado na lista da CPPAS)",
+  "linhas": 767,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "terapia-intensiva",
+   "regulacao-do-acesso",
+   "transferencias-e-capacidade"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 254551,
+  "pdf_sha256": "18f02c231521591ad9a4b5bbb2d273309ac8be8efa1e57c3400df36855311eae",
+  "palavras_pdf": 5804,
+  "faltando": 0,
+  "sobrando": 17,
+  "explicacao_diferencas": "Protocolo: 4.265 palavras, nenhuma diferença depois de descontados os 5 \"o\" de marcador do Word. Anexo R6-0244 (1.539 palavras): nenhuma faltando; sobram o título editorial do anexo (10 palavras) e os números 1 a 7 dos círculos do fluxograma, que a conferência tirou do PDF com os números de página.",
+  "figuras_guardadas": 5,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Linhas de texto giradas (direção diagonal) com fonte de 40 pt ou mais — o carimbo \"REVOGADO\" das versões marcadas da CPPAS — saem do corpo e suas palavras são descontadas do PDF na conferência; sem o ajuste, o carimbo entrava colado a palavras do texto (\"REVOGADO6\").",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_word_g5_carimbo.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Anexo R6-0244 (Fluxograma, PDF separado) transcrito no fim do documento-mãe, sob \"### Anexo — …\"; não tem entrada própria no relatório.",
+   "Vigência nao-verificada: a CPPAS o lista como revogado, mas o ato de revogação não foi localizado; início 2016-03-03 (DODF nº 42); sem edição mais nova no acervo, sem relação de edição.",
+   "Fluxogramas vetoriais do anexo recortados em 200 dpi (5 PNG) e transcritos; os 14 pedaços de setas guardados pelo extrator foram descartados.",
+   "Nenhum dado pessoal: o termo de consentimento é modelo em branco."
+  ],
+  "erros": [
+   "O carimbo REVOGADO entrava colado a palavras (\"REVOGADO6\"); resolvido com a cópia ajustada do extrator.",
+   "Itens 8.3 a 8.5 colados ao título e parágrafos partidos pelo recuo pendente; corrigidos à mão (lista nas Observações)."
+  ],
+  "inconsistencias": [
+   "Numeração do original repete o \"8.\" (Conduta e Monitorização) e as referências começam em 13.4; mantidas.",
+   "PDFs gerados em 03/05/2016, depois da portaria de 01/03/2016."
+  ]
+ },
+ {
+  "id": "R6-0254",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2022-RADIOLOGIA-ODONTOLOGICA-IMAGINOLOGIA.md",
+  "titulo_curto": "Protocolo de Radiologia Odontológica e Imaginologia (edição de 2022, revogada na lista da CPPAS)",
+  "linhas": 579,
+  "temas": [
+   "saude-bucal",
+   "apoio-diagnostico"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 474726,
+  "pdf_sha256": "f32e2c74bdf84ce393abf89ad4776bd90af72ec9300b7e841a2182955a35bb32",
+  "palavras_pdf": 4017,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença depois de descontados os 9 \"o\" de marcador do Word; texto das figuras fora da conferência.",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Linhas de texto giradas (direção diagonal) com fonte de 40 pt ou mais — o carimbo \"REVOGADO\" das versões marcadas da CPPAS — saem do corpo e suas palavras são descontadas do PDF na conferência; sem o ajuste, o carimbo entrava colado a palavras do texto (\"REVOGADO6\").",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_word_g5_carimbo.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Ano do nome = criação do PDF (2022-01-19), porque os campos da portaria na capa estão em branco (\"0000\") e o manifesto não traz vigência.",
+   "Vigência nao-verificada (CPPAS lista como revogado; ato não localizado); relação edicao-anterior-de PROTOCOLO-SESDF-2025-RADIOLOGIA-IMAGINOLOGIA-ODONTOLOGICA. A coordenadora deve gravar a relação inversa {tipo: edicao-posterior-de, alvo: PROTOCOLO-SESDF-2022-RADIOLOGIA-ODONTOLOGICA-IMAGINOLOGIA} no documento de 2025.",
+   "publicacao_oficial.publicado false (publicacao-institucional), porque a capa não cita portaria nem DODF.",
+   "Tabela do Anexo III remontada à mão; duas figuras guardadas e transcritas por leitura visual.",
+   "Nenhum dado pessoal omitido."
+  ],
+  "erros": [
+   "Letras do carimbo REVOGADO dentro das células do Anexo I retiradas à mão."
+  ],
+  "inconsistencias": [
+   "Campos \"Portaria SES-DF Nº 0000 de data, publicada no DODF Nº 0000 de data\" em branco na capa."
+  ]
+ },
+ {
+  "id": "R6-0253",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2020-PERIODONTIA.md",
+  "titulo_curto": "Protocolo de Periodontia (edição de 2020, revogada na lista da CPPAS)",
+  "linhas": 817,
+  "temas": [
+   "saude-bucal",
+   "atencao-ambulatorial-especializada",
+   "atencao-primaria-a-saude",
+   "assistencia-farmaceutica"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 568929,
+  "pdf_sha256": "70a877dbdd44eafd298dadb396ab9924463236ad78df1fd869eccd24ae1e821a",
+  "palavras_pdf": 7903,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença depois de descontados os 3 \"o\" de marcador do Word; texto da figura fora da conferência.",
+  "figuras_guardadas": 1,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Linhas de texto giradas (direção diagonal) com fonte de 40 pt ou mais — o carimbo \"REVOGADO\" das versões marcadas da CPPAS — saem do corpo e suas palavras são descontadas do PDF na conferência; sem o ajuste, o carimbo entrava colado a palavras do texto (\"REVOGADO6\").",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_word_g5_carimbo.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Ano do nome = criação do PDF (2020-10-01), porque os campos da portaria na capa estão em branco e o manifesto não traz vigência.",
+   "Vigência nao-verificada; relação edicao-anterior-de PROTOCOLO-SESDF-2026-PERIODONTIA. A coordenadora deve gravar a relação inversa {tipo: edicao-posterior-de, alvo: PROTOCOLO-SESDF-2020-PERIODONTIA} no documento de 2026.",
+   "Tabelas REME, Anexo I-C e Anexo II remontadas à mão; Anexo I-A transcrito como lista; figura da Guia 6600 guardada e transcrita.",
+   "Nenhum dado pessoal omitido."
+  ],
+  "erros": [
+   "Caracteres \"·\" e letras do carimbo REVOGADO dentro das células do Anexo III retirados à mão."
+  ],
+  "inconsistencias": [
+   "Campos da portaria em branco na capa.",
+   "Rodapé com \"Página PAGE\" (campo do Word não atualizado) em vez do número da página."
+  ]
+ },
+ {
+  "id": "R6-0236",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2018-ACESSO-ATENCAO-PRIMARIA.md",
+  "titulo_curto": "Protocolo do Acesso na Atenção Primária à Saúde do DF (2018, revogado na lista da CPPAS)",
+  "linhas": 994,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "classificacao-de-risco",
+   "saude-bucal"
+  ],
+  "vigencia_fim_declarada": "2024-01-17",
+  "pdf_bytes": 921572,
+  "pdf_sha256": "8f3fc1e52c8e709138aeb4175d8ca058df79f034c5abfa262e15d28770867a4c",
+  "palavras_pdf": 11073,
+  "faltando": 2,
+  "sobrando": 1,
+  "explicacao_diferencas": "O endereço do Google Docs da fonte do Anexo 01 está partido em duas linhas no PDF (2 palavras faltando) e foi reunido na transcrição (1 palavra sobrando). Texto das figuras fora da conferência.",
+  "figuras_guardadas": 2,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Mesmo ajuste do carimbo e, além dele, trecho com fonte menor que 7,5 pt, pelo menos 3 pt menor que o trecho anterior e formado só por algarismos, vírgula ou hífen vira sobrescrito mesmo sem estar elevado (chamadas de nota e de referência na linha de base, como \"MS1\" e \"equipe3\").",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo5/onda6_word_g5_carimbo_sobrescrito.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Vigência nao-verificada (CPPAS lista como revogado, com vigência 17/01/2023 a 17/01/2024; ato de revogação não localizado); inicio 2018-12-17 (DODF nº 238 da Portaria SES-DF nº 1274/2018); vigencia_fim_declarada = fim da vigência listada pela CPPAS. Sem edição mais nova no acervo: o PROTOCOLO-SESDF-2019-ATENDIMENTO-DEMANDAS-ESPONTANEAS-APS é de outro assunto; só a relação aprovado-por.",
+   "Capítulos I a VII e CONCLUSÃO, que estão dentro da seção 8, com ####; anexos com ### e rótulo unido ao título por \" — \".",
+   "Dez notas de rodapé misturadas ao texto e sem número passaram a <sub> com o número, depois do trecho da página; a chamada ⁸ de \"ciclos de vida\" não tem nota no pé da página e foi mantida.",
+   "Tabela 01, Tabela 2, planilha do Anexo 01 e Escala de Coelho Savassi (Anexo 02) remontadas à mão; capítulo II tirado de dentro da tabela e transcrito como texto.",
+   "Figuras 1 e 2 (fluxogramas em imagem, 264 e 440 palavras) transcritas por leitura visual mesmo passando de ~200 palavras, porque as imagens são nítidas e os fluxos são o centro do capítulo VI; se a coordenadora preferir a regra da Trilha I, basta trocar os dois blocos por [LEITURA VISUAL PENDENTE — Trilha I].",
+   "Nenhum dado pessoal omitido."
+  ],
+  "erros": [
+   "Chamadas de nota em 7 pt sem elevação não viravam sobrescrito; resolvido com a segunda cópia ajustada do extrator.",
+   "Extrator colou o capítulo II dentro da Tabela 01, partiu a Tabela 2 em fragmentos e criou uma falsa tabela \"Item | Página (PDF)\" no Anexo 02; tudo remontado à mão.",
+   "Título da seção 4, citações da página 5, itens de lista e alíneas A, B, E e F colados ou partidos; corrigidos (lista nas Observações)."
+  ],
+  "inconsistencias": [
+   "Manifesto/CPPAS: vigência \"17/01/2023 a 17/01/2024\", diferente da data da portaria (22/11/2018) e do DODF (17/12/2018).",
+   "PDF gerado em 21/01/2019, depois da publicação.",
+   "Lista de monitoramento do capítulo VII salta do item V para o VII; Tabela 2 diz \"Atendimento no dia\" e a Figura 2 \"Atendimento do dia\"."
+  ]
+ },
+ {
+  "id": "R6-0240",
+  "arquivo_md": null,
+  "titulo_curto": "Protocolo de Analgesia de Parto Vaginal (versão revogada na lista da CPPAS)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 552113,
+  "pdf_sha256": "80743760ea0d7c77fa260dedd0ab8009f8b15f8327e34880cbce0adec0698f74",
+  "palavras_pdf": 0,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Não transcrito.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "ja-no-acervo: 10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2024-ANALGESIA-PARTO-VAGINAL.md"
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Mesma Portaria SES-DF nº 1123/2021 e mesmo texto do documento do acervo; diferenças só no rodapé, no carimbo REVOGADO, nos sobrescritos e na nota de prorrogação da versão do acervo. Não transcrito."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ }
+]

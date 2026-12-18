@@ -1,0 +1,29 @@
+--- ferramentas/onda6_word.py
++++ grupo1/onda6_word_g1_marca_dagua.py
+@@ -103,10 +103,17 @@
+     return max(x['size'] for x in r['spans']) < 7.5 or (bool(sp) and all(_span_sup(x) for x in sp))
+ 
+ 
++MARCA_DAGUA = []
++_NPASS = [1]  # ajuste g1: carimbo diagonal ("REVOGADO") retirado do corpo e descontado do PDF
++
++
+ def lines_of(page):
+     spans = []
+     for b in page.get_text('dict', flags=pymupdf.TEXT_PRESERVE_WHITESPACE)['blocks']:
+         for l in b.get('lines', []):
++            if abs(l['dir'][1]) > 0.1 and max(x['size'] for x in l['spans']) >= 40:
++                MARCA_DAGUA.extend(x['text'] for x in l['spans'] if x['text'].strip())
++                continue
+             for s in l['spans']:
+                 if s['text'].strip():
+                     spans.append(s)
+@@ -580,6 +587,8 @@
+     # normalização dos dois lados (v1.66.0): ligaduras desfeitas e "o" marcador descontado
+     pdf_txt = nfc(' '.join(p.get_text() for p in doc).translate(LIGADURAS))
+     a = words(pdf_txt) - words(nfc(' '.join(removed).translate(LIGADURAS)))
++    a = a - words(' '.join(MARCA_DAGUA[:len(MARCA_DAGUA) // max(1, _NPASS[0])]))
++    print(f'marca_dagua_retirada={len(MARCA_DAGUA) // max(1, _NPASS[0])}')
+     a['o'] -= MARCADORES_O[0]
+     a = +a
+     plain = re.sub(r'^#+ |^> \[Imagem.*$|^!\[.*$|^_Texto da figura:_.*$', '', body, flags=re.M)

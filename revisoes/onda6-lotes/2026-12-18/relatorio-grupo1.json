@@ -1,0 +1,123 @@
+[
+ {
+  "id": "R6-0259",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2019-SERVICO-SOCIAL-UPA-24H.md",
+  "titulo_curto": "Protocolo de Atendimento do Serviço Social nas UPA 24h (2019)",
+  "linhas": 327,
+  "temas": [
+   "urgencia-e-emergencia",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 307004,
+  "pdf_sha256": "db57f70f3f2b1282afca6bca2fe2894575a14b0cf35165b0bb1e6aa17a2318e8",
+  "palavras_pdf": 2825,
+  "faltando": 15,
+  "sobrando": 1,
+  "explicacao_diferencas": "13 palavras faltando são a segunda cópia do rodapé da página 6 (o PDF desenha o rodapé duas vezes, com 'PPáággiinnaa 66'), retirada do corpo; o endereço da referência 20, partido no meio de 'Assistentes', foi unido (2 partes faltando, 1 palavra sobrando). O carimbo 'REVOGADO' (9) foi descontado do PDF.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [
+   "servico-social (atuação do Serviço Social na rede; hoje coberto só por direitos-dos-usuarios-e-equidade) — proposta, não aplicada"
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Linhas de texto giradas (direção diagonal) com fonte de 40 pt ou mais — o carimbo 'REVOGADO' dos PDFs 'marcados' da página de revogados — saem do corpo e são descontadas do PDF na conferência.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo1/onda6_word_g1_marca_dagua.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Vigência nao-verificada: a CPPAS lista o protocolo entre os revogados e o PDF traz o carimbo 'REVOGADO', mas nenhum ato de revogação foi localizado (nem no PDF nem no acervo); sem revogada-por e sem data de fim.",
+   "Não há outra edição do protocolo de Serviço Social nas UPA no acervo; sem relação de edição.",
+   "Nome com o ano da Portaria SES-DF nº 807/2019 (aprovação).",
+   "Telefones e dados pessoais: nenhum no documento.",
+   "Subtema upa-e-portas-hospitalares-de-urgencia; tema secundário direitos-dos-usuarios-e-equidade (vulnerabilidade social), como nas notas técnicas da GSS no acervo."
+  ],
+  "erros": [
+   "Sem o ajuste, o extrator do repositório intercalava o carimbo diagonal 'REVOGADO' no texto (virava título '### REVOGADO' e partia parágrafos); resolvido com a cópia ajustada.",
+   "Referências bibliográficas: o extrator colou as referências 5, 6, 8 e 13 à anterior e partiu 1, 6, 11, 16 e 22; corrigido à mão."
+  ],
+  "inconsistencias": [
+   "A Portaria SES-DF nº 807 é de 01/10/2019 e o DODF que a publicou é de 22/11/2019; o PDF foi gerado em 26/11/2019.",
+   "O arquivo publicado na página de revogados é uma cópia 'marcada' (carimbo REVOGADO) do PDF de 2019, sem ato de revogação citado."
+  ]
+ },
+ {
+  "id": "R6-0255",
+  "arquivo_md": "",
+  "titulo_curto": "Protocolo de Ação Programática no Câncer Colorretal — Prevenção e Rastreamento (edição de 2021, cópia marcada REVOGADO)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 437747,
+  "pdf_sha256": "fc5da75329e38039624dc44e7f2598f5393f110effe433fed5c9c46ee50fc404",
+  "palavras_pdf": 3326,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Não transcrito. Comparado com a edição de 2021 do acervo: mesma Portaria SES-DF nº 1123, de 05/11/2021 (DODF nº 215, de 18/11/2021), mesmos metadados (Word 2016 + iLovePDF, 18/11/2021, 13 páginas); as diferenças de palavras são só o carimbo 'REVOGADO' (13), o rodapé e as chamadas de nota.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "ja-no-acervo: 10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2021-CANCER-COLORRETAL-PREVENCAO-RASTREAMENTO.md"
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Devolvido como repetição: é a mesma edição de 2021 (R6-0218, já no acervo), em cópia com o carimbo 'REVOGADO' (arquivo 'marcado' da página de revogados da CPPAS)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A edição de 2021 no acervo diz que a CPPAS a lista em 'vigentes em atualização' (R6-0218), mas a mesma edição está na página de revogados (R6-0255) com o carimbo REVOGADO; o ato de revogação continua não localizado. A coordenadora pode querer atualizar o status_documental do PROTOCOLO-SESDF-2021-CANCER-COLORRETAL-PREVENCAO-RASTREAMENTO para citar a lista de revogados (vigência segue nao-verificada)."
+  ]
+ },
+ {
+  "id": "R6-0016",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/MANUAL-SESDF-2026-ASSISTENCIA-ENFERMAGEM-ALOJAMENTO-CONJUNTO-MINUTA-CONSULTA-PUBLICA.md",
+  "titulo_curto": "Manual de Assistência de Enfermagem no Setor de Alojamento Conjunto (minuta em consulta pública, 2026)",
+  "linhas": 3775,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "atencao-hospitalar",
+   "ist-hiv-e-hepatites-virais",
+   "seguranca-do-paciente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 3169345,
+  "pdf_sha256": "50b90fe1dfc085ba4eb84931084274b82b33674c87dd54ab64fb52cca508318d",
+  "palavras_pdf": 30039,
+  "faltando": 11,
+  "sobrando": 9,
+  "explicacao_diferencas": "Quatro chamadas de nota que o PDF entrega separadas da palavra e que ficaram coladas em sobrescrito ('administração¹⁰' x2, 'parto¹⁹', 'minutos²²'): 8 faltando, 4 sobrando; 'etária41' da lista de quadros separado em 'etária' + página 41 (1 faltando, 2 sobrando); dois endereços unidos nas referências (3 partes faltando, 2 palavras sobrando). Texto lido das imagens fora da conferência.",
+  "figuras_guardadas": 15,
+  "leituras_pendentes": 1,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Minuta de consulta pública (lote 6): publicacao_oficial false/publicacao-institucional, vigencia sem-vigencia-normativa, relacoes [], sufixo -MINUTA-CONSULTA-PUBLICA; ano 2026 pela criação do PDF (capa com portaria em branco). Versão final não está no acervo.",
+   "Extrator do repositório com --grade (reconstrói o Quadro 1 MEOWS e o cabeçalho do Quadro 4); vírgula de 'Ga-ma,' perdida pela grade reposta a partir da extração sem --grade.",
+   "Figura 5 (fotografias da punção venosa na mão do RN) não guardada por ser foto; imagem da página 111 (Anexos) é cópia idêntica do Quadro 5 e não foi guardada de novo (marcador aponta para p028-figura-6.jpeg).",
+   "Figura 8 (cartão de coleta da triagem neonatal, formulário inteiro em branco) guardada com leitura visual pendente da Trilha I; só os rótulos principais transcritos.",
+   "Abreviaturas uma por linha; listas de tabelas/quadros/figuras sem âncora; Sumário com âncoras (47 entradas).",
+   "Telefones da VIJ/NUAPRI e do CEDIN mantidos (institucionais); nomes das elaboradoras mantidos (servidoras no exercício da função). Nenhuma omissão de dado pessoal.",
+   "Temas: atencao-materna-e-infantil (principal), atencao-hospitalar, ist-hiv-e-hepatites-virais (HIV, sífilis, hepatites e HTLV no ALCON), seguranca-do-paciente (MEOWS, Morse, Braden, nove certos)."
+  ],
+  "erros": [
+   "O extrator partiu cerca de 50 parágrafos e itens de lista na quebra de página ou na quebra de linha manual do Word e colou legendas à fonte da figura anterior; corrigido à mão.",
+   "Títulos quebrados em duas linhas (2.3, 2.16, 2.19, 2.28, 2.29, 2.30, 2.36, 2.40) viraram um título '###' solto; unidos.",
+   "Sem --grade, o Quadro 1 (MEOWS) saía com 2 linhas vazias por linha de dado; resolvido com --grade."
+  ],
+  "inconsistencias": [
+   "Números de página das listas e do Sumário não batem com o PDF (ex.: Referências listadas na página 116, impressas na 103; Tabela 12 listada na 114, impressa na 102; o PDF tem 111 páginas).",
+   "Numeração interna: subitens de 2.4 numerados 2.3.1/2.3.2; subitens de 2.41 numerados 2.42.1/2.42.2; '2.11.3. Procedimentos' sem 2.11.2; dois '2.20.3.2'.",
+   "Título da seção 3 diferente no Sumário (REGULAÇÃO/AVALIAÇÃO/CONTROLE) e no corpo (REGULAÇÃO/CONTROLE/AVALIAÇÃO).",
+   "O texto remete às Figuras 10, 11 e 12, mas o documento só numera até a Figura 9.",
+   "Capa com portaria e DODF em branco ('Nº XXX'); período da consulta pública não informado no PDF nem no inventário."
+  ]
+ }
+]

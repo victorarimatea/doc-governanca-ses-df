@@ -1,0 +1,23 @@
+--- ferramentas/onda6_word.py
++++ grupo4/onda6_word_g4_sem_marca_revogado.py
+@@ -321,6 +321,20 @@
+     adir = sys.argv[sys.argv.index('--assets') + 1] if '--assets' in sys.argv else None
+     grade = '--grade' in sys.argv  # tabelas pela grade de traços, ignorando sombreamento
+     doc = pymupdf.open(pdf)
++    # (ajuste g4, lote 18/12/2026) retira a marca-d'agua "REVOGADO" que a CPPAS grava como texto
++    # (Calibri-Bold 100 pt, girado 45 graus) por cima de cada pagina dos protocolos revogados; sem
++    # isso, as letras da marca entram nas celulas das tabelas e no texto. So o bloco BT...ET com
++    # fonte de 100 pt e matriz girada 0.70711 sai do fluxo de conteudo (em memoria; o PDF nao muda).
++    import re as _re
++    _marca = _re.compile(rb'BT\s*/[^\s]+ 100 Tf\s*0\.70711 0\.70711 -0\.70711 0\.70711 [^\n]*?Tm\s*\(.*?\) Tj\s*ET', _re.S)
++    _n = 0
++    for _pg in doc:
++        for _x in _pg.get_contents():
++            _s = doc.xref_stream(_x)
++            _s2, _k = _marca.subn(b'', _s)
++            if _k:
++                doc.update_stream(_x, _s2); _n += _k
++    print(f'marca REVOGADO retirada: {_n} pagina(s)', file=sys.stderr)
+     W, H = doc[0].rect.width, doc[0].rect.height
+     allpages = [lines_of(p) for p in doc]
+     npg = len(doc)

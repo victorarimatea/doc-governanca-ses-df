@@ -1,0 +1,247 @@
+[
+ {
+  "id": "R6-0237",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2018-CUIDADO-PES-PESSOAS-DIABETES-MELLITUS.md",
+  "titulo_curto": "Protocolo de Cuidado com os Pés de Pessoas com Diabetes Mellitus (2018), com o anexo de fluxogramas R6-0238",
+  "linhas": 1099,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "cuidados-com-a-pele-e-feridas",
+   "atencao-primaria-a-saude",
+   "atencao-ambulatorial-especializada"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 1031529,
+  "pdf_sha256": "07673e25c413afb82cecc2de4b64493e27b1cdbf055b3d5daafbd83a373f42fe",
+  "palavras_pdf": 9601,
+  "faltando": 0,
+  "sobrando": 31,
+  "explicacao_diferencas": "Conferência em duas partes. Protocolo (R6-0237): 7.098 palavras no PDF (sem rodapé e carimbo) e 7.098 na transcrição, zero e zero. Anexo (R6-0238, 1.062.022 bytes, SHA-256 c7d4b25dd1938d3e3a6943ebb240b11b31986ba44d4b0e21d9a20e2996a14505): 2.503 palavras no PDF (sem cabeçalho, número de página, carimbo e as 608 palavras dos cinco fluxogramas em vetor, lidas de imagem) e 2.534 na transcrição; 0 faltando e 31 sobrando: 13 do título editorial '### Anexo — Protocolo de Cuidado com os Pés de Pessoas com Diabetes Mellitus — Fluxograma', 5 do título 'Fluxograma Emergencial do Pé Diabético' (no PDF só dentro da imagem) e 13 das linhas CER II e HRSM do quadro da p. 15 do anexo, que estão no texto do PDF mas fora da área visível da página (o PyMuPDF só as lê com TEXT_MEDIABOX_CLIP desligado).",
+  "figuras_guardadas": 13,
+  "leituras_pendentes": 6,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Tira do conteúdo de cada página o carimbo diagonal 'REVOGADO' (texto de 100 pt girado 45°) antes da extração e o desconta na conferência.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_word_g3_carimbo.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Relação inversa para a coordenadora: gravar em PROTOCOLO-SESDF-2026-PREVENCAO-TRATAMENTO-COMPLICACOES-PES-DIABETES a relação {tipo: edicao-posterior-de, referencia: 'Protocolo de Cuidado com os Pés de Pessoas com Diabetes Mellitus na SES/DF (Portaria SES-DF nº 1356, de 05/12/2018)', alvo: PROTOCOLO-SESDF-2018-CUIDADO-PES-PESSOAS-DIABETES-MELLITUS}. Esta obra grava edicao-anterior-de apontando para a de 2026; o texto mudou (título, portaria, elaboradoras, texto reescrito).",
+   "Vigência nao-verificada: a CPPAS lista o protocolo entre os revogados (vigência 17/12/2022 a 17/12/2024) e os PDFs trazem o carimbo 'REVOGADO', mas o ato de revogação não foi localizado; sem revogada-por e fim null; início na publicação da portaria (17/12/2018).",
+   "Nome com o ano da Portaria SES-DF nº 1356/2018 (aprovação); o nome estava livre.",
+   "Anexo R6-0238 transcrito no fim do documento-mãe sob '### Anexo — Protocolo de Cuidado com os Pés de Pessoas com Diabetes Mellitus — Fluxograma', com cada fluxograma em '####'; não é obra independente.",
+   "Fluxogramas do anexo: cinco em vetor recortados em 200 dpi sem o carimbo e um em imagem (PNG original, 890 × 632), guardados com o prefixo 'anexo-' (anexo-p001-figura-1 … anexo-p022-figura-6) na pasta de assets do protocolo, seguindo o precedente de anexos em PDF separado; texto de todos transcrito na ordem do fluxo. O texto espalhado pelo extrator saiu do corpo e foi descontado da conferência.",
+   "As páginas 16 a 21 do anexo têm as mesmas imagens (byte a byte) dos Anexos 1 a 3 do protocolo; não foram guardadas de novo e o marcador remete às figuras do protocolo.",
+   "Leituras pendentes (Trilha I): as 6 imagens dos Anexos 1, 2 e 3 do protocolo (p. 24 a 29), formulários inteiros em branco; descritas no marcador. O Anexo 4 (Autorização para Amputação, p. 30) foi transcrito.",
+   "Repetições do anexo mantidas como no original (quadro de classificação da infecção três vezes, quadros de antibioticoterapia repetidos em várias notas).",
+   "Dados pessoais: nenhum; formulários em branco; telefones e endereços do NUPOP, NAOPME, Praça do Cidadão e GeOP são institucionais e ficaram.",
+   "Temas: doencas-cronicas-nao-transmissiveis (principal), cuidados-com-a-pele-e-feridas (úlceras), atencao-primaria-a-saude e atencao-ambulatorial-especializada (fluxos APS e ambulatório de pé diabético)."
+  ],
+  "erros": [
+   "Sem o ajuste, o extrator do repositório intercalava o carimbo diagonal 'REVOGADO' no texto; resolvido com a cópia ajustada.",
+   "Extrator (com --grade): título da seção 4 partido; subitens de sensibilidade no primeiro nível; células das Tabelas 8, 9 e 11 sem separação; Tabela 10 com células misturadas pelo '+' em fonte menor (refeita pela imagem); última linha da Tabela 12 partida; títulos 8.3.x colados ao texto; notas das Tabelas 9 e 11 dentro da tabela; referências partidas; título do Anexo 2 partido — tudo corrigido à mão e conferido (zero diferença).",
+   "Anexo: o extrator espalhava o texto das caixas dos fluxogramas fora de ordem e separava as chamadas de nota (¹ a ⁷) em linhas soltas ou no texto removido; refeito à mão a partir do PDF."
+  ],
+  "inconsistencias": [
+   "O manifesto/CPPAS informa vigência '17/12/2022 a 17/12/2024', mas a portaria de aprovação é de 05/12/2018, publicada em 17/12/2018; a data de 2022 parece ser de prorrogação não citada no PDF.",
+   "O PDF do protocolo foi gerado em 02/04/2019 e o anexo modificado em 10/05/2019, depois da publicação da portaria (17/12/2018).",
+   "Na p. 15 do anexo, o quadro dos Ambulatórios de Saúde Funcional sai da página e só tem as linhas CER II e HRSM; o quadro igual da p. 9 tem também HRL e GUARÁ.",
+   "A edição de 2026 no acervo (Portaria nº 237, de 31/03/2026) não cita nem revoga a Portaria SES-DF nº 1356/2018."
+  ]
+ },
+ {
+  "id": "R6-0258",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2024-AGITACAO-PSICOMOTORA-AGUDA.md",
+  "titulo_curto": "Protocolo de Manejo da Agitação Psicomotora Aguda (2024)",
+  "linhas": 748,
+  "temas": [
+   "saude-mental",
+   "urgencia-e-emergencia"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 719302,
+  "pdf_sha256": "284a71048c19b8b5d5d2acc6ca46eb3472faa5d0d8f290661cdd56f45eaa50b7",
+  "palavras_pdf": 6377,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "6.377 palavras no PDF (sem rodapé, sem o carimbo 'REVOGADO' e sem as 91 palavras do fluxograma da p. 22, lidas de imagem) e 6.377 na transcrição; nenhuma diferença.",
+  "figuras_guardadas": 5,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Tira do conteúdo de cada página o carimbo diagonal 'REVOGADO' (texto de 100 pt girado 45°) antes da extração e o desconta na conferência.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_word_g3_carimbo.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Relação inversa para a coordenadora: gravar em PROTOCOLO-SESDF-2026-AGITACAO-PSICOMOTORA-AGUDA a relação {tipo: edicao-posterior-de, referencia: 'Protocolo de Manejo da Agitação Psicomotora Aguda (Portaria SES-DF nº 91, de 11/03/2024)', alvo: PROTOCOLO-SESDF-2024-AGITACAO-PSICOMOTORA-AGUDA}. O texto difere da edição de 2026 (R6-0057), por isso foi transcrito.",
+   "Vigência nao-verificada: listado entre os revogados pela CPPAS e com carimbo, sem ato de revogação localizado.",
+   "Nome com o ano da Portaria SES-DF nº 91/2024; subtema condutas-assistenciais-em-urgencia.",
+   "Fluxograma do Anexo 1 (p. 22) recortado em 200 dpi sem o carimbo (p022-figura-4.png); os pedaços pequenos que o extrator gravou (p022-figura-4/5) foram apagados por estarem no recorte. Todas as 5 figuras lidas; nenhuma pendente.",
+   "Repetição, no Quadro 4 '(continuação)', das 20 últimas linhas do Quadro 3 mantida como no PDF.",
+   "Tela do Trackcare (Anexo 2) com campos em branco; sem dados pessoais."
+  ],
+  "erros": [
+   "Sem o ajuste, o extrator intercalava o carimbo 'REVOGADO' no texto; resolvido com a cópia ajustada.",
+   "Subtítulos do item 8.3.2 colados ao parágrafo, três itens de lista partidos e a legenda do Quadro 6 colada ao Quadro 5: corrigidos à mão."
+  ],
+  "inconsistencias": [
+   "O PDF da página de revogados é a cópia 'marcada' de uma versão cuja portaria (nº 91/2024) é a mesma citada pela edição de 2026, atualizada e prorrogada pelo processo SEI 00060-00059440/2023-54; nenhum ato de revogação citado."
+  ]
+ },
+ {
+  "id": "R6-0251",
+  "arquivo_md": "",
+  "titulo_curto": "Protocolo de Ortodontia (cópia marcada REVOGADO da mesma edição de R6-0252)",
+  "linhas": 0,
+  "temas": [],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 489826,
+  "pdf_sha256": "191057992fa17164b0d37058bc96513b71853f366395a1d568fff7d761807c51",
+  "palavras_pdf": 5952,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Não transcrito. Comparado com R6-0252: mesmos metadados (Microsoft Print To PDF, 14/05/2021, 18 páginas) e o mesmo texto palavra a palavra (5.952 palavras); a única diferença é o carimbo 'REVOGADO' (18 ocorrências, uma por página) em R6-0251.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [
+   "ja-no-acervo: 10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2021-ORTODONTIA.md"
+  ],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Devolvido como repetição: R6-0251 e R6-0252 são a mesma edição; foi transcrita R6-0252, que não tem o carimbo."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A página de revogados da CPPAS lista o mesmo protocolo duas vezes: 'Protocolo Ortodontia' (R6-0251, cópia marcada) e 'Protocolo Ortodontia (até 14/07/2024)' (R6-0252)."
+  ]
+ },
+ {
+  "id": "R6-0252",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2021-ORTODONTIA.md",
+  "titulo_curto": "Protocolo de Ortodontia (2021)",
+  "linhas": 546,
+  "temas": [
+   "saude-bucal",
+   "atencao-ambulatorial-especializada",
+   "atencao-hospitalar"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 869797,
+  "pdf_sha256": "9ce61d3fd9a23edcf471e133abff33fdc6c60a9c40345b20d42a52f60b343702",
+  "palavras_pdf": 5700,
+  "faltando": 36,
+  "sobrando": 18,
+  "explicacao_diferencas": "5.700 palavras no PDF (sem rodapé) e 5.682 na transcrição. As 36 faltando e 18 sobrando são as 18 chamadas de nota sobrescritas: no PDF a chamada é um trecho à parte; na transcrição fica colada à palavra ('Saúde¹,²', 'DF⁴' …), que a conferência (NFKC) lê como uma palavra só; cada palavra sobrando é a soma de uma palavra e de um número faltando.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Relação inversa para a coordenadora: gravar em PROTOCOLO-SESDF-2026-ORTODONTIA-DEFORMIDADE-DENTOFACIAL-APNEIA-OBSTRUTIVA-SONO a relação {tipo: edicao-posterior-de, referencia: 'Protocolo de Ortodontia (2021)', alvo: PROTOCOLO-SESDF-2021-ORTODONTIA}. A ligação é de julgamento — mesmo público (deformidades dentofaciais e fissuras), mesma estrutura e cerca de metade das palavras em sequência em comum, mas título diferente; a coordenadora deve confirmar.",
+   "R6-0251 e R6-0252 são a mesma edição (mesmos metadados e texto); transcrita R6-0252 (sem carimbo, extrator do repositório sem ajuste) e R6-0251 devolvida como ja-no-acervo.",
+   "Capa sem portaria ('Portaria SES-DF Nº0000 dedata'): nome pelo ano do PDF (2021); publicacao_oficial false (publicacao-institucional); inicio null.",
+   "Vigência nao-verificada: o '(até 14/07/2024)' do título na página da CPPAS não cita ato; fim null.",
+   "Restos do rodapé dentro das referências 1 e 24 mantidos como no PDF."
+  ],
+  "erros": [
+   "Na redação das Observações o sentido de 'faltando/sobrando' estava invertido; corrigido."
+  ],
+  "inconsistencias": [
+   "A página de revogados indica '(até 14/07/2024)' sem ato correspondente; a capa traz a portaria em branco ('Nº0000 dedata')."
+  ]
+ },
+ {
+  "id": "R6-0246",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2020-ENDODONTIA.md",
+  "titulo_curto": "Protocolo de Endodontia (2020)",
+  "linhas": 798,
+  "temas": [
+   "saude-bucal",
+   "atencao-ambulatorial-especializada",
+   "atencao-primaria-a-saude"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 560213,
+  "pdf_sha256": "6a9029879e7ef031db2829b095f8d2bf2bca22918f98ff337eff42ce692f5f6d",
+  "palavras_pdf": 5154,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "5.154 palavras no PDF (sem rodapé e carimbo) e 5.154 na transcrição; nenhuma diferença.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Tira do conteúdo de cada página o carimbo diagonal 'REVOGADO' (texto de 100 pt girado 45°) antes da extração e o desconta na conferência.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_word_g3_carimbo.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Relação inversa para a coordenadora: gravar em PROTOCOLO-SESDF-2025-MANEJO-CASOS-ENDODONTIA a relação {tipo: edicao-posterior-de, referencia: 'Protocolo de Endodontia (2020)', alvo: PROTOCOLO-SESDF-2020-ENDODONTIA}. Texto diferente da edição de 2025, por isso transcrito.",
+   "Capa sem portaria ('Portaria SES-DF Nº 0000 de data'): nome pelo ano do PDF (2020); publicacao_oficial false (publicacao-institucional); inicio null; vigência nao-verificada."
+  ],
+  "erros": [
+   "Sem o ajuste, o extrator intercalava o carimbo 'REVOGADO' no texto; resolvido com a cópia ajustada.",
+   "Um marcador vazio virou o caractere U+F0B7 numa primeira versão; corrigido para '- '."
+  ],
+  "inconsistencias": [
+   "Capa com a portaria em branco ('Nº 0000 de data') num PDF publicado; a CPPAS o lista entre os revogados sem ato."
+  ]
+ },
+ {
+  "id": "R6-0249",
+  "arquivo_md": "10-protocolos-e-notas-tecnicas/PROTOCOLO-SESDF-2023-ORTODONTIA-PREVENTIVA-INTERCEPTATIVA.md",
+  "titulo_curto": "Protocolo de Ortodontia Preventiva e Interceptativa (2023)",
+  "linhas": 496,
+  "temas": [
+   "saude-bucal",
+   "atencao-ambulatorial-especializada",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "vigencia_fim_declarada": null,
+  "pdf_bytes": 388797,
+  "pdf_sha256": "18631460a9449614ffa566f35a80c4f0aa97aeced097cca775ebe448d7ece6cf",
+  "palavras_pdf": 3984,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "3.984 palavras no PDF (sem rodapé, sem o carimbo e sem os 55 'o' usados como marcador de segundo nível) e 3.984 na transcrição; nenhuma diferença.",
+  "figuras_guardadas": 0,
+  "leituras_pendentes": 0,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Tira do conteúdo de cada página o carimbo diagonal 'REVOGADO' (texto de 100 pt girado 45°) antes da extração e o desconta na conferência.",
+    "arquivo_copia": "/home/claude/onda6/extratores/grupo3/onda6_word_g3_carimbo.py",
+    "base": "ferramentas/onda6_word.py"
+   }
+  ],
+  "decisoes": [
+   "Sem edição mais nova no acervo: o PROTOCOLO-SESDF-2026-ORTODONTIA-DEFORMIDADE-DENTOFACIAL-APNEIA-OBSTRUTIVA-SONO trata de outro público e não foi ligado; só aprovado-por.",
+   "Nome com o ano da Portaria SES-DF nº 422/2023; vigência nao-verificada (revogados da CPPAS, sem ato)."
+  ],
+  "erros": [
+   "Sem o ajuste, o extrator intercalava o carimbo 'REVOGADO' no texto; resolvido com a cópia ajustada."
+  ],
+  "inconsistencias": [
+   "Portaria de 2023 listada entre os revogados pela CPPAS sem ato de revogação nem edição mais nova conhecida."
+  ]
+ }
+]

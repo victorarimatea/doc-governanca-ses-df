@@ -23,7 +23,9 @@ vigencia:
   fim: null
   verificada_em: 2026-12-01
   fonte_verificacao: "Página da CPPAS no site da SES-DF (vigentes / vigentes em atualização) e portaria de aprovação citada no protocolo"
-relacoes: [{tipo: aprovado-por, referencia: "Portaria SES-DF nº 237, de 31/03/2026", alvo: null}]
+relacoes:
+  - {tipo: aprovado-por, referencia: "Portaria SES-DF nº 237, de 31/03/2026", alvo: null}
+  - {tipo: edicao-posterior-de, referencia: "Protocolo de Ortodontia, 2021 (sem portaria na capa)", alvo: PROTOCOLO-SESDF-2021-ORTODONTIA}
 publicacao_oficial:
   publicado: true
   veiculo: "Portaria SES-DF nº 237, de 31/03/2026, DODF nº 72, de 22/04/2026"
