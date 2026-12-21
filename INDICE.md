@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-20 (revisão semanal: 5 transcrições da Onda 7 e 3 portarias da SES-DF conferidas pelo DODF)
-**Total de arquivos:** 792 (747 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-21 (Onda 6, obras finais: 2 portarias da CPPAS na pasta 02, 9 instrumentos da CPPAS na pasta 08 e 2 memorandos circulares na pasta 11)
+**Total de arquivos:** 805 (760 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -55,7 +55,7 @@
 
 ---
 
-## 02-legislacao-distrital/ (54 documentos)
+## 02-legislacao-distrital/ (56 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
@@ -115,6 +115,8 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PORTARIA-SESDF-570-2020-TRANSFERENCIAS-INTER-HOSPITALARES.md` | Portaria SES-DF 570/2020 — Transferências inter-hospitalares pelo CRDF (revogada pela Portaria 839/2020) | ~104 |
 | `PORTARIA-SESDF-839-2020-REVOGA-PORTARIA-570-2020.md` | Portaria SES-DF 839/2020 — Revoga a Portaria 570/2020 | ~75 |
 | `DECRETO-DISTRITAL-47723-2025-REVISAO-PPA-SAUDE.md` | Decreto distrital 47.723/2025 — revisão do PPA 2024–2027 (recorte: alterações do Programa Temático 6202 – Saúde em Movimento) | ~382 |
+| `PORTARIA-SESDF-SN-2007-INSTITUI-CPPAS.md` | Portaria SES-DF de 28/08/2007 (sem número) — altera "Protocolos Clínicos" para "Protocolos de Atenção à Saúde" e institui a CPPAS; arts. 3º a 7º revogados pela Portaria nº 269/2023 (DODF nº 169, 31/08/2007, Seção II) | ~146 |
+| `PORTARIA-SESDF-269-2023-REGIMENTO-INTERNO-CPPAS.md` | Portaria SES-DF 269/2023 — Regimento Interno da CPPAS: natureza, composição, atribuições, elaboração, submissão, consulta pública, deliberação, homologação e vigência dos documentos técnico-normativos assistenciais (DODF nº 149, 08/08/2023) | ~369 |
 
 ---
 
@@ -262,7 +264,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 08-documentos-tecnicos/ (3 documentos)
+## 08-documentos-tecnicos/ (12 documentos)
 
 Documentos técnicos e de pauta, sem força normativa, guardados pelo valor histórico ou interpretativo.
 
@@ -271,6 +273,15 @@ Documentos técnicos e de pauta, sem força normativa, guardados pelo valor hist
 | `INFORME-CIT-RENASES-2012-OFICINA-TRIPARTITE.md` | Informe RENASES (pauta da CIT, fev/2012) — recomendações da oficina tripartite para a 1ª versão | ~90 |
 | `PLANO-ACAO-REGIONAL-RUE-SESDF-2018.md` | Plano de Ação Regional da Rede de Atenção às Urgências e Emergências do DF (SES-DF, 2018; ações 2018-2022) — diagnóstico, componentes da RUE, linhas de cuidado e Quadros 1 a 19 de ações | ~2022 |
 | `RELATORIO-GESTAO-IGESDF-2025-2-QUADRIMESTRE.md` | Relatório de Gestão do IgesDF, 2º quadrimestre de 2025 (2ª ed., ISBN 978-65-80768-15-8) — contrato de gestão, orçamento, contratos, pessoas, indicadores por unidade (HBDF, HRSM, HSol, 13 UPAs) | ~9270 |
+| `PASSO-A-PASSO-SESDF-2025-CPPAS-SUBMISSAO-DE-DOCUMENTOS-TECNICOS-NORMATIVOS.md` | Passo a passo da CPPAS para submissão de documentos técnico-normativos assistenciais na SES-DF (09/09/2025) | ~173 |
+| `ROTEIRO-SESDF-2025-CPPAS-PROTOCOLO-ASSISTENCIAL.md` | Roteiro da CPPAS para elaboração de protocolos assistenciais (09/09/2025) | ~133 |
+| `ROTEIRO-SESDF-2025-CPPAS-PROTOCOLO-ASSISTENCIAL-E-DE-USO-DE-TECNOLOGIA.md` | Roteiro da CPPAS para elaboração de protocolos de uso de tecnologia (09/09/2025) | ~135 |
+| `ROTEIRO-SESDF-2025-CPPAS-PROTOCOLO-DE-ACESSO.md` | Roteiro da CPPAS para elaboração de protocolos de acesso (09/09/2025) | ~135 |
+| `ROTEIRO-SESDF-2025-CPPAS-MANUAIS-ASSISTENCIAIS.md` | Roteiro da CPPAS para elaboração de manuais assistenciais (09/09/2025), com o Fluxograma da CPPAS (BPMN, 51 elementos) em anexo | ~231 |
+| `ROTEIRO-SESDF-2026-CPPAS-ELABORACAO-DE-INDICADORES.md` | Orientações da CPPAS para criação de indicadores e avaliação de protocolos (26/03/2026) | ~304 |
+| `MODELO-SESDF-2024-CPPAS-PROTOCOLO-ASSISTENCIAL-E-DE-USO-DE-TECNOLOGIA.md` | Modelo editável da CPPAS — protocolo assistencial e de uso de tecnologia (versão 2024, .docx) | ~186 |
+| `MODELO-SESDF-2025-CPPAS-PROTOCOLO-DE-REGULACAO-PARA-ACESSO.md` | Modelo editável da CPPAS — protocolo de regulação para acesso (18/12/2025, .docx) | ~333 |
+| `MODELO-SESDF-2026-CPPAS-MANUAL-ASSISTENCIAL.md` | Modelo editável da CPPAS — manual assistencial (2026, .docx) | ~189 |
 
 ---
 
@@ -843,11 +854,13 @@ Protocolos, manuais e notas técnicas e informativas da SES-DF (Onda 6, `naturez
 
 ---
 
-## 11-atos-ordinatorios/ (1 documento — memorandos circulares e circulares de circulação ampla da SES-DF, camada F)
+## 11-atos-ordinatorios/ (3 documentos — memorandos circulares e circulares de circulação ampla da SES-DF, camada F)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
 | `MEMORANDO-CIRCULAR-SESDF-27-2026-SETIS-RISCOS-DESENVOLVIMENTO-COM-IA.md` | Memorando Circular nº 27/2026 - SES/SETIS — riscos e limitações do desenvolvimento de soluções tecnológicas com auxílio de IA (vibe coding) | ~141 |
+| `MEMORANDO-CIRCULAR-SESDF-14-2024-GEVITHA-ALERTA-EPIDEMIOLOGICO-HEPATITE-A.md` | Memorando Circular nº 14/2024 - SES/SVS/DIVEP/GEVITHA — alerta epidemiológico sobre a hepatite A, com 4 gráficos (DF, 2014 a 2024) | ~260 |
+| `MEMORANDO-CIRCULAR-SESDF-14-2026-GIASS-NOTIFICACAO-ANOMALIAS-CONGENITAS.md` | Memorando Circular nº 14/2026 - SES/SEAS/SVS/DIVEP/GIASS — encaminha a Nota Informativa nº 4/2026 (notificação compulsória de anomalias congênitas no SINASC e no SIM), com o Quadro 1 da CID-10, os fluxos 1 e 2 e o formulário de notificação tardia | ~373 |
 
 ---
 
