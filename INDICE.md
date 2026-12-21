@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-18 (Onda 6: 22 protocolos e notas técnicas da SES-DF na pasta 10)
-**Total de arquivos:** 787 (742 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-20 (revisão semanal: 5 transcrições da Onda 7 e 3 portarias da SES-DF conferidas pelo DODF)
+**Total de arquivos:** 792 (747 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -55,7 +55,7 @@
 
 ---
 
-## 02-legislacao-distrital/ (53 documentos)
+## 02-legislacao-distrital/ (54 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
@@ -98,6 +98,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `ORDEM-SERVICO-CONJUNTA-SESDF-1-2021-CADASTRO-SCNES-E-TRAKCARE.md` | Ordem de Serviço Conjunta CETIS/SUGEP/SUPLANS 1/2021 — Cadastro e atualização no SCNES e no TrakCare (prontuário eletrônico da SES-DF); perfil de acesso definido pela chefia imediata e solicitado ao NTINF; texto do SINJ-DF, sem os anexos I a III (fluxogramas) | ~195 |
 | `PORTARIA-CONJUNTA-SESDF-FEPECS-2-2023-PRATICAS-CURRICULARES.md` | Portaria Conjunta SES/FEPECS 2/2023 — Atividades práticas curriculares obrigatórias na SES-DF | ~2047 |
 | `PORTARIA-SESDF-117-2026-PRESCRICAO-E-DISPENSACAO-FARMACIAS-AMBULATORIAIS.md` | Portaria SES-DF 117/2026 — Prescrição, fornecimento e dispensação de medicamentos, produtos para a saúde e alimentos nas farmácias ambulatoriais (prescrição consoante a REME-DF, requisitos e validade da receita); texto republicado no DODF nº 177/2026, do SINJ-DF; revoga a Portaria 250/2014 | ~636 |
+| `PORTARIA-SESDF-182-2026-COMITE-DISTRITAL-TUBERCULOSE.md` | Portaria SES-DF 182/2026 — Institui o Comitê Distrital de Controle da Tuberculose (texto da matéria do DODF nº 61/2026) | ~317 |
 | `PORTARIA-SESDF-1357-2018-ATENCAO-HOSPITALAR.md` | Portaria SES-DF 1.357/2018 — Organização da Atenção Hospitalar na SES-DF | ~406 |
 | `PORTARIA-SESDF-1388-2018-POLITICA-DISTRITAL-DE-REGULACAO.md` | Portaria SES-DF 1.388/2018 — Política Distrital de Regulação | ~204 |
 | `PORTARIA-SESDF-269-2024-ALTERA-PORTARIA-1321-2018.md` | Portaria SES-DF 269/2024 — Inclui o Anexo VII (Determinações gerais) na Portaria 1.321/2018: proibição de bandeira de contingenciamento nas emergências gineco-obstétricas, atendimento no primeiro serviço procurado, transporte sanitário (DODF nº 107/2024) | ~124 |
@@ -108,7 +109,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE.md` | Portaria SES-DF 386/2017 — Componente hospitalar da Rede de Atenção às Urgências (anexos em imagem lidos visualmente) | ~767 |
 | `PORTARIA-SESDF-434-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO.md` | Portaria SES-DF 434/2024 — Protocolos de Acolhimento e Classificação de Risco nas portas fixas de urgência e emergência; revoga a Portaria 55/2024 (art. 9º); transcrita do DODF nº 180 e conferida com o SINJ-DF | ~125 |
 | `PORTARIA-SESDF-473-2023-REGULAMENTA-PDPAS.md` | Portaria SES-DF 473/2023 — Regulamenta o PDPAS (texto compilado) | ~481 |
-| `PORTARIA-SESDF-510-2025-EGRESSOS-DE-UTI.md` | Portaria SES-DF 510/2025 — Fluxo de pacientes egressos de UTI | ~204 |
+| `PORTARIA-SESDF-510-2025-EGRESSOS-DE-UTI.md` | Portaria SES-DF 510/2025 — Fluxo de pacientes egressos de UTI (v1.1: endereço eletrônico do art. 3º, § 5º, restaurado pelo DODF) | ~204 |
 | `PORTARIA-SESDF-536-2018-URGENCIAS-EM-SAUDE-MENTAL.md` | Portaria SES-DF 536/2018 — Urgências e emergências em saúde mental (anexos em imagem lidos visualmente) | ~472 |
 | `PORTARIA-SESDF-55-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO.md` | Portaria SES-DF 55/2024 — Protocolos de Acolhimento e Classificação de Risco (revogada pela Portaria 434/2024; registro histórico, texto do SINJ-DF em HTML) | ~127 |
 | `PORTARIA-SESDF-570-2020-TRANSFERENCIAS-INTER-HOSPITALARES.md` | Portaria SES-DF 570/2020 — Transferências inter-hospitalares pelo CRDF (revogada pela Portaria 839/2020) | ~104 |
@@ -186,7 +187,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 04-resolucoes-anvisa/ (18 documentos)
+## 04-resolucoes-anvisa/ (21 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -208,6 +209,9 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RDC-ANVISA-920-2024-ATENCAO-OBSTETRICA-E-NEONATAL.md` | RDC ANVISA 920/2024 — Funcionamento dos serviços de atenção obstétrica e neonatal (texto republicado); altera os itens obstétricos e neonatais da RDC 50/2002 e revoga a RDC 36/2008 | ~867 |
 | `RDC-ANVISA-917-2024-ATENCAO-DOMICILIAR.md` | RDC ANVISA 917/2024 — Funcionamento dos serviços de atenção domiciliar (SAD, PAD, recursos humanos, indicadores no anexo); revoga a RDC 11/2006 | ~329 |
 | `RDC-ANVISA-1002-2025-SERVICOS-ODONTOLOGICOS.md` | RDC ANVISA 1.002/2025 — Boas práticas de funcionamento dos serviços de assistência odontológica e dos laboratórios de prótese dentária (prazo de adequação até 11/12/2026) | ~1364 |
+| `RDC-ANVISA-978-2025-ANALISES-CLINICAS.md` | RDC ANVISA 978/2025 — Funcionamento dos serviços de Exames de Análises Clínicas (EAC), texto compilado da AnvisaLegis com as RDC 986/2025 e 1.043/2026; revoga a RDC 786/2023 | ~1210 |
+| `RDC-ANVISA-1043-2026-ALTERA-RDC-978-2025.md` | RDC ANVISA 1.043/2026 — Altera a RDC 978/2025 (EAC itinerante, supervisão do pessoal técnico; texto republicado em 15/10/2026) | ~165 |
+| `RDC-ANVISA-503-2021-TERAPIA-NUTRICIONAL-ENTERAL.md` | RDC ANVISA 503/2021 — Requisitos mínimos para a Terapia de Nutrição Enteral (EMTN, BPPNE, BPANE; roteiros de inspeção e informe cadastral nos anexos; texto republicado); revoga a RDC 63/2000 | ~1807 |
 
 ---
 
@@ -232,11 +236,12 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 06-resolucoes-conselhos-profissionais/ (1 documento)
+## 06-resolucoes-conselhos-profissionais/ (2 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
 | `RESOLUCAO-COFEN-564-2017-CODIGO-DE-ETICA-DA-ENFERMAGEM.md` | Resolução Cofen 564/2017 — Código de Ética dos Profissionais de Enfermagem (direitos, deveres, proibições e penalidades) | ~500 |
+| `RESOLUCAO-COFEN-766-2024-ATENCAO-DOMICILIAR.md` | Resolução Cofen 766/2024 — Normas e diretrizes para a atuação da equipe de enfermagem na atenção domiciliar; revoga a Resolução Cofen 464/2014 | ~210 |
 
 ---
 

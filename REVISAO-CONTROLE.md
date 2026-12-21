@@ -1,12 +1,12 @@
 # Controle de Revisão — governanca-ses-df
 
 **Tipo:** Controle da Trilha M (M-01)
-**Versão:** v1.3 — 2026-12-14 (revisão semanal)
+**Versão:** v1.4 — 2026-12-20 (revisão semanal)
 **Mantenedor:** victorarimatea
 
 ---
 
-Uma linha por documento do acervo (743 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
+Uma linha por documento do acervo (748 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
 
 | Coluna | Conteúdo |
 |---|---|
@@ -93,17 +93,18 @@ Uma linha por documento do acervo (743 linhas, inclusive a nota comparativa do P
 | `PORTARIA-SESDF-269-2024-ALTERA-PORTARIA-1321-2018` | 1.0 | 2026-11-29 | v1.12 | `DODF-GDF-107-2024-INTEGRA-2024-06-07.pdf` · 4.823 KB · `1f62ec0e08d52564` | 2026-11-29 (Anexo VII no texto compilado da Portaria 1.321/2018) | 2027-05-29 |
 | `PORTARIA-SESDF-321-2023-HORARIOS-ESCALAS-E-FREQUENCIA` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-321-2023-HORARIOS-ESCALAS-E-FREQUENCIA.pdf` · 2684 KB · `dd0fec477a42181c` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
 | `PORTARIA-SESDF-365-2024-GRUPO-CONDUTOR-RUE` | 1.0 | 2026-11-29 | v1.12 | `DODF-GDF-157-2024-INTEGRA-2024-08-16.pdf` · 1.047 KB · `8f389b5681ecfe42` | 2026-11-29 (Portaria 182/2023 revogada pela 188/2026) | 2027-05-29 |
-| `PORTARIA-SESDF-337-2023-TPD` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-337-2023-TPD.pdf` · 160 KB · `bfe4aa572892491a` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
+| `PORTARIA-SESDF-337-2023-TPD` | 1.1 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-337-2023-TPD.pdf` · 160 KB · `bfe4aa572892491a` | 2026-12-20 (matéria do DODF; grupo de trabalho propõe alteração) | 2027-03-20 |
 | `PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE` | 1.1 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE.pdf` · 461 KB · `5082eff5b0423737` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
 | `PORTARIA-SESDF-434-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO` | 1.0 | 2026-11-08 | v1.5–v1.6 | `02-legislacao-distrital/diarios-oficiais/DODF-GDF-180-2024-INTEGRA-2024-09-19.pdf` · 1039 KB · `584dbb91a4c9e0a0` | 2026-11-08 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
 | `PORTARIA-SESDF-473-2023-REGULAMENTA-PDPAS` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-473-2023-REGULAMENTA-PDPAS.pdf` · 174 KB · `9c32cdd242293d3d` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
-| `PORTARIA-SESDF-510-2025-EGRESSOS-DE-UTI` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-510-2025-EGRESSOS-DE-UTI.pdf` · 104 KB · `3dad2d54fc8ea2fa` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
+| `PORTARIA-SESDF-510-2025-EGRESSOS-DE-UTI` | 1.1 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-510-2025-EGRESSOS-DE-UTI.pdf` · 104 KB · `3dad2d54fc8ea2fa` | 2026-12-20 (matéria do DODF e busca de atos posteriores) | 2027-06-20 |
 | `PORTARIA-SESDF-513-2022-SERVICO-TELEMEDICINA-DF` | 2.0 | 2026-12-14 | v1.20 | `PORTARIA-SESDF-513-2022-SERVICO-TELEMEDICINA-DF.pdf` · 17 KB · `0e45e1fc4a703f7c` (gerado da matéria do DODF) | 2026-12-14 (DODF) | 2027-06-14 |
 | `PORTARIA-SESDF-536-2018-URGENCIAS-EM-SAUDE-MENTAL` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-536-2018-URGENCIAS-EM-SAUDE-MENTAL.pdf` · 263 KB · `4d4e8db83f7e9882` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
 | `PORTARIA-SESDF-55-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO` | 1.0 | 2026-11-08 | v1.5–v1.6 | fora da `00-entrada` | 2026-11-08 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
 | `PORTARIA-SESDF-570-2020-TRANSFERENCIAS-INTER-HOSPITALARES` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-570-2020-TRANSFERENCIAS-INTER-HOSPITALARES.pdf` · 77 KB · `cf06f6f570b9c1a0` | revogada — sem nova conferência | — |
 | `PORTARIA-SESDF-632-2025-ATENCAO-AMBULATORIAL-ESPECIALIZADA` | 1.0 | 2026-11-29 | v1.7–v1.10 | `PORTARIA-SESDF-632-2025-ATENCAO-AMBULATORIAL-ESPECIALIZADA.pdf` · 194 KB · `aeadeb29ddab51f3` | 2026-11-29 | 2027-05-29 |
-| `PORTARIA-SESDF-839-2020-REVOGA-PORTARIA-570-2020` | 1.0 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-839-2020-REVOGA-PORTARIA-570-2020.pdf` · 64 KB · `016fce548b88a34e` | 2026-10-24 (data do texto do SINJ-DF) | próximo ciclo M-03 (P-06) |
+| `PORTARIA-SESDF-839-2020-REVOGA-PORTARIA-570-2020` | 1.1 | 2026-10-24 | v1.4 | `02-legislacao-distrital/PORTARIA-SESDF-839-2020-REVOGA-PORTARIA-570-2020.pdf` · 64 KB · `016fce548b88a34e` | 2026-12-20 (matéria do DODF e busca de atos posteriores) | 2027-06-20 |
+| `PORTARIA-SESDF-182-2026-COMITE-DISTRITAL-TUBERCULOSE` | 1.0 | 2026-12-20 | v1.20 | `PORTARIA-SESDF-182-2026-COMITE-DISTRITAL-TUBERCULOSE.pdf` · 28 KB · `a4a7badf42550d13` | 2026-12-20 (matéria do DODF e busca de atos posteriores) | 2027-06-20 |
 
 ## 03-portarias-ministeriais/
 
@@ -192,6 +193,9 @@ Uma linha por documento do acervo (743 linhas, inclusive a nota comparativa do P
 | `RDC-ANVISA-920-2024-ATENCAO-OBSTETRICA-E-NEONATAL` | 1.0 | 2026-11-29 | v1.7–v1.10 | `RDC-ANVISA-920-2024-ATENCAO-OBSTETRICA-E-NEONATAL.pdf` · 49 KB · `69a842a7c635ef9b` | 2026-11-29 | 2027-05-29 |
 | `RDC-ANVISA-917-2024-ATENCAO-DOMICILIAR` | 1.0 | 2026-12-06 | v1.15 | `RDC-ANVISA-917-2024-ATENCAO-DOMICILIAR.pdf` · 28 KB · `b77801cf363eb1a6` | 2026-12-06 | 2027-06-06 |
 | `RDC-ANVISA-1002-2025-SERVICOS-ODONTOLOGICOS` | 1.0 | 2026-12-06 | v1.15 | `RDC-ANVISA-1002-2025-SERVICOS-ODONTOLOGICOS.pdf` · 92 KB · `3d89ce3ea2bc62fd` | 2026-12-06 | 2027-06-06 |
+| `RDC-ANVISA-978-2025-ANALISES-CLINICAS` | 1.0 | 2026-12-20 | v1.20 | `RDC-ANVISA-978-2025-ANALISES-CLINICAS.pdf` · 85 KB · `c6674983085b1c90` | 2026-12-20 | 2027-03-20 |
+| `RDC-ANVISA-1043-2026-ALTERA-RDC-978-2025` | 1.0 | 2026-12-20 | v1.20 | `RDC-ANVISA-1043-2026-ALTERA-RDC-978-2025.pdf` · 16 KB · `1048fc01c3d04d52` | 2026-12-20 | 2027-06-20 |
+| `RDC-ANVISA-503-2021-TERAPIA-NUTRICIONAL-ENTERAL` | 1.0 | 2026-12-20 | v1.20 | `RDC-ANVISA-503-2021-TERAPIA-NUTRICIONAL-ENTERAL.pdf` · 170 KB · `e6be6de286f84849` | 2026-12-20 | 2027-06-20 |
 
 ## 05-referencias-internacionais/
 
@@ -217,6 +221,7 @@ Uma linha por documento do acervo (743 linhas, inclusive a nota comparativa do P
 | Documento | Versão | Transcrito em | Skill | PDF-fonte | Vigência conferida em | Próxima revisão |
 |---|---|---|---|---|---|---|
 | `RESOLUCAO-COFEN-564-2017-CODIGO-DE-ETICA-DA-ENFERMAGEM` | 1.0 | 2026-11-29 | v1.7–v1.10 | `RESOLUCAO-COFEN-564-2017-CODIGO-DE-ETICA-DA-ENFERMAGEM.pdf` · 60 KB · `220d24de31d1b873` | 2026-11-29 | 2027-05-29 |
+| `RESOLUCAO-COFEN-766-2024-ATENCAO-DOMICILIAR` | 1.0 | 2026-12-20 | v1.20 | `RESOLUCAO-COFEN-766-2024-ATENCAO-DOMICILIAR.pdf` · 208 KB · `95672f3243546ede` | 2026-12-20 (portal do Cofen) | 2027-06-20 |
 
 ## 07-instrumentos-planejamento/
 

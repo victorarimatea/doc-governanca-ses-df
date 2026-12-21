@@ -7,11 +7,11 @@ autor: "Secretaria de Estado de Saúde do Distrito Federal"
 data_criacao: "2025-11-07"
 data_publicacao: "2025-11-19"
 idioma: "Português (Brasil)"
-status_documental: "Vigente (sem revogação indicada no texto compilado do SINJ-DF, página impressa em 13/10/2026)"
+status_documental: "Vigente. Busca no portal do Diário Oficial do DF em 20/12/2026: só a própria matéria (DODF nº 220, de 19/11/2025); nenhum ato que a altere ou revogue. Em vigor 15 dias depois da publicação (art. 14)"
 arquivo_original: "PORTARIA-SESDF-510-2025-EGRESSOS-DE-UTI.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/7c7fb9e1bb4945f0b2a1407f8f5cc99f/Portaria_510_07_11_2025.html"
 data_transcricao: "2026-10-24"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [transferencias-e-capacidade, terapia-intensiva, atencao-hospitalar]
 subtemas: [gestao-de-leitos-e-fluxo-interno]
 esfera: distrital
@@ -22,8 +22,8 @@ vigencia:
   situacao: vigente
   inicio: null
   fim: null
-  verificada_em: "2026-10-13"
-  fonte_verificacao: "Página da norma no SINJ-DF"
+  verificada_em: "2026-12-20"
+  fonte_verificacao: "Portal do Diário Oficial do DF (matéria da norma e busca exata por atos posteriores que a citam), 20/12/2026"
 relacoes:
   - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 105"}
   - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
@@ -50,7 +50,7 @@ acesso: publico
 | Número de Páginas | 4 |
 | Nome do Arquivo Original | PORTARIA-SESDF-510-2025-EGRESSOS-DE-UTI.pdf |
 | Link Externo de Acesso | https://www.sinj.df.gov.br/sinj/Norma/7c7fb9e1bb4945f0b2a1407f8f5cc99f/Portaria_510_07_11_2025.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Marcadores de página (Estratégia D10):** `<!-- página N do PDF -->` no início de cada página; quando um parágrafo continua na página seguinte, o marcador fica dentro dele.
 - **Imagem:** logotipo do SINJ-DF no cabeçalho da página 1 (elemento de interface, não transcrito).
 - **Transcrição anterior:** o guia "Rotina que Gera Resultado" tinha uma transcrição deste mesmo PDF (13/10/2026), guardada no Project do guia, que esta sessão não alcança. Esta transcrição foi refeita do mesmo PDF e passa a ser a versão de referência.
+- **Conferência de vigência e de texto (versão 1.1, 20/12/2026):** busca exata no portal do Diário Oficial do DF por "Portaria nº 510, de 07 de novembro de 2025" (e pela grafia "de 7 de novembro"): só a matéria da própria portaria (https://dodf.df.gov.br/dodf/materia/visualizar?co_data=550147&p=portaria-n-510-de-07-de-novembro-de-2025; DODF nº 220, edição ordinária de 19/11/2025); nenhum ato que a altere ou revogue. A comparação palavra a palavra do texto da matéria (lido no navegador do aplicativo Claude no computador do Victor) com esta transcrição achou uma única diferença: no art. 3º, § 5º, o DODF traz o endereço eletrônico institucional "<cerih.crdf@saude.df.gov.br>", que falta na página do SINJ-DF impressa em 13/10/2026 (o PDF-fonte tem as mesmas 1.900 palavras da versão 1.0; o SINJ-DF provavelmente tomou o endereço entre os sinais `<` e `>` por marcação HTML). A versão 1.1 restaura o endereço, como está no DODF (dado institucional, não pessoal); com ele, a transcrição tem as 1.906 palavras da matéria.
 
 ---
 
@@ -101,7 +102,7 @@ Art. 2º Fica instituído o seguinte procedimento padrão para o fluxo do proces
 
 §4º Os acessos ao sistema serão concedidos a todas as unidades, próprias, contratadas ou conveniadas.
 
-§5º É competência da Central de Regulação de Internação Hospitalar (CERIH) conceder acesso ao sistema de regulação, mediante solicitação para o endereço eletrônico .
+§5º É competência da Central de Regulação de Internação Hospitalar (CERIH) conceder acesso ao sistema de regulação, mediante solicitação para o endereço eletrônico <cerih.crdf@saude.df.gov.br>.
 
 <!-- página 2 do PDF -->
 
@@ -218,7 +219,8 @@ JURACY CAVALCANTE LACERDA JÚNIOR
 - OCR utilizado: Não
 - Falhas de leitura: Não
 - Conteúdo parcialmente recuperado: Não
-- Conferência palavra a palavra (PDF sem rodapé de impressão, legislação correlata e advertência × corpo, antes da inserção dos trechos lidos de imagem): PDF 1900 MD 1900 · faltando 0 [] · sobrando 0 [] · caracteres faltando 0 sobrando 0
+- Versão 1.1: endereço eletrônico do art. 3º, § 5º, restaurado pelo DODF (texto da matéria 1.906 palavras × transcrição 1.906; faltando 0; sobrando 0).
+- Conferência palavra a palavra da versão 1.0 (PDF sem rodapé de impressão, legislação correlata e advertência × corpo, antes da inserção dos trechos lidos de imagem): PDF 1900 MD 1900 · faltando 0 [] · sobrando 0 [] · caracteres faltando 0 sobrando 0
 - Tabelas detectadas pela grade: 0; tabelas lidas de imagem: 0
 
 ## Status da Conversão
