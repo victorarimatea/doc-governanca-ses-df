@@ -2,6 +2,43 @@
 
 ---
 
+## v1.87.0 — 2026-12-20
+
+**Tipo de alteração:** Revisão semanal (Trilha M, M-02 e M-03) — cinco transcrições da Onda 7 e três portarias da SES-DF conferidas pelo Diário Oficial do DF
+**Autorizado por:** `AUTONOMIA.md` §1 (transcrição nova com conferência palavra a palavra; revisão de vigência; correção de metadados e controles); itens R7-07 e R7-08 (prioridade alta, `AUTONOMIA.md` §1) e R7-14 e R7-19 (BT2612-M4 e BT2612-M7, aprovados pelo Victor em 04/12/2026)
+**Status:** ativo
+**Exposição de motivos:** quarta execução da tarefa agendada. O computador do Victor respondeu de novo sem pasta ligada (P-24); o navegador do app abriu o portal do DODF e o do Cofen. Da nuvem abriram a AnvisaLegis (antes listada como fora de alcance) e os PDFs de `wp-content/uploads` do Cofen; Planalto, DOU, DODF e site da SES-DF continuam recusados pelo shell. O lote seguiu a regra do roadmap: até cinco itens aprovados da Onda 7 e as normas com "próxima revisão" mais antiga (as portarias da SES-DF transcritas do SINJ-DF na v1.4, marcadas "próximo ciclo M-03").
+
+### Alterações
+- Novas (v1.0, skill v1.20): RDC ANVISA nº 978/2025 (R7-07; texto compilado da AnvisaLegis com as RDC 986/2025 e 1.043/2026; 12.120 palavras), nº 1.043/2026 (R7-07; ato alterador, texto republicado; 870), nº 503/2021 (R7-08; nutrição enteral, com os roteiros de inspeção e o informe cadastral em nove tabelas; 16.188), Portaria SES-DF nº 182/2026 (R7-19; Comitê Distrital de Controle da Tuberculose, pela matéria do DODF nº 61/2026, texto conferido por SHA-256; 2.007) e Resolução Cofen nº 766/2024 (R7-14; atenção domiciliar de enfermagem, pelo PDF do SEI/Cofen; 1.395). Zero diferença nas cinco.
+- Portaria SES-DF nº 510/2025 → v1.1: a comparação com a matéria do DODF achou o endereço eletrônico institucional do art. 3º, § 5º ("<cerih.crdf@saude.df.gov.br>"), que a página do SINJ-DF não mostrava (provavelmente tomado por marcação HTML); restaurado. Vigência conferida no DODF.
+- Portarias SES-DF nº 839/2020 e nº 337/2023 → v1.1, só vigência (busca exata no DODF; nenhum ato as altera). A 839/2020 é igual à matéria palavra a palavra (98) e ganhou `vigencia.inicio`; a 337/2023 tem o mesmo total de palavras da matéria (4.237) e um grupo de trabalho (Ordem de Serviço nº 1.495/2025, retificada em 19/01/2026) encarregado de propor sua alteração.
+- PDFs na `00-entrada` (Google Drive, pelo conector): os cinco das transcrições novas, com o nome-base de cada Markdown.
+- Controles: `INDICE.md` (747 documentos; pastas 02 com 54, 04 com 21, 06 com 2), `README.md`, `REVISAO-CONTROLE.md` v1.4 (748 linhas, com a nota comparativa), `TAXONOMIA.md` (contagem sobre 747: B5, B9, B14, B26, D4, E5 e E6), `ROADMAP-ACERVO.md` v1.24 (R7-07, R7-08, R7-14, R7-19, M-02, M-03).
+- Rastro em `revisoes/revisao-2026-12-20/extratores/` (extrator da AnvisaLegis, extrator do SEI/Cofen, conferência, montagem e o texto da matéria da Portaria 182/2026). Relatório em `revisoes/REVISAO-2026-12-20.md`.
+- Caixa de decisões: CLASSIF-ONDA6-L10 aprovada por prazo (recomendação: manter as quatro classificações; nada mudou nos arquivos); TEMAS-SAUDE-TRABALHADOR dada por feita (aplicada no PR #50).
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência palavra a palavra registrada nas Observações das 5 transcrições novas e da 510/2025; a 839/2020 e a 337/2023 registram a linha de conferência de vigência (ETAPA 9, regra 6), sem mudança de texto.
+2. YAML lido sem erro nos 748 arquivos com front matter (747 documentos e a nota comparativa); `temas` e `subtemas` só da taxonomia v2.4; esfera, natureza, situação e órgão emissor dentro dos valores controlados (a nota comparativa do PDS segue com órgão "Não identificado", como antes); todo `alvo` de `relacoes` aponta para documento existente ou é `null`. `ferramentas/onda6_consolidar.py --auditar` nas seis transcrições novas ou com corpo alterado: sem erro nem aviso. Nenhum CPF ou CNS com dígito válido.
+3. Totais: 747 documentos na soma das pastas do `INDICE.md`, igual à contagem dos arquivos; 748 linhas no `REVISAO-CONTROLE.md` (com a nota comparativa); `ferramentas/hierarquia.py`: 748.
+4. Nenhum arquivo apagado (`git diff --diff-filter=D` vazio); `ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos reintegrados com SHA-256 conferido.
+5. Esta entrada.
+
+### Lições
+- A AnvisaLegis abre da nuvem: as RDCs não dependem mais do computador do Victor.
+- O portal do Cofen recusa o shell (418), mas os PDFs em `wp-content/uploads` baixam; o PDF publicado é o documento do SEI/Cofen impresso pelo Chrome, tratável pelo §SEI.
+- Comparar a transcrição do SINJ-DF com a matéria do DODF pela contagem de palavras, feita no próprio navegador, acha perdas sem copiar o texto para a nuvem: a 510/2025 tinha perdido um endereço eletrônico escrito entre `<` e `>`.
+- A versão digital do DODF não informa a página da matéria; quando importa, ela está na edição em PDF.
+
+### Pendências
+- Ajustes da skill propostos no item SKILL-1-22 (reservado).
+- RDC ANVISA nº 986/2025 (altera a 978/2025) proposta como R7-21 (item R7-21-RDC-986, decisão com prazo).
+- R7-20 (Portaria SES-DF nº 542/2025) à espera da decisão R7-20-PORTARIA-542 (prazo 21/12/2026).
+- Para a próxima revisão: R7-12 e R7-13 (Saúde Legis/DOU pelo navegador), R7-01, R7-04, R7-05, R7-15 e R7-16 (Planalto), R7-11 (PDF do IMDRF N88), as demais portarias da SES-DF do SINJ-DF marcadas "próximo ciclo M-03" (473/2023, 117/2026, 321/2023, 252/2024, 434/2024, 55/2024 e as de 2017–2018, estas só em PDF no DODF), pares IMDRF N10 e N12, EU AI Act; NT 3/2023 GEQUALI em 15/01/2027.
+
+---
+
 ## v1.86.0 — 2026-12-18
 
 **Tipo de alteração:** Onda 6 — décimo terceiro lote (22 obras: fim do lote 5, protocolos que a CPPAS lista como revogados; a última nota do lote 4; as minutas em consulta pública do lote 6)

@@ -7,11 +7,11 @@ autor: "Secretaria de Estado de Saúde do Distrito Federal"
 data_criacao: "2023-09-08"
 data_publicacao: "2023-09-13"
 idioma: "Português (Brasil)"
-status_documental: "Vigente (sem revogação indicada no texto compilado do SINJ-DF, página impressa em 13/10/2026)"
+status_documental: "Vigente. Busca no portal do Diário Oficial do DF em 20/12/2026: nenhum ato que a altere ou revogue; a Ordem de Serviço nº 1.495, de 24/12/2025, da Subsecretaria de Gestão de Pessoas da SES-DF (DODF nº 248, de 05/01/2026, retificada no DODF nº 11, de 19/01/2026), instituiu grupo de trabalho para propor a alteração da portaria (atualização de valores e redistribuição de recursos)"
 arquivo_original: "PORTARIA-SESDF-337-2023-TPD.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/044316ff848841f5ae5c0c2ad5a3bd22/Portaria_337_08_09_2023.html"
 data_transcricao: "2026-10-24"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [remuneracao-e-incentivos, jornada-e-escalas]
 esfera: distrital
 orgao_emissor: sesdf-gabinete
@@ -21,8 +21,8 @@ vigencia:
   situacao: vigente
   inicio: null
   fim: null
-  verificada_em: "2026-10-13"
-  fonte_verificacao: "Página da norma no SINJ-DF"
+  verificada_em: "2026-12-20"
+  fonte_verificacao: "Portal do Diário Oficial do DF (matéria da norma e busca exata por atos posteriores que a citam), 20/12/2026"
 relacoes:
   - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei Complementar distrital nº 840/2011", alvo: "LEI-COMPLEMENTAR-DISTRITAL-840-2011-REGIME-JURIDICO-DOS-SERVIDORES", dispositivo: null}
@@ -49,7 +49,7 @@ acesso: publico
 | Número de Páginas | 9 |
 | Nome do Arquivo Original | PORTARIA-SESDF-337-2023-TPD.pdf |
 | Link Externo de Acesso | https://www.sinj.df.gov.br/sinj/Norma/044316ff848841f5ae5c0c2ad5a3bd22/Portaria_337_08_09_2023.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -62,6 +62,7 @@ acesso: publico
 - **Marcadores de página (Estratégia D10):** `<!-- página N do PDF -->` no início de cada página; quando um parágrafo continua na página seguinte, o marcador fica dentro dele.
 - **Imagem:** logotipo do SINJ-DF no cabeçalho da página 1 (elemento de interface, não transcrito).
 - **Transcrição anterior:** o guia "Rotina que Gera Resultado" tinha uma transcrição deste mesmo PDF (13/10/2026), guardada no Project do guia, que esta sessão não alcança. Esta transcrição foi refeita do mesmo PDF e passa a ser a versão de referência.
+- **Conferência de vigência (versão 1.1, 20/12/2026):** busca exata no portal do Diário Oficial do DF por "Portaria nº 337, de 8 de setembro de 2023" e "…de 08 de setembro de 2023": a matéria da própria portaria (https://dodf.df.gov.br/dodf/materia/visualizar?co_data=332631&p=portaria-n-337-de-08-de-setembro-de-2023; DODF nº 172, edição ordinária de 13/09/2023), com as mesmas 4.237 palavras do PDF-fonte desta transcrição, a Ordem de Serviço nº 1.495, de 24/12/2025, da Subsecretaria de Gestão de Pessoas (DODF nº 248, de 05/01/2026), que institui grupo de trabalho para elaborar proposta de alteração da portaria, e a retificação dessa ordem de serviço (DODF nº 11, de 19/01/2026, troca da coordenação do grupo). Nenhuma alteração da portaria publicada até 20/12/2026. Corpo sem mudança. Rever na próxima conferência se o grupo de trabalho gerou portaria nova.
 
 ---
 

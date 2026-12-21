@@ -7,11 +7,11 @@ autor: "Secretaria de Estado de Saúde do Distrito Federal"
 data_criacao: "2020-10-27"
 data_publicacao: "2020-11-04"
 idioma: "Português (Brasil)"
-status_documental: "Vigente (sem revogação indicada no texto compilado do SINJ-DF, página impressa em 13/10/2026)"
+status_documental: "Vigente (ato revogador de efeito exaurido; nenhum ato posterior o altera ou revoga). Busca no portal do Diário Oficial do DF em 20/12/2026: só a própria matéria (DODF nº 208, de 04/11/2020) e a página da edição em PDF"
 arquivo_original: "PORTARIA-SESDF-839-2020-REVOGA-PORTARIA-570-2020.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/ebe5173f031e44049a5f679030cc8608/ses_prt_839_2020.html#art1"
 data_transcricao: "2026-10-24"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [transferencias-e-capacidade, regulacao-do-acesso]
 subtemas: [politica-e-organizacao-da-regulacao, transferencias-inter-hospitalares]
 esfera: distrital
@@ -20,10 +20,10 @@ especie: portaria
 natureza: normativa
 vigencia:
   situacao: vigente
-  inicio: null
+  inicio: "2020-11-04"
   fim: null
-  verificada_em: "2026-10-13"
-  fonte_verificacao: "Página da norma no SINJ-DF"
+  verificada_em: "2026-12-20"
+  fonte_verificacao: "Portal do Diário Oficial do DF (matéria da norma e busca exata por atos posteriores que a citam), 20/12/2026"
 relacoes:
   - {tipo: revoga, referencia: "Portaria SES-DF nº 570/2020", alvo: "PORTARIA-SESDF-570-2020-TRANSFERENCIAS-INTER-HOSPITALARES", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
@@ -47,7 +47,7 @@ acesso: publico
 | Número de Páginas | 1 |
 | Nome do Arquivo Original | PORTARIA-SESDF-839-2020-REVOGA-PORTARIA-570-2020.pdf |
 | Link Externo de Acesso | https://www.sinj.df.gov.br/sinj/Norma/ebe5173f031e44049a5f679030cc8608/ses_prt_839_2020.html#art1 |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -58,6 +58,7 @@ acesso: publico
 - **Método (skill de transcrição, §SINJ):** `get_text("rawdict")` caractere a caractere; parágrafos reconstruídos pelo espaçamento vertical entre linhas; parágrafo que continua na página seguinte unido ao anterior quando este não termina em pontuação final e o novo começa por minúscula ou "(" (regra 7); hífen no fim da linha é hífen real e foi mantido (regra 3). Rodapé de impressão (data e hora, nome curto da norma, URL e numeração n/N) removido.
 - **Imagem:** logotipo do SINJ-DF no cabeçalho da página 1 (elemento de interface, não transcrito).
 - **Transcrição anterior:** o guia "Rotina que Gera Resultado" tinha uma transcrição deste mesmo PDF (13/10/2026), guardada no Project do guia, que esta sessão não alcança. Esta transcrição foi refeita do mesmo PDF e passa a ser a versão de referência.
+- **Conferência de vigência e de texto (versão 1.1, 20/12/2026):** busca exata no portal do Diário Oficial do DF por "Portaria nº 839, de 27 de outubro de 2020": só a matéria da própria portaria (https://dodf.df.gov.br/dodf/materia/visualizar?co_data=46221&p=portaria-n-839-de-27-de-outubro-de-2020; DODF nº 208, edição ordinária de 04/11/2020) e a edição em PDF; nenhum ato que a altere ou revogue. O texto da matéria, lido no navegador do aplicativo Claude no computador do Victor, tem as mesmas 98 palavras desta transcrição, sem nenhuma faltando ou sobrando. `vigencia.inicio` preenchido com a data de publicação (art. 2º). Corpo sem mudança.
 
 ---
 
