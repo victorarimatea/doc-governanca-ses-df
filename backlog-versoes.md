@@ -2,6 +2,36 @@
 
 ---
 
+## v1.88.0 — 2026-12-21
+
+**Tipo de alteração:** Transcrição — obras finais da Onda 6 (referências da CPPAS do grupo PX e memorandos circulares)
+**Autorizado por:** `AUTONOMIA.md` §1 (transcrição nova com conferência palavra a palavra); decisão D074 (item PASTA-PX-ONDA6 da caixa de decisões, aprovado pelo Victor em 21/12/2026: portarias em `02-legislacao-distrital`, passo a passo, roteiros e modelos em `08-documentos-tecnicos`, memorandos em `11-atos-ordinatorios`); pedido do Victor na conversa de 21/12/2026 ("Pode começar a transcrição das 14 obras da onda 6")
+**Status:** ativo
+**Exposição de motivos:** as 14 obras que restavam na fila da Onda 6 não cabiam no lote noturno (o consolidador só grava na pasta 10) e esperavam a decisão de pasta. Com a D074, foram transcritas numa conversa (sessão S020), com os PDFs do ramo `entrada` (SHA-256 conferidos com o manifesto). Uma delas, o R6-0011, ficou de fora: o arquivo publicado como "Modelo editável — Protocolo Assistencial (set/2025)" é a minuta preenchida de um protocolo de cirurgia endoscópica da coluna vertebral (DUAEC), não um modelo em branco; a decisão foi para a caixa (MODELO-R6-0011-ONDA6).
+
+### Alterações
+- Novas (v1.0, skill v1.22), 13 documentos:
+  - `02-legislacao-distrital/`: Portaria SES-DF de 28/08/2007, sem número, que institui a CPPAS (R6-0001; fac-símile do DODF nº 169, Seção II, pelo §DODF; arts. 3º a 7º revogados, `parcialmente-revogada`; 807 palavras) e Portaria SES-DF nº 269/2023, Regimento Interno da CPPAS (R6-0002; DODF nº 149, pp. 9–10; 2.741 palavras, diferença zero; busca de alterações no DODF pendente).
+  - `08-documentos-tecnicos/` (`natureza: gestao`, `sem-vigencia-normativa`): passo a passo de submissão (R6-0003), roteiros de protocolo assistencial (R6-0004), de uso de tecnologia (R6-0005), de acesso (R6-0006) e de manuais (R6-0007, com o Fluxograma da CPPAS, R6-0008, em anexo: diagrama BPMN recortado em 400 dpi e transcrito pelo §FLUXO, 51 elementos), roteiro de indicadores (R6-0009) e os modelos editáveis .docx de protocolo assistencial e de uso de tecnologia (R6-0010; R6-0012 é o mesmo arquivo), de regulação para acesso (R6-0014) e de manual assistencial (R6-0015), cada um com o PDF gerado pelo LibreOffice.
+  - `11-atos-ordinatorios/`: Memorando Circular nº 14/2024 - GEVITHA, alerta epidemiológico da hepatite A (R6-0664; o manifesto citava também uma nota técnica, que não está no PDF), e Memorando Circular nº 14/2026 - GIASS, com a Nota Informativa nº 4/2026 sobre a notificação de anomalias congênitas, o Quadro 1 da CID-10, os dois fluxogramas e o formulário de notificação tardia (R6-0805).
+- Imagens: 14 arquivos novos em `assets/` (2,3 MB): as capturas da Central de Serviços dos quatro roteiros, o Fluxograma da CPPAS, os 4 gráficos da hepatite A e as figuras, os fluxos e o formulário do R6-0805.
+- PDFs na `00-entrada` (cópia a fazer pelo computador do Victor): um por Markdown, com o nome-base; para o R6-0001, a edição `DODF-GDF-169-2007-SECAO2-2007-08-31.pdf` (subpasta `diarios-oficiais`); para os modelos, o .docx original e o PDF gerado.
+- Controles: `INDICE.md` (760 documentos; pastas 02 com 56, 08 com 12, 11 com 3), `README.md`, `REVISAO-CONTROLE.md` (761 linhas, com a nota comparativa), `TAXONOMIA.md` (contagem sobre 760: A2, A3, B5, B6, B20, B26, C1 e F5), `ROADMAP-ACERVO.md` v1.25 (R6-02), `revisoes/ONDA-6-MANIFESTO.tsv` (coluna `transcricao` das 14 linhas, R6-0008 apontando o roteiro de manuais; R6-0011 segue `pendente`).
+- Rastro em `revisoes/onda6-lotes/2026-12-21/` (rotinas de reflow do DODF, conferência e montagem).
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência palavra a palavra registrada nas Observações dos 13 documentos (diferenças só nos rodapés retirados, na hifenização desfeita do DODF de 2007, nos cabeçalhos editoriais D3 e nos títulos editoriais de anexo).
+2. YAML lido sem erro nos 13 arquivos; `temas` só da taxonomia v2.4; esfera, natureza, espécie, situação e órgão emissor dentro dos valores controlados; todo `alvo` de `relacoes` aponta para documento existente ou é `null`. `ferramentas/onda6_consolidar.py --auditar`: 13 arquivos sem erro nem aviso.
+3. Totais: 760 documentos na soma das pastas do `INDICE.md`, igual à contagem dos arquivos; 761 linhas no `REVISAO-CONTROLE.md`; `ferramentas/hierarquia.py`: 761.
+4. Nenhum arquivo apagado (`git diff --diff-filter=D` vazio).
+5. Esta entrada.
+
+### Lições
+- O DODF de 2007 tem hifenização tipográfica (desfeita); o de 2023 tem hífen real no fim da linha ("técnicos-normativos"), mantido. Vale olhar cada edição antes de escolher.
+- Um "modelo editável" publicado pode ser outra coisa: abrir o .docx antes de classificar.
+
+---
+
 ## v1.87.0 — 2026-12-20
 
 **Tipo de alteração:** Revisão semanal (Trilha M, M-02 e M-03) — cinco transcrições da Onda 7 e três portarias da SES-DF conferidas pelo Diário Oficial do DF

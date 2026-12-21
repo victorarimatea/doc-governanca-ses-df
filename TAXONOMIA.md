@@ -8,13 +8,13 @@
 
 ## Temas e distribuição do acervo
 
-6 eixos e 56 temas. Contagem em 20/12/2026 sobre os 747 arquivos do acervo, depois da revisão semanal de 20/12/2026 (v1.87.0) (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
+6 eixos e 56 temas. Contagem em 21/12/2026 sobre os 760 arquivos do acervo, depois das 13 obras finais da Onda 6 (v1.88.0) (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
 
 | Código | Tema | Slug | O que reúne | Tema principal | Total |
 |---|---|---|---|---|---|
 | A1 | Organização do SUS | `organizacao-do-sus` | Regras gerais do SUS, articulação interfederativa, participação social e normas consolidadas | 14 | 18 |
-| A2 | Estrutura da SES-DF | `estrutura-da-ses-df` | Regimento, colegiados, redes e órgãos instituídos na SES-DF | 6 | 14 |
-| A3 | Planejamento em saúde | `planejamento-em-saude` | PDS, PAS, PPA e demais instrumentos de planejamento e seus colegiados | 8 | 20 |
+| A2 | Estrutura da SES-DF | `estrutura-da-ses-df` | Regimento, colegiados, redes e órgãos instituídos na SES-DF | 17 | 25 |
+| A3 | Planejamento em saúde | `planejamento-em-saude` | PDS, PAS, PPA e demais instrumentos de planejamento e seus colegiados | 8 | 21 |
 | A4 | Financiamento e descentralização | `financiamento-e-descentralizacao` | Repasse e execução descentralizada de recursos, incentivos financeiros e tabela SUS | 5 | 14 |
 | A5 | Carteira de serviços | `carteira-de-servicos` | RENASES e definição das ações e serviços ofertados | 4 | 15 |
 | A6 | Contratualização e parcerias | `contratualizacao-e-parcerias` | Licitações, contratos de gestão, convênios e parceiros que executam serviços | 11 | 16 |
@@ -23,8 +23,8 @@
 | B2 | Urgência e emergência | `urgencia-e-emergencia` | Portas de urgência, componente hospitalar da RUE, atendimento pré-hospitalar, unidades de pronto atendimento e funcionamento dos prontos-socorros | 26 | 58 |
 | B3 | Saúde mental | `saude-mental` | Fluxos e serviços da atenção psicossocial | 17 | 27 |
 | B4 | Assistência farmacêutica | `assistencia-farmaceutica` | Fornecimento, dispensação e controle de medicamentos | 33 | 124 |
-| B5 | Vigilância em saúde | `vigilancia-em-saude` | Notificação compulsória e vigilância epidemiológica e sanitária | 23 | 105 |
-| B6 | Atenção materna e infantil | `atencao-materna-e-infantil` | Gestação (pré-natal e intercorrências), parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano | 29 | 68 |
+| B5 | Vigilância em saúde | `vigilancia-em-saude` | Notificação compulsória e vigilância epidemiológica e sanitária | 24 | 107 |
+| B6 | Atenção materna e infantil | `atencao-materna-e-infantil` | Gestação (pré-natal e intercorrências), parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano | 29 | 69 |
 | B7 | Terapia intensiva | `terapia-intensiva` | Unidades de terapia intensiva adulto, pediátrica e neonatal (admissão, alta, funcionamento e cuidado intensivo) | 7 | 24 |
 | B8 | Cuidados paliativos | `cuidados-paliativos` | Cuidados paliativos, terminalidade, diretivas antecipadas de vontade e controle de sintomas | 7 | 10 |
 | B9 | Atenção domiciliar | `atencao-domiciliar` | Serviço de atenção domiciliar, desospitalização e cuidado no domicílio | 8 | 19 |
@@ -38,19 +38,19 @@
 | B17 | Atenção ambulatorial especializada | `atencao-ambulatorial-especializada` | Ambulatórios e centros de especialidades, consultas e procedimentos ambulatoriais especializados e critérios de encaminhamento da APS à atenção secundária (o processo regulatório fica em C1) | 2 | 155 |
 | B18 | Cuidado perioperatório | `cuidado-perioperatorio` | Anestesia, cirurgia segura e cuidados pré, intra e pós-operatórios | 4 | 8 |
 | B19 | Saúde prisional | `saude-prisional` | Atenção à saúde das pessoas privadas de liberdade no sistema prisional | 12 | 20 |
-| B20 | IST, HIV e hepatites virais | `ist-hiv-e-hepatites-virais` | Prevenção (PrEP e PEP), diagnóstico, tratamento, assistência e notificação das infecções sexualmente transmissíveis, do HIV e das hepatites virais | 29 | 42 |
+| B20 | IST, HIV e hepatites virais | `ist-hiv-e-hepatites-virais` | Prevenção (PrEP e PEP), diagnóstico, tratamento, assistência e notificação das infecções sexualmente transmissíveis, do HIV e das hepatites virais | 30 | 43 |
 | B21 | Doenças crônicas não transmissíveis | `doencas-cronicas-nao-transmissiveis` | Diabetes, obesidade, doenças cardiovasculares e renais crônicas, doenças respiratórias crônicas e suas complicações | 12 | 37 |
 | B22 | Saúde da mulher | `saude-da-mulher` | Ginecologia, saúde reprodutiva, reprodução assistida e rastreamento ginecológico; gestação e parto ficam em B6 | 6 | 22 |
 | B23 | Saúde da pessoa idosa | `saude-da-pessoa-idosa` | Atenção à pessoa idosa, avaliação geriátrica e funcional e acesso à geriatria | 3 | 12 |
 | B24 | Hematologia e hemoterapia | `hematologia-e-hemoterapia` | Doenças do sangue, hemoterapia, transfusão de hemocomponentes e serviços de sangue | 4 | 14 |
 | B25 | Saúde do homem | `saude-do-homem` | Atenção à saúde do homem, andrologia, hipogonadismo, disfunção sexual masculina e doenças da próstata (o câncer de próstata tem B10 como tema principal) | 2 | 4 |
-| B26 | Doenças infecciosas e transmissíveis | `doencas-infecciosas-e-transmissiveis` | Tuberculose, arboviroses e demais doenças infecciosas e transmissíveis, infecções relacionadas à assistência, uso de antimicrobianos e antifúngicos e resistência antimicrobiana; IST, HIV e hepatites virais ficam em B20 | 37 | 92 |
+| B26 | Doenças infecciosas e transmissíveis | `doencas-infecciosas-e-transmissiveis` | Tuberculose, arboviroses e demais doenças infecciosas e transmissíveis, infecções relacionadas à assistência, uso de antimicrobianos e antifúngicos e resistência antimicrobiana; IST, HIV e hepatites virais ficam em B20 | 37 | 93 |
 | B27 | Saúde da pessoa com deficiência | `saude-da-pessoa-com-deficiencia` | Cuidado à pessoa com deficiência física, auditiva, visual, intelectual ou múltipla: reabilitação nos CER, órteses, próteses e meios auxiliares de locomoção, odontologia e cuidados específicos | 4 | 8 |
 | B28 | Neurologia | `neurologia` | Doenças neurológicas do adulto e da criança (epilepsia, cefaleias, doenças neuromusculares e degenerativas) e acesso à neurologia; AVC agudo fica em B2 | 1 | 5 |
 | B29 | Cuidados com a pele e feridas | `cuidados-com-a-pele-e-feridas` | Prevenção e tratamento de lesões de pele e feridas: lesão por pressão, lesões complexas e pé diabético, curativos e coberturas | 4 | 9 |
 | B30 | Imunização e vacinação | `imunizacao-e-vacinacao` | Vacinas, calendário e estratégias de vacinação, salas e serviços de vacinação; a vigilância das doenças fica em B5 | 8 | 14 |
 | B31 | Saúde do trabalhador | `saude-do-trabalhador` | Saúde e segurança dos trabalhadores, inclusive os da saúde: vigilância em saúde do trabalhador, acidentes de trabalho, exposição a riscos biológicos, equipamentos de proteção individual, afastamento e retorno ao trabalho e enfermagem do trabalho | 5 | 5 |
-| C1 | Regulação do acesso | `regulacao-do-acesso` | Política e operação da regulação de consultas, exames e leitos | 149 | 202 |
+| C1 | Regulação do acesso | `regulacao-do-acesso` | Política e operação da regulação de consultas, exames e leitos | 149 | 203 |
 | C2 | Classificação de risco | `classificacao-de-risco` | Acolhimento e classificação de risco nas portas de entrada | 3 | 13 |
 | C3 | Transferências e capacidade | `transferencias-e-capacidade` | Transferências inter-hospitalares, giro de leitos, escalonamento operacional e centros de comando | 17 | 38 |
 | D1 | Jornada e escalas | `jornada-e-escalas` | Regime jurídico dos servidores, horários, escalas de serviço, frequência e dimensionamento de equipes | 3 | 11 |
@@ -67,7 +67,7 @@
 | F2 | Estratégia de saúde digital | `estrategia-de-saude-digital` | Estratégias, programas e índices de maturidade em saúde digital | 6 | 10 |
 | F3 | Proteção de dados e acesso à informação | `protecao-de-dados-e-acesso-a-informacao` | LGPD, ANPD, governança de dados de saúde e transparência | 9 | 14 |
 | F4 | IA e software médico | `ia-e-software-medico` | Inteligência artificial e software como dispositivo médico | 11 | 11 |
-| F5 | Cadastros e sistemas de informação | `cadastros-e-sistemas-de-informacao` | CNES, cadastros nacionais e sistemas de informação da rede | 8 | 42 |
+| F5 | Cadastros e sistemas de informação | `cadastros-e-sistemas-de-informacao` | CNES, cadastros nacionais e sistemas de informação da rede | 8 | 43 |
 
 ## Subtemas
 
@@ -154,3 +154,4 @@ Os nove temas propostos nos lotes noturnos da Onda 6 de 01, 02 e 03/12/2026 com 
 | v2.4 (contagem) | 2026-12-17 | Distribuição recontada depois do lote da Onda 6 de 17/12/2026 (v1.85.0), sobre 720 documentos (40 novos): A7 de 6 a 7 como tema principal e de 26 a 27 no total; B1 de 111 a 115 no total; B4 de 32 a 33 como tema principal e de 111 a 118 no total; B5 de 15 a 22 como tema principal e de 86 a 103 no total; B6 de 54 a 65 no total; B7 de 22 a 23 no total; B12 de 8 a 11 como tema principal e de 47 a 53 no total; B13 de 32 a 33 no total; B14 de 32 a 35 no total; B16 de 32 a 33 como tema principal e de 98 a 104 no total; B17 de 145 a 146 no total; B18 de 7 a 8 no total; B19 de 8 a 12 como tema principal e de 15 a 19 no total; B20 de 13 a 28 como tema principal e de 23 a 39 no total; B21 de 33 a 34 no total; B26 de 33 a 36 como tema principal e de 82 a 91 no total; B28 de 4 a 5 no total; B30 de 13 a 14 no total; B31 de 4 a 5 como tema principal e de 4 a 5 no total; C1 de 147 a 148 como tema principal e de 198 a 199 no total; E2 de 7 a 13 no total; E4 de 17 a 18 como tema principal e de 37 a 39 no total; F5 de 6 a 8 como tema principal e de 29 a 41 no total; subtema C1.2 de 138 a 139. Proposta nova: "Doação e transplante de órgãos e tecidos" (R6-0777), levada à caixa no item TEMAS-ONDA6-L12 (reservado) |
 | v2.4 (contagem) | 2026-12-18 | Distribuição recontada depois do lote da Onda 6 de 18/12/2026 (v1.86.0), sobre 742 documentos (22 novos: edições anteriores de protocolos que a CPPAS lista como revogados, minutas em consulta pública e uma nota técnica): A7 de 27 a 28 no total; B1 de 115 a 118 no total; B2 de 25 a 26 como tema principal e de 55 a 58 no total; B3 de 16 a 17 como tema principal e de 25 a 27 no total; B4 de 118 a 124 no total; B5 de 22 a 23 como tema principal e de 103 a 104 no total; B6 de 26 a 29 como tema principal e de 65 a 68 no total; B7 de 23 a 24 no total; B10 de 41 a 42 no total; B11 de 22 a 30 como tema principal e de 41 a 50 no total; B12 de 53 a 56 no total; B13 de 33 a 34 no total; B14 de 35 a 36 no total; B16 de 33 a 34 como tema principal e de 104 a 112 no total; B17 de 146 a 155 no total; B19 de 19 a 20 no total; B20 de 28 a 29 como tema principal e de 39 a 42 no total; B21 de 9 a 12 como tema principal e de 34 a 37 no total; B23 de 2 a 3 como tema principal e de 11 a 12 no total; B24 de 13 a 14 no total; B29 de 3 a 4 como tema principal e de 7 a 9 no total; C1 de 148 a 149 como tema principal e de 199 a 202 no total; C2 de 12 a 13 no total; C3 de 37 a 38 no total; E4 de 39 a 40 no total; F5 de 41 a 42 no total; subtemas B2.3 de 6 a 7, B2.4 de 26 a 28, C1.2 de 139 a 141, C1.4 de 21 a 22, C3.1 de 17 a 18. Proposta nova: "Serviço social" (R6-0259), levada à caixa no item TEMAS-ONDA6-L13 (reservado) |
 | v2.4 (contagem) | 2026-12-20 | Distribuição recontada depois da revisão semanal de 20/12/2026 (v1.87.0), sobre 747 documentos (5 novos da Onda 7: RDC ANVISA 978/2025, 1.043/2026 e 503/2021, Portaria SES-DF 182/2026 e Resolução Cofen 766/2024): B5 de 104 a 105 no total; B9 de 7 a 8 como tema principal e de 18 a 19 no total; B14 de 2 a 4 como tema principal e de 36 a 38 no total; B26 de 36 a 37 como tema principal e de 91 a 92 no total; D4 de 25 a 26 no total; E5 de 18 a 21 no total; E6 de 11 a 12 como tema principal e de 17 a 18 no total. Sem tema novo nem proposta nova |
+| v2.4 (contagem) | 2026-12-21 | Distribuição recontada depois das 13 obras finais da Onda 6 (v1.88.0), sobre 760 documentos: 2 portarias da CPPAS e 9 instrumentos da CPPAS (passo a passo, roteiros e modelos) com `estrutura-da-ses-df` (A2) como tema principal, o roteiro de indicadores também em A3 e o modelo de protocolo de regulação em C1; memorando da hepatite A em B20, B5 e B26; memorando das anomalias congênitas em B5, B6 e F5. Nenhum tema novo |

@@ -39,16 +39,16 @@ governanca-ses-df/
 ├── assets/                            Imagens com informação dos documentos, uma pasta por id_documento (critério de guarda da Trilha I)
 ├── revisoes/                          Relatórios da Trilha M: busca temática mensal e revisão semanal
 ├── 01-legislacao-federal/             Leis e decretos federais (25 documentos)
-├── 02-legislacao-distrital/           Legislação e portarias distritais (54 documentos)
+├── 02-legislacao-distrital/           Legislação e portarias distritais (56 documentos)
 ├── 03-portarias-ministeriais/         Portarias GM/MS e SAES/MS, portarias de consolidação e resoluções da CIT e do CNS (28 documentos; 7 divididos em 31 partes)
 ├── 03-resolucoes-cfm/                 Resoluções CFM (27 documentos)
 ├── 04-resolucoes-anvisa/              Resoluções ANVISA/RDC (21 documentos)
 ├── 05-referencias-internacionais/     Referências internacionais bilíngues EN+PT (14 documentos)
 ├── 06-resolucoes-conselhos-profissionais/  Resoluções de conselhos profissionais além do CFM — Cofen e outros (2 documentos)
 ├── 07-instrumentos-planejamento/      Instrumentos de planejamento estratégico-orçamentário (4 documentos + 1 nota comparativa)
-├── 08-documentos-tecnicos/            Documentos técnicos e de pauta, não normativos (3 documentos)
+├── 08-documentos-tecnicos/            Documentos técnicos e de pauta, não normativos, e instrumentos da CPPAS (12 documentos)
 ├── 10-protocolos-e-notas-tecnicas/    Protocolos, manuais e notas técnicas da SES-DF — Onda 6 (560 documentos)
-├── 11-atos-ordinatorios/             Memorandos circulares e circulares de circulação ampla da SES-DF (camada F, D053; 1 documento)
+├── 11-atos-ordinatorios/             Memorandos circulares e circulares de circulação ampla da SES-DF (camada F, D053; 3 documentos)
 └── 09-artigos/                        Artigos e literatura técnica por tema; transcrição integral EN+PT ou ficha de leitura, conforme a licença
     └── metodologias-de-gestao/        Huddles escalonados, centros de comando e coordenação de capacidade (0 documentos)
 ```
