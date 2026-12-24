@@ -2,6 +2,35 @@
 
 ---
 
+## v1.89.0 — 2026-12-24
+
+**Tipo de alteração:** Planejamento — Onda 9 (leis federais da saúde pública): busca, manifesto e ferramentas do lote noturno
+**Autorizado por:** pedido do Victor na conversa de 24/12/2026 ("Faça uma lista completa, elenque por prioridade e nós vamos preparar agora uma nova onda para entrar todas as noites"); `AUTONOMIA.md` §1 (atualização do roteiro e do backlog)
+**Status:** ativo
+**Exposição de motivos:** a camada 1 (leis federais) tinha 25 documentos, quase todos da organização do SUS e de saúde digital. Faltavam as leis da vigilância sanitária, dos transplantes, do sangue, das profissões de saúde da rede, dos estatutos de direitos e as leis novas de 2025 e 2026. A Onda 6 terminou (571 de 621 obras; resta o R6-0011, em decisão), e o lote noturno fica livre para a nova onda.
+
+### Alterações
+- `revisoes/BUSCA-LEIS-FEDERAIS-2026-12-24.md`: método (28.531 normas do Senado, 3.801 pela ementa, regras de exclusão, leis transversais, conferência no Planalto), critério de prioridade, lista por prioridade e por grupo, decisões e achados.
+- `revisoes/ONDA-9-MANIFESTO.tsv`: 149 leis (R9-001 a R9-149; prioridade 1: 35, 2: 64, 3: 50), com ementa do Senado, temas, motivo, recorte (CLT, Código Penal, Lei 8.213/1991, LEP e Sinase), endereço do Planalto, palavras da página e arquivo previsto. Os seis decretos-leis ficam `aguarda-decisao: ESPECIE-DECRETO-LEI-ONDA9`.
+- `ferramentas/onda9_planalto.py` (novo): baixa a página do Planalto pelo Chromium, gera o PDF pelo WeasyPrint com a folha do §HTML, converte o HTML em Markdown (D9, D11, tabelas, quadro de topo e controles fora) e confere palavra a palavra (hífen de fim de linha do PDF unido; ordinal riscado `2~~º~~` contado como uma palavra; texto alternativo do brasão fora; aviso quando a diferença é só de ordem). Validação: Leis 6.259/1975, 10.216/2001 e 14.510/2022 do acervo com diferença zero e o mesmo texto publicado (o conversor reúne "Título II / Do Programa Nacional de Imunizações" pela D11 e mantém as aspas da Lei 14.510, que a transcrição antiga perdeu); Leis 8.069/1990 e LC 101/2000 e DL 938/1969 com diferença zero; Lei 9.782/1999 com as mesmas 14.224 palavras, 28 em outra ordem nas tabelas.
+- `ferramentas/onda9_fila.py` e `ferramentas/onda9_consolidar.py` (novos; o consolidador reaproveita as checagens do `onda6_consolidar.py` e grava na seção 01 do `INDICE.md` e do `REVISAO-CONTROLE.md`). Testados numa cópia do repositório com um documento fictício (fila, aprovação, manifesto, índice, controle e README).
+- `ferramentas/ONDA9-INSTRUCOES-AGENTE.md` (novo): instruções dos agentes do lote noturno.
+- `ROADMAP-ACERVO.md` v1.26: seção da Onda 9 (R9-01 a R9-04); R5-04, R5-09, R7-01, R7-04, R7-05, R7-15 e R7-16 transferidas para a fila noturna (R9-001 a R9-007).
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Sem transcrição nova nesta versão.
+2. Sem front matter novo; os temas do manifesto são todos slugs de `taxonomia-temas.yml` v2.4 (conferido por script).
+3. Totais do `INDICE.md` e do `REVISAO-CONTROLE.md` sem mudança (760 documentos; 761 linhas).
+4. Nenhum arquivo apagado.
+5. Esta entrada.
+
+### Pendências
+- Decisão reservada ESPECIE-DECRETO-LEI-ONDA9 (caixa de decisões): `decreto-lei` na lista de `especie` da skill e na camada B do `hierarquia.yml`.
+- `01-legislacao-federal/LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.md`, linha 1659: ligadura "ﬁ" reprovada por `onda9_consolidar.py --auditar` (revisão semanal).
+- Onda 10: busca das leis distritais da saúde (pedido do Victor de 24/12/2026).
+
+---
+
 ## v1.88.0 — 2026-12-21
 
 **Tipo de alteração:** Transcrição — obras finais da Onda 6 (referências da CPPAS do grupo PX e memorandos circulares)

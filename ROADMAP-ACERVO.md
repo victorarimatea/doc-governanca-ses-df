@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v1.25 — 2026-12-21
+**Versão:** v1.26 — 2026-12-24
 **Mantenedor:** victorarimatea
 
 ---
@@ -143,12 +143,12 @@ Candidatos do 1º ciclo da busca temática (`revisoes/BUSCA-TEMATICA-2026-11-29.
 | R5-01 | Portaria GM/MS nº 12.301/2026 — Política Nacional de Informação e Saúde Digital | 2 | F2, F5, F3 | Política nova; consolida RNDS e CPF | `03-portarias-ministeriais/PORTARIA-GMMS-12301-2026-POLITICA-NACIONAL-DE-INFORMACAO-E-SAUDE-DIGITAL.md` | Aprovada |
 | R5-02 | Portaria GM/MS nº 11.527/2026 — Política Nacional de Qualidade e Segurança do Paciente | 2 | E4 | E4 só tem RDCs | `03-portarias-ministeriais/PORTARIA-GMMS-11527-2026-POLITICA-NACIONAL-DE-QUALIDADE-E-SEGURANCA-DO-PACIENTE.md` | Aprovada |
 | R5-03 | Decreto federal nº 12.560/2025 — RNDS e Plataformas SUS Digital | 1 | F5, F2 | Base legal da RNDS | `01-legislacao-federal/DECRETO-FEDERAL-12560-2025-RNDS.md` | Aprovada |
-| R5-04 | Lei nº 15.233/2025 — Programa Agora Tem Especialistas | 1 | B1, C1, A4 | Base legal do programa | `01-legislacao-federal/LEI-FEDERAL-15233-2025-AGORA-TEM-ESPECIALISTAS.md` | Aprovada |
+| R5-04 | Lei nº 15.233/2025 — Programa Agora Tem Especialistas | 1 | B1, C1, A4 | Base legal do programa | `01-legislacao-federal/LEI-FEDERAL-15233-2025-AGORA-TEM-ESPECIALISTAS.md` | Aprovada; transferida em 24/12/2026 para a fila noturna da Onda 9 (R9-006) |
 | R5-05 | Portaria GM/MS nº 7.266/2025 — Programa Agora Tem Especialistas | 2 | B1, C1, A4 | Regulamento do programa | `03-portarias-ministeriais/PORTARIA-GMMS-7266-2025-AGORA-TEM-ESPECIALISTAS.md` | Aprovada |
 | R5-06 | Portaria GM/MS nº 11.952/2026 — Modelo de Informação do Conjunto Mínimo de Dados | 2 | F5 | Modelo de dados da RNDS | `03-portarias-ministeriais/PORTARIA-GMMS-11952-2026-CONJUNTO-MINIMO-DE-DADOS.md` | Aprovada; conferir antes se a PRC 1 compilada já traz |
 | R5-07 | Resolução CFM nº 2.471/2026 — sedação em regime ambulatorial | 3 | E5, E4 | Requisitos de infraestrutura e segurança | `03-resolucoes-cfm/RESOLUCAO-CFM-2471-2026-SEDACAO-AMBULATORIAL.md` | Aprovada |
 | R5-08 | Resolução CFM nº 2.473/2026 — Comissões de Ética Médica | 3 | D4, A2 | Funcionamento das comissões nos hospitais | `03-resolucoes-cfm/RESOLUCAO-CFM-2473-2026-COMISSOES-DE-ETICA-MEDICA.md` | Aprovada |
-| R5-09 | Lei nº 15.352/2026 — ANPD como agência reguladora | 1 | F3 | Arranjo institucional da LGPD | `01-legislacao-federal/LEI-FEDERAL-15352-2026-ANPD-AGENCIA-REGULADORA.md` | Aprovada |
+| R5-09 | Lei nº 15.352/2026 — ANPD como agência reguladora | 1 | F3 | Arranjo institucional da LGPD | `01-legislacao-federal/LEI-FEDERAL-15352-2026-ANPD-AGENCIA-REGULADORA.md` | Aprovada; transferida em 24/12/2026 para a fila noturna da Onda 9 (R9-007) |
 | R5-10 | Resolução CFM nº 2.472/2026 — especialidades e áreas de atuação | 3 | D3, D4 | Base para escalas e residência | `03-resolucoes-cfm/RESOLUCAO-CFM-2472-2026-ESPECIALIDADES-MEDICAS.md` | Aprovada |
 | R5-11 | IMDRF/SaMD WG/N90 FINAL:2026 — planos predeterminados de mudança (par EN/PT) | 4 | F4 | Complementa o N81 | `05-referencias-internacionais/IMDRF-SAMD-PCCP-2026-EN.md` e `-PT.md` | Transcrita em 29/11/2026, na revisão semanal (par EN/PT; PDF salvo pelo Victor, `IMDRF-SAMD-PCCP-2026.pdf`, 19 páginas) |
 | R5-12 | IMDRF/SaMD WG/N81 FINAL:2025 — caracterização de software médico e risco específico (par EN/PT) | 4 | F4 | Complementa o N12 | `05-referencias-internacionais/IMDRF-SAMD-SOFTWARE-SPECIFIC-RISK-2025-EN.md` e `-PT.md` | PDF recebido do Victor em 29/11/2026 (47 páginas, 16.161 palavras), guardado na `00-entrada` |
@@ -179,11 +179,11 @@ Candidatos de prioridade alta do 2º ciclo da busca temática (`revisoes/BUSCA-T
 
 | ID | Norma | Camada | Temas | Por que entra | Arquivo previsto | Situação |
 |---|---|---|---|---|---|---|
-| R7-01 | Lei nº 15.378/2026 — Estatuto dos Direitos do Paciente | 1 | A7, E4, E1 | Direitos do paciente no SUS e no setor privado; A7 só tem a Lei 13.460/2017 na camada 1 | `01-legislacao-federal/LEI-FEDERAL-15378-2026-ESTATUTO-DOS-DIREITOS-DO-PACIENTE.md` | Aprovada (AUTONOMIA.md) |
+| R7-01 | Lei nº 15.378/2026 — Estatuto dos Direitos do Paciente | 1 | A7, E4, E1 | Direitos do paciente no SUS e no setor privado; A7 só tem a Lei 13.460/2017 na camada 1 | `01-legislacao-federal/LEI-FEDERAL-15378-2026-ESTATUTO-DOS-DIREITOS-DO-PACIENTE.md` | Aprovada (AUTONOMIA.md); transferida em 24/12/2026 para a fila noturna da Onda 9 (R9-005) |
 | R7-02 | Resolução CFM nº 2.171/2017 — Comissões de Revisão de Óbito | 4 | E4, B1, B2 | Norma-base da R7-03 | `03-resolucoes-cfm/RESOLUCAO-CFM-2171-2017-COMISSOES-DE-REVISAO-DE-OBITO.md` | Transcrita em 06/12/2026, na revisão semanal (texto compilado do CFM, com a redação anterior riscada) |
 | R7-03 | Resolução CFM nº 2.469/2026 — altera a Res. 2.171/2017; comissão obrigatória em hospitais e UPAs | 4 | E4, B1, B2 | Obrigação nova para toda a rede hospitalar e de UPAs | `03-resolucoes-cfm/RESOLUCAO-CFM-2469-2026-ALTERA-RES-2171-2017-REVISAO-DE-OBITO.md` | Transcrita em 06/12/2026, na revisão semanal (em vigor desde 30/11/2026) |
-| R7-04 | Lei nº 14.758/2023 — Política Nacional de Prevenção e Controle do Câncer | 1 | B10, A1 | B10 sem norma como tema principal | `01-legislacao-federal/LEI-FEDERAL-14758-2023-POLITICA-NACIONAL-DE-PREVENCAO-E-CONTROLE-DO-CANCER.md` | Aprovada (AUTONOMIA.md) |
-| R7-05 | Lei nº 14.572/2023 — Política Nacional de Saúde Bucal | 1 | B11, A1 | Camada 1 de B11 vazia | `01-legislacao-federal/LEI-FEDERAL-14572-2023-POLITICA-NACIONAL-DE-SAUDE-BUCAL.md` | Aprovada (AUTONOMIA.md) |
+| R7-04 | Lei nº 14.758/2023 — Política Nacional de Prevenção e Controle do Câncer | 1 | B10, A1 | B10 sem norma como tema principal | `01-legislacao-federal/LEI-FEDERAL-14758-2023-POLITICA-NACIONAL-DE-PREVENCAO-E-CONTROLE-DO-CANCER.md` | Aprovada (AUTONOMIA.md); transferida em 24/12/2026 para a fila noturna da Onda 9 (R9-003) |
+| R7-05 | Lei nº 14.572/2023 — Política Nacional de Saúde Bucal | 1 | B11, A1 | Camada 1 de B11 vazia | `01-legislacao-federal/LEI-FEDERAL-14572-2023-POLITICA-NACIONAL-DE-SAUDE-BUCAL.md` | Aprovada (AUTONOMIA.md); transferida em 24/12/2026 para a fila noturna da Onda 9 (R9-004) |
 | R7-06 | RDC ANVISA nº 1.002/2025 — boas práticas dos serviços odontológicos | 4 | B11, E5 | Camada 4 de B11 vazia; prazo de adequação vence por volta de 11/12/2026 | `04-resolucoes-anvisa/RDC-ANVISA-1002-2025-SERVICOS-ODONTOLOGICOS.md` | Transcrita em 06/12/2026, na revisão semanal (AnvisaLegis, "Vigente") |
 | R7-07 | RDC ANVISA nº 978/2025 — serviços de exames de análises clínicas, e RDC nº 1.043/2026, que a altera | 4 | B14, E5 | B14 sem norma como tema principal | `04-resolucoes-anvisa/RDC-ANVISA-978-2025-ANALISES-CLINICAS.md` e `RDC-ANVISA-1043-2026-ALTERA-RDC-978-2025.md` | Transcritas em 20/12/2026, na revisão semanal (AnvisaLegis: 978 "Vigente com Alterações", texto compilado com as RDC 986/2025 e 1.043/2026; 1.043 "Alterador", texto republicado). A RDC nº 986/2025, que também altera a 978, não está no acervo; o texto compilado a incorpora |
 | R7-08 | RDC ANVISA nº 503/2021 — terapia nutricional enteral | 4 | E6, E5 | Camada 4 de E6 vazia | `04-resolucoes-anvisa/RDC-ANVISA-503-2021-TERAPIA-NUTRICIONAL-ENTERAL.md` | Transcrita em 20/12/2026, na revisão semanal (AnvisaLegis, "Vigente"; texto republicado em 21/07/2021) |
@@ -194,8 +194,8 @@ Candidatos de prioridade alta do 2º ciclo da busca temática (`revisoes/BUSCA-T
 | R7-12 | Portaria GM/MS nº 12.504/2026 — agendas regulatória e de avaliação de resultado do Ministério da Saúde | 2 | A1 | Orienta a vigilância temática | `03-portarias-ministeriais/PORTARIA-GMMS-12504-2026-AGENDA-REGULATORIA.md` | Aprovada pelo Victor em 04/12/2026 (BT2612-M2); conferir antes se a PRC compilada já traz |
 | R7-13 | Portaria GM/MS nº 12.084/2026 — Coordenação Nacional dos Hospitais de Ensino | 2 | D3, B1 | D3 tem só três documentos | `03-portarias-ministeriais/PORTARIA-GMMS-12084-2026-HOSPITAIS-DE-ENSINO.md` | Aprovada pelo Victor em 04/12/2026 (BT2612-M3) |
 | R7-14 | Resolução Cofen nº 766/2024 — enfermagem na atenção domiciliar | 4 | B9, D4 | Segunda norma de camada 4 de B9 | `06-resolucoes-conselhos-profissionais/RESOLUCAO-COFEN-766-2024-ATENCAO-DOMICILIAR.md` | Transcrita em 20/12/2026, na revisão semanal (PDF do SEI/Cofen publicado no portal do Cofen; DOU nº 215, de 06/11/2024; vigente). A norma é de 05/11/2024 |
-| R7-15 | Lei nº 13.257/2016 — Marco Legal da Primeira Infância (lei inteira, texto compilado do Planalto) | 1 | B12 | B12 sem norma como tema principal | `01-legislacao-federal/LEI-FEDERAL-13257-2016-MARCO-LEGAL-DA-PRIMEIRA-INFANCIA.md` | Aprovada pelo Victor em 04/12/2026 (BT2612-M5); o Planalto não abre da nuvem pelo shell |
-| R7-16 | Lei nº 13.146/2015 — Lei Brasileira de Inclusão (lei inteira, texto compilado do Planalto) | 1 | B13, A7 | Camada 1 de B13 vazia | `01-legislacao-federal/LEI-FEDERAL-13146-2015-LEI-BRASILEIRA-DE-INCLUSAO.md` | Aprovada pelo Victor em 04/12/2026 (BT2612-M6); idem |
+| R7-15 | Lei nº 13.257/2016 — Marco Legal da Primeira Infância (lei inteira, texto compilado do Planalto) | 1 | B12 | B12 sem norma como tema principal | `01-legislacao-federal/LEI-FEDERAL-13257-2016-MARCO-LEGAL-DA-PRIMEIRA-INFANCIA.md` | Aprovada pelo Victor em 04/12/2026 (BT2612-M5); o Planalto não abre da nuvem pelo shell; transferida em 24/12/2026 para a fila noturna da Onda 9 (R9-002) |
+| R7-16 | Lei nº 13.146/2015 — Lei Brasileira de Inclusão (lei inteira, texto compilado do Planalto) | 1 | B13, A7 | Camada 1 de B13 vazia | `01-legislacao-federal/LEI-FEDERAL-13146-2015-LEI-BRASILEIRA-DE-INCLUSAO.md` | Aprovada pelo Victor em 04/12/2026 (BT2612-M6); idem; transferida em 24/12/2026 para a fila noturna da Onda 9 (R9-001) |
 | R7-17 | Resolução CFM nº 2.462/2026 — atraso de pagamento por intermediadoras de serviços médicos | 4 | A6, D4 | Item médio do 1º ciclo | `03-resolucoes-cfm/RESOLUCAO-CFM-2462-2026-ATRASO-DE-PAGAMENTO-INTERMEDIADORAS.md` | Transcrita em 14/12/2026, na revisão semanal (PDF do CFM): **suspensa** por decisão judicial (Processo nº 1025417-59.2026.4.01.0000), segundo a nota do PDF e a ementa da busca de normas do CFM |
 | R7-18 | Resolução CFM nº 2.460/2026 — vantagem econômica na contratação de médicos | 4 | A6, D4 | Item médio do 1º ciclo | `03-resolucoes-cfm/RESOLUCAO-CFM-2460-2026-VANTAGEM-ECONOMICA-CONTRATACAO.md` | Transcrita em 14/12/2026, na revisão semanal (PDF do CFM; "Em vigor") |
 | R7-19 | Portaria SES-DF nº 182/2026 — Comitê Distrital de Controle da Tuberculose | 3 | B5, B26 | Item médio do 1º ciclo | `02-legislacao-distrital/PORTARIA-SESDF-182-2026-COMITE-DISTRITAL-TUBERCULOSE.md` | Transcrita em 20/12/2026, na revisão semanal (matéria do DODF nº 61, de 01/04/2026, lida no navegador do app no computador do Victor; vigente) |
@@ -226,6 +226,19 @@ Já estão no acervo ou na fila, e o pedido os reforça: R5-03 (Decreto nº 12.5
 | R8-14 | TCU — Revista Programa Agora Tem Especialistas (PATE) | 5 | A1, C1 | Avaliação externa do programa | `08-documentos-tecnicos/TCU-REVISTA-PROGRAMA-AGORA-TEM-ESPECIALISTAS.md` | Fonte localizada: https://portal.tcu.gov.br/publicacoes-institucionais/revista-ou-periodico/revista-programa-agora-tem-especialistas-pate. Prioridade baixa |
 
 A monitorar: o cronograma do CMD sai no "sítio eletrônico do CMD" (art. 357-G da Portaria GM/MS nº 12.511/2026), ainda sem endereço conhecido. Incluir na vigia temática (M-04) os termos "Conjunto Mínimo de Dados", "Agora Tem Especialistas" e "Tabela de Procedimentos".
+
+## Onda 9 — Leis federais da saúde pública
+
+Pedido do Victor de 24/12/2026: "uma ampla pesquisa identificando normativas de leis federais relacionadas com saúde pública que precisam entrar no nosso repositório", em lista completa por prioridade, para um lote noturno. A busca (`revisoes/BUSCA-LEIS-FEDERAIS-2026-12-24.md`) partiu das 28.531 normas federais da base de dados abertos do Senado (1937 a 2026), filtrou 3.801 pela ementa, tirou revogadas, atos alteradores (cobertos pelo texto compilado da lei-base), créditos, cargos, datas comemorativas e denominações, e somou leis transversais que regem o SUS no DF. Cada lei foi aberta no Planalto em 24/12/2026. A lista está em `revisoes/ONDA-9-MANIFESTO.tsv` (código R9-NNN, prioridade, temas, endereço, arquivo previsto e situação), e as sete leis aprovadas nas Ondas 5 e 7 ainda não transcritas passaram para ela.
+
+| ID | Entrega | Situação |
+|---|---|---|
+| R9-01 | Busca e manifesto: 149 leis (prioridade 1: 35; 2: 64; 3: 50) | Concluída em 24/12/2026 |
+| R9-02 | Ferramentas: `ferramentas/onda9_fila.py`, `onda9_planalto.py` (extrator do §HTML para o Planalto, validado em três leis do acervo e quatro novas), `onda9_consolidar.py` e `ONDA9-INSTRUCOES-AGENTE.md` | Concluída em 24/12/2026 |
+| R9-03 | Transcrição em lotes noturnos, na ordem do lote (= prioridade) e do id, até 40 leis ou 150 mil palavras por noite, para `01-legislacao-federal/`; PDFs gerados guardados no ramo `entrada`, pasta `onda-9-leis-federais/`. Estimativa: 4 a 5 noites | Em andamento: 0 de 149 transcritas; 6 decretos-leis esperam a decisão ESPECIE-DECRETO-LEI-ONDA9 (a skill não tem a espécie `decreto-lei`) |
+| R9-04 | Onda 10: a mesma busca nas leis distritais da saúde que alcançam o SUS e a SES-DF | Pedida pelo Victor em 24/12/2026 |
+
+Fica para depois: os decretos que regulamentam as leis da lista e os demais dispositivos de saúde da Constituição (terceiro recorte ou texto integral), §5 do relatório.
 
 ## Trilhas permanentes
 
