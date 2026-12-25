@@ -32,6 +32,12 @@ Segue o §HTML da skill de transcrição documental (v1.22):
 O corpo gerado é o ponto de partida: quem transcreve revisa contra a página (títulos, tabelas,
 anotações de alteração, recortes) antes de montar o documento com as cinco seções.
 Validado em 24/12/2026 nas Leis 6.259/1975, 10.216/2001 e 14.510/2022, já no acervo.
+Ajustes de 24/12/2026 (lote 1 da Onda 9, cópia do grupo 3, revisoes/onda9-lotes/2026-12-24/extratores/):
+riscado também por estilo (text-decoration: line-through, sem <strike>); rowspan respeitado nas tabelas
+(a célula mesclada fica vazia nas linhas seguintes); rótulo e nome de TÍTULO/CAPÍTULO no mesmo parágrafo,
+separados por <br>, reunidos pela D11; linha seguinte ao nome do título (rubrica) em parágrafo próprio.
+Testados pela coordenadora em 36 leis (as 3 acima, com saída idêntica, e as 33 do lote): conferência palavra
+a palavra igual em todas; mais trechos riscados em 13 e mais títulos reconhecidos em 4.
 """
 import datetime, difflib, hashlib, json, os, re, sys, unicodedata
 from collections import Counter
@@ -159,7 +165,8 @@ class Conv:
             self.flush(); self.blocos.append(('img', alt or os.path.basename(n.get('src') or ''))); return
         if nm == 'table' and self.tabela_de_dados(n):
             self.flush(); self.blocos.append(('tab', self.tabela(n))); return
-        if nm in RISCO:
+        if nm in RISCO or 'line-through' in re.sub(r'\s+', '', (n.get('style') or '')).lower():
+            # ajuste do grupo3 (24/12/2026): o Planalto também risca por CSS (style="text-decoration:line-through")
             for c in n.children:
                 self.walk(c, True)
             return
@@ -216,12 +223,32 @@ class Conv:
         return ' <br> '.join(p for p in partes if p).replace('|', '\\|')
 
     def tabela(self, t):
-        out = []
+        # ajuste do grupo3 (24/12/2026): rowspan respeitado; a célula mesclada fica vazia nas linhas
+        # seguintes (regra 4 do §SINJ), em vez de deslocar as células da linha para a esquerda
+        def num(v):
+            try:
+                return max(1, int(str(v or 1).strip()))
+            except ValueError:
+                return 1
+        out, pend = [], {}
         for tr in self.linhas_tab(t):
-            row = []
+            row, col = [], 0
             for c in tr.find_all(['td', 'th'], recursive=False):
+                while pend.get(col, 0) > 0:
+                    row.append(''); pend[col] -= 1; col += 1
+                cs, rs = num(c.get('colspan')), num(c.get('rowspan'))
                 row.append(self.celula(c))
-                row += [''] * (int(c.get('colspan') or 1) - 1)
+                row += [''] * (cs - 1)
+                if rs > 1:
+                    for k in range(col, col + cs):
+                        pend[k] = rs - 1
+                col += cs
+            resto = [k for k, v in pend.items() if k >= col and v > 0]
+            while resto and col <= max(resto):
+                row.append('')
+                if pend.get(col, 0) > 0:
+                    pend[col] -= 1
+                col += 1
             if any(x.strip() for x in row):
                 out.append(row)
         return out
@@ -302,6 +329,19 @@ def converter(ph, saida=None):
         if inicio and re.match(r'^(lei|decreto|emenda|constitui|medida provis)', k):
             inicio = False
         limpo.append((tp, l))
+    # ajuste do grupo3 (24/12/2026): rótulo e nome no mesmo parágrafo, separados por <br>
+    # ("TÍTULO I<br>Disposições Preliminares"): o rótulo vira linha própria e o resto do nome,
+    # partido em várias linhas, é reunido numa só (riscados vizinhos unidos), para a D11 reunir os dois
+    sep = []
+    for tp, l in limpo:
+        ls = l.split('\n')
+        if tp == 'p' and len(ls) > 1 and nivel(ls[0]) and not re.match(r'^(~~)?\s*Art', ls[1]) \
+                and len(' '.join(ls[1:])) < 300:
+            resto = re.sub(r'~~\s+~~', ' ', ' '.join(x.strip() for x in ls[1:]))
+            sep += [('p', ls[0].strip()), ('p', resto)]
+        else:
+            sep.append((tp, l))
+    limpo = sep
     # títulos (D11)
     out, i = [], 0
     while i < len(limpo):
@@ -314,7 +354,11 @@ def converter(ph, saida=None):
                 prox = limpo[i + 1][1].strip()
                 if prox.startswith('(') and i + 2 < len(limpo) and limpo[i + 2][0] == 'p' and not nivel(limpo[i + 2][1]) \
                         and not re.match(r'^(~~)?\s*Art', limpo[i + 2][1]):
-                    out.append(f'{nv} {rot} {prox} — {limpo[i + 2][1].strip()}'); i += 3; continue
+                    nome, _, resto = limpo[i + 2][1].strip().partition('\n')
+                    out.append(f'{nv} {rot} {prox} — {nome.strip()}')
+                    if resto.strip():  # ajuste do grupo3: linha seguinte ao nome (ex.: rubrica do artigo) fica em parágrafo próprio
+                        out.append(resto.strip())
+                    i += 3; continue
                 out.append(f'{nv} {rot} — {prox}'); i += 2; continue
             out.append(f'{nv} {rot}'); i += 1; continue
         out.append(l); i += 1

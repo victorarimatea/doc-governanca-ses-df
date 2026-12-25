@@ -1,0 +1,254 @@
+[
+ {
+  "id": "R9-029",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-10778-2003-NOTIFICACAO-DA-VIOLENCIA-CONTRA-A-MULHER.md",
+  "titulo_curto": "Lei 10.778/2003 — Notificação compulsória da violência contra a mulher",
+  "linhas": 146,
+  "temas": [
+   "vigilancia-em-saude",
+   "saude-da-mulher"
+  ],
+  "pdf_bytes": 29041,
+  "pdf_sha256": "8587a1a1c7c016a513355e2eb4bb1f4f05431eb97a20e27a37c4c75b84b1c029",
+  "html_sha256": "fd57e8fa1046320d554856c9e7df82fb44ff651f9715dffdc4757ef4af49dfde",
+  "baixado_em": "2026-12-24 23:22",
+  "palavras_pdf": 649,
+  "palavras_md": 649,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 13.931, de 2019",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Links do topo (\"Regulamento\", \"Vigência\") e assinaturas, separados por <br> na página, viraram um parágrafo cada (sem mudar palavra).",
+   "Temas: vigilancia-em-saude (principal) e saude-da-mulher, como sugerido.",
+   "Relação regulamentada-por com o Decreto nº 5.099/2004 (link \"Regulamento\" do topo), alvo null (fora do acervo)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Nome de ministro grafado \"Humberto Sérgio Costa LIma\" na página; mantido."
+  ]
+ },
+ {
+  "id": "R9-022",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-13819-2019-PREVENCAO-DA-AUTOMUTILACAO-E-DO-SUICIDIO.md",
+  "titulo_curto": "Lei 13.819/2019 — Política Nacional de Prevenção da Automutilação e do Suicídio",
+  "linhas": 196,
+  "temas": [
+   "saude-mental",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 30788,
+  "pdf_sha256": "7b94c8087742ccd693b94b924a36ad484c517430e4e404e21db27ecd78ab9e54",
+  "html_sha256": "523180c600b583e84c557c4c3aff7a261611cfac47234f61e6ef7d312b9226cf",
+  "baixado_em": "2026-12-24 23:24",
+  "palavras_pdf": 1143,
+  "palavras_md": 1143,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Leis nº 15.231 e 15.232, de 2025",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Riscado também por estilo CSS: elemento com `text-decoration: line-through` no atributo style vai entre ~~ ~~, como <strike>, <s> e <del> (o Planalto risca assim parte das redações anteriores; sem o ajuste, saíam como texto comum, e a conferência palavra a palavra não acusa a falta do risco).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo4/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Temas: saude-mental (principal) e vigilancia-em-saude, como sugerido.",
+   "Relação altera Lei nº 9.656/1998 (art. 10-C), alvo null."
+  ],
+  "erros": [
+   "O extrator do repositório transcrevia como texto comum a redação anterior do inciso VIII do art. 3º, riscada na página por CSS (text-decoration: line-through); corrigido com a cópia ajustada."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-005",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15378-2026-ESTATUTO-DOS-DIREITOS-DO-PACIENTE.md",
+  "titulo_curto": "Lei 15.378/2026 — Estatuto dos Direitos do Paciente",
+  "linhas": 241,
+  "temas": [
+   "direitos-dos-usuarios-e-equidade",
+   "seguranca-do-paciente",
+   "prontuario",
+   "cuidados-paliativos"
+  ],
+  "pdf_bytes": 33334,
+  "pdf_sha256": "0730cde70c6e92a1d60c9ff15ec189823a8aa2359724f53ce49a9748e004a32e",
+  "html_sha256": "5196cdb9b7fffe8e42c50851cc44b67a9cb1de57a959fa54c387fa0c2ff66d7b",
+  "baixado_em": "2026-12-24 23:24",
+  "palavras_pdf": 1871,
+  "palavras_md": 1871,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma (redação original)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Riscado também por estilo CSS: elemento com `text-decoration: line-through` no atributo style vai entre ~~ ~~, como <strike>, <s> e <del> (o Planalto risca assim parte das redações anteriores; sem o ajuste, saíam como texto comum, e a conferência palavra a palavra não acusa a falta do risco).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo4/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Temas: direitos-dos-usuarios-e-equidade (principal), seguranca-do-paciente, prontuario e cuidados-paliativos (acrescido: art. 2º, V, e art. 21 tratam de cuidados paliativos e diretivas antecipadas).",
+   "Cópia ajustada usada sem efeito nesta página (sem riscado nem tabela)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-003",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14758-2023-POLITICA-NACIONAL-DE-PREVENCAO-E-CONTROLE-DO-CANCER.md",
+  "titulo_curto": "Lei 14.758/2023 — Política Nacional de Prevenção e Controle do Câncer",
+  "linhas": 375,
+  "temas": [
+   "atencao-oncologica",
+   "organizacao-do-sus",
+   "cuidados-paliativos"
+  ],
+  "pdf_bytes": 53391,
+  "pdf_sha256": "1bcd12c70987acd4d1ccf9dc0d72c266146f6b328fcb67bbf9984610ebfa205e",
+  "html_sha256": "3b01e8fb629bce5ca84af3f2ba2b831ad4b30edbf73a3e539eb61603018d8cf0",
+  "baixado_em": "2026-12-24 23:25",
+  "palavras_pdf": 3687,
+  "palavras_md": 3687,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.385, de 2026",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Riscado também por estilo CSS: elemento com `text-decoration: line-through` no atributo style vai entre ~~ ~~, como <strike>, <s> e <del> (o Planalto risca assim parte das redações anteriores; sem o ajuste, saíam como texto comum, e a conferência palavra a palavra não acusa a falta do risco).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo4/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Temas: atencao-oncologica (principal), organizacao-do-sus e cuidados-paliativos (acrescido: art. 12).",
+   "Relação altera Lei nº 8.080/1990 (art. 19-R, § 3º), alvo LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE.",
+   "A Lei nº 8.080/1990 do acervo já traz a nota da Lei nº 14.758/2023 (conferido por busca no arquivo)."
+  ],
+  "erros": [
+   "O extrator do repositório transcrevia como texto comum a redação anterior do inciso II do art. 2º, riscada na página por CSS; corrigido com a cópia ajustada."
+  ],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-032",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11350-2006-AGENTES-COMUNITARIOS-E-DE-COMBATE-AS-ENDEMIAS.md",
+  "titulo_curto": "Lei 11.350/2006 — Agentes comunitários de saúde e de combate às endemias",
+  "linhas": 850,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "vigilancia-em-saude",
+   "jornada-e-escalas",
+   "remuneracao-e-incentivos"
+  ],
+  "pdf_bytes": 133557,
+  "pdf_sha256": "4ee5566dda2dd760c1ece045b322de5b5a3f580567b3d7bc5d6e5cfdfd9dad16",
+  "html_sha256": "2af839817db1aaff87d507fabb5c71fd872f29d0e960a0c2aae15c576b98e866",
+  "baixado_em": "2026-12-24 23:25",
+  "palavras_pdf": 10248,
+  "palavras_md": 10248,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.141, de 2025 (Anexo)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Riscado também por estilo CSS: elemento com `text-decoration: line-through` no atributo style vai entre ~~ ~~, como <strike>, <s> e <del> (o Planalto risca assim parte das redações anteriores; sem o ajuste, saíam como texto comum, e a conferência palavra a palavra não acusa a falta do risco).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo4/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   },
+   {
+    "descricao": "rowspan nas tabelas: a célula com rowspan reserva a sua coluna, vazia, nas linhas seguintes (como o colspan já fazia); sem o ajuste, as células das linhas de baixo deslizavam para a esquerda (tabelas salariais do Anexo da Lei 11.350/2006).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo4/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Os onze anexos (original, nove redações anteriores riscadas e a vigente) recebem ### (D11), com rótulo, anotação e nome da tabela reunidos (\"ANEXO (Redação dada pela …) — TABELA SALARIAL …\"); a reunião dos que vinham com <br> foi feita à mão, sem mudar palavra.",
+   "Temas: atencao-primaria-a-saude (principal), vigilancia-em-saude, jornada-e-escalas e remuneracao-e-incentivos (acrescido: piso salarial e tabelas salariais).",
+   "Relações: regulamenta a CF, art. 198, § 5º (alvo CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE, recorte que contém o art. 198); revoga a Lei nº 10.507/2002 (alvo null).",
+   "A frase \"Este texto não substitui o publicado no DOU de 6.10.2006.\" fica antes do Anexo, como na página."
+  ],
+  "erros": [
+   "O extrator do repositório não riscava o texto com CSS line-through (623 ocorrências: 5 parágrafos dos artigos e boa parte das redações antigas do Anexo saíam sem risco) e ignorava o rowspan (linhas das tabelas salariais deslocadas uma coluna à esquerda); corrigidos com a cópia ajustada."
+  ],
+  "inconsistencias": [
+   "Fecho da página: \"Brasília, 9 de junho de 2006\", diferente da data do título (5 de outubro de 2006); mantido.",
+   "Notas da Lei nº 13.595/2018 grafadas \"(Incluído dada pela …)\" na página; mantidas."
+  ]
+ },
+ {
+  "id": "R9-013",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9782-1999-SISTEMA-NACIONAL-DE-VIGILANCIA-SANITARIA-E-ANVISA.md",
+  "titulo_curto": "Lei 9.782/1999 — Sistema Nacional de Vigilância Sanitária e ANVISA",
+  "linhas": 1018,
+  "temas": [
+   "vigilancia-em-saude",
+   "funcionamento-e-infraestrutura-de-servicos"
+  ],
+  "pdf_bytes": 164749,
+  "pdf_sha256": "fa736da143eb1a714c7a8cb4dc3227c5b7f8389e4aa4458a2ce1ef4b6e08dcfc",
+  "html_sha256": "5479396e4d8e1ada6df42cd3c48dc07b9d3a795930eb15a0f8ecc7abbf378a0f",
+  "baixado_em": "2026-12-24 23:27",
+  "palavras_pdf": 14224,
+  "palavras_md": 14224,
+  "faltando": 28,
+  "sobrando": 28,
+  "explicacao_diferencas": "Diferença só de ordem: as mesmas 14.224 palavras nos dois lados (0 faltando e 0 sobrando sem contar a ordem). 28 palavras em outra ordem em células de tabela que o PDF lê fora da ordem das colunas: cabeçalho do primeiro quadro do Anexo I e dez linhas da tabela vigente do Anexo II (itens 4.1.9 a 7.1.1).",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.524, de 2026 (art. 8º-A)",
+  "dividido": false,
+  "propostas_tema": [
+   "Tema novo sugerido: \"regulacao-sanitaria-de-produtos\" (registro, autorização de funcionamento, certificação de boas práticas e taxas da ANVISA sobre medicamentos, alimentos, cosméticos, saneantes e produtos para saúde). Hoje cabe em vigilancia-em-saude, cuja descrição (notificação compulsória e vigilância epidemiológica e sanitária) mistura vigilância epidemiológica e regulação de produtos; usado vigilancia-em-saude."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Riscado também por estilo CSS: elemento com `text-decoration: line-through` no atributo style vai entre ~~ ~~, como <strike>, <s> e <del> (o Planalto risca assim parte das redações anteriores; sem o ajuste, saíam como texto comum, e a conferência palavra a palavra não acusa a falta do risco).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo4/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   },
+   {
+    "descricao": "rowspan nas tabelas: a célula com rowspan reserva a sua coluna, vazia, nas linhas seguintes (como o colspan já fazia); sem o ajuste, as células das linhas de baixo deslizavam para a esquerda (tabelas salariais do Anexo da Lei 11.350/2006).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo4/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Títulos: nome do Capítulo II e do Anexo I, partidos em duas linhas na página, reunidos; anexos com as anotações entre rótulo e nome no título (D11).",
+   "Temas: vigilancia-em-saude (principal) e funcionamento-e-infraestrutura-de-servicos, como sugerido.",
+   "Relações: altera o Decreto-Lei nº 986/1969 (art. 57) e a Lei nº 6.360/1976 (arts. 20 e 21), revoga o art. 58 do Decreto-Lei nº 986/1969 e é regulamentada pelo Decreto nº 3.029/1999. Alvo da Lei nº 6.360/1976: LEI-FEDERAL-6360-1976-VIGILANCIA-SANITARIA-DE-MEDICAMENTOS, transcrita por outro grupo neste mesmo lote (se ela for reprovada, o alvo volta a null); os demais com alvo null (fora do acervo).",
+   "Cópia ajustada usada sem efeito nesta página (corpo igual ao do extrator do repositório)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A página da lista (l9782.htm) já traz riscos e notas até a Lei nº 15.524/2026, mas tem no topo o link \"Texto compilado\" para outra página (L9782compilado.htm), com cerca de 2.900 palavras a menos no corpo convertido; usada a página da lista, como mandam as instruções. Vale a coordenadora conferir qual das duas é a referência do Planalto."
+  ]
+ }
+]

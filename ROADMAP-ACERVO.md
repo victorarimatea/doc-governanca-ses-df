@@ -1,7 +1,7 @@
 # Roadmap do Acervo — governanca-ses-df
 
 **Tipo:** Planejamento do acervo
-**Versão:** v1.26 — 2026-12-24
+**Versão:** v1.27 — 2026-12-24
 **Mantenedor:** victorarimatea
 
 ---
@@ -235,7 +235,7 @@ Pedido do Victor de 24/12/2026: "uma ampla pesquisa identificando normativas de 
 |---|---|---|
 | R9-01 | Busca e manifesto: 149 leis (prioridade 1: 35; 2: 64; 3: 50) | Concluída em 24/12/2026 |
 | R9-02 | Ferramentas: `ferramentas/onda9_fila.py`, `onda9_planalto.py` (extrator do §HTML para o Planalto, validado em três leis do acervo e quatro novas), `onda9_consolidar.py` e `ONDA9-INSTRUCOES-AGENTE.md` | Concluída em 24/12/2026 |
-| R9-03 | Transcrição em lotes noturnos, na ordem do lote (= prioridade) e do id, até 40 leis ou 150 mil palavras por noite, para `01-legislacao-federal/`; PDFs gerados guardados no ramo `entrada`, pasta `onda-9-leis-federais/`. Estimativa: 4 a 5 noites | Em andamento: 0 de 149 transcritas; 6 decretos-leis esperam a decisão ESPECIE-DECRETO-LEI-ONDA9 (a skill não tem a espécie `decreto-lei`) |
+| R9-03 | Transcrição em lotes noturnos, na ordem do lote (= prioridade) e do id, até 40 leis ou 150 mil palavras por noite, para `01-legislacao-federal/`; PDFs gerados guardados no ramo `entrada`, pasta `onda-9-leis-federais/`. Estimativa: 4 a 5 noites | Em andamento: 33 de 149 transcritas (lote 1 de 24/12/2026, v1.90.0: 31 do lote 1 e 2 do lote 2); 110 pendentes (cerca de 366 mil palavras, 3 noites); 6 decretos-leis esperam a decisão ESPECIE-DECRETO-LEI-ONDA9 (a skill não tem a espécie `decreto-lei`) |
 | R9-04 | Onda 10: a mesma busca nas leis distritais da saúde que alcançam o SUS e a SES-DF | Pedida pelo Victor em 24/12/2026 |
 
 Fica para depois: os decretos que regulamentam as leis da lista e os demais dispositivos de saúde da Constituição (terceiro recorte ou texto integral), §5 do relatório.

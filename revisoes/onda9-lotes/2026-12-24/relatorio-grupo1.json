@@ -1,0 +1,249 @@
+[
+ {
+  "id": "R9-017",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9431-1997-CONTROLE-DE-INFECCOES-HOSPITALARES.md",
+  "titulo_curto": "Lei 9.431/1997 — Programa de controle de infecções hospitalares obrigatório",
+  "linhas": 133,
+  "temas": [
+   "seguranca-do-paciente",
+   "doencas-infecciosas-e-transmissiveis",
+   "atencao-hospitalar"
+  ],
+  "pdf_bytes": 18158,
+  "pdf_sha256": "7e6ef84f533fcc51c154271f05e7c0de3960c7d34a376c0446935036b90315db",
+  "html_sha256": "0d98fe07745b64d1f5db318a2537b8a864fc661cddc4621f83b629aaddb7a852",
+  "baixado_em": "2026-12-24 23:22",
+  "palavras_pdf": 270,
+  "palavras_md": 270,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": null,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas: nomes separados por <br> na página postos em parágrafos próprios, como nos modelos da pasta (Leis 6.259/1975, 10.216/2001, 14.510/2022); sem mudança de palavra."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-030",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-12845-2013-ATENDIMENTO-A-VITIMAS-DE-VIOLENCIA-SEXUAL.md",
+  "titulo_curto": "Lei 12.845/2013 — Atendimento obrigatório às pessoas em situação de violência sexual",
+  "linhas": 144,
+  "temas": [
+   "saude-da-mulher",
+   "urgencia-e-emergencia",
+   "atencao-hospitalar",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 27617,
+  "pdf_sha256": "542188adbd87cdd78d04055d8b8704eb2b032cbef4ea050f25d0397b643289a3",
+  "html_sha256": "cb69fcac83ef8b8c32760d4e627cc7dd2ee4e0e8b0fd7ff03d9af8ad32f67412",
+  "baixado_em": "2026-12-24 23:24",
+  "palavras_pdf": 500,
+  "palavras_md": 500,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.516, de 2026",
+  "dividido": false,
+  "propostas_tema": [
+   "atencao-as-pessoas-em-situacao-de-violencia — Atenção às pessoas em situação de violência: a Lei 12.845/2013 (atendimento obrigatório e integral a toda pessoa em situação de violência sexual, não só mulheres) reforça a proposta já registrada em TAXONOMIA.md (R6-0144, R6-0682 e outros); usei saude-da-mulher como principal."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas: nomes separados por <br> na página postos em parágrafos próprios, como nos modelos da pasta (Leis 6.259/1975, 10.216/2001, 14.510/2022); sem mudança de palavra.",
+   "Tema 4 (direitos-dos-usuarios-e-equidade) acrescentado aos sugeridos; subtemas [] (nenhum subtema de urgencia-e-emergencia cabe: a lei é de atendimento hospitalar a vítimas, não de rede, SAMU, UPA ou protocolo de conduta)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-012",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15589-2026-FORCA-NACIONAL-DO-SUS.md",
+  "titulo_curto": "Lei 15.589/2026 — Força Nacional do SUS (FN-SUS)",
+  "linhas": 188,
+  "temas": [
+   "urgencia-e-emergencia",
+   "vigilancia-em-saude",
+   "organizacao-do-sus"
+  ],
+  "pdf_bytes": 32920,
+  "pdf_sha256": "b101b30e60151b0aaf490de0e0d2da65cbb4f8115917a0ee70b85720177ae208",
+  "html_sha256": "a81e61013d26612558079b35d926d5f27fa9a6e80fb51d13de0efbe75c1c875c",
+  "baixado_em": "2026-12-24 23:25",
+  "palavras_pdf": 1238,
+  "palavras_md": 1238,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": null,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas: nomes separados por <br> na página postos em parágrafos próprios, como nos modelos da pasta (Leis 6.259/1975, 10.216/2001, 14.510/2022); sem mudança de palavra.",
+   "Relações: a lei só cita (sem alterar) as Leis 8.080/1990, 8.112/1990, 8.745/1993 e as LC 97/1999 e 187/2021; relacoes: []. Subtemas []: FN-SUS não é componente da Rede de Atenção às Urgências."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-025",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9263-1996-PLANEJAMENTO-FAMILIAR.md",
+  "titulo_curto": "Lei 9.263/1996 — Planejamento familiar",
+  "linhas": 241,
+  "temas": [
+   "saude-da-mulher",
+   "direitos-dos-usuarios-e-equidade",
+   "saude-do-homem"
+  ],
+  "pdf_bytes": 37185,
+  "pdf_sha256": "cb4b15446ca42fdaf80d5ce79cf3988679ec62ff93c790d9561782ac3566f442",
+  "html_sha256": "86de2f971e2516a36f675b6b5f135ae53ac81a7475015931ee3a8c72859466c5",
+  "baixado_em": "2026-12-24 23:25",
+  "palavras_pdf": 1902,
+  "palavras_md": 1902,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.443, de 2022",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas: nomes separados por <br> na página postos em parágrafos próprios, como nos modelos da pasta (Leis 6.259/1975, 10.216/2001, 14.510/2022); sem mudança de palavra.",
+   "Relação regulamenta → Constituição Federal, art. 226, § 7º (ementa), com alvo null: os recortes da CF no acervo (art. 32 e arts. 196 a 200) não contêm o art. 226.",
+   "Tema saude-do-homem acrescentado aos sugeridos (a lei trata da atenção ao homem e da vasectomia)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O § 5º do art. 10 aparece duas vezes na página (redação original riscada com nota de revogação e a linha '§ 5º (Revogado).'); mantido."
+  ]
+ },
+ {
+  "id": "R9-019",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9434-1997-TRANSPLANTES-DE-ORGAOS-E-TECIDOS.md",
+  "titulo_curto": "Lei 9.434/1997 — Transplantes de órgãos e tecidos",
+  "linhas": 339,
+  "temas": [
+   "atencao-hospitalar",
+   "terapia-intensiva"
+  ],
+  "pdf_bytes": 51225,
+  "pdf_sha256": "71f86e7614d29c4bdbd67e83d16e77aba430deb539819dbb48b8d119d3a4e29c",
+  "html_sha256": "59a68467b84b045c4838034ae2e58892338c9b369dae0d715841cd6f745439ef",
+  "baixado_em": "2026-12-24 23:26",
+  "palavras_pdf": 3581,
+  "palavras_md": 3581,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.858, de 2024",
+  "dividido": false,
+  "propostas_tema": [
+   "doacao-e-transplante-de-orgaos-e-tecidos — Doação e transplante de órgãos e tecidos: a Lei 9.434/1997 é a lei-base do tema e reforça a proposta já registrada em TAXONOMIA.md (R6-0777, item TEMAS-ONDA6-L12); usei atencao-hospitalar e terapia-intensiva."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Título do Capítulo II (nome em duas linhas com <br>) reunido ao rótulo num só ### com ' — '.",
+   "Assinaturas: nomes separados por <br> na página postos em parágrafos próprios, como nos modelos da pasta (Leis 6.259/1975, 10.216/2001, 14.510/2022); sem mudança de palavra.",
+   "Links 'Regulamento' do topo (Decreto 2.268/1997, riscado, e Decreto 9.175/2017) mantidos como texto e não registrados em relacoes, como no modelo da Lei 6.259/1975 (link 'Regulamento' sem relação).",
+   "Relações: revoga Lei 8.489/1992 e Decreto 879/1993 (art. 25)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Na página, o § 1º da redação vigente do art. 10 vem sem o sinal '§' ('1o Nos casos…'); 'CAPITULO IV' sem acento; 'Brasília,4 de fevereiro' sem espaço. Mantidos.",
+   "A página l9434.htm tem link 'Texto compilado' para L9434compilado.htm, mas ela própria já traz riscados e notas até a Lei 14.858/2024; usada a URL da lista."
+  ]
+ },
+ {
+  "id": "R9-015",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-5991-1973-COMERCIO-DE-DROGAS-E-MEDICAMENTOS.md",
+  "titulo_curto": "Lei 5.991/1973 — Controle sanitário do comércio de drogas e medicamentos",
+  "linhas": 512,
+  "temas": [
+   "assistencia-farmaceutica",
+   "prescricao-e-receituario",
+   "funcionamento-e-infraestrutura-de-servicos",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 62998,
+  "pdf_sha256": "37cc5c9f02ebb51e4376381509f055154efac16f35f2b176ab938ffbc7f9534e",
+  "html_sha256": "b9e751afa8ec3686478e842bb0d7fcb1e1a15ff7fb1772bfd7edb1228d7ec208",
+  "baixado_em": "2026-12-24 23:27",
+  "palavras_pdf": 5669,
+  "palavras_md": 5669,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.357, de 2026",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Os 8 capítulos (rótulo e nome na mesma linha, com hífen) não foram reconhecidos pelo conversor e receberam #### à mão, mantido o hífen da página entre rótulo e nome.",
+   "Assinaturas: nomes separados por <br> na página postos em parágrafos próprios, como nos modelos da pasta (Leis 6.259/1975, 10.216/2001, 14.510/2022); sem mudança de palavra.",
+   "Relação alterada-por com alvo no acervo (Lei 14.063/2020, art. 35), como a Lei 8.080/1990 faz com a Lei 14.510/2022; alterações por atos fora do acervo não foram registradas como relação (modelo da Lei 6.259/1975).",
+   "Temas funcionamento-e-infraestrutura-de-servicos (licenciamento) e vigilancia-em-saude (fiscalização sanitária) acrescentados aos sugeridos."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS.md tem relacoes: [], embora a Lei 14.063/2020 altere o art. 35 da Lei 5.991/1973 (anotado na página desta); a relação 'altera' pode ser acrescentada lá (arquivo de outro lote, não editado).",
+   "Na página, o inciso I do art. 35 aparece duas vezes sem risco (nota da MP 983/2020 e da Lei 14.063/2020); '§ 8 -' e '§ 5 -' sem ordinal; 'poerão' (art. 34). Mantidos."
+  ]
+ },
+ {
+  "id": "R9-001",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-13146-2015-LEI-BRASILEIRA-DE-INCLUSAO.md",
+  "titulo_curto": "Lei 13.146/2015 — Lei Brasileira de Inclusão (Estatuto da Pessoa com Deficiência)",
+  "linhas": 1600,
+  "temas": [
+   "saude-da-pessoa-com-deficiencia",
+   "direitos-dos-usuarios-e-equidade",
+   "reabilitacao-e-fisioterapia"
+  ],
+  "pdf_bytes": 151690,
+  "pdf_sha256": "6cb42c0ceb367cb955e449d9c61f8ac41a121666101663476fdca97b7937fd86",
+  "html_sha256": "e7e623f0a992edcc3f31f78cd5a4289d209a39151cb812e6b7ba65fc461a08b9",
+  "baixado_em": "2026-12-24 23:28",
+  "palavras_pdf": 16533,
+  "palavras_md": 16533,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.280, de 2025",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "'LIVRO I'/'PARTE GERAL' e 'LIVRO II'/'PARTE ESPECIAL' reunidos num só título ### com ' — ' (o conversor os marcou como dois títulos, porque PARTE GERAL também é rótulo).",
+   "Assinaturas: nomes separados por <br> na página postos em parágrafos próprios, como nos modelos da pasta (Leis 6.259/1975, 10.216/2001, 14.510/2022); sem mudança de palavra.",
+   "Relações: alterada-por Lei 14.510/2022 (no acervo, art. 19, V); altera 21 leis (arts. 96 a 119) e revoga dispositivos da Lei 9.008/1995 e do Código Civil (art. 123), todos com alvo null.",
+   "Tema reabilitacao-e-fisioterapia acrescentado (Capítulo II do Título II, habilitação e reabilitação).",
+   "Nenhum corte em partes: o arquivo tem 127.661 bytes."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "LEI-FEDERAL-14510-2022-TELESSAUDE.md registra 'altera Lei nº 13.146/2015' com alvo null; com esta transcrição, o alvo pode passar a LEI-FEDERAL-13146-2015-LEI-BRASILEIRA-DE-INCLUSAO (arquivo de outro lote, não editado).",
+   "Assinatura 'DILMA ROUSSEF' (sem o segundo F) na página; mantida."
+  ]
+ }
+]

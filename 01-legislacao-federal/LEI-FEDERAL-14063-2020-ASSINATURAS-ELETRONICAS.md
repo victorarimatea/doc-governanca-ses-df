@@ -23,7 +23,8 @@ vigencia:
   fim: null
   verificada_em: "2026-11-29"
   fonte_verificacao: "Texto compilado do Planalto"
-relacoes: []
+relacoes:
+  - {tipo: altera, referencia: "Lei nº 5.991/1973", alvo: "LEI-FEDERAL-5991-1973-COMERCIO-DE-DROGAS-E-MEDICAMENTOS", dispositivo: "art. 35 (art. 15); revoga as alíneas a, b e c do caput do art. 35 (art. 19)"}
 publicacao_oficial:
   publicado: true
   veiculo: "2020-09-24 (DOU)"

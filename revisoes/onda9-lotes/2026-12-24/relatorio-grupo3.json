@@ -1,0 +1,269 @@
+[
+ {
+  "id": "R9-052",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-6050-1974-FLUORETACAO-DA-AGUA.md",
+  "titulo_curto": "Lei 6.050/1974 — Fluoretação da água em sistemas de abastecimento",
+  "linhas": 111,
+  "temas": [
+   "saude-bucal",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 17302,
+  "pdf_sha256": "345c0d898f88766e0fe7fe28eb8b59ba861ffbf3434de455c7847875ea9c94d1",
+  "html_sha256": "5a990e1d7686417ae38807f7c924b2d59cfeab6edf417964a75b01aa0eaef44d",
+  "baixado_em": "2026-12-24 23:22",
+  "palavras_pdf": 214,
+  "palavras_md": 214,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Nenhuma alteração anotada",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Linhas separadas por <br> na página (links do topo e assinaturas) ficaram em parágrafos próprios, como nos modelos do acervo.",
+   "Relação regulamentada-por com o Decreto nº 76.872/1975 (link \"Regulamento\" do topo), alvo null."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-009",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-10633-2002-FUNDO-CONSTITUCIONAL-DO-DISTRITO-FEDERAL.md",
+  "titulo_curto": "Lei 10.633/2002 — Fundo Constitucional do Distrito Federal (FCDF)",
+  "linhas": 138,
+  "temas": [
+   "financiamento-e-descentralizacao",
+   "estrutura-da-ses-df"
+  ],
+  "pdf_bytes": 26652,
+  "pdf_sha256": "73c8c10bb86d6f5c074a0fc0a3b8504f8fdeb997d04d76b567a1ce767ef84835",
+  "html_sha256": "1fb3a4ddeb872653be02f80c88677841b39385b3354ac8d970d68e6d688259e8",
+  "baixado_em": "2026-12-24 23:23",
+  "palavras_pdf": 589,
+  "palavras_md": 589,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.395, de 2026 (art. 1º)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Linhas separadas por <br> (assinaturas) em parágrafos próprios.",
+   "Relação alterada-por com a Lei nº 15.395/2026 não registrada (ato fora do acervo), como nas demais leis do acervo."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-018",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-13301-2016-VIGILANCIA-DO-AEDES-AEGYPTI.md",
+  "titulo_curto": "Lei 13.301/2016 — Medidas de vigilância contra o Aedes (dengue, chikungunya e zika)",
+  "linhas": 213,
+  "temas": [
+   "vigilancia-em-saude",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "pdf_bytes": 32470,
+  "pdf_sha256": "c2ec627a86a70c3c500e84b6771ab5ae569046391e4aa800da3c7c34cef2e75d",
+  "html_sha256": "40c351c079ecc8d3445e3bceb3b2ebf8e206c1814b0ca4cb9e493db09b1da523",
+  "baixado_em": "2026-12-24 23:24",
+  "palavras_pdf": 1378,
+  "palavras_md": 1378,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 13.985, de 2020 (revogação do art. 18)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia de ferramentas/onda9_planalto.py com quatro ajustes: (1) texto com estilo CSS text-decoration:line-through também vai entre ~~ ~~ (D9), além de <strike>, <s> e <del> — o Planalto risca assim dispositivos das Leis 13.301/2016, 11.340/2006 e 10.741/2003, que o extrator do repositório transcrevia como texto comum; (2) células com rowspan ocupam a coluna nas linhas seguintes, que ficam com a célula vazia (regra 4 do §SINJ), em vez de as células se deslocarem para a esquerda (tabelas dos Anexos I e II da Lei 15.352/2026); (3) rótulo e nome de TÍTULO/CAPÍTULO/Seção no mesmo parágrafo, separados por <br>, são separados antes da D11 para serem reunidos com ' — ' (Lei 10.741/2003); (4) no título com nota entre o rótulo e o nome, a linha que vem depois do nome no mesmo parágrafo (rubrica do artigo) fica em parágrafo próprio (Seção IV da Lei 11.340/2006). Proposta: incorporar os quatro ajustes ao ferramentas/onda9_planalto.py.",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo3/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Situação vigente (só o art. 18 foi revogado), com a revogação descrita no status_documental.",
+   "Relação altera com a Lei nº 6.437/1977 (art. 10, XLII), alvo null."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Os §§ 1º, 2º, 4º e 5º do art. 18 são riscados na página só por CSS (text-decoration:line-through); o extrator do repositório não os riscava."
+  ]
+ },
+ {
+  "id": "R9-007",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15352-2026-ANPD-AGENCIA-REGULADORA.md",
+  "titulo_curto": "Lei 15.352/2026 — ANPD como agência reguladora",
+  "linhas": 362,
+  "temas": [
+   "protecao-de-dados-e-acesso-a-informacao"
+  ],
+  "pdf_bytes": 60212,
+  "pdf_sha256": "b0ac23036a1ecd73b8d57adf59434e70e3e37dceb5b519fbe85d77b990a21e8c",
+  "html_sha256": "65fcf6040ca1ceb065942e4bc76bd3fd61a97bcc2f134baa8ed42cebcff73144",
+  "baixado_em": "2026-12-24 23:25",
+  "palavras_pdf": 2404,
+  "palavras_md": 2422,
+  "faltando": 7,
+  "sobrando": 25,
+  "explicacao_diferencas": "5 palavras do PDF são 23 palavras da página coladas (administrativaefinanceira, mantidoseexercidosatéoseutérminooriginal, easnomeações, estatutodigitaldacriançaedo, passaavigorar): nos arts. 1º (art. 55-A), 12 e 19 a página separa essas palavras com espaços de letter-spacing negativo (-0,8 pt a -1,55 pt), que o WeasyPrint desenha sem largura e a leitura do PDF não separa; as letras são as mesmas dos dois lados. Mais 2 palavras (ESPECIAL V) em outra ordem na Tabela II do Anexo I, lida do PDF por coluna.",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Nenhuma alteração anotada",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia de ferramentas/onda9_planalto.py com quatro ajustes: (1) texto com estilo CSS text-decoration:line-through também vai entre ~~ ~~ (D9), além de <strike>, <s> e <del> — o Planalto risca assim dispositivos das Leis 13.301/2016, 11.340/2006 e 10.741/2003, que o extrator do repositório transcrevia como texto comum; (2) células com rowspan ocupam a coluna nas linhas seguintes, que ficam com a célula vazia (regra 4 do §SINJ), em vez de as células se deslocarem para a esquerda (tabelas dos Anexos I e II da Lei 15.352/2026); (3) rótulo e nome de TÍTULO/CAPÍTULO/Seção no mesmo parágrafo, separados por <br>, são separados antes da D11 para serem reunidos com ' — ' (Lei 10.741/2003); (4) no título com nota entre o rótulo e o nome, a linha que vem depois do nome no mesmo parágrafo (rubrica do artigo) fica em parágrafo próprio (Seção IV da Lei 11.340/2006). Proposta: incorporar os quatro ajustes ao ferramentas/onda9_planalto.py.",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo3/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Relações altera com 8 leis (a LGPD com alvo LEI-FEDERAL-13709-2018-LGPD) e revoga com a MP nº 1.319/2025.",
+   "Rótulos 'CAPÍTULO IX' e 'Seção I' citados entre aspas no art. 1º (texto da lei alterada) ficaram como parágrafos, sem título Markdown."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Ementa da página termina em 'dá outras providência' (sem 's'); mantido.",
+   "O manifesto estima 2.367 palavras; a conferência do script conta 2.404 no PDF (contagens diferentes)."
+  ]
+ },
+ {
+  "id": "R9-006",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15233-2025-AGORA-TEM-ESPECIALISTAS.md",
+  "titulo_curto": "Lei 15.233/2025 — Programa Agora Tem Especialistas",
+  "linhas": 427,
+  "temas": [
+   "atencao-ambulatorial-especializada",
+   "regulacao-do-acesso",
+   "financiamento-e-descentralizacao"
+  ],
+  "pdf_bytes": 54567,
+  "pdf_sha256": "e41e15ad71a326b044c1b68d331c4e575e1b97d39a352880d36ba8323c9e2b19",
+  "html_sha256": "c75a8143ced7baf7bcda5bfb962610f62d334c626a7adb2181007f7c51292961",
+  "baixado_em": "2026-12-24 23:26",
+  "palavras_pdf": 4164,
+  "palavras_md": 4164,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Nenhuma alteração anotada",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia de ferramentas/onda9_planalto.py com quatro ajustes: (1) texto com estilo CSS text-decoration:line-through também vai entre ~~ ~~ (D9), além de <strike>, <s> e <del> — o Planalto risca assim dispositivos das Leis 13.301/2016, 11.340/2006 e 10.741/2003, que o extrator do repositório transcrevia como texto comum; (2) células com rowspan ocupam a coluna nas linhas seguintes, que ficam com a célula vazia (regra 4 do §SINJ), em vez de as células se deslocarem para a esquerda (tabelas dos Anexos I e II da Lei 15.352/2026); (3) rótulo e nome de TÍTULO/CAPÍTULO/Seção no mesmo parágrafo, separados por <br>, são separados antes da D11 para serem reunidos com ' — ' (Lei 10.741/2003); (4) no título com nota entre o rótulo e o nome, a linha que vem depois do nome no mesmo parágrafo (rubrica do artigo) fica em parágrafo próprio (Seção IV da Lei 11.340/2006). Proposta: incorporar os quatro ajustes ao ferramentas/onda9_planalto.py.",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo3/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Subtema politica-e-organizacao-da-regulacao (art. 47-A da Lei 8.080 incluído: sistema de dados do tempo de espera e registro da regulação assistencial).",
+   "Relações altera com seis leis (a Lei 8.080 com alvo LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE) e revoga os §§ 2º a 4º do art. 22 da Lei 12.871/2013."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-028",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11340-2006-LEI-MARIA-DA-PENHA.md",
+  "titulo_curto": "Lei 11.340/2006 — Lei Maria da Penha",
+  "linhas": 609,
+  "temas": [
+   "saude-da-mulher",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 97316,
+  "pdf_sha256": "c7888c69cb5d9ce5eacd8af0f05c926a637eaf088a8e359c14441965e804e20a",
+  "html_sha256": "7fca856cff560a9880981550b929a38455abb8b6ed8c9e7295f1ee7806db2e97",
+  "baixado_em": "2026-12-24 23:27",
+  "palavras_pdf": 7461,
+  "palavras_md": 7461,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.455, de 2026",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "violencia-e-protecao-a-vitimas",
+    "nome": "Violência e proteção às vítimas",
+    "descricao": "Atenção às pessoas em situação de violência doméstica, sexual e interpessoal: notificação compulsória de violência, atendimento na rede de saúde, rede de proteção e medidas protetivas",
+    "justificativa": "A Lei Maria da Penha (e normas como a Lei 10.778/2003 e a Lei 12.845/2013) trata de violência contra a mulher, que não cabe bem em saude-da-mulher (ginecologia e saúde reprodutiva) nem em direitos-dos-usuarios-e-equidade"
+   }
+  ],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia de ferramentas/onda9_planalto.py com quatro ajustes: (1) texto com estilo CSS text-decoration:line-through também vai entre ~~ ~~ (D9), além de <strike>, <s> e <del> — o Planalto risca assim dispositivos das Leis 13.301/2016, 11.340/2006 e 10.741/2003, que o extrator do repositório transcrevia como texto comum; (2) células com rowspan ocupam a coluna nas linhas seguintes, que ficam com a célula vazia (regra 4 do §SINJ), em vez de as células se deslocarem para a esquerda (tabelas dos Anexos I e II da Lei 15.352/2026); (3) rótulo e nome de TÍTULO/CAPÍTULO/Seção no mesmo parágrafo, separados por <br>, são separados antes da D11 para serem reunidos com ' — ' (Lei 10.741/2003); (4) no título com nota entre o rótulo e o nome, a linha que vem depois do nome no mesmo parágrafo (rubrica do artigo) fica em parágrafo próprio (Seção IV da Lei 11.340/2006). Proposta: incorporar os quatro ajustes ao ferramentas/onda9_planalto.py.",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo3/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Título da Seção IV do Capítulo II do Título IV: 'Seção IV (Incluído pela Lei nº 13.641, de 2018) — Do Crime de Descumprimento de Medidas Protetivas de Urgência', com a rubrica do art. 24-A em parágrafo próprio.",
+   "Temas saude-da-mulher e direitos-dos-usuarios-e-equidade, os mais próximos; proposto tema novo para violência."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Nota '(Redação dada Lei nº 14.310, de 2022) Vigência' sem 'pela' no art. 38-A, parágrafo único; mantida.",
+   "A pena original do art. 24-A é riscada na página só por CSS; o extrator do repositório não a riscava."
+  ]
+ },
+ {
+  "id": "R9-027",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-10741-2003-ESTATUTO-DA-PESSOA-IDOSA.md",
+  "titulo_curto": "Lei 10.741/2003 — Estatuto da Pessoa Idosa",
+  "linhas": 1252,
+  "temas": [
+   "saude-da-pessoa-idosa",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 136684,
+  "pdf_sha256": "dd950258175fa40487e10283ffa0e5bda4bd5b18a77e43e5455839c875ebb797",
+  "html_sha256": "50ffa8b3d88ec38eadb7beb309d0a47e06f6a1efa609f70e79e962b7b9e67871",
+  "baixado_em": "2026-12-24 23:28",
+  "palavras_pdf": 13803,
+  "palavras_md": 13803,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.163, de 2025 (topo: Vide Lei nº 15.582, de 2026)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [
+   {
+    "descricao": "Cópia de ferramentas/onda9_planalto.py com quatro ajustes: (1) texto com estilo CSS text-decoration:line-through também vai entre ~~ ~~ (D9), além de <strike>, <s> e <del> — o Planalto risca assim dispositivos das Leis 13.301/2016, 11.340/2006 e 10.741/2003, que o extrator do repositório transcrevia como texto comum; (2) células com rowspan ocupam a coluna nas linhas seguintes, que ficam com a célula vazia (regra 4 do §SINJ), em vez de as células se deslocarem para a esquerda (tabelas dos Anexos I e II da Lei 15.352/2026); (3) rótulo e nome de TÍTULO/CAPÍTULO/Seção no mesmo parágrafo, separados por <br>, são separados antes da D11 para serem reunidos com ' — ' (Lei 10.741/2003); (4) no título com nota entre o rótulo e o nome, a linha que vem depois do nome no mesmo parágrafo (rubrica do artigo) fica em parágrafo próprio (Seção IV da Lei 11.340/2006). Proposta: incorporar os quatro ajustes ao ferramentas/onda9_planalto.py.",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo3/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Título do Capítulo V do Título IV com o nome antigo riscado, o nome novo e a nota '(Redação dada pela Lei nº 14.423, de 2022)', nessa ordem, numa linha só (ajuste à mão depois do extrator).",
+   "Alteração mais recente: Lei nº 15.163/2025; a Lei nº 15.582/2026 aparece só como 'Vide' no topo.",
+   "Relações altera com seis atos (Lei 8.842/1994, Código Penal, Lei das Contravenções Penais, Leis 9.455/1997, 6.368/1976 e 10.048/2000), alvo null."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Erros da página mantidos: 'Art. 111. O O art. 21', 'O art 1º' no art. 114, 'Humberto Sérgio Costa LIma'.",
+   "O nome do Título IV ('Da Política de Atendimento ao Idoso') não foi atualizado pelo Planalto para 'pessoa idosa'.",
+   "Cinco dispositivos riscados só por CSS na página; o extrator do repositório não os riscava."
+  ]
+ }
+]

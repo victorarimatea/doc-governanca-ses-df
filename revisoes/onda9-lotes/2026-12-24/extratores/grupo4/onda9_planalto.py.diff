@@ -1,0 +1,44 @@
+--- ferramentas/onda9_planalto.py
++++ grupo4/onda9_planalto.py
+@@ -159,7 +159,8 @@
+             self.flush(); self.blocos.append(('img', alt or os.path.basename(n.get('src') or ''))); return
+         if nm == 'table' and self.tabela_de_dados(n):
+             self.flush(); self.blocos.append(('tab', self.tabela(n))); return
+-        if nm in RISCO:
++        if nm in RISCO or re.search(r'text-decoration\s*:[^;]*line-through', n.get('style') or '', re.I):
++            # grupo4 (24/12/2026): riscado também por CSS inline (text-decoration: line-through), como na Lei 13.819/2019
+             for c in n.children:
+                 self.walk(c, True)
+             return
+@@ -216,12 +217,30 @@
+         return ' <br> '.join(p for p in partes if p).replace('|', '\\|')
+ 
+     def tabela(self, t):
++        # grupo4 (24/12/2026): rowspan também reserva a coluna (vazia) nas linhas seguintes, como o
++        # colspan; sem isso, as células das linhas de baixo deslizam para a esquerda (Anexo da Lei 11.350/2006)
+         out = []
++        pend = {}  # coluna -> linhas que ainda ficam ocupadas por um rowspan de cima
+         for tr in self.linhas_tab(t):
+             row = []
++
++            def ocupa():
++                while pend.get(len(row), 0) > 0:
++                    pend[len(row)] -= 1
++                    row.append('')
+             for c in tr.find_all(['td', 'th'], recursive=False):
++                ocupa()
++                cs, rs = int(c.get('colspan') or 1), int(c.get('rowspan') or 1)
++                for k in range(cs):
++                    if rs > 1:
++                        pend[len(row) + k] = rs - 1
+                 row.append(self.celula(c))
+-                row += [''] * (int(c.get('colspan') or 1) - 1)
++                row += [''] * (cs - 1)
++            ocupa()
++            while any(v > 0 and k >= len(row) for k, v in pend.items()):
++                k = min(k for k, v in pend.items() if v > 0 and k >= len(row))
++                row += [''] * (k - len(row))
++                ocupa()
+             if any(x.strip() for x in row):
+                 out.append(row)
+         return out

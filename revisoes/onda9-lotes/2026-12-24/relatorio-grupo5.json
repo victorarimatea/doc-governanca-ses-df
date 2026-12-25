@@ -1,0 +1,295 @@
+[
+ {
+  "id": "R9-024",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11634-2007-VINCULACAO-DA-GESTANTE-A-MATERNIDADE.md",
+  "titulo_curto": "Lei 11.634/2007 — direito da gestante ao conhecimento e à vinculação prévia à maternidade do parto e das intercorrências no SUS",
+  "linhas": 114,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "regulacao-do-acesso",
+   "transferencias-e-capacidade"
+  ],
+  "pdf_bytes": 24611,
+  "pdf_sha256": "2830c36c4064becb3dc52333cb03718adeb4030cce7d43ccad37c96bb962d9db",
+  "html_sha256": "5a562401ea3fc395abf39731ebac945e5aaef2484acc7c9f793ea912da6202b8",
+  "baixado_em": "2026-12-24 23:22",
+  "palavras_pdf": 274,
+  "palavras_md": 274,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "O texto riscado por estilo CSS em linha (style=\"text-decoration:line-through\", sem <strike>/<s>/<del>) também vai entre ~~ ~~, com o riscado valendo para os descendentes do elemento; sem o ajuste, dispositivos riscados na página saíam como texto comum (LC 187/2021: quatro \"(VETADO)\"; Lei 12.732/2012: art. 2º-A da MP 1.301/2025; Lei 12.764/2012: parágrafo único do art. 3º; Lei 6.360/1976: arts. 5º e 14). Proposta: incorporar ao ferramentas/onda9_planalto.py (o grupo 4 fez o mesmo ajuste).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo5/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Temas: acrescentado transferencias-e-capacidade (art. 2º, transferência segura da gestante), com os subtemas acesso-em-urgencia-e-internacao (vinculação à maternidade do parto, como a Portaria SES-DF 1.321/2018) e transferencias-inter-hospitalares",
+   "Assinaturas separadas por <br> na página viraram um parágrafo cada"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-055",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15572-2026-IMPLANTES-CIRURGICOS.md",
+  "titulo_curto": "Lei 15.572/2026 — requisitos essenciais dos implantes cirúrgicos e notificação compulsória das falhas detectadas",
+  "linhas": 118,
+  "temas": [
+   "seguranca-do-paciente",
+   "cuidado-perioperatorio",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 24150,
+  "pdf_sha256": "2fbd0128a8ed0527a92b6f8b45c95fe751aa41b0010d4d3b30322f2089ed4625",
+  "html_sha256": "8bce8bbdb0b8586028b882a724f5089607da4a87a9a6b263c777bb4e284ced8c",
+  "baixado_em": "2026-12-24 23:23",
+  "palavras_pdf": 289,
+  "palavras_md": 289,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "vigilancia-sanitaria-de-produtos",
+    "nome": "Vigilância sanitária de produtos",
+    "descricao": "Registro, rotulagem, publicidade, controle de qualidade e notificação de falhas de medicamentos, dispositivos médicos e implantes, cosméticos, saneantes e outros produtos sujeitos à vigilância sanitária",
+    "motivo": "vigilancia-em-saude junta notificação compulsória, vigilância epidemiológica e sanitária; as leis de produtos (6.360/1976, 15.572/2026) não têm tema próprio e ficam misturadas com a vigilância epidemiológica"
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "O texto riscado por estilo CSS em linha (style=\"text-decoration:line-through\", sem <strike>/<s>/<del>) também vai entre ~~ ~~, com o riscado valendo para os descendentes do elemento; sem o ajuste, dispositivos riscados na página saíam como texto comum (LC 187/2021: quatro \"(VETADO)\"; Lei 12.732/2012: art. 2º-A da MP 1.301/2025; Lei 12.764/2012: parágrafo único do art. 3º; Lei 6.360/1976: arts. 5º e 14). Proposta: incorporar ao ferramentas/onda9_planalto.py (o grupo 4 fez o mesmo ajuste).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo5/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Temas: acrescentado vigilancia-em-saude (notificação compulsória e autorização sanitária prévia)",
+   "Assinaturas separadas por <br> viraram um parágrafo cada"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-031",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-12764-2012-DIREITOS-DA-PESSOA-COM-AUTISMO.md",
+  "titulo_curto": "Lei 12.764/2012 — Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista, com a Ciptea (Lei 13.977/2020); texto compilado, alterações até a Lei 15.256/2025",
+  "linhas": 217,
+  "temas": [
+   "saude-da-pessoa-com-deficiencia",
+   "saude-mental",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 40016,
+  "pdf_sha256": "5781862a0b89acbda2eb7f431c495bbf7583c0fdb0f2b725420bbfd176f3f5da",
+  "html_sha256": "3f11786dae08a55d44ba3839b595beafc7e1697df07a4b5ce5d3eacbc172221a",
+  "baixado_em": "2026-12-24 23:23",
+  "palavras_pdf": 1483,
+  "palavras_md": 1483,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.256, de 2025",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "O texto riscado por estilo CSS em linha (style=\"text-decoration:line-through\", sem <strike>/<s>/<del>) também vai entre ~~ ~~, com o riscado valendo para os descendentes do elemento; sem o ajuste, dispositivos riscados na página saíam como texto comum (LC 187/2021: quatro \"(VETADO)\"; Lei 12.732/2012: art. 2º-A da MP 1.301/2025; Lei 12.764/2012: parágrafo único do art. 3º; Lei 6.360/1976: arts. 5º e 14). Proposta: incorporar ao ferramentas/onda9_planalto.py (o grupo 4 fez o mesmo ajuste).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo5/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Temas: acrescentado direitos-dos-usuarios-e-equidade (direitos da pessoa com TEA, Ciptea, prioridade de atendimento)",
+   "Relações: altera a Lei 8.112/1990 (art. 98, § 3º) e regulamentada pelo Decreto 8.368/2014 (link Regulamento), ambos fora do acervo (alvo null)",
+   "O art. 3º-A lista campos da Ciptea (CPF, endereço etc.): texto da lei, sem dado de pessoa, transcrito por inteiro"
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Na página, o § 1º do art. 3º vem sem espaço (\"§1º\") e o inciso VIII do art. 2º termina em ponto antes do inciso IX acrescido; mantidos e anotados"
+  ]
+ },
+ {
+  "id": "R9-023",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-12732-2012-PRAZO-DO-PRIMEIRO-TRATAMENTO-DO-CANCER.md",
+  "titulo_curto": "Lei 12.732/2012 — primeiro tratamento do câncer no SUS em até 60 dias do diagnóstico, exames em 30 dias e notificação compulsória das neoplasias; texto compilado, alterações até a Lei 15.233/2025 (radioterapia e diálise)",
+  "linhas": 166,
+  "temas": [
+   "atencao-oncologica",
+   "regulacao-do-acesso",
+   "doencas-cronicas-nao-transmissiveis",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 38950,
+  "pdf_sha256": "7e2279d18e0a47b4f15bb79ef770b798f172cb353b5544b0e03dcf5021c956bd",
+  "html_sha256": "1a068d8dfb716b3ca2a6207af79aaa2787a4044c48103a0d57b51c90b2c3c7a9",
+  "baixado_em": "2026-12-24 23:23",
+  "palavras_pdf": 1538,
+  "palavras_md": 1538,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.233, de 2025",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "O texto riscado por estilo CSS em linha (style=\"text-decoration:line-through\", sem <strike>/<s>/<del>) também vai entre ~~ ~~, com o riscado valendo para os descendentes do elemento; sem o ajuste, dispositivos riscados na página saíam como texto comum (LC 187/2021: quatro \"(VETADO)\"; Lei 12.732/2012: art. 2º-A da MP 1.301/2025; Lei 12.764/2012: parágrafo único do art. 3º; Lei 6.360/1976: arts. 5º e 14). Proposta: incorporar ao ferramentas/onda9_planalto.py (o grupo 4 fez o mesmo ajuste).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo5/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Temas: acrescentados doencas-cronicas-nao-transmissiveis (art. 2º-B, tratamento dialítico, Lei 15.233/2025) e vigilancia-em-saude (art. 4º-A, notificação compulsória das neoplasias); subtemas de regulacao-do-acesso deixados vazios (o prazo abrange cirurgia, radioterapia e quimioterapia, sem um subtema só)",
+   "Assunto curto do nome mantido (PRAZO-DO-PRIMEIRO-TRATAMENTO-DO-CANCER), embora a lei hoje trate também de radioterapia e diálise"
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Anotação \"(Incluído pela Lei nº 13.685,de 2018)\" sem espaço depois da vírgula, como na página"
+  ]
+ },
+ {
+  "id": "R9-002",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-13257-2016-MARCO-LEGAL-DA-PRIMEIRA-INFANCIA.md",
+  "titulo_curto": "Lei 13.257/2016 — Marco Legal da Primeira Infância (políticas públicas para a primeira infância e alterações do ECA, do CPP, da CLT e das Leis 11.770/2008 e 12.662/2012); texto compilado, alterações até a Lei 15.220/2025",
+  "linhas": 509,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-materna-e-infantil",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 67506,
+  "pdf_sha256": "7391db6bb7adea15883b34bc5667bb1a0799bfca9466e659246ab720fb32caee",
+  "html_sha256": "4d59f4f2e9686fc17a8e40558e1f5360f5af29b4de97e89c7f9da048803cb402",
+  "baixado_em": "2026-12-24 23:23",
+  "palavras_pdf": 5662,
+  "palavras_md": 5662,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.220, de 2025",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "O texto riscado por estilo CSS em linha (style=\"text-decoration:line-through\", sem <strike>/<s>/<del>) também vai entre ~~ ~~, com o riscado valendo para os descendentes do elemento; sem o ajuste, dispositivos riscados na página saíam como texto comum (LC 187/2021: quatro \"(VETADO)\"; Lei 12.732/2012: art. 2º-A da MP 1.301/2025; Lei 12.764/2012: parágrafo único do art. 3º; Lei 6.360/1976: arts. 5º e 14). Proposta: incorporar ao ferramentas/onda9_planalto.py (o grupo 4 fez o mesmo ajuste).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo5/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Temas: acrescentado direitos-dos-usuarios-e-equidade (prioridade absoluta e direitos da criança); relações altera para ECA, CPP, CLT, Lei 11.770/2008 e Lei 12.662/2012, todos fora do acervo (alvo null)",
+   "Assinaturas separadas por <br> viraram um parágrafo cada"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-010",
+  "arquivo_md": "01-legislacao-federal/LEI-COMPLEMENTAR-FEDERAL-187-2021-CERTIFICACAO-DE-ENTIDADES-BENEFICENTES.md",
+  "titulo_curto": "LC 187/2021 — certificação das entidades beneficentes (Cebas) de saúde, educação e assistência social e imunidade de contribuições à seguridade social, com a promulgação das partes vetadas (2022); texto compilado, alterações até a Lei 14.350/2022",
+  "linhas": 787,
+  "temas": [
+   "contratualizacao-e-parcerias",
+   "financiamento-e-descentralizacao",
+   "organizacao-do-sus"
+  ],
+  "pdf_bytes": 139287,
+  "pdf_sha256": "de125c8af30bd59e750748e286b9b79e5625372cbedc45812094646d8045b5ec",
+  "html_sha256": "1a7be12b9bd71efc5ff305fb8dd721f98124b8f7806d66a9e97befa23ec7e338",
+  "baixado_em": "2026-12-24 23:23",
+  "palavras_pdf": 9855,
+  "palavras_md": 9854,
+  "faltando": 2,
+  "sobrando": 1,
+  "explicacao_diferencas": "PDF contado sem os dois quadros do Planalto (o do topo e o da promulgação das partes vetadas, 9 palavras). Faltam \"d\" e \"e\" e sobra \"de\": no caput do art. 41 a página escreve \"de assistência social\" com letter-spacing, e o PyMuPDF lê do PDF as duas letras separadas no começo da linha; o HTML tem \"de\".",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.350, de 2022 (remissão mais recente: Vide Lei nº 15.486, de 2026)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "O texto riscado por estilo CSS em linha (style=\"text-decoration:line-through\", sem <strike>/<s>/<del>) também vai entre ~~ ~~, com o riscado valendo para os descendentes do elemento; sem o ajuste, dispositivos riscados na página saíam como texto comum (LC 187/2021: quatro \"(VETADO)\"; Lei 12.732/2012: art. 2º-A da MP 1.301/2025; Lei 12.764/2012: parágrafo único do art. 3º; Lei 6.360/1976: arts. 5º e 14). Proposta: incorporar ao ferramentas/onda9_planalto.py (o grupo 4 fez o mesmo ajuste).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo5/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Retirado do corpo o segundo quadro do Planalto (Presidência da República / Casa Civil / Subchefia para Assuntos Jurídicos, com brasão), que abre o ato de promulgação das partes vetadas no fim da página; a conferência tira do PDF os dois quadros",
+   "O ato de promulgação das partes vetadas (8/7/2022), que a página reproduz depois do texto sancionado, foi transcrito por inteiro, na ordem da página",
+   "Temas: acrescentado organizacao-do-sus (prestação de serviços das entidades de saúde ao SUS, Proadi-SUS); nenhum tema próprio para entidades beneficentes, contratualizacao-e-parcerias tomado como principal",
+   "Links do topo separados por <br> viraram um parágrafo cada"
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Os dispositivos \"(VETADO)\" substituídos pela promulgação aparecem riscados só por CSS, e o texto promulgado vem logo depois com a nota \"(Promulgação partes vetadas)\"; mantidos como na página"
+  ]
+ },
+ {
+  "id": "R9-014",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-6360-1976-VIGILANCIA-SANITARIA-DE-MEDICAMENTOS.md",
+  "titulo_curto": "Lei 6.360/1976 — vigilância sanitária de medicamentos, drogas, insumos farmacêuticos, correlatos, cosméticos e saneantes (registro, rotulagem, licenciamento, fiscalização; inclui os genéricos da Lei 9.787/1999); texto compilado, alterações até a Lei 15.440/2026",
+  "linhas": 774,
+  "temas": [
+   "vigilancia-em-saude",
+   "assistencia-farmaceutica",
+   "funcionamento-e-infraestrutura-de-servicos"
+  ],
+  "pdf_bytes": 109766,
+  "pdf_sha256": "ce0dcb337ae6c51479b47996be7f315b8b325d74bd3efd5c49d433a6cf437455",
+  "html_sha256": "e31ac3c22c0aa4df8adb21436da6bd90053061a16176742f603c56afdde646cd",
+  "baixado_em": "2026-12-24 23:23",
+  "palavras_pdf": 10548,
+  "palavras_md": 10548,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.440, de 2026",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "vigilancia-sanitaria-de-produtos",
+    "nome": "Vigilância sanitária de produtos",
+    "descricao": "Registro, rotulagem, publicidade, controle de qualidade e notificação de falhas de medicamentos, dispositivos médicos e implantes, cosméticos, saneantes e outros produtos sujeitos à vigilância sanitária",
+    "motivo": "vigilancia-em-saude junta notificação compulsória, vigilância epidemiológica e sanitária; as leis de produtos (6.360/1976, 15.572/2026) não têm tema próprio e ficam misturadas com a vigilância epidemiológica"
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "O texto riscado por estilo CSS em linha (style=\"text-decoration:line-through\", sem <strike>/<s>/<del>) também vai entre ~~ ~~, com o riscado valendo para os descendentes do elemento; sem o ajuste, dispositivos riscados na página saíam como texto comum (LC 187/2021: quatro \"(VETADO)\"; Lei 12.732/2012: art. 2º-A da MP 1.301/2025; Lei 12.764/2012: parágrafo único do art. 3º; Lei 6.360/1976: arts. 5º e 14). Proposta: incorporar ao ferramentas/onda9_planalto.py (o grupo 4 fez o mesmo ajuste).",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo5/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Temas: vigilancia-em-saude como principal (a lei trata do registro e da vigilância sanitária de medicamentos, cosméticos, saneantes e correlatos), assistencia-farmaceutica e funcionamento-e-infraestrutura-de-servicos (licenciamento de estabelecimentos e responsabilidade técnica, Títulos VIII e IX)",
+   "O Título XIII vem na página com rótulo e nome na mesma linha (\"TÍTULO XIII – Das infrações e Penalidades\"); o conversor não o reconheceu como título e ele recebeu ### à mão, mantendo o \"–\" da página",
+   "Relações: regulamentada pelos Decretos 79.094/1977 e 8.077/2013 (links Regulamento), fora do acervo"
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Ordinais escritos ora com º, ora com \"o\" sobrescrito, e 8 ordinais riscados sozinhos; frase final com \"Publicado\" em maiúscula; mantidos como na página"
+  ]
+ }
+]
