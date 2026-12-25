@@ -7,7 +7,7 @@
 **Tipo de alteração:** Transcrição — Onda 9, lote 1 (noite de 24/12/2026): 33 leis federais da saúde pública na pasta 01
 **Autorizado por:** tarefa agendada da Onda 9 (pedido do Victor de 24/12/2026, PR #55); `AUTONOMIA.md` §1 (transcrição conferida, metadados, índice, controle, roteiro e backlog)
 **Status:** ativo
-**Exposição de motivos:** primeira noite do R9-03. A fila (`onda9_fila.py 40 --palavras 150000`) deu 33 leis e 149.970 palavras da página; cinco agentes em paralelo, cerca de 30 mil palavras cada.
+**Exposição de motivos:** primeira noite do R9-03 (PR #56; acerto de redação da TAXONOMIA.md e deste item no PR seguinte). A fila (`onda9_fila.py 40 --palavras 150000`) deu 33 leis e 149.970 palavras da página; cinco agentes em paralelo, cerca de 30 mil palavras cada.
 
 ### Alterações
 - 33 transcrições novas em `01-legislacao-federal/` (151.037 palavras), do texto compilado do Planalto baixado em 24/12/2026 pelo Chromium sem interface, todas `vigente`, nenhuma dividida:
@@ -38,7 +38,7 @@
 
 ### Pendências
 - Decisão reservada ESPECIE-DECRETO-LEI-ONDA9 (6 decretos-leis esperando).
-- Item reservado TEMAS-ONDA9-2026-12-24 (caixa de decisões): "Vigilância sanitária de produtos" e "Auditoria, controle e avaliação". As Leis 11.340/2006, 12.845/2013, 10.778/2003 e 9.434/1997 devem ser reclassificadas quando forem criados os temas já aprovados "Atenção às pessoas em situação de violência" e "Doação e transplante de órgãos e tecidos" (TEMAS-ONDA6-L10 e L12, aprovados em 21/12).
+- Item reservado TEMAS-ONDA9-2026-12-24 (caixa de decisões): "Vigilância sanitária de produtos" e "Auditoria, controle e avaliação". As Leis 11.340/2006, 12.845/2013 e 10.778/2003 entram em "Atenção às pessoas em situação de violência" quando a revisão semanal criar o tema (TEMAS-ONDA6-L10, aprovado em 21/12); a Lei 9.434/1997 é o segundo documento de "Doação e transplante de órgãos e tecidos" (TEMAS-ONDA6-L12 mandou esperar o segundo documento) e foi levada ao mesmo item.
 - Extrator, propostas não testadas nesta noite: rótulo e nome na mesma linha com " - " ou " – " (Leis 5.991/1973 e 6.360/1976); "LIVRO I" seguido de "PARTE GERAL" num só título (Lei 13.146/2015); ignorar elementos com `display:none` e comparar os controles sem pontuação ("Não remover!", Lei 11.343/2006).
 - `onda9_consolidar.py`: acrescentar a conferência do riscado por estilo (hoje no rastro do lote, `coordenadora/conferir_riscado_por_estilo.py`).
 - Lei 9.782/1999: a página da lista (`l9782.htm`) e a do link "Texto compilado" (`L9782compilado.htm`) diferem em cerca de 2.900 palavras; a transcrição seguiu a da lista, que tem as notas até a Lei 15.524/2026. Conferir na revisão semanal qual é a referência.
