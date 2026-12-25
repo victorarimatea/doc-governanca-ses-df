@@ -38,7 +38,7 @@ governanca-ses-df/
 ├── REVISAO-CONTROLE.md                Controle de revisão: versão, PDF-fonte, SHA-256 e vigência de cada documento (Trilha M, M-01)
 ├── assets/                            Imagens com informação dos documentos, uma pasta por id_documento (critério de guarda da Trilha I)
 ├── revisoes/                          Relatórios da Trilha M: busca temática mensal e revisão semanal
-├── 01-legislacao-federal/             Leis e decretos federais (25 documentos)
+├── 01-legislacao-federal/             Leis e decretos federais (58 documentos)
 ├── 02-legislacao-distrital/           Legislação e portarias distritais (56 documentos)
 ├── 03-portarias-ministeriais/         Portarias GM/MS e SAES/MS, portarias de consolidação e resoluções da CIT e do CNS (28 documentos; 7 divididos em 31 partes)
 ├── 03-resolucoes-cfm/                 Resoluções CFM (27 documentos)

@@ -8,70 +8,70 @@
 
 ## Temas e distribuição do acervo
 
-6 eixos e 56 temas. Contagem em 21/12/2026 sobre os 760 arquivos do acervo, depois das 13 obras finais da Onda 6 (v1.88.0) (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
+6 eixos e 56 temas. Contagem em 24/12/2026 sobre os 793 arquivos do acervo, depois do lote 1 da Onda 9 (33 leis federais, v1.90.0) (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
 
 | Código | Tema | Slug | O que reúne | Tema principal | Total |
 |---|---|---|---|---|---|
-| A1 | Organização do SUS | `organizacao-do-sus` | Regras gerais do SUS, articulação interfederativa, participação social e normas consolidadas | 14 | 18 |
-| A2 | Estrutura da SES-DF | `estrutura-da-ses-df` | Regimento, colegiados, redes e órgãos instituídos na SES-DF | 17 | 25 |
-| A3 | Planejamento em saúde | `planejamento-em-saude` | PDS, PAS, PPA e demais instrumentos de planejamento e seus colegiados | 8 | 21 |
-| A4 | Financiamento e descentralização | `financiamento-e-descentralizacao` | Repasse e execução descentralizada de recursos, incentivos financeiros e tabela SUS | 5 | 14 |
+| A1 | Organização do SUS | `organizacao-do-sus` | Regras gerais do SUS, articulação interfederativa, participação social e normas consolidadas | 15 | 23 |
+| A2 | Estrutura da SES-DF | `estrutura-da-ses-df` | Regimento, colegiados, redes e órgãos instituídos na SES-DF | 17 | 26 |
+| A3 | Planejamento em saúde | `planejamento-em-saude` | PDS, PAS, PPA e demais instrumentos de planejamento e seus colegiados | 8 | 22 |
+| A4 | Financiamento e descentralização | `financiamento-e-descentralizacao` | Repasse e execução descentralizada de recursos, incentivos financeiros e tabela SUS | 6 | 18 |
 | A5 | Carteira de serviços | `carteira-de-servicos` | RENASES e definição das ações e serviços ofertados | 4 | 15 |
-| A6 | Contratualização e parcerias | `contratualizacao-e-parcerias` | Licitações, contratos de gestão, convênios e parceiros que executam serviços | 11 | 16 |
-| A7 | Direitos dos usuários e equidade | `direitos-dos-usuarios-e-equidade` | Direitos e deveres dos usuários, ouvidoria, populações em situação de vulnerabilidade e decisões de direitos humanos aplicadas ao SUS | 7 | 28 |
-| B1 | Atenção hospitalar | `atencao-hospitalar` | Organização dos hospitais, da atenção especializada hospitalar e da alta, e condutas clínicas no hospital | 7 | 118 |
-| B2 | Urgência e emergência | `urgencia-e-emergencia` | Portas de urgência, componente hospitalar da RUE, atendimento pré-hospitalar, unidades de pronto atendimento e funcionamento dos prontos-socorros | 26 | 58 |
-| B3 | Saúde mental | `saude-mental` | Fluxos e serviços da atenção psicossocial | 17 | 27 |
-| B4 | Assistência farmacêutica | `assistencia-farmaceutica` | Fornecimento, dispensação e controle de medicamentos | 33 | 124 |
-| B5 | Vigilância em saúde | `vigilancia-em-saude` | Notificação compulsória e vigilância epidemiológica e sanitária | 24 | 107 |
-| B6 | Atenção materna e infantil | `atencao-materna-e-infantil` | Gestação (pré-natal e intercorrências), parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano | 29 | 69 |
-| B7 | Terapia intensiva | `terapia-intensiva` | Unidades de terapia intensiva adulto, pediátrica e neonatal (admissão, alta, funcionamento e cuidado intensivo) | 7 | 24 |
-| B8 | Cuidados paliativos | `cuidados-paliativos` | Cuidados paliativos, terminalidade, diretivas antecipadas de vontade e controle de sintomas | 7 | 10 |
+| A6 | Contratualização e parcerias | `contratualizacao-e-parcerias` | Licitações, contratos de gestão, convênios e parceiros que executam serviços | 12 | 18 |
+| A7 | Direitos dos usuários e equidade | `direitos-dos-usuarios-e-equidade` | Direitos e deveres dos usuários, ouvidoria, populações em situação de vulnerabilidade e decisões de direitos humanos aplicadas ao SUS | 8 | 36 |
+| B1 | Atenção hospitalar | `atencao-hospitalar` | Organização dos hospitais, da atenção especializada hospitalar e da alta, e condutas clínicas no hospital | 8 | 121 |
+| B2 | Urgência e emergência | `urgencia-e-emergencia` | Portas de urgência, componente hospitalar da RUE, atendimento pré-hospitalar, unidades de pronto atendimento e funcionamento dos prontos-socorros | 27 | 60 |
+| B3 | Saúde mental | `saude-mental` | Fluxos e serviços da atenção psicossocial | 19 | 30 |
+| B4 | Assistência farmacêutica | `assistencia-farmaceutica` | Fornecimento, dispensação e controle de medicamentos | 34 | 126 |
+| B5 | Vigilância em saúde | `vigilancia-em-saude` | Notificação compulsória e vigilância epidemiológica e sanitária | 29 | 120 |
+| B6 | Atenção materna e infantil | `atencao-materna-e-infantil` | Gestação (pré-natal e intercorrências), parto e nascimento, atenção obstétrica e neonatal e bancos de leite humano | 30 | 71 |
+| B7 | Terapia intensiva | `terapia-intensiva` | Unidades de terapia intensiva adulto, pediátrica e neonatal (admissão, alta, funcionamento e cuidado intensivo) | 7 | 25 |
+| B8 | Cuidados paliativos | `cuidados-paliativos` | Cuidados paliativos, terminalidade, diretivas antecipadas de vontade e controle de sintomas | 7 | 12 |
 | B9 | Atenção domiciliar | `atencao-domiciliar` | Serviço de atenção domiciliar, desospitalização e cuidado no domicílio | 8 | 19 |
-| B10 | Atenção oncológica | `atencao-oncologica` | Diagnóstico, estadiamento, tratamento e acompanhamento do câncer | 19 | 42 |
-| B11 | Saúde bucal | `saude-bucal` | Atenção odontológica na atenção primária, especializada, hospitalar e de urgência | 30 | 50 |
-| B12 | Saúde da criança e do adolescente | `saude-da-crianca-e-do-adolescente` | Atenção à criança e ao adolescente além do período neonatal, inclusive pediatria especializada | 11 | 56 |
-| B13 | Reabilitação e fisioterapia | `reabilitacao-e-fisioterapia` | Fisioterapia, terapia ocupacional, fonoaudiologia e demais cuidados de reabilitação | 7 | 34 |
+| B10 | Atenção oncológica | `atencao-oncologica` | Diagnóstico, estadiamento, tratamento e acompanhamento do câncer | 21 | 44 |
+| B11 | Saúde bucal | `saude-bucal` | Atenção odontológica na atenção primária, especializada, hospitalar e de urgência | 32 | 52 |
+| B12 | Saúde da criança e do adolescente | `saude-da-crianca-e-do-adolescente` | Atenção à criança e ao adolescente além do período neonatal, inclusive pediatria especializada | 12 | 57 |
+| B13 | Reabilitação e fisioterapia | `reabilitacao-e-fisioterapia` | Fisioterapia, terapia ocupacional, fonoaudiologia e demais cuidados de reabilitação | 7 | 35 |
 | B14 | Apoio diagnóstico | `apoio-diagnostico` | Exames de imagem, medicina nuclear, endoscopia, métodos gráficos e laboratório | 4 | 38 |
 | B15 | Práticas integrativas e complementares | `praticas-integrativas-e-complementares` | Acupuntura e demais práticas integrativas e complementares em saúde (PICS) | 3 | 5 |
-| B16 | Atenção primária à saúde | `atencao-primaria-a-saude` | Organização da atenção primária, unidades básicas e equipes de saúde da família, acesso, acolhimento e cuidado longitudinal na APS | 34 | 112 |
-| B17 | Atenção ambulatorial especializada | `atencao-ambulatorial-especializada` | Ambulatórios e centros de especialidades, consultas e procedimentos ambulatoriais especializados e critérios de encaminhamento da APS à atenção secundária (o processo regulatório fica em C1) | 2 | 155 |
-| B18 | Cuidado perioperatório | `cuidado-perioperatorio` | Anestesia, cirurgia segura e cuidados pré, intra e pós-operatórios | 4 | 8 |
+| B16 | Atenção primária à saúde | `atencao-primaria-a-saude` | Organização da atenção primária, unidades básicas e equipes de saúde da família, acesso, acolhimento e cuidado longitudinal na APS | 35 | 113 |
+| B17 | Atenção ambulatorial especializada | `atencao-ambulatorial-especializada` | Ambulatórios e centros de especialidades, consultas e procedimentos ambulatoriais especializados e critérios de encaminhamento da APS à atenção secundária (o processo regulatório fica em C1) | 3 | 156 |
+| B18 | Cuidado perioperatório | `cuidado-perioperatorio` | Anestesia, cirurgia segura e cuidados pré, intra e pós-operatórios | 4 | 9 |
 | B19 | Saúde prisional | `saude-prisional` | Atenção à saúde das pessoas privadas de liberdade no sistema prisional | 12 | 20 |
 | B20 | IST, HIV e hepatites virais | `ist-hiv-e-hepatites-virais` | Prevenção (PrEP e PEP), diagnóstico, tratamento, assistência e notificação das infecções sexualmente transmissíveis, do HIV e das hepatites virais | 30 | 43 |
-| B21 | Doenças crônicas não transmissíveis | `doencas-cronicas-nao-transmissiveis` | Diabetes, obesidade, doenças cardiovasculares e renais crônicas, doenças respiratórias crônicas e suas complicações | 12 | 37 |
-| B22 | Saúde da mulher | `saude-da-mulher` | Ginecologia, saúde reprodutiva, reprodução assistida e rastreamento ginecológico; gestação e parto ficam em B6 | 6 | 22 |
-| B23 | Saúde da pessoa idosa | `saude-da-pessoa-idosa` | Atenção à pessoa idosa, avaliação geriátrica e funcional e acesso à geriatria | 3 | 12 |
-| B24 | Hematologia e hemoterapia | `hematologia-e-hemoterapia` | Doenças do sangue, hemoterapia, transfusão de hemocomponentes e serviços de sangue | 4 | 14 |
-| B25 | Saúde do homem | `saude-do-homem` | Atenção à saúde do homem, andrologia, hipogonadismo, disfunção sexual masculina e doenças da próstata (o câncer de próstata tem B10 como tema principal) | 2 | 4 |
-| B26 | Doenças infecciosas e transmissíveis | `doencas-infecciosas-e-transmissiveis` | Tuberculose, arboviroses e demais doenças infecciosas e transmissíveis, infecções relacionadas à assistência, uso de antimicrobianos e antifúngicos e resistência antimicrobiana; IST, HIV e hepatites virais ficam em B20 | 37 | 93 |
-| B27 | Saúde da pessoa com deficiência | `saude-da-pessoa-com-deficiencia` | Cuidado à pessoa com deficiência física, auditiva, visual, intelectual ou múltipla: reabilitação nos CER, órteses, próteses e meios auxiliares de locomoção, odontologia e cuidados específicos | 4 | 8 |
+| B21 | Doenças crônicas não transmissíveis | `doencas-cronicas-nao-transmissiveis` | Diabetes, obesidade, doenças cardiovasculares e renais crônicas, doenças respiratórias crônicas e suas complicações | 12 | 38 |
+| B22 | Saúde da mulher | `saude-da-mulher` | Ginecologia, saúde reprodutiva, reprodução assistida e rastreamento ginecológico; gestação e parto ficam em B6 | 9 | 26 |
+| B23 | Saúde da pessoa idosa | `saude-da-pessoa-idosa` | Atenção à pessoa idosa, avaliação geriátrica e funcional e acesso à geriatria | 4 | 13 |
+| B24 | Hematologia e hemoterapia | `hematologia-e-hemoterapia` | Doenças do sangue, hemoterapia, transfusão de hemocomponentes e serviços de sangue | 5 | 15 |
+| B25 | Saúde do homem | `saude-do-homem` | Atenção à saúde do homem, andrologia, hipogonadismo, disfunção sexual masculina e doenças da próstata (o câncer de próstata tem B10 como tema principal) | 2 | 5 |
+| B26 | Doenças infecciosas e transmissíveis | `doencas-infecciosas-e-transmissiveis` | Tuberculose, arboviroses e demais doenças infecciosas e transmissíveis, infecções relacionadas à assistência, uso de antimicrobianos e antifúngicos e resistência antimicrobiana; IST, HIV e hepatites virais ficam em B20 | 37 | 95 |
+| B27 | Saúde da pessoa com deficiência | `saude-da-pessoa-com-deficiencia` | Cuidado à pessoa com deficiência física, auditiva, visual, intelectual ou múltipla: reabilitação nos CER, órteses, próteses e meios auxiliares de locomoção, odontologia e cuidados específicos | 6 | 10 |
 | B28 | Neurologia | `neurologia` | Doenças neurológicas do adulto e da criança (epilepsia, cefaleias, doenças neuromusculares e degenerativas) e acesso à neurologia; AVC agudo fica em B2 | 1 | 5 |
 | B29 | Cuidados com a pele e feridas | `cuidados-com-a-pele-e-feridas` | Prevenção e tratamento de lesões de pele e feridas: lesão por pressão, lesões complexas e pé diabético, curativos e coberturas | 4 | 9 |
 | B30 | Imunização e vacinação | `imunizacao-e-vacinacao` | Vacinas, calendário e estratégias de vacinação, salas e serviços de vacinação; a vigilância das doenças fica em B5 | 8 | 14 |
 | B31 | Saúde do trabalhador | `saude-do-trabalhador` | Saúde e segurança dos trabalhadores, inclusive os da saúde: vigilância em saúde do trabalhador, acidentes de trabalho, exposição a riscos biológicos, equipamentos de proteção individual, afastamento e retorno ao trabalho e enfermagem do trabalho | 5 | 5 |
-| C1 | Regulação do acesso | `regulacao-do-acesso` | Política e operação da regulação de consultas, exames e leitos | 149 | 203 |
+| C1 | Regulação do acesso | `regulacao-do-acesso` | Política e operação da regulação de consultas, exames e leitos | 149 | 206 |
 | C2 | Classificação de risco | `classificacao-de-risco` | Acolhimento e classificação de risco nas portas de entrada | 3 | 13 |
-| C3 | Transferências e capacidade | `transferencias-e-capacidade` | Transferências inter-hospitalares, giro de leitos, escalonamento operacional e centros de comando | 17 | 38 |
-| D1 | Jornada e escalas | `jornada-e-escalas` | Regime jurídico dos servidores, horários, escalas de serviço, frequência e dimensionamento de equipes | 3 | 11 |
-| D2 | Remuneração e incentivos | `remuneracao-e-incentivos` | TPD e demais formas de remuneração vinculadas à assistência | 3 | 4 |
+| C3 | Transferências e capacidade | `transferencias-e-capacidade` | Transferências inter-hospitalares, giro de leitos, escalonamento operacional e centros de comando | 17 | 39 |
+| D1 | Jornada e escalas | `jornada-e-escalas` | Regime jurídico dos servidores, horários, escalas de serviço, frequência e dimensionamento de equipes | 3 | 12 |
+| D2 | Remuneração e incentivos | `remuneracao-e-incentivos` | TPD e demais formas de remuneração vinculadas à assistência | 3 | 5 |
 | D3 | Ensino em serviço | `ensino-em-servico` | Estágios, práticas curriculares e residências na rede | 4 | 4 |
 | D4 | Ética e exercício profissional | `etica-e-exercicio-profissional` | Deveres profissionais, códigos de ética, conselhos profissionais e limites da atuação das profissões de saúde | 10 | 26 |
-| E1 | Prontuário | `prontuario` | Conteúdo, guarda, digitalização e revisão do prontuário | 4 | 6 |
+| E1 | Prontuário | `prontuario` | Conteúdo, guarda, digitalização e revisão do prontuário | 4 | 7 |
 | E2 | Documentos médicos | `documentos-medicos` | Atestados, declarações de óbito, assinaturas eletrônicas e demais documentos emitidos pelo médico | 6 | 13 |
-| E3 | Prescrição e receituário | `prescricao-e-receituario` | Regras de prescrição, receitas de controle especial e receituário eletrônico | 12 | 22 |
-| E4 | Segurança do paciente | `seguranca-do-paciente` | Núcleos de segurança do paciente, notificação de eventos e qualidade | 18 | 40 |
-| E5 | Funcionamento e infraestrutura de serviços | `funcionamento-e-infraestrutura-de-servicos` | Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde | 10 | 21 |
+| E3 | Prescrição e receituário | `prescricao-e-receituario` | Regras de prescrição, receitas de controle especial e receituário eletrônico | 12 | 23 |
+| E4 | Segurança do paciente | `seguranca-do-paciente` | Núcleos de segurança do paciente, notificação de eventos e qualidade | 21 | 44 |
+| E5 | Funcionamento e infraestrutura de serviços | `funcionamento-e-infraestrutura-de-servicos` | Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde | 10 | 25 |
 | E6 | Nutrição clínica | `nutricao-clinica` | Avaliação e terapia nutricional, enteral e parenteral, de pacientes internados e ambulatoriais | 12 | 18 |
 | F1 | Telessaúde | `telessaude` | Telemedicina, teleconsulta e procedimentos de telessaúde | 10 | 14 |
 | F2 | Estratégia de saúde digital | `estrategia-de-saude-digital` | Estratégias, programas e índices de maturidade em saúde digital | 6 | 10 |
-| F3 | Proteção de dados e acesso à informação | `protecao-de-dados-e-acesso-a-informacao` | LGPD, ANPD, governança de dados de saúde e transparência | 9 | 14 |
+| F3 | Proteção de dados e acesso à informação | `protecao-de-dados-e-acesso-a-informacao` | LGPD, ANPD, governança de dados de saúde e transparência | 10 | 15 |
 | F4 | IA e software médico | `ia-e-software-medico` | Inteligência artificial e software como dispositivo médico | 11 | 11 |
 | F5 | Cadastros e sistemas de informação | `cadastros-e-sistemas-de-informacao` | CNES, cadastros nacionais e sistemas de informação da rede | 8 | 43 |
 
 ## Subtemas
 
-Terceiro nível, opcional (regras 11 a 15). Contagem em 18/12/2026; o documento pode ter mais de um subtema, e o de um tema com subtemas que não se encaixa em nenhum fica em "Outros documentos do tema".
+Terceiro nível, opcional (regras 11 a 15). Contagem em 24/12/2026; o documento pode ter mais de um subtema, e o de um tema com subtemas que não se encaixa em nenhum fica em "Outros documentos do tema".
 
 | Código | Subtema | Slug | Tema | O que reúne | Documentos |
 |---|---|---|---|---|---|
@@ -79,11 +79,11 @@ Terceiro nível, opcional (regras 11 a 15). Contagem em 18/12/2026; o documento 
 | B2.2 | SAMU 192 | `samu-192` | B2 Urgência e emergência | Serviço de Atendimento Móvel de Urgência e Centrais de Regulação Médica das Urgências | 12 |
 | B2.3 | UPA 24h e portas hospitalares de urgência | `upa-e-portas-hospitalares-de-urgencia` | B2 Urgência e emergência | Unidades de pronto atendimento, serviços de urgência 24 horas e componente hospitalar da rede | 7 |
 | B2.4 | Condutas assistenciais em urgência | `condutas-assistenciais-em-urgencia` | B2 Urgência e emergência | Protocolos de conduta clínica nas urgências, em qualquer componente da rede | 28 |
-| C1.1 | Política e organização da regulação | `politica-e-organizacao-da-regulacao` | C1 Regulação do acesso | Políticas nacional e distrital de regulação, complexos e centrais de regulação e qualificação do processo regulatório | 6 |
+| C1.1 | Política e organização da regulação | `politica-e-organizacao-da-regulacao` | C1 Regulação do acesso | Políticas nacional e distrital de regulação, complexos e centrais de regulação e qualificação do processo regulatório | 7 |
 | C1.2 | Acesso ambulatorial eletivo | `acesso-ambulatorial-eletivo` | C1 Regulação do acesso | Protocolos de acesso a consultas, exames e terapias ambulatoriais eletivos | 141 |
 | C1.3 | Acesso cirúrgico eletivo | `acesso-cirurgico-eletivo` | C1 Regulação do acesso | Protocolos de acesso a cirurgias eletivas | 33 |
-| C1.4 | Acesso em urgência e internação | `acesso-em-urgencia-e-internacao` | C1 Regulação do acesso | Regulação de eventos agudos e de leitos de internação | 22 |
-| C3.1 | Transferências inter-hospitalares | `transferencias-inter-hospitalares` | C3 Transferências e capacidade | Coordenação e regulação de transferências entre hospitais | 18 |
+| C1.4 | Acesso em urgência e internação | `acesso-em-urgencia-e-internacao` | C1 Regulação do acesso | Regulação de eventos agudos e de leitos de internação | 23 |
+| C3.1 | Transferências inter-hospitalares | `transferencias-inter-hospitalares` | C3 Transferências e capacidade | Coordenação e regulação de transferências entre hospitais | 19 |
 | C3.2 | Gestão de leitos e fluxo interno | `gestao-de-leitos-e-fluxo-interno` | C3 Transferências e capacidade | Núcleos internos de regulação, giro de leitos, egressos de UTI e desospitalização | 11 |
 | C3.3 | Escalonamento operacional e centros de comando | `escalonamento-operacional-e-centros-de-comando` | C3 Transferências e capacidade | Níveis de pressão operacional, bandeiras, centros de comando e inteligência | 6 |
 
@@ -155,3 +155,4 @@ Os nove temas propostos nos lotes noturnos da Onda 6 de 01, 02 e 03/12/2026 com 
 | v2.4 (contagem) | 2026-12-18 | Distribuição recontada depois do lote da Onda 6 de 18/12/2026 (v1.86.0), sobre 742 documentos (22 novos: edições anteriores de protocolos que a CPPAS lista como revogados, minutas em consulta pública e uma nota técnica): A7 de 27 a 28 no total; B1 de 115 a 118 no total; B2 de 25 a 26 como tema principal e de 55 a 58 no total; B3 de 16 a 17 como tema principal e de 25 a 27 no total; B4 de 118 a 124 no total; B5 de 22 a 23 como tema principal e de 103 a 104 no total; B6 de 26 a 29 como tema principal e de 65 a 68 no total; B7 de 23 a 24 no total; B10 de 41 a 42 no total; B11 de 22 a 30 como tema principal e de 41 a 50 no total; B12 de 53 a 56 no total; B13 de 33 a 34 no total; B14 de 35 a 36 no total; B16 de 33 a 34 como tema principal e de 104 a 112 no total; B17 de 146 a 155 no total; B19 de 19 a 20 no total; B20 de 28 a 29 como tema principal e de 39 a 42 no total; B21 de 9 a 12 como tema principal e de 34 a 37 no total; B23 de 2 a 3 como tema principal e de 11 a 12 no total; B24 de 13 a 14 no total; B29 de 3 a 4 como tema principal e de 7 a 9 no total; C1 de 148 a 149 como tema principal e de 199 a 202 no total; C2 de 12 a 13 no total; C3 de 37 a 38 no total; E4 de 39 a 40 no total; F5 de 41 a 42 no total; subtemas B2.3 de 6 a 7, B2.4 de 26 a 28, C1.2 de 139 a 141, C1.4 de 21 a 22, C3.1 de 17 a 18. Proposta nova: "Serviço social" (R6-0259), levada à caixa no item TEMAS-ONDA6-L13 (reservado) |
 | v2.4 (contagem) | 2026-12-20 | Distribuição recontada depois da revisão semanal de 20/12/2026 (v1.87.0), sobre 747 documentos (5 novos da Onda 7: RDC ANVISA 978/2025, 1.043/2026 e 503/2021, Portaria SES-DF 182/2026 e Resolução Cofen 766/2024): B5 de 104 a 105 no total; B9 de 7 a 8 como tema principal e de 18 a 19 no total; B14 de 2 a 4 como tema principal e de 36 a 38 no total; B26 de 36 a 37 como tema principal e de 91 a 92 no total; D4 de 25 a 26 no total; E5 de 18 a 21 no total; E6 de 11 a 12 como tema principal e de 17 a 18 no total. Sem tema novo nem proposta nova |
 | v2.4 (contagem) | 2026-12-21 | Distribuição recontada depois das 13 obras finais da Onda 6 (v1.88.0), sobre 760 documentos: 2 portarias da CPPAS e 9 instrumentos da CPPAS (passo a passo, roteiros e modelos) com `estrutura-da-ses-df` (A2) como tema principal, o roteiro de indicadores também em A3 e o modelo de protocolo de regulação em C1; memorando da hepatite A em B20, B5 e B26; memorando das anomalias congênitas em B5, B6 e F5. Nenhum tema novo |
+| v2.4 (contagem) | 2026-12-24 | Distribuição recontada depois do lote 1 da Onda 9 (v1.90.0), sobre 793 documentos (33 leis federais novas na pasta 01): A1 de 14 a 15 como tema principal e de 18 a 23 no total; A2 de 25 a 26 no total; A3 de 21 a 22 no total; A4 de 5 a 6 como tema principal e de 14 a 18 no total; A6 de 11 a 12 como tema principal e de 16 a 18 no total; A7 de 7 a 8 como tema principal e de 28 a 36 no total; B1 de 7 a 8 como tema principal e de 118 a 121 no total; B2 de 26 a 27 como tema principal e de 58 a 60 no total; B3 de 17 a 19 como tema principal e de 27 a 30 no total; B4 de 33 a 34 como tema principal e de 124 a 126 no total; B5 de 24 a 29 como tema principal e de 107 a 120 no total; B6 de 29 a 30 como tema principal e de 69 a 71 no total; B7 de 24 a 25 no total; B8 de 10 a 12 no total; B10 de 19 a 21 como tema principal e de 42 a 44 no total; B11 de 30 a 32 como tema principal e de 50 a 52 no total; B12 de 11 a 12 como tema principal e de 56 a 57 no total; B13 de 34 a 35 no total; B16 de 34 a 35 como tema principal e de 112 a 113 no total; B17 de 2 a 3 como tema principal e de 155 a 156 no total; B18 de 8 a 9 no total; B21 de 37 a 38 no total; B22 de 6 a 9 como tema principal e de 22 a 26 no total; B23 de 3 a 4 como tema principal e de 12 a 13 no total; B24 de 4 a 5 como tema principal e de 14 a 15 no total; B25 de 4 a 5 no total; B26 de 93 a 95 no total; B27 de 4 a 6 como tema principal e de 8 a 10 no total; C1 de 203 a 206 no total; C3 de 38 a 39 no total; D1 de 11 a 12 no total; D2 de 4 a 5 no total; E1 de 6 a 7 no total; E3 de 22 a 23 no total; E4 de 18 a 21 como tema principal e de 40 a 44 no total; E5 de 21 a 25 no total; F3 de 9 a 10 como tema principal e de 14 a 15 no total; subtemas C1.1 de 6 a 7, C1.4 de 22 a 23 e C3.1 de 18 a 19. Sem tema novo. Propostas novas levadas à caixa no item TEMAS-ONDA9-2026-12-24 (reservado): "Vigilância sanitária de produtos" (Leis 9.782/1999, 6.360/1976 e 15.572/2026) e "Auditoria, controle e avaliação" (Lei 8.689/1993). As Leis 11.340/2006, 12.845/2013 e 10.778/2003 reforçam "Atenção às pessoas em situação de violência", e a Lei 9.434/1997, "Doação e transplante de órgãos e tecidos", temas aprovados em 21/12 e ainda não criados |

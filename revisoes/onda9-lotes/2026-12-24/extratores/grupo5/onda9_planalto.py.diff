@@ -1,0 +1,13 @@
+--- ferramentas/onda9_planalto.py
++++ grupo5/onda9_planalto.py
+@@ -159,7 +159,9 @@
+             self.flush(); self.blocos.append(('img', alt or os.path.basename(n.get('src') or ''))); return
+         if nm == 'table' and self.tabela_de_dados(n):
+             self.flush(); self.blocos.append(('tab', self.tabela(n))); return
+-        if nm in RISCO:
++        if nm in RISCO or re.search(r'text-decoration\s*:\s*line-through', n.get('style') or '', re.I):
++            # ajuste grupo5 (24/12/2026): o Planalto também risca por CSS em linha
++            # (style="text-decoration:line-through"), sem <strike>; o riscado vale para os descendentes
+             for c in n.children:
+                 self.walk(c, True)
+             return

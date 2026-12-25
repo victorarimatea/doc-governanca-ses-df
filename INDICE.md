@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-21 (Onda 6, obras finais: 2 portarias da CPPAS na pasta 02, 9 instrumentos da CPPAS na pasta 08 e 2 memorandos circulares na pasta 11)
-**Total de arquivos:** 805 (760 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-24 (Onda 9: 33 leis federais da saúde pública na pasta 01)
+**Total de arquivos:** 838 (793 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 01-legislacao-federal/ (25 documentos)
+## 01-legislacao-federal/ (58 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -52,6 +52,39 @@
 | `LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS.md` | Lei 14.063/2020 — assinaturas eletrônicas em interações com entes públicos e em questões de saúde | ~301 |
 | `LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.md` | Lei 14.133/2021 — Lei de Licitações e Contratos Administrativos (texto compilado até a Lei 15.471/2026) | ~3297 |
 | `LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS.md` | Lei 13.460/2017 — participação, proteção e defesa dos direitos do usuário dos serviços públicos | ~382 |
+| `LEI-COMPLEMENTAR-FEDERAL-187-2021-CERTIFICACAO-DE-ENTIDADES-BENEFICENTES.md` | LC 187/2021 — certificação das entidades beneficentes (Cebas) de saúde, educação e assistência social e imunidade de contribuições à seguridade social, com a promulgação das partes vetadas (2022); texto compilado, alterações até a Lei 14.350/2022 | ~787 |
+| `LEI-FEDERAL-10205-2001-LEI-DO-SANGUE.md` | Lei 10.205/2001 — Sangue, componentes e derivados (Lei do Sangue) | ~315 |
+| `LEI-FEDERAL-10633-2002-FUNDO-CONSTITUCIONAL-DO-DISTRITO-FEDERAL.md` | Lei 10.633/2002 — Fundo Constitucional do Distrito Federal (FCDF) | ~138 |
+| `LEI-FEDERAL-10741-2003-ESTATUTO-DA-PESSOA-IDOSA.md` | Lei 10.741/2003 — Estatuto da Pessoa Idosa | ~1252 |
+| `LEI-FEDERAL-10778-2003-NOTIFICACAO-DA-VIOLENCIA-CONTRA-A-MULHER.md` | Lei 10.778/2003 — Notificação compulsória da violência contra a mulher | ~146 |
+| `LEI-FEDERAL-11340-2006-LEI-MARIA-DA-PENHA.md` | Lei 11.340/2006 — Lei Maria da Penha | ~609 |
+| `LEI-FEDERAL-11343-2006-SISNAD-POLITICAS-SOBRE-DROGAS.md` | Lei 11.343/2006 — Sisnad — políticas sobre drogas, atenção e reinserção | ~1127 |
+| `LEI-FEDERAL-11350-2006-AGENTES-COMUNITARIOS-E-DE-COMBATE-AS-ENDEMIAS.md` | Lei 11.350/2006 — Agentes comunitários de saúde e de combate às endemias | ~850 |
+| `LEI-FEDERAL-11634-2007-VINCULACAO-DA-GESTANTE-A-MATERNIDADE.md` | Lei 11.634/2007 — direito da gestante ao conhecimento e à vinculação prévia à maternidade do parto e das intercorrências no SUS | ~114 |
+| `LEI-FEDERAL-12732-2012-PRAZO-DO-PRIMEIRO-TRATAMENTO-DO-CANCER.md` | Lei 12.732/2012 — primeiro tratamento do câncer no SUS em até 60 dias do diagnóstico, exames em 30 dias e notificação compulsória das neoplasias; texto compilado, alterações até a Lei 15.233/2025 (radioterapia e diálise) | ~166 |
+| `LEI-FEDERAL-12764-2012-DIREITOS-DA-PESSOA-COM-AUTISMO.md` | Lei 12.764/2012 — Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista, com a Ciptea (Lei 13.977/2020); texto compilado, alterações até a Lei 15.256/2025 | ~217 |
+| `LEI-FEDERAL-12845-2013-ATENDIMENTO-A-VITIMAS-DE-VIOLENCIA-SEXUAL.md` | Lei 12.845/2013 — Atendimento obrigatório às pessoas em situação de violência sexual | ~144 |
+| `LEI-FEDERAL-13146-2015-LEI-BRASILEIRA-DE-INCLUSAO.md` | Lei 13.146/2015 — Lei Brasileira de Inclusão (Estatuto da Pessoa com Deficiência) | ~1600 |
+| `LEI-FEDERAL-13257-2016-MARCO-LEGAL-DA-PRIMEIRA-INFANCIA.md` | Lei 13.257/2016 — Marco Legal da Primeira Infância (políticas públicas para a primeira infância e alterações do ECA, do CPP, da CLT e das Leis 11.770/2008 e 12.662/2012); texto compilado, alterações até a Lei 15.220/2025 | ~509 |
+| `LEI-FEDERAL-13301-2016-VIGILANCIA-DO-AEDES-AEGYPTI.md` | Lei 13.301/2016 — Medidas de vigilância contra o Aedes (dengue, chikungunya e zika) | ~213 |
+| `LEI-FEDERAL-13819-2019-PREVENCAO-DA-AUTOMUTILACAO-E-DO-SUICIDIO.md` | Lei 13.819/2019 — Política Nacional de Prevenção da Automutilação e do Suicídio | ~196 |
+| `LEI-FEDERAL-14572-2023-POLITICA-NACIONAL-DE-SAUDE-BUCAL.md` | Lei 14.572/2023 — Política Nacional de Saúde Bucal | ~190 |
+| `LEI-FEDERAL-14758-2023-POLITICA-NACIONAL-DE-PREVENCAO-E-CONTROLE-DO-CANCER.md` | Lei 14.758/2023 — Política Nacional de Prevenção e Controle do Câncer | ~375 |
+| `LEI-FEDERAL-15233-2025-AGORA-TEM-ESPECIALISTAS.md` | Lei 15.233/2025 — Programa Agora Tem Especialistas | ~427 |
+| `LEI-FEDERAL-15352-2026-ANPD-AGENCIA-REGULADORA.md` | Lei 15.352/2026 — ANPD como agência reguladora | ~362 |
+| `LEI-FEDERAL-15378-2026-ESTATUTO-DOS-DIREITOS-DO-PACIENTE.md` | Lei 15.378/2026 — Estatuto dos Direitos do Paciente | ~241 |
+| `LEI-FEDERAL-15524-2026-CONTROLE-E-AVALIACAO-DA-ASSISTENCIA-PRIVADA.md` | Lei 15.524/2026 — Estratégia Nacional de Controle e Avaliação da Qualidade da Assistência prestada pela iniciativa privada | ~143 |
+| `LEI-FEDERAL-15572-2026-IMPLANTES-CIRURGICOS.md` | Lei 15.572/2026 — requisitos essenciais dos implantes cirúrgicos e notificação compulsória das falhas detectadas | ~118 |
+| `LEI-FEDERAL-15589-2026-FORCA-NACIONAL-DO-SUS.md` | Lei 15.589/2026 — Força Nacional do SUS (FN-SUS) | ~188 |
+| `LEI-FEDERAL-5991-1973-COMERCIO-DE-DROGAS-E-MEDICAMENTOS.md` | Lei 5.991/1973 — Controle sanitário do comércio de drogas e medicamentos | ~512 |
+| `LEI-FEDERAL-6050-1974-FLUORETACAO-DA-AGUA.md` | Lei 6.050/1974 — Fluoretação da água em sistemas de abastecimento | ~111 |
+| `LEI-FEDERAL-6360-1976-VIGILANCIA-SANITARIA-DE-MEDICAMENTOS.md` | Lei 6.360/1976 — vigilância sanitária de medicamentos, drogas, insumos farmacêuticos, correlatos, cosméticos e saneantes (registro, rotulagem, licenciamento, fiscalização; inclui os genéricos da Lei 9.787/1999); texto compilado, alterações até a Lei 15.440/2026 | ~774 |
+| `LEI-FEDERAL-6437-1977-INFRACOES-SANITARIAS.md` | Lei 6.437/1977 — Infrações à legislação sanitária e sanções | ~616 |
+| `LEI-FEDERAL-8689-1993-EXTINCAO-DO-INAMPS-E-AUDITORIA.md` | Lei 8.689/1993 — Extinção do INAMPS, Sistema Nacional de Auditoria e prestação de contas | ~206 |
+| `LEI-FEDERAL-9263-1996-PLANEJAMENTO-FAMILIAR.md` | Lei 9.263/1996 — Planejamento familiar | ~241 |
+| `LEI-FEDERAL-9431-1997-CONTROLE-DE-INFECCOES-HOSPITALARES.md` | Lei 9.431/1997 — Programa de controle de infecções hospitalares obrigatório | ~133 |
+| `LEI-FEDERAL-9434-1997-TRANSPLANTES-DE-ORGAOS-E-TECIDOS.md` | Lei 9.434/1997 — Transplantes de órgãos e tecidos | ~339 |
+| `LEI-FEDERAL-9782-1999-SISTEMA-NACIONAL-DE-VIGILANCIA-SANITARIA-E-ANVISA.md` | Lei 9.782/1999 — Sistema Nacional de Vigilância Sanitária e ANVISA | ~1018 |
 
 ---
 

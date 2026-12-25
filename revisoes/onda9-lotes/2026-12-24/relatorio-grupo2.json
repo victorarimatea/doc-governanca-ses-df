@@ -1,0 +1,206 @@
+[
+ {
+  "id": "R9-011",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15524-2026-CONTROLE-E-AVALIACAO-DA-ASSISTENCIA-PRIVADA.md",
+  "titulo_curto": "Lei 15.524/2026 — Estratégia Nacional de Controle e Avaliação da Qualidade da Assistência prestada pela iniciativa privada",
+  "linhas": 143,
+  "temas": [
+   "seguranca-do-paciente",
+   "vigilancia-em-saude",
+   "contratualizacao-e-parcerias"
+  ],
+  "pdf_bytes": 26605,
+  "pdf_sha256": "6cf4a9ab65993b7f6f3199753de4b5df853afb24bcbf735723b30ed756d72982",
+  "html_sha256": "19e03e4b846de497b3c1d7cce582a5afca5693d4047db400a2fab8ff2e40a6a7",
+  "baixado_em": "2026-12-24 23:22",
+  "palavras_pdf": 671,
+  "palavras_md": 671,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": null,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas ajustados: seguranca-do-paciente como principal (padrões de qualidade e segurança do paciente), vigilancia-em-saude acrescentado (estratégia conduzida pelo órgão nacional de vigilância sanitária e infração do art. 8º-A da Lei 9.782/1999) e contratualizacao-e-parcerias mantido em terceiro (sugerido na lista).",
+   "Relação altera Lei nº 9.782/1999 (art. 8º-A acrescido) com alvo null: a Lei 9.782/1999 é o item R9-013 do grupo 4 deste lote e ainda não está no acervo; se aprovada, o alvo pode ser LEI-FEDERAL-9782-1999-SISTEMA-NACIONAL-DE-VIGILANCIA-SANITARIA-E-ANVISA."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-004",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14572-2023-POLITICA-NACIONAL-DE-SAUDE-BUCAL.md",
+  "titulo_curto": "Lei 14.572/2023 — Política Nacional de Saúde Bucal",
+  "linhas": 190,
+  "temas": [
+   "saude-bucal",
+   "organizacao-do-sus"
+  ],
+  "pdf_bytes": 29525,
+  "pdf_sha256": "226c3a7bda5576662ac086f9b981217e612e878f53ed4b654b358d0dfc8ae27b",
+  "html_sha256": "123486055e92fe81830de2602e3d5041c757692ee65cdb570aa9347772c1ae6a",
+  "baixado_em": "2026-12-24 23:24",
+  "palavras_pdf": 789,
+  "palavras_md": 789,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": null,
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Relação altera Lei nº 8.080/1990 (arts. 6º, 16, 17 e 18) com alvo LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE. A Lei 6.050/1974 (fluoretação, R9-052 do grupo 3) só é citada, sem relação.",
+   "Ordinais da datação \"202o\" e \"135o\" (o sobrescrito e sublinhado na página) transcritos como letra comum."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-008",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-8689-1993-EXTINCAO-DO-INAMPS-E-AUDITORIA.md",
+  "titulo_curto": "Lei 8.689/1993 — Extinção do INAMPS, Sistema Nacional de Auditoria e prestação de contas",
+  "linhas": 206,
+  "temas": [
+   "organizacao-do-sus",
+   "financiamento-e-descentralizacao",
+   "planejamento-em-saude"
+  ],
+  "pdf_bytes": 32990,
+  "pdf_sha256": "f1265c075e59d4f3216cf4884b497084b45ba9b5dcdba740a7e797c4b0d9ff7c",
+  "html_sha256": "c7e4c1db202a1f24914d9ddd724f55122cbe5824e220844d63643658f0ec8fe4",
+  "baixado_em": "2026-12-24 23:24",
+  "palavras_pdf": 2344,
+  "palavras_md": 2344,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei Complementar nº 141, de 2012",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "auditoria-controle-e-avaliacao",
+    "nome": "Auditoria, controle e avaliação",
+    "descricao": "Sistema Nacional de Auditoria do SUS (SNA), controle, avaliação e prestação de contas da gestão e dos prestadores",
+    "eixo_sugerido": "o mesmo de organizacao-do-sus e planejamento-em-saude",
+    "motivo": "A Lei 8.689/1993 institui o SNA (art. 6º); hoje cabe só em organizacao-do-sus e planejamento-em-saude."
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Relação revogada-por Lei Complementar nº 141/2012 (art. 12) com alvo LEI-COMPLEMENTAR-FEDERAL-141-2012-FINANCIAMENTO-DO-SUS; situação vigente (só o art. 12 revogado), descrita no status_documental.",
+   "Temas mantidos como sugeridos (organizacao-do-sus, financiamento-e-descentralizacao, planejamento-em-saude); o Sistema Nacional de Auditoria não tem tema próprio na taxonomia (proposta em propostas_tema)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Art. 12 e parágrafo único trazem a nota \"(Revogado pela Lei Complementar nº 141, de 2012)\", mas a página não risca o texto; transcrito sem risco, como na página."
+  ]
+ },
+ {
+  "id": "R9-020",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-10205-2001-LEI-DO-SANGUE.md",
+  "titulo_curto": "Lei 10.205/2001 — Sangue, componentes e derivados (Lei do Sangue)",
+  "linhas": 315,
+  "temas": [
+   "hematologia-e-hemoterapia"
+  ],
+  "pdf_bytes": 41060,
+  "pdf_sha256": "a6cad7a15a183d144f6f66d3224313d579866a28f6f27879fbf65de1150b86d3",
+  "html_sha256": "e283f9f8a186e9223d655c9e6cd2f1b1083ead354f6be3e0ef44d00dd29fba21",
+  "baixado_em": "2026-12-24 23:25",
+  "palavras_pdf": 2917,
+  "palavras_md": 2917,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.626, de 2023",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Relação regulamenta Constituição Federal, art. 199, § 4º, com alvo CONSTITUICAO-FEDERAL-1988-ARTS-196-200-SAUDE (recorte dos arts. 196 a 200 no acervo); revoga Lei nº 4.701/1965 com alvo null.",
+   "Tema único hematologia-e-hemoterapia, como sugerido."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-016",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-6437-1977-INFRACOES-SANITARIAS.md",
+  "titulo_curto": "Lei 6.437/1977 — Infrações à legislação sanitária e sanções",
+  "linhas": 616,
+  "temas": [
+   "vigilancia-em-saude",
+   "funcionamento-e-infraestrutura-de-servicos"
+  ],
+  "pdf_bytes": 67828,
+  "pdf_sha256": "561c1121c0a36a0b2e52dfc17caeabea3f6d0743a10e9ce0b00407310569a1bd",
+  "html_sha256": "856e26814f21a5c1c6bb868eb7732d56176d7370bcec621dcc7f0899ef5f8907",
+  "baixado_em": "2026-12-24 23:25",
+  "palavras_pdf": 6789,
+  "palavras_md": 6789,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.671, de 2023",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Relação revoga Decreto-Lei nº 785/1969 com alvo null. O inciso XLII do art. 10 foi incluído pela Lei nº 13.301/2016 (R9-018 do grupo 3, ainda fora do acervo); relação alterada-por não registrada.",
+   "Ordinal riscado \"§ 1~~º~~\" (1 ocorrência) transcrito como na página (D9)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-021",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11343-2006-SISNAD-POLITICAS-SOBRE-DROGAS.md",
+  "titulo_curto": "Lei 11.343/2006 — Sisnad — políticas sobre drogas, atenção e reinserção",
+  "linhas": 1127,
+  "temas": [
+   "saude-mental"
+  ],
+  "pdf_bytes": 180502,
+  "pdf_sha256": "f1463b8459ece6ce3786907954ffe314275d67d53ea9fa766fa02eb21044597d",
+  "html_sha256": "4106156615d5368f6d1d577d6fdbb3eed9a8515173310699c1aebe3a6a1de868",
+  "baixado_em": "2026-12-24 23:26",
+  "palavras_pdf": 16333,
+  "palavras_md": 16333,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Nenhuma diferença na transcrição final. O corpo gerado pelo extrator tinha 2 palavras sobrando (\"Não remover!\", trecho oculto do HTML com display:none no fim da página), retiradas na revisão.",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Medida Provisória nº 1.405, de 2026",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tema único saude-mental, como sugerido (atenção, tratamento, internação involuntária e comunidades terapêuticas, Lei 13.840/2019).",
+   "Relações revoga Lei nº 6.368/1976 e Lei nº 10.409/2002 com alvo null. A Lei 10.216/2001 (no acervo) é só citada no art. 23-A, § 10, sem relação.",
+   "Linha \"Não remover!\" (trecho oculto do HTML) retirada do corpo na revisão, sem ajuste no extrator.",
+   "Alteração mais recente conferida pela data das páginas do Planalto: Medida Provisória nº 1.405, de 3/12/2026, posterior à Lei nº 15.358, de 24/3/2026."
+  ],
+  "erros": [
+   "O extrator deixou no corpo a linha \"Não remover!\" de um span com display:none (o conjunto CONTROLES compara \"não remover\" sem o ponto de exclamação e o extrator não ignora elementos ocultos); corrigido à mão no corpo."
+  ],
+  "inconsistencias": [
+   "Parágrafo único do art. 23: a anotação diz \"(Incluído pela Lei nº 15.581, de 2025)\", mas o link aponta para a Lei nº 15.281/2025 (L15281.htm); mantida como está.",
+   "Título antigo do Capítulo II do Título III não riscado na página, embora substituído pela redação da Lei 13.840/2019; transcrito como está.",
+   "Palavras partidas no código da página e mostradas com espaço (\"SIS TEMA\", \"D O SISTEMA\", \"O U DEPENDENTES\"), mantidas como na página e no PDF."
+  ]
+ }
+]

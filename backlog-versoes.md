@@ -2,6 +2,51 @@
 
 ---
 
+## v1.90.0 — 2026-12-24
+
+**Tipo de alteração:** Transcrição — Onda 9, lote 1 (noite de 24/12/2026): 33 leis federais da saúde pública na pasta 01
+**Autorizado por:** tarefa agendada da Onda 9 (pedido do Victor de 24/12/2026, PR #55); `AUTONOMIA.md` §1 (transcrição conferida, metadados, índice, controle, roteiro e backlog)
+**Status:** ativo
+**Exposição de motivos:** primeira noite do R9-03. A fila (`onda9_fila.py 40 --palavras 150000`) deu 33 leis e 149.970 palavras da página; cinco agentes em paralelo, cerca de 30 mil palavras cada.
+
+### Alterações
+- 33 transcrições novas em `01-legislacao-federal/` (151.037 palavras), do texto compilado do Planalto baixado em 24/12/2026 pelo Chromium sem interface, todas `vigente`, nenhuma dividida:
+  - **Vigilância sanitária e produtos:** Lei 9.782/1999 (SNVS e ANVISA, R9-013), Lei 6.360/1976 (medicamentos, cosméticos e correlatos, R9-014), Lei 5.991/1973 (comércio de drogas e medicamentos, R9-015), Lei 6.437/1977 (infrações sanitárias, R9-016), Lei 9.431/1997 (controle de infecções hospitalares, R9-017), Lei 13.301/2016 (Aedes, R9-018), Lei 15.572/2026 (implantes cirúrgicos, R9-055), Lei 6.050/1974 (fluoretação da água, R9-052);
+  - **Organização, financiamento e gestão:** Lei 8.689/1993 (extinção do INAMPS e Sistema Nacional de Auditoria, R9-008), Lei 10.633/2002 (FCDF, R9-009), LC 187/2021 (Cebas, R9-010), Lei 15.524/2026 (controle e avaliação da assistência privada, R9-011), Lei 15.589/2026 (FN-SUS, R9-012), Lei 15.233/2025 (Agora Tem Especialistas, R9-006), Lei 15.352/2026 (ANPD agência reguladora, R9-007), Lei 11.350/2006 (ACS e ACE, R9-032);
+  - **Políticas e linhas de cuidado:** Lei 14.758/2023 (câncer, R9-003), Lei 12.732/2012 (60 dias para o primeiro tratamento do câncer, R9-023), Lei 14.572/2023 (saúde bucal, R9-004), Lei 9.434/1997 (transplantes, R9-019), Lei 10.205/2001 (sangue, R9-020), Lei 11.343/2006 (Sisnad, R9-021), Lei 13.819/2019 (prevenção da automutilação e do suicídio, R9-022), Lei 9.263/1996 (planejamento familiar, R9-025), Lei 11.634/2007 (vinculação da gestante à maternidade, R9-024);
+  - **Direitos e populações:** Lei 13.146/2015 (LBI, R9-001), Lei 13.257/2016 (primeira infância, R9-002), Lei 15.378/2026 (Estatuto dos Direitos do Paciente, R9-005), Lei 10.741/2003 (Estatuto da Pessoa Idosa, R9-027), Lei 11.340/2006 (Maria da Penha, R9-028), Lei 10.778/2003 (notificação da violência contra a mulher, R9-029), Lei 12.845/2013 (violência sexual, R9-030), Lei 12.764/2012 (TEA, R9-031).
+- Conferência palavra a palavra: 30 leis sem diferença; Lei 9.782/1999, 28 palavras em outra ordem nas tabelas dos Anexos I e II; Lei 15.352/2026, 7 faltando e 25 sobrando por espaços de largura negativa da página (mesmas letras) e 2 palavras em outra ordem numa tabela; LC 187/2021, "d e" do PDF contra "de" da página (letras espaçadas). Todas explicadas nas Observações.
+- Revisão da coordenadora: 10 trechos que a página risca por estilo (`text-decoration: line-through`, sem `<strike>`) tinham saído sem `~~ ~~` nas Leis 13.146/2015 (4), 5.991/1973 (1), 11.343/2006 (3) e 8.689/1993 (2), dos grupos que usaram o extrator sem ajuste; riscados e Observações corrigidas, conferência refeita sem diferença nova (rastro em `revisoes/onda9-lotes/2026-12-24/coordenadora/`).
+- Relações: alvos preenchidos entre leis do mesmo lote (Lei 13.301 → 6.437; Lei 15.233 → 12.732; Lei 15.524 → 9.782; Lei 9.782 → 6.360) e em duas leis antigas da pasta 01: `LEI-FEDERAL-14510-2022-TELESSAUDE.md` (altera a Lei 13.146/2015, alvo agora preenchido) e `LEI-FEDERAL-14063-2020-ASSINATURAS-ELETRONICAS.md` (relação nova: altera o art. 35 da Lei 5.991/1973).
+- `ferramentas/onda9_planalto.py`: incorporados os ajustes da cópia do grupo 3 (que reúne os dos grupos 4 e 5): riscado por estilo, `rowspan` nas tabelas, rótulo e nome de TÍTULO/CAPÍTULO no mesmo parágrafo e rubrica depois do título. Teste da coordenadora em 36 leis: saída idêntica nas Leis 6.259/1975, 10.216/2001 e 14.510/2022 do acervo; nas 33 do lote, conferência palavra a palavra igual, mais trechos riscados em 13 e mais títulos reconhecidos em 4.
+- `ferramentas/ONDA9-INSTRUCOES-AGENTE.md`: pasta de trabalho própria por grupo (`/home/claude/onda9/trabalho/<grupo>/`) e conferência do riscado por estilo.
+- `revisoes/ONDA-9-MANIFESTO.tsv`: 33 leis com o caminho do .md; `INDICE.md` e `REVISAO-CONTROLE.md` (seção 01, 58 documentos; total 793 documentos, 794 linhas no controle), `README.md` (pasta 01 com 58 documentos), `TAXONOMIA.md` (distribuição recontada), `ROADMAP-ACERVO.md` v1.27 (R9-03: 33 de 149).
+- PDFs gerados (33, 2,1 MB, SHA-256 iguais aos das Observações) guardados no ramo `entrada`, pasta `onda-9-leis-federais/`.
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência palavra a palavra registrada nas Observações das 33 leis (`onda9_consolidar.py`: 33 aprovadas, 0 reprovadas).
+2. Front matter lido sem erro; temas e subtemas só da `taxonomia-temas.yml`; campos analíticos com valores controlados; todo `alvo` aponta para `id_documento` existente ou é `null`.
+3. `INDICE.md` e `REVISAO-CONTROLE.md`: 793 documentos e 794 linhas, iguais ao número de arquivos.
+4. Nenhum arquivo apagado.
+5. Esta entrada. `reintegrar.py --verificar-todos`: 7 documentos divididos com SHA-256 conferido; `hierarquia.py`: 794 documentos classificados.
+
+### Lições
+- O Planalto risca redações antigas de dois modos: `<strike>` e estilo `text-decoration: line-through`. A conferência palavra a palavra não percebe o risco que falta (as palavras são as mesmas); só a comparação dos elementos riscados da página com os `~~ ~~` do .md pega. Três dos cinco agentes acharam o problema sozinhos; os outros dois não. O extrator agora trata os dois modos.
+- Vários títulos vêm com rótulo e nome no mesmo parágrafo, separados por `<br>`, ou na mesma linha, separados por " - " ou " – "; o primeiro caso o extrator agora reúne, o segundo os agentes marcaram à mão.
+- Os agentes dividem a mesma pasta temporária; scripts com nome comum foram sobrescritos entre grupos (sem efeito nas transcrições, porque cada um percebeu e mudou de pasta).
+- Relação com lei do mesmo lote: o agente não sabe se a outra lei será aprovada e grava `alvo: null`; a coordenadora preenche na consolidação.
+
+### Pendências
+- Decisão reservada ESPECIE-DECRETO-LEI-ONDA9 (6 decretos-leis esperando).
+- Item reservado TEMAS-ONDA9-2026-12-24 (caixa de decisões): "Vigilância sanitária de produtos" e "Auditoria, controle e avaliação". As Leis 11.340/2006, 12.845/2013, 10.778/2003 e 9.434/1997 devem ser reclassificadas quando forem criados os temas já aprovados "Atenção às pessoas em situação de violência" e "Doação e transplante de órgãos e tecidos" (TEMAS-ONDA6-L10 e L12, aprovados em 21/12).
+- Extrator, propostas não testadas nesta noite: rótulo e nome na mesma linha com " - " ou " – " (Leis 5.991/1973 e 6.360/1976); "LIVRO I" seguido de "PARTE GERAL" num só título (Lei 13.146/2015); ignorar elementos com `display:none` e comparar os controles sem pontuação ("Não remover!", Lei 11.343/2006).
+- `onda9_consolidar.py`: acrescentar a conferência do riscado por estilo (hoje no rastro do lote, `coordenadora/conferir_riscado_por_estilo.py`).
+- Lei 9.782/1999: a página da lista (`l9782.htm`) e a do link "Texto compilado" (`L9782compilado.htm`) diferem em cerca de 2.900 palavras; a transcrição seguiu a da lista, que tem as notas até a Lei 15.524/2026. Conferir na revisão semanal qual é a referência.
+- Erros da própria página mantidos e anotados: Lei 11.343/2006 (nota "Lei nº 15.581, de 2025" com link para a Lei 15.281/2025; título antigo do Capítulo II do Título III sem risco); Lei 11.350/2006 (fecho "9 de junho de 2006"); Lei 10.741/2003 ("Art. 111. O O art. 21", "Costa LIma").
+- `LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS.md`, linha 1659: ligadura "ﬁ" (vem da v1.89.0, revisão semanal).
+
+---
+
 ## v1.89.0 — 2026-12-24
 
 **Tipo de alteração:** Planejamento — Onda 9 (leis federais da saúde pública): busca, manifesto e ferramentas do lote noturno

@@ -37,6 +37,8 @@ Você transcreve, sozinho e por inteiro, um grupo de leis federais do Planalto p
 - Arquivo final acima de 1 MB: `python3 ferramentas/dividir.py <arquivo.md>` (ETAPA 6).
 - Valide o YAML de cada arquivo (`yaml.safe_load`) e rode `python3 ferramentas/onda9_consolidar.py --auditar <arquivo.md>` antes de entregar: marcador como texto, ligadura (Ɵ, Ʃ, İ, ﬁ, ﬂ) e acento solto reprovam. Ligadura que estiver na própria página do Planalto é desfeita (ﬁ = fi) e anotada nas Observações.
 - Se precisar ajustar o `onda9_planalto.py`, trabalhe numa cópia em `/home/claude/onda9/extratores/<grupo>/` (nunca no arquivo do repositório e nunca em `/tmp/`) e registre-a em `ajustes_extrator`.
+- Scripts e arquivos de trabalho seus ficam em `/home/claude/onda9/trabalho/<grupo>/`: a pasta temporária da sessão é a mesma para os cinco agentes, e um arquivo com nome comum (ex.: `montar.py`) é sobrescrito por outro grupo (lote de 24/12/2026).
+- Riscado por estilo: o Planalto também risca com `style="text-decoration: line-through"`, sem `<strike>`; o extrator trata isso desde 24/12/2026, mas confira na página se algum trecho riscado saiu sem `~~ ~~`, porque a conferência palavra a palavra não percebe a falta do risco.
 
 ## O que devolver
 
