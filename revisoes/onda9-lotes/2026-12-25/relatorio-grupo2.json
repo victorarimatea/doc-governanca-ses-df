@@ -1,0 +1,113 @@
+[
+ {
+  "id": "R9-044",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-12550-2011-EMPRESA-BRASILEIRA-DE-SERVICOS-HOSPITALARES.md",
+  "titulo_curto": "Lei 12.550/2011 — Empresa Brasileira de Serviços Hospitalares (EBSERH)",
+  "linhas": 266,
+  "temas": [
+   "atencao-hospitalar",
+   "contratualizacao-e-parcerias",
+   "ensino-em-servico"
+  ],
+  "pdf_bytes": 33365,
+  "pdf_sha256": "ad7235429b3f412fc0c697432891267366a9d353f1bd6f0d3e3b34e275887b8b",
+  "html_sha256": "86d8d587779a8d55930aecfafe78e90c7b8e5d2e481dce24a8d843286866f2e5",
+  "baixado_em": "2026-12-25 23:22",
+  "palavras_pdf": 1882,
+  "palavras_md": 1882,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 12.863, de 2013",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: atencao-hospitalar e contratualizacao-e-parcerias (sugeridos) mais ensino-em-servico, porque a EBSERH presta apoio ao ensino, à pesquisa e às residências nos hospitais universitários federais (arts. 3º e 4º).",
+   "Relação altera Decreto-Lei nº 2.848/1940 (Código Penal), art. 47, V, e art. 311-A, alvo null (fora do acervo). O § 3º do art. 3º cita o art. 32 da Lei nº 9.656/1998 (R9-036, deste grupo), mas é remissão, não alteração: sem relação registrada.",
+   "O 'CAPÍTULO V — das fraudes em certames de interesse público' do art. 19 é texto acrescido ao Código Penal, entre aspas: ficou como texto, sem título Markdown; o --auditar dá aviso de possível parágrafo partido na linha 209 (\"“ CAPÍTULO V\" seguido de \"das fraudes…\" em minúscula), que é a forma da página.",
+   "Links do topo ('Mensagem de veto', 'Vide Lei Complementar nº 173, de 2020') e assinaturas, separados por <br> na página, viraram um parágrafo cada, como no lote anterior."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-042",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9637-1998-ORGANIZACOES-SOCIAIS.md",
+  "titulo_curto": "Lei 9.637/1998 — Organizações sociais",
+  "linhas": 346,
+  "temas": [
+   "contratualizacao-e-parcerias"
+  ],
+  "pdf_bytes": 43693,
+  "pdf_sha256": "476306b8e232326008ebbc378960f9f5dcbdf8bad4c0f1f5159bbb16520f5d8a",
+  "html_sha256": "03a50bfb7dffe253e95f8974fd936fa4c914fee190f4196a98dad0bb3b7d8e76",
+  "baixado_em": "2026-12-25 23:23",
+  "palavras_pdf": 3384,
+  "palavras_md": 3384,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 12.269, de 2010",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tema único contratualizacao-e-parcerias (sugerido; contrato de gestão com organizações sociais).",
+   "Relações regulamentada-por Decreto nº 5.396/2005 (art. 19) e Decreto nº 9.190/2017 (art. 20), pelos links '(Regulamento)' dos dois artigos, alvo null.",
+   "Alteração mais recente efetiva: Lei nº 12.269/2010 (art. 23-A); a redação do § 3º do art. 14 dada pela MP nº 850/2018 está riscada, com a nota '(Arquivada pelo Ato de 13 de fevereiro de 2019)', e a página repete depois a redação original do § 3º sem risco — transcrito como está.",
+   "A frase do DOU vem antes dos Anexos I e II na página; a transcrição segue a ordem da página."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Na página, a redação original do § 3º do art. 14 aparece duas vezes: riscada (antes da redação da MP nº 850/2018) e de novo sem risco (depois da nota de arquivamento da MP); mantido como está e registrado nas Observações."
+  ]
+ },
+ {
+  "id": "R9-036",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9656-1998-PLANOS-PRIVADOS-DE-SAUDE.md",
+  "titulo_curto": "Lei 9.656/1998 — Planos e seguros privados de assistência à saúde",
+  "linhas": 1230,
+  "temas": [
+   "contratualizacao-e-parcerias",
+   "financiamento-e-descentralizacao",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 217260,
+  "pdf_sha256": "7d3ef05d20f44fddf5daf8b4c1c21c4cd5133fef1c2173f3f580909f331d07b0",
+  "html_sha256": "06b529aa28a316e5405c5e5c62693a1d261d0b284104723fd5f5002678c3e901",
+  "baixado_em": "2026-12-25 23:24",
+  "palavras_pdf": 21039,
+  "palavras_md": 21038,
+  "faltando": 2,
+  "sobrando": 1,
+  "explicacao_diferencas": "No PDF, o 'obriga-se' do § 2º do art. 17 (redação riscada) foi partido no fim da linha depois do hífen, e a leitura do PDF separou 'obriga' e 'se' (2 faltando); o HTML e o .md trazem 'obriga-se' inteiro (1 sobrando). Nenhuma outra diferença.",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.233, de 2025",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "saude-suplementar",
+    "nome": "Saúde suplementar",
+    "descricao": "Planos e seguros privados de assistência à saúde, ANS, coberturas obrigatórias e ressarcimento ao SUS",
+    "motivo": "Lei 9.656/1998 (e Lei 9.961/2000, deste lote) não têm tema próprio; hoje ficam em contratualizacao-e-parcerias, financiamento-e-descentralizacao e direitos-dos-usuarios-e-equidade"
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Fonte: l9656.htm (URL da lista), que já traz riscados e notas até a Lei nº 15.233/2025; a página 'Texto compilado' (L9656compilado.htm), consultada no mesmo dia só para conferir, para na Lei nº 15.171/2025. Não foi usada como fonte.",
+   "Temas: contratualizacao-e-parcerias e financiamento-e-descentralizacao (sugeridos; ressarcimento ao SUS do art. 32) mais direitos-dos-usuarios-e-equidade (coberturas obrigatórias e garantias do consumidor). Nenhum tema da taxonomia cobre a saúde suplementar: proposto tema novo.",
+   "Relações alterada-por Lei nº 13.819/2019 (art. 10-C, alvo LEI-FEDERAL-13819-2019-PREVENCAO-DA-AUTOMUTILACAO-E-DO-SUICIDIO) e Lei nº 15.233/2025 (art. 32, § 10, alvo LEI-FEDERAL-15233-2025-AGORA-TEM-ESPECIALISTAS), as duas já no acervo. As demais leis alteradoras (MP 2.177-44/2001, Leis 14.307/2022, 13.003/2014, 14.454/2022 etc.) não estão no acervo e não foram listadas, como no lote anterior. A Lei nº 9.961/2000 (ANS, outro grupo deste lote) não aparece nas anotações da página: sem relação.",
+   "Para a coordenadora: nos documentos já no acervo LEI-FEDERAL-13819-2019-PREVENCAO-DA-AUTOMUTILACAO-E-DO-SUICIDIO (altera Lei nº 9.656/1998, art. 10-C) e LEI-FEDERAL-15233-2025-AGORA-TEM-ESPECIALISTAS (altera Lei nº 9.656/1998, art. 32, § 10), o alvo está null e pode passar a LEI-FEDERAL-9656-1998-PLANOS-PRIVADOS-DE-SAUDE (não editei, por serem arquivos existentes).",
+   "Dois riscos começam depois da primeira letra, como na página: 'A~~rt. 23.' e 'I ~~- de emergência' (art. 35-C, I); mantidos.",
+   "Arquivo de 145 KB: sem divisão."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ }
+]

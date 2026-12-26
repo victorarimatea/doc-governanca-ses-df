@@ -32,7 +32,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 5.744/2016", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 55/1999", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei Complementar nº 101/2000", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Complementar nº 101/2000", alvo: "LEI-COMPLEMENTAR-FEDERAL-101-2000-RESPONSABILIDADE-FISCAL", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 10.216/2001", alvo: "LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 3.588/2017", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria Conjunta nº 9/2017", alvo: null, dispositivo: null}
@@ -48,7 +48,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.017/2017", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.488/2017", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei Complementar nº 163/2018", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei Complementar nº 94/1998", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei Complementar nº 94/1998", alvo: "LEI-COMPLEMENTAR-FEDERAL-94-1998-RIDE-DF", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 773/2018", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 386/2017", alvo: "PORTARIA-SESDF-386-2017-COMPONENTE-HOSPITALAR-RUE", dispositivo: null}
 publicacao_oficial:

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "R9-026",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-8069-1990-ESTATUTO-DA-CRIANCA-E-DO-ADOLESCENTE.md",
+  "titulo_curto": "Lei 8.069/1990 — Estatuto da Criança e do Adolescente",
+  "linhas": 3311,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "direitos-dos-usuarios-e-equidade",
+   "atencao-materna-e-infantil",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 411197,
+  "pdf_sha256": "cbd54fe26e5172aecdf6df42ce3f0cda3dfb4a7c55cb33fe08786028d1556619",
+  "html_sha256": "2032d2e1ea2a7f086fbf93039632d49c64f3de97c3c6b6ff384e31c37795f411",
+  "baixado_em": "2026-12-25 23:22",
+  "palavras_pdf": 45967,
+  "palavras_md": 45967,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.555, de 2026 (arts. 54, 56 e 57); no topo, (Vide Lei nº 15.556, de 2026)",
+  "dividido": false,
+  "propostas_tema": [
+   "atencao-as-pessoas-em-situacao-de-violencia — Atenção às pessoas em situação de violência: o ECA traz a notificação obrigatória ao Conselho Tutelar de suspeita ou confirmação de castigo físico, tratamento cruel ou degradante e maus-tratos pelos serviços de saúde (arts. 13 e 245) e o custeio do tratamento da vítima de violência, com ressarcimento ao SUS (Lei nº 15.487/2026); reforça a proposta já registrada em TAXONOMIA.md (R6-0144, R6-0682, R9-028 e R9-030). Usei vigilancia-em-saude (notificação) como quarto tema, como na Lei 10.778/2003."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Seção II do Cap. III do Título VI da Parte Especial: rótulo, nome e nota (dois parágrafos na página, com <br> antes da nota) reunidos num só título, com a nota depois do nome, como o Capítulo V da Lei 10.741/2003 no acervo: 'Seção II — Da Perda e da Suspensão do ~~Pátrio Poder~~ Poder Familiar (Expressão substituída pela Lei nº 12.010, de 2009) Vigência'.",
+   "Seção VIII: o extrator pôs o travessão antes da nota ('Seção VIII — (Incluída …) Vigência Da Habilitação …'); corrigido para 'Seção VIII (Incluída pela Lei nº 12.010, de 2009) Vigência — Da Habilitação de Pretendentes à Adoção' (D11, nota entre rótulo e nome).",
+   "Links do topo e nomes das assinaturas, separados por <br> na página, postos em parágrafos próprios, como nos modelos da pasta; sem mudança de palavra.",
+   "A página do Planalto não traz 'LIVRO I' / 'PARTE GERAL' no começo nem 'LIVRO II' antes de 'Parte Especial': transcrito como está, sem acrescentar rótulos; 'Parte Especial' com ### (D11). Rótulos em caixa mista ('Título', 'Capítulo') como na página.",
+   "Asterisco vermelho centralizado depois da frase do DOU mantido no corpo, como nas Leis 10.741/2003 e 11.343/2006.",
+   "Relações: altera o Código Penal (art. 263) e a Lei 6.015/1973 (art. 264), revoga as Leis 4.513/1964 e 6.697/1979 (art. 267), todas com alvo null (fora do acervo; o Código Penal é o R9-098, lote 2, não deste lote). Acrescentada 'alterada-por' a Lei 13.257/2016, única lei alteradora anotada que já está no acervo (alvo LEI-FEDERAL-13257-2016-MARCO-LEGAL-DA-PRIMEIRA-INFANCIA; dispositivos conferidos contra as anotações do ECA). Nenhuma relação com outra lei deste lote (grupos 2 a 5).",
+   "Para a coordenadora: a Lei 13.257/2016 (R9-002) e outras do acervo que alteram o ECA (ex.: LC 187/2021, Leis 11.343/2006, 12.764/2012, 12.965/2014, 9.294/1996, que citam a Lei 8.069) podem ter o alvo de suas relações com a Lei nº 8.069/1990 preenchido com LEI-FEDERAL-8069-1990-ESTATUTO-DA-CRIANCA-E-DO-ADOLESCENTE."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Nome da Seção V-A termina com aspas de fechamento sem abertura ('… de Criança e de Adolescente”'), como na página; mantido."
+  ]
+ }
+]

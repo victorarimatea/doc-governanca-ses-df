@@ -1,0 +1,142 @@
+[
+ {
+  "id": "R9-041",
+  "arquivo_md": "01-legislacao-federal/LEI-COMPLEMENTAR-FEDERAL-101-2000-RESPONSABILIDADE-FISCAL.md",
+  "titulo_curto": "Lei Complementar 101/2000 — Lei de Responsabilidade Fiscal",
+  "linhas": 1321,
+  "temas": [
+   "financiamento-e-descentralizacao",
+   "planejamento-em-saude",
+   "protecao-de-dados-e-acesso-a-informacao"
+  ],
+  "pdf_bytes": 164248,
+  "pdf_sha256": "ff35d0ab77b346d583a1a4dc5676d2ca7b85fcd3767ca54de188f0956823c367",
+  "html_sha256": "1180f313f43c7e2dee5bf8f92c6be82d416f892d541a5549d38f7cd458dea4f2",
+  "baixado_em": "2026-12-25 23:25",
+  "palavras_pdf": 16273,
+  "palavras_md": 16273,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei Complementar nº 237, de 2026",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: financiamento-e-descentralizacao como principal (finanças públicas e gestão fiscal, como na LC 141/2012), planejamento-em-saude (PPA, LDO, LOA) e protecao-de-dados-e-acesso-a-informacao (transparência da gestão fiscal, arts. 48 e 48-A); ordem invertida em relação à sugestão da lista.",
+   "Os dois links do topo ('Mensagem de veto' e '(Vide ADI 2238)'), que o extrator pôs no mesmo parágrafo, foram separados em parágrafos próprios, como na página (parágrafos separados na mesma célula do leiaute).",
+   "Nota do Capítulo/Seção: nenhuma anotação entre rótulo e nome; títulos D11 conferidos (10 capítulos, 24 seções, 7 subseções).",
+   "Relações: só a revogação expressa da Lei Complementar nº 96/1999 (art. 75), alvo null (fora do acervo e fora do lote). O texto não cita a Lei nº 4.320/1964 (R9-040, deste lote), por isso não há relação com ela; 'com amparo no Capítulo II do Título VI da Constituição' (art. 1º) não foi registrado como relação, porque não está na ementa.",
+   "Erro da página mantido: 'Este texto não substitui o publicada no DOU de 5.5.2000'."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-045",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9784-1999-PROCESSO-ADMINISTRATIVO-FEDERAL.md",
+  "titulo_curto": "Lei 9.784/1999 — Processo administrativo federal",
+  "linhas": 582,
+  "temas": [
+   "organizacao-do-sus",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 61785,
+  "pdf_sha256": "203ca622083eae51756ef62f001bbb3a5c8a0533723c6ea20f1ebff7d1193f65",
+  "html_sha256": "b361a41a58d2e9922612a4924ef1364e84cf61f3a9b0c24a29bc0ba133a618ef",
+  "baixado_em": "2026-12-25 23:24",
+  "palavras_pdf": 4997,
+  "palavras_md": 4997,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.210, de 2021",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "processo-e-atos-administrativos",
+    "nome": "Processo e atos administrativos",
+    "descricao": "Processo administrativo, atos administrativos (motivação, anulação, revogação, convalidação), prazos, recursos, decisão coordenada e prioridade de tramitação na administração pública",
+    "motivo": "A Lei 9.784/1999 (aplicada no DF pela Lei distrital 2.834/2001) não cabe bem em nenhum tema; usei organizacao-do-sus (sugerido na lista) e direitos-dos-usuarios-e-equidade (direitos dos administrados, art. 3º, e prioridade de tramitação, art. 69-A)."
+   }
+  ],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: organizacao-do-sus (sugerido) e direitos-dos-usuarios-e-equidade (Capítulo II, direitos dos administrados, e art. 69-A, prioridade na tramitação); tema novo proposto em propostas_tema.",
+   "Nota '(Incluído pela Lei nº 14.210, de 2021)' depois do nome do Capítulo XI-A, em parágrafo próprio na página, mantida em parágrafo próprio abaixo do título, como no Capítulo VI da Lei 8.080/1990 do acervo.",
+   "Publicação: DOU de 01/02/1999, retificado em 11/03/1999 (frase final da página); a página já traz o texto retificado, sem par -ORIGINAL/-REPUBLICADA.",
+   "Relações: nenhuma expressa no texto (relacoes: []). A Lei distrital 2.834/2001, que manda aplicar a 9.784 no DF, não é citada no texto."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-050",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9294-1996-RESTRICOES-AO-FUMO-E-A-PROPAGANDA.md",
+  "titulo_curto": "Lei 9.294/1996 — Restrições ao fumo e à propaganda de tabaco, álcool e medicamentos",
+  "linhas": 311,
+  "temas": [
+   "vigilancia-em-saude",
+   "doencas-cronicas-nao-transmissiveis"
+  ],
+  "pdf_bytes": 45300,
+  "pdf_sha256": "b18dc573f4b9ba25b26fe1437110fa753f9a6336daacf1eb58e04873f3817f60",
+  "html_sha256": "87bf7279cb819560747464d82592ca8edf819d7e58a6ec7f7e64e7d9d635513e",
+  "baixado_em": "2026-12-25 23:23",
+  "palavras_pdf": 3319,
+  "palavras_md": 3319,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 12.546, de 2011",
+  "dividido": false,
+  "propostas_tema": [
+   "Reforça a proposta 'vigilancia-sanitaria-de-produtos' (R9-014 e R9-055 do lote de 24/12/2026): a Lei 9.294/1996 trata da propaganda, rotulagem e advertências de produtos fumígenos, bebidas alcoólicas, medicamentos e defensivos agrícolas; usei vigilancia-em-saude como principal."
+  ],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Relações: regulamenta a Constituição Federal, art. 220, § 4º (dito na ementa), alvo null porque o recorte da CF no acervo (arts. 196 a 200 e art. 32) não contém o art. 220; regulamentada-por Decreto nº 2.018/1996 (link 'Regulamento' do topo), alvo null.",
+   "Grafias da página mantidas: 'Art. 3oC', 'art. 3oA' (sem hífen), ordinais ora '°', ora 'º', ora 'o'.",
+   "Dois elementos <strike> vizinhos ('§ 5o (' e 'VETADO) (Incluído pela Lei nº 10.167, de 2000)') ficaram num só trecho ~~ ~~ (25 elementos riscados, 24 trechos)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-049",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9787-1999-MEDICAMENTOS-GENERICOS.md",
+  "titulo_curto": "Lei 9.787/1999 — Medicamentos genéricos",
+  "linhas": 161,
+  "temas": [
+   "assistencia-farmaceutica",
+   "prescricao-e-receituario"
+  ],
+  "pdf_bytes": 23554,
+  "pdf_sha256": "4a31610f60d00ea6e75756044def6b4ffecd87f8f713c21ed592f473229d65cf",
+  "html_sha256": "0d6922dc353ea403ed058fe7c51b13ed1e319d1e322ca7f85e2381fa88e193cb",
+  "baixado_em": "2026-12-25 23:22",
+  "palavras_pdf": 940,
+  "palavras_md": 940,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Medida Provisória nº 2.190-34, de 2001",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Relações: altera a Lei nº 6.360/1976 (no acervo, alvo LEI-FEDERAL-6360-1976-VIGILANCIA-SANITARIA-DE-MEDICAMENTOS), dispositivo 'art. 3º, incisos XVIII a XXV; art. 57, parágrafo único'; regulamentada-por Decreto nº 3.181/1999 (link 'Regulamento' do topo), alvo null.",
+   "Ato alterador com dispositivos próprios: o art. 1º reproduz entre aspas, com linhas pontilhadas, os dispositivos acrescentados à Lei 6.360/1976, mantidos como na página."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ }
+]

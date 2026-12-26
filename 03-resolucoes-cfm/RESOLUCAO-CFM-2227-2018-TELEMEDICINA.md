@@ -30,7 +30,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 6.821/2009", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 11.000/2004", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 6.828/1980", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.784/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.784/1999", alvo: "LEI-FEDERAL-9784-1999-PROCESSO-ADMINISTRATIVO-FEDERAL", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 12.842/2013", alvo: "LEI-FEDERAL-12842-2013-ATO-MEDICO", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 12.965/2014", alvo: "LEI-FEDERAL-12965-2014-MARCO-CIVIL-DA-INTERNET", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 13.709/2018", alvo: "LEI-FEDERAL-13709-2018-LGPD", dispositivo: null}

@@ -26,7 +26,7 @@ vigencia:
   fonte_verificacao: "Texto da própria nota técnica (sem prazo de validade) e página Vigilância de Violência do site da SES-DF, consultada em 01/12/2026"
 relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 39.546, de 19/12/2018 (Regimento Interno da SES-DF)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF"}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.069, de 13/07/1990 (Estatuto da Criança e do Adolescente)", alvo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.069, de 13/07/1990 (Estatuto da Criança e do Adolescente)", alvo: "LEI-FEDERAL-8069-1990-ESTATUTO-DA-CRIANCA-E-DO-ADOLESCENTE"}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 10.741, de 01/10/2003 (Estatuto do Idoso)", alvo: null}
 publicacao_oficial:
   publicado: false

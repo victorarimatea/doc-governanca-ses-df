@@ -27,7 +27,7 @@ vigencia:
 relacoes:
   - tipo: altera
     referencia: "Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente)"
-    alvo: null
+    alvo: "LEI-FEDERAL-8069-1990-ESTATUTO-DA-CRIANCA-E-DO-ADOLESCENTE"
     dispositivo: "arts. 3º, 8º, 9º, 11, 12, 13, 14, 19, 22, 23, 34, 87, 88, 92, 101, 102, 129 e 260 e art. 265-A (acrescido)"
   - tipo: altera
     referencia: "Decreto-Lei nº 3.689/1941 (Código de Processo Penal)"
