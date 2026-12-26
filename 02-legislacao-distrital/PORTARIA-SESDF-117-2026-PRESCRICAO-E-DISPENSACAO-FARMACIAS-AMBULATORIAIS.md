@@ -34,7 +34,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Lei nº 8.078/1990", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria SVS/MS nº 344/1998", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.787/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.787/1999", alvo: "LEI-FEDERAL-9787-1999-MEDICAMENTOS-GENERICOS", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Resolução CNS nº 338/2004", alvo: "RESOLUCAO-CNS-338-2004-POLITICA-DE-ASSISTENCIA-FARMACEUTICA", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 7.508/2011", alvo: "DECRETO-FEDERAL-7508-2011-ORGANIZACAO-DO-SUS", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 940/2011", alvo: null, dispositivo: null}

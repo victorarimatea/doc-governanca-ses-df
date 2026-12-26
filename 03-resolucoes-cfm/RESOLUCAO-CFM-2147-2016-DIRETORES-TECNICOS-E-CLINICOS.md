@@ -38,7 +38,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.657/2002", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.980/2011", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 2.007/2013", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.656/1998", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.656/1998", alvo: "LEI-FEDERAL-9656-1998-PLANOS-PRIVADOS-DE-SAUDE", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 2.056/2013", alvo: null, dispositivo: null}
 publicacao_oficial:
   publicado: true

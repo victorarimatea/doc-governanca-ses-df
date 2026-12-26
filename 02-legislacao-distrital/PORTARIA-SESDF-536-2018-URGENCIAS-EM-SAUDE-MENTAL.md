@@ -34,7 +34,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 3.298/1999", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 10.048/2000", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 10.741/2003", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.069/1990", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.069/1990", alvo: "LEI-FEDERAL-8069-1990-ESTATUTO-DA-CRIANCA-E-DO-ADOLESCENTE", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 12.764/2012", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 5.502/2015", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei distrital nº 6.086/2018", alvo: null, dispositivo: null}

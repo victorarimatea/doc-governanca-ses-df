@@ -38,7 +38,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 665/2012", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.646/2015", alvo: "PORTARIA-GMMS-1646-2015-INSTITUI-O-CNES", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria SAS/MS nº 497/2009", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.871/2013", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.871/2013", alvo: "LEI-FEDERAL-12871-2013-PROGRAMA-MAIS-MEDICOS", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2017-08-03 (DODF nº 148, p. 185)"

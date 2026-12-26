@@ -29,7 +29,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 6.821/2009", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 11.000/2004", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 6.838/1980", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.784/1999", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.784/1999", alvo: "LEI-FEDERAL-9784-1999-PROCESSO-ADMINISTRATIVO-FEDERAL", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "2018-11-01 (DOU, Seção I, p. 179); edição de bolso: Brasília, CFM, 2019"

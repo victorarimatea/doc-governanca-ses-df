@@ -2,6 +2,55 @@
 
 ---
 
+## v1.91.0 — 2026-12-25
+
+**Tipo de alteração:** Transcrição — Onda 9, segunda noite (25/12/2026): 18 leis federais da saúde pública na pasta 01
+**Autorizado por:** tarefa agendada da Onda 9 (pedido do Victor de 24/12/2026, PR #55); `AUTONOMIA.md` §1 (transcrição conferida, metadados, índice, controle, roteiro e backlog)
+**Status:** ativo
+**Exposição de motivos:** segunda noite do R9-03. A fila (`onda9_fila.py 40 --palavras 150000`) deu 18 leis e 149.897 palavras da página: as 5 últimas do lote 1 (prioridade alta) e 13 do lote 2 (prioridade média); a Lei 13.019/2014 (R9-043) e a Lei 12.305/2010 (R9-051) não couberam no limite de palavras e seguem `pendente`. Cinco agentes em paralelo, equilibrados pelo peso: o ECA (45,7 mil palavras) num grupo só dele e os outros quatro com cerca de 26 mil palavras cada. A caixa de decisões não tinha resposta do Victor sobre a Onda 9: os seis decretos-leis seguem `aguarda-decisao: ESPECIE-DECRETO-LEI-ONDA9`.
+
+### Alterações
+- 18 transcrições novas em `01-legislacao-federal/` (150.044 palavras), do texto compilado do Planalto baixado em 25/12/2026 pelo Chromium sem interface, todas `vigente`, nenhuma dividida (a maior, o ECA, tem 311 KB):
+  - **Direitos e populações:** Lei 8.069/1990 (Estatuto da Criança e do Adolescente, R9-026; 240 trechos riscados), Lei 11.265/2006 (NBCAL, R9-053), Lei 9.784/1999 (processo administrativo federal, R9-045);
+  - **Força de trabalho e ensino:** Lei 12.871/2013 (Programa Mais Médicos, R9-034), Lei 11.129/2005 (residência em área profissional da saúde e CNRMS, R9-033), Lei 14.874/2024 (pesquisa com seres humanos, R9-035);
+  - **Saúde suplementar e parcerias:** Lei 9.656/1998 (planos privados de assistência à saúde, R9-036), Lei 9.961/2000 (ANS, R9-037), Lei 9.637/1998 (organizações sociais, R9-042), Lei 12.550/2011 (EBSERH, R9-044), Lei 15.471/2026 (Estratégia Nacional do Complexo Econômico-Industrial da Saúde, R9-047);
+  - **Finanças públicas:** LC 101/2000 (Responsabilidade Fiscal, R9-041), Lei 4.320/1964 (direito financeiro, R9-040), LC 172/2020 (saldos dos fundos de saúde, R9-038), LC 94/1998 (RIDE-DF, R9-039);
+  - **Medicamentos e produtos:** Lei 9.787/1999 (genéricos, R9-049), Lei 10.742/2003 (CMED, R9-048), Lei 9.294/1996 (fumo e propaganda de tabaco, álcool e medicamentos, R9-050).
+- Lote 1 do manifesto (prioridade alta) concluído: 35 de 35.
+- Conferência palavra a palavra: 14 leis sem diferença; Lei 9.656/1998, "obriga-se" partido no hífen pelo PDF (2 faltando, 1 sobrando); Lei 4.320/1964, espaçamento negativo entre letras no art. 39-A, que o PDF cola, e linhas de pontos que passam da margem (4 e 9); LC 172/2020, 25 palavras em outra ordem por `transform: scaleX` na redação do art. 5º; Lei 15.471/2026, "(NR)" do art. 36 que o WeasyPrint não desenha depois de uma linha de pontos larga (1 sobrando). Todas explicadas nas Observações.
+- Revisão da coordenadora: conferência independente do riscado (`<strike>` e `text-decoration: line-through`) nas 18 leis, comparando o texto riscado da página com o texto entre `~~ ~~` do .md: nenhuma falta (rastro em `revisoes/onda9-lotes/2026-12-25/coordenadora/riscado.py`). Nenhum título com " - " ou " – " entre rótulo e nome.
+- Relações: 21 alvos preenchidos em 18 documentos que já citavam as leis novas com `alvo: null` (`coordenadora/alvos.py`): Leis 13.257/2016 (→ 8.069), 13.819/2019 (→ 9.656) e 15.233/2025 (→ 9.656 e 12.871, duas relações); Portarias SES-DF 117/2026 (→ 9.787), 1.357/2018 (→ LC 101 e LC 94), 386/2017 (→ 12.871) e 536/2018 (→ 8.069); Portaria SAS/MS 511/2000 (→ 9.656); Resoluções CFM 2.147/2016 (→ 9.656), 2.217/2018, 2.227/2018 e 2.228/2019 (→ 9.784); Resolução Cofen 564/2017 (→ 8.069); Notas Técnicas SES-DF 1/2019 GSS, 1/2024 e 2/2024 GASPVP, 2/2020 e 3/2019 NEPAV (→ 8.069). Só o campo `alvo` mudou; o texto desses documentos não mudou.
+- `revisoes/ONDA-9-MANIFESTO.tsv`: 18 leis com o caminho do .md; `INDICE.md` e `REVISAO-CONTROLE.md` (seção 01, 76 documentos; total 811 documentos, 812 linhas no controle), `README.md` (pasta 01 com 76 documentos), `TAXONOMIA.md` (distribuição recontada sobre 811 e quatro propostas novas), `ROADMAP-ACERVO.md` v1.28 (R9-03: 51 de 149).
+- PDFs gerados (18, 1,7 MB, SHA-256 iguais aos das Observações) guardados no ramo `entrada`, pasta `onda-9-leis-federais/` (51 PDFs ao todo).
+- `ferramentas/onda9_planalto.py` sem mudança: nenhum agente usou cópia ajustada, e as propostas abaixo não foram testadas nesta noite.
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência palavra a palavra registrada nas Observações das 18 leis (`onda9_consolidar.py`: 18 aprovadas, 0 reprovadas; 2 avisos de "possível parágrafo partido" que são a forma da página: texto acrescido ao Código Penal entre aspas na Lei 12.550/2011 e linha de pontos partida na Lei 4.320/1964).
+2. Front matter lido sem erro nas 18 leis e nos 18 documentos com alvo preenchido; temas e subtemas só da `taxonomia-temas.yml`; campos analíticos com valores controlados; todo `alvo` aponta para `id_documento` existente ou é `null`.
+3. `INDICE.md` e `REVISAO-CONTROLE.md`: 811 documentos e 812 linhas, iguais ao número de arquivos.
+4. Nenhum arquivo apagado.
+5. Esta entrada. `reintegrar.py --verificar-todos`: 7 documentos divididos com SHA-256 conferido; `hierarquia.py`: 812 documentos classificados.
+
+### Lições
+- Equilibrar os grupos pelo peso funcionou: os cinco agentes terminaram entre 5 e 9 minutos, e o ECA sozinho foi o mais rápido.
+- Os links do topo ("Mensagem de veto", "Vide ADI…", "Regulamento") e as assinaturas vêm, em várias leis, na mesma célula de leiaute ou separados por `<br>`; o extrator os junta num parágrafo, e três grupos separaram à mão. É o ajuste mais pedido para a próxima versão do extrator.
+- O PDF gerado é a parte frágil da conferência, não o .md: espaçamento negativo entre letras, `transform: scaleX` e linhas de pontos mais largas que a página produzem diferenças que não estão na página. Cada uma foi explicada lei a lei.
+- Três agentes rodaram `git status` (só leitura) apesar da proibição; sem efeito, mas a instrução pode dizer que nem leitura do git é permitida.
+- Relação com lei do mesmo lote: nenhuma das 18 tinha; o ganho desta noite foi o inverso, documentos antigos do acervo que agora têm o alvo.
+
+### Pendências
+- Caixa de decisões: ESPECIE-DECRETO-LEI-ONDA9 (reservada, 6 decretos-leis esperando), TEMAS-ONDA9-2026-12-24 (reservado), TITULOS-HIFEN-ONDA9 (prazo 01/01/2027) e o novo item TEMAS-ONDA9-2026-12-25 (reservado: "Saúde suplementar", com as Leis 9.656/1998 e 9.961/2000; "Processo e atos administrativos", "Complexo econômico-industrial da saúde" e "Pesquisa em saúde", com um documento cada; reforço de "Vigilância sanitária de produtos" pela Lei 9.294/1996 e de "Atenção às pessoas em situação de violência" pelo ECA).
+- Lei 4.320/1964: os Anexos nºs 1 a 17 não estão na página, só o link "Download para anexos" (`1950-1969/anexo/ANL4320-64.pdf`); transcrever o PDF dos anexos numa versão 1.1 (revisão semanal).
+- LC 172/2020: o art. 5º (redação da LC 217/2025) autoriza a transposição só até o fim do exercício de 2025 e a página não anota prorrogação; conferir se cabe `exaurida`.
+- Lei 12.871/2013: o art. 9º aparece revogado pela Lei 15.527/2026, mas os arts. 9º-A a 9º-D seguem sem risco; conferir na própria Lei 15.527/2026.
+- Lei 9.656/1998: a página da lista (`l9656.htm`, notas até a Lei 15.233/2025) e a do link "Texto compilado" (`L9656compilado.htm`, até a Lei 15.171/2025) diferem; a transcrição seguiu a da lista, como a Lei 9.782/1999 na noite anterior.
+- LC 94/1998: a frase final da página diz "publicado no DOU de 16.5.2013", mas a lei saiu no DOU de 20/02/1998 (ficha do Senado); `publicacao_oficial` gravou 1998-02-20 e o corpo mantém a frase.
+- Lei 15.471/2026: a ementa anuncia a alteração da Lei 6.360/1976, mas os dispositivos que a alterariam foram vetados; nenhuma relação gravada.
+- Extrator, propostas não testadas: links do topo e assinaturas em parágrafos próprios (grupos 2, 3 e 5); rótulos por extenso ("Seção Primeira", "Subseção Segunda", Lei 4.320/1964); retirar o quadro do Planalto no meio da página (promulgação das partes vetadas, Lei 14.874/2024); retirar o `letter-spacing` negativo antes de gerar o PDF; não reunir "ANEXO N" a "TABELA N" (Lei 9.961/2000); avisar na conferência quando a diferença de ordem vier de `transform` em CSS; quebrar linhas de pontos largas sem esconder o "(NR)"; pôr o " — " depois da nota de alteração que vem entre o rótulo e o nome (ECA, Seção VIII). Mais as pendências da noite anterior.
+- Relações inversas (`alterada-por`, `revogada-por`) nas Leis 8.080/1990, 14.133/2021, 6.932/1981 e 15.233/2025 do acervo, apontadas pelo grupo 4 (revisão semanal).
+
+---
+
 ## v1.90.0 — 2026-12-24
 
 **Tipo de alteração:** Transcrição — Onda 9, lote 1 (noite de 24/12/2026): 33 leis federais da saúde pública na pasta 01

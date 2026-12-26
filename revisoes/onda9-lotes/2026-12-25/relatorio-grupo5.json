@@ -1,0 +1,184 @@
+[
+ {
+  "id": "R9-039",
+  "arquivo_md": "01-legislacao-federal/LEI-COMPLEMENTAR-FEDERAL-94-1998-RIDE-DF.md",
+  "titulo_curto": "Lei Complementar 94/1998 — Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE)",
+  "linhas": 149,
+  "temas": [
+   "organizacao-do-sus",
+   "regulacao-do-acesso"
+  ],
+  "pdf_bytes": 29464,
+  "pdf_sha256": "38d4b7db00144c064872a94677700f70733293749aa309c2059dff910da58b03",
+  "html_sha256": "3e46b2bdaf6e1affbd1e082d282b13d8e89909a04dad6605774f2866b992f79a",
+  "baixado_em": "2026-12-25 23:22",
+  "palavras_pdf": 706,
+  "palavras_md": 706,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei Complementar nº 163, de 2018 (art. 1º, § 1º)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: mantidos os sugeridos (organizacao-do-sus, articulação interfederativa da RIDE; regulacao-do-acesso, pelo atendimento do Entorno na rede do DF), sem subtema: a lei não trata de regulação em si e nenhum subtema cabe",
+   "publicacao_oficial.veiculo pela ficha do Senado (DOU de 20/02/1998), porque a frase final da página traz 16.5.2013, data que não é a da publicação da lei; a frase foi mantida no corpo e a divergência registrada nas Observações",
+   "Relações regulamentada-por (Decretos nº 2.710/1998 e 7.469/2011) tiradas dos links \"Regulamento\" do topo, como na Lei 6.360/1976 do lote anterior",
+   "Os dois links \"Regulamento\" do topo, separados por <br> na página, viraram um parágrafo cada",
+   "Proposta de ajuste do extrator (não aplicada): links do topo na mesma célula ou em <p> dentro da tabela de leiaute saem como um parágrafo de várias linhas; separar uma linha por parágrafo (corrigido à mão nas cinco leis do grupo)"
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Frase final da página do Planalto: \"Este texto não substitui o publicado no DOU de 16.5.2013\"; a lei é de 19/02/1998 e foi publicada no DOU de 20/02/1998 (ficha do Senado). Mantida no corpo, sem correção"
+  ]
+ },
+ {
+  "id": "R9-048",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-10742-2003-REGULACAO-DO-SETOR-FARMACEUTICO-CMED.md",
+  "titulo_curto": "Lei 10.742/2003 — Regulação do setor farmacêutico e Câmara de Regulação do Mercado de Medicamentos (CMED)",
+  "linhas": 269,
+  "temas": [
+   "assistencia-farmaceutica",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 35432,
+  "pdf_sha256": "9ef8900ebe5693183391c830be7a24d158453b150f9e5aafd3885189f16d61b4",
+  "html_sha256": "3448f34daff091259a8cf9a60711a13297b1087a667d75b92fa746183d09a9b5",
+  "baixado_em": "2026-12-25 23:24",
+  "palavras_pdf": 2065,
+  "palavras_md": 2065,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Medida Provisória nº 754, de 2016 (art. 4º, § 9º; vigência encerrada)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: assistencia-farmaceutica (sugerido) e vigilancia-em-saude (o art. 10 altera os requisitos de registro de medicamentos da Lei 6.360/1976, que no acervo tem esse tema principal)",
+   "Relações: altera e revoga a Lei 6.360/1976 (alvo no acervo); revoga a Lei 10.213/2001 e a MP 2.230/2001; regulamentada-por Decreto 4.937/2003 (link \"(Regulamento)\" do art. 4º)",
+   "Links do topo e assinaturas, separados por <br> na página, viraram um parágrafo cada"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-053",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11265-2006-ALIMENTOS-PARA-LACTENTES-NBCAL.md",
+  "titulo_curto": "Lei 11.265/2006 — Comercialização de alimentos para lactentes e crianças de primeira infância e de produtos de puericultura (NBCAL)",
+  "linhas": 437,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "saude-da-crianca-e-do-adolescente",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 53457,
+  "pdf_sha256": "e7d77e2e953d736915179989d0d2c2d3aa9af3a90dc055ca51ba0f2b2f2e3278",
+  "html_sha256": "3f06d2a916470fa2f95315d1c8523337f8f99ca53c4c6b420ac68ac5bdd7f263",
+  "baixado_em": "2026-12-25 23:25",
+  "palavras_pdf": 4640,
+  "palavras_md": 4640,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 11.474, de 2007 (arts. 10, § 1º, 11, § 1º, e 13, I a III); remissão mais recente: Vide Lei nº 15.566, de 2026",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: atencao-materna-e-infantil (sugerido, aleitamento), saude-da-crianca-e-do-adolescente (lactentes e crianças de primeira infância) e vigilancia-em-saude (rotulagem, publicidade e fiscalização sanitária de alimentos e produtos de puericultura)",
+   "Relação regulamentada-por Decreto 8.552/2015, pelo link \"Regulamento\" do topo",
+   "Links do topo e assinaturas, separados por <br> ou em parágrafos próprios na página, viraram um parágrafo cada"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-040",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-4320-1964-DIREITO-FINANCEIRO.md",
+  "titulo_curto": "Lei 4.320/1964 — Normas gerais de direito financeiro para orçamentos e balanços públicos",
+  "linhas": 1074,
+  "temas": [
+   "planejamento-em-saude",
+   "financiamento-e-descentralizacao"
+  ],
+  "pdf_bytes": 99811,
+  "pdf_sha256": "ada97db8025300e8748fc6af6a4de8a68a914dc27ab827b2353b4064c68c8732",
+  "html_sha256": "e1799232096bd9302ed40d8a0eab8c82c41133a99bf5de940ac4eacb0b06951e",
+  "baixado_em": "2026-12-25 23:25",
+  "palavras_pdf": 8871,
+  "palavras_md": 8876,
+  "faltando": 4,
+  "sobrando": 9,
+  "explicacao_diferencas": "4 palavras faltando e 9 sobrando, todas do gerador de PDF, com o .md igual à página: (1) no art. 39-A, § 1º, IV (incluído pela LC nº 208/2024), a página separa as palavras por espaços com espaçamento negativo entre letras (letter-spacing de -1,5 a -4,85 pt), e o PDF as escreve coladas: \"realizar-semedianteoperação\" e \"isentandoocedentede\" (2 faltando) correspondem a \"realizar-se mediante operação\" e \"isentando o cedente de\" (7 sobrando); (2) nas partes mantidas pelo Congresso Nacional, as linhas de pontos dos arts. 58 e 69 passam da margem do PDF e cortam a última letra da palavra seguinte: \"o\" e \"n\" (2 faltando) correspondem a \"ou\" e \"nem\" (2 sobrando)",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei Complementar nº 208, de 2024 (art. 39-A, incluído)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: mantidos os sugeridos (planejamento-em-saude, orçamento e proposta orçamentária; financiamento-e-descentralizacao, execução da despesa, transferências e fundos especiais)",
+   "Seção Primeira/Segunda e Subseção Primeira/Segunda (rótulos por extenso, não reconhecidos pelo extrator) reunidas ao nome com \" — \" à mão, nos níveis ##### e ###### (D11)",
+   "Transcrita a página do manifesto (l4320.htm), com riscados; a página \"Texto compilado\" (L4320compilado.htm) não tem riscados e traz a mesma alteração mais recente",
+   "Relação regulamentada-por Decreto 62.115/1968 (link \"(Regulamento)\" do art. 37)",
+   "Anexos nºs 1 a 17 (PDF à parte ligado pela página, ANL4320-64.pdf) não transcritos: pendência para a coordenadora decidir (transcrição à parte ou nova versão)",
+   "Proposta de ajuste do extrator (não aplicada nesta obra): aceitar no ROT os rótulos por extenso (Seção/Subseção Primeira, Segunda, Terceira…), hoje reunidos à mão",
+   "Proposta de ajuste do extrator (não aplicada): retirar o letter-spacing negativo do HTML antes de gerar o PDF (ou somá-lo ao CSS do §HTML), para o WeasyPrint não colar palavras e a conferência não acusar diferença falsa (art. 39-A, § 1º, IV)",
+   "Aviso do auditor (parágrafo partido na linha 992): é a linha de pontos do art. 15 nas partes mantidas pelo Congresso Nacional, partida em dois parágrafos na própria página (\"...no\" / \"mínimo...\"); mantida como na página"
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Fecho das partes mantidas pelo Congresso Nacional: \"Brasília, 4 de maio de 1964; 1432 da Independência e 76º da República.\" (provável \"143º\"); mantido como na página"
+  ]
+ },
+ {
+  "id": "R9-035",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14874-2024-PESQUISA-COM-SERES-HUMANOS.md",
+  "titulo_curto": "Lei 14.874/2024 — Pesquisa com seres humanos e Sistema Nacional de Ética em Pesquisa com Seres Humanos",
+  "linhas": 822,
+  "temas": [
+   "etica-e-exercicio-profissional",
+   "protecao-de-dados-e-acesso-a-informacao",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 81677,
+  "pdf_sha256": "03a1622dd17196475ef2b1564da6343476baafcb7386dc3e5ddeb9326137034c",
+  "html_sha256": "0575aa7e05919fa7f4a532a69262055cc5abd3bdb59a3eeaaf5c42d650a844ee",
+  "baixado_em": "2026-12-25 23:27",
+  "palavras_pdf": 9571,
+  "palavras_md": 9571,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alteração por lei posterior anotada; partes vetadas promulgadas em 1º/7/2025 (DOU de 2/7/2025)",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "pesquisa-em-saude",
+    "nome": "Pesquisa em saúde",
+    "descricao": "Pesquisa com seres humanos, ética em pesquisa (sistema CEP), ensaios clínicos, biobancos e biorrepositórios e uso de dados e material biológico para pesquisa",
+    "eixo_sugerido": "D (Força de trabalho) ou E (Prática clínica e qualidade)",
+    "documento": "LEI-FEDERAL-14874-2024-PESQUISA-COM-SERES-HUMANOS"
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: etica-e-exercicio-profissional (sugerido: CEP, instância nacional de ética em pesquisa), protecao-de-dados-e-acesso-a-informacao (Capítulo VII, armazenamento e uso de dados e de material biológico, e art. 61, LGPD) e vigilancia-em-saude (análise sanitária de ensaios clínicos pela autoridade sanitária, art. 58, e infrações sanitárias, art. 60); proposto tema novo para pesquisa em saúde",
+   "Segundo quadro do Planalto (abre a promulgação das partes vetadas) retirado do corpo, como na LC 187/2021 do lote anterior; a conferência tira do PDF as palavras desse quadro",
+   "relacoes: [] (a lei não altera, revoga nem regulamenta outro ato, e a página não traz link de regulamento)",
+   "Proposta de ajuste do extrator (não aplicada): retirar também o quadro do Planalto que abre a promulgação das partes vetadas no meio da página, no converter e no texto_pdf da conferência (hoje à mão, como na LC 187/2021)"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ }
+]

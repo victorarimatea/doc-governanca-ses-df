@@ -1,0 +1,197 @@
+[
+ {
+  "id": "R9-038",
+  "arquivo_md": "01-legislacao-federal/LEI-COMPLEMENTAR-FEDERAL-172-2020-SALDOS-DOS-FUNDOS-DE-SAUDE.md",
+  "titulo_curto": "LC 172/2020 — Transposição e transferência de saldos financeiros dos fundos de saúde (repasses federais)",
+  "linhas": 139,
+  "temas": [
+   "financiamento-e-descentralizacao"
+  ],
+  "pdf_bytes": 29443,
+  "pdf_sha256": "4da407f8fc2be4b10f1db8df8ee461072169ef45805bab9f1883f62346af79cb",
+  "html_sha256": "eac5ef06530f9460bbfa8c49648a8306b112163387afc2836611febc63b40af8",
+  "baixado_em": "2026-12-25 23:22",
+  "palavras_pdf": 787,
+  "palavras_md": 787,
+  "faltando": 25,
+  "sobrando": 25,
+  "explicacao_diferencas": "Diferença só de ordem: as mesmas 787 palavras nos dois lados (sem contar a ordem, 0 faltando e 0 sobrando). A redação do art. 5º dada pela LC 197/2022 está na página em trechos com transform: scaleX(...) em CSS, que o PyMuPDF lê do PDF fora da ordem (depois do § 1º do art. 5º); na leitura pela posição (get_text(sort=True)) e no HTML, o trecho vem logo depois da redação de 2021, como no .md.",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei Complementar nº 217, de 2025",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas, separadas por <br> na página, viraram um parágrafo cada (sem mudar palavra).",
+   "Temas: financiamento-e-descentralizacao, como sugerido.",
+   "relacoes: [] — as leis complementares alteradoras (181/2021, 197/2022, 205/2024, 217/2025) não estão no acervo; a remissão à LC 141/2012 (arts. 2º e 3º) é critério de aplicação, não base dita na ementa.",
+   "Vigência gravada como vigente (a página não traz revogação da lei), com o prazo do art. 5º descrito no status_documental."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O art. 5º, na redação da LC 217/2025 (a mais recente anotada), limita a transposição e a transferência 'até o final do exercício financeiro de 2025'; em 25/12/2026 esse prazo já passou e a página não anota prorrogação. Gravei vigente (regra da lista: sem revogação da lei inteira), mas a coordenadora pode preferir exaurida se não houver lei complementar de 2026 que prorrogue o prazo (busca rápida na web inconclusiva).",
+   "Ordinais da data da assinatura grafados '199o' e '132o' na página; mantidos."
+  ]
+ },
+ {
+  "id": "R9-033",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11129-2005-RESIDENCIA-EM-AREA-PROFISSIONAL-DA-SAUDE.md",
+  "titulo_curto": "Lei 11.129/2005 — Residência em área profissional da saúde (multiprofissional) e CNRMS",
+  "linhas": 246,
+  "temas": [
+   "ensino-em-servico"
+  ],
+  "pdf_bytes": 37566,
+  "pdf_sha256": "e9ef11c0be592b0616685d2da104da5379fcf9d7370f31359082f6177438e6c8",
+  "html_sha256": "1a6bcd19acdc24679e0c2feaeb8578b76fba325c710c3d7a6981e1e776d7ccc5",
+  "baixado_em": "2026-12-25 23:24",
+  "palavras_pdf": 2481,
+  "palavras_md": 2481,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 12.513, de 2011",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Nome do arquivo mantido como no arquivo_previsto (RESIDENCIA-EM-AREA-PROFISSIONAL-DA-SAUDE), embora a ementa trate do ProJovem, do CNJ e da Secretaria Nacional de Juventude: os arts. 13 e 14 (residência e CNRMS) são a matéria de saúde e o motivo da inclusão; explicado nas Observações. O titulo do front matter reproduz a ementa e acrescenta, entre parênteses, '(arts. 13 e 14: Residência em Área Profissional da Saúde e Comissão Nacional de Residência Multiprofissional em Saúde – CNRMS)'.",
+   "Links do topo ('Mensagem de veto', 'Conversão da MPv nº 238, de 2005', '(Vide Medida Provisória nº 621, de 2013)') e assinaturas, separados por <br>, viraram um parágrafo cada.",
+   "Relações: altera Lei 10.683/2003 (art. 3º) e Lei 10.429/2002 (art. 1º, caput); revogada-por Lei 11.692/2008 (arts. 1º a 8º); alterada-por Lei 12.513/2011 (arts. 15 e 16); todas com alvo null (fora do acervo).",
+   "O '(Vide Medida Provisória nº 621, de 2013)' do topo remete à MP convertida na Lei 12.871/2013 (R9-034, deste mesmo grupo); não é relação dos tipos do acervo (altera, revoga, regulamenta) e não foi gravada.",
+   "Temas: ensino-em-servico, como sugerido."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Ementa com 'Leis nº s' (espaço) e frase final 'DOU de 1º .7.2005' (espaço antes do ponto), como na página; mantidos.",
+   "Nos arts. 1º a 8º, '(Revogado pela Medida Provisória nº 411, de 2007).' fica dentro do riscado e '(Revogado pela Lei nº 11.692, de 2008)' fora, como na página."
+  ]
+ },
+ {
+  "id": "R9-047",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15471-2026-COMPLEXO-ECONOMICO-INDUSTRIAL-DA-SAUDE.md",
+  "titulo_curto": "Lei 15.471/2026 — Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde (Ensceis)",
+  "linhas": 377,
+  "temas": [
+   "organizacao-do-sus",
+   "contratualizacao-e-parcerias",
+   "assistencia-farmaceutica"
+  ],
+  "pdf_bytes": 49366,
+  "pdf_sha256": "82c17f9f514fd1295819f289e97107c59d05db053f83bc952048d31f308a13ba",
+  "html_sha256": "10abd1c20774ce1b6cb54fcb151181464f1620768873e549391dd5b18a7a71d6",
+  "baixado_em": "2026-12-25 23:25",
+  "palavras_pdf": 3672,
+  "palavras_md": 3673,
+  "faltando": 0,
+  "sobrando": 1,
+  "explicacao_diferencas": "1 palavra sobrando: o '(NR)' do fim do art. 36, que na página vem depois de uma linha de pontos mais larga que a página; no PDF a linha de pontos chega à borda e o '” (NR)' que a segue não é desenhado (nem com TEXT_MEDIABOX_CLIP desligado). Diferença residual conhecida do §HTML, item 4 (cadeias muito longas no fim da linha). O '(NR)' está no HTML e foi mantido.",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma (texto original, sem anotação de alteração)",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "complexo-economico-industrial-da-saude",
+    "nome": "Complexo econômico-industrial da saúde",
+    "descricao": "Produção, desenvolvimento e inovação nacionais de produtos estratégicos para o SUS: Parcerias para o Desenvolvimento Produtivo (PDP), encomendas tecnológicas, poder de compra do Estado, margem de preferência e incentivos à indústria da saúde",
+    "motivo": "A Lei 15.471/2026 (Ensceis) e o art. 6º da Lei 8.080/1990 na redação dela tratam do Ceis, que hoje só cabe, em parte, em organizacao-do-sus, contratualizacao-e-parcerias e assistencia-farmaceutica; usei organizacao-do-sus como principal."
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: organizacao-do-sus (principal: política do SUS e alteração do art. 6º da Lei 8.080/1990), contratualizacao-e-parcerias (PDP, PDIL, Etecs e regras de contratação, alteração da Lei 14.133/2021) e assistencia-farmaceutica (medicamentos e IFA); a lista sugeria assistencia-farmaceutica e organizacao-do-sus.",
+   "Relações: altera Lei 14.133/2021 (art. 75, XVI; alvo LEI-FEDERAL-14133-2021-LICITACOES-E-CONTRATOS) e Lei 8.080/1990 (art. 6º, I, f, XIII e § 6º; alvo LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE). Os dois documentos do acervo podem ganhar a relação inversa (alterada-por) numa revisão; não os editei.",
+   "Assinaturas, separadas por <br>, viraram um parágrafo cada."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A ementa (e o art. 1º) anunciam a alteração da Lei 6.360/1976, mas nenhum dispositivo publicado a altera (só os arts. 36 e 37 alteram outras leis; os arts. 28, 35 e 38 foram vetados). Não gravei relação 'altera' com a Lei 6.360/1976 (LEI-FEDERAL-6360-1976-VIGILANCIA-SANITARIA-DE-MEDICAMENTOS está no acervo); a coordenadora decide se a ementa basta para registrá-la.",
+   "Ordinais da data da assinatura grafados '205o' e '138o' na página; mantidos."
+  ]
+ },
+ {
+  "id": "R9-037",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9961-2000-AGENCIA-NACIONAL-DE-SAUDE-SUPLEMENTAR.md",
+  "titulo_curto": "Lei 9.961/2000 — Agência Nacional de Saúde Suplementar (ANS)",
+  "linhas": 697,
+  "temas": [
+   "contratualizacao-e-parcerias"
+  ],
+  "pdf_bytes": 88468,
+  "pdf_sha256": "e57340c84f68a628bd76244fdc26977638072fc016d17e45ecc46b0bcf9fd7f2",
+  "html_sha256": "8f8d1ffb12aeafaf10989c2a66f8c8c776810ee8241f84d7f14d097701f5d410",
+  "baixado_em": "2026-12-25 23:26",
+  "palavras_pdf": 7139,
+  "palavras_md": 7139,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 13.848, de 2019",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "saude-suplementar",
+    "nome": "Saúde suplementar",
+    "descricao": "Planos privados de assistência à saúde, operadoras, ANS, ressarcimento ao SUS e Taxa de Saúde Suplementar",
+    "motivo": "A Lei 9.961/2000 (ANS) e a Lei 9.656/1998 (planos privados, R9-036, grupo 2) não têm tema próprio; contratualizacao-e-parcerias (licitações, contratos de gestão, convênios) só cabe em parte. Usei contratualizacao-e-parcerias, como sugerido."
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Revisão à mão do corpo do extrator: o título '### ANEXO II — TABELA I' passou a '### ANEXO II' com 'TABELA I' em parágrafo próprio, porque 'TABELA I' é o rótulo da primeira das duas tabelas do anexo, não o nome dele (a 'TABELA II' já ficava em parágrafo próprio). Sem mudar palavra.",
+   "Anexo I (revogado): '### ~~ANEXO I~~ (Revogado pela Lei nº 9.986, de 18.7.2000) — ~~QUADRO DEMONSTRATIVO ...~~', com a anotação entre o rótulo e o nome (D11).",
+   "A frase 'Este texto não substitui o publicado no DOU de 29.1.2000 - Edição Extra' fica, na página, entre as assinaturas e os Anexos; mantida nessa posição.",
+   "Relações: regulamentada-por Decreto 3.327/2000 (link 'Regulamento' do topo); alterada-por MP 2.177-44/2001 e Lei 13.848/2019; revogada-por Lei 9.986/2000 (arts. 12 e 27 e Anexo I), Lei 10.871/2004 (art. 28) e Lei 13.848/2019 (arts. 8º, 14 e 15); todas com alvo null (fora do acervo).",
+   "Relação com a Lei 9.656/1998 (R9-036, grupo 2, deste lote): a Lei 9.961/2000 só remete a ela (arts. 4º, 20 e 39), sem alterá-la, revogá-la nem regulamentá-la; por isso não gravei relação. Se a coordenadora quiser registrar a remissão, o alvo seria LEI-FEDERAL-9656-1998-PLANOS-PRIVADOS-DE-SAUDE (hoje fica alvo: null).",
+   "Links do topo e assinaturas, separados por <br>, viraram um parágrafo cada."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Anotações '(Incluído dada pela Medida Provisória nº 2.177-44, de 2001)' no art. 33, §§ 1º e 2º, e '(Revogado pela Lei 10.871, de 2004)', sem 'nº', no art. 28, como na página; mantidas.",
+   "O caput vigente do art. 19 traz só a anotação da MP 2.177-43/2001 (não a da 2.177-44), como na página.",
+   "Título da página 'LEI No 9.961 DE 28 DE JANEIRO DE 2000.' (sem vírgula antes de 'DE 28'); mantido."
+  ]
+ },
+ {
+  "id": "R9-034",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-12871-2013-PROGRAMA-MAIS-MEDICOS.md",
+  "titulo_curto": "Lei 12.871/2013 — Programa Mais Médicos",
+  "linhas": 883,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "ensino-em-servico"
+  ],
+  "pdf_bytes": 143660,
+  "pdf_sha256": "392edb8e38507d8f23eb0c33ca4f0197e08092892cd3c4a21c37070041e23a3c",
+  "html_sha256": "24e3f8c3e0c1bb4f8156988f14a081cd454edb95831373ded78cc4cdc1147df8",
+  "baixado_em": "2026-12-25 23:27",
+  "palavras_pdf": 12306,
+  "palavras_md": 12306,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.527, de 2026",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Relações: altera Lei 8.745/1993 (alvo null) e Lei 6.932/1981 (art. 1º, §§ 3º a 5º; alvo LEI-FEDERAL-6932-1981-RESIDENCIA-MEDICA); regulamentada-por Decretos 8.497/2015 e 8.516/2015 (links '(Regulamento)' do art. 35); alterada-por Lei 14.621/2023 (null) e Lei 15.233/2025 (arts. 22-D a 22-F; alvo LEI-FEDERAL-15233-2025-AGORA-TEM-ESPECIALISTAS); revogada-por Lei 15.233/2025 (art. 22, §§ 2º a 4º), Lei 13.958/2019 (arts. 6º e 7º) e Lei 15.527/2026 (art. 9º), estas duas com alvo null.",
+   "Os documentos LEI-FEDERAL-6932-1981-RESIDENCIA-MEDICA e LEI-FEDERAL-15233-2025-AGORA-TEM-ESPECIALISTAS podem ganhar as relações inversas numa revisão; não os editei.",
+   "Links do topo ('Conversão da Medida Provisória nº 621, de 2013', 'Mensagem de veto'), separados por <br>, viraram um parágrafo cada.",
+   "Temas: atencao-primaria-a-saude e ensino-em-servico, como sugerido."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Art. 9º (Enamed, na redação da MP 1.370/2026) riscado com '(Revogado pela Lei nº 15.527, de 2026)', mas os arts. 9º-A a 9º-D (também sobre o Enamed) e o art. 2º, VII, seguem sem risco, só com '(Incluído pela Medida Provisória nº 1.370, de 2026)' (29 anotações); transcritos como estão. Vale conferir na página da Lei 15.527/2026 se ela também deu nova redação a esses dispositivos.",
+   "Art. 2º com incisos I a V e VII, sem VI vigente; art. 15, II, vigente repete a redação original sem anotação; parágrafo único do art. 19-D e § 4º do art. 22-D terminam com aspas de fechamento; 'ensino- serviço' (art. 2º, III); '(Revogado ).' (art. 9º, § 1º); ',,,....' na linha de pontos do art. 33; 'Lei no' ao lado de 'Lei nº'. Tudo como na página."
+  ]
+ }
+]

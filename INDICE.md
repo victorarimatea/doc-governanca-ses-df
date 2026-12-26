@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-24 (Onda 9: 33 leis federais da saúde pública na pasta 01)
-**Total de arquivos:** 838 (793 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-25 (Onda 9: 18 leis federais da saúde pública na pasta 01)
+**Total de arquivos:** 856 (811 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 01-legislacao-federal/ (58 documentos)
+## 01-legislacao-federal/ (76 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -85,6 +85,24 @@
 | `LEI-FEDERAL-9431-1997-CONTROLE-DE-INFECCOES-HOSPITALARES.md` | Lei 9.431/1997 — Programa de controle de infecções hospitalares obrigatório | ~133 |
 | `LEI-FEDERAL-9434-1997-TRANSPLANTES-DE-ORGAOS-E-TECIDOS.md` | Lei 9.434/1997 — Transplantes de órgãos e tecidos | ~339 |
 | `LEI-FEDERAL-9782-1999-SISTEMA-NACIONAL-DE-VIGILANCIA-SANITARIA-E-ANVISA.md` | Lei 9.782/1999 — Sistema Nacional de Vigilância Sanitária e ANVISA | ~1018 |
+| `LEI-COMPLEMENTAR-FEDERAL-101-2000-RESPONSABILIDADE-FISCAL.md` | Lei Complementar 101/2000 — Lei de Responsabilidade Fiscal | ~1322 |
+| `LEI-COMPLEMENTAR-FEDERAL-172-2020-SALDOS-DOS-FUNDOS-DE-SAUDE.md` | LC 172/2020 — Transposição e transferência de saldos financeiros dos fundos de saúde (repasses federais) | ~140 |
+| `LEI-COMPLEMENTAR-FEDERAL-94-1998-RIDE-DF.md` | Lei Complementar 94/1998 — Região Integrada de Desenvolvimento do Distrito Federal e Entorno (RIDE) | ~150 |
+| `LEI-FEDERAL-10742-2003-REGULACAO-DO-SETOR-FARMACEUTICO-CMED.md` | Lei 10.742/2003 — Regulação do setor farmacêutico e Câmara de Regulação do Mercado de Medicamentos (CMED) | ~270 |
+| `LEI-FEDERAL-11129-2005-RESIDENCIA-EM-AREA-PROFISSIONAL-DA-SAUDE.md` | Lei 11.129/2005 — Residência em área profissional da saúde (multiprofissional) e CNRMS | ~247 |
+| `LEI-FEDERAL-11265-2006-ALIMENTOS-PARA-LACTENTES-NBCAL.md` | Lei 11.265/2006 — Comercialização de alimentos para lactentes e crianças de primeira infância e de produtos de puericultura (NBCAL) | ~438 |
+| `LEI-FEDERAL-12550-2011-EMPRESA-BRASILEIRA-DE-SERVICOS-HOSPITALARES.md` | Lei 12.550/2011 — Empresa Brasileira de Serviços Hospitalares (EBSERH) | ~267 |
+| `LEI-FEDERAL-12871-2013-PROGRAMA-MAIS-MEDICOS.md` | Lei 12.871/2013 — Programa Mais Médicos | ~884 |
+| `LEI-FEDERAL-14874-2024-PESQUISA-COM-SERES-HUMANOS.md` | Lei 14.874/2024 — Pesquisa com seres humanos e Sistema Nacional de Ética em Pesquisa com Seres Humanos | ~823 |
+| `LEI-FEDERAL-15471-2026-COMPLEXO-ECONOMICO-INDUSTRIAL-DA-SAUDE.md` | Lei 15.471/2026 — Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde (Ensceis) | ~378 |
+| `LEI-FEDERAL-4320-1964-DIREITO-FINANCEIRO.md` | Lei 4.320/1964 — Normas gerais de direito financeiro para orçamentos e balanços públicos | ~1075 |
+| `LEI-FEDERAL-8069-1990-ESTATUTO-DA-CRIANCA-E-DO-ADOLESCENTE.md` | Lei 8.069/1990 — Estatuto da Criança e do Adolescente | ~3311 |
+| `LEI-FEDERAL-9294-1996-RESTRICOES-AO-FUMO-E-A-PROPAGANDA.md` | Lei 9.294/1996 — Restrições ao fumo e à propaganda de tabaco, álcool e medicamentos | ~312 |
+| `LEI-FEDERAL-9637-1998-ORGANIZACOES-SOCIAIS.md` | Lei 9.637/1998 — Organizações sociais | ~347 |
+| `LEI-FEDERAL-9656-1998-PLANOS-PRIVADOS-DE-SAUDE.md` | Lei 9.656/1998 — Planos e seguros privados de assistência à saúde | ~1231 |
+| `LEI-FEDERAL-9784-1999-PROCESSO-ADMINISTRATIVO-FEDERAL.md` | Lei 9.784/1999 — Processo administrativo federal | ~583 |
+| `LEI-FEDERAL-9787-1999-MEDICAMENTOS-GENERICOS.md` | Lei 9.787/1999 — Medicamentos genéricos | ~162 |
+| `LEI-FEDERAL-9961-2000-AGENCIA-NACIONAL-DE-SAUDE-SUPLEMENTAR.md` | Lei 9.961/2000 — Agência Nacional de Saúde Suplementar (ANS) | ~698 |
 
 ---
 

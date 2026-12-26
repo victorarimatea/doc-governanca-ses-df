@@ -27,10 +27,10 @@ vigencia:
 relacoes:
   - {tipo: altera, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: "art. 16, § 4º; art. 47-A"}
   - {tipo: altera, referencia: "Lei nº 8.958/1994", alvo: null, dispositivo: "art. 1º, § 3º-B"}
-  - {tipo: altera, referencia: "Lei nº 9.656/1998", alvo: null, dispositivo: "art. 32, § 10"}
+  - {tipo: altera, referencia: "Lei nº 9.656/1998", alvo: "LEI-FEDERAL-9656-1998-PLANOS-PRIVADOS-DE-SAUDE", dispositivo: "art. 32, § 10"}
   - {tipo: altera, referencia: "Lei nº 12.732/2012", alvo: "LEI-FEDERAL-12732-2012-PRAZO-DO-PRIMEIRO-TRATAMENTO-DO-CANCER", dispositivo: "arts. 2º-A e 2º-B"}
-  - {tipo: altera, referencia: "Lei nº 12.871/2013", alvo: null, dispositivo: "arts. 22-D, 22-E e 22-F"}
-  - {tipo: revoga, referencia: "Lei nº 12.871/2013", alvo: null, dispositivo: "art. 22, §§ 2º, 3º e 4º"}
+  - {tipo: altera, referencia: "Lei nº 12.871/2013", alvo: "LEI-FEDERAL-12871-2013-PROGRAMA-MAIS-MEDICOS", dispositivo: "arts. 22-D, 22-E e 22-F"}
+  - {tipo: revoga, referencia: "Lei nº 12.871/2013", alvo: "LEI-FEDERAL-12871-2013-PROGRAMA-MAIS-MEDICOS", dispositivo: "art. 22, §§ 2º, 3º e 4º"}
   - {tipo: altera, referencia: "Lei nº 13.958/2019", alvo: null, dispositivo: "arts. 2º, 6º, 7º, 14, 20, 21 e 31"}
 publicacao_oficial:
   publicado: true

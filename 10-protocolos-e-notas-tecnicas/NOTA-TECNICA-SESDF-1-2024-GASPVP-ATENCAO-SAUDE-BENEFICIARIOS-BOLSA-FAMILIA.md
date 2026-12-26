@@ -31,7 +31,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Nota Técnica nº 257 – Ofício-Circular nº 20/2018/CGAN/DAB/SAS/MS", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 2.436, de 21/09/2017 (Política Nacional de Atenção Básica)", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria SES/DF nº 77, de 14/02/2017 (Política de Atenção Primária à Saúde do DF)", alvo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente)", alvo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente)", alvo: "LEI-FEDERAL-8069-1990-ESTATUTO-DA-CRIANCA-E-DO-ADOLESCENTE"}
   - {tipo: fundamenta-se-em, referencia: "Constituição Federal de 1988, Título VIII, Capítulo II, Seção IV (Assistência Social)", alvo: null}
 publicacao_oficial:
   publicado: false

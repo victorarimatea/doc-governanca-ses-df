@@ -25,7 +25,7 @@ vigencia:
   verificada_em: 2026-12-12
   fonte_verificacao: "Texto da própria nota técnica (sem prazo de validade) e página Vigilância de Violência do site da SES-DF, consultada em 01/12/2026"
 relacoes:
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.069, de 13/07/1990 (Estatuto da Criança e do Adolescente)", alvo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.069, de 13/07/1990 (Estatuto da Criança e do Adolescente)", alvo: "LEI-FEDERAL-8069-1990-ESTATUTO-DA-CRIANCA-E-DO-ADOLESCENTE"}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 104, de 25/01/2011", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 13.715, de 24/09/2018", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 13.718, de 24/09/2018", alvo: null}

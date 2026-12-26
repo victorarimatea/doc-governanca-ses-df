@@ -27,7 +27,7 @@ vigencia:
 relacoes:
   - tipo: altera
     referencia: "Lei nº 9.656/1998"
-    alvo: null
+    alvo: "LEI-FEDERAL-9656-1998-PLANOS-PRIVADOS-DE-SAUDE"
     dispositivo: "art. 10-C (acrescido)"
 publicacao_oficial:
   publicado: true

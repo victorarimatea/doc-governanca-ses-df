@@ -25,7 +25,7 @@ vigencia:
   fonte_verificacao: "Texto da norma de consolidação"
 relacoes:
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 277/2000", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.656/1998", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 9.656/1998", alvo: "LEI-FEDERAL-9656-1998-PLANOS-PRIVADOS-DE-SAUDE", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.890/1997", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria SAS/MS nº 33/1998", alvo: null, dispositivo: null}
 publicacao_oficial:
