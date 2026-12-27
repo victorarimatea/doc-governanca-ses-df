@@ -31,7 +31,7 @@ relacoes:
   - {tipo: altera, referencia: "Lei nº 12.732/2012", alvo: "LEI-FEDERAL-12732-2012-PRAZO-DO-PRIMEIRO-TRATAMENTO-DO-CANCER", dispositivo: "arts. 2º-A e 2º-B"}
   - {tipo: altera, referencia: "Lei nº 12.871/2013", alvo: "LEI-FEDERAL-12871-2013-PROGRAMA-MAIS-MEDICOS", dispositivo: "arts. 22-D, 22-E e 22-F"}
   - {tipo: revoga, referencia: "Lei nº 12.871/2013", alvo: "LEI-FEDERAL-12871-2013-PROGRAMA-MAIS-MEDICOS", dispositivo: "art. 22, §§ 2º, 3º e 4º"}
-  - {tipo: altera, referencia: "Lei nº 13.958/2019", alvo: null, dispositivo: "arts. 2º, 6º, 7º, 14, 20, 21 e 31"}
+  - {tipo: altera, referencia: "Lei nº 13.958/2019", alvo: "LEI-FEDERAL-13958-2019-MEDICOS-PELO-BRASIL", dispositivo: "arts. 2º, 6º, 7º, 14, 20, 21 e 31"}
 publicacao_oficial:
   publicado: true
   veiculo: "2025-10-08 (DOU)"

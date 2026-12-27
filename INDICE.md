@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-25 (Onda 9: 18 leis federais da saúde pública na pasta 01)
-**Total de arquivos:** 856 (811 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-26 (Onda 9: 40 leis federais da saúde pública na pasta 01)
+**Total de arquivos:** 896 (851 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 01-legislacao-federal/ (76 documentos)
+## 01-legislacao-federal/ (116 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -103,6 +103,46 @@
 | `LEI-FEDERAL-9784-1999-PROCESSO-ADMINISTRATIVO-FEDERAL.md` | Lei 9.784/1999 — Processo administrativo federal | ~583 |
 | `LEI-FEDERAL-9787-1999-MEDICAMENTOS-GENERICOS.md` | Lei 9.787/1999 — Medicamentos genéricos | ~162 |
 | `LEI-FEDERAL-9961-2000-AGENCIA-NACIONAL-DE-SAUDE-SUPLEMENTAR.md` | Lei 9.961/2000 — Agência Nacional de Saúde Suplementar (ANS) | ~698 |
+| `LEI-FEDERAL-10708-2003-PROGRAMA-DE-VOLTA-PARA-CASA.md` | Lei 10.708/2003 — Auxílio-reabilitação psicossocial (Programa De Volta para Casa) | ~148 |
+| `LEI-FEDERAL-11255-2005-POLITICA-DE-ATENCAO-AS-PESSOAS-COM-HEPATITE.md` | Lei 11.255/2005 — Política de Prevenção e Atenção Integral à Saúde da Pessoa Portadora de Hepatite | ~126 |
+| `LEI-FEDERAL-11347-2006-INSUMOS-PARA-DIABETES.md` | Lei 11.347/2006 — Medicamentos e insumos para pessoas com diabetes | ~122 |
+| `LEI-FEDERAL-11664-2008-CANCERES-DO-COLO-DO-UTERO-E-DE-MAMA.md` | Lei 11.664/2008 — Prevenção, detecção e tratamento dos cânceres do colo uterino, de mama e colorretal | ~173 |
+| `LEI-FEDERAL-11889-2008-TECNICO-E-AUXILIAR-EM-SAUDE-BUCAL.md` | Lei 11.889/2008 — Profissões de Técnico em Saúde Bucal (TSB) e Auxiliar em Saúde Bucal (ASB) | ~214 |
+| `LEI-FEDERAL-11976-2009-DECLARACAO-DE-OBITO.md` | Lei 11.976/2009 — Declaração de Óbito e estatísticas de óbitos nos hospitais | ~125 |
+| `LEI-FEDERAL-12288-2010-ESTATUTO-DA-IGUALDADE-RACIAL.md` | Lei 12.288/2010 — Estatuto da Igualdade Racial | ~562 |
+| `LEI-FEDERAL-12305-2010-POLITICA-NACIONAL-DE-RESIDUOS-SOLIDOS.md` | Lei 12.305/2010 — Política Nacional de Resíduos Sólidos | ~926 |
+| `LEI-FEDERAL-12662-2012-DECLARACAO-DE-NASCIDO-VIVO.md` | Lei 12.662/2012 — Declaração de Nascido Vivo (DNV) | ~185 |
+| `LEI-FEDERAL-12682-2012-DOCUMENTOS-EM-MEIO-ELETROMAGNETICO.md` | Lei 12.682/2012 — Elaboração e arquivamento de documentos em meios eletromagnéticos | ~174 |
+| `LEI-FEDERAL-13019-2014-MARCO-REGULATORIO-DAS-OSC.md` | Lei 13.019/2014 — Marco Regulatório das Organizações da Sociedade Civil (MROSC) | ~1788 |
+| `LEI-FEDERAL-13021-2014-ATIVIDADES-FARMACEUTICAS.md` | Lei 13.021/2014 — Exercício e fiscalização das atividades farmacêuticas (farmácia como unidade de prestação de serviços de saúde) | ~192 |
+| `LEI-FEDERAL-13958-2019-MEDICOS-PELO-BRASIL.md` | Lei 13.958/2019 — Programa Médicos pelo Brasil e Agência Brasileira de Apoio à Gestão do SUS (AGSUS, antiga Adaps) | ~639 |
+| `LEI-FEDERAL-14129-2021-GOVERNO-DIGITAL.md` | Lei 14.129/2021 — Governo Digital | ~733 |
+| `LEI-FEDERAL-14238-2021-ESTATUTO-DA-PESSOA-COM-CANCER.md` | Lei 14.238/2021 — Estatuto da Pessoa com Câncer | ~277 |
+| `LEI-FEDERAL-14289-2022-SIGILO-HIV-HEPATITES-HANSENIASE-TUBERCULOSE.md` | Lei 14.289/2022 — Sigilo sobre HIV, hepatites, hanseníase e tuberculose | ~147 |
+| `LEI-FEDERAL-14450-2022-NAVEGACAO-DE-PACIENTES-CANCER-DE-MAMA.md` | Lei 14.450/2022 — Programa Nacional de Navegação de Pacientes com Câncer de Mama | ~132 |
+| `LEI-FEDERAL-14598-2023-EXAMES-EM-GESTANTES.md` | Lei 14.598/2023 — Exames em gestantes (ecocardiograma fetal e ultrassonografias transvaginais no pré-natal) | ~110 |
+| `LEI-FEDERAL-14675-2023-SERVICOS-PRIVADOS-DE-VACINACAO-HUMANA.md` | Lei 14.675/2023 — Funcionamento dos serviços privados de vacinação humana (com a parte vetada promulgada) | ~189 |
+| `LEI-FEDERAL-14722-2023-DOACAO-E-TRANSPLANTE-DE-ORGAOS.md` | Lei 14.722/2023 — Política Nacional de Conscientização e Incentivo à Doação e ao Transplante de Órgãos e Tecidos | ~133 |
+| `LEI-FEDERAL-14725-2023-PROFISSAO-DE-SANITARISTA.md` | Lei 14.725/2023 — Profissão de sanitarista | ~168 |
+| `LEI-FEDERAL-14878-2024-ALZHEIMER-E-OUTRAS-DEMENCIAS.md` | Lei 14.878/2024 — Política Nacional de Cuidado Integral às Pessoas com Doença de Alzheimer e Outras Demências | ~178 |
+| `LEI-FEDERAL-14886-2024-VACINACAO-EM-ESCOLAS-PUBLICAS.md` | Lei 14.886/2024 — Programa Nacional de Vacinação em Escolas Públicas | ~126 |
+| `LEI-FEDERAL-15493-2026-AVALIACAO-DA-SAUDE-DA-MULHER.md` | Lei 15.493/2026 — Avaliação médica completa e periódica da saúde da mulher no SUS | ~132 |
+| `LEI-FEDERAL-3820-1960-CONSELHOS-FEDERAL-E-REGIONAIS-DE-FARMACIA.md` | Lei 3.820/1960 — Conselhos Federal e Regionais de Farmácia | ~398 |
+| `LEI-FEDERAL-4119-1962-PROFISSAO-DE-PSICOLOGO.md` | Lei 4.119/1962 — Formação em psicologia e profissão de psicólogo | ~240 |
+| `LEI-FEDERAL-4324-1964-CONSELHOS-DE-ODONTOLOGIA.md` | Lei 4.324/1964 — Conselhos Federal e Regionais de Odontologia | ~332 |
+| `LEI-FEDERAL-5081-1966-EXERCICIO-DA-ODONTOLOGIA.md` | Lei 5.081/1966 — Exercício da odontologia | ~194 |
+| `LEI-FEDERAL-5766-1971-CONSELHOS-DE-PSICOLOGIA.md` | Lei 5.766/1971 — Conselho Federal e Conselhos Regionais de Psicologia | ~359 |
+| `LEI-FEDERAL-5905-1973-CONSELHOS-FEDERAL-E-REGIONAIS-DE-ENFERMAGEM.md` | Lei 5.905/1973 — Conselhos Federal e Regionais de Enfermagem (Cofen e Coren) | ~256 |
+| `LEI-FEDERAL-6316-1975-CONSELHOS-DE-FISIOTERAPIA-E-TERAPIA-OCUPACIONAL.md` | Lei 6.316/1975 — Conselhos Federal e Regionais de Fisioterapia e Terapia Ocupacional | ~327 |
+| `LEI-FEDERAL-6583-1978-CONSELHOS-DE-NUTRICIONISTAS.md` | Lei 6.583/1978 — Conselhos Federal e Regionais de Nutrição (antes, de Nutricionistas) | ~363 |
+| `LEI-FEDERAL-6684-1979-PROFISSOES-DE-BIOLOGO-E-BIOMEDICO.md` | Lei 6.684/1979 — Profissões de Biólogo e Biomédico e Conselhos de Biologia e Biomedicina | ~433 |
+| `LEI-FEDERAL-6965-1981-PROFISSAO-DE-FONOAUDIOLOGO.md` | Lei 6.965/1981 — Profissão de fonoaudiólogo e Conselhos de Fonoaudiologia | ~387 |
+| `LEI-FEDERAL-7394-1985-TECNICO-EM-RADIOLOGIA.md` | Lei 7.394/1985 — Exercício da profissão de técnico em radiologia | ~184 |
+| `LEI-FEDERAL-8159-1991-POLITICA-NACIONAL-DE-ARQUIVOS.md` | Lei 8.159/1991 — Política nacional de arquivos públicos e privados (gestão documental; arts. 22 a 24 revogados pela LAI) | ~217 |
+| `LEI-FEDERAL-8234-1991-PROFISSAO-DE-NUTRICIONISTA.md` | Lei 8.234/1991 — Profissão de nutricionista | ~155 |
+| `LEI-FEDERAL-8662-1993-PROFISSAO-DE-ASSISTENTE-SOCIAL.md` | Lei 8.662/1993 — Profissão de assistente social | ~278 |
+| `LEI-FEDERAL-8856-1994-JORNADA-DE-FISIOTERAPEUTAS-E-TERAPEUTAS-OCUPACIONAIS.md` | Lei 8.856/1994 — Jornada de trabalho de fisioterapeutas e terapeutas ocupacionais | ~106 |
+| `LEI-FEDERAL-9313-1996-DISTRIBUICAO-GRATUITA-DE-ANTIRRETROVIRAIS.md` | Lei 9.313/1996 — Distribuição gratuita de antirretrovirais (HIV/AIDS) | ~112 |
 
 ---
 

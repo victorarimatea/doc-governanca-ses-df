@@ -43,7 +43,7 @@ relacoes:
     dispositivo: "arts. 1º, 3º, 4º e 5º"
   - tipo: altera
     referencia: "Lei nº 12.662/2012"
-    alvo: null
+    alvo: "LEI-FEDERAL-12662-2012-DECLARACAO-DE-NASCIDO-VIVO"
     dispositivo: "art. 5º"
 publicacao_oficial:
   publicado: true

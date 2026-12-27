@@ -1,0 +1,308 @@
+[
+ {
+  "id": "R9-059",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9313-1996-DISTRIBUICAO-GRATUITA-DE-ANTIRRETROVIRAIS.md",
+  "titulo_curto": "Lei 9.313/1996 — Distribuição gratuita de antirretrovirais (HIV/AIDS)",
+  "linhas": 112,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "assistencia-farmaceutica"
+  ],
+  "pdf_bytes": 17291,
+  "pdf_sha256": "0afcd256f26caa8da992d21a98ab9b54d2c4d1fe1c243de655ce89cbdf67b809",
+  "html_sha256": "e5b12c772f96884f5e2354b7cfc81b9662e66688694431117fa758db32673b84",
+  "baixado_em": "2026-12-26 23:22",
+  "palavras_pdf": 229,
+  "palavras_md": 229,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada no texto",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: ist-hiv-e-hepatites-virais e assistencia-farmaceutica, como sugerido.",
+   "Assinaturas separadas por <br> viraram um parágrafo cada.",
+   "Sem relações: a página não tem links de regulamento nem notas de alteração.",
+   "Verificação extra do grupo 2 (script de trabalho g2_checar.py, fora do repositório): riscados da página (<strike> e style line-through) comparados com os ~~ ~~ do .md, títulos (D11) e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-071",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11976-2009-DECLARACAO-DE-OBITO.md",
+  "titulo_curto": "Lei 11.976/2009 — Declaração de Óbito e estatísticas de óbitos nos hospitais",
+  "linhas": 125,
+  "temas": [
+   "documentos-medicos",
+   "cadastros-e-sistemas-de-informacao",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 19626,
+  "pdf_sha256": "0b5ef6ed3ea7f4c4f63e2aab19c3a4b54e66f572b1c75da8e6d251e46b677d35",
+  "html_sha256": "f5703908de56bb3278fd16355a07ee4fb800023b1accab58146d2bd5676b108d",
+  "baixado_em": "2026-12-26 23:24",
+  "palavras_pdf": 325,
+  "palavras_md": 325,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada no texto",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: documentos-medicos e cadastros-e-sistemas-de-informacao (sugeridos) e vigilancia-em-saude (comissões ou serviços de investigação e verificação de óbitos, art. 5º).",
+   "Brasão sem texto alternativo (Image4.gif), que o extrator marcou como imagem, retirado do corpo e citado nas Observações.",
+   "Link do topo \"Mensagem de veto\" e assinaturas: um parágrafo cada.",
+   "Verificação extra do grupo 2 (script de trabalho g2_checar.py, fora do repositório): riscados da página (<strike> e style line-through) comparados com os ~~ ~~ do .md, títulos (D11) e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-064",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14450-2022-NAVEGACAO-DE-PACIENTES-CANCER-DE-MAMA.md",
+  "titulo_curto": "Lei 14.450/2022 — Programa Nacional de Navegação de Pacientes com Câncer de Mama",
+  "linhas": 132,
+  "temas": [
+   "atencao-oncologica",
+   "saude-da-mulher"
+  ],
+  "pdf_bytes": 25203,
+  "pdf_sha256": "b6611414c3ca558ead0f16b1c51b1537e1db2959b31bb4663d6da415124f923b",
+  "html_sha256": "6de60ff7bdc63438042be16e96ec3e342b78b3fe5c3de0e0a5a35fecd9e4ce36",
+  "baixado_em": "2026-12-26 23:24",
+  "palavras_pdf": 577,
+  "palavras_md": 577,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada no texto",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: atencao-oncologica e saude-da-mulher, como sugerido.",
+   "A remissão à Lei 12.732/2012 (no acervo) no art. 2º não gera relação (não a altera).",
+   "Verificação extra do grupo 2 (script de trabalho g2_checar.py, fora do repositório): riscados da página (<strike> e style line-through) comparados com os ~~ ~~ do .md, títulos (D11) e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-093",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14725-2023-PROFISSAO-DE-SANITARISTA.md",
+  "titulo_curto": "Lei 14.725/2023 — Profissão de sanitarista",
+  "linhas": 168,
+  "temas": [
+   "vigilancia-em-saude",
+   "etica-e-exercicio-profissional"
+  ],
+  "pdf_bytes": 30126,
+  "pdf_sha256": "88efb009d1d0032c8d8de3a6e873be9f5437c0682716d96d00f0e89846c2f768",
+  "html_sha256": "e13112c8a98dfd43239c5f810fc07099c1c717887fa9bf92a266b9cb45cfc4e3",
+  "baixado_em": "2026-12-26 23:24",
+  "palavras_pdf": 836,
+  "palavras_md": 836,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Decreto nº 12.921, de 2026 (regulamento; sem alteração anotada no texto)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: vigilancia-em-saude e etica-e-exercicio-profissional, como sugerido.",
+   "Links do topo \"Regulamento\" e \"Vigência\", na mesma célula da página e juntados pelo extrator numa linha, separados em duas linhas (um parágrafo cada).",
+   "Relação regulamentada-por Decreto nº 12.921/2026 (alvo null), pelo link \"Regulamento\" do topo, como nos lotes anteriores.",
+   "Verificação extra do grupo 2 (script de trabalho g2_checar.py, fora do repositório): riscados da página (<strike> e style line-through) comparados com os ~~ ~~ do .md, títulos (D11) e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-065",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11664-2008-CANCERES-DO-COLO-DO-UTERO-E-DE-MAMA.md",
+  "titulo_curto": "Lei 11.664/2008 — Prevenção, detecção e tratamento dos cânceres do colo uterino, de mama e colorretal",
+  "linhas": 173,
+  "temas": [
+   "atencao-oncologica",
+   "saude-da-mulher",
+   "apoio-diagnostico"
+  ],
+  "pdf_bytes": 35480,
+  "pdf_sha256": "1622a2dcb295b1e505049560b59763f64fac2953aed6dc74351598cdf2b916df",
+  "html_sha256": "7789086f52f837ca046d00524334b196e0fe9934cfa3457da6c534adc6ff71ae",
+  "baixado_em": "2026-12-26 23:25",
+  "palavras_pdf": 955,
+  "palavras_md": 955,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.284, de 2025",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: atencao-oncologica e saude-da-mulher (sugeridos) e apoio-diagnostico (exames citopatológicos, mamografia e colonoscopia, art. 2º).",
+   "Assunto curto do arquivo previsto (CANCERES-DO-COLO-DO-UTERO-E-DE-MAMA) mantido: a ementa original trata de colo uterino e mama; a redação dada pela Lei 14.335/2022 acrescentou o colorretal, dito no titulo e no titulo_curto.",
+   "Relações alterada-por e revogada-por pelas notas da página (Leis 13.362/2016, 13.522/2017, 13.980/2020, 14.335/2022 e 15.284/2025), todas com alvo null. A remissão ao art. 7º, II, da Lei 8.080/1990 não gera fundamenta-se-em (a ementa não a cita).",
+   "Ementa original riscada por estilo CSS (text-decoration: line-through) saiu com ~~ ~~ pelo extrator; conferida com o g2_checar.py (10 trechos riscados da página, todos no .md).",
+   "Verificação extra do grupo 2 (script de trabalho g2_checar.py, fora do repositório): riscados da página (<strike> e style line-through) comparados com os ~~ ~~ do .md, títulos (D11) e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-077",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-5905-1973-CONSELHOS-FEDERAL-E-REGIONAIS-DE-ENFERMAGEM.md",
+  "titulo_curto": "Lei 5.905/1973 — Conselhos Federal e Regionais de Enfermagem (Cofen e Coren)",
+  "linhas": 256,
+  "temas": [
+   "etica-e-exercicio-profissional"
+  ],
+  "pdf_bytes": 24929,
+  "pdf_sha256": "6371c32c035dc9addac80d8a2076e778e4536c43fd7ec04530b59db6e29e304a",
+  "html_sha256": "3998f0ef48826c154ef0a523d8bdc1b9d19a172907e85101b4f03c618f44a7a7",
+  "baixado_em": "2026-12-26 23:26",
+  "palavras_pdf": 1307,
+  "palavras_md": 1307,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada no texto",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tema: etica-e-exercicio-profissional, como sugerido.",
+   "Grafias da página mantidas e registradas nas Observações: incisos com \"l\" minúsculo no lugar de \"I\" (lI, VIl, Il, lX), \"eleiçoes\", \"servira\", \"EMILIO G.MÉDICI\".",
+   "Sem relação com a Lei 7.498/1986 (no acervo): a Lei 5.905/1973 não a cita (é anterior).",
+   "Verificação extra do grupo 2 (script de trabalho g2_checar.py, fora do repositório): riscados da página (<strike> e style line-through) comparados com os ~~ ~~ do .md, títulos (D11) e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-063",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14238-2021-ESTATUTO-DA-PESSOA-COM-CANCER.md",
+  "titulo_curto": "Lei 14.238/2021 — Estatuto da Pessoa com Câncer",
+  "linhas": 277,
+  "temas": [
+   "atencao-oncologica",
+   "direitos-dos-usuarios-e-equidade",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "pdf_bytes": 33609,
+  "pdf_sha256": "25dab0b6b19576b77d23af7cc0056028a628e04e3045616da636d4c9b0e35c61",
+  "html_sha256": "149a1523930b0ee277db5f3b61fa3f9ab3ed430ad312351aa25cc777373b0935",
+  "baixado_em": "2026-12-26 23:26",
+  "palavras_pdf": 1706,
+  "palavras_md": 1706,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada no texto",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: atencao-oncologica e direitos-dos-usuarios-e-equidade (sugeridos) e saude-da-crianca-e-do-adolescente (Capítulo V, atendimento especial às crianças e aos adolescentes).",
+   "Seis capítulos com #### pela D11, rótulo e nome (em parágrafos separados na página) reunidos com \" — \".",
+   "Verificação extra do grupo 2 (script de trabalho g2_checar.py, fora do repositório): riscados da página (<strike> e style line-through) comparados com os ~~ ~~ do .md, títulos (D11) e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-083",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-6965-1981-PROFISSAO-DE-FONOAUDIOLOGO.md",
+  "titulo_curto": "Lei 6.965/1981 — Profissão de fonoaudiólogo e Conselhos de Fonoaudiologia",
+  "linhas": 387,
+  "temas": [
+   "reabilitacao-e-fisioterapia",
+   "etica-e-exercicio-profissional"
+  ],
+  "pdf_bytes": 34522,
+  "pdf_sha256": "cba76d2b990f04c8b736a2e88e1690dccdd3d345b9acc918ff7e45b41fdeac64",
+  "html_sha256": "71e575ee64e389925cdcb515187df00d3968526ea5a48d3d00f3874335b77c4d",
+  "baixado_em": "2026-12-26 23:27",
+  "palavras_pdf": 2644,
+  "palavras_md": 2644,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 9.098, de 1995",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: reabilitacao-e-fisioterapia (descrição do tema inclui fonoaudiologia) e etica-e-exercicio-profissional, como sugerido e como nas leis de profissões do acervo (área primeiro).",
+   "Relações: regulamentada-por Decreto nº 87.218/1982 (link \"Regulamento\" do topo) e revogada-por Lei nº 9.098/1995 (art. 22, §§ 8º e 10).",
+   "Grafias da página mantidas: \"Il\", \"Xll\", \"autárquias\", \"efetivadade\".",
+   "Verificação extra do grupo 2 (script de trabalho g2_checar.py, fora do repositório): riscados da página (<strike> e style line-through) comparados com os ~~ ~~ do .md, títulos (D11) e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-051",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-12305-2010-POLITICA-NACIONAL-DE-RESIDUOS-SOLIDOS.md",
+  "titulo_curto": "Lei 12.305/2010 — Política Nacional de Resíduos Sólidos",
+  "linhas": 926,
+  "temas": [
+   "funcionamento-e-infraestrutura-de-servicos",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 102171,
+  "pdf_sha256": "70cabcef7b43608df98bddf36bab3e32ee8b0c8dba903917ae774c0c967903e2",
+  "html_sha256": "66c8d1e4d48ae17be46a79b22bb167f8f7a3bdc2e9333b46137caee1f2c17e4d",
+  "baixado_em": "2026-12-26 23:28",
+  "palavras_pdf": 9652,
+  "palavras_md": 9652,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.088, de 2025",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "saude-ambiental",
+    "nome": "Saúde ambiental e saneamento",
+    "descricao": "Vigilância em saúde ambiental, resíduos sólidos (inclusive os de serviços de saúde), saneamento básico, qualidade da água para consumo humano e fluoretação, e fatores ambientais de risco à saúde",
+    "motivo": "A Lei 12.305/2010 (Política Nacional de Resíduos Sólidos) não cabe bem em funcionamento-e-infraestrutura-de-servicos (requisitos de estabelecimentos) nem em vigilancia-em-saude (notificação e vigilância epidemiológica e sanitária); a Lei 6.050/1974 (fluoretação, no acervo) também ficaria no tema. Usei funcionamento-e-infraestrutura-de-servicos (sugerido) e vigilancia-em-saude."
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: funcionamento-e-infraestrutura-de-servicos (sugerido; resíduos de serviços de saúde e plano de gerenciamento, arts. 13, I, g, e 20) e vigilancia-em-saude (normas do SNVS, arts. 2º e 47). Proposta de tema saude-ambiental em propostas_tema.",
+   "Relações: altera Lei 9.605/1998 (art. 56, § 1º); regulamentada-por os Decretos 7.404/2010 e 10.936/2022 (links do topo) e 9.177/2017, 10.240/2020, 10.388/2020, 12.688/2025 e 12.451/2025 (notas \"(Regulamento)\" nos dispositivos); o Decreto 12.438/2025, com o link riscado na página, ficou de fora; alterada-por Leis 14.026/2020 e 15.088/2025. Notas \"(Vide …)\" sem relação.",
+   "Dois links \"Regulamento\" do topo, separados por <br>, e nove assinaturas: um parágrafo cada. Brasão sem texto alternativo (Image4.gif) retirado do corpo.",
+   "A contagem de palavras da lista (palavras_pagina 9.823) é maior que a do PDF gerado (9.652) porque inclui o quadro de topo e outros elementos da página; a conferência do PDF contra o .md tem diferença zero.",
+   "Verificação extra do grupo 2 (script de trabalho g2_checar.py, fora do repositório): riscados da página (<strike> e style line-through) comparados com os ~~ ~~ do .md, títulos (D11) e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ }
+]

@@ -2,6 +2,51 @@
 
 ---
 
+## v1.92.0 — 2026-12-26
+
+**Tipo de alteração:** Transcrição — Onda 9, terceira noite (26/12/2026): 40 leis federais da saúde pública na pasta 01
+**Autorizado por:** tarefa agendada da Onda 9 (pedido do Victor de 24/12/2026, PR #55); `AUTONOMIA.md` §1 (transcrição conferida, metadados, índice, controle, roteiro e backlog)
+**Status:** ativo
+**Exposição de motivos:** terceira noite do R9-03. A fila (`onda9_fila.py 40 --palavras 150000`) deu 40 leis e 96.187 palavras da página, todas do lote 2 (prioridade média): a Lei 13.019/2014 (R9-043) e a Lei 12.305/2010 (R9-051), que não couberam na noite anterior, e as de R9-054 a R9-094, sem os decretos-leis. Desta vez o limite foi o de 40 leis, não o de palavras. Cinco agentes em paralelo, equilibrados pelo peso com um acréscimo de 800 palavras por lei (o trabalho fixo de cada lei pesa quando o grupo tem muitas leis pequenas): o MROSC (24 mil palavras) com a Lei 11.347/2006 num grupo e os outros quatro com 17,7 a 18,7 mil palavras e 9 ou 10 leis cada. A caixa de decisões não tinha resposta do Victor sobre a Onda 9: os seis decretos-leis seguem `aguarda-decisao: ESPECIE-DECRETO-LEI-ONDA9`.
+
+### Alterações
+- 40 transcrições novas em `01-legislacao-federal/` (94.715 palavras), do texto compilado do Planalto baixado em 26/12/2026 pelo Chromium sem interface, todas `vigente`, nenhuma dividida (a maior, o MROSC, tem 169 KB):
+  - **Profissões, conselhos e jornada (17):** Lei 5.905/1973 (Cofen e Coren, R9-077), Lei 3.820/1960 (conselhos de farmácia, R9-078), Lei 13.021/2014 (atividades farmacêuticas, R9-079), Lei 6.316/1975 (conselhos de fisioterapia e terapia ocupacional, R9-081), Lei 8.856/1994 (jornada de fisioterapeutas e terapeutas ocupacionais, R9-082), Lei 6.965/1981 (fonoaudiólogo, R9-083), Lei 8.234/1991 (nutricionista, R9-084), Lei 6.583/1978 (conselhos de nutricionistas, R9-085), Lei 4.119/1962 (psicólogo, R9-086), Lei 5.766/1971 (conselhos de psicologia, R9-087), Lei 5.081/1966 (odontologia, R9-088), Lei 4.324/1964 (conselhos de odontologia, R9-089), Lei 11.889/2008 (TSB e ASB, R9-090), Lei 6.684/1979 (biólogo e biomédico, R9-091), Lei 7.394/1985 (técnico em radiologia, R9-092), Lei 14.725/2023 (sanitarista, R9-093), Lei 8.662/1993 (assistente social, R9-076);
+  - **Políticas e linhas de cuidado (13):** Lei 14.238/2021 (Estatuto da Pessoa com Câncer, R9-063), Lei 14.450/2022 (navegação de pacientes com câncer de mama, R9-064), Lei 11.664/2008 (cânceres do colo uterino, de mama e colorretal, R9-065), Lei 11.347/2006 (insumos para diabetes, R9-066), Lei 14.878/2024 (Alzheimer e outras demências, R9-067), Lei 14.598/2023 (exames em gestantes, R9-068), Lei 15.493/2026 (avaliação periódica da saúde da mulher, R9-069), Lei 9.313/1996 (antirretrovirais, R9-059), Lei 11.255/2005 (hepatites, R9-060), Lei 14.289/2022 (sigilo sobre HIV, hepatites, hanseníase e tuberculose, R9-058), Lei 14.722/2023 (doação e transplante, R9-061), Lei 10.708/2003 (De Volta para Casa, R9-062), Lei 12.305/2010 (resíduos sólidos, R9-051);
+  - **Vacinação (2):** Lei 14.675/2023 (serviços privados de vacinação, R9-054), Lei 14.886/2024 (vacinação em escolas públicas, R9-057);
+  - **Registros, documentos e informação (6):** Lei 12.662/2012 (Declaração de Nascido Vivo, R9-070), Lei 11.976/2009 (Declaração de Óbito, R9-071), Lei 14.129/2021 (Governo Digital, R9-072), Lei 8.159/1991 (arquivos, R9-073), Lei 12.682/2012 (documentos em meio eletromagnético, R9-074), Lei 12.288/2010 (Estatuto da Igualdade Racial, R9-075);
+  - **Gestão e parcerias (2):** Lei 13.019/2014 (MROSC, R9-043; 284 trechos riscados), Lei 13.958/2019 (Médicos pelo Brasil e AGSUS, R9-094).
+- Conferência palavra a palavra: 37 leis sem diferença; Lei 4.119/1962 (9 faltando) e Lei 14.129/2021 (8 faltando), segundo quadro do Planalto antes do ato que promulga as partes vetadas, retirado do corpo como o do topo; Lei 14.675/2023, o mesmo caso (10 palavras), conferida sem os dois quadros com 686 palavras de cada lado. Todas explicadas nas Observações.
+- Revisão da coordenadora: conferência independente do riscado (`<strike>` e `text-decoration: line-through`) nas 40 leis, comparando o texto riscado da página com o texto entre `~~ ~~` do .md: nenhuma falta (`revisoes/onda9-lotes/2026-12-26/coordenadora/riscado.py`); nenhum título com " - " ou " – " entre rótulo e nome nem rótulo sem nome; leitura de amostra (Lei 14.598/2023) contra o modelo.
+- Relações: 14 alvos preenchidos (`coordenadora/alvos.py`, agora só com a lei citada no começo da referência, depois de um falso positivo: a referência à Lei 13.685/2018 do Memorando-Circular SES-DF 14/2026 cita a Lei 12.662/2012 entre parênteses e ficou `null`): Leis 12.871/2013 e 15.233/2025 (→ 13.958), 13.257/2016 (→ 12.662), 12.682/2012 e 14.129/2021 (uma à outra, mesmo lote); Portaria SES-DF 117/2026 e NT SES-DF 8/2025 GEMEC (→ 13.021); Resolução CFM 2.382/2024 (→ 5.081); Resoluções Cofen 564/2017 e 766/2024 (→ 5.905); NI SES-DF 33/2026 GRF (→ 14.675); NT SES-DF 1/2019 GSS (→ 8.662); NT SES-DF 1/2022 GASPVP (→ 12.288); Memorando-Circular SES-DF 14/2026 GIASS (→ 12.662). Só o campo `alvo` mudou; o texto desses documentos não mudou.
+- `revisoes/ONDA-9-MANIFESTO.tsv`: 40 leis com o caminho do .md; `INDICE.md` e `REVISAO-CONTROLE.md` (seção 01, 116 documentos; total 851 documentos, 852 linhas no controle), `README.md` (pasta 01 com 116 documentos), `TAXONOMIA.md` (distribuição recontada sobre 851, por diferença, com `coordenadora/contar_temas.py`; uma proposta nova), `ROADMAP-ACERVO.md` v1.29 (R9-03: 91 de 149).
+- PDFs gerados (40, 1,5 MB, SHA-256 iguais aos das Observações) guardados no ramo `entrada`, pasta `onda-9-leis-federais/` (91 PDFs ao todo).
+- `ferramentas/onda9_planalto.py` sem mudança: nenhum agente usou cópia ajustada, e as propostas abaixo não foram testadas nesta noite.
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência palavra a palavra registrada nas Observações das 40 leis (`onda9_consolidar.py`: 40 aprovadas, 0 reprovadas, nenhum aviso).
+2. Front matter lido sem erro nas 40 leis e nos 14 documentos com alvo preenchido; temas e subtemas só da `taxonomia-temas.yml`; campos analíticos com valores controlados; todo `alvo` aponta para `id_documento` existente ou é `null`.
+3. `INDICE.md` e `REVISAO-CONTROLE.md`: 851 documentos e 852 linhas, iguais ao número de arquivos.
+4. Nenhum arquivo apagado.
+5. Esta entrada. `reintegrar.py --verificar-todos`: 7 documentos divididos com SHA-256 conferido; `hierarquia.py`: 852 documentos classificados.
+
+### Lições
+- Com leis pequenas, o limite que manda é o de 40 leis, não o de palavras: 96 mil palavras nesta noite. Somar um custo fixo por lei ao peso deixou os grupos parelhos (4,5 a 10,7 minutos; o grupo do MROSC, com 2 leis, foi o mais rápido).
+- Páginas com a promulgação das partes vetadas repetem o quadro do Planalto no meio do texto; três agentes o tiraram do corpo e explicaram a diferença. É o segundo ajuste mais pedido do extrator, depois dos links do topo e assinaturas separados por `<br>`, que os cinco grupos separaram à mão.
+- Páginas antigas usam um brasão sem texto alternativo (`Image4.gif`), que o extrator toma por figura do corpo; três grupos retiraram o marcador à mão.
+- A frase final do DOU da página às vezes erra a data (Lei 7.394/1985: "30.10.1995"; Lei 8.662/1993: "8.7.1993"); a data de `publicacao_oficial` foi tirada do LexML e a frase ficou no corpo como está. A ficha da legislação do Planalto pede código de verificação e não foi usada.
+- O preenchimento de alvos por padrão de texto precisa olhar só a lei do começo da referência: a citada entre parênteses é contexto.
+- Nenhum agente rodou git nesta noite (a proibição de leitura foi dita no pedido).
+
+### Pendências
+- Caixa de decisões: ESPECIE-DECRETO-LEI-ONDA9 (reservada, 6 decretos-leis esperando), TEMAS-ONDA9-2026-12-24 e TEMAS-ONDA9-2026-12-25 (reservados), TITULOS-HIFEN-ONDA9 (prazo 01/01/2027) e o item novo TEMAS-ONDA9-2026-12-26 (reservado: "Saúde ambiental e saneamento", com a Lei 12.305/2010 e a Lei 6.050/1974; a Lei 14.722/2023 é o terceiro documento de "Doação e transplante de órgãos e tecidos").
+- Lei 15.493/2026 (R9-069): em vacância até março de 2027 (180 dias depois do DOU de 03/09/2026); gravada `vigente`, com a vacância no `status_documental`. A lista de situações não tem valor próprio para lei publicada e ainda sem vigência; conferir na revisão semanal de março de 2027.
+- Extrator, propostas não testadas: parágrafo próprio para cada linha separada por `<br>` fora de tabela de dados (links do topo, assinaturas, ementa original e nova na mesma célula; os cinco grupos); retirar os quadros do Planalto que não estão no topo, na conversão e na conferência (grupos 3 e 4); tratar como brasão a imagem sem texto alternativo do quadro de topo, `Image4.gif` (grupos 2, 4 e 5); ignorar `<strike>` vazios que só guardam âncora (grupo 4, Lei 5.766/1971); juntar ao nome do TÍTULO a sigla entre parênteses do parágrafo seguinte, "(SINAPIR)" (grupo 5). Mais as pendências das noites anteriores.
+- Relações inversas (`alterada-por`) nas leis antigas do acervo apontadas pelo grupo 3: Lei 6.259/1975 (pelas Leis 14.289/2022 e 13.730/2018; o "Título II" também sem marcação de título), Leis 12.527/2011 e 13.460/2017 (pela Lei 14.129/2021) (revisão semanal).
+- Lei 13.958/2019: relações gravadas pelo grupo 4 só depois de abrir no Planalto cada decreto citado; o Decreto 2.942/1999 da Lei 8.159/1991 ficou fora por estar revogado. A Lei 12.871/2013 agora aponta para a 13.958 na revogação.
+
+---
+
 ## v1.91.0 — 2026-12-25
 
 **Tipo de alteração:** Transcrição — Onda 9, segunda noite (25/12/2026): 18 leis federais da saúde pública na pasta 01

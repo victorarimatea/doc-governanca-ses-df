@@ -29,7 +29,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 3.947, de 25/11/1998", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 992, de 13/05/2009", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 254, de 31/01/2002", alvo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.288, de 20/07/2010", alvo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.288, de 20/07/2010", alvo: "LEI-FEDERAL-12288-2010-ESTATUTO-DA-IGUALDADE-RACIAL"}
   - {tipo: fundamenta-se-em, referencia: "Resolução CIT nº 2, de 02/09/2014", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 201, de 03/10/2014", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 344, de 01/02/2017", alvo: null}

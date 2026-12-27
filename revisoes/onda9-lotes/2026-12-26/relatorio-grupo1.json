@@ -1,0 +1,72 @@
+[
+ {
+  "id": "R9-066",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11347-2006-INSUMOS-PARA-DIABETES.md",
+  "titulo_curto": "Lei 11.347/2006 — Medicamentos e insumos para pessoas com diabetes",
+  "linhas": 121,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "assistencia-farmaceutica"
+  ],
+  "pdf_bytes": 19538,
+  "pdf_sha256": "3c172963f6de3a0e03ce27e39eca49a443f1ccf13da66ede9b14bd5d6573d67e",
+  "html_sha256": "1463baf1250c46908a2e4547f27b4062b5193f513a744e6c6b63b08f51387bea",
+  "baixado_em": "2026-12-26 23:22",
+  "palavras_pdf": 296,
+  "palavras_md": 296,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada (redação original, com vetos aos arts. 2º e 4º e ao parágrafo único do art. 3º)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas, separadas por <br> na página, postas em parágrafos próprios, como nos modelos da pasta; sem mudança de palavra.",
+   "Página sem riscado (nem <strike> nem text-decoration: line-through), sem ordinal riscado e sem brasão; quadro de topo retirado e citado nas Observações.",
+   "Relações: nenhuma expressa no texto ou na ementa (relacoes: [])."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-043",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-13019-2014-MARCO-REGULATORIO-DAS-OSC.md",
+  "titulo_curto": "Lei 13.019/2014 — Marco Regulatório das Organizações da Sociedade Civil (MROSC)",
+  "linhas": 1787,
+  "temas": [
+   "contratualizacao-e-parcerias"
+  ],
+  "pdf_bytes": 242151,
+  "pdf_sha256": "7143be0fdb0df78daa834dc87866e5b42a88cb25bc337322fdaa54f8136f33b5",
+  "html_sha256": "22fd2898433bf032bd9370dc1a6b5fc41c039d46f831327286b0f4a0de61e4e7",
+  "baixado_em": "2026-12-26 23:23",
+  "palavras_pdf": 23924,
+  "palavras_md": 23924,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.345, de 2022 (art. 81-B); no topo, (Vide Lei nº 13.800, de 2019)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Links do topo (Texto compilado, Mensagem de veto, cinco '(Vigência)', os quatro primeiros riscados, Regulamento e '(Vide Lei nº 13.800, de 2019)'), as duas redações da ementa (riscada e vigente) e as dez assinaturas, que o conversor juntou num parágrafo cada bloco, postos em parágrafos próprios, como na página; sem mudança de palavra.",
+   "Títulos conferidos contra a página: 6 capítulos (####) e 23 seções (#####), todos com rótulo e nome reunidos por ' — '; na página o rótulo vem em parágrafo próprio, sem hífen ou meia-risca a converter.",
+   "Riscado conferido: 318 elementos riscados na página (<strike> e text-decoration: line-through) e 284 trechos ~~ ~~ no .md, com o mesmo texto (51.789 caracteres sem espaços de cada lado); nenhum ordinal riscado.",
+   "Título do front matter pela ementa vigente, sem a sigla MROSC (que não está na lei); a sigla fica só no titulo_curto, como na lista.",
+   "Tema único contratualizacao-e-parcerias (o sugerido): a lei é transversal à administração pública e não trata de saúde em particular.",
+   "Relações: altera a Lei 8.429/1992 (arts. 10, 11 e 23) e a Lei 9.790/1999 (arts. 1º, 3º, 4º, 15-A e 15-B); regulamentada-por Decreto 8.726/2016 (link 'Regulamento' do topo); alterada-por Leis 13.204/2015, 14.309/2022 e 14.345/2022; revogada-por Lei 14.027/2020 (art. 84-B, III). Todas com alvo null: nenhum desses atos está no acervo, e nenhum documento do acervo tem relação com alvo a preencher para a Lei 13.019/2014 (procurado em 'referencia:')."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Frase final 'Este texto não substitui o publicado no DOU de 1º .8.2014', com espaço antes do ponto, como na página; mantida.",
+   "Uma anotação escreve 'Medida provisória nº 658, de 2014' com minúscula; mantida como na página.",
+   "Art. 78-A: a citação abre com aspas retas e fecha com aspas simples e curvas ('… desta Lei.’ (NR)”'), como na página; mantida."
+  ]
+ }
+]

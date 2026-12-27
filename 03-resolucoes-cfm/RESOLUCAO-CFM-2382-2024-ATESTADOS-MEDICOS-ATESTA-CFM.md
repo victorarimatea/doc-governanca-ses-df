@@ -30,7 +30,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Lei nº 12.842/2013", alvo: "LEI-FEDERAL-12842-2013-ATO-MEDICO", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 8.516/2015", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 605/1949", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 5.081/1966", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 5.081/1966", alvo: "LEI-FEDERAL-5081-1966-EXERCICIO-DA-ODONTOLOGIA", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.627/2001", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.821/2007", alvo: "RESOLUCAO-CFM-1821-2007-PRONTUARIO-ELETRONICO", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.958/2010", alvo: null, dispositivo: null}
