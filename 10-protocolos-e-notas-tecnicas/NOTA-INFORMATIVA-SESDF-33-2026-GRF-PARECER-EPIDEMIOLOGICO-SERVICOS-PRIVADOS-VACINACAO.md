@@ -26,7 +26,7 @@ vigencia:
   fonte_verificacao: "Página de notas técnicas do site da SES-DF (seção Clínicas Privadas — vacinação), consultada em 01/12/2026; a nota não declara prazo de validade"
 relacoes:
   - {tipo: fundamenta-se-em, referencia: "RDC ANVISA nº 197, de 26/12/2017 (requisitos mínimos para o funcionamento dos serviços de vacinação humana)", alvo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 14.675, de 14/09/2023 (funcionamento dos serviços privados de vacinação)", alvo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 14.675, de 14/09/2023 (funcionamento dos serviços privados de vacinação)", alvo: "LEI-FEDERAL-14675-2023-SERVICOS-PRIVADOS-DE-VACINACAO-HUMANA"}
   - {tipo: fundamenta-se-em, referencia: "Lei Distrital nº 5.321, de 06/03/2014 (Código de Saúde do Distrito Federal)", alvo: LEI-DISTRITAL-5321-2014-CODIGO-DE-SAUDE-DO-DF}
   - {tipo: fundamenta-se-em, referencia: "Instrução Normativa DIVISA nº 26, de 18/01/2021 (serviço de vacinação humana extramuros e em domicílio no DF)", alvo: null}
 publicacao_oficial:

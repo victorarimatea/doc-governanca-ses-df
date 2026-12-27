@@ -40,7 +40,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 940/2011", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 218/2012", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 1.555/2013", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.021/2014", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.021/2014", alvo: "LEI-FEDERAL-13021-2014-ATIVIDADES-FARMACEUTICAS", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 13.236/2015", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria SES-DF nº 77/2017", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 38.982/2018", alvo: null, dispositivo: null}

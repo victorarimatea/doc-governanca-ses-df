@@ -27,7 +27,7 @@ vigencia:
   fonte_verificacao: "Processo SEI 00060-00219909/2026-63 publicado no site da SES-DF; nenhum ato posterior conhecido que o substitua"
 relacoes:
   - {tipo: fundamenta-se-em, referencia: "Lei nº 13.685, de 25 de junho de 2018 (altera a Lei nº 12.662/2012)", alvo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.662, de 5 de junho de 2012 (Declaração de Nascido Vivo)", alvo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 12.662, de 5 de junho de 2012 (Declaração de Nascido Vivo)", alvo: "LEI-FEDERAL-12662-2012-DECLARACAO-DE-NASCIDO-VIVO"}
   - {tipo: fundamenta-se-em, referencia: "Portaria GM/MS nº 10.175, de 23 de janeiro de 2026 (inclui as anomalias congênitas na Lista Nacional de Notificação Compulsória)", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria de Consolidação GM/MS nº 4, de 28 de setembro de 2017", alvo: "PORTARIA-CONSOLIDACAO-GMMS-4-2017-SISTEMAS-E-SUBSISTEMAS"}
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 36.756, de 16 de setembro de 2015, art. 6º (assinatura eletrônica no SEI-GDF)", alvo: null}

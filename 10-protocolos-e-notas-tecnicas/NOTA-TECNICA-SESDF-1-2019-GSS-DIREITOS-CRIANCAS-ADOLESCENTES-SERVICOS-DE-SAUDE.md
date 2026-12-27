@@ -27,7 +27,7 @@ vigencia:
 relacoes:
   - {tipo: fundamenta-se-em, referencia: "Constituição Federal de 1988, art. 227", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 8.069, de 13/07/1990 (Estatuto da Criança e do Adolescente)", alvo: "LEI-FEDERAL-8069-1990-ESTATUTO-DA-CRIANCA-E-DO-ADOLESCENTE"}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.662, de 07/06/1993 (profissão de assistente social), art. 4º", alvo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.662, de 07/06/1993 (profissão de assistente social), art. 4º", alvo: "LEI-FEDERAL-8662-1993-PROFISSAO-DE-ASSISTENTE-SOCIAL"}
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 9.278, de 05/02/2018 (Carteira de Identidade), arts. 18 e 19", alvo: null}
 publicacao_oficial:
   publicado: false

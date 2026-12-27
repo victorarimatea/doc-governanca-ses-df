@@ -28,7 +28,7 @@ relacoes:
   - {tipo: revoga, referencia: "Nota Técnica N.º 5/2023 - SES/SVS/DIVISA/GEMEC", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "RDC ANVISA nº 978/2025 (Serviços que executam Exames de Análises Clínicas), alterada pela RDC ANVISA nº 986/2025", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "RDC ANVISA nº 44/2009 (Boas Práticas Farmacêuticas em farmácias e drogarias)", alvo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.021/2014 (exercício e fiscalização das atividades farmacêuticas)", alvo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 13.021/2014 (exercício e fiscalização das atividades farmacêuticas)", alvo: "LEI-FEDERAL-13021-2014-ATIVIDADES-FARMACEUTICAS"}
   - {tipo: fundamenta-se-em, referencia: "Portaria nº 433, de 17 de setembro de 2024 (Projeto Básico de Arquitetura)", alvo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 6.437/1977 (infrações à legislação sanitária federal)", alvo: null}
 publicacao_oficial:

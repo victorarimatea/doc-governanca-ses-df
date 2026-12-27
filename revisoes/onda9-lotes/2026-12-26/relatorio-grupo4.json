@@ -1,0 +1,352 @@
+[
+ {
+  "id": "R9-068",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14598-2023-EXAMES-EM-GESTANTES.md",
+  "titulo_curto": "Lei 14.598/2023 — Exames em gestantes (ecocardiograma fetal e ultrassonografias transvaginais no pré-natal)",
+  "linhas": 110,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "apoio-diagnostico"
+  ],
+  "pdf_bytes": 22774,
+  "pdf_sha256": "aaeb15aad2948c4666b746f5ad0ba8fb42e1d44d31ceec726194b9eb7dcb15c8",
+  "html_sha256": "3239290a6a4b843da77038e69046983be4518f30e8dff75e5be1d1578c14e9e2",
+  "baixado_em": "2026-12-26 23:22",
+  "palavras_pdf": 157,
+  "palavras_md": 157,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas, separadas por <br> na página, viraram um parágrafo cada (sem mudar palavra).",
+   "Temas: atencao-materna-e-infantil, apoio-diagnostico, como sugerido.",
+   "relacoes: [] — a lei não altera, revoga nem regulamenta outro ato."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Ordinais da data da assinatura grafados \"202o\" e \"135o\" na página; mantidos."
+  ]
+ },
+ {
+  "id": "R9-061",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14722-2023-DOACAO-E-TRANSPLANTE-DE-ORGAOS.md",
+  "titulo_curto": "Lei 14.722/2023 — Política Nacional de Conscientização e Incentivo à Doação e ao Transplante de Órgãos e Tecidos",
+  "linhas": 133,
+  "temas": [
+   "atencao-hospitalar"
+  ],
+  "pdf_bytes": 25809,
+  "pdf_sha256": "c68148fefc9bb65a7385d4e1a985a4f7145f9d6d8ae3ac27a1bb25cba10a10c1",
+  "html_sha256": "ba1549b9478c9564ead5b06b1b2eda5781accd649779dea2b751f5a64e857f51",
+  "baixado_em": "2026-12-26 23:24",
+  "palavras_pdf": 424,
+  "palavras_md": 424,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Link do topo \"(Vigência)\" mantido como texto em linha própria.",
+   "Temas: atencao-hospitalar, como sugerido (o acervo não tem tema de doação e transplante).",
+   "relacoes: [] — a lei não cita expressamente a Lei 9.434/1997 (no acervo); a relação de par fica só nas Observações."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Ordinais da data da assinatura grafados \"202o\" e \"135o\" na página; mantidos."
+  ]
+ },
+ {
+  "id": "R9-069",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15493-2026-AVALIACAO-DA-SAUDE-DA-MULHER.md",
+  "titulo_curto": "Lei 15.493/2026 — Avaliação médica completa e periódica da saúde da mulher no SUS",
+  "linhas": 132,
+  "temas": [
+   "saude-da-mulher",
+   "atencao-primaria-a-saude"
+  ],
+  "pdf_bytes": 25698,
+  "pdf_sha256": "c0f85c13517ccc917fba6d7149a5855352fe3ec41a210adce653ab1e6fcd6506",
+  "html_sha256": "8e0bce5216744a908e86d77cd8dc2883997af6c9acf03bbf2d4e5afb81358de5",
+  "baixado_em": "2026-12-26 23:24",
+  "palavras_pdf": 484,
+  "palavras_md": 484,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas, separadas por <br> na página, viraram um parágrafo cada.",
+   "Temas: saude-da-mulher, atencao-primaria-a-saude, como sugerido.",
+   "Vigência gravada como vigente (a página não traz revogação), com a vacância descrita no status_documental."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A lei entra em vigor 180 dias após a publicação (DOU de 03/09/2026, art. 5º), ou seja, em março de 2027: em 26/12/2026 ainda está em vacância. A lista de valores de vigencia.situacao não tem valor para vacância; gravei vigente, como manda a regra da lista, e a coordenadora pode preferir outra marcação.",
+   "Incisos I a VI do art. 4º com meia-risca (\"I –\") e inciso VII com hífen (\"VII -\") na página; mantidos."
+  ]
+ },
+ {
+  "id": "R9-054",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14675-2023-SERVICOS-PRIVADOS-DE-VACINACAO-HUMANA.md",
+  "titulo_curto": "Lei 14.675/2023 — Funcionamento dos serviços privados de vacinação humana (com a parte vetada promulgada)",
+  "linhas": 189,
+  "temas": [
+   "imunizacao-e-vacinacao",
+   "funcionamento-e-infraestrutura-de-servicos"
+  ],
+  "pdf_bytes": 28616,
+  "pdf_sha256": "7e3f4b4d0c2d2edcb54c8eee9816bccc7a2aeee61a9a1af0ed024a6d3a107273",
+  "html_sha256": "c1b75ad986125288ee773a3307b1864d21973c995ea54326c03b379eae74fdc9",
+  "baixado_em": "2026-12-26 23:25",
+  "palavras_pdf": 686,
+  "palavras_md": 686,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Conferência com os dois quadros do Planalto retirados do PDF (o do topo e o que abre a promulgação da parte vetada, no fim da página), feita com /home/claude/onda9/trabalho/grupo4/conferir2.py (importa o onda9_planalto.py sem alterá-lo e só retira do texto do PDF as linhas iguais às do quadro): 686 palavras de cada lado, 0 faltando e 0 sobrando. A conferência do onda9_planalto.py, que só retira o quadro do topo, dá 696 no PDF e 10 faltando no .md: as palavras do segundo quadro (\"Presidência da República\", \"Casa Civil\", \"Secretaria Especial para Assuntos Jurídicos\"), retirado do corpo como o primeiro (precedente: LC 187/2021 e Lei 14.133/2021 desta pasta).",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Promulgação da parte vetada (art. 5º, VIII), de 26/12/2023",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "O segundo quadro do Planalto (antes da promulgação da parte vetada) saiu do corpo, como o do topo, seguindo a LC 187/2021 e a Lei 14.133/2021 do acervo; o texto da promulgação ficou no corpo.",
+   "Links do topo (\"Mensagem de veto\", \"Vigência\", \"(Promulgação partes vetadas)\"), separados por <br>, viraram uma linha cada; assinaturas, um parágrafo cada.",
+   "Temas: imunizacao-e-vacinacao, funcionamento-e-infraestrutura-de-servicos, como sugerido.",
+   "relacoes: [] — o art. 9º só remete às infrações da Lei 6.437/1977."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A página não traz assinatura nem frase de publicação do texto de promulgação da parte vetada (só a data de 26/12/2023)."
+  ]
+ },
+ {
+  "id": "R9-090",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11889-2008-TECNICO-E-AUXILIAR-EM-SAUDE-BUCAL.md",
+  "titulo_curto": "Lei 11.889/2008 — Profissões de Técnico em Saúde Bucal (TSB) e Auxiliar em Saúde Bucal (ASB)",
+  "linhas": 214,
+  "temas": [
+   "saude-bucal",
+   "etica-e-exercicio-profissional"
+  ],
+  "pdf_bytes": 26539,
+  "pdf_sha256": "d7929e41f6395f936c99b3d27f3720c9014eb75d5328e8dcd1bc8cec60ebec0e",
+  "html_sha256": "9d8c2ed1024ffd1a295dc09d3f516f854cb381aa88c67ca54ae5fdf813421447",
+  "baixado_em": "2026-12-26 23:26",
+  "palavras_pdf": 840,
+  "palavras_md": 840,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "O brasão do topo (imagem ../Decreto/Image4.gif, sem texto alternativo) foi marcado pelo extrator como imagem do corpo; o marcador foi retirado à mão e o brasão citado nas Observações.",
+   "Assinaturas, separadas por <br>, viraram um parágrafo cada.",
+   "Temas: saude-bucal, etica-e-exercicio-profissional, na ordem sugerida (como a Lei 5.081/1966 do acervo)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Ordinais grafados com \"o\" sobrescrito (\"Art. 1o\", \"§ 5o\") na página; mantidos.",
+   "Parágrafos únicos dos arts. 4º e 8º ficam depois de caputs vetados; mantidos como na página."
+  ]
+ },
+ {
+  "id": "R9-079",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-13021-2014-ATIVIDADES-FARMACEUTICAS.md",
+  "titulo_curto": "Lei 13.021/2014 — Exercício e fiscalização das atividades farmacêuticas (farmácia como unidade de prestação de serviços de saúde)",
+  "linhas": 192,
+  "temas": [
+   "assistencia-farmaceutica",
+   "etica-e-exercicio-profissional",
+   "funcionamento-e-infraestrutura-de-servicos"
+  ],
+  "pdf_bytes": 25577,
+  "pdf_sha256": "83c36b51e1ccbed02e8826cc42753a00958dbe4217fcdfab8b13a804379f2b3b",
+  "html_sha256": "dcca69e5a6e5bd9eab4b4c92e584c29ee9eddf45ded96070afc5675950b87a20",
+  "baixado_em": "2026-12-26 23:26",
+  "palavras_pdf": 948,
+  "palavras_md": 948,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Medida Provisória nº 653, de 2014 (parágrafo único do art. 6º, riscado, \"Vigência encerrada\")",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: assistencia-farmaceutica, etica-e-exercicio-profissional e funcionamento-e-infraestrutura-de-servicos (este acrescentado: a lei define a farmácia como estabelecimento e as condições de funcionamento).",
+   "publicacao_oficial.veiculo \"2014-08-11 (DOU)\"; a edição extra ficou nas Observações.",
+   "Assinaturas, separadas por <br>, viraram um parágrafo cada.",
+   "relacoes: [] — o art. 12 só remete às Leis 5.991/1973 e 6.437/1977 (no acervo)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O parágrafo único do art. 6º, incluído pela MP 653/2014, está riscado, com a nota \"Vigência encerrada\" fora do riscado; mantido como na página."
+  ]
+ },
+ {
+  "id": "R9-073",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-8159-1991-POLITICA-NACIONAL-DE-ARQUIVOS.md",
+  "titulo_curto": "Lei 8.159/1991 — Política nacional de arquivos públicos e privados (gestão documental; arts. 22 a 24 revogados pela LAI)",
+  "linhas": 217,
+  "temas": [
+   "prontuario",
+   "protecao-de-dados-e-acesso-a-informacao"
+  ],
+  "pdf_bytes": 26428,
+  "pdf_sha256": "71f7178908ecdc92e4b4a59071f6c4498dfcd5491116fc841ee823c1403a0b29",
+  "html_sha256": "ba74027fabd92349d4400540a204a12f82bd4fdee06890c25b37fb2ac32247a6",
+  "baixado_em": "2026-12-26 23:27",
+  "palavras_pdf": 1459,
+  "palavras_md": 1459,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 12.527, de 2011",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tema prontuario (sugerido) e protecao-de-dados-e-acesso-a-informacao (acrescentado: a lei trata de acesso a documentos públicos e o Capítulo V foi revogado pela LAI).",
+   "Vigência gravada como vigente, com a revogação dos arts. 22 a 24 no status_documental (na dúvida, vigente).",
+   "relacoes: revogada-por Lei 12.527/2011 (no acervo, arts. 22 a 24) e regulamentada-por Decreto 4.073/2002 (link \"Regulamento\" do topo). O Decreto 2.942/1999 (links \"Regulamento\" dos arts. 7º e 11 a 16) não foi registrado: a página do decreto no Planalto diz que ele foi revogado pelo Decreto 4.073/2002.",
+   "\"Disposições Finais\", título sem rótulo de capítulo na página, ficou como parágrafo comum, sem ###/####, como \"Disposições Finais e Transitórias\" na Lei 8.069/1990 do acervo."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Grafias da página mantidas: \"Art. 10º\", \"Art - 23.\" (riscado), \"aquelas cujos sigilo\" (art. 4º), \"o Arquivo Nacional os do Poder Executivo\" (art. 17, § 1º).",
+   "O título \"Disposições Finais\" não tem rótulo de capítulo (seria o Capítulo VI)."
+  ]
+ },
+ {
+  "id": "R9-087",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-5766-1971-CONSELHOS-DE-PSICOLOGIA.md",
+  "titulo_curto": "Lei 5.766/1971 — Conselho Federal e Conselhos Regionais de Psicologia",
+  "linhas": 359,
+  "temas": [
+   "etica-e-exercicio-profissional",
+   "saude-mental"
+  ],
+  "pdf_bytes": 38361,
+  "pdf_sha256": "0ff21251fea17732a255b148567160021e45814c58dc0db045fd24f6de9dcb9f",
+  "html_sha256": "4aa5af90b5cdc415ac3a8e8a449257f194b9513a991d85656eaaeef1a337a157",
+  "baixado_em": "2026-12-26 23:28",
+  "palavras_pdf": 2432,
+  "palavras_md": 2432,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas no texto",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: etica-e-exercicio-profissional como principal e saude-mental em segundo (a lista sugeria a ordem inversa): a lei cria os conselhos e disciplina o exercício e a fiscalização da profissão, como a Lei 3.268/1957 do acervo.",
+   "relacoes: regulamentada-por Decreto 79.822/1977 (link \"Regulamento.\" do topo; número e data conferidos na página do decreto). O Decreto 79.137/1977 (\"Vide\"), revogado, não foi registrado.",
+   "Os 40 elementos <strike> da página estão vazios (só guardam as âncoras dos artigos): não há texto riscado."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Grafias da página mantidas: \"sansões\" (art. 9º, c), \"nê!e\" (art. 22), \"30 (tinta)\" (art. 23, § 2º), \"Fiscalizacão\" (título do Capítulo VII), \"Art. 36\" sem ponto."
+  ]
+ },
+ {
+  "id": "R9-091",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-6684-1979-PROFISSOES-DE-BIOLOGO-E-BIOMEDICO.md",
+  "titulo_curto": "Lei 6.684/1979 — Profissões de Biólogo e Biomédico e Conselhos de Biologia e Biomedicina",
+  "linhas": 433,
+  "temas": [
+   "etica-e-exercicio-profissional",
+   "apoio-diagnostico"
+  ],
+  "pdf_bytes": 36055,
+  "pdf_sha256": "ca4e582f8391b5887d5f7086bb9f4a87fa0d61959a0aa00bf1ab0585c5153e5f",
+  "html_sha256": "1a5c85d3ecb8133c9a883ff5d82dad2ed788e7f7ec30c98bdd12f896b5eadf41",
+  "baixado_em": "2026-12-26 23:29",
+  "palavras_pdf": 3040,
+  "palavras_md": 3040,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 9.098, de 1995",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: etica-e-exercicio-profissional como principal e apoio-diagnostico em segundo (a lista sugeria a ordem inversa): a lei regulamenta as profissões e cria os conselhos.",
+   "Título \"CAPÍTULO III (Vide lei nº 7017, de 1982) — Dos Órgãos de Fiscalização\": a nota fica entre o rótulo e o nome na página.",
+   "relacoes: revogada-por Lei 9.098/1995 (art. 25, §§ 8º e 10) e regulamentada-por Decretos 85.005/1980, 88.438/1983 e 88.439/1983 (links do topo; números e datas conferidos nas páginas dos atos). A Lei 7.017/1982 e o Decreto 86.062/1981 (\"Vide\") não foram registrados."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Grafias da página mantidas: \"Il -\" (art. 1º) e \"lI -\" (art. 25), com \"l\" no lugar de \"I\"; \"em todos as suas especialidades\"; \"intruções\"; \"em princípios\"; \"§ 10º\"; \"da jurisdição que sua sede\".",
+   "A Lei 7.017/1982 (nota \"Vide\" no Capítulo III) desmembrou o CFBB em conselhos próprios de Biologia e de Biomedicina, mas a página não anota alteração no texto da Lei 6.684/1979; o texto foi transcrito como está."
+  ]
+ },
+ {
+  "id": "R9-094",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-13958-2019-MEDICOS-PELO-BRASIL.md",
+  "titulo_curto": "Lei 13.958/2019 — Programa Médicos pelo Brasil e Agência Brasileira de Apoio à Gestão do SUS (AGSUS, antiga Adaps)",
+  "linhas": 639,
+  "temas": [
+   "atencao-primaria-a-saude",
+   "ensino-em-servico",
+   "contratualizacao-e-parcerias"
+  ],
+  "pdf_bytes": 68946,
+  "pdf_sha256": "3c52225cdd2dcaf496901e682433b3d490eb990e4748bde34d63c0cec96ca4a6",
+  "html_sha256": "919302cbe24a05ef04b2a629246784093888667c63c3cd6eb069c1147218fe05",
+  "baixado_em": "2026-12-26 23:30",
+  "palavras_pdf": 6999,
+  "palavras_md": 6999,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.233, de 2025",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: atencao-primaria-a-saude, ensino-em-servico (sugeridos) e contratualizacao-e-parcerias (acrescentado: serviço social autônomo com contrato de gestão com o Ministério da Saúde).",
+   "Títulos riscados (redação original do Capítulo III e das Seções II a IV) ficaram com rótulo e nome riscados em separado (\"#### ~~CAPÍTULO III~~ — ~~...~~\"), como na Lei 11.343/2006 do acervo; a nota \"(Redação dada pela Lei nº 14.621, de 2023)\" que vem depois do título novo ficou em parágrafo próprio, como na página.",
+   "relacoes: altera e revoga a Lei 12.871/2013 (no acervo; art. 23-A acrescido, arts. 6º e 7º revogados); alterada-por Lei 14.621/2023 e Lei 15.233/2025 (no acervo) e revogada-por Lei 14.621/2023 (art. 31, I e II, §§ 1º e 4º), com os dispositivos tirados das notas da página. A MP 1.301/2025, convertida na Lei 15.233/2025, não foi registrada à parte.",
+   "Assinaturas, separadas por <br>, viraram um parágrafo cada; links do topo, uma linha cada."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O link do topo \"Convertida da Medida Provisória nº 890 de 2019)\" tem só o parêntese de fechamento na página; mantido.",
+   "A Lei 12.871/2013 do acervo registra revogada-por \"Lei nº 13.958/2019\" com alvo null; com esta transcrição, o alvo pode passar a LEI-FEDERAL-13958-2019-MEDICOS-PELO-BRASIL (alvos.py da coordenadora)."
+  ]
+ }
+]

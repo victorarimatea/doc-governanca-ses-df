@@ -55,7 +55,7 @@ relacoes:
     dispositivo: "art. 22, §§ 2º, 3º e 4º"
   - tipo: revogada-por
     referencia: "Lei nº 13.958/2019"
-    alvo: null
+    alvo: "LEI-FEDERAL-13958-2019-MEDICOS-PELO-BRASIL"
     dispositivo: "arts. 6º e 7º"
   - tipo: revogada-por
     referencia: "Lei nº 15.527/2026"

@@ -1,0 +1,340 @@
+[
+ {
+  "id": "R9-082",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-8856-1994-JORNADA-DE-FISIOTERAPEUTAS-E-TERAPEUTAS-OCUPACIONAIS.md",
+  "titulo_curto": "Lei 8.856/1994 — Jornada de trabalho de fisioterapeutas e terapeutas ocupacionais",
+  "linhas": 106,
+  "temas": [
+   "jornada-e-escalas",
+   "reabilitacao-e-fisioterapia"
+  ],
+  "pdf_bytes": 15833,
+  "pdf_sha256": "0f948b5f18877aa8b4abd4e622e605aa39a546e16c3713e3809e293fb4103b24",
+  "html_sha256": "6d671e5cbdbbd4f6c5c776995f2c832efb77123029edf5a73803585c444a5243",
+  "baixado_em": "2026-12-26 23:22",
+  "palavras_pdf": 107,
+  "palavras_md": 107,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: mantidos os sugeridos (jornada-e-escalas, reabilitacao-e-fisioterapia)",
+   "Links do topo e assinaturas separados por <br> na página (que o extrator junta num parágrafo de várias linhas) viraram um parágrafo cada, à mão",
+   "Sem relações: a página não traz regulamento, alteração nem revogação expressa",
+   "Sem alteração anotada: status_documental e alteracao_mais_recente registram \"sem alteração anotada no texto\"",
+   "Proposta de ajuste do extrator (não aplicada, já feita pelo grupo 5 no lote de 25/12): linhas separadas por <br> fora de tabela de dados (links do topo, assinaturas) saem como um parágrafo de várias linhas; separar uma linha por parágrafo (corrigido à mão nas dez leis do grupo, com um script de trabalho)"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-060",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11255-2005-POLITICA-DE-ATENCAO-AS-PESSOAS-COM-HEPATITE.md",
+  "titulo_curto": "Lei 11.255/2005 — Política de Prevenção e Atenção Integral à Saúde da Pessoa Portadora de Hepatite",
+  "linhas": 126,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 19220,
+  "pdf_sha256": "b9b18cea03142e5cf10c71c39489d23bf8dd5ff46d0c056190273d5112fba391",
+  "html_sha256": "c6907af17fca0544434c0434bff632a56e66e916538e516a60403bfa4fd2119e",
+  "baixado_em": "2026-12-26 23:23",
+  "palavras_pdf": 462,
+  "palavras_md": 462,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: ist-hiv-e-hepatites-virais (sugerido) mais vigilancia-em-saude, pela ênfase da lei nas ações de vigilância e na notificação (art. 3º e art. 4º, V)",
+   "Links do topo e assinaturas separados por <br> na página (que o extrator junta num parágrafo de várias linhas) viraram um parágrafo cada, à mão",
+   "Retificação no DOU de 29/12/2005 registrada no status e nas Observações, sem par -ORIGINAL/-REPUBLICADA (a página só traz a redação retificada)"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-062",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-10708-2003-PROGRAMA-DE-VOLTA-PARA-CASA.md",
+  "titulo_curto": "Lei 10.708/2003 — Auxílio-reabilitação psicossocial (Programa De Volta para Casa)",
+  "linhas": 148,
+  "temas": [
+   "saude-mental"
+  ],
+  "pdf_bytes": 21829,
+  "pdf_sha256": "a1f88f7f3cf789ecd8e9f15f6be11df55cafd99df92236ee720786e74acb223b",
+  "html_sha256": "7c5ad974200a93ccd1b66b0d141af5f3d9fcdfd9067f64df93449f96d3a19569",
+  "baixado_em": "2026-12-26 23:24",
+  "palavras_pdf": 635,
+  "palavras_md": 635,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: mantido o sugerido (saude-mental)",
+   "Links do topo e assinaturas separados por <br> na página (que o extrator junta num parágrafo de várias linhas) viraram um parágrafo cada, à mão",
+   "Sem relação regulamentada-por: o art. 8º prevê regulamento, mas a página não traz o link \"Regulamento\"",
+   "Nome do arquivo mantido como o previsto (PROGRAMA-DE-VOLTA-PARA-CASA), nome do programa dado pelo parágrafo único do art. 1º"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-092",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-7394-1985-TECNICO-EM-RADIOLOGIA.md",
+  "titulo_curto": "Lei 7.394/1985 — Exercício da profissão de técnico em radiologia",
+  "linhas": 184,
+  "temas": [
+   "apoio-diagnostico",
+   "jornada-e-escalas",
+   "etica-e-exercicio-profissional"
+  ],
+  "pdf_bytes": 24637,
+  "pdf_sha256": "9947699a0ee8a5cdcf6e126a00b3571e15fd6fbb942801f29237f4278d66c463",
+  "html_sha256": "8409e1273107d7db3b027183284f0c7c4afd8766a5790abbf87c631c74c77486",
+  "baixado_em": "2026-12-26 23:24",
+  "palavras_pdf": 834,
+  "palavras_md": 834,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 10.508, de 2002 (art. 2º, I)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: os sugeridos (apoio-diagnostico, jornada-e-escalas) mais etica-e-exercicio-profissional, porque a lei regula o exercício da profissão",
+   "Links do topo e assinaturas separados por <br> na página (que o extrator junta num parágrafo de várias linhas) viraram um parágrafo cada, à mão",
+   "Relações: regulamentada-por Decreto nº 92.790/1986 (link \"Regulamento\" do topo) e alterada-por Lei nº 10.508/2002 (art. 2º, I)",
+   "publicacao_oficial.veiculo e data_publicacao pelo LexML (DOU de 30/10/1985, Seção 1, p. 15801), porque a frase final da página traz 30.10.1995; a frase foi mantida no corpo"
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Frase final da página do Planalto: \"Este texto não substitui o publicado no D.O.U. de 30.10.1995\"; a lei é de 29/10/1985 e foi publicada no DOU de 30/10/1985 (LexML). Mantida no corpo, sem correção"
+  ]
+ },
+ {
+  "id": "R9-074",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-12682-2012-DOCUMENTOS-EM-MEIO-ELETROMAGNETICO.md",
+  "titulo_curto": "Lei 12.682/2012 — Elaboração e arquivamento de documentos em meios eletromagnéticos",
+  "linhas": 174,
+  "temas": [
+   "prontuario",
+   "documentos-medicos"
+  ],
+  "pdf_bytes": 32132,
+  "pdf_sha256": "97306f0cbda6d1855f177a70e8bb0f8a72d3a866b27b9d3d4f5c6a4b8b82be3f",
+  "html_sha256": "7534ff8813156c4589f270876b758962822f443f1f733bb783381ae794c01b14",
+  "baixado_em": "2026-12-26 23:25",
+  "palavras_pdf": 965,
+  "palavras_md": 965,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.129, de 2021 (art. 3º)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: mantidos os sugeridos (prontuario, documentos-medicos), como o par Lei 13.787/2018 (prontuario na frente)",
+   "Links do topo e assinaturas separados por <br> na página (que o extrator junta num parágrafo de várias linhas) viraram um parágrafo cada, à mão",
+   "Relações: alterada-por Lei nº 13.874/2019 (art. 2º-A) e Lei nº 14.129/2021 (art. 3º); regulamentada-por Decreto nº 10.278/2020 (link \"(Regulamento)\" no art. 2º-A). A MP nº 881/2019, cujo texto está riscado, e o \"(Vide Decreto nº 8.539, de 2015)\" do topo ficaram só nas Observações"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-067",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14878-2024-ALZHEIMER-E-OUTRAS-DEMENCIAS.md",
+  "titulo_curto": "Lei 14.878/2024 — Política Nacional de Cuidado Integral às Pessoas com Doença de Alzheimer e Outras Demências",
+  "linhas": 178,
+  "temas": [
+   "saude-da-pessoa-idosa",
+   "neurologia"
+  ],
+  "pdf_bytes": 28975,
+  "pdf_sha256": "290a5091d84af6f13190c695a82e8a1349eb26b5757d1e15219ffb0ff839c265",
+  "html_sha256": "08d5b71cd2c59b5a3e773a8c980e5db1a29f9b1f66ad5cff3d685c938cf9aa1b",
+  "baixado_em": "2026-12-26 23:25",
+  "palavras_pdf": 1009,
+  "palavras_md": 1009,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: mantidos os sugeridos (saude-da-pessoa-idosa, neurologia)",
+   "Links do topo e assinaturas separados por <br> na página (que o extrator junta num parágrafo de várias linhas) viraram um parágrafo cada, à mão",
+   "Relação altera Lei nº 8.742/1993 (art. 23, § 2º, III), alvo null (a LOAS não está no acervo)",
+   "Retificação no DOU de 06/06/2024 registrada no status e nas Observações, sem par -ORIGINAL/-REPUBLICADA"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-076",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-8662-1993-PROFISSAO-DE-ASSISTENTE-SOCIAL.md",
+  "titulo_curto": "Lei 8.662/1993 — Profissão de assistente social",
+  "linhas": 278,
+  "temas": [
+   "etica-e-exercicio-profissional",
+   "jornada-e-escalas"
+  ],
+  "pdf_bytes": 27706,
+  "pdf_sha256": "7bb1dc9ef1b986611a9bc285897d7a3355ae70f34a3f65a5ef4e8d60eaedd9d5",
+  "html_sha256": "6b3b8c04c5f5ec93e3e1dd53aec1d5058dfea3bf4d795cd67ac3bffef89031e3",
+  "baixado_em": "2026-12-26 23:26",
+  "palavras_pdf": 1940,
+  "palavras_md": 1940,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 12.317, de 2010 (art. 5º-A)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: etica-e-exercicio-profissional (sugerido) mais jornada-e-escalas, pela jornada de 30 horas do art. 5º-A",
+   "Links do topo e assinaturas separados por <br> na página (que o extrator junta num parágrafo de várias linhas) viraram um parágrafo cada, à mão",
+   "Relações: alterada-por Lei nº 12.317/2010 (art. 5º-A) e revoga Lei nº 3.252/1957 (art. 24)",
+   "publicacao_oficial.veiculo e data_publicacao pelo LexML (DOU de 08/06/1993, Seção 1, p. 7613), porque a frase final da página traz 8.7.1993; a frase foi mantida no corpo",
+   "Parágrafos sem o sinal § (\"1º Os Conselhos…\", 6 ocorrências nos arts. 7º, 12 e 16) transcritos como estão na página"
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Frase final da página do Planalto: \"Este texto não substitui o publicado no D.O.U. de 8.7.1993\"; a lei é de 7/6/1993 e foi publicada no DOU de 08/06/1993 (LexML). Mantida no corpo, sem correção",
+   "A página escreve os parágrafos dos arts. 7º, 12 e 16 sem o sinal \"§\" (6 ocorrências). Mantidos sem correção"
+  ]
+ },
+ {
+  "id": "R9-089",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-4324-1964-CONSELHOS-DE-ODONTOLOGIA.md",
+  "titulo_curto": "Lei 4.324/1964 — Conselhos Federal e Regionais de Odontologia",
+  "linhas": 332,
+  "temas": [
+   "saude-bucal",
+   "etica-e-exercicio-profissional"
+  ],
+  "pdf_bytes": 31648,
+  "pdf_sha256": "71a38592f579f24a37f69226698440dda7fdc663a996639c9195d4940188413b",
+  "html_sha256": "7965908404e1a62b5224d3c9badc4d04586ce1932425df4684ea14864e283222",
+  "baixado_em": "2026-12-26 23:27",
+  "palavras_pdf": 2457,
+  "palavras_md": 2457,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 6.955, de 1981 (art. 13, § 4º)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: mantidos os sugeridos (saude-bucal, etica-e-exercicio-profissional)",
+   "Links do topo e assinaturas separados por <br> na página (que o extrator junta num parágrafo de várias linhas) viraram um parágrafo cada, à mão",
+   "Relações: regulamentada-por Decreto nº 68.704/1971 (link \"Regulamento\" do topo); alterada-por Lei nº 5.965/1973 e Lei nº 6.955/1981 (art. 13, §§ 1º a 4º). Nenhuma relação com a Lei 5.081/1966 do acervo, que o texto não cita"
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Erros da página mantidos sem correção: alínea \"c)\" repetida no lugar de \"e)\" no art. 8º; inciso \"Il\" (letra l) no art. 20; \"membos\" no art. 20, V; \"RANIErI MAZZILLI\" na assinatura"
+  ]
+ },
+ {
+  "id": "R9-078",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-3820-1960-CONSELHOS-FEDERAL-E-REGIONAIS-DE-FARMACIA.md",
+  "titulo_curto": "Lei 3.820/1960 — Conselhos Federal e Regionais de Farmácia",
+  "linhas": 398,
+  "temas": [
+   "etica-e-exercicio-profissional",
+   "assistencia-farmaceutica"
+  ],
+  "pdf_bytes": 41185,
+  "pdf_sha256": "358d144a7d0ddcd2c131884f71242c187cb606425c5507b4076b6205697ed81a",
+  "html_sha256": "bc88f7b219fced6b30507bc1edc7d04d337a7c1959a927966773f5c882653982",
+  "baixado_em": "2026-12-26 23:27",
+  "palavras_pdf": 3435,
+  "palavras_md": 3435,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 9.120, de 1995 (arts. 3º a 12)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: mantidos os sugeridos (etica-e-exercicio-profissional, assistencia-farmaceutica)",
+   "Links do topo e assinaturas separados por <br> na página (que o extrator junta num parágrafo de várias linhas) viraram um parágrafo cada, à mão",
+   "Relações: regulamentada-por Decreto nº 85.878/1981 (link \"Regulamento\" do topo); alterada-por Lei nº 4.817/1965 e Lei nº 9.120/1995; revogada-por Lei nº 9.120/1995 no art. 4º",
+   "Alíneas que a página escreve no mesmo parágrafo do caput ou da alínea anterior (art. 6º, h e i; art. 10, a; art. 26, a) mantidas juntas, como na página"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-075",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-12288-2010-ESTATUTO-DA-IGUALDADE-RACIAL.md",
+  "titulo_curto": "Lei 12.288/2010 — Estatuto da Igualdade Racial",
+  "linhas": 562,
+  "temas": [
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 67164,
+  "pdf_sha256": "35a6bdbeaac6e5e19d8a8e6f32646b451f67e2f32ef3134cd6da432ca21fbc9a",
+  "html_sha256": "f1f3f405537021cc811e62a06d61a469a7305661643045d3efe63228009dbddb",
+  "baixado_em": "2026-12-26 23:28",
+  "palavras_pdf": 5675,
+  "palavras_md": 5675,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.553, de 2023 (art. 39, §§ 8º e 9º; art. 49, § 4º)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: mantido o sugerido (direitos-dos-usuarios-e-equidade), que cobre o Capítulo I do Título II (saúde da população negra)",
+   "Links do topo e assinaturas separados por <br> na página (que o extrator junta num parágrafo de várias linhas) viraram um parágrafo cada, à mão",
+   "Marcador de imagem do brasão (Image4.gif, sem texto alternativo) retirado à mão do começo do corpo",
+   "Nome do Título III reunido à mão num só título: \"Do Sistema NACIONAL DE PROMOÇÃO DA IGUALDADE RACIAL (SINAPIR)\" (a página põe \"(SINAPIR)\" em parágrafo próprio, centralizado, com a mesma classe do título)",
+   "Relações: altera Leis nº 7.716/1989, 9.029/1995, 7.347/1985 e 10.778/2003 (esta no acervo, alvo preenchido); alterada-por Lei nº 14.553/2023. O \"(Vide Decreto nº 8.136, de 2013)\" do topo não foi registrado como regulamentada-por, porque a página diz \"Vide\"",
+   "Proposta de ajuste do extrator (não aplicada): tratar como brasão qualquer imagem dentro da tabela do quadro de topo (aqui Image4.gif, sem texto alternativo), em vez de exigir \"brasão\"/\"brastra\" no alt ou no endereço",
+   "Proposta de ajuste do extrator (não aplicada): reunir ao nome do TÍTULO/CAPÍTULO o parágrafo centralizado seguinte, com a mesma classe de título, quando for só uma sigla entre parênteses (caso de \"(SINAPIR)\")"
+  ],
+  "erros": [],
+  "inconsistencias": []
+ }
+]

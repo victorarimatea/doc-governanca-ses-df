@@ -26,7 +26,7 @@ vigencia:
   fonte_verificacao: "Portal do Cofen (página da norma, sem nota de alteração, e busca por atos que a citam), 20/12/2026"
 relacoes:
   - {tipo: revoga, referencia: "Resolução Cofen nº 464/2014", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 5.905/1973", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 5.905/1973", alvo: "LEI-FEDERAL-5905-1973-CONSELHOS-FEDERAL-E-REGIONAIS-DE-ENFERMAGEM", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Resolução Cofen nº 726/2023 (Regimento da Autarquia)", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 7.498/1986", alvo: "LEI-FEDERAL-7498-1986-EXERCICIO-DA-ENFERMAGEM", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 94.406/1987", alvo: "DECRETO-FEDERAL-94406-1987-REGULAMENTA-LEI-7498-1986", dispositivo: null}
