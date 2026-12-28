@@ -7,11 +7,11 @@ autor: "Secretário de Estado de Saúde do Distrito Federal"
 data_criacao: "2026-02-20"
 data_publicacao: "2026-04-01"
 idioma: "Português (Brasil)"
-status_documental: "Vigente (texto republicado no DODF nº 177, de 23/09/2026, por incorreção no original do DODF nº 61, de 01/04/2026; sem alteração anotada na página da norma no SINJ-DF, impressa em 08/11/2026); o art. 58 revoga a Portaria nº 250, de 17 de dezembro de 2014"
+status_documental: "Vigente (texto republicado no DODF nº 177, de 23/09/2026, por incorreção no original do DODF nº 61, de 01/04/2026). Busca exata no portal do Diário Oficial do DF em 27/12/2026: nenhum ato que a altere ou revogue; o art. 58 revoga a Portaria nº 250, de 17 de dezembro de 2014"
 arquivo_original: "PORTARIA-SESDF-117-2026-PRESCRICAO-E-DISPENSACAO-FARMACIAS-AMBULATORIAIS.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/2fc01aa935834c729138eea708b7a9bd/Portaria_117_20_02_2026.html"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [assistencia-farmaceutica, prescricao-e-receituario]
 esfera: distrital
 orgao_emissor: sesdf-gabinete
@@ -19,10 +19,10 @@ especie: portaria
 natureza: normativa
 vigencia:
   situacao: vigente
-  inicio: null
+  inicio: "2026-04-01"
   fim: null
-  verificada_em: "2026-11-08"
-  fonte_verificacao: "Página da norma no SINJ-DF"
+  verificada_em: "2026-12-27"
+  fonte_verificacao: "Portal do Diário Oficial do DF (matéria da norma e busca exata por atos posteriores que a citam), 27/12/2026"
 relacoes:
   - {tipo: revoga, referencia: "Portaria SES-DF nº 250/2014", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Portaria nº 40/2001)", alvo: null, dispositivo: null}
@@ -69,7 +69,7 @@ acesso: publico
 | Número de Páginas | 12 |
 | Nome do Arquivo Original | PORTARIA-SESDF-117-2026-PRESCRICAO-E-DISPENSACAO-FARMACIAS-AMBULATORIAIS.pdf |
 | Link Externo de Acesso | https://www.sinj.df.gov.br/sinj/Norma/2fc01aa935834c729138eea708b7a9bd/Portaria_117_20_02_2026.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -84,6 +84,7 @@ acesso: publico
 - **Anexos:** os modelos de justificativa (Anexos I e II) estão em quadros com borda na página; foram transcritos como texto corrido, com os sublinhados dos campos em branco preservados. As linhas formadas só por sublinhados (campo de assinatura) estão entre crases para não virarem régua horizontal no Markdown.
 - **Grafia da fonte mantida:** inciso "XXXXVIII" no art. 2º; "RDC/ANVISA n° 18, se 03 de abril de 2013" (considerando e art. 6º, § 8º); ausência do inciso V no art. 6º (de IV passa a VI); remissões ao "Art.10" nos arts. 29 e 32 (o documento de identificação está no art. 12) e ao "Art. 38" nos arts. 40, § 3º, e 41 (os itens citados estão no art. 37, que não tem item VIII).
 - **Imagens:** logotipo do SINJ-DF e ícone de impressora no cabeçalho da página 1 (elementos de interface, não transcritos).
+- **Conferência de vigência e de texto (versão 1.1, 27/12/2026):** `vigencia.inicio` preenchido com a data da primeira publicação (art. 57). Busca exata no portal do Diário Oficial do DF por "Portaria nº 117, de 20 de fevereiro de 2026" e "Portaria nº 117/2026": as duas matérias da própria portaria (original, https://dodf.df.gov.br/dodf/materia/visualizar?co_data=585722&p=portaria-n-117-de-20-de-fevereiro-de-2026, DODF nº 61, de 01/04/2026; republicação, https://dodf.df.gov.br/dodf/materia/visualizar?co_data=630249&p=portaria-n-117-de-20-de-fevereiro-de-2026-, DODF nº 177, de 23/09/2026) e atos de outros órgãos com o mesmo número (Portaria nº 117/2026 da Secretaria de Atendimento à Comunidade, retificada pela Portaria nº 120/2026) e ordens de serviço que só a citam; nenhum ato que a altere ou revogue. Comparação palavra a palavra (§SINJ, regra 8-A) da matéria republicada, lida no navegador do aplicativo Claude no computador do Victor (título do ato e parágrafos da matéria), com esta transcrição: 7.684 palavras na matéria e 7.683 na versão 1.0; a única diferença é uma linha de 23 sublinhados que a matéria traz entre "Matrícula e assinatura do responsável pelo atendimento." (Anexo II) e a nota "(*) Republicado…", ausente da página do SINJ-DF. A linha foi acrescentada; depois disso, a lista de palavras da transcrição é igual à da matéria (7.684 palavras, mesmo SHA-256 da lista ordenada `563a5692a7fa1780…`). O texto da republicação continua sendo o desta transcrição.
 
 ---
 
@@ -656,6 +657,8 @@ Brasília, ____ de ________________ de 202_,
 `______________________________________`
 
 Matrícula e assinatura do responsável pelo atendimento.
+
+`_______________________`
 
 (*) Republicado por ter sido encaminhado com incorreção no original, publicado no DODF nº 61, de 1º de abril de 2026, pág. 10 a 15.
 

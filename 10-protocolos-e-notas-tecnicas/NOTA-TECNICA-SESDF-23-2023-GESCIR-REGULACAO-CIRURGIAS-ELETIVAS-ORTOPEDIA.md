@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-23-2023-GESCIR-REGULACAO-CIRURGIAS-ELETIVA
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/nota-tecnica-n-23-2023-ses-sais-cates-duaec-gescir-criterios-para-insercao-de-pacientes-em-lista-de-regulacao-de-cirurgias-eletivas-dos-servicos-de-ortopedia-e-traumatologia-1-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-hospitalar]
+temas: [regulacao-do-acesso, atencao-hospitalar, ortopedia-traumatologia-e-reumatologia]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

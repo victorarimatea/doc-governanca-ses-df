@@ -1,5 +1,5 @@
-versao: '2.4'
-data: '2026-12-16'
+versao: '2.5'
+data: '2026-12-27'
 aprovada_por: victorarimatea
 eixos:
   - codigo: A
@@ -180,6 +180,18 @@ eixos:
         slug: saude-do-trabalhador
         nome: Saúde do trabalhador
         descricao: 'Saúde e segurança dos trabalhadores, inclusive os da saúde: vigilância em saúde do trabalhador, acidentes de trabalho, exposição a riscos biológicos, equipamentos de proteção individual, afastamento e retorno ao trabalho e enfermagem do trabalho'
+      - codigo: B32
+        slug: atencao-as-pessoas-em-situacao-de-violencia
+        nome: Atenção às pessoas em situação de violência
+        descricao: 'Prevenção, atendimento, notificação e acompanhamento de pessoas em situação de violência (sexual, doméstica, negligência e abandono), profilaxia após violência sexual e rede de proteção'
+      - codigo: B33
+        slug: promocao-da-saude
+        nome: Promoção da saúde
+        descricao: 'Ações de promoção da saúde e de prevenção de fatores de risco (Política Nacional de Promoção da Saúde), atividades coletivas e controle do tabagismo'
+      - codigo: B34
+        slug: ortopedia-traumatologia-e-reumatologia
+        nome: Ortopedia, traumatologia e reumatologia
+        descricao: 'Atenção às doenças e lesões do sistema musculoesquelético: ortopedia e traumatologia (consultas, cirurgias e retaguarda de urgência), reumatologia e reabilitação ortopédica'
   - codigo: C
     nome: Acesso e fluxo de pacientes
     temas:

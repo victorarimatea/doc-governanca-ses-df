@@ -7,7 +7,7 @@ autor: "Gerência de Serviços de Terapia Intensiva (GESTI/DSINT/CATES/SAIS) da 
 data_criacao: "2020-04-29"
 data_publicacao: "2020-04-30"
 idioma: "Português (Brasil)"
-status_documental: "Vigente — a nota não declara prazo de validade; foi elaborada para a situação de pandemia por COVID-19 (considerandos citam o Decreto distrital nº 40.583/2020 e o Plano de Contingência da SES-DF contra o Coronavírus, versão 5, de 03/04/2020), e suas orientações se dirigem a esse contexto; assinaturas eletrônicas de 29 e 30/04/2020; publicada no site da SES-DF (página Notas Técnicas, seção Outras Notas Técnicas, e, em outro arquivo do mesmo documento SEI, na seção Orientações Covid-19), consultada em 01/12/2026"
+status_documental: "Não verificada (CONCEITOS.md §1) — a nota não declara prazo de validade nem foi revogada expressamente, mas foi elaborada para a situação de pandemia por COVID-19 (considerandos citam o Decreto distrital nº 40.583/2020 e o Plano de Contingência da SES-DF contra o Coronavírus, versão 5, de 03/04/2020), e suas orientações se dirigem a esse contexto; situação alinhada às demais notas da COVID-19 do acervo em 27/12/2026 (item CLASSIF-ONDA6-L11 da caixa de decisões); assinaturas eletrônicas de 29 e 30/04/2020; publicada no site da SES-DF (página Notas Técnicas, seção Outras Notas Técnicas, e, em outro arquivo do mesmo documento SEI, na seção Orientações Covid-19), consultada em 01/12/2026"
 arquivo_original: "NOTA-TECNICA-SESDF-8-2020-GESTI-CUIDADOS-PALIATIVOS-PANDEMIA-COVID-19.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/e92a2d71-2ad8-ad67-11a9-541b2cfc8414"
 data_transcricao: "2026-12-12"
@@ -19,10 +19,10 @@ unidade_emissora: "SES/SAIS/CATES/DSINT/GESTI"
 especie: nota-tecnica
 natureza: assistencial
 vigencia:
-  situacao: vigente
+  situacao: nao-verificada
   inicio: 2020-04-30
   fim: null
-  verificada_em: 2026-12-12
+  verificada_em: 2026-12-27
   fonte_verificacao: "Texto da própria nota (sem prazo de validade; contexto da pandemia de COVID-19) e página Notas Técnicas do site da SES-DF (seções Outras Notas Técnicas e Orientações Covid-19), consultada em 01/12/2026"
 relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 40.583, de 1º/04/2020 (medidas para enfrentamento da emergência de saúde pública decorrente do novo coronavírus)", alvo: null}
@@ -66,6 +66,7 @@ acesso: publico
 - **Dados pessoais:** nenhum dado de usuário. Os endereços de e-mail da lista de contatos são das equipes de cuidados paliativos dos hospitais e da RTD (institucionais) e foram mantidos. Nomes, matrículas e cargos de servidores (colaboração e assinaturas) mantidos (D054).
 - **Fidelidade:** grafias do original mantidas ("1o de abril", "Autocuidado dos profissionais de Saúde .", "individualzar", "definiçõe.", "Psychiaric", "brieifing", "Groupf Great Britains", "Nothern", "Domenicoa", "Disponivel", "contágio⁶⁸ .Os", "vezes.⁶⁹", "mg/kg/min" na Figura 4, "CONTATOS … REFERENCIA TÉCNICA", "Hospital Sírio Libanês25" em letra normal na fonte da Figura 6).
 - **Conferência palavra a palavra:** 12.361 palavras no PDF (lido sem o corte na borda, com a mesma tabela de ligaduras aplicada) e 12.358 na transcrição (sem o texto das figuras e com os algarismos sobrescritos lidos como algarismos comuns, como estão no texto do PDF); 6 faltando e 3 sobrando, que se compensam: em três chamadas o PDF separa a chamada da palavra por um espaço ("2012 14", "UTI 8", "vasoativa 25") e a transcrição a cola em sobrescrito ("2012¹⁴", "UTI⁸", "vasoativa²⁵"). Status "Conversão Revisada".
+- **Situação de vigência (27/12/2026):** passou de `vigente` a `nao-verificada`, como as demais notas da COVID-19 sem prazo e sem revogação expressa (CONCEITOS.md §1), pela recomendação do item CLASSIF-ONDA6-L11 da caixa de decisões, seguida por prazo vencido (AUTONOMIA.md §4). O texto não mudou; a versão da transcrição continua 1.0.
 
 ---
 

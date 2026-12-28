@@ -12,7 +12,7 @@ arquivo_original: "PROTOCOLO-SESDF-2023-QUEIXAS-GINECOLOGICAS-PLANEJAMENTO-REPRO
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/protocolo-de-queixas-ginecologicas-e-planejamento-reprodutivo-com-insercao-de-dispositivo-intrauterino-diu-na-aps-2-pdf"
 data_transcricao: "2026-12-04"
 versao_transcricao: "1.0"
-temas: [saude-da-mulher, atencao-primaria-a-saude, ist-hiv-e-hepatites-virais]
+temas: [saude-da-mulher, atencao-primaria-a-saude, ist-hiv-e-hepatites-virais, atencao-as-pessoas-em-situacao-de-violencia]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SAIS (CATES, COASIS e COAPS)"

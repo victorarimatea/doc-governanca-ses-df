@@ -12,7 +12,7 @@ arquivo_original: LEI-FEDERAL-10778-2003-NOTIFICACAO-DA-VIOLENCIA-CONTRA-A-MULHE
 fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/2003/l10.778.htm
 data_transcricao: '2026-12-24'
 versao_transcricao: '1.0'
-temas: [vigilancia-em-saude, saude-da-mulher]
+temas: [atencao-as-pessoas-em-situacao-de-violencia, vigilancia-em-saude, saude-da-mulher]
 subtemas: []
 esfera: federal
 orgao_emissor: congresso-nacional

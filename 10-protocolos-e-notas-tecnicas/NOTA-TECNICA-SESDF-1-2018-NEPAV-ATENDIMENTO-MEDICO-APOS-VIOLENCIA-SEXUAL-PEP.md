@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-1-2018-NEPAV-ATENDIMENTO-MEDICO-APOS-VIOLE
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/5b6d796e-a2b6-4e92-a50e-d6c7de75c5a5"
 data_transcricao: "2026-12-12"
 versao_transcricao: "1.0"
-temas: [ist-hiv-e-hepatites-virais, urgencia-e-emergencia, saude-da-mulher]
+temas: [atencao-as-pessoas-em-situacao-de-violencia, ist-hiv-e-hepatites-virais, urgencia-e-emergencia, saude-da-mulher]
 subtemas: [condutas-assistenciais-em-urgencia]
 esfera: distrital
 orgao_emissor: sesdf-unidade

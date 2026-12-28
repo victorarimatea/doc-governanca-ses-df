@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-20-2018-DASIS-ENCAMINHAMENTO-REUMATOLOGIA-
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/8dfd4254-0f30-3fef-3b7f-1a69f42a8c87"
 data_transcricao: "2026-12-09"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-ambulatorial-especializada]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, ortopedia-traumatologia-e-reumatologia]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

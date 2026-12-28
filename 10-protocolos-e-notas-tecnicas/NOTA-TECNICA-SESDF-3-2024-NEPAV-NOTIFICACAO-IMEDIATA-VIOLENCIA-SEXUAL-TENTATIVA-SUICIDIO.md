@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-3-2024-NEPAV-NOTIFICACAO-IMEDIATA-VIOLENCI
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/0f0fdabc-5a02-9e8d-f3a4-7ad4a66d85e4"
 data_transcricao: "2026-12-12"
 versao_transcricao: "1.0"
-temas: [vigilancia-em-saude, saude-mental, ist-hiv-e-hepatites-virais]
+temas: [atencao-as-pessoas-em-situacao-de-violencia, vigilancia-em-saude, saude-mental, ist-hiv-e-hepatites-virais]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SVS/DIVEP/GVDANT/NEPAV"

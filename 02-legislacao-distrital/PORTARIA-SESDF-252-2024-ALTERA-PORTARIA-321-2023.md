@@ -7,11 +7,11 @@ autor: "Secretaria de Estado de Saúde do Distrito Federal"
 data_criacao: "2024-05-24"
 data_publicacao: "2024-05-28"
 idioma: "Português (Brasil)"
-status_documental: "Vigente (sem revogação indicada no texto compilado do SINJ-DF, página impressa em 13/10/2026)"
+status_documental: "Vigente (sem revogação indicada no texto compilado do SINJ-DF, página impressa em 13/10/2026). Busca exata no portal do Diário Oficial do DF em 27/12/2026: nenhum ato que a altere ou revogue"
 arquivo_original: "PORTARIA-SESDF-252-2024-ALTERA-PORTARIA-321-2023.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/a53a036acd8c453598b52a2f1f83413d/Portaria_252_24_05_2024.html"
 data_transcricao: "2026-10-24"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [jornada-e-escalas]
 esfera: distrital
 orgao_emissor: sesdf-gabinete
@@ -19,10 +19,10 @@ especie: portaria
 natureza: normativa
 vigencia:
   situacao: vigente
-  inicio: null
+  inicio: "2024-05-28"
   fim: null
-  verificada_em: "2026-10-13"
-  fonte_verificacao: "Página da norma no SINJ-DF"
+  verificada_em: "2026-12-27"
+  fonte_verificacao: "Portal do Diário Oficial do DF (matéria da norma e busca exata por atos posteriores que a citam), 27/12/2026"
 relacoes:
   - {tipo: altera, referencia: "Portaria SES-DF nº 321/2023", alvo: "PORTARIA-SESDF-321-2023-HORARIOS-ESCALAS-E-FREQUENCIA", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 39.546/2018)", alvo: "DECRETO-DISTRITAL-39546-2018-REGIMENTO-INTERNO-SESDF", dispositivo: null}
@@ -46,7 +46,7 @@ acesso: publico
 | Número de Páginas | 17 |
 | Nome do Arquivo Original | PORTARIA-SESDF-252-2024-ALTERA-PORTARIA-321-2023.pdf |
 | Link Externo de Acesso | https://www.sinj.df.gov.br/sinj/Norma/a53a036acd8c453598b52a2f1f83413d/Portaria_252_24_05_2024.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -60,6 +60,7 @@ acesso: publico
 - **Marcadores de página (Estratégia D10):** `<!-- página N do PDF -->` no início de cada página; quando um parágrafo continua na página seguinte, o marcador fica dentro dele.
 - **Imagem:** logotipo do SINJ-DF no cabeçalho da página 1 (elemento de interface, não transcrito).
 - **Transcrição anterior:** o guia "Rotina que Gera Resultado" tinha uma transcrição deste mesmo PDF (13/10/2026), guardada no Project do guia, que esta sessão não alcança. Esta transcrição foi refeita do mesmo PDF e passa a ser a versão de referência.
+- **Conferência de vigência e de texto (versão 1.1, 27/12/2026):** `vigencia.inicio` preenchido com a data de publicação (art. 6º). Busca exata no portal do Diário Oficial do DF por "Portaria nº 252, de 24 de maio de 2024" e "Portaria nº 252/2024": a matéria da própria portaria (https://dodf.df.gov.br/dodf/materia/visualizar?co_data=398785&p=portaria-n-252-de-24-de-maio-de-2024; DODF nº 101, de 28/05/2024) e atos de outros órgãos com o mesmo número (Portaria nº 252/2024 da Secretaria da Família, alterada pelas Portarias nº 303 e 350/2025; da Polícia Civil, revogada pela Portaria nº 302/2025; da SEAPE, citada pela Portaria nº 237/2025) e ordens de serviço que só a citam; nenhum ato que altere ou revogue esta portaria. Comparação palavra a palavra (§SINJ, regra 8-A) da matéria, lida no navegador do aplicativo Claude no computador do Victor, com esta transcrição: 4.270 palavras na matéria e 4.263 na versão 1.0. A diferença estava nas tabelas "Folga Compensatória de Feriado (FF)" e "Cedido (CE)" da página 15 do PDF, que a versão 1.0 tinha achatado em texto corrido, com as células coladas ("08:00 às 12:00FF4") e a linha do Serviço de 3 horas do CE fora de ordem. As duas tabelas foram refeitas em Markdown pela grade da matéria do DODF (mesma forma das tabelas vizinhas: FF com Manhã e Tarde, a linha de 7 horas só na Noite; CE com a segunda linha de 3 horas), sem mudar palavra; depois disso, a lista de palavras da transcrição é igual à da matéria (4.270 palavras, mesmo SHA-256 da lista ordenada `8deb667a865097eb…`). Na mesma versão, pela normalização da ETAPA 2 da skill: as duas ligaduras "ﬁ" do texto ("Justiﬁcar", na nova redação do art. 46, II, da Portaria 321/2023; "cheﬁa", na do art. 52, § 3º; as duas também na matéria do DODF) viraram "fi", e a nota "Legendas de 3 horas devem ser lançadas em conjunto com outras, totalizando jornadas de, no mínimo, 8 horas.", partida em dois parágrafos em 5 tabelas, foi unida (na matéria é uma célula só); depois dessas duas correções a lista difere da matéria só nas duas palavras com ligadura.
 
 ---
 
@@ -199,7 +200,7 @@ VII - ..........................................................................
 
 I - ...................................................................................................;
 
-II - Justiﬁcar e tratar as ocorrências geradas no sistema eletrônico no âmbito da sua competência até o 4º dia útil do mês subsequente respeitando as regras desta Portaria; (NR)
+II - Justificar e tratar as ocorrências geradas no sistema eletrônico no âmbito da sua competência até o 4º dia útil do mês subsequente respeitando as regras desta Portaria; (NR)
 
 III - Validar por meio de assinatura eletrônica os espelhos de ponto dos servidores, até o dia 10 do mês subsequente, para conferência, registros e lançamentos no sistema; (NR)
 
@@ -233,7 +234,7 @@ VIII - .........................................................................
 
 §2º As folhas de frequência deverão ser assinadas pelas respectivas chefias imediatas, independentemente da assinatura de supervisores, RTD's e RTA's.
 
-§3º A elaboração das escalas é de competência da cheﬁa imediata, podendo ser delegada ao seu respectivo colaborador."
+§3º A elaboração das escalas é de competência da chefia imediata, podendo ser delegada ao seu respectivo colaborador."
 
 “Art. 58. As dúvidas suscitadas na aplicação da presente Portaria serão dirimidas pela Subsecretaria de Gestão de Pessoas (SUGEP/SES) e os casos omissos serão dirimidos pelas Superintendências, URD's ou unidade equivalente, no que couber, desde que validadas as respostas pela SUGEP/SES." (NR)
 
@@ -471,9 +472,7 @@ Afastamento (AF)
 | Carga Horária | Horário | Legenda | Horário | Legenda | Horário | Legenda |
 | 3 horas | 09:00 às 12:00 | AF3 | 13:00 às 16:00 | AF3* | 15:00 às 18:00 | AF3** |
 
-Legendas de 3 horas devem ser lançadas em conjunto com
-
-outras, totalizando jornadas de, no mínimo, 8 horas.
+Legendas de 3 horas devem ser lançadas em conjunto com outras, totalizando jornadas de, no mínimo, 8 horas.
 
 | 4 horas | 08:00 às 12:00 | AF4 | 14:00 às 18:00 | AF4* | 18:00 às 22:00 | AFN4 |
 |---|---|---|---|---|---|---|
@@ -509,9 +508,7 @@ Feriado (FR)
 | Carga Horária | Horário | Legenda | Horário | Legenda | Horário | Legenda |
 | 3 horas | 09:00 às 12:00 | FR3 | 13:00 às 16:00 | FR3* | 15:00 às 18:00 | FR3** |
 
-Legendas de 3 horas devem ser lançadas em conjunto com
-
-outras, totalizando jornadas de, no mínimo, 8 horas.
+Legendas de 3 horas devem ser lançadas em conjunto com outras, totalizando jornadas de, no mínimo, 8 horas.
 
 | 4 horas | 08:00 às 12:00 | FR4 | 14:00 às 18:00 | FR4* | 18:00 às 22:00 | FRN4 |
 |---|---|---|---|---|---|---|
@@ -524,39 +521,28 @@ Folga Compensatória de Feriado (FF)
 
 <!-- página 15 do PDF -->
 
-Manhã Tarde Noite
+|  | Manhã |  | Tarde |  | Noite |  |
+|---|---|---|---|---|---|---|
+| Carga Horária | Horário | Legenda | Horário | Legenda | Horário | Legenda |
+| 3 horas | 09:00 às 12:00 | FF3 | 13:00 às 16:00 | FF3* |  |  |
 
-Carga Horária Horário Legenda Horário Legenda Horário Legenda
+Legendas de 3 horas devem ser lançadas em conjunto com outras, totalizando jornadas de, no mínimo, 8 horas.
 
-3 horas 09:00 às 12:00 FF3 13:00 às 16:00 FF3*
-
-Legendas de 3 horas devem ser lançadas em conjunto com
-
-outras, totalizando jornadas de, no mínimo, 8 horas.
-
-4 horas 08:00 às 12:00FF4 14:00 às 18:00FF4*
-
-5 horas 07:00 às 12:00FF5 13:00 às 18:00FF5*
-
-6 horas 07:00 às 13:00FF6 13:00 às 19:00FF6*
-
-7 horas 00:00 às 07:00FF7
+| 4 horas | 08:00 às 12:00 | FF4 | 14:00 às 18:00 | FF4* |  |  |
+|---|---|---|---|---|---|---|
+| 5 horas | 07:00 às 12:00 | FF5 | 13:00 às 18:00 | FF5* |  |  |
+| 6 horas | 07:00 às 13:00 | FF6 | 13:00 às 19:00 | FF6* |  |  |
+| 7 horas |  |  |  |  | 00:00 às 07:00 | FF7 |
 
 Cedido (CE)
 
-Manhã Tarde Noite
+|  | Manhã |  | Tarde |  | Noite |  |
+|---|---|---|---|---|---|---|
+| Carga Horária | Horário | Legenda | Horário | Legenda | Horário | Legenda |
+| 3 horas | 09:00 às 12:00 | CE3 | 13:00 às 16:00 | CE3* | 15:00 às 18:00 | CE3** |
+|  |  |  | 15:00 às 18:00 | CE3** |  |  |
 
-Carga Horária Horário Legenda Horário Legenda Horário Legenda
-
-09:00 às 12:00 CE3 13:00 às 16:00 CE3* 15:00 às 18:00 CE3**
-
-3 horas
-
-15:00 às 18:00 CE3**
-
-Legendas de 3 horas devem ser lançadas em conjunto com
-
-outras, totalizando jornadas de, no mínimo, 8 horas.
+Legendas de 3 horas devem ser lançadas em conjunto com outras, totalizando jornadas de, no mínimo, 8 horas.
 
 | 4 horas | 08:00 às 12:00 | CE4 | 14:00 às 18:00 | CE4* | 18:00 às 22:00 | CEN4 |
 |---|---|---|---|---|---|---|
@@ -579,9 +565,7 @@ Licença Médica (LM)
 | 3 horas | 09:00 às 12:00 | LM3 | 13:00 às 16:00 | LM3* | 15:00 às 18:00 | LM3** |
 |  |  |  | 15:00 às 18:00 | LM3** |  |  |
 
-Legendas de 3 horas devem ser lançadas em conjunto com
-
-outras, totalizando jornadas de, no mínimo, 8 horas.
+Legendas de 3 horas devem ser lançadas em conjunto com outras, totalizando jornadas de, no mínimo, 8 horas.
 
 | Carga Horária | Horário | Legenda | Horário | Legenda | Horário | Legenda |
 |---|---|---|---|---|---|---|

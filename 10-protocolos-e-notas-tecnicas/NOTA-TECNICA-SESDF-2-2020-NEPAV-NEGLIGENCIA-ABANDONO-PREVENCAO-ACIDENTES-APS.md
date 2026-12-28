@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-2-2020-NEPAV-NEGLIGENCIA-ABANDONO-PREVENCA
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/822592/NOTA-TE%CC%81CNICA-CAUSAS-EXTERNAS-2020.pdf"
 data_transcricao: "2026-12-12"
 versao_transcricao: "1.0"
-temas: [vigilancia-em-saude, atencao-primaria-a-saude, saude-da-crianca-e-do-adolescente, saude-da-pessoa-idosa]
+temas: [atencao-as-pessoas-em-situacao-de-violencia, vigilancia-em-saude, saude-da-crianca-e-do-adolescente, saude-da-pessoa-idosa]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SVS/DIVEP/GVDANTPS/NEPAV"

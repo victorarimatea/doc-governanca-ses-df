@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-3-2019-NEPAV-PREVENCAO-GRAVIDEZ-ADOLESCENC
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/fffff93d-ea55-02c2-8b3a-056c0da65b9d"
 data_transcricao: "2026-12-12"
 versao_transcricao: "1.0"
-temas: [saude-da-crianca-e-do-adolescente, saude-da-mulher, vigilancia-em-saude, atencao-primaria-a-saude]
+temas: [saude-da-crianca-e-do-adolescente, saude-da-mulher, atencao-as-pessoas-em-situacao-de-violencia, vigilancia-em-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SVS/DIVEP/GVDANT/NEPAV"

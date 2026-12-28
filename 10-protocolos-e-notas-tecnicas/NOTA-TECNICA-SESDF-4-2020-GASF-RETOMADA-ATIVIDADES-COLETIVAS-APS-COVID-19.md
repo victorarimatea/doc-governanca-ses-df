@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-4-2020-GASF-RETOMADA-ATIVIDADES-COLETIVAS-
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/85026/SEI-GDF-48206190-Nota-Te%CC%81cnica.pdf"
 data_transcricao: "2026-12-16"
 versao_transcricao: "1.0"
-temas: [atencao-primaria-a-saude, doencas-infecciosas-e-transmissiveis]
+temas: [atencao-primaria-a-saude, doencas-infecciosas-e-transmissiveis, promocao-da-saude]
 subtemas: []
 esfera: distrital
 orgao_emissor: sesdf-unidade
