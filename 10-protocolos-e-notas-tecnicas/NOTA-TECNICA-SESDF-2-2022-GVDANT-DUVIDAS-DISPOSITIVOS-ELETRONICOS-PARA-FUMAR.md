@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-2-2022-GVDANT-DUVIDAS-DISPOSITIVOS-ELETRON
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/f5c9b5f7-da32-d00c-e21b-0fa88a81f3b7"
 data_transcricao: "2026-12-12"
 versao_transcricao: "1.0"
-temas: [doencas-cronicas-nao-transmissiveis, vigilancia-em-saude]
+temas: [doencas-cronicas-nao-transmissiveis, vigilancia-em-saude, promocao-da-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/SVS/DIVEP/GVDANT"

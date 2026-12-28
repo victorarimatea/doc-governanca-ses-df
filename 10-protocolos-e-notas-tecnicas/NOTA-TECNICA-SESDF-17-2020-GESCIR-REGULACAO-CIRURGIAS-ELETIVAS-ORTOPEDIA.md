@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-17-2020-GESCIR-REGULACAO-CIRURGIAS-ELETIVA
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/a522c890-c291-fb1b-14c6-5b36f5dbec37"
 data_transcricao: "2026-12-09"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-hospitalar]
+temas: [regulacao-do-acesso, atencao-hospitalar, ortopedia-traumatologia-e-reumatologia]
 subtemas: [acesso-cirurgico-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

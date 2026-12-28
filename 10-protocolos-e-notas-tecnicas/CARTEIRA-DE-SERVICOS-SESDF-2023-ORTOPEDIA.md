@@ -12,7 +12,7 @@ arquivo_original: "CARTEIRA-DE-SERVICOS-SESDF-2023-ORTOPEDIA.pdf"
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/59232908-e888-39cb-634d-16669bdea46c"
 data_transcricao: "2026-12-12"
 versao_transcricao: "1.0"
-temas: [carteira-de-servicos, regulacao-do-acesso, atencao-ambulatorial-especializada, atencao-hospitalar]
+temas: [carteira-de-servicos, ortopedia-traumatologia-e-reumatologia, regulacao-do-acesso, atencao-ambulatorial-especializada]
 subtemas: [acesso-ambulatorial-eletivo, acesso-cirurgico-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

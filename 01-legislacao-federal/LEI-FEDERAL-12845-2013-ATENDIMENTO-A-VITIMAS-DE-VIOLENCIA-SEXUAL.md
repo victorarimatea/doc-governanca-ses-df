@@ -12,7 +12,7 @@ arquivo_original: LEI-FEDERAL-12845-2013-ATENDIMENTO-A-VITIMAS-DE-VIOLENCIA-SEXU
 fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12845.htm
 data_transcricao: '2026-12-24'
 versao_transcricao: '1.0'
-temas: [saude-da-mulher, urgencia-e-emergencia, atencao-hospitalar, direitos-dos-usuarios-e-equidade]
+temas: [atencao-as-pessoas-em-situacao-de-violencia, saude-da-mulher, urgencia-e-emergencia, atencao-hospitalar]
 subtemas: []
 esfera: federal
 orgao_emissor: congresso-nacional

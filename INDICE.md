@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-26 (Onda 9: 40 leis federais da saúde pública na pasta 01)
-**Total de arquivos:** 896 (851 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-27 (revisão semanal: RDC ANVISA 986/2025, Portaria SES-DF 542/2025 e par IMDRF N88; Portarias SES-DF 117/2026, 252/2024 e 434/2024 na v1.1)
+**Total de arquivos:** 900 (855 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -146,7 +146,7 @@
 
 ---
 
-## 02-legislacao-distrital/ (56 documentos)
+## 02-legislacao-distrital/ (57 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
@@ -190,6 +190,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `PORTARIA-CONJUNTA-SESDF-FEPECS-2-2023-PRATICAS-CURRICULARES.md` | Portaria Conjunta SES/FEPECS 2/2023 — Atividades práticas curriculares obrigatórias na SES-DF | ~2047 |
 | `PORTARIA-SESDF-117-2026-PRESCRICAO-E-DISPENSACAO-FARMACIAS-AMBULATORIAIS.md` | Portaria SES-DF 117/2026 — Prescrição, fornecimento e dispensação de medicamentos, produtos para a saúde e alimentos nas farmácias ambulatoriais (prescrição consoante a REME-DF, requisitos e validade da receita); texto republicado no DODF nº 177/2026, do SINJ-DF; revoga a Portaria 250/2014 | ~636 |
 | `PORTARIA-SESDF-182-2026-COMITE-DISTRITAL-TUBERCULOSE.md` | Portaria SES-DF 182/2026 — Institui o Comitê Distrital de Controle da Tuberculose (texto da matéria do DODF nº 61/2026) | ~317 |
+| `PORTARIA-SESDF-542-2025-TELESSAUDE-SESDF.md` | Portaria SES-DF 542/2025 — Regulamenta a telessaúde no âmbito do DF (modalidades, implantação, direitos dos usuários, registro na RNDS, monitoramento, financiamento; Anexo I com o TCLE para teleatendimento; texto da matéria do DODF nº 237/2025) | ~264 |
 | `PORTARIA-SESDF-1357-2018-ATENCAO-HOSPITALAR.md` | Portaria SES-DF 1.357/2018 — Organização da Atenção Hospitalar na SES-DF | ~406 |
 | `PORTARIA-SESDF-1388-2018-POLITICA-DISTRITAL-DE-REGULACAO.md` | Portaria SES-DF 1.388/2018 — Política Distrital de Regulação | ~204 |
 | `PORTARIA-SESDF-269-2024-ALTERA-PORTARIA-1321-2018.md` | Portaria SES-DF 269/2024 — Inclui o Anexo VII (Determinações gerais) na Portaria 1.321/2018: proibição de bandeira de contingenciamento nas emergências gineco-obstétricas, atendimento no primeiro serviço procurado, transporte sanitário (DODF nº 107/2024) | ~124 |
@@ -280,7 +281,7 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 
 ---
 
-## 04-resolucoes-anvisa/ (21 documentos)
+## 04-resolucoes-anvisa/ (22 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -303,17 +304,20 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `RDC-ANVISA-917-2024-ATENCAO-DOMICILIAR.md` | RDC ANVISA 917/2024 — Funcionamento dos serviços de atenção domiciliar (SAD, PAD, recursos humanos, indicadores no anexo); revoga a RDC 11/2006 | ~329 |
 | `RDC-ANVISA-1002-2025-SERVICOS-ODONTOLOGICOS.md` | RDC ANVISA 1.002/2025 — Boas práticas de funcionamento dos serviços de assistência odontológica e dos laboratórios de prótese dentária (prazo de adequação até 11/12/2026) | ~1364 |
 | `RDC-ANVISA-978-2025-ANALISES-CLINICAS.md` | RDC ANVISA 978/2025 — Funcionamento dos serviços de Exames de Análises Clínicas (EAC), texto compilado da AnvisaLegis com as RDC 986/2025 e 1.043/2026; revoga a RDC 786/2023 | ~1210 |
+| `RDC-ANVISA-986-2025-ALTERA-RDC-978-2025.md` | RDC ANVISA 986/2025 — Altera a RDC 978/2025 (definições do art. 5º, coleta por punção capilar e em cavidade oral, laboratório de apoio no exterior, EAC itinerante, doenças de notificação compulsória) | ~189 |
 | `RDC-ANVISA-1043-2026-ALTERA-RDC-978-2025.md` | RDC ANVISA 1.043/2026 — Altera a RDC 978/2025 (EAC itinerante, supervisão do pessoal técnico; texto republicado em 15/10/2026) | ~165 |
 | `RDC-ANVISA-503-2021-TERAPIA-NUTRICIONAL-ENTERAL.md` | RDC ANVISA 503/2021 — Requisitos mínimos para a Terapia de Nutrição Enteral (EMTN, BPPNE, BPANE; roteiros de inspeção e informe cadastral nos anexos; texto republicado); revoga a RDC 63/2000 | ~1807 |
 
 ---
 
-## 05-referencias-internacionais/ (14 documentos bilíngues EN+PT)
+## 05-referencias-internacionais/ (16 documentos bilíngues EN+PT)
 
 | Arquivo | Documento |
 |---|---|
 | `IMDRF-SAMD-PCCP-2026-EN.md` | IMDRF/SaMD WG/N90 FINAL:2026 — Essential Principles and Content of Predetermined Change Control Plans — Original EN |
 | `IMDRF-SAMD-PCCP-2026-PT.md` | IMDRF N90 — Princípios Essenciais e Conteúdo dos Planos Predeterminados de Controle de Mudanças (PCCP) — Tradução PT-BR |
+| `IMDRF-AIML-GMLP-2025-EN.md` | IMDRF/AIML WG/N88 FINAL:2025 — Good machine learning practice for medical device development: Guiding principles — Original EN |
+| `IMDRF-AIML-GMLP-2025-PT.md` | IMDRF N88 — Boas práticas de aprendizado de máquina para o desenvolvimento de dispositivos médicos: princípios orientadores (GMLP) — Tradução PT-BR |
 | `IMDRF-SAMD-KEY-DEFINITIONS-2013-EN.md` | IMDRF SaMD Key Definitions 2013 — Original EN |
 | `IMDRF-SAMD-KEY-DEFINITIONS-2013-PT.md` | IMDRF SaMD Key Definitions 2013 — Tradução PT-BR |
 | `IMDRF-SAMD-RISK-CATEGORIZATION-2014-EN.md` | IMDRF SaMD Risk Categorization 2014 — Original EN |

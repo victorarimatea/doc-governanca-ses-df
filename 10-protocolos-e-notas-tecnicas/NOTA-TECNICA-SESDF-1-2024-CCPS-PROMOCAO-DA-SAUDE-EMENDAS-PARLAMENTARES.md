@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-1-2024-CCPS-PROMOCAO-DA-SAUDE-EMENDAS-PARL
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/686414a4-537e-0e8a-b668-ea4cc1dc20b2"
 data_transcricao: "2026-12-12"
 versao_transcricao: "1.0"
-temas: [contratualizacao-e-parcerias, financiamento-e-descentralizacao, planejamento-em-saude]
+temas: [promocao-da-saude, contratualizacao-e-parcerias, financiamento-e-descentralizacao, planejamento-em-saude]
 esfera: distrital
 orgao_emissor: sesdf-unidade
 unidade_emissora: "SES/GAB/CCPS"

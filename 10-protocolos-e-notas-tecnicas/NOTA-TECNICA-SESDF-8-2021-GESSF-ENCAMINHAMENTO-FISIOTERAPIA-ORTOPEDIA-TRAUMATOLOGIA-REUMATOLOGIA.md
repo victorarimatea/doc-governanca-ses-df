@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-8-2021-GESSF-ENCAMINHAMENTO-FISIOTERAPIA-O
 fonte_externa: "https://www.saude.df.gov.br/documents/37101/4fbd787c-fba2-3777-e683-38bef94ef6c2"
 data_transcricao: "2026-12-09"
 versao_transcricao: "1.0"
-temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, reabilitacao-e-fisioterapia]
+temas: [regulacao-do-acesso, atencao-ambulatorial-especializada, reabilitacao-e-fisioterapia, ortopedia-traumatologia-e-reumatologia]
 subtemas: [acesso-ambulatorial-eletivo]
 esfera: distrital
 orgao_emissor: sesdf-unidade

@@ -28,7 +28,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Lei nº 9.782/1999", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "RDC nº 585/2021 (Regimento Interno da Anvisa)", alvo: null, dispositivo: null}
   - {tipo: revoga, referencia: "RDC nº 786/2023", alvo: null, dispositivo: null}
-  - {tipo: alterada-por, referencia: "RDC nº 986/2025", alvo: null, dispositivo: "art. 5º, XXXV a XLIII e XLVI; art. 10, I; art. 22, I; art. 23, § 1º; art. 38, II; art. 39; art. 51, I; art. 52; art. 67"}
+  - {tipo: alterada-por, referencia: "RDC nº 986/2025", alvo: "RDC-ANVISA-986-2025-ALTERA-RDC-978-2025", dispositivo: "art. 5º, XXXV a XLIII e XLVI; art. 10, I; art. 22, I; art. 23, § 1º; art. 38, II; art. 39; art. 51, I; art. 52; art. 67"}
   - {tipo: alterada-por, referencia: "RDC nº 1.043/2026", alvo: "RDC-ANVISA-1043-2026-ALTERA-RDC-978-2025", dispositivo: "art. 5º, XLIV, XLV e XLV-A; art. 25 e parágrafo único; art. 43; art. 44, parágrafo único; art. 50; art. 51, §§ 1º a 3º; art. 53, parágrafo único; art. 122, §§ 4º a 6º"}
 publicacao_oficial:
   publicado: true
@@ -61,7 +61,7 @@ acesso: publico
 - **Publicação:** as linhas "PUB D.O.U., …" (e "REP., …", quando há) ao fim do texto ficaram no corpo e dão a data de publicação.
 - **Método:** transcrição do código HTML (página em Windows-1252, texto normalizado em NFC), com o extrator `revisoes/revisao-2026-12-20/extratores/anvisa_md.py`; CAPÍTULO com `####`, Seção com `#####`, Subseção com `######` e ANEXO com `###`, reunidos ao nome por travessão (D11); sem marcadores de página.
 - **Situação na AnvisaLegis em 20/12/2026:** "Vigente com Alterações". Não há texto em `seqAto=002` ("Este ato está sendo processado").
-- **Texto compilado:** a página traz a redação atual, com as notas "(Redação dada pela …)", "(Incluído pela …)" e "(Revogado pela …)" ao fim de cada dispositivo: 18 da RDC nº 986, de 15/08/2025, e 19 da RDC nº 1.043, de 01/10/2026 (republicada no DOU nº 195, de 15/10/2026). A redação anterior não aparece riscada na página: fica atrás dos 29 links "Redações Anteriores", que abrem outra janela e foram retirados (§HTML, item 8). Por isso não há texto riscado nesta transcrição. A RDC nº 1.043/2026 está transcrita à parte (`RDC-ANVISA-1043-2026-ALTERA-RDC-978-2025.md`); a RDC nº 986/2025 não está no acervo e não entrou nesta revisão (o texto compilado já a incorpora).
+- **Texto compilado:** a página traz a redação atual, com as notas "(Redação dada pela …)", "(Incluído pela …)" e "(Revogado pela …)" ao fim de cada dispositivo: 18 da RDC nº 986, de 15/08/2025, e 19 da RDC nº 1.043, de 01/10/2026 (republicada no DOU nº 195, de 15/10/2026). A redação anterior não aparece riscada na página: fica atrás dos 29 links "Redações Anteriores", que abrem outra janela e foram retirados (§HTML, item 8). Por isso não há texto riscado nesta transcrição. A RDC nº 1.043/2026 está transcrita à parte (`RDC-ANVISA-1043-2026-ALTERA-RDC-978-2025.md`); a RDC nº 986/2025 não estava no acervo nesta revisão (o texto compilado já a incorpora) e foi transcrita à parte em 27/12/2026 (`RDC-ANVISA-986-2025-ALTERA-RDC-978-2025.md`).
 - **Grafia e estrutura do original preservadas:** no Capítulo II, a divisão do Serviço Tipo III aparece como "Subseção IV — Do Serviço Tipo III" (com as Subseções I a III dentro dela), e a seção seguinte é a "Seção V — Do Serviço de EAC Itinerante", sem Seção IV; "Seção III — Fase Pós-Analítica" sem o "Da" das demais.
 - **Assinatura:** "RÔMISON RODRIGUES MOTA / Diretor-Presidente / Substituto", em três linhas, como na página.
 - **Dados pessoais:** nenhum.

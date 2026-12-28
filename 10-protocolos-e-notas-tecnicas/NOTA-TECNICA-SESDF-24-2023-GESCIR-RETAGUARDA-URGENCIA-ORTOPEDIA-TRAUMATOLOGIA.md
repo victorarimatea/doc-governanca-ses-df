@@ -12,7 +12,7 @@ arquivo_original: "NOTA-TECNICA-SESDF-24-2023-GESCIR-RETAGUARDA-URGENCIA-ORTOPED
 fonte_externa: "https://www.saude.df.gov.br/documents/d/saude/nota-tecnica-n-24-2023-ses-sais-cates-duaec-gescir-criterios-que-regulamentam-o-fluxo-de-retaguarda-aos-atendimentos-de-urgencia-e-emergencia-em-1-pdf"
 data_transcricao: "2026-12-01"
 versao_transcricao: "1.0"
-temas: [urgencia-e-emergencia, transferencias-e-capacidade, regulacao-do-acesso]
+temas: [urgencia-e-emergencia, transferencias-e-capacidade, regulacao-do-acesso, ortopedia-traumatologia-e-reumatologia]
 subtemas: [acesso-em-urgencia-e-internacao]
 esfera: distrital
 orgao_emissor: sesdf-unidade

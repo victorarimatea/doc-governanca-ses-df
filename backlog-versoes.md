@@ -2,6 +2,47 @@
 
 ---
 
+## v1.93.0 — 2026-12-27
+
+**Tipo de alteração:** Revisão semanal (Trilha M, M-02 e M-03) — quatro transcrições da Onda 7, três portarias da SES-DF conferidas pela lista de palavras da matéria do DODF e taxonomia v2.5
+**Autorizado por:** `AUTONOMIA.md` §1 (transcrição nova com conferência palavra a palavra; revisão de vigência; correção de metadados e controles; classificação nos temas existentes); itens R7-20-PORTARIA-542, R7-21-RDC-986, ONDA8-APROVACAO, TEMAS-ONDA6-L9, L10 e L11 (aprovados pelo Victor em 21/12/2026) e ONDA7-PDFS (PDF salvo pelo Victor); CLASSIF-ONDA6-L11 e VIG-ONDA6-L13 por prazo vencido (`AUTONOMIA.md` §4)
+**Status:** ativo
+**Exposição de motivos:** quinta execução da tarefa agendada. O computador do Victor respondeu sem pasta conectada à tarefa; o navegador do app abriu o portal do DODF, e a AnvisaLegis abriu da nuvem. Nenhuma "próxima revisão" do `REVISAO-CONTROLE.md` venceu; o lote juntou os itens aprovados ainda não transcritos da Onda 7 (R7-11, R7-20 e R7-21) e as portarias da SES-DF transcritas do SINJ-DF pela skill v1.4 a v1.6 que esperavam o "próximo ciclo M-03". Relatório em `revisoes/REVISAO-2026-12-27.md`.
+
+### Alterações
+- Novas (v1.0, skill v1.22): RDC ANVISA nº 986/2025 (R7-21; AnvisaLegis, "Alterador"; 890 palavras), par IMDRF/AIML WG/N88 FINAL:2025 (R7-11; EN com 2.097 palavras do PDF, nenhuma faltando; PT em 58 blocos), Portaria SES-DF nº 542/2025 (R7-20; matéria do DODF nº 237/2025, texto copiado do navegador e conferido por SHA-256; 1.656 palavras). Pastas: 02 com 57, 04 com 22, 05 com 16 documentos.
+- Portaria SES-DF nº 117/2026 → v1.1: a matéria republicada (DODF nº 177/2026) tem uma linha de 23 sublinhados antes da nota de republicação que a página do SINJ-DF não mostrava; acrescentada. Vigência conferida.
+- Portaria SES-DF nº 252/2024 → v1.1: tabelas FF e CE da página 15, achatadas em texto com células coladas, refeitas pela grade da matéria do DODF; ligaduras "ﬁ" desfeitas (2) e a nota "Legendas de 3 horas…" unida (5 tabelas), pela ETAPA 2. Vigência conferida.
+- Portaria SES-DF nº 434/2024 → v1.1, só vigência (lista de palavras igual à da matéria).
+- `vigencia.inicio` preenchido nas três portarias (data de publicação).
+- RDC ANVISA nº 978/2025: `alvo` da relação `alterada-por` com a RDC 986/2025 preenchido; Observações atualizadas (só metadados, versão mantida).
+- NT 8/2020 GESTI: situação de vigência `vigente` → `nao-verificada` (CLASSIF-ONDA6-L11), versão mantida.
+- Taxonomia v2.5 (`taxonomia-temas.yml` e `TAXONOMIA.md`): B32 Atenção às pessoas em situação de violência, B33 Promoção da saúde, B34 Ortopedia, traumatologia e reumatologia; revisão da classificação em 18 documentos (só a linha `temas`); propostas aprovadas tiradas de "Propostas em aberto"; distribuição recontada sobre 855 documentos.
+- `ROADMAP-ACERVO.md` v1.30: R7-11 transcrita; R7-20 e R7-21 incluídas e transcritas; Onda 8 aprovada (14 itens); M-02, M-03 e P-24 atualizados.
+- PDFs na `00-entrada` (Google Drive, pelo conector): `RDC-ANVISA-986-2025-ALTERA-RDC-978-2025.pdf`, `PORTARIA-SESDF-542-2025-TELESSAUDE-SESDF.pdf` e `IMDRF-AIML-GMLP-2025.pdf` (cópia idêntica, com o nome-base do par).
+- Controles: `INDICE.md` (855 documentos), `README.md`, `REVISAO-CONTROLE.md` v1.5 (856 linhas, com a nota comparativa).
+- Rastro em `revisoes/revisao-2026-12-27/extratores/` (montagem da RDC 986, extrator e conferência do IMDRF N88, texto da matéria da Portaria 542, assinatura de palavras para o DODF, versão 1.1 das portarias, reclassificação da v2.5).
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência palavra a palavra registrada nas Observações das quatro transcrições novas e das três versões 1.1.
+2. YAML lido sem erro nos 856 arquivos com front matter (855 documentos e a nota comparativa); `temas` e `subtemas` só da taxonomia v2.5; esfera, espécie, natureza, situação, acesso e órgão emissor dentro dos valores controlados; todo `alvo` de `relacoes` aponta para documento existente ou é `null`. `ferramentas/onda6_consolidar.py --auditar` nos nove arquivos com corpo novo ou alterado: sem erro nem aviso (o primeiro passe achou na 252/2024 as ligaduras e a nota partida, corrigidas na v1.1).
+3. Totais: 855 documentos na soma das pastas do `INDICE.md`, igual à contagem dos arquivos; 856 linhas no `REVISAO-CONTROLE.md` (com a nota comparativa); `ferramentas/hierarquia.py`: 856.
+4. Nenhum arquivo apagado (`git diff --diff-filter=D` vazio); `ferramentas/reintegrar.py --verificar-todos`: 7 documentos divididos reintegrados com SHA-256 conferido.
+5. Esta entrada.
+
+### Lições
+- A busca exata do DODF abre direto por `/dodf/materia/busca?termo=`, sem o formulário.
+- O total de palavras não basta para comparar o SINJ-DF com o DODF: na 252/2024, 7 palavras em 4.270 escondiam duas tabelas achatadas. A lista de palavras, com o hash calculado dos dois lados e a comparação por balde de primeira letra, acha a diferença sem copiar o texto do navegador.
+- A matéria do DODF pode trazer as ligaduras do PDF de origem ("ﬁ"); a normalização da ETAPA 2 vale também para ela.
+- Documentos do Word com chamadas de nota em sobrescrito pedem conferência que separe os dígitos colados à palavra.
+
+### Pendências
+- Ajustes da skill propostos no item SKILL-1-23 (reservado).
+- Pasta do computador ainda não conectada à tarefa (ação PASTA-REVISAO-SEMANAL, reservada).
+- Para a próxima revisão: Portaria 473/2023 (outro caminho de busca no DODF), 321/2023, 55/2024, Portaria Conjunta SES/FEPECS 2/2023, Ordem de Serviço Conjunta 1/2021; R7-12 e R7-13 (Saúde Legis/DOU pelo navegador); pares IMDRF N10 e N12 e EU AI Act (M-02); NT 3/2023 GEQUALI em 15/01/2027; NT 21/2023 GESCIR (erro e aviso do `onda6_consolidar.py --auditar` que já existiam no `main`: rastro do lote nas Observações e um possível parágrafo partido); Onda 8 depois da Onda 6.
+
+---
+
 ## v1.92.0 — 2026-12-26
 
 **Tipo de alteração:** Transcrição — Onda 9, terceira noite (26/12/2026): 40 leis federais da saúde pública na pasta 01

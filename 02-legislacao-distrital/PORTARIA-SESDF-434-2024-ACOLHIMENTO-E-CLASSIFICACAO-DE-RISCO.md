@@ -7,11 +7,11 @@ autor: "Secretária de Estado de Saúde do Distrito Federal"
 data_criacao: "2024-09-17"
 data_publicacao: "2024-09-19"
 idioma: "Português (Brasil)"
-status_documental: "Vigente (texto do DODF nº 180, de 19/09/2024, igual ao da página da norma no SINJ-DF salva em 08/11/2026, sem alterações anotadas); o art. 9º revoga a Portaria SES-DF nº 55/2024"
+status_documental: "Vigente (texto do DODF nº 180, de 19/09/2024, igual ao da página da norma no SINJ-DF salva em 08/11/2026, sem alterações anotadas). Busca exata no portal do Diário Oficial do DF em 27/12/2026: nenhum ato que a altere ou revogue; o art. 9º revoga a Portaria SES-DF nº 55/2024"
 arquivo_original: "diarios-oficiais/DODF-GDF-180-2024-INTEGRA-2024-09-19.pdf"
 fonte_externa: "https://www.sinj.df.gov.br/sinj/Norma/596fdf37b2f14d78b103f5bc7216d993/Portaria_434_17_09_2024.html"
 data_transcricao: "2026-11-08"
-versao_transcricao: "1.0"
+versao_transcricao: "1.1"
 temas: [classificacao-de-risco, urgencia-e-emergencia]
 esfera: distrital
 orgao_emissor: sesdf-gabinete
@@ -19,10 +19,10 @@ especie: portaria
 natureza: normativa
 vigencia:
   situacao: vigente
-  inicio: null
+  inicio: "2024-09-19"
   fim: null
-  verificada_em: "2026-11-08"
-  fonte_verificacao: "Página da norma no SINJ-DF"
+  verificada_em: "2026-12-27"
+  fonte_verificacao: "Portal do Diário Oficial do DF (matéria da norma e busca exata por atos posteriores que a citam), 27/12/2026"
 relacoes:
   - {tipo: revoga, referencia: "Portaria SES-DF nº 55/2024", alvo: "PORTARIA-SESDF-55-2024-ACOLHIMENTO-E-CLASSIFICACAO-DE-RISCO", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 105"}
@@ -51,7 +51,7 @@ acesso: publico
 | Número de Páginas | 1 (trecho da página 5 de um fac-símile de 49 páginas) |
 | Nome do Arquivo Original | diarios-oficiais/DODF-GDF-180-2024-INTEGRA-2024-09-19.pdf |
 | Link Externo de Acesso | https://www.sinj.df.gov.br/sinj/Norma/596fdf37b2f14d78b103f5bc7216d993/Portaria_434_17_09_2024.html |
-| Versão da Transcrição | 1.0 |
+| Versão da Transcrição | 1.1 |
 
 ---
 
@@ -65,6 +65,7 @@ acesso: publico
 - **Hifenização:** nenhuma palavra dividida em fim de linha no trecho da portaria.
 - **Assinatura:** a portaria não traz local e data no fecho, só o nome da signatária, no DODF e no SINJ-DF.
 - **Ementa e art. 9º:** a ementa diz "Altera a Portaria nº 55, de 09 de fevereiro de 2024"; o art. 9º revoga a mesma portaria. A página da Portaria nº 55/2024 no SINJ-DF a mostra inteira tachada, com a nota "(Revogado(a) pelo(a) Portaria 434 de 17/09/2024)".
+- **Conferência de vigência e de texto (versão 1.1, 27/12/2026):** `vigencia.inicio` preenchido com a data de publicação (art. 10). Busca exata no portal do Diário Oficial do DF por "Portaria nº 434, de 17 de setembro de 2024" e "Portaria nº 434/2024": a matéria da própria portaria (https://dodf.df.gov.br/dodf/materia/visualizar?co_data=429188&p=portaria-n-434-de-17-de-setembro-de-2024; DODF nº 180, de 19/09/2024), oito ordens de serviço de 2025 que a citam e atos de outros órgãos com o mesmo número (SEJUS, Defensoria Pública e designação de tutoria da SES-DF de 2026); nenhum ato que a altere ou revogue. Comparação palavra a palavra (§SINJ, regra 8-A) da matéria, lida no navegador do aplicativo Claude no computador do Victor, com esta transcrição: 878 palavras dos dois lados, a mesma lista de palavras (SHA-256 da lista ordenada `dc2744dacfb87842…`).
 
 ---
 
