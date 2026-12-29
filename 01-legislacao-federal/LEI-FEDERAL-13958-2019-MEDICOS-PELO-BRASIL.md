@@ -35,11 +35,11 @@ relacoes:
     dispositivo: "arts. 6º e 7º"
   - tipo: alterada-por
     referencia: "Lei nº 14.621/2023"
-    alvo: null
+    alvo: "LEI-FEDERAL-14621-2023-FORMACAO-DE-ESPECIALISTAS-MAIS-MEDICOS"
     dispositivo: "ementa; arts. 1º, 4º, 6º a 11, 13, 14, 16 a 18, 20 a 25, 28-A e 31; títulos do Capítulo III e das Seções II a IV"
   - tipo: revogada-por
     referencia: "Lei nº 14.621/2023"
-    alvo: null
+    alvo: "LEI-FEDERAL-14621-2023-FORMACAO-DE-ESPECIALISTAS-MAIS-MEDICOS"
     dispositivo: "art. 31, I e II, §§ 1º e 4º"
   - tipo: alterada-por
     referencia: "Lei nº 15.233/2025"

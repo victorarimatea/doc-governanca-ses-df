@@ -31,7 +31,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 78.992/1976", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 6.368/1976", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 7.498/1986", alvo: "LEI-FEDERAL-7498-1986-EXERCICIO-DA-ENFERMAGEM", dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.078/1990", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 8.078/1990", alvo: "LEI-FEDERAL-8078-1990-CODIGO-DE-DEFESA-DO-CONSUMIDOR", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 8.080/1990", alvo: "LEI-FEDERAL-8080-1990-LEI-ORGANICA-DA-SAUDE", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Portaria SVS/MS nº 344/1998", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 9.787/1999", alvo: "LEI-FEDERAL-9787-1999-MEDICAMENTOS-GENERICOS", dispositivo: null}

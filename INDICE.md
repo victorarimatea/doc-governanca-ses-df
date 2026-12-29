@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-27 (revisão semanal: RDC ANVISA 986/2025, Portaria SES-DF 542/2025 e par IMDRF N88; Portarias SES-DF 117/2026, 252/2024 e 434/2024 na v1.1)
-**Total de arquivos:** 900 (855 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-28 (Onda 9: 40 leis federais da saúde pública na pasta 01)
+**Total de arquivos:** 940 (895 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 01-legislacao-federal/ (116 documentos)
+## 01-legislacao-federal/ (156 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -143,6 +143,46 @@
 | `LEI-FEDERAL-8662-1993-PROFISSAO-DE-ASSISTENTE-SOCIAL.md` | Lei 8.662/1993 — Profissão de assistente social | ~278 |
 | `LEI-FEDERAL-8856-1994-JORNADA-DE-FISIOTERAPEUTAS-E-TERAPEUTAS-OCUPACIONAIS.md` | Lei 8.856/1994 — Jornada de trabalho de fisioterapeutas e terapeutas ocupacionais | ~106 |
 | `LEI-FEDERAL-9313-1996-DISTRIBUICAO-GRATUITA-DE-ANTIRRETROVIRAIS.md` | Lei 9.313/1996 — Distribuição gratuita de antirretrovirais (HIV/AIDS) | ~112 |
+| `LEI-FEDERAL-10048-2000-PRIORIDADE-DE-ATENDIMENTO.md` | Lei 10.048/2000 — Prioridade de atendimento | ~180 |
+| `LEI-FEDERAL-10098-2000-ACESSIBILIDADE.md` | Lei 10.098/2000 — Acessibilidade das pessoas com deficiência ou com mobilidade reduzida | ~295 |
+| `LEI-FEDERAL-10289-2001-CONTROLE-DO-CANCER-DE-PROSTATA.md` | Lei 10.289/2001 — Programa Nacional de Controle do Câncer de Próstata | ~130 |
+| `LEI-FEDERAL-10651-2003-CONTROLE-DO-USO-DA-TALIDOMIDA.md` | Lei 10.651/2003 — Controle do uso da talidomida | ~124 |
+| `LEI-FEDERAL-11104-2005-BRINQUEDOTECAS-NAS-UNIDADES-PEDIATRICAS.md` | Lei 11.104/2005 — Brinquedotecas nas unidades pediátricas com internação | ~110 |
+| `LEI-FEDERAL-11105-2005-LEI-DE-BIOSSEGURANCA.md` | Lei 11.105/2005 — Lei de Biossegurança (OGM, células-tronco embrionárias, CNBS, CTNBio e Política Nacional de Biossegurança) | ~639 |
+| `LEI-FEDERAL-11107-2005-CONSORCIOS-PUBLICOS.md` | Lei 11.107/2005 — Normas gerais de contratação de consórcios públicos | ~385 |
+| `LEI-FEDERAL-11903-2009-RASTREAMENTO-DE-MEDICAMENTOS.md` | Lei 11.903/2009 — Sistema Nacional de Controle de Medicamentos (rastreamento, identificação das embalagens e bula digital) | ~255 |
+| `LEI-FEDERAL-12846-2013-LEI-ANTICORRUPCAO.md` | Lei 12.846/2013 — Lei Anticorrupção: responsabilização administrativa e civil de pessoas jurídicas por atos contra a administração pública | ~451 |
+| `LEI-FEDERAL-12984-2014-CRIME-DE-DISCRIMINACAO-DE-PESSOAS-COM-HIV.md` | Lei 12.984/2014 — Crime de discriminação de pessoas com HIV e doentes de aids | ~119 |
+| `LEI-FEDERAL-13239-2015-CIRURGIA-REPARADORA-VIOLENCIA-CONTRA-A-MULHER.md` | Lei 13.239/2015 — Cirurgia plástica reparadora de sequelas de violência contra a mulher no SUS | ~133 |
+| `LEI-FEDERAL-13454-2017-ANOREXIGENOS-SOB-PRESCRICAO.md` | Lei 13.454/2017 — Anorexígenos sibutramina, anfepramona, femproporex e mazindol sob prescrição médica (modelo B2) | ~101 |
+| `LEI-FEDERAL-13479-2017-PRO-SANTAS-CASAS.md` | Lei 13.479/2017 — Pró-Santas Casas: financiamento preferencial às instituições filantrópicas e sem fins lucrativos do SUS | ~172 |
+| `LEI-FEDERAL-13650-2018-CEBAS-SAUDE.md` | Lei 13.650/2018 — Certificação das entidades beneficentes de assistência social na área de saúde (CEBAS saúde) | ~140 |
+| `LEI-FEDERAL-13979-2020-MEDIDAS-DE-ENFRENTAMENTO-DA-COVID-19.md` | Lei 13.979/2020 — Medidas de enfrentamento da emergência de saúde pública da COVID-19 | ~682 |
+| `LEI-FEDERAL-14124-2021-AQUISICAO-DE-VACINAS-CONTRA-A-COVID-19.md` | Lei 14.124/2021 — Aquisição de vacinas contra a COVID-19 (exaurida) | ~361 |
+| `LEI-FEDERAL-14198-2021-VIDEOCHAMADAS-DE-PACIENTES-INTERNADOS.md` | Lei 14.198/2021 — Videochamadas entre pacientes internados impossibilitados de receber visitas e seus familiares | ~120 |
+| `LEI-FEDERAL-14214-2021-SAUDE-MENSTRUAL.md` | Lei 14.214/2021 — Programa de Proteção e Promoção da Saúde Menstrual | ~226 |
+| `LEI-FEDERAL-14334-2022-IMPENHORABILIDADE-DE-BENS-DE-HOSPITAIS-FILANTROPICOS.md` | Lei 14.334/2022 — Impenhorabilidade de bens de hospitais filantrópicos e Santas Casas de Misericórdia | ~123 |
+| `LEI-FEDERAL-14344-2022-LEI-HENRY-BOREL.md` | Lei 14.344/2022 — Lei Henry Borel (prevenção e enfrentamento da violência doméstica e familiar contra a criança e o adolescente) | ~523 |
+| `LEI-FEDERAL-14534-2023-CPF-COMO-NUMERO-UNICO.md` | Lei 14.534/2023 — CPF como número único e suficiente de identificação do cidadão nos bancos de dados de serviços públicos | ~216 |
+| `LEI-FEDERAL-14621-2023-FORMACAO-DE-ESPECIALISTAS-MAIS-MEDICOS.md` | Lei 14.621/2023 — Estratégia Nacional de Formação de Especialistas para a Saúde (Mais Médicos), Revalida e transformação da Adaps em AGSUS | ~527 |
+| `LEI-FEDERAL-14705-2023-FIBROMIALGIA.md` | Lei 14.705/2023 — Atendimento no SUS a pessoas com fibromialgia, fadiga crônica e síndrome complexa de dor regional | ~147 |
+| `LEI-FEDERAL-14785-2023-AGROTOXICOS.md` | Lei 14.785/2023 — Agrotóxicos e produtos de controle ambiental (registro, controle, inspeção e fiscalização) | ~1154 |
+| `LEI-FEDERAL-15094-2025-TRIAGEM-DE-FIBRODISPLASIA-OSSIFICANTE.md` | Lei 15.094/2025 — Exame clínico para Fibrodisplasia Ossificante Progressiva (FOP) na triagem neonatal | ~108 |
+| `LEI-FEDERAL-15116-2025-RECONSTRUCAO-DENTARIA-PARA-MULHERES-VITIMAS-DE-VIOLENCIA.md` | Lei 15.116/2025 — Programa de Reconstrução Dentária para Mulheres Vítimas de Violência Doméstica | ~119 |
+| `LEI-FEDERAL-15133-2025-CIRURGIA-DE-LABIO-LEPORINO-FENDA-PALATINA.md` | Lei 15.133/2025 — Cirurgia reconstrutiva de lábio leporino e fenda palatina no SUS | ~118 |
+| `LEI-FEDERAL-15138-2025-POLITICA-NACIONAL-SOBRE-DOENCAS-INFLAMATORIAS-INTESTINAIS.md` | Lei 15.138/2025 — Política Nacional de Assistência, Conscientização e Orientação sobre as Doenças Inflamatórias Intestinais (Doença de Crohn e Retocolite Ulcerativa) e campanha Maio Roxo | ~146 |
+| `LEI-FEDERAL-15198-2025-ENFRENTAMENTO-DO-PARTO-PREMATURO.md` | Lei 15.198/2025 — Enfrentamento do parto prematuro, Novembro Roxo e Dia Nacional da Prematuridade | ~168 |
+| `LEI-FEDERAL-15422-2026-DOR-CRONICA.md` | Lei 15.422/2026 — Diretrizes para a saúde das pessoas com dor crônica e Dia Nacional de Conscientização e Enfrentamento da Dor Crônica | ~108 |
+| `LEI-FEDERAL-15527-2026-EXAME-NACIONAL-DE-AVALIACAO-DA-FORMACAO-MEDICA.md` | Lei 15.527/2026 — Exame Nacional de Avaliação da Formação Médica (Enamed) | ~354 |
+| `LEI-FEDERAL-5027-1966-CODIGO-SANITARIO-DO-DISTRITO-FEDERAL.md` | Lei 5.027/1966 — Código Sanitário do Distrito Federal (lei federal de 1966) | ~444 |
+| `LEI-FEDERAL-6150-1974-IODACAO-DO-SAL.md` | Lei 6.150/1974 — Iodação obrigatória do sal destinado ao consumo humano | ~121 |
+| `LEI-FEDERAL-7649-1988-DOADORES-DE-SANGUE.md` | Lei 7.649/1988 — Cadastramento de doadores de sangue e exames laboratoriais no sangue coletado | ~132 |
+| `LEI-FEDERAL-7853-1989-APOIO-AS-PESSOAS-COM-DEFICIENCIA.md` | Lei 7.853/1989 — Apoio às pessoas com deficiência, Corde e tutela jurisdicional | ~379 |
+| `LEI-FEDERAL-8078-1990-CODIGO-DE-DEFESA-DO-CONSUMIDOR.md` | Lei 8.078/1990 — Código de Defesa do Consumidor | ~1318 |
+| `LEI-FEDERAL-8429-1992-IMPROBIDADE-ADMINISTRATIVA.md` | Lei 8.429/1992 — Improbidade administrativa | ~817 |
+| `LEI-FEDERAL-8501-1992-CADAVER-NAO-RECLAMADO-PARA-ESTUDO.md` | Lei 8.501/1992 — Cadáver não reclamado para estudo e pesquisa | ~138 |
+| `LEI-FEDERAL-9010-1995-TERMINOLOGIA-OFICIAL-DA-HANSENIASE.md` | Lei 9.010/1995 — Terminologia oficial relativa à hanseníase | ~143 |
+| `LEI-FEDERAL-9797-1999-CIRURGIA-PLASTICA-REPARADORA-DA-MAMA-NO-SUS.md` | Lei 9.797/1999 — Cirurgia plástica reconstrutiva da mama no SUS | ~150 |
 
 ---
 

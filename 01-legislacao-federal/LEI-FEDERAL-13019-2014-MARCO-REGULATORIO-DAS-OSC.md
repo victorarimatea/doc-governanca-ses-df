@@ -27,7 +27,7 @@ vigencia:
 relacoes:
   - tipo: altera
     referencia: "Lei nº 8.429/1992 (Lei de Improbidade Administrativa)"
-    alvo: null
+    alvo: "LEI-FEDERAL-8429-1992-IMPROBIDADE-ADMINISTRATIVA"
     dispositivo: "art. 10, VIII e XVI a XXI; art. 11, VIII; art. 23, III"
   - tipo: altera
     referencia: "Lei nº 9.790/1999 (OSCIP)"

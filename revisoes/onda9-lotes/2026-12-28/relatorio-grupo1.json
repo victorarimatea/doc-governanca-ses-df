@@ -1,0 +1,278 @@
+[
+ {
+  "id": "R9-127",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11104-2005-BRINQUEDOTECAS-NAS-UNIDADES-PEDIATRICAS.md",
+  "titulo_curto": "Lei 11.104/2005 — Brinquedotecas nas unidades pediátricas com internação",
+  "linhas": 110,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "atencao-hospitalar"
+  ],
+  "pdf_bytes": 17591,
+  "pdf_sha256": "193397f0b4462536f58012742799d0753b8bb76f769169cf92076072966fc96d",
+  "html_sha256": "82ddd41047d9a2de9cd38c983176226f795fc296471b96a7a73c71d7e9d85c3e",
+  "baixado_em": "2026-12-28 23:23",
+  "palavras_pdf": 208,
+  "palavras_md": 208,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada (redação original)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas, separadas por <br> na página, postas em parágrafos próprios; sem mudança de palavra.",
+   "Página sem riscado (nem <strike> nem text-decoration: line-through), sem ordinal riscado e sem brasão; quadro de topo retirado e citado nas Observações.",
+   "Relações: nenhuma expressa (a remissão às penalidades da Lei 6.437/1977 não é alteração, revogação nem regulamentação); relacoes: []."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-120",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15133-2025-CIRURGIA-DE-LABIO-LEPORINO-FENDA-PALATINA.md",
+  "titulo_curto": "Lei 15.133/2025 — Cirurgia reconstrutiva de lábio leporino e fenda palatina no SUS",
+  "linhas": 118,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "cuidado-perioperatorio"
+  ],
+  "pdf_bytes": 24442,
+  "pdf_sha256": "fb213e7c4f200f3435af5a8661a25f4fc65f42fd749689e0febdfea5f65c9473",
+  "html_sha256": "695a1b7057ec447b258856ed4f1fb0d4972360ddbd249275f24ee519e07d17d8",
+  "baixado_em": "2026-12-28 23:24",
+  "palavras_pdf": 314,
+  "palavras_md": 314,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada (redação original)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas, separadas por <br> na página, postas em parágrafos próprios.",
+   "Brasão Brastra.gif (alt \"Brastra.gif (4376 bytes)\") e quadro de topo retirados e citados nas Observações; asterisco final da página mantido no corpo.",
+   "Relações: nenhuma expressa; relacoes: []."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-117",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-8501-1992-CADAVER-NAO-RECLAMADO-PARA-ESTUDO.md",
+  "titulo_curto": "Lei 8.501/1992 — Cadáver não reclamado para estudo e pesquisa",
+  "linhas": 138,
+  "temas": [
+   "ensino-em-servico"
+  ],
+  "pdf_bytes": 18198,
+  "pdf_sha256": "d241624a105104f763d8c8a01f354475bf6756cb8f95d09c44959809c317121a",
+  "html_sha256": "0d02e368fb3c40d11c46766708a4be4d585534b0e83d734b046c39c0d1aeb392",
+  "baixado_em": "2026-12-28 23:24",
+  "palavras_pdf": 365,
+  "palavras_md": 365,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada (redação original, republicada no DOU de 15/12/1992)",
+  "dividido": false,
+  "propostas_tema": [
+   "Reforça a proposta \"pesquisa-em-saude\" (R9-035, lote de 25/12/2026): a Lei 8.501/1992 trata da destinação de cadáver não reclamado a escolas de medicina para ensino e pesquisa científica; usei ensino-em-servico (sugerido), que fala de estágios, práticas curriculares e residências na rede e cabe só em parte."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas, separadas por <br> na página, postas em parágrafos próprios.",
+   "Ementa da página diz \"pesquisas científica\" (a lista da Onda 9 diz \"científicas\"); título e corpo seguem a página, sem correção, e a diferença está nas Observações.",
+   "Publicação: data_publicacao 1992-12-01 (primeira publicação); a republicação de 15/12/1992, citada na frase final, ficou nas Observações e no status_documental, sem o par -ORIGINAL/-REPUBLICADA, porque a página traz uma só redação.",
+   "Ordinais com o sinal de grau (°) e incisos com \"--\" mantidos como na página."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-118",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9797-1999-CIRURGIA-PLASTICA-REPARADORA-DA-MAMA-NO-SUS.md",
+  "titulo_curto": "Lei 9.797/1999 — Cirurgia plástica reconstrutiva da mama no SUS",
+  "linhas": 150,
+  "temas": [
+   "atencao-oncologica",
+   "saude-da-mulher",
+   "cuidado-perioperatorio",
+   "reabilitacao-e-fisioterapia"
+  ],
+  "pdf_bytes": 28864,
+  "pdf_sha256": "9294b673bf32460bf6fa7b10a23ab8bd1e6dea903c3ac5a43b2cd73b5cfc5d74",
+  "html_sha256": "65298490ac5891427f9486f2f042594d76acbe90312de55ece2b0f2bf746ece4",
+  "baixado_em": "2026-12-28 23:24",
+  "palavras_pdf": 627,
+  "palavras_md": 627,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.267, de 2025 (art. 1º e parágrafo único); ementa e art. 2º, § 6º, pela Lei nº 15.171, de 2025",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Título do documento pela ementa vigente (redação da Lei 15.171/2025); a ementa original, riscada, fica no corpo antes da nova, em parágrafos próprios (estavam em células vizinhas da tabela de leiaute).",
+   "Temas: atencao-oncologica e saude-da-mulher (sugeridos), mais cuidado-perioperatorio (cirurgia reconstrutiva) e reabilitacao-e-fisioterapia (tratamento fisioterapêutico incluído pela Lei 15.267/2025).",
+   "Relações alterada-por com as cinco leis anotadas no texto (12.802/2013, 13.770/2018, 14.538/2023, 15.171/2025, 15.267/2025), alvo null.",
+   "Assinaturas, separadas por <br>, em parágrafos próprios; ordinais com \"o\" sobrescrito mantidos como \"o\"."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-137",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-10048-2000-PRIORIDADE-DE-ATENDIMENTO.md",
+  "titulo_curto": "Lei 10.048/2000 — Prioridade de atendimento",
+  "linhas": 180,
+  "temas": [
+   "direitos-dos-usuarios-e-equidade",
+   "saude-da-pessoa-com-deficiencia",
+   "saude-da-pessoa-idosa"
+  ],
+  "pdf_bytes": 31147,
+  "pdf_sha256": "52728ecbba7a04a538e0cee2292c7d44469eb0853e22d29a0c17b41efee494e9",
+  "html_sha256": "f9b2d057535f6bb8dcb877147ffeb743e85bbd892d1f885c5bd7c965a84a902f",
+  "baixado_em": "2026-12-28 23:25",
+  "palavras_pdf": 871,
+  "palavras_md": 871,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.626, de 2023 (art. 1º, §§ 1º a 4º, e art. 3º)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Links do topo (\"Mensagem de Veto\", \"Regulamento\" duas vezes) e assinaturas, separados por <br>, postos em parágrafos próprios.",
+   "Riscado por estilo (text-decoration: line-through) no parágrafo único do art. 1º saiu entre ~~ ~~, conferido na página; 5 riscados no total.",
+   "Temas: direitos-dos-usuarios-e-equidade (sugerido), mais saude-da-pessoa-com-deficiencia e saude-da-pessoa-idosa (beneficiários da prioridade).",
+   "Relações: regulamentada-por Decretos 5.296/2004 e 7.823/2012 (links \"Regulamento\"); alterada-por Leis 10.741/2003 e 13.146/2015 (no acervo, com alvo) e 14.364/2022 e 14.626/2023."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-128",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14214-2021-SAUDE-MENSTRUAL.md",
+  "titulo_curto": "Lei 14.214/2021 — Programa de Proteção e Promoção da Saúde Menstrual",
+  "linhas": 226,
+  "temas": [
+   "saude-da-mulher",
+   "promocao-da-saude"
+  ],
+  "pdf_bytes": 33466,
+  "pdf_sha256": "9e0daf1a542d408316a97dadafd63049f64289c50175177ab9c62d3a2baa0e0f",
+  "html_sha256": "86c6d6c03216eb2c2ba5c02ddd4bb4953aa6a12e5134b3c79376f645f08cee18",
+  "baixado_em": "2026-12-28 23:26",
+  "palavras_pdf": 1140,
+  "palavras_md": 1132,
+  "faltando": 8,
+  "sobrando": 0,
+  "explicacao_diferencas": "As 8 palavras do quadro de topo repetido no meio da página (\"Presidência da República / Secretaria-Geral / Subchefia para Assuntos Jurídicos\"), antes do ato que promulga as partes vetadas, retirado do corpo como o do topo.",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada (partes vetadas promulgadas em 17/03/2022, DOU de 18/03/2022)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Quadro de topo repetido no meio da página (antes do ato que promulga as partes vetadas) retirado do corpo, como o do topo (lição 3); a diferença de 8 palavras na conferência está explicada nas Observações. O segundo brasão também saiu.",
+   "Links do topo da lei e do ato de promulgação, separados por <br>, postos em parágrafos próprios; o link \"Promulgação de partes vetadas\" no fim dos arts. 1º, 3º, 5º, 6º e 7º ficou no fim do parágrafo, como na página.",
+   "As duas frases do DOU (7.10.2021 e 18.3.2022) ficam no corpo; publicacao_oficial pela primeira.",
+   "Temas: saude-da-mulher (sugerido) e promocao-da-saude.",
+   "Relações: altera Lei 11.346/2006 (art. 4º, parágrafo único); regulamentada-por Decretos 10.989/2022 e 11.432/2023."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-133",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14124-2021-AQUISICAO-DE-VACINAS-CONTRA-A-COVID-19.md",
+  "titulo_curto": "Lei 14.124/2021 — Aquisição de vacinas contra a COVID-19 (exaurida)",
+  "linhas": 361,
+  "temas": [
+   "imunizacao-e-vacinacao",
+   "contratualizacao-e-parcerias",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "pdf_bytes": 50371,
+  "pdf_sha256": "75128251a3cdc8d9181c5d9ccd33d47387b0c1ff02b75192f6eed8c6625a44e9",
+  "html_sha256": "196d408aeeebd0c54d75b01a8f80685424efebda4110d7002b77d3a379e44798",
+  "baixado_em": "2026-12-28 23:26",
+  "palavras_pdf": 3671,
+  "palavras_md": 3671,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "exaurida",
+  "alteracao_mais_recente": "Lei nº 14.259, de 2021",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "vigencia.situacao exaurida (lei da COVID-19 marcada \"Exaurida\" na lista; art. 20 limita a aplicação à duração da Espin da pandemia), com inicio e fim null, como manda a instrução da Onda 9; razão no status_documental e nas Observações.",
+   "Temas: imunizacao-e-vacinacao (sugerido), contratualizacao-e-parcerias (dispensa de licitação e contratos) e doencas-infecciosas-e-transmissiveis.",
+   "Relações alterada-por Lei 14.190/2021, MP 1.059/2021 e Lei 14.259/2021; a conversão da MP 1.026/2020 ficou só nas Observações (não é tipo de relação da ETAPA 4)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-106",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-8078-1990-CODIGO-DE-DEFESA-DO-CONSUMIDOR.md",
+  "titulo_curto": "Lei 8.078/1990 — Código de Defesa do Consumidor",
+  "linhas": 1318,
+  "temas": [
+   "direitos-dos-usuarios-e-equidade",
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 155319,
+  "pdf_sha256": "c7f85991d7798d6c5c1b029b3d198170df807af7b3516147a4b4cca578dd0852",
+  "html_sha256": "0dabb49f41f0ac3e40a03bea9c157ea3c4f8f1541918982a42319873f43b4cb4",
+  "baixado_em": "2026-12-28 23:27",
+  "palavras_pdf": 13538,
+  "palavras_md": 13538,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Medida Provisória nº 1.393, de 2026 (art. 57, §§ 1º e 2º)",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "defesa-do-consumidor-em-saude",
+    "nome": "Defesa do consumidor em saúde",
+    "descricao": "Relações de consumo nos serviços privados de saúde e nos planos de saúde: proteção à saúde e à segurança do consumidor, informação, práticas e cláusulas abusivas, responsabilidade do fornecedor e Sistema Nacional de Defesa do Consumidor",
+    "motivo": "O CDC não cabe bem em direitos-dos-usuarios-e-equidade, cuja descrição fala dos usuários do SUS; se a proposta \"saude-suplementar\" (R9-036 e R9-037, lote de 25/12/2026) for aprovada com descrição que inclua as relações de consumo nos serviços privados, esta proposta pode ser absorvida por ela. Usei direitos-dos-usuarios-e-equidade (sugerido) e vigilancia-em-saude (Seção I do Capítulo IV, proteção à saúde e segurança)."
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Títulos (D11): 6 TÍTULOS, 13 CAPÍTULOS (inclusive o VI-A) e 14 SEÇÕES reconhecidos pelo extrator, conferidos contra a página; nenhum título com \" - \" ou \" – \".",
+   "Links do topo (13 linhas), assinaturas e as duas redações riscadas do art. 57, separados por <br>, postos em parágrafos próprios.",
+   "2 ordinais riscados (§ 1~~º~~ e § 2~~º~~ do art. 8º) e o risco parcial do inciso IX do art. 39 (\"I~~X - …~~\") transcritos como estão na página e anotados.",
+   "Relações: altera Lei 7.347/1985 (arts. 110 a 117); regulamentada-por os 7 decretos dos links \"Regulamento\" do topo (os \"Vide\" de Decretos 2.181/1997 e 11.034/2022 não entraram); alterada-por as 15 leis e a MP anotadas no texto, Lei 13.146/2015 com alvo no acervo.",
+   "Página do endereço da lista (l8078.htm) já é o texto compilado, com anotações até 2026; o link \"Texto compilado\" (L8078compilado.htm) ficou no corpo como texto e não foi usado como fonte.",
+   "Arquivo final com 100.032 bytes: abaixo de 1 MB, sem divisão."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ }
+]

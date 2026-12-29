@@ -1,0 +1,329 @@
+[
+ {
+  "id": "R9-111",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-13454-2017-ANOREXIGENOS-SOB-PRESCRICAO.md",
+  "titulo_curto": "Lei 13.454/2017 — Anorexígenos sibutramina, anfepramona, femproporex e mazindol sob prescrição médica (modelo B2)",
+  "linhas": 100,
+  "temas": [
+   "prescricao-e-receituario",
+   "assistencia-farmaceutica"
+  ],
+  "pdf_bytes": 18081,
+  "pdf_sha256": "8d6d3e5cf7570b1795dcf9289ef0e67bc4d80e898c28f8f858123e3b4fbbfe1c",
+  "html_sha256": "6a97a9a56c37286ff07b905b0019809b36374fad22c13c70d3419c69f3d41816",
+  "baixado_em": "2026-12-28 23:23",
+  "palavras_pdf": 121,
+  "palavras_md": 121,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "nao-verificada",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigência: a página anota só \"(Vide ADIN 5779)\" no art. 1º, sem o resultado do julgamento; segundo o noticiário jurídico (Migalhas), o STF considerou a lei inconstitucional na sessão de 14/10/2021, por maioria; a notícia do STF não abriu da nuvem. Situação gravada nao-verificada, com a explicação no status_documental e nas Observações, em vez de vigente.",
+   "Temas: prescricao-e-receituario (sugerido) e assistencia-farmaceutica (produção e comercialização de medicamentos).",
+   "relacoes: [] — a lei não altera, revoga nem regulamenta outro ato."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A página do Planalto não registra o julgamento da ADI 5.779 (só \"Vide ADIN 5779\"), embora o STF tenha considerado a lei inconstitucional em 14/10/2021; o acervo não tem situação própria para lei declarada inconstitucional pelo STF — sugiro decisão da coordenação (manter nao-verificada até ver o acórdão, ou criar a situação)."
+  ]
+ },
+ {
+  "id": "R9-130",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-9010-1995-TERMINOLOGIA-OFICIAL-DA-HANSENIASE.md",
+  "titulo_curto": "Lei 9.010/1995 — Terminologia oficial relativa à hanseníase",
+  "linhas": 142,
+  "temas": [
+   "doencas-infecciosas-e-transmissiveis",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 17149,
+  "pdf_sha256": "281a5d8d242d8943a89bca51ea514aee1ef49bda78b4b1e3e38cee06701d949e",
+  "html_sha256": "984aa4ca6f56009ae62d55e2976c87d974a1e23af97a093f2c083fa5eb9ed002",
+  "baixado_em": "2026-12-28 23:24",
+  "palavras_pdf": 225,
+  "palavras_md": 225,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas (e links do topo, quando havia), separadas por <br> ou por parágrafos dentro da mesma célula na página, viraram um parágrafo cada, sem mudar palavra.",
+   "A relação do art. 2º não é tabela na página (um parágrafo por par de termos, separados por espaço); transcrita como está, sem montar tabela.",
+   "Temas: doencas-infecciosas-e-transmissiveis (sugerido) e direitos-dos-usuarios-e-equidade (vedação do termo estigmatizante).",
+   "relacoes: []."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O último par da relação do art. 2º vem partido em três parágrafos na página (\"Hospital de Dermatologia Leprosário, Leprocômio\" / \"Sanitária, de Patologia\" / \"Tropical ou Similares\"); mantido.",
+   "\"Lepra Lepromotosa\" na página; mantido."
+  ]
+ },
+ {
+  "id": "R9-110",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-6150-1974-IODACAO-DO-SAL.md",
+  "titulo_curto": "Lei 6.150/1974 — Iodação obrigatória do sal destinado ao consumo humano",
+  "linhas": 120,
+  "temas": [
+   "vigilancia-em-saude",
+   "promocao-da-saude"
+  ],
+  "pdf_bytes": 19694,
+  "pdf_sha256": "0d22f724a51391899fdc7e8f3c186ab63980c33221e163956344721c897baa9a",
+  "html_sha256": "948bde2033e562ca1fb0b23794ad68f73d2c1d530973127bb152420f3c96431c",
+  "baixado_em": "2026-12-28 23:24",
+  "palavras_pdf": 346,
+  "palavras_md": 346,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 9.005, de 1995",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas (e links do topo, quando havia), separadas por <br> ou por parágrafos dentro da mesma célula na página, viraram um parágrafo cada, sem mudar palavra.",
+   "Temas: vigilancia-em-saude (sugerido) e promocao-da-saude (prevenção dos distúrbios por carência de iodo).",
+   "relacoes: alterada-por Lei 9.005/1995 (art. 1º) e revoga Lei 1.944/1953 (art. 7º), nenhuma no acervo."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Preâmbulo \"e eu seguinte Lei\" (sem \"sanciono a\"), \"determinadaspela\", \"(HI03)\" e \"para as análise fiscal\" na página; mantidos."
+  ]
+ },
+ {
+  "id": "R9-116",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-7649-1988-DOADORES-DE-SANGUE.md",
+  "titulo_curto": "Lei 7.649/1988 — Cadastramento de doadores de sangue e exames laboratoriais no sangue coletado",
+  "linhas": 131,
+  "temas": [
+   "hematologia-e-hemoterapia",
+   "doencas-infecciosas-e-transmissiveis"
+  ],
+  "pdf_bytes": 25758,
+  "pdf_sha256": "6a8f1889eacbf9513f3e10cf255fb80aab7e8e93ea149ae8964bc71d8d91f234",
+  "html_sha256": "8e70558f65cd702702789af8bb2aecb669d64fbe3afe1264fde94650e0866b30",
+  "baixado_em": "2026-12-28 23:25",
+  "palavras_pdf": 487,
+  "palavras_md": 487,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas (e links do topo, quando havia), separadas por <br> ou por parágrafos dentro da mesma célula na página, viraram um parágrafo cada, sem mudar palavra.",
+   "Vigência: a página não anota revogação; a Lei 10.205/2001 (Lei do Sangue, no acervo) trata do tema sem citar esta lei; gravado vigente, com a nota no status_documental.",
+   "Temas: hematologia-e-hemoterapia (sugerido) e doencas-infecciosas-e-transmissiveis (triagem de hepatite B, sífilis, Chagas, malária e aids).",
+   "relacoes: regulamentada-por Decreto 95.721/1988 (link \"Regulamento\" do topo), fora do acervo."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Arts. 10 a 12 sem ponto depois do número (\"Art. 10 O Poder…\"), como na página."
+  ]
+ },
+ {
+  "id": "R9-100",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-13650-2018-CEBAS-SAUDE.md",
+  "titulo_curto": "Lei 13.650/2018 — Certificação das entidades beneficentes de assistência social na área de saúde (CEBAS saúde)",
+  "linhas": 139,
+  "temas": [
+   "contratualizacao-e-parcerias"
+  ],
+  "pdf_bytes": 30331,
+  "pdf_sha256": "11765b388492794732a71aa61154f297d1f186a98639b12ea827f8d9d9b8ba15",
+  "html_sha256": "f2b9b56dce9b1829587c96da35a1b90f1dc7d47906179b46c8a7eedb9e44d771",
+  "baixado_em": "2026-12-28 23:26",
+  "palavras_pdf": 734,
+  "palavras_md": 734,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "nao-verificada",
+  "alteracao_mais_recente": "Lei nº 14.123, de 2021",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas (e links do topo, quando havia), separadas por <br> ou por parágrafos dentro da mesma célula na página, viraram um parágrafo cada, sem mudar palavra.",
+   "Vigência: sem revogação na página; a LC 187/2021 (no acervo) revogou a Lei 12.101/2009, cujo art. 4º, I, esta lei regulamenta, e passou a tratar da certificação, sem citar esta lei; os prazos dos §§ 2º e 4º do art. 1º já passaram. Gravado nao-verificada (provável perda de objeto ou revogação tácita, CONCEITOS §1).",
+   "Temas: contratualizacao-e-parcerias (sugerido).",
+   "relacoes: altera Lei 12.101/2009 e Lei 8.429/1992; alterada-por Lei 14.123/2021 (nenhuma no acervo)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Ementa da página com \"Leis nº s\" (\"nº\" e \"s\" separados); mantido no corpo; no título do YAML usei \"nºs\"."
+  ]
+ },
+ {
+  "id": "R9-101",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-13479-2017-PRO-SANTAS-CASAS.md",
+  "titulo_curto": "Lei 13.479/2017 — Pró-Santas Casas: financiamento preferencial às instituições filantrópicas e sem fins lucrativos do SUS",
+  "linhas": 171,
+  "temas": [
+   "contratualizacao-e-parcerias",
+   "financiamento-e-descentralizacao"
+  ],
+  "pdf_bytes": 32631,
+  "pdf_sha256": "a0fdd594af385cfab5cb9b084f6b63ac91aa443fa225ebf23fc72e909769f459",
+  "html_sha256": "393ebd06a9791bae1eba37d833b01fca22144428ee35b2c0e559ece9709e4b6e",
+  "baixado_em": "2026-12-28 23:26",
+  "palavras_pdf": 1057,
+  "palavras_md": 1057,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas (partes vetadas promulgadas em 19/12/2017)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas (e links do topo, quando havia), separadas por <br> ou por parágrafos dentro da mesma célula na página, viraram um parágrafo cada, sem mudar palavra.",
+   "O ato de promulgação das partes vetadas, no fim da página, não repete o quadro de topo; transcrito por inteiro (título, \"Mensagem de veto\", ementa, preâmbulo, texto, data, assinatura e frase do DOU de 20.12.2017).",
+   "Vigência: vigente; o art. 5º limita os recursos a cinco exercícios (do seguinte ao da aprovação e mais quatro), anotado no status_documental.",
+   "Temas: contratualizacao-e-parcerias e financiamento-e-descentralizacao, como sugerido.",
+   "relacoes: []."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Nota \"(Promulgação de Parte vetada )\" com espaço antes do parêntese, na página; mantida."
+  ]
+ },
+ {
+  "id": "R9-136",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-10098-2000-ACESSIBILIDADE.md",
+  "titulo_curto": "Lei 10.098/2000 — Acessibilidade das pessoas com deficiência ou com mobilidade reduzida",
+  "linhas": 294,
+  "temas": [
+   "saude-da-pessoa-com-deficiencia",
+   "funcionamento-e-infraestrutura-de-servicos"
+  ],
+  "pdf_bytes": 52257,
+  "pdf_sha256": "1c093c1e72de9c987e54014ccc5c6e70de75e2d978b13968869aac23755350e6",
+  "html_sha256": "acd85a62334c458e1269139a865b573afca5b5098b2a4411de2f5031acafe70b",
+  "baixado_em": "2026-12-28 23:27",
+  "palavras_pdf": 3375,
+  "palavras_md": 3375,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.249, de 2025",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas (e links do topo, quando havia), separadas por <br> ou por parágrafos dentro da mesma célula na página, viraram um parágrafo cada, sem mudar palavra.",
+   "Capítulo I escrito em minúsculas no HTML (\"capítulo I\" / \"disposições gerais\") e mostrado em maiúsculas por text-transform: uppercase; transcrito em maiúsculas, como os demais capítulos e como aparece na página.",
+   "Temas: saude-da-pessoa-com-deficiencia e funcionamento-e-infraestrutura-de-servicos, como sugerido.",
+   "relacoes: regulamentada-por Decretos 5.296/2004, 7.823/2012 e 5.626/2005 (art. 18); alterada-por Leis 11.982/2009, 13.146/2015 (alvo LEI-FEDERAL-13146-2015-LEI-BRASILEIRA-DE-INCLUSAO), 13.443/2017, 13.825/2019, 13.835/2019 e 15.249/2025."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-105",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-12846-2013-LEI-ANTICORRUPCAO.md",
+  "titulo_curto": "Lei 12.846/2013 — Lei Anticorrupção: responsabilização administrativa e civil de pessoas jurídicas por atos contra a administração pública",
+  "linhas": 450,
+  "temas": [
+   "contratualizacao-e-parcerias"
+  ],
+  "pdf_bytes": 67558,
+  "pdf_sha256": "1a9790c5c20158e9b17c5ac2334ff8dc9459d0c7a38c80c1142dec1388198363",
+  "html_sha256": "bcf31288463915147669d533dfd0ee6fabc68ef3a9d180d2791cc0dae82dd67a",
+  "baixado_em": "2026-12-28 23:28",
+  "palavras_pdf": 5109,
+  "palavras_md": 5109,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Medida Provisória nº 703, de 2015 (vigência encerrada)",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "integridade-e-responsabilizacao",
+    "nome": "Integridade, anticorrupção e responsabilização",
+    "descricao": "Responsabilização administrativa e civil de pessoas jurídicas e de agentes públicos por atos contra a administração pública (Lei Anticorrupção, improbidade administrativa), programas de integridade (compliance), acordos de leniência e cadastros de sanções (CNEP, CEIS)",
+    "eixo_sugerido": "o mesmo de organizacao-do-sus e contratualizacao-e-parcerias",
+    "motivo": "A Lei 12.846/2013 não cabe bem em contratualizacao-e-parcerias (licitações, contratos de gestão, convênios), usado como único tema; a Lei 8.429/1992 (improbidade), se entrar no acervo, ficaria no mesmo tema. Relaciona-se à proposta auditoria-controle-e-avaliacao (R9-008), que é sobre o SNA do SUS."
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Links do topo (\"Mensagem de veto\", \"Vigência\", \"Regulamento\", \"Vide Decreto nº 11.129, de 2022 vigência\") separados em parágrafos próprios; o último tem dois links no mesmo parágrafo da página e ficou numa linha só.",
+   "Dentro de dois trechos riscados da redação da MP 703/2015 o \"º\" de \"Lei nº\" não está riscado na página; ficou fora do risco (\"Lei n~~ º ~~8.666\").",
+   "Temas: contratualizacao-e-parcerias (sugerido); nenhum tema da taxonomia trata de integridade e responsabilização; proposta de tema registrada.",
+   "relacoes: regulamentada-por Decreto 8.420/2015 (link \"Regulamento\") e Decreto 11.129/2022 (\"Vide\" do topo; o decreto regulamenta a lei); alterada-por MP 703/2015 (vigência encerrada)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "\"§2º\" sem espaço (art. 16) e \"de 199 2\" (art. 30, I, redação da MP 703) na página; mantidos."
+  ]
+ },
+ {
+  "id": "R9-132",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-13979-2020-MEDIDAS-DE-ENFRENTAMENTO-DA-COVID-19.md",
+  "titulo_curto": "Lei 13.979/2020 — Medidas de enfrentamento da emergência de saúde pública da COVID-19",
+  "linhas": 681,
+  "temas": [
+   "vigilancia-em-saude",
+   "doencas-infecciosas-e-transmissiveis",
+   "contratualizacao-e-parcerias"
+  ],
+  "pdf_bytes": 86009,
+  "pdf_sha256": "1512ef6d65e2242ef3aab33c445aa51ccfb7a77855d601f329b7dc0ced21be18",
+  "html_sha256": "29106943b25eac0c8c257b94f0c02223b55acb4e3d18062f3eca72d22a8cc598",
+  "baixado_em": "2026-12-28 23:29",
+  "palavras_pdf": 8656,
+  "palavras_md": 8656,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "PDF sem o quadro de topo e os controles do menu; com o extrator do repositório o PDF tem 8.663 palavras, e as 7 a mais são os botões \"Ver mais...\", \"Ocultar\" e \"Texto atualizado Texto compilado\", retirados do corpo.",
+  "vigencia": "exaurida",
+  "alteracao_mais_recente": "Lei nº 14.065, de 2020",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [
+   {
+    "descricao": "Lista CONTROLES ampliada com os botões do menu do leiaute novo do Planalto (\"Ver mais...\", \"Ocultar\", \"Texto atualizado Texto compilado\" e a ordem inversa), que mostram e ocultam os links do topo e alternam o texto riscado; saem do corpo no converter e do texto do PDF no conferir. Usado só na Lei 13.979/2020; nas outras oito leis do grupo o extrator do repositório foi usado sem ajuste.",
+    "arquivo_copia": "/home/claude/onda9/extratores/grupo4/onda9_planalto.py",
+    "base": "ferramentas/onda9_planalto.py"
+   }
+  ],
+  "decisoes": [
+   "Retirados do corpo, como controles da página, os botões do menu do leiaute novo do Planalto (\"Ver mais...\", \"Ocultar\", \"Texto atualizado Texto compilado\"), com cópia ajustada do extrator; os links \"Regulamento\" (2) e \"(Vide ADI nº …)\" (3) ficaram no corpo.",
+   "Vigência: exaurida (art. 8º, redação da Lei 14.035/2020: vigorou enquanto vigente o Decreto Legislativo 6/2020; \"Exaurida\" na lista do Planalto), fim: null, como na Lei 14.124/2021 do mesmo lote.",
+   "\"(Vig ência encerrada)\" (12 vezes), com a palavra partida por quebra de linha no código da página, mantido como no navegador e no PDF.",
+   "Temas: vigilancia-em-saude e doencas-infecciosas-e-transmissiveis (sugeridos) e contratualizacao-e-parcerias (dispensa de licitação e contratações emergenciais, arts. 4º a 4º-K).",
+   "relacoes: regulamentada-por Decretos 10.282/2020 e 10.288/2020; alterada-por MPs 926, 927, 928 e 951/2020 e Leis 14.006, 14.019, 14.022, 14.023, 14.028, 14.035 e 14.065/2020 (nenhum no acervo)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Lições anteriores divergem sobre \"Texto atualizado Texto compilado\": a Lei 11.343/2006 o manteve no corpo como link do topo; as Leis 13.989/2020 e 14.063/2020 o retiraram como controle. Segui a retirada (é botão que alterna a exibição do riscado, não link para outro texto)."
+  ]
+ }
+]

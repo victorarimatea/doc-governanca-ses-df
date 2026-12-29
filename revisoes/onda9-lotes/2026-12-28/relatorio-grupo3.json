@@ -1,0 +1,244 @@
+[
+ {
+  "id": "R9-131",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-12984-2014-CRIME-DE-DISCRIMINACAO-DE-PESSOAS-COM-HIV.md",
+  "titulo_curto": "Lei 12.984/2014 — Crime de discriminação de pessoas com HIV e doentes de aids",
+  "linhas": 118,
+  "temas": [
+   "ist-hiv-e-hepatites-virais",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 17586,
+  "pdf_sha256": "faae30f74cac7de6d7fe92c38627773a98a37f5cb796b5068a45aa2707e921e9",
+  "html_sha256": "aaa8b34951c4521dffecb1dabc0800bc3c76eeeefb3849e5831b9f49e3165260",
+  "baixado_em": "2026-12-28 23:23",
+  "palavras_pdf": 206,
+  "palavras_md": 206,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: os dois sugeridos (ist-hiv-e-hepatites-virais principal; direitos-dos-usuarios-e-equidade).",
+   "Assinaturas, separadas por <br> no mesmo parágrafo da página, transcritas cada uma em parágrafo próprio (lição 1).",
+   "Relações: nenhuma (a lei não altera, revoga nem regulamenta outro ato)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-121",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15116-2025-RECONSTRUCAO-DENTARIA-PARA-MULHERES-VITIMAS-DE-VIOLENCIA.md",
+  "titulo_curto": "Lei 15.116/2025 — Programa de Reconstrução Dentária para Mulheres Vítimas de Violência Doméstica",
+  "linhas": 118,
+  "temas": [
+   "saude-bucal",
+   "atencao-as-pessoas-em-situacao-de-violencia",
+   "saude-da-mulher"
+  ],
+  "pdf_bytes": 24530,
+  "pdf_sha256": "effb519ce54d5b71e2d3b0ce2b6db38b9ba22e9262e2c76c7ab70c825657f119",
+  "html_sha256": "c0be659fc55cce1903a71bf41e045568ff578b2433761bd30ec3db642c01a1fa",
+  "baixado_em": "2026-12-28 23:24",
+  "palavras_pdf": 332,
+  "palavras_md": 332,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: saude-bucal (principal), atencao-as-pessoas-em-situacao-de-violencia (acrescentado: a lei trata de vítimas de violência doméstica) e saude-da-mulher.",
+   "Publicação: DOU de 03/04/2025, retificado em 04/04/2025 (frase final da página); veiculo gravado como \"2025-04-03 (DOU; retificação no DOU de 2025-04-04)\". Sem par -ORIGINAL/-REPUBLICADA: a página traz só o texto retificado.",
+   "Assinaturas em parágrafos próprios (lição 1).",
+   "Relações: nenhuma."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-119",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-13239-2015-CIRURGIA-REPARADORA-VIOLENCIA-CONTRA-A-MULHER.md",
+  "titulo_curto": "Lei 13.239/2015 — Cirurgia plástica reparadora de sequelas de violência contra a mulher no SUS",
+  "linhas": 132,
+  "temas": [
+   "saude-da-mulher",
+   "atencao-as-pessoas-em-situacao-de-violencia"
+  ],
+  "pdf_bytes": 24950,
+  "pdf_sha256": "c3749856dcd3c156c31b7288460c9c4dc861973ec970e6524ab6e2e18090ab34",
+  "html_sha256": "e206634ef2ae347b2669b687ddfa642a502ae5485d21500bf4eb6ce27b19fe63",
+  "baixado_em": "2026-12-28 23:25",
+  "palavras_pdf": 437,
+  "palavras_md": 437,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.887, de 2024",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: saude-da-mulher (principal) e atencao-as-pessoas-em-situacao-de-violencia (acrescentado).",
+   "Relação alterada-por Lei nº 14.887/2024 (art. 3º, § 4º, acrescido), alvo null (fora do acervo).",
+   "Assinaturas em parágrafos próprios (lição 1)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-122",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14705-2023-FIBROMIALGIA.md",
+  "titulo_curto": "Lei 14.705/2023 — Atendimento no SUS a pessoas com fibromialgia, fadiga crônica e síndrome complexa de dor regional",
+  "linhas": 146,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "saude-da-pessoa-com-deficiencia"
+  ],
+  "pdf_bytes": 28896,
+  "pdf_sha256": "396a7d973fa8203e3320430d467dab32d7820ca037ab1d821141159bc5b9c9c8",
+  "html_sha256": "e04a9ce1c43ce00595edfa8cdfa5965c4039876408c33df88b223bb78b3324d6",
+  "baixado_em": "2026-12-28 23:25",
+  "palavras_pdf": 666,
+  "palavras_md": 666,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.176, de 2025",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: doencas-cronicas-nao-transmissiveis (principal) e saude-da-pessoa-com-deficiencia (acrescentado: o art. 1º-C trata da equiparação à pessoa com deficiência).",
+   "Link do topo \"Vigência\" em parágrafo próprio; assinaturas em parágrafos próprios (lição 1).",
+   "Relação alterada-por Lei nº 15.176/2025 (arts. 1º-A a 1º-C acrescidos), alvo null."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-096",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15527-2026-EXAME-NACIONAL-DE-AVALIACAO-DA-FORMACAO-MEDICA.md",
+  "titulo_curto": "Lei 15.527/2026 — Exame Nacional de Avaliação da Formação Médica (Enamed)",
+  "linhas": 353,
+  "temas": [
+   "ensino-em-servico",
+   "etica-e-exercicio-profissional"
+  ],
+  "pdf_bytes": 44132,
+  "pdf_sha256": "3bb7c5b4e94f468b5cecc7b2925f00f1b47a0297476727f9f49345a17948b9cb",
+  "html_sha256": "8bd379218c6d7a28a4655f2e787671ac2140fa78a3e9c80fd51d4ac8e919fd0c",
+  "baixado_em": "2026-12-28 23:25",
+  "palavras_pdf": 3246,
+  "palavras_md": 3247,
+  "faltando": 0,
+  "sobrando": 1,
+  "explicacao_diferencas": "a palavra sobrando é o \"(NR)\" que fecha o art. 2º da Lei nº 13.959/2019 no art. 12, depois da linha de pontos: no PDF gerado, a linha de pontos (cadeia longa que o WeasyPrint não quebra) empurra o \"(NR)\" para fora da margem da página 8, e a leitura comum do PDF não o alcança; lido sem recorte da página, o \"(NR)\" está no PDF, como na página do Planalto (diferença residual conhecida do §HTML, item 4).",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: os dois sugeridos (ensino-em-servico principal; etica-e-exercicio-profissional).",
+   "Links do topo \"Mensagem de veto\" e \"Conversão da Medida Provisória nº 1.370, de 2026\", colados por <br> na página, em parágrafos próprios; assinaturas em parágrafos próprios (lição 1).",
+   "Publicação: DOU de 06/11/2026, edição extra (frase final da página, data coerente com a da lei).",
+   "Relações: revoga Lei nº 12.871/2013, art. 9º (alvo LEI-FEDERAL-12871-2013-PROGRAMA-MAIS-MEDICOS); altera Lei nº 3.268/1957 (art. 17-A, nova redação, e art. 18-A, acrescido; alvo LEI-FEDERAL-3268-1957-CONSELHOS-DE-MEDICINA); altera Lei nº 6.932/1981 (art. 2º, parágrafo único, e arts. 5º-A e 5º-B; alvo LEI-FEDERAL-6932-1981-RESIDENCIA-MEDICA); altera Lei nº 13.959/2019 e Lei nº 10.861/2004 (alvo null, fora do acervo).",
+   "Lição 9 — o que a Lei nº 15.527/2026 faz na Lei nº 12.871/2013: a única operação é o art. 15, \"Fica revogado o art. 9º da Lei nº 12.871, de 22 de outubro de 2013\" (o artigo inteiro, que tinha recebido nova redação da MP nº 1.370/2026 e os §§ 3º e 4º incluídos por ela). Não altera nada mais, embora a ementa e o art. 1º digam que \"altera\" a Lei nº 12.871. Não menciona os arts. 9º-A a 9º-D nem o inciso VII do art. 2º da Lei nº 12.871, incluídos pela MP nº 1.370/2026; a matéria deles (objetivos, etapas, comissão e supervisão do Enamed) passou, com outra redação, aos arts. 3º a 6º da própria Lei nº 15.527. Por isso a página da Lei nº 12.871 mostra o art. 9º riscado e os arts. 9º-A a 9º-D sem risco e sem nota: a Lei nº 15.527 não os revoga expressamente. A situação deles (provável perda de eficácia por não constarem da lei de conversão, CF art. 62) é questão para a coordenadora/Victor, não decidida aqui."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Lei 15.527/2026: a ementa e o art. 1º dizem que a lei \"altera\" a Lei 12.871/2013, mas a única operação sobre ela é a revogação do art. 9º (art. 15). Os arts. 9º-A a 9º-D e o art. 2º, VII, da Lei 12.871 (incluídos pela MP 1.370/2026) não são mencionados e seguem sem risco na página da 12.871; a matéria deles está nos arts. 3º a 6º da 15.527 com outra redação. Pendência do backlog-versoes.md (linha 131) respondida: a 15.527 revoga só o art. 9º; a situação dos arts. 9º-A a 9º-D depende de decisão (provável perda de eficácia como dispositivos da MP não mantidos na lei de conversão)."
+  ]
+ },
+ {
+  "id": "R9-135",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-7853-1989-APOIO-AS-PESSOAS-COM-DEFICIENCIA.md",
+  "titulo_curto": "Lei 7.853/1989 — Apoio às pessoas com deficiência, Corde e tutela jurisdicional",
+  "linhas": 378,
+  "temas": [
+   "saude-da-pessoa-com-deficiencia",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 54563,
+  "pdf_sha256": "0f4fa24436c5ce8650380fe55700ff5e8efdeac390143e9553ac24b36db38aef",
+  "html_sha256": "1ff630d28bfb0bb85456c9b0a68e4de8df1e62622364d4b182e9dbb0c2a661db",
+  "baixado_em": "2026-12-28 23:27",
+  "palavras_pdf": 4130,
+  "palavras_md": 4130,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.155, de 2025",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: saude-da-pessoa-com-deficiencia (principal) e direitos-dos-usuarios-e-equidade (acrescentado: tutela de direitos e crimes de discriminação).",
+   "Links do topo \"Regulamento\", \"Mensagem de Veto\" e \"Texto compilado\", colados por <br>, em parágrafos próprios; assinaturas em parágrafos próprios (lição 1).",
+   "A página do manifesto (l7853.htm) já é o texto compilado (riscados e notas até 2025); o link \"Texto compilado\" (L7853compilado.htm) não foi usado. Registrado nas Observações.",
+   "Riscados (lição 6): 56 <strike> na página, 43 trechos no .md; 1.326 palavras riscadas iguais nos dois lados (script de conferência do grupo).",
+   "Relações: regulamentada-por Decreto nº 3.298/1999; alterada-por Leis nº 15.155/2025, nº 13.146/2015 (alvo LEI-FEDERAL-13146-2015-LEI-BRASILEIRA-DE-INCLUSAO), nº 13.861/2019 e nº 8.028/1990; revogada-por Lei nº 8.028/1990 (art. 11) e MP nº 2.216-37/2001 (art. 13)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-104",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-8429-1992-IMPROBIDADE-ADMINISTRATIVA.md",
+  "titulo_curto": "Lei 8.429/1992 — Improbidade administrativa",
+  "linhas": 816,
+  "temas": [
+   "organizacao-do-sus",
+   "contratualizacao-e-parcerias"
+  ],
+  "pdf_bytes": 135121,
+  "pdf_sha256": "8a1b522abccb413eccfa8ff4dd53a9db46fc30927359ea32068a71ee0294f611",
+  "html_sha256": "98625f43d7d04bcd90eede3d6aa589172e53063ed47e1ce141b0f43efc8d4019",
+  "baixado_em": "2026-12-28 23:28",
+  "palavras_pdf": 12358,
+  "palavras_md": 12358,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.230, de 2021",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "integridade-e-responsabilizacao-na-gestao-publica",
+    "nome": "Integridade e responsabilização na gestão pública",
+    "eixo": "o mesmo de organizacao-do-sus (gestão do sistema)",
+    "justificativa": "Improbidade administrativa (Lei 8.429/1992) e normas de controle, responsabilização do gestor e integridade (futuras: Lei 12.846/2013 anticorrupção, LINDB, Lei 14.133/2021 nas sanções) não cabem em organizacao-do-sus, que ficou como tema mais próximo."
+   }
+  ],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: organizacao-do-sus (sugerido, o mais próximo) e contratualizacao-e-parcerias (acrescentado: atos de improbidade em parcerias, consórcios e contratos de rateio, art. 10). Nenhum tema da taxonomia cobre a responsabilização do gestor público; proposta de tema novo em propostas_tema.",
+   "Riscados (lição 6): 84 <strike> e 16 riscados por estilo (line-through) na página; 81 trechos no .md; texto riscado igual caractere a caractere nos dois lados (nada riscado fora de ~~ e nada a mais dentro).",
+   "Seção II-A (revogada): rótulo e nome riscados separadamente na página; título \"##### ~~Seção II-A~~ — ~~Dos Atos …~~\", com o travessão editorial fora do risco.",
+   "Situação vigente: a lei não foi revogada; as anotações \"(Vide ADI 7042/7043/7156/7236)\" foram mantidas e citadas no status_documental, sem mudar a situação.",
+   "Relações: fundamenta-se-em CF art. 37, § 4º (base dita na ementa); revoga Leis nº 3.164/1957 e nº 3.502/1958; alterada-por Lei nº 14.230/2021, nº 13.019/2014 (alvo LEI-FEDERAL-13019-2014-MARCO-REGULATORIO-DAS-OSC), nº 11.107/2005 (alvo LEI-FEDERAL-11107-2005-CONSORCIOS-PUBLICOS) e nº 13.964/2019; revogada-por Lei nº 14.230/2021.",
+   "Assinaturas em parágrafos próprios (lição 1); fecho \"Rio de Janeiro, 2 de junho de 1992\" como na página."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ }
+]
