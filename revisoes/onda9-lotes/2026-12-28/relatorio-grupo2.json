@@ -1,0 +1,251 @@
+[
+ {
+  "id": "R9-123",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15422-2026-DOR-CRONICA.md",
+  "titulo_curto": "Lei 15.422/2026 — Diretrizes para a saúde das pessoas com dor crônica e Dia Nacional de Conscientização e Enfrentamento da Dor Crônica",
+  "linhas": 108,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis"
+  ],
+  "pdf_bytes": 23134,
+  "pdf_sha256": "c9348796731eaf0fd971d17a06fc66ae343b9a3b215d801d1d9284a423d4f9fd",
+  "html_sha256": "c044d99b5faf37e7d9acb4aceb269fbde08dd6ecd27582980cf75d086f82ae68",
+  "baixado_em": "2026-12-28 23:23",
+  "palavras_pdf": 203,
+  "palavras_md": 203,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada no texto",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tema doencas-cronicas-nao-transmissiveis, como sugerido.",
+   "Sem relações: a lei não altera, revoga nem regulamenta outro ato.",
+   "DOU de 8.6.2026 (frase final) aceito: data plausível para a lei de 3/6/2026.",
+   "Linhas separadas por <br> fora de tabela (assinaturas e links do topo) viraram parágrafos próprios (lição 1); conferido que nenhuma assinatura ou link do topo ficou colado a outra linha.",
+   "Verificação extra do grupo 2 (script de trabalho /home/claude/onda9/trabalho/grupo2/g2_checar.py, fora do repositório): palavras riscadas da página (<strike> e style line-through) comparadas com as palavras entre ~~ ~~ do .md, títulos (D11, com ' — '), rótulos sem título e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-102",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14334-2022-IMPENHORABILIDADE-DE-BENS-DE-HOSPITAIS-FILANTROPICOS.md",
+  "titulo_curto": "Lei 14.334/2022 — Impenhorabilidade de bens de hospitais filantrópicos e Santas Casas de Misericórdia",
+  "linhas": 123,
+  "temas": [
+   "contratualizacao-e-parcerias"
+  ],
+  "pdf_bytes": 23402,
+  "pdf_sha256": "205aabab275786f1fd32b52cc5944a48fda9eaf56ff8804a0d76c2e9522bbd74",
+  "html_sha256": "00183e3b8b635b44b997bf2a694282bdfcb9e41379b4eb69d3568b2828fc47ba",
+  "baixado_em": "2026-12-28 23:24",
+  "palavras_pdf": 325,
+  "palavras_md": 325,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada no texto",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tema contratualizacao-e-parcerias, como sugerido.",
+   "Sem relações: a lei cita a LC 187/2021 (no acervo) só para definir as entidades; a ementa não a menciona (regra de fundamenta-se-em nas leis).",
+   "Linhas separadas por <br> fora de tabela (assinaturas e links do topo) viraram parágrafos próprios (lição 1); conferido que nenhuma assinatura ou link do topo ficou colado a outra linha.",
+   "Verificação extra do grupo 2 (script de trabalho /home/claude/onda9/trabalho/grupo2/g2_checar.py, fora do repositório): palavras riscadas da página (<strike> e style line-through) comparadas com as palavras entre ~~ ~~ do .md, títulos (D11, com ' — '), rótulos sem título e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-113",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-10651-2003-CONTROLE-DO-USO-DA-TALIDOMIDA.md",
+  "titulo_curto": "Lei 10.651/2003 — Controle do uso da talidomida",
+  "linhas": 124,
+  "temas": [
+   "assistencia-farmaceutica",
+   "prescricao-e-receituario"
+  ],
+  "pdf_bytes": 18545,
+  "pdf_sha256": "0ccec4be237825599534f5a942859e1d3e94e4e4536567f1e54f50bf67d0bf0b",
+  "html_sha256": "210d2b4bf1b1ec9d33a808c00cf53a5943680692a0d9b813b3a71d7454047760",
+  "baixado_em": "2026-12-28 23:24",
+  "palavras_pdf": 384,
+  "palavras_md": 384,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada no texto",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas assistencia-farmaceutica e prescricao-e-receituario, como sugerido.",
+   "Sem relações.",
+   "Linhas separadas por <br> fora de tabela (assinaturas e links do topo) viraram parágrafos próprios (lição 1); conferido que nenhuma assinatura ou link do topo ficou colado a outra linha.",
+   "Verificação extra do grupo 2 (script de trabalho /home/claude/onda9/trabalho/grupo2/g2_checar.py, fora do repositório): palavras riscadas da página (<strike> e style line-through) comparadas com as palavras entre ~~ ~~ do .md, títulos (D11, com ' — '), rótulos sem título e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-126",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15198-2025-ENFRENTAMENTO-DO-PARTO-PREMATURO.md",
+  "titulo_curto": "Lei 15.198/2025 — Enfrentamento do parto prematuro, Novembro Roxo e Dia Nacional da Prematuridade",
+  "linhas": 168,
+  "temas": [
+   "atencao-materna-e-infantil"
+  ],
+  "pdf_bytes": 26825,
+  "pdf_sha256": "791455ac76c45c99fc4c3e716b77dfdb99d53eee04a93572652fd0182ff22912",
+  "html_sha256": "d8ac386b61e6b999a0d2544a611903a5b37346ac5fb895396b2376a01c835509",
+  "baixado_em": "2026-12-28 23:25",
+  "palavras_pdf": 617,
+  "palavras_md": 617,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada no texto",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tema atencao-materna-e-infantil, como sugerido.",
+   "Link do topo 'Vigência' mantido no corpo em linha própria.",
+   "Sem relações.",
+   "Linhas separadas por <br> fora de tabela (assinaturas e links do topo) viraram parágrafos próprios (lição 1); conferido que nenhuma assinatura ou link do topo ficou colado a outra linha.",
+   "Verificação extra do grupo 2 (script de trabalho /home/claude/onda9/trabalho/grupo2/g2_checar.py, fora do repositório): palavras riscadas da página (<strike> e style line-through) comparadas com as palavras entre ~~ ~~ do .md, títulos (D11, com ' — '), rótulos sem título e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-103",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11107-2005-CONSORCIOS-PUBLICOS.md",
+  "titulo_curto": "Lei 11.107/2005 — Normas gerais de contratação de consórcios públicos",
+  "linhas": 385,
+  "temas": [
+   "contratualizacao-e-parcerias",
+   "organizacao-do-sus"
+  ],
+  "pdf_bytes": 47470,
+  "pdf_sha256": "b0773a261cd4cb56d19a9a4fbf7385a6d91d7df54875ff501d6c05ff14d555b1",
+  "html_sha256": "0446a81b3ca7d62d996ffc2cb2682ab2cc26aaa762cc11487f17b3c7ee21c3d6",
+  "baixado_em": "2026-12-28 23:25",
+  "palavras_pdf": 3140,
+  "palavras_md": 3140,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.662, de 2023",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas contratualizacao-e-parcerias e organizacao-do-sus, como sugerido.",
+   "Relações: altera Código Civil (art. 41, IV), Lei 8.666/1993 e Lei 8.429/1992 (arts. 16 a 18); regulamentada-por Decreto 6.017/2007 (citado no topo da página como 'Vide' e previsto no art. 20); alterada-por Leis 13.821/2019, 13.822/2019, 14.026/2020 e 14.662/2023. Nenhum desses atos está no acervo (alvo null).",
+   "Situação vigente (e não parcialmente-revogada): as revogações anotadas são de dois parágrafos (art. 12, § 1º, e art. 13, § 6º), descritas no status_documental.",
+   "Linhas separadas por <br> fora de tabela (assinaturas e links do topo) viraram parágrafos próprios (lição 1); conferido que nenhuma assinatura ou link do topo ficou colado a outra linha.",
+   "Verificação extra do grupo 2 (script de trabalho /home/claude/onda9/trabalho/grupo2/g2_checar.py, fora do repositório): palavras riscadas da página (<strike> e style line-through) comparadas com as palavras entre ~~ ~~ do .md, títulos (D11, com ' — '), rótulos sem título e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-099",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-5027-1966-CODIGO-SANITARIO-DO-DISTRITO-FEDERAL.md",
+  "titulo_curto": "Lei 5.027/1966 — Código Sanitário do Distrito Federal (lei federal de 1966)",
+  "linhas": 444,
+  "temas": [
+   "vigilancia-em-saude",
+   "estrutura-da-ses-df",
+   "doencas-infecciosas-e-transmissiveis",
+   "promocao-da-saude"
+  ],
+  "pdf_bytes": 40441,
+  "pdf_sha256": "6d11c3a4613f38a9aeac27417aff9fde0534de09baa340f570fb9551a5440c43",
+  "html_sha256": "d26cc7b9596d5413d31bf9a745c57e5ac7120b50154de823c72109a26d5773ff",
+  "baixado_em": "2026-12-28 23:26",
+  "palavras_pdf": 3774,
+  "palavras_md": 3774,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "nao-verificada",
+  "alteracao_mais_recente": "nenhuma anotada no texto",
+  "dividido": false,
+  "propostas_tema": [
+   "Proposta de tema novo 'saude-ambiental' (saneamento, água, lixo, habitação e controle de vetores; hoje sem tema próprio, a lei fica em vigilancia-em-saude). Serviria também à Lei 14.785/2023 (agrotóxicos) e à Lei 12.305/2010 (resíduos sólidos)."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Esfera federal e orgao_emissor congresso-nacional mantidos (lei federal sobre o DF, lição 9); arquivo na pasta 01.",
+   "Vigência: a página do Planalto não anota nenhuma revogação (nem da lei inteira, nem de dispositivos) nem alteração; o status_documental diz isso. Como o Código de Saúde do DF (Lei distrital 5.321/2014, no acervo) trata do mesmo assunto sem revogar expressamente esta lei e a lei atribui as competências à extinta Prefeitura do Distrito Federal, a situação ficou nao-verificada (provável revogação tácita não confirmada, CONCEITOS.md §1), em vez do padrão 'vigente' das instruções; a coordenadora pode trocar para vigente se preferir a regra literal das instruções da Onda 9.",
+   "Temas: vigilancia-em-saude e estrutura-da-ses-df (sugeridos) mais doencas-infecciosas-e-transmissiveis (Títulos V e VI) e promocao-da-saude (Parte IV).",
+   "Títulos pela D11: PARTE e TÍTULO com ###, CAPÍTULO com ####.",
+   "A frase final cita a retificação no DOU de 4.7.1966 com link para RetL5027-66.docx; o arquivo da retificação não foi transcrito (registrado nas Observações).",
+   "Sem relações.",
+   "Linhas separadas por <br> fora de tabela (assinaturas e links do topo) viraram parágrafos próprios (lição 1); conferido que nenhuma assinatura ou link do topo ficou colado a outra linha.",
+   "Verificação extra do grupo 2 (script de trabalho /home/claude/onda9/trabalho/grupo2/g2_checar.py, fora do repositório): palavras riscadas da página (<strike> e style line-through) comparadas com as palavras entre ~~ ~~ do .md, títulos (D11, com ' — '), rótulos sem título e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Vigência gravada como nao-verificada, diferente do padrão 'vigente quando a página não trouxer revogação' das instruções da Onda 9; decisão pela regra de revogação tácita do CONCEITOS.md §1, a confirmar pela coordenadora."
+  ]
+ },
+ {
+  "id": "R9-115",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14785-2023-AGROTOXICOS.md",
+  "titulo_curto": "Lei 14.785/2023 — Agrotóxicos e produtos de controle ambiental (registro, controle, inspeção e fiscalização)",
+  "linhas": 1154,
+  "temas": [
+   "vigilancia-em-saude",
+   "saude-do-trabalhador"
+  ],
+  "pdf_bytes": 127301,
+  "pdf_sha256": "a10b71f1cfc34004f9251979505f5e29651531a9e0a8ccb4576584fdf5d4d8f5",
+  "html_sha256": "4e92ef20fcef7cf5a3ba9e648695cf42a6dc9c2607c43d4a717b280b89ae8b2c",
+  "baixado_em": "2026-12-28 23:27",
+  "palavras_pdf": 12554,
+  "palavras_md": 12534,
+  "faltando": 20,
+  "sobrando": 0,
+  "explicacao_diferencas": "As 20 palavras faltando são os dois quadros do Planalto ('Presidência da República Casa Civil Secretaria Especial para Assuntos Jurídicos', 10 palavras cada) repetidos antes dos dois atos de promulgação das partes vetadas, retirados do corpo como o quadro de topo (lição 3); fora eles, nenhuma diferença.",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 15.070, de 2024",
+  "dividido": false,
+  "propostas_tema": [
+   "Proposta de tema novo 'saude-ambiental' (exposição a agrotóxicos e contaminantes ambientais; hoje em vigilancia-em-saude)."
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas vigilancia-em-saude (sugerido) e saude-do-trabalhador (proteção de trabalhadores expostos citada na lei).",
+   "Quadros do Planalto repetidos no fim da página (2) retirados do corpo; os dois atos de promulgação das partes vetadas (21/05/2024 e 01/07/2025) transcritos por inteiro, com as frases do DOU.",
+   "Relações: revoga Leis 7.802/1989 e 9.974/2000; alterada-por Lei 15.070/2024. A revogação de partes dos anexos da Lei 9.782/1999 (no acervo) e da Lei 6.938/1981, anunciada na ementa, foi vetada (art. 65, II e III) e não entrou.",
+   "Datas do DOU das três frases finais (28.12.2023, 22.5.2024, 2.7.2025) conferidas: plausíveis para os atos (27/12/2023, 21/05/2024, 01/07/2025).",
+   "Linhas separadas por <br> fora de tabela (assinaturas e links do topo) viraram parágrafos próprios (lição 1); conferido que nenhuma assinatura ou link do topo ficou colado a outra linha.",
+   "Verificação extra do grupo 2 (script de trabalho /home/claude/onda9/trabalho/grupo2/g2_checar.py, fora do repositório): palavras riscadas da página (<strike> e style line-through) comparadas com as palavras entre ~~ ~~ do .md, títulos (D11, com ' — '), rótulos sem título e parágrafos com quebra simples; nenhuma falta."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Art. 3º, § 1º, X: a página anota '(Revogado pela Lei nº 15.070, de 2024)' mas não risca o texto (o inciso IX, revogado pela mesma lei, está riscado); transcrito como está e registrado nas Observações.",
+   "O ato de promulgação de 01/07/2025 não tem assinatura na página; transcrito como está.",
+   "Ementa anuncia revogação de partes dos anexos das Leis 6.938/1981 e 9.782/1999, mas os incisos II e III do art. 65 foram vetados e não promulgados."
+  ]
+ }
+]

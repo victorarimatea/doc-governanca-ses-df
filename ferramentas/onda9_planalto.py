@@ -38,6 +38,9 @@ riscado também por estilo (text-decoration: line-through, sem <strike>); rowspa
 separados por <br>, reunidos pela D11; linha seguinte ao nome do título (rubrica) em parágrafo próprio.
 Testados pela coordenadora em 36 leis (as 3 acima, com saída idêntica, e as 33 do lote): conferência palavra
 a palavra igual em todas; mais trechos riscados em 13 e mais títulos reconhecidos em 4.
+Ajuste de 28/12/2026 (cópia do grupo 4, revisoes/onda9-lotes/2026-12-28/extratores/): botões do menu do leiaute
+novo ("Ver mais...", "Ocultar", "Texto atualizado Texto compilado") entram nos controles retirados. Testado pela
+coordenadora nas Leis 11.343/2006, 13.989/2020, 14.063/2020 e 11.105/2005: conferência igual nas quatro.
 """
 import datetime, difflib, hashlib, json, os, re, sys, unicodedata
 from collections import Counter
@@ -47,7 +50,10 @@ TOPO = {'presidência da república', 'casa civil', 'secretaria-geral', 'subchef
         'casa civil subchefia para assuntos jurídicos', 'presidência da república casa civil subchefia para assuntos jurídicos',
         'presidência da república secretaria-geral subchefia para assuntos jurídicos',
         'presidência da república casa civil secretaria especial para assuntos jurídicos'}
-CONTROLES = {'não remover', 'down', 'up', 'texto para impressão', 'imprimir'}
+CONTROLES = {'não remover', 'down', 'up', 'texto para impressão', 'imprimir',
+             # 28/12/2026 (grupo 4 do lote): botões do menu do leiaute novo do Planalto (<nav>), que mostram e ocultam
+             # a lista de links do topo e alternam o texto compilado e o atualizado; não são links para outro texto
+             'ver mais...', 'ocultar', 'texto atualizado texto compilado', 'texto compilado texto atualizado'}
 BLOCO = {'p', 'div', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'li', 'blockquote', 'center', 'dd', 'dt', 'ul', 'ol',
          'tr', 'td', 'th', 'table', 'tbody', 'thead', 'tfoot', 'body', 'html', 'form', 'section', 'article', 'pre', 'hr'}
 RISCO = {'strike', 's', 'del'}

@@ -43,7 +43,7 @@ relacoes:
     dispositivo: "art. 35"
   - tipo: alterada-por
     referencia: "Lei nº 14.621/2023"
-    alvo: null
+    alvo: "LEI-FEDERAL-14621-2023-FORMACAO-DE-ESPECIALISTAS-MAIS-MEDICOS"
     dispositivo: "arts. 1º, 2º, 2º-A, 13, 14, 16, 16-A, 18, 19-A a 19-D, 20, 22, 22-A a 22-C e 25"
   - tipo: alterada-por
     referencia: "Lei nº 15.233/2025"
@@ -59,7 +59,7 @@ relacoes:
     dispositivo: "arts. 6º e 7º"
   - tipo: revogada-por
     referencia: "Lei nº 15.527/2026"
-    alvo: null
+    alvo: "LEI-FEDERAL-15527-2026-EXAME-NACIONAL-DE-AVALIACAO-DA-FORMACAO-MEDICA"
     dispositivo: "art. 9º"
 publicacao_oficial:
   publicado: true

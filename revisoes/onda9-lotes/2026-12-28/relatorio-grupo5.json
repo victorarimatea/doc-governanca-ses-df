@@ -1,0 +1,327 @@
+[
+ {
+  "id": "R9-125",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15094-2025-TRIAGEM-DE-FIBRODISPLASIA-OSSIFICANTE.md",
+  "titulo_curto": "Lei 15.094/2025 — Exame clínico para Fibrodisplasia Ossificante Progressiva (FOP) na triagem neonatal",
+  "linhas": 107,
+  "temas": [
+   "atencao-materna-e-infantil",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "pdf_bytes": 23008,
+  "pdf_sha256": "41415675c2dca426c90f9fc1ecc051e68a2aecb2f564b93c313af513a2aded0c",
+  "html_sha256": "8f622c8446be09566db3d160f4741608deee950b2bf8974b88c7fe81dfd08003",
+  "baixado_em": "2026-12-28 23:23",
+  "palavras_pdf": 193,
+  "palavras_md": 193,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "doencas-raras-e-genetica-medica",
+    "nome": "Doenças raras e genética médica",
+    "motivo": "Reforça a proposta aberta em TAXONOMIA.md (R6-0348 e R6-0418, item TEMAS-ONDA6-L7): a Lei 15.094/2025 trata da identificação da FOP, doença genética rara, na triagem neonatal; usei atencao-materna-e-infantil e saude-da-crianca-e-do-adolescente."
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Assinaturas, separadas por <br> na página, viraram um parágrafo cada (sem mudar palavra).",
+   "Temas: atencao-materna-e-infantil (sugerido) e saude-da-crianca-e-do-adolescente (recém-nascido).",
+   "relacoes: [] — a lei não altera, revoga nem regulamenta outro ato."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-108",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14198-2021-VIDEOCHAMADAS-DE-PACIENTES-INTERNADOS.md",
+  "titulo_curto": "Lei 14.198/2021 — Videochamadas entre pacientes internados impossibilitados de receber visitas e seus familiares",
+  "linhas": 119,
+  "temas": [
+   "atencao-hospitalar",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 24248,
+  "pdf_sha256": "71c291b28a5ff71a0313ce46d2c9f0c1045fd0a814b32ffb8b6fc62d1ba20fe2",
+  "html_sha256": "81b205bcd8bd39facf0b1bf91e46fd66eb7bfb57d50a19907359c2d6b0f4a4d6",
+  "baixado_em": "2026-12-28 23:24",
+  "palavras_pdf": 307,
+  "palavras_md": 307,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: atencao-hospitalar e direitos-dos-usuarios-e-equidade, como sugerido.",
+   "relacoes: []."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Ordinais da data da assinatura grafados \"200o\" e \"133o\" na página; mantidos."
+  ]
+ },
+ {
+  "id": "R9-129",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-10289-2001-CONTROLE-DO-CANCER-DE-PROSTATA.md",
+  "titulo_curto": "Lei 10.289/2001 — Programa Nacional de Controle do Câncer de Próstata",
+  "linhas": 129,
+  "temas": [
+   "saude-do-homem",
+   "atencao-oncologica"
+  ],
+  "pdf_bytes": 18969,
+  "pdf_sha256": "143402aca8b3258c65c6b06d755ad5213763bd7d3ab82ec6afb8df7cb6b5ef68",
+  "html_sha256": "d1bdf67c54240fa59646b4b1c9e5c6d82fd0bf07af53e8e61a9526118890f4e1",
+  "baixado_em": "2026-12-28 23:24",
+  "palavras_pdf": 359,
+  "palavras_md": 359,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 13.045, de 2014",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Link do topo \"Mensagem de veto\" mantido no corpo em linha própria.",
+   "Assinaturas separadas em parágrafos.",
+   "relacoes: alterada-por Lei nº 13.045/2014 (alvo null, fora do acervo)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Ordinais com a letra \"o\" sobrescrita (\"Art. 1o\", \"LEI No\"); mantidos.",
+   "Incisos I a IV com travessão e inciso V com hífen; inciso IV termina com ponto antes do V incluído; mantidos como na página."
+  ]
+ },
+ {
+  "id": "R9-124",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-15138-2025-POLITICA-NACIONAL-SOBRE-DOENCAS-INFLAMATORIAS-INTESTINAIS.md",
+  "titulo_curto": "Lei 15.138/2025 — Política Nacional de Assistência, Conscientização e Orientação sobre as Doenças Inflamatórias Intestinais (Doença de Crohn e Retocolite Ulcerativa) e campanha Maio Roxo",
+  "linhas": 145,
+  "temas": [
+   "doencas-cronicas-nao-transmissiveis",
+   "apoio-diagnostico",
+   "atencao-ambulatorial-especializada"
+  ],
+  "pdf_bytes": 26411,
+  "pdf_sha256": "153760f4216f1bd22db5f8b223ab5003c58fb1421a53fd57745d57be7a20c0d5",
+  "html_sha256": "d606f428a33cb2d428b30f188035eb5e962720f49fb34d2a05e073b1e14f3df3",
+  "baixado_em": "2026-12-28 23:25",
+  "palavras_pdf": 483,
+  "palavras_md": 483,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Links do topo \"Mensagem de veto\" e \"Vigência\", separados por <br>, viraram parágrafos próprios; assinaturas idem.",
+   "Temas: doencas-cronicas-nao-transmissiveis (sugerido), apoio-diagnostico (colonoscopias e exames em 30 dias) e atencao-ambulatorial-especializada (OCIs, atenção especializada).",
+   "relacoes: []."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-107",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14534-2023-CPF-COMO-NUMERO-UNICO.md",
+  "titulo_curto": "Lei 14.534/2023 — CPF como número único e suficiente de identificação do cidadão nos bancos de dados de serviços públicos",
+  "linhas": 215,
+  "temas": [
+   "cadastros-e-sistemas-de-informacao",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 27321,
+  "pdf_sha256": "c663f9cfcdd37cf764b0c2458a1feb32addf200eed2f34f2e4591682b8ef3dbe",
+  "html_sha256": "d25b697eca8097f46eff02ec88f7d264f59b56f046fcf33b64b809d5789aae79",
+  "baixado_em": "2026-12-28 23:25",
+  "palavras_pdf": 791,
+  "palavras_md": 791,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Ato alterador: relações altera Leis nº 7.116/1983, 9.454/1997, 13.444/2017 (alvo null) e 13.460/2017 (alvo LEI-FEDERAL-13460-2017-DIREITOS-DO-USUARIO-DE-SERVICOS-PUBLICOS); revoga Lei nº 13.444/2017, art. 5º, § 2º, I, b.",
+   "Temas: cadastros-e-sistemas-de-informacao (sugerido) e direitos-dos-usuarios-e-equidade (identificação do usuário do serviço público, Lei 13.460/2017).",
+   "publicacao_oficial: DOU de 11/01/2023, edição extra."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Ordinais \"202o\" e \"135o\" na data da assinatura; mantidos."
+  ]
+ },
+ {
+  "id": "R9-109",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11903-2009-RASTREAMENTO-DE-MEDICAMENTOS.md",
+  "titulo_curto": "Lei 11.903/2009 — Sistema Nacional de Controle de Medicamentos (rastreamento, identificação das embalagens e bula digital)",
+  "linhas": 254,
+  "temas": [
+   "assistencia-farmaceutica",
+   "vigilancia-em-saude",
+   "cadastros-e-sistemas-de-informacao"
+  ],
+  "pdf_bytes": 45548,
+  "pdf_sha256": "1f0e863309b52accbb81c09745b3512bb3669f368a924fc045e02576268971c6",
+  "html_sha256": "5241287cb76700ba55a8c5d38141b28be3e2507ae3abaf176f511896f97c0fe4",
+  "baixado_em": "2026-12-28 23:26",
+  "palavras_pdf": 2012,
+  "palavras_md": 2012,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.338, de 2022",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Marcador do brasão Image4.gif (sem texto alternativo) retirado do corpo.",
+   "37 trechos riscados (17 <strike> e 20 line-through, 971 palavras) conferidos um a um contra a página.",
+   "Situação vigente, com as revogações parciais (Leis 13.410/2016 e 14.338/2022) descritas no status_documental.",
+   "Temas: assistencia-farmaceutica (sugerido), vigilancia-em-saude e cadastros-e-sistemas-de-informacao."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Página mistura ordinais \"1o\" e \"1º\" e incisos com travessão e hífen; mantidos."
+  ]
+ },
+ {
+  "id": "R9-095",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14621-2023-FORMACAO-DE-ESPECIALISTAS-MAIS-MEDICOS.md",
+  "titulo_curto": "Lei 14.621/2023 — Estratégia Nacional de Formação de Especialistas para a Saúde (Mais Médicos), Revalida e transformação da Adaps em AGSUS",
+  "linhas": 526,
+  "temas": [
+   "ensino-em-servico",
+   "atencao-primaria-a-saude",
+   "atencao-ambulatorial-especializada",
+   "remuneracao-e-incentivos"
+  ],
+  "pdf_bytes": 59460,
+  "pdf_sha256": "8bca088d5570a0d5b883e7dea82a6e3487d8e8108b7235079e4e9e8e7f33470a",
+  "html_sha256": "ecd92d9a71a8b9dfe1e280ecad8704229d2be64219aea08fe67b82756c5a0c1c",
+  "baixado_em": "2026-12-28 23:27",
+  "palavras_pdf": 4506,
+  "palavras_md": 4506,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Relações com os alvos do acervo: altera e revoga partes da Lei nº 12.871/2013 (LEI-FEDERAL-12871-2013-PROGRAMA-MAIS-MEDICOS) e da Lei nº 13.958/2019 (LEI-FEDERAL-13958-2019-MEDICOS-PELO-BRASIL); altera a Lei nº 13.959/2019 (alvo null).",
+   "Rótulos CAPÍTULO III e Seções II a IV do texto dado à Lei 13.958/2019 (entre aspas) não viraram títulos Markdown.",
+   "Conversão da MP nº 1.165/2023 citada nas Observações, sem relação (não há tipo para conversão).",
+   "Temas: ensino-em-servico e atencao-ambulatorial-especializada (sugeridos), mais atencao-primaria-a-saude e remuneracao-e-incentivos (indenizações e bolsas)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "As relações inversas já gravadas em LEI-FEDERAL-12871-2013-PROGRAMA-MAIS-MEDICOS e LEI-FEDERAL-13958-2019-MEDICOS-PELO-BRASIL (alterada-por / revogada-por Lei nº 14.621/2023) estão com alvo null; podem passar a LEI-FEDERAL-14621-2023-FORMACAO-DE-ESPECIALISTAS-MAIS-MEDICOS (não editei: arquivos de outros lotes)."
+  ]
+ },
+ {
+  "id": "R9-134",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14344-2022-LEI-HENRY-BOREL.md",
+  "titulo_curto": "Lei 14.344/2022 — Lei Henry Borel (prevenção e enfrentamento da violência doméstica e familiar contra a criança e o adolescente)",
+  "linhas": 522,
+  "temas": [
+   "atencao-as-pessoas-em-situacao-de-violencia",
+   "saude-da-crianca-e-do-adolescente"
+  ],
+  "pdf_bytes": 56839,
+  "pdf_sha256": "eff5356932d1c6c46ff6d1e705aa2c7e83f010c78dc136aa6ab6a62d37fac2ec",
+  "html_sha256": "071d4b78e51c1f61d27bd0b476d2a15a679d9f68b3656a2f5a3b369ebf5beb6b",
+  "baixado_em": "2026-12-28 23:28",
+  "palavras_pdf": 5129,
+  "palavras_md": 5129,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.826, de 2024",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Tema principal atencao-as-pessoas-em-situacao-de-violencia (já existe na taxonomia) e saude-da-crianca-e-do-adolescente (sugerido).",
+   "Relações: fundamenta-se-em CF, art. 226, § 8º, e art. 227, § 4º (base da ementa, alvo null); altera ECA (alvo LEI-FEDERAL-8069-1990-ESTATUTO-DA-CRIANCA-E-DO-ADOLESCENTE), Código Penal e Leis 7.210/1984, 8.072/1990 e 13.431/2017 (alvo null); alterada-por Lei nº 14.826/2024.",
+   "Nome curto \"Lei Henry Borel\" no título, como a Lei Maria da Penha do acervo."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Inciso VI do art. 5º termina com ponto antes do VII incluído; ordinais \"201o\" e \"134o\"; mantidos."
+  ]
+ },
+ {
+  "id": "R9-112",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-11105-2005-LEI-DE-BIOSSEGURANCA.md",
+  "titulo_curto": "Lei 11.105/2005 — Lei de Biossegurança (OGM, células-tronco embrionárias, CNBS, CTNBio e Política Nacional de Biossegurança)",
+  "linhas": 638,
+  "temas": [
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 59840,
+  "pdf_sha256": "d4b97050a9c8ad153066dbd43a3abd12059600e3eb5ec8369a5c4b8c97b97b8d",
+  "html_sha256": "ca8e58c2493911d776815d479b953ae004b80c76f062155a020e925c874e2cac",
+  "baixado_em": "2026-12-28 23:29",
+  "palavras_pdf": 6060,
+  "palavras_md": 6060,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 11.460, de 2007",
+  "dividido": false,
+  "propostas_tema": [
+   {
+    "slug": "pesquisa-em-saude",
+    "nome": "Pesquisa em saúde",
+    "motivo": "Reforça a proposta R9-035 (lote de 25/12/2026): o art. 5º da Lei 11.105/2005 regula a pesquisa e terapia com células-tronco embrionárias e exige a aprovação dos comitês de ética em pesquisa; usei vigilancia-em-saude como único tema."
+   },
+   {
+    "slug": "vigilancia-sanitaria-de-produtos",
+    "nome": "Vigilância sanitária de produtos",
+    "motivo": "Reforça as propostas R9-014/R9-055/R9-050: OGM e derivados, registro e fiscalização (arts. 16 e 40, rotulagem de alimentos)."
+   }
+  ],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Página em leiaute novo do Planalto (cabeçalho em <header> com h1 a h3, sem brasão); cabeçalho retirado do corpo.",
+   "Relações: regulamenta CF, art. 225, § 1º, II, IV e V; regulamentada-por Decreto nº 5.591/2005; revoga Lei 8.974/1995, MP 2.191-9/2001 e arts. da Lei 10.814/2003; altera Lei 6.938/1981 (Anexo VIII); alterada-por Lei 11.460/2007 (todos alvo null).",
+   "Rótulo \"ANEXO VIII\" do texto dado à Lei 6.938/1981 não virou título Markdown; tabela de 4 colunas em Markdown.",
+   "Vigente: os arts. 35 e 36 (safra 2004/2005) são transitórios, mas a página não marca a lei como exaurida."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Aspa de abertura de \"ANEXO VIII sem a de fechamento; \"(VETADO )\" com espaço no art. 12, § 2º; mantidos."
+  ]
+ }
+]

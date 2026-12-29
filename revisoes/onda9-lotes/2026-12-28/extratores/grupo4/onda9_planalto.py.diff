@@ -1,0 +1,14 @@
+--- ferramentas/onda9_planalto.py
++++ grupo4/onda9_planalto.py
+@@ -47,7 +47,10 @@
+         'casa civil subchefia para assuntos jurídicos', 'presidência da república casa civil subchefia para assuntos jurídicos',
+         'presidência da república secretaria-geral subchefia para assuntos jurídicos',
+         'presidência da república casa civil secretaria especial para assuntos jurídicos'}
+-CONTROLES = {'não remover', 'down', 'up', 'texto para impressão', 'imprimir'}
++CONTROLES = {'não remover', 'down', 'up', 'texto para impressão', 'imprimir',
++             # grupo 4, 28/12/2026: botões do menu do leiaute novo do Planalto (<nav>), que mostram e ocultam a lista
++             # de links do topo e alternam o texto compilado e o atualizado; não são links para outro texto
++             'ver mais...', 'ocultar', 'texto atualizado texto compilado', 'texto compilado texto atualizado'}
+ BLOCO = {'p', 'div', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'li', 'blockquote', 'center', 'dd', 'dt', 'ul', 'ol',
+          'tr', 'td', 'th', 'table', 'tbody', 'thead', 'tfoot', 'body', 'html', 'form', 'section', 'article', 'pre', 'hr'}
+ RISCO = {'strike', 's', 'del'}

@@ -30,9 +30,9 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 23.212/2002", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Regimento Interno da SES-DF (Decreto distrital nº 34.213/2013)", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 10.216/2001", alvo: "LEI-FEDERAL-10216-2001-REFORMA-PSIQUIATRICA", dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 7.853/1989", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 7.853/1989", alvo: "LEI-FEDERAL-7853-1989-APOIO-AS-PESSOAS-COM-DEFICIENCIA", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 3.298/1999", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 10.048/2000", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 10.048/2000", alvo: "LEI-FEDERAL-10048-2000-PRIORIDADE-DE-ATENDIMENTO", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 10.741/2003", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 8.069/1990", alvo: "LEI-FEDERAL-8069-1990-ESTATUTO-DA-CRIANCA-E-DO-ADOLESCENTE", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 12.764/2012", alvo: null, dispositivo: null}

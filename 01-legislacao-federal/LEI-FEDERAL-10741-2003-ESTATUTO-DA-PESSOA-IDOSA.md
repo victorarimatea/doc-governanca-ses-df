@@ -30,7 +30,7 @@ relacoes:
   - {tipo: altera, referencia: "Decreto-Lei nº 3.688/1941 (Lei das Contravenções Penais)", alvo: null, dispositivo: "art. 21, parágrafo único"}
   - {tipo: altera, referencia: "Lei nº 9.455/1997", alvo: null, dispositivo: "art. 1º, § 4º, II"}
   - {tipo: altera, referencia: "Lei nº 6.368/1976", alvo: null, dispositivo: "art. 18, III"}
-  - {tipo: altera, referencia: "Lei nº 10.048/2000", alvo: null, dispositivo: "art. 1º"}
+  - {tipo: altera, referencia: "Lei nº 10.048/2000", alvo: "LEI-FEDERAL-10048-2000-PRIORIDADE-DE-ATENDIMENTO", dispositivo: "art. 1º"}
 publicacao_oficial:
   publicado: true
   veiculo: "2003-10-03 (DOU)"

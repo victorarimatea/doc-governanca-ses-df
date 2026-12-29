@@ -39,7 +39,7 @@ relacoes:
     dispositivo: "arts. 428 e 433"
   - tipo: altera
     referencia: "Lei nº 7.853/1989"
-    alvo: null
+    alvo: "LEI-FEDERAL-7853-1989-APOIO-AS-PESSOAS-COM-DEFICIENCIA"
     dispositivo: null
   - tipo: altera
     referencia: "Lei nº 8.036/1990"
@@ -47,7 +47,7 @@ relacoes:
     dispositivo: "art. 20"
   - tipo: altera
     referencia: "Lei nº 8.078/1990 (Código de Defesa do Consumidor)"
-    alvo: null
+    alvo: "LEI-FEDERAL-8078-1990-CODIGO-DE-DEFESA-DO-CONSUMIDOR"
     dispositivo: null
   - tipo: altera
     referencia: "Lei nº 8.213/1991"
@@ -59,7 +59,7 @@ relacoes:
     dispositivo: "art. 2º"
   - tipo: altera
     referencia: "Lei nº 8.429/1992"
-    alvo: null
+    alvo: "LEI-FEDERAL-8429-1992-IMPROBIDADE-ADMINISTRATIVA"
     dispositivo: "art. 11"
   - tipo: altera
     referencia: "Lei nº 8.666/1993"
@@ -87,11 +87,11 @@ relacoes:
     dispositivo: "art. 56"
   - tipo: altera
     referencia: "Lei nº 10.048/2000"
-    alvo: null
+    alvo: "LEI-FEDERAL-10048-2000-PRIORIDADE-DE-ATENDIMENTO"
     dispositivo: "art. 1º"
   - tipo: altera
     referencia: "Lei nº 10.098/2000"
-    alvo: null
+    alvo: "LEI-FEDERAL-10098-2000-ACESSIBILIDADE"
     dispositivo: null
   - tipo: altera
     referencia: "Lei nº 10.257/2001 (Estatuto da Cidade)"
