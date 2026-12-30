@@ -35,7 +35,7 @@ relacoes:
     dispositivo: "art. 20, parágrafo único"
   - tipo: altera
     referencia: "Lei nº 13.959/2019"
-    alvo: null
+    alvo: "LEI-FEDERAL-13959-2019-REVALIDA"
     dispositivo: "art. 2º"
   - tipo: altera
     referencia: "Lei nº 13.958/2019"

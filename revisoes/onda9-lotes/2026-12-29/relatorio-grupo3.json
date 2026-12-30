@@ -1,0 +1,76 @@
+[
+ {
+  "id": "R9-146",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14924-2024-TECNICO-EM-NUTRICAO-E-DIETETICA.md",
+  "titulo_curto": "Lei 14.924/2024 — Profissão de técnico em nutrição e dietética",
+  "linhas": 204,
+  "temas": [
+   "nutricao-clinica",
+   "etica-e-exercicio-profissional"
+  ],
+  "pdf_bytes": 33512,
+  "pdf_sha256": "7a73e0af8e9b0f5ec24be3314e7e50a606a519a7524294dd4dbdf0d073475487",
+  "html_sha256": "de42265f576fb1934537ca1bb6ed291226bb7a8912e643b1a811b32c8a9345dd",
+  "baixado_em": "2026-12-29 23:23",
+  "palavras_pdf": 1156,
+  "palavras_md": 1156,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Temas: nutricao-clinica (sugerido, principal) e etica-e-exercicio-profissional, como nas Leis 6.583/1978 e 8.234/1991 do acervo (profissão e conselhos).",
+   "Relações: altera a Lei nº 6.583/1978 (no acervo, alvo LEI-FEDERAL-6583-1978-CONSELHOS-DE-NUTRICIONISTAS), dispositivo 'ementa, título do Capítulo I e arts. 1º a 7º, 18, 22, 23 e 24'.",
+   "Assinaturas, separadas por <br> no mesmo parágrafo da página, transcritas uma por parágrafo (lição 1); única mudança manual no corpo convertido.",
+   "O 'CAPÍTULO I / DOS CONSELHOS FEDERAL E REGIONAIS DE NUTRIÇÃO' do art. 8º é texto entre aspas da nova redação da Lei 6.583/1978: ficou como texto, sem título Markdown.",
+   "Publicação: DOU de 15/07/2024, retificado em 16/07/2024 (frase final da página); asterisco final mantido."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-141",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-12594-2012-SINASE-ATENCAO-A-SAUDE.md",
+  "titulo_curto": "Lei 12.594/2012 — Sinase: atenção integral à saúde do adolescente em cumprimento de medida socioeducativa (recorte: Título II, Capítulo V, arts. 60 a 66)",
+  "linhas": 207,
+  "temas": [
+   "saude-da-crianca-e-do-adolescente",
+   "saude-prisional",
+   "saude-mental"
+  ],
+  "pdf_bytes": 109128,
+  "pdf_sha256": "71e3ab6286b9a57fa989e70b72ec218d0d04ab33e256c468e1aec3eee1c9a5b5",
+  "html_sha256": "b41c03cc82254bff113f52a360c2f339c965cedde5285695692509cb779fbeaf",
+  "baixado_em": "2026-12-29 23:24",
+  "palavras_pdf": 897,
+  "palavras_md": 897,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Recorte: conferência sobre PDF gerado só do recorte (HTML cortado nos mesmos pontos, mesma folha de estilo; 4 páginas, 25372 bytes, SHA-256 09f196612df8ec8c4f8a66d5a3bac5d0a246e730dc1d23a620b57185dde7b3f6, arquivo de trabalho em /home/claude/onda9/trabalho/grupo3/), 897 = 897 palavras. Página inteira (PDF guardado, 35 páginas): 10.273 palavras no PDF e no corpo convertido, 0 faltando e 0 sobrando; as 9.376 palavras de diferença são o texto fora do recorte.",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "nenhuma anotada (a página não tem trechos riscados nem notas de alteração)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Recorte: título, links do topo ('Mensagem de veto', 'Vigência'), ementa, preâmbulo, rótulo e nome do Título II, Capítulo V inteiro (Seções I e II) e fecho (data, seis assinaturas, frase do DOU e asterisco).",
+   "Art. 66 '(VETADO).' incluído: é o último dispositivo da Seção II do Capítulo V, antes do Capítulo VI; a lista do lote dizia 'arts. 60 a 65'. Título e status_documental dizem 'arts. 60 a 66', com o art. 66 vetado. Se a coordenadora preferir o recorte estrito, basta retirar a linha do art. 66 do corpo (a conferência do recorte passa a 894 palavras e precisa ser refeita).",
+   "Temas: os dois sugeridos (saude-da-crianca-e-do-adolescente principal; saude-prisional, pela privação de liberdade, embora o tema descreva o sistema prisional) e saude-mental, pela Seção II (transtorno mental e dependência de álcool e substâncias psicoativas; remissão à Lei 10.216/2001).",
+   "Relações: as nove leis e decretos-leis que a ementa diz alterados (tipo altera); só a Lei 8.069/1990 está no acervo (alvo LEI-FEDERAL-8069-1990-ESTATUTO-DA-CRIANCA-E-DO-ADOLESCENTE). Os dispositivos alteradores ficam fora do recorte; a Lei 12.213/2010 (art. 88) não está na ementa e não foi listada.",
+   "Vigência: vigente. A página não tem link 'Texto compilado', riscados nem notas de alteração; sem indício de revogação tácita ou inconstitucionalidade nos arts. 60 a 66.",
+   "Assinaturas, separadas por <br> no mesmo parágrafo da página, transcritas uma por parágrafo (lição 1); única mudança manual no corpo convertido do recorte.",
+   "Recorte gerado pelo script /home/claude/onda9/trabalho/grupo3/recorte_12594.py, que importa ferramentas/onda9_planalto.py sem alterá-lo (CSS, nfc, sha, converter, conferir).",
+   "Proposta de ajuste do extrator (não aplicada, sem teste): (1) nome de CAPÍTULO partido em dois parágrafos p.Cap ('DAS VISITAS A ADOLESCENTE EM CUMPRIMENTO DE MEDIDA DE' / 'INTERNAÇÃO', Capítulo VI do Título II desta lei, fora do recorte) sai com só a primeira linha no título; juntar parágrafos p.Cap consecutivos que não sejam rótulo nem 'Art.'; (2) um comando 'recortar <html> <inicio> <fim>' no onda9_planalto.py que corte o HTML por unidades, gere o PDF com a mesma folha de estilo e rode o conferir, como o script deste grupo."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Capítulo VI do Título II (fora do recorte): o nome está partido em dois parágrafos na página; no corpo convertido da página inteira ficou '#### CAPÍTULO VI — DAS VISITAS A ADOLESCENTE EM CUMPRIMENTO DE MEDIDA DE' seguido de 'INTERNAÇÃO' em parágrafo próprio. Não afeta o recorte."
+  ]
+ }
+]

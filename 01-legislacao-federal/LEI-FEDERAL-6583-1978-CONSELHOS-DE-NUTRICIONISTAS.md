@@ -25,7 +25,7 @@ vigencia:
   verificada_em: "2026-12-26"
   fonte_verificacao: "Texto compilado do Planalto"
 relacoes:
-  - {tipo: alterada-por, referencia: "Lei nº 14.924/2024", alvo: null, dispositivo: "ementa; Capítulo I; arts. 1º a 7º; art. 18, parágrafo único; arts. 22 e 23; art. 24, parágrafo único"}
+  - {tipo: alterada-por, referencia: "Lei nº 14.924/2024", alvo: "LEI-FEDERAL-14924-2024-TECNICO-EM-NUTRICAO-E-DIETETICA", dispositivo: "ementa; Capítulo I; arts. 1º a 7º; art. 18, parágrafo único; arts. 22 e 23; art. 24, parágrafo único"}
   - {tipo: revogada-por, referencia: "Lei nº 9.098/1995", alvo: null, dispositivo: "art. 20, §§ 8º e 10"}
   - {tipo: revoga, referencia: "Lei nº 5.276/1967", alvo: null, dispositivo: "arts. 7º e 10"}
 publicacao_oficial:

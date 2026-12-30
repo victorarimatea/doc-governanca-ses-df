@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-28 (Onda 9: 40 leis federais da saúde pública na pasta 01)
-**Total de arquivos:** 940 (895 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-29 (Onda 9: 12 leis federais da saúde pública na pasta 01)
+**Total de arquivos:** 952 (907 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 01-legislacao-federal/ (156 documentos)
+## 01-legislacao-federal/ (168 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -183,6 +183,18 @@
 | `LEI-FEDERAL-8501-1992-CADAVER-NAO-RECLAMADO-PARA-ESTUDO.md` | Lei 8.501/1992 — Cadáver não reclamado para estudo e pesquisa | ~138 |
 | `LEI-FEDERAL-9010-1995-TERMINOLOGIA-OFICIAL-DA-HANSENIASE.md` | Lei 9.010/1995 — Terminologia oficial relativa à hanseníase | ~143 |
 | `LEI-FEDERAL-9797-1999-CIRURGIA-PLASTICA-REPARADORA-DA-MAMA-NO-SUS.md` | Lei 9.797/1999 — Cirurgia plástica reconstrutiva da mama no SUS | ~150 |
+| `LEI-FEDERAL-10029-2000-VOLUNTARIADO-EM-SERVICOS-AUXILIARES-DE-SAUDE.md` | Lei 10.029/2000 — Voluntariado em serviços auxiliares de saúde e de defesa civil nas Polícias Militares e Corpos de Bombeiros Militares | ~136 |
+| `LEI-FEDERAL-12594-2012-SINASE-ATENCAO-A-SAUDE.md` | Lei 12.594/2012 — Sinase: atenção integral à saúde do adolescente em cumprimento de medida socioeducativa (recorte: Título II, Capítulo V, arts. 60 a 66) | ~207 |
+| `LEI-FEDERAL-13959-2019-REVALIDA.md` | Lei 13.959/2019 — Exame Nacional de Revalidação de Diplomas Médicos (Revalida) | ~156 |
+| `LEI-FEDERAL-14126-2021-VISAO-MONOCULAR-COMO-DEFICIENCIA.md` | Lei 14.126/2021 — Visão monocular como deficiência | ~112 |
+| `LEI-FEDERAL-14768-2023-DEFINICAO-DE-DEFICIENCIA-AUDITIVA.md` | Lei 14.768/2023 — Definição de deficiência auditiva | ~107 |
+| `LEI-FEDERAL-14924-2024-TECNICO-EM-NUTRICAO-E-DIETETICA.md` | Lei 14.924/2024 — Profissão de técnico em nutrição e dietética | ~204 |
+| `LEI-FEDERAL-3999-1961-SALARIO-MINIMO-DE-MEDICOS-E-DENTISTAS.md` | Lei 3.999/1961 — Salário mínimo de médicos e cirurgiões-dentistas | ~181 |
+| `LEI-FEDERAL-6686-1979-EXERCICIO-DA-ANALISE-CLINICO-LABORATORIAL.md` | Lei 6.686/1979 — Exercício da análise clínico-laboratorial | ~116 |
+| `LEI-FEDERAL-6710-1979-TECNICO-EM-PROTESE-DENTARIA.md` | Lei 6.710/1979 — Profissão de Técnico em Prótese Dentária | ~140 |
+| `LEI-FEDERAL-7210-1984-EXECUCAO-PENAL-ASSISTENCIA.md` | Lei 7.210/1984 — Lei de Execução Penal (recorte: Da Assistência, arts. 10 a 27) | ~262 |
+| `LEI-FEDERAL-8213-1991-PREVIDENCIA-SOCIAL-ACIDENTE-DO-TRABALHO.md` | Lei 8.213/1991 — Planos de Benefícios da Previdência Social (recorte: arts. 19 a 23, acidente do trabalho e comunicação de acidente) | ~231 |
+| `LEI-FEDERAL-9982-2000-ASSISTENCIA-RELIGIOSA-NOS-HOSPITAIS.md` | Lei 9.982/2000 — Assistência religiosa nas entidades hospitalares e nos estabelecimentos prisionais | ~118 |
 
 ---
 
