@@ -1,0 +1,139 @@
+[
+ {
+  "id": "R9-144",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-3999-1961-SALARIO-MINIMO-DE-MEDICOS-E-DENTISTAS.md",
+  "titulo_curto": "Lei 3.999/1961 — Salário mínimo de médicos e cirurgiões-dentistas",
+  "linhas": 181,
+  "temas": [
+   "remuneracao-e-incentivos",
+   "jornada-e-escalas"
+  ],
+  "pdf_bytes": 31272,
+  "pdf_sha256": "31c1b3ab50fb62c701b7316abd03d091d3f7e1a4d9c2934f0251cd4167c3d10c",
+  "html_sha256": "6dbc6e797a12b2a227eb6e51ae9af7802e12cdce1eafa31d8a8fdc13a02c7706",
+  "baixado_em": "2026-12-29 23:24",
+  "palavras_pdf": 1088,
+  "palavras_md": 1088,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "nao-verificada",
+  "alteracao_mais_recente": "Decreto-Lei nº 66, de 1966 (revogação do art. 17)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigência: nao-verificada. A página anota só a revogação do art. 17 (Decreto-Lei nº 66/1966) e \"(Vide ADPF 325)\" no art. 5º. Pela ficha do Senado, o acórdão da ADPF 325 (18/03/2022, DOU 25/03/2022) considerou o art. 5º recepcionado, com interpretação conforme e congelamento da base de cálculo no salário mínimo da data da ata, vedados reajustes automáticos (CF, art. 7º, IV; SV 4). Esse entendimento alcança o reajuste automático do art. 7º, e há indícios de revogação tácita ou perda de objeto não anotados (art. 18, contribuição previdenciária sob regime anterior à Lei 8.212/1991; art. 19, Conselho Nacional do Serviço Social, extinto pelo art. 33 da Lei 8.742/1993). Explicado no status_documental e nas Observações.",
+   "relacoes: revogada-por Decreto-Lei nº 66/1966 (art. 17), alvo null (não está no acervo).",
+   "Assinatura \"JOão GOULART\" (código da página, maiúsculas só por text-transform) transcrita como \"JOÃO GOULART\", como a página mostra; explicado nas Observações.",
+   "Publicação: DOU de 21/12/1961 (frase final da página; ficha da Câmara: Seção 1, p. 11274). Título da página \"15 de dezembro de 1961\" (data_criacao) e fecho \"21 de dezembro de 1961\" mantidos como estão.",
+   "Temas: remuneracao-e-incentivos e jornada-e-escalas (sugeridos)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O título da página data a lei de 15/12/1961 e o fecho diz \"Brasília, em 21 de dezembro de 1961\" (data da publicação no DOU); mantidos como estão.",
+   "A página não registra o resultado da ADPF 325 (só \"Vide ADPF 325\") nem efeito sobre o art. 7º; o acervo não tem situação própria para dispositivo recepcionado com interpretação conforme — sugiro decisão da coordenação."
+  ]
+ },
+ {
+  "id": "R9-149",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-10029-2000-VOLUNTARIADO-EM-SERVICOS-AUXILIARES-DE-SAUDE.md",
+  "titulo_curto": "Lei 10.029/2000 — Voluntariado em serviços auxiliares de saúde e de defesa civil nas Polícias Militares e Corpos de Bombeiros Militares",
+  "linhas": 136,
+  "temas": [
+   "jornada-e-escalas"
+  ],
+  "pdf_bytes": 19350,
+  "pdf_sha256": "329fe3f5144650f9a0e212ae73c9492ed0a49ec4f914dcac3d6c0ee6df361921",
+  "html_sha256": "3d8b70ebe1a10fa7a394c3da7abeb4ef862ce0ed010045451a58436f5add80c2",
+  "baixado_em": "2026-12-29 23:24",
+  "palavras_pdf": 471,
+  "palavras_md": 471,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigência: vigente. A página anota \"(Vide ADIN 4173)\" no art. 3º, I, sem o resultado; pela ficha do Senado, a ADI 4.173 (acórdão de 19/12/2018, DOU 11/02/2019) declarou inconstitucional só a expressão \"e menores de vinte e três anos\", rejeitados os demais pedidos. Como a decisão atinge uma expressão e não a lei, a situação ficou vigente, com a decisão descrita no status_documental e nas Observações; o texto ficou sem risco, como na página.",
+   "Assinaturas separadas por <br> no mesmo parágrafo (FERNANDO HENRIQUE CARDOSO / José Gregori) separadas em dois parágrafos à mão.",
+   "Temas: jornada-e-escalas (sugerido; força de trabalho voluntária). relacoes: [] (a lei não altera, revoga nem regulamenta outro ato)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A página não risca nem anota o resultado da ADI 4.173 sobre a expressão \"e menores de vinte e três anos\" do art. 3º, I."
+  ]
+ },
+ {
+  "id": "R9-139",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14768-2023-DEFINICAO-DE-DEFICIENCIA-AUDITIVA.md",
+  "titulo_curto": "Lei 14.768/2023 — Definição de deficiência auditiva",
+  "linhas": 107,
+  "temas": [
+   "saude-da-pessoa-com-deficiencia",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 21446,
+  "pdf_sha256": "5285839d03b7312dc40b45ef71329f606dc56ce931a620ea851f7f2da091fe79",
+  "html_sha256": "2adb2646cce58e0a1ce07229fe0ab90a24d150f3c09967eaf98f72ad608c852b",
+  "baixado_em": "2026-12-29 23:23",
+  "palavras_pdf": 267,
+  "palavras_md": 267,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "nao-verificada",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigência: nao-verificada. O art. 2º dá vigência temporária \"até que sejam criados e implementados os instrumentos de avaliação previstos no § 2º do art. 2º da Lei nº 13.146/2015\". O Planalto não anota fim de vigência, mas há indício de que a condição pode estar se cumprindo (segundo noticiário especializado, Resolução CNJ nº 630/2025, instrumento unificado obrigatório nos processos judiciais desde 02/03/2026; instrumentos do BPC, Decreto nº 12.534/2025); não confirmei se o instrumento do Poder Executivo previsto na LBI foi criado e implementado.",
+   "relacoes: []. O § 2º do art. 1º e o art. 2º remetem à LBI (LEI-FEDERAL-13146-2015-LEI-BRASILEIRA-DE-INCLUSAO), mas são remissões, não altera/revoga/regulamenta; a remissão está registrada nas Observações com o id_documento da LBI.",
+   "Lei promulgada nos termos do art. 66, § 5º, da CF (veto rejeitado); só a assinatura do Presidente. Publicação: DOU de 22/12/2023, edição extra.",
+   "Temas: saude-da-pessoa-com-deficiencia (sugerido) e direitos-dos-usuarios-e-equidade (como a LBI e a Lei 7.853/1989 no acervo)."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Lei de vigência temporária (art. 2º) sem anotação de fim de vigência no Planalto."
+  ]
+ },
+ {
+  "id": "R9-138",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-14126-2021-VISAO-MONOCULAR-COMO-DEFICIENCIA.md",
+  "titulo_curto": "Lei 14.126/2021 — Visão monocular como deficiência",
+  "linhas": 112,
+  "temas": [
+   "saude-da-pessoa-com-deficiencia",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 22693,
+  "pdf_sha256": "b26873a1147017b5c4f985bd2bbfc149effc16e9f8f17d39ae26b65006460235",
+  "html_sha256": "0e1b9041c18de5d138068b553518b78f4e768b19381fed49edf249b40da753a0",
+  "baixado_em": "2026-12-29 23:22",
+  "palavras_pdf": 145,
+  "palavras_md": 145,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "sem alterações anotadas",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Vigência: vigente, sem alteração anotada; a nota \"(Vide)\" do art. 1º remete ao Decreto nº 10.654/2021 (pelo endereço do link) e ficou no corpo como está.",
+   "relacoes: []. O parágrafo único do art. 1º manda aplicar à visão monocular o § 2º do art. 2º da LBI (LEI-FEDERAL-13146-2015-LEI-BRASILEIRA-DE-INCLUSAO); é remissão de aplicação, não altera/revoga/regulamenta, e ficou registrada nas Observações com o id_documento da LBI. O Decreto nº 10.654/2021 não foi registrado como regulamentada-por porque a página o cita só como \"(Vide)\", não como \"Regulamento\".",
+   "Temas: saude-da-pessoa-com-deficiencia (sugerido) e direitos-dos-usuarios-e-equidade."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ }
+]

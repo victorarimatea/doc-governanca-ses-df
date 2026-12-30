@@ -1,0 +1,41 @@
+[
+ {
+  "id": "R9-140",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-7210-1984-EXECUCAO-PENAL-ASSISTENCIA.md",
+  "titulo_curto": "Lei 7.210/1984 — Lei de Execução Penal (recorte: Da Assistência, arts. 10 a 27)",
+  "linhas": 262,
+  "temas": [
+   "saude-prisional",
+   "atencao-materna-e-infantil",
+   "direitos-dos-usuarios-e-equidade"
+  ],
+  "pdf_bytes": 196074,
+  "pdf_sha256": "fd844e96b521168a61862f233d7cd27dc26e88f3208fdecda2ee78e1eaf7da1e",
+  "html_sha256": "3b4070f2119fb27eeb2ac5ff8b399dccd0123a91586121e1d81efa0014eabcf0",
+  "baixado_em": "2026-12-29 23:22",
+  "palavras_pdf": 1242,
+  "palavras_md": 1242,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Recorte: conferência sobre um PDF gerado só do recorte (HTML montado cortado nos mesmos pontos, mesma folha de estilo e mesmo WeasyPrint 70.0; 6 páginas, 31.992 bytes, SHA-256 ea9bf88c52222495b5fe25b71bda5d4a6e01369b9c162efcd15efb33a1be1cd9, arquivo de trabalho em /home/claude/onda9/trabalho/grupo2/recorte.pdf): 1.242 palavras de cada lado, sem diferença. A página inteira (PDF de 65 páginas registrado em pdf_sha256/pdf_bytes, o que vai para o ramo entrada) tem 19.749 palavras no PDF e no corpo convertido, também sem diferença.",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 14.326, de 2022 (no recorte); Lei nº 15.410, de 2026 (na lei inteira)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Recorte feito no DOM do HTML montado por /home/claude/onda9/trabalho/grupo2/recorte.py, que importa onda9_planalto.py sem alterá-lo (CSS, nfc e converter) e gera o PDF do recorte; o corpo do recorte é igual, linha a linha, ao trecho correspondente do corpo da página inteira. Sugere-se guardar o script no rastro do lote (revisoes/onda9-lotes/2026-12-29/) como modelo para os próximos recortes.",
+   "Fora do recorte também o link 'Download para anexo (Índice)' (ANL7210.pdf) e o asterisco vermelho que ficam depois da frase do DOU: não fazem parte do fecho (data, assinaturas e frase do DOU).",
+   "titulo_curto ajustado de 'Lei de Execução Penal (assistência à saúde do preso)' para 'Lei de Execução Penal (recorte: Da Assistência, arts. 10 a 27)', porque o recorte cobre as oito seções da assistência (material, saúde, jurídica, educacional, social, religiosa e ao egresso), não só a saúde; nome do arquivo mantido como o arquivo_previsto.",
+   "Temas: saude-prisional (principal), atencao-materna-e-infantil (art. 14, §§ 3º e 4º: pré-natal, parto, puerpério e recém-nascido) e direitos-dos-usuarios-e-equidade (assistência como dever do Estado a população vulnerável).",
+   "relacoes só do recorte: alterada-por Leis 11.942/2009, 12.313/2010, 13.163/2015 e 14.326/2022; regulamentada-por Decreto 11.843/2023 (destino dos links '(Regulamento)' dos arts. 10, 11, 25, 26 e 27). Os links do topo '(Vide Decreto nº 6.049/2007)' e '(Vide Decreto nº 7.627/2011)' não dizem a relação e ficaram fora de relacoes.",
+   "Links do topo (na mesma célula de leiaute) e assinaturas (separadas por <br>) postos um por parágrafo no .md."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "Art. 18-A, § 3º: o número '7.627' aparece solto antes da anotação '(Incluído pela Lei nº 13.163, de 2015)'; na página é um link para o Decreto nº 7.627/2011. Mantido como está e anotado nas Observações.",
+   "Art. 11, III: 'III -jurídica;' sem espaço depois do hífen, como na página."
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "R9-143",
+  "arquivo_md": "01-legislacao-federal/LEI-FEDERAL-8213-1991-PREVIDENCIA-SOCIAL-ACIDENTE-DO-TRABALHO.md",
+  "titulo_curto": "Lei 8.213/1991 — Planos de Benefícios da Previdência Social (recorte: arts. 19 a 23, acidente do trabalho e comunicação de acidente)",
+  "linhas": 231,
+  "temas": [
+   "saude-do-trabalhador"
+  ],
+  "pdf_bytes": 460592,
+  "pdf_sha256": "5ac37aeddcd3be0c04ac0a1f8770b30bcc3bb45eb0c64faca78c7f393fac553f",
+  "html_sha256": "d61d2bcb5abe74a4462c87897f15eb40c1b271e9d36cb88e640a6c19600d4138",
+  "baixado_em": "2026-12-29 23:29",
+  "palavras_pdf": 1576,
+  "palavras_md": 1576,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Recorte: PDF do HTML cortado nos mesmos pontos (mesma folha de estilo, funções do onda9_planalto.py importadas, 5 páginas, 30.655 bytes, SHA-256 d190a86389633642afced0ad5cebe2ff65f76436f899831f6bd006829d83e4ac, arquivo de trabalho) contra a transcrição: 1.576 palavras cada, 0 faltando e 0 sobrando. Página inteira (PDF do 'tudo', 107 páginas, o que vai para o ramo entrada) contra o corpo convertido inteiro: 50.710 e 50.709 palavras, 2 faltando e 1 sobrando, fora do recorte: na redação riscada do art. 106 o PDF quebra a linha depois do travessão de 'Contribuição–CIC' e a conferência lê 'contribuição' e 'cic' separadas onde o corpo tem 'contribuição–cic'. As duas contagens estão nas Observações.",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "no recorte: Lei Complementar nº 150, de 2015; na página inteira: Lei nº 15.415, de 2026, e Medida Provisória nº 1.355, de 2026 (fora do recorte)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "riscados": "Recorte: 9 elementos riscados na página (8 <strike> com texto e 1 por estilo text-decoration: line-through, a redação original do caput do art. 21-A; mais 1 <strike> vazio em volta de uma âncora), todos com ~~ ~~, em 6 trechos; 315 palavras riscadas nos dois lados (checagem do grupo, trabalho/grupo1/checar_riscados.py). Nenhum ordinal riscado. Página inteira: 753 elementos riscados, todos cobertos, em 652 trechos.",
+  "decisoes": [
+   "Fonte trocada por decisão da coordenadora (29/12/2026): l8213cons.htm, o texto compilado com as redações anteriores riscadas (D9), no lugar do endereço do manifesto (l8213compilado.htm), que traz só a redação atual, sem riscados. Mesmo nome-base e mesmo .md, substituído. Os arquivos da página antiga (HTML, PDF, JSON, corpo, recorte e scripts da primeira versão) estão guardados só para rastro em trabalho/grupo1/pagina-compilado/. As Observações dizem por que a fonte é a l8213cons.htm.",
+   "Recorte dos arts. 19 a 23 (19, 20, 21, 21-A, 22 e 23, com as redações riscadas) com título do documento, links do topo (Texto compilado, Mensagem de veto e os Vide), ementa, preâmbulo, rótulos do Título III, do Capítulo II e da Seção I (Das Espécies de Prestações) e fecho (data, duas assinaturas, frase do DOU e o asterisco que vem depois dela, como nos lotes anteriores). O que ficou de fora está nas Observações.",
+   "Conferência do recorte: HTML montado cortado nos pontos do recorte (filhos do body: preâmbulo; TÍTULO III e nome; Capítulo II e nome; Seção I e nome; Art. 19 até antes de Seção II; Brasília até o fim), PDF gerado com op.CSS e WeasyPrint e corpo convertido com op.converter, importando ferramentas/onda9_planalto.py sem alteração (trabalho/grupo1/cortar_8213.py).",
+   "Links do topo e assinaturas, separados por <br>, em parágrafos próprios (lição 1); 'Vide Lei nº 15.371, de 2026' e 'Vigência' são dois links na mesma linha da página e ficaram numa linha só.",
+   "Vigência dos arts. 19 a 23: vigente. A nova página traz as anotações da MP 905/2019: as duas alíneas d do inciso IV do art. 21 revogadas, riscadas, com '(Revogado pela Medida Provisória nº 905, de 2019 (Revogada pela Medida Provisória nº 955, de 2020)' riscado e 'Vigência encerrada' / '(Vigência encerrada)' sem risco, e depois a alínea d em vigor. Transcritas como estão; nas duas notas o parêntese de '(Revogado pela…' não fecha, como na página. Conferidas também a LC 150/2015 (art. 37) e a Lei 13.846/2019 (o art. 24 não toca os arts. 19 a 23).",
+   "Relações: alterada-por LC 150/2015 (art. 19, caput; art. 21-A, caput e § 2º; art. 22, caput) e Lei 11.430/2006 (art. 21-A, caput e §§ 1º e 2º, incluídos; art. 22, § 5º, incluído), as anotadas no recorte; nenhuma das duas está no acervo (alvo null). A revogação pela MP 905/2019 não entrou como revogada-por, porque perdeu efeito com a MP 955/2020 e a alínea está em vigor; está explicada no status_documental e nas Observações. Os 'Vide' do topo e o '(Vide Medida Provisória nº 316, de 2006)', riscado, não são relações.",
+   "Temas: só saude-do-trabalhador (o sugerido); a comunicação de acidente do art. 22 é feita à Previdência Social, não é notificação em saúde.",
+   "Nome do arquivo mantido como na lista; arquivo final com 20.817 bytes, sem divisão."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O endereço do manifesto (l8213compilado.htm) traz só a redação atual, sem riscados; a fonte passou a ser a l8213cons.htm, por decisão da coordenadora. A coluna url do manifesto continua com o endereço antigo (não editei o manifesto).",
+   "Frase do DOU sem ponto final e com espaços duplos na página ('republicado 11.4.1996  e republicado  em'); mantida, com os espaços normalizados como faz o extrator."
+  ]
+ }
+]

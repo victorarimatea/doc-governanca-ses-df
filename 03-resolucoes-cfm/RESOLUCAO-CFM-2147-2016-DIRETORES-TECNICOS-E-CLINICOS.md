@@ -31,7 +31,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 6.821/2009", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 12.842/2013", alvo: "LEI-FEDERAL-12842-2013-ATO-MEDICO", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Decreto nº 20.931/1932", alvo: null, dispositivo: null}
-  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.999/1961", alvo: null, dispositivo: null}
+  - {tipo: fundamenta-se-em, referencia: "Lei nº 3.999/1961", alvo: "LEI-FEDERAL-3999-1961-SALARIO-MINIMO-DE-MEDICOS-E-DENTISTAS", dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei nº 6.839/1980", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 997/1980", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Resolução CFM nº 1.481/1997", alvo: null, dispositivo: null}

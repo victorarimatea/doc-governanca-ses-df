@@ -2,6 +2,54 @@
 
 ---
 
+## v1.95.0 — 2026-12-29
+
+**Tipo de alteração:** Transcrição — Onda 9, quinta noite (29/12/2026): 12 leis federais da saúde pública na pasta 01, as últimas da fila
+**Autorizado por:** tarefa agendada da Onda 9 (pedido do Victor de 24/12/2026, PR #55); `AUTONOMIA.md` §1 (transcrição conferida, metadados, índice, controle, roteiro e backlog)
+**Status:** ativo
+**Exposição de motivos:** quinta noite do R9-03. A fila (`onda9_fila.py 40 --palavras 150000`) deu as 12 leis pendentes que restavam, todas do lote 3 (prioridade baixa, R9-138 a R9-149), com 16.229 palavras de peso (a página inteira nas leis inteiras e um quinto dela nos três recortes). Cinco agentes em paralelo, equilibrados pelo peso com o acréscimo de 800 palavras por lei: cada recorte longo num grupo (8.213/1991; 7.210/1984; 12.594/2012 com a 14.924/2024) e as 8 leis pequenas em dois grupos de 4; terminaram entre 4,1 e 6,5 minutos. A caixa de decisões não tinha resposta do Victor sobre a Onda 9: os seis decretos-leis seguem `aguarda-decisao: ESPECIE-DECRETO-LEI-ONDA9`, e os itens TITULOS-HIFEN-ONDA9 (prazo 01/01/2027) e QUEBRAS-BR-ONDA9 (prazo 03/01/2027) ainda estão no prazo. Com este lote, a fila da Onda 9 fica vazia: faltam só os seis decretos-leis.
+
+### Alterações
+- 12 transcrições novas em `01-legislacao-federal/` (8.421 palavras), do texto compilado do Planalto baixado em 29/12/2026 pelo Chromium sem interface, nenhuma dividida:
+  - **Recortes (3, `tipo_documental: "Lei Federal (recorte)"`):** Lei 8.213/1991, arts. 19 a 23 (acidente do trabalho e comunicação de acidente, R9-143; 1.576 palavras, 6 trechos riscados); Lei 7.210/1984, Lei de Execução Penal, Título II, Capítulo II — Da Assistência, arts. 10 a 27 (R9-140; 1.242 palavras); Lei 12.594/2012, Sinase, Título II, Capítulo V — atenção integral à saúde do adolescente, arts. 60 a 66 (R9-141; 897 palavras). Em cada um, o HTML foi cortado nos mesmos pontos do .md e o PDF do recorte gerado com a mesma folha de estilo para a conferência; o PDF guardado é o da página inteira, e as Observações trazem as duas contagens;
+  - **Pessoas com deficiência (2):** Lei 14.126/2021 (visão monocular, R9-138), Lei 14.768/2023 (deficiência auditiva, R9-139);
+  - **Profissões, remuneração e formação (5):** Lei 3.999/1961 (salário mínimo de médicos e cirurgiões-dentistas, R9-144), Lei 6.686/1979 (análise clínico-laboratorial, R9-145), Lei 14.924/2024 (técnico em nutrição e dietética, R9-146), Lei 6.710/1979 (técnico em prótese dentária, R9-147), Lei 13.959/2019 (Revalida, R9-148);
+  - **Outras (2):** Lei 9.982/2000 (assistência religiosa nos hospitais e estabelecimentos prisionais, R9-142), Lei 10.029/2000 (voluntariado em serviços auxiliares de saúde e defesa civil, R9-149).
+- Lei 8.213/1991: o endereço do manifesto (`l8213compilado.htm`) traz só a redação atual, sem as redações anteriores riscadas nem a nota da MP 905/2019. A coordenadora mandou refazer o recorte a partir de `l8213cons.htm`, o texto compilado com o histórico (D9); o manifesto passou a ter esse endereço, com a razão na coluna `observacao`.
+- Lei 12.594/2012: o recorte da lista dizia "arts. 60 a 65"; o agente incluiu o art. 66 "(VETADO).", último dispositivo da Seção II, para o Capítulo V ficar inteiro. Mantido pela coordenadora; o título e o `status_documental` dizem "arts. 60 a 66".
+- Vigência: 8 `vigente` e 4 `nao-verificada` (`CONCEITOS.md` §1): Lei 3.999/1961 (ADPF 325: art. 5º recepcionado com interpretação conforme, sem reajuste automático pelo salário mínimo, o que alcança o art. 7º, que o Planalto não anota; arts. 18 e 19 sem objeto, com o Conselho Nacional do Serviço Social extinto), Lei 14.768/2023 (vigência condicionada à criação dos instrumentos de avaliação do art. 2º, § 2º, da LBI, que pode estar se cumprindo), Lei 6.686/1979 (provável perda de objeto: lei de transição para a habilitação Farmácia-Bioquímica, que acabou) e Lei 6.710/1979 (art. 3º, quitação do imposto sindical, contribuição facultativa desde a Lei 13.467/2017). A Lei 10.029/2000 ficou `vigente`, com a ADI 4.173 (expressão "e menores de vinte e três anos" do art. 3º, I, inconstitucional) no `status_documental`, porque o Planalto não risca a expressão.
+- Conferência palavra a palavra: as 12 leis sem diferença (nos recortes, o PDF do recorte e o .md; nas páginas inteiras, também sem diferença, salvo a Lei 8.213/1991, com 2 palavras faltando e 1 sobrando fora do recorte, no art. 106 riscado, explicadas nas Observações).
+- Revisão da coordenadora (`revisoes/onda9-lotes/2026-12-29/coordenadora/`): conferência independente do riscado (`riscado.py`) nas 12 leis, sem falta (nos recortes, contra o HTML cortado de cada um: 8.213/1991, 10 elementos e 1.639 caracteres de cada lado; 7.210/1984, 1 e 93); nenhum título com " - " ou " – " entre rótulo e nome; começo e fecho dos 12 corpos lidos (links do topo e assinaturas em parágrafos próprios, frase do DOU no fim).
+- Relações: 4 alvos preenchidos (`coordenadora/alvos.py`), todos em documentos que já estavam no acervo: Leis 14.621/2023 e 15.527/2026 (→ 13.959/2019), Lei 6.583/1978 (→ 14.924/2024) e Resolução CFM 2.147/2016 (→ 3.999/1961). O script achou mais três, desfeitos à mão: Leis 11.340/2006 e 14.344/2022 alteram o art. 152 da LEP, e a LBI altera dispositivos da Lei 8.213/1991 fora dos arts. 19 a 23; como a LEP e a 8.213 entraram em recorte sem esses dispositivos, os alvos ficaram `null`. Só o campo `alvo` mudou; o texto desses documentos não mudou.
+- `revisoes/ONDA-9-MANIFESTO.tsv`: 12 leis com o caminho do .md (e o endereço novo da R9-143); `INDICE.md` e `REVISAO-CONTROLE.md` (seção 01, 168 documentos; total 907 documentos), `README.md` (pasta 01 com 168 documentos), `TAXONOMIA.md` (distribuição recontada sobre 907, por diferença), `ROADMAP-ACERVO.md` v1.32 (R9-03: 143 de 149).
+- Rastro dos recortes: os três scripts de corte guardados em `revisoes/onda9-lotes/2026-12-29/recortes/` (importam o `onda9_planalto.py` sem alterá-lo), como modelo para os próximos recortes (Código Penal e CLT, entre os decretos-leis).
+- PDFs gerados (12, 972 KB, SHA-256 iguais aos das Observações) guardados no ramo `entrada`, pasta `onda-9-leis-federais/` (143 PDFs ao todo).
+- `ferramentas/onda9_planalto.py` sem mudança: nenhum agente usou cópia ajustada.
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência palavra a palavra registrada nas Observações das 12 leis (`onda9_consolidar.py`: 12 aprovadas, 0 reprovadas, nenhum aviso).
+2. Front matter lido sem erro nos 908 arquivos com cabeçalho (907 documentos e a nota comparativa); temas só da `taxonomia-temas.yml`; campos analíticos com valores controlados; todo `alvo` aponta para documento existente ou é `null`.
+3. `INDICE.md` e `REVISAO-CONTROLE.md`: 907 documentos, iguais ao número de arquivos.
+4. Nenhum arquivo apagado.
+5. Esta entrada. `reintegrar.py --verificar-todos`: 7 documentos divididos com SHA-256 conferido; `hierarquia.py`: 908 arquivos classificados.
+
+### Lições
+- Recorte de lei longa pesa como uma lei média: um quinto da página no peso da fila funcionou, e um recorte por grupo deixou os grupos parelhos.
+- O endereço "compilado" do Planalto nem sempre é o texto compilado com histórico: na Lei 8.213/1991, `l8213compilado.htm` traz só a redação atual, e `l8213cons.htm` traz as redações riscadas. Vale conferir, nas leis muito alteradas, se a página tem trechos riscados antes de transcrever.
+- Preencher `alvo` com um documento em recorte só serve quando o dispositivo da relação está no recorte: o `alvos.py` não sabe disso, e a revisão é à mão.
+- O acervo não tem como dizer, na situação de vigência, que o STF declarou inconstitucional ou recepcionou com interpretação conforme um dispositivo que o Planalto não anota (ADI 5779 na noite de 28/12; ADPF 325 e ADI 4.173 nesta). Os agentes usaram `nao-verificada` ou `vigente` com a decisão no `status_documental`; levado à caixa (VIGENCIA-STF-ONDA9).
+- Nenhum agente rodou git, e os cinco separaram à mão as linhas de `<br>`.
+
+### Pendências
+- Caixa de decisões: ESPECIE-DECRETO-LEI-ONDA9 (reservada, 6 decretos-leis esperando; é o que falta para fechar a Onda 9), TEMAS-ONDA9-2026-12-24, -25, -26 e -28 (reservados), TITULOS-HIFEN-ONDA9 (prazo 01/01/2027), QUEBRAS-BR-ONDA9 (prazo 03/01/2027) e os itens novos ENCERRAR-TAREFA-ONDA9 (reservado: o que fazer com a tarefa noturna agora que a fila está vazia) e VIGENCIA-STF-ONDA9 (reservado).
+- Vigência a conferir na revisão semanal: Lei 3.999/1961 (acórdão da ADPF 325), Lei 14.768/2023 (instrumento de avaliação da deficiência do art. 2º, § 2º, da LBI), Lei 6.686/1979 e Lei 6.710/1979 (perda de objeto e revogação tácita parcial), Lei 10.029/2000 (ADI 4.173).
+- Relações inversas (`alterada-por`) nas leis antigas do acervo e na nova: Lei 6.583/1978 já aponta para a 14.924/2024; a Lei 13.959/2019 tem `alterada-por` com a MP 1.370/2026 (`alvo: null`).
+- `TAXONOMIA.md`: a recontagem completa (`contar_temas.py`, que lê só o primeiro nível das pastas) dá C3 `transferencias-e-capacidade` com 9 como tema principal e 31 no total, contra 17 e 39 da tabela; a diferença vem de antes desta noite e de documentos em subpastas. Recontar com leitura recursiva na revisão semanal.
+- Lei 12.594/2012 (fora do recorte): o nome do Capítulo VI do Título II vem partido em dois parágrafos na página ("…MEDIDA DE" / "INTERNAÇÃO"); só interessa se a lei for transcrita inteira.
+- Extrator, propostas não testadas: juntar parágrafos `p.Cap` seguidos que não sejam rótulo nem "Art." (nome de capítulo partido, grupo 3); comando `recortar` no `onda9_planalto.py` que corte o HTML por unidades, gere o PDF e confira (grupos 2 e 3; modelos em `recortes/`). Mais as pendências das noites anteriores.
+
+---
+
 ## v1.94.0 — 2026-12-28
 
 **Tipo de alteração:** Transcrição — Onda 9, quarta noite (28/12/2026): 40 leis federais da saúde pública na pasta 01

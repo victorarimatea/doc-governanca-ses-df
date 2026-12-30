@@ -39,7 +39,7 @@ relacoes:
     dispositivo: "art. 2º, parágrafo único, e arts. 5º-A e 5º-B"
   - tipo: altera
     referencia: "Lei nº 13.959/2019"
-    alvo: null
+    alvo: "LEI-FEDERAL-13959-2019-REVALIDA"
     dispositivo: "art. 2º, § 3º, I, § 4º e § 5º, II"
   - tipo: altera
     referencia: "Lei nº 10.861/2004"
