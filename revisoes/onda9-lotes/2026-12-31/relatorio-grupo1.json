@@ -1,0 +1,43 @@
+[
+ {
+  "id": "R9-097",
+  "arquivo_md": "01-legislacao-federal/DECRETO-LEI-FEDERAL-5452-1943-CLT-SEGURANCA-E-MEDICINA-DO-TRABALHO.md",
+  "titulo_curto": "Decreto-Lei 5.452/1943 — Consolidação das Leis do Trabalho (recorte: Título II, Capítulo V, Da Segurança e da Medicina do Trabalho, arts. 154 a 201)",
+  "linhas": 1168,
+  "temas": [
+   "saude-do-trabalhador"
+  ],
+  "pdf_bytes": 2018331,
+  "pdf_sha256": "46a6fd308f45e120453dcb6e2c1e1aebac477c1bc04ab2378c926b809906b85d",
+  "html_sha256": "fe74895a5ef5d278e66f2f7bf550006480d06ea54216157ee408f41f5a81896b",
+  "baixado_em": "2026-12-31 07:36",
+  "palavras_pdf": 18234,
+  "palavras_md": 18234,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Recorte: PDF do HTML cortado nos mesmos pontos (mesma folha de estilo, funções do onda9_planalto.py importadas sem alteração, 37 páginas, 199.149 bytes, SHA-256 c985ca19e805a0a9e5986ffc5dd90dfbc9139effdef7eca219cf35872b06ebe1, arquivo de trabalho em trabalho/grupo1/recorte/) contra a transcrição: 18.234 palavras cada, 0 faltando e 0 sobrando. Página inteira (PDF do 'tudo', 442 páginas, o que vai para o ramo entrada) contra o corpo convertido inteiro: 218.790 e 218.843 palavras, 10 faltando e 63 sobrando, todas fora do recorte; sem contar a ordem, 0 faltando e 53 sobrando: valores em cruzeiros da segunda coluna de duas tabelas riscadas do antigo art. 580, que o PDF não mostra porque as linhas pontilhadas da primeira coluna empurram a segunda para fora da página; as outras 10 são palavras do quadro de atividades e categorias do fim da página lidas em outra ordem. As duas contagens estão nas Observações.",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "no recorte: Lei nº 15.377, de 2026 (art. 169-A, parágrafo único); na página inteira: Lei nº 15.601, de 2026 (fora do recorte)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "riscados": "Recorte: 406 elementos <strike> (25 vazios, em volta de âncoras ou espaços) e nenhum riscado por estilo line-through; todos com ~~ ~~, em 340 trechos; 12.075 palavras riscadas nos dois lados (checagem do grupo, trabalho/grupo1/checar_riscados_5452.py, rodada sobre o .md final). Nenhum ordinal riscado. Página inteira (del5452.htm): 4.076 <strike> (231 vazios) e 151 por estilo, em 3.360 trechos no corpo convertido; as únicas diferenças da checagem na página inteira são ordinais em que o risco começa no meio da palavra (ex.: 'o' riscado de '3o'), fora do recorte. A página do manifesto (del5452compilado.htm) tem só 106 <strike> e 10 por estilo e não traz as redações anteriores.",
+  "decisoes": [
+   "Fonte: del5452.htm (redações anteriores riscadas, D9), no lugar do endereço do manifesto (del5452compilado.htm), que traz só a redação atual (106 <strike> na página inteira; no recorte, só o parêntese final da anotação do art. 159 riscado e os arts. 202 a 223 como '(Revogado pela Lei nº 6.514, de 22.12.1977)'). A del5452cons.htm não existe (404). Segue a decisão da coordenadora no caso da Lei 8.213/1991 (29/12/2026). O texto sem risco do recorte é igual nas duas páginas, palavra por palavra. Arquivos da página do manifesto guardados só para rastro em trabalho/grupo1/pagina-compilado/. As Observações explicam a escolha.",
+   "Espécie decreto-lei pela decisão ESPECIE-DECRETO-LEI-ONDA9: tipo_documental 'Decreto-Lei Federal (recorte)', autor 'Presidência da República', orgao_emissor presidencia-da-republica, especie decreto-lei, esfera federal, natureza normativa.",
+   "Recorte: título, links do topo, ementa, preâmbulo, arts. 1º e 2º do decreto-lei, fecho (data, assinaturas de Getúlio Vargas e Alexandre Marcondes Filho, frase do DOU), título 'CONSOLIDAÇÃO DAS LEIS DO TRABALHO', rótulo do Título II e o Capítulo V inteiro, dos rótulos riscados das redações de 1943 e 1967 até antes do Título II-A, com as Seções I a XVI, os arts. 154 a 201 e as redações anteriores riscadas, inclusive os arts. 202 a 223 revogados pela Lei 6.514/1977, que estão no capítulo. Na página, o fecho vem logo depois do art. 2º do decreto-lei, antes do texto da CLT (anexo aprovado pelo decreto-lei); ficou nessa posição, como na página, e não no fim. Os arts. 1º e 2º do decreto-lei entraram porque são o texto do próprio ato e ligam o preâmbulo ao fecho. O asterisco vermelho do fim da página, depois do último quadro, ficou de fora.",
+   "Conferência do recorte: filhos do body do HTML montado mantidos de 0 até 'CONSOLIDAÇÃO DAS LEIS DO TRABALHO' (índice 27); do <ol> do Título II (índice 120) só os dois primeiros parágrafos (rótulo e nome); do primeiro rótulo riscado 'CAPÍTULO V' (1601) até antes do Título II-A (2573). PDF com op.CSS e WeasyPrint e corpo com op.converter (trabalho/grupo1/recorte-5452-grupo1.py, adaptado de revisoes/onda9-lotes/2026-12-29/recortes/recorte-8213-grupo1.py).",
+   "Correções à mão no corpo, sem mudar palavra: links do topo (parágrafos da mesma célula) em parágrafos próprios; '~~SECÇÃO I~~' e '~~Introdução~~' reunidos como '##### ~~SECÇÃO I~~ — ~~Introdução~~' (a grafia 'SECÇÃO' não entra na regra de títulos do extrator); §§ 4º e 5º riscados do antigo art. 208, separados por <br>, em dois parágrafos. Nenhum título com ' - ' entre rótulo e nome; todos com ' — '. Nenhuma linha de texto colada à seguinte.",
+   "Vigência: vigente. Súmula Vinculante nº 4 do STF (2008; RE 565.714, Tema 25) atinge a base de cálculo do adicional de insalubridade do art. 192 (salário mínimo) e não está anotada pelo Planalto: citada no status_documental e nas Observações, sem situação nova. A ADI 5.322 (2023), que manteve o exame toxicológico do art. 168, §§ 6º e 7º, está citada só nas Observações. As redações da MP 905/2019 (riscadas, com 'Vigência encerrada') perderam a vigência com a MP 955/2020.",
+   "Relações: fundamenta-se-em Constituição de 1937, art. 180 (preâmbulo); regulamentado-por Decreto nº 10.854/2021 (link 'Regulamento' do topo); alterada-por Leis 6.514/1977, 7.855/1989, 12.740/2012, 12.997/2014, 13.103/2015, 14.457/2022, 14.684/2023, 14.766/2023, 14.846/2024 e 15.377/2026, nos dispositivos do recorte em vigor; nenhuma no acervo (alvo null). Redações riscadas (DL 229/1967, Lei 4.654/1965, MP 89/1989, MP 905/2019) e os 'Vide' não entraram como relação.",
+   "Temas: só saude-do-trabalhador (o sugerido). remuneracao-e-incentivos foi considerado para os adicionais de insalubridade e periculosidade, mas a descrição do tema é a remuneração vinculada à assistência.",
+   "Nome do arquivo mantido como na lista; arquivo final com 136 KB, sem divisão."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O endereço do manifesto (del5452compilado.htm) traz só a redação atual, sem as redações anteriores riscadas; a fonte passou a ser a del5452.htm. A coluna url do manifesto pode ser atualizada pela coordenadora.",
+   "Na página, o fecho do decreto-lei fica antes do texto da CLT, e não no fim; o pedido de 'fecho no fim' não se aplica a esta página (ver decisões)."
+  ]
+ }
+]

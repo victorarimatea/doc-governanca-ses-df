@@ -24,7 +24,7 @@ A camada e o ramo **não são gravados** nos documentos. São calculados do cabe
   - Federal: Constituição Federal e emendas constitucionais
   - Distrital: Lei Orgânica do DF e suas emendas
 - **B — Leis**
-  - Federal: leis complementares, leis ordinárias, medidas provisórias e decretos legislativos
+  - Federal: leis complementares, leis ordinárias, decretos-leis (atos com força de lei de 1937–1946 e 1965–1988, recebidos como lei ordinária), medidas provisórias e decretos legislativos
   - Distrital: leis complementares e leis distritais
 - **C — Decretos regulamentares**
   - Federal: decretos do Presidente da República
@@ -73,7 +73,7 @@ A camada e o ramo **não são gravados** nos documentos. São calculados do cabe
 ## 5. Campos do cabeçalho usados no cálculo
 
 - `natureza`: `normativa`, `assistencial`, `ordinatoria` (valor novo), `gestao`, `referencia-externa`, `artigo`.
-- `especie`: lista da skill de transcrição. Valores novos propostos para a v1.16: `emenda-constitucional`, `medida-provisoria`, `decreto-legislativo`, `pcdt`, `manual`, `linha-de-cuidado`, `pop`, `parecer`, `memorando-circular`, `circular`, `oficio-circular`, `comunicado`.
+- `especie`: lista da skill de transcrição. Valores novos propostos para a v1.16: `emenda-constitucional`, `medida-provisoria`, `decreto-legislativo`, `pcdt`, `manual`, `linha-de-cuidado`, `pop`, `parecer`, `memorando-circular`, `circular`, `oficio-circular`, `comunicado`. Valor novo da v1.22.1 (decisão ESPECIE-DECRETO-LEI-ONDA9, 31/12/2026): `decreto-lei`, na camada B.
 - `esfera`: dá o ramo quando o documento ainda não tem `orgao_emissor`.
 - `orgao_emissor` (campo novo, valores em `hierarquia.yml`) e `unidade_emissora` (campo novo, texto livre com a sigla da unidade, como SES/SETIS). `orgao_emissor` está preenchido nos 307 documentos desde a v1.62.0 (etapa H3); `unidade_emissora` é opcional e vai sendo preenchido nas transcrições novas e nas revisões.
 

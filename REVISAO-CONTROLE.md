@@ -6,7 +6,7 @@
 
 ---
 
-Uma linha por documento do acervo (908 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
+Uma linha por documento do acervo (914 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
 
 | Coluna | Conteúdo |
 |---|---|
@@ -189,6 +189,12 @@ Uma linha por documento do acervo (908 linhas, inclusive a nota comparativa do P
 | `LEI-FEDERAL-7210-1984-EXECUCAO-PENAL-ASSISTENCIA` | 1.0 | 2026-12-29 | v1.22 | `LEI-FEDERAL-7210-1984-EXECUCAO-PENAL-ASSISTENCIA.pdf` · 191 KB · `fd844e96b521168a` | 2026-12-29 (texto compilado do Planalto) | 2027-06-29 |
 | `LEI-FEDERAL-8213-1991-PREVIDENCIA-SOCIAL-ACIDENTE-DO-TRABALHO` | 1.0 | 2026-12-29 | v1.22 | `LEI-FEDERAL-8213-1991-PREVIDENCIA-SOCIAL-ACIDENTE-DO-TRABALHO.pdf` · 450 KB · `5ac37aeddcd3be0c` | 2026-12-29 (texto compilado do Planalto) | 2027-06-29 |
 | `LEI-FEDERAL-9982-2000-ASSISTENCIA-RELIGIOSA-NOS-HOSPITAIS` | 1.0 | 2026-12-29 | v1.22 | `LEI-FEDERAL-9982-2000-ASSISTENCIA-RELIGIOSA-NOS-HOSPITAIS.pdf` · 18 KB · `975b28ad04395ec3` | 2026-12-29 (texto compilado do Planalto) | 2027-06-29 |
+| `DECRETO-LEI-FEDERAL-212-1967-SEGURANCA-SANITARIA` | 1.0 | 2026-12-31 | v1.22 | `DECRETO-LEI-FEDERAL-212-1967-SEGURANCA-SANITARIA.pdf` · 23 KB · `20e1bec4f90f1954` | 2026-12-31 (texto compilado do Planalto) | 2027-06-31 |
+| `DECRETO-LEI-FEDERAL-2848-1940-CODIGO-PENAL-CRIMES-LIGADOS-A-SAUDE` | 1.0 | 2026-12-31 | v1.22 | `DECRETO-LEI-FEDERAL-2848-1940-CODIGO-PENAL-CRIMES-LIGADOS-A-SAUDE.pdf` · 626 KB · `4bb44d9235f95587` | 2026-12-31 (texto compilado do Planalto) | 2027-06-31 |
+| `DECRETO-LEI-FEDERAL-4657-1942-LINDB` | 1.0 | 2026-12-31 | v1.22 | `DECRETO-LEI-FEDERAL-4657-1942-LINDB.pdf` · 47 KB · `44782d1acb834d8e` | 2026-12-31 (texto compilado do Planalto) | 2027-06-31 |
+| `DECRETO-LEI-FEDERAL-5452-1943-CLT-SEGURANCA-E-MEDICINA-DO-TRABALHO` | 1.0 | 2026-12-31 | v1.22 | `DECRETO-LEI-FEDERAL-5452-1943-CLT-SEGURANCA-E-MEDICINA-DO-TRABALHO.pdf` · 1971 KB · `46a6fd308f45e120` | 2026-12-31 (texto compilado do Planalto) | 2027-06-31 |
+| `DECRETO-LEI-FEDERAL-938-1969-FISIOTERAPEUTA-E-TERAPEUTA-OCUPACIONAL` | 1.0 | 2026-12-31 | v1.22 | `DECRETO-LEI-FEDERAL-938-1969-FISIOTERAPEUTA-E-TERAPEUTA-OCUPACIONAL.pdf` · 20 KB · `9fd97fa7525e98e4` | 2026-12-31 (texto compilado do Planalto) | 2027-06-31 |
+| `DECRETO-LEI-FEDERAL-986-1969-NORMAS-BASICAS-SOBRE-ALIMENTOS` | 1.0 | 2026-12-31 | v1.22 | `DECRETO-LEI-FEDERAL-986-1969-NORMAS-BASICAS-SOBRE-ALIMENTOS.pdf` · 46 KB · `547d9f4873124813` | 2026-12-31 (texto compilado do Planalto) | 2027-06-31 |
 
 ## 02-legislacao-distrital/
 

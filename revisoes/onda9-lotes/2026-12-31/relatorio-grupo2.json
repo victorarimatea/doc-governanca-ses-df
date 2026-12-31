@@ -1,0 +1,49 @@
+[
+ {
+  "id": "R9-098",
+  "arquivo_md": "01-legislacao-federal/DECRETO-LEI-FEDERAL-2848-1940-CODIGO-PENAL-CRIMES-LIGADOS-A-SAUDE.md",
+  "titulo_curto": "Decreto-Lei 2.848/1940 — Código Penal (recorte: arts. 128, 135, 135-A, 154 e 267 a 285, crimes ligados à saúde)",
+  "linhas": 563,
+  "temas": [
+   "vigilancia-em-saude",
+   "etica-e-exercicio-profissional",
+   "urgencia-e-emergencia",
+   "assistencia-farmaceutica"
+  ],
+  "pdf_bytes": 640912,
+  "pdf_sha256": "4bb44d9235f9558755304f04aaff4503e5204858b5ff1d3c6602159d26e7e661",
+  "html_sha256": "24056c1e6ab0b5d085fa04c2163d39e3ee2d688b62502839343e8050ad053551",
+  "baixado_em": "2026-12-31 07:37",
+  "palavras_pdf": 4790,
+  "palavras_md": 4790,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "Recorte: PDF do HTML cortado nos mesmos pontos (mesma folha de estilo, funções do onda9_planalto.py importadas sem alteração, 12 páginas, 59.397 bytes, SHA-256 917d2f576074bfccba492cf798356233533086a1b3f3f5593083232809a229f6, arquivo de trabalho em trabalho/grupo2/recorte/) contra a transcrição: 4.790 palavras cada, 0 faltando e 0 sobrando. Página inteira (PDF do 'tudo', 171 páginas, o que vai para o ramo entrada) contra o corpo convertido inteiro: 70.687 e 70.686 palavras, 2 faltando e 1 sobrando, fora do recorte: no caput do art. 94 o PDF quebra a página depois do hífen de 'computando-se' e a conferência lê 'computando' e 'se' separadas. As duas contagens estão nas Observações.",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "no recorte: Lei nº 15.425, de 2026 (art. 282); na página inteira: Lei nº 15.517, de 2026 (fora do recorte)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": [],
+  "ajustes_extrator": [],
+  "riscados": "Recorte: 108 elementos riscados com texto na página (107 <strike> e 1 por estilo text-decoration: line-through, a rubrica original do art. 272), mais 1 <strike> vazio na redação atual do art. 282, todos com ~~ ~~, em 95 trechos; 2.527 palavras riscadas nos dois lados (trabalho/grupo2/checar_riscados.py). Nenhum ordinal riscado. Página inteira: 1.232 elementos riscados com texto (1.200 <strike> e 32 por estilo), todos cobertos, em 1.210 trechos, 23.700 palavras riscadas nos dois lados.",
+  "decisoes": [
+   "Fonte trocada, pelo precedente da decisão da coordenadora para a Lei 8.213/1991 (29/12/2026): del2848.htm, que se apresenta como 'Texto compilado' e traz as redações anteriores riscadas (D9), no lugar do endereço do manifesto (del2848compilado.htm), que traz só a redação atual (6 <strike> vazios, nenhum riscado por estilo). As duas páginas têm alterações até a Lei 15.517/2026. Os arquivos da página do manifesto (HTML, PDF, JSON e corpo) estão guardados só para rastro em trabalho/grupo2/pagina-compilado/. Confirmar com a coordenadora; se preferir a página do manifesto, o recorte tem de ser refeito sem as redações riscadas.",
+   "Nome-base ajustado: DECRETO-LEI-FEDERAL-2848-1940-CODIGO-PENAL-CRIMES-LIGADOS-A-SAUDE (no lugar de ...-CRIMES-CONTRA-A-SAUDE-PUBLICA), porque o recorte passa do Capítulo III do Título VIII (arts. 128, 135, 135-A e 154), como no titulo_curto do manifesto. O PDF gerado tem o mesmo nome-base.",
+   "Espécie decreto-lei (decisão ESPECIE-DECRETO-LEI-ONDA9), tipo_documental 'Decreto-Lei Federal (recorte)', autor Presidência da República, orgao_emissor presidencia-da-republica, esfera federal, natureza normativa.",
+   "Recorte cortado por unidade de bloco (o elemento de bloco mais próximo de cada texto, em ordem do documento), porque o corpo da página não é uma lista simples de filhos do body (há um <ul> de 547 KB e várias <div>); listas e divisões que ficaram vazias saem também. Script: trabalho/grupo2/recorte-2848-grupo2.py, adaptado de revisoes/onda9-lotes/2026-12-29/recortes/recorte-8213-grupo1.py; importa onda9_planalto.py sem alteração. As linhas do corpo do recorte foram conferidas uma a uma contra o corpo convertido da página inteira (todas presentes).",
+   "Mantidos: título, links do topo (Texto compilado, Vigência e dez Vide), ementa, preâmbulo; PARTE ESPECIAL, TÍTULO I e CAPÍTULO I com o art. 128 (rubricas 'Aborto necessário' e 'Aborto no caso de gravidez resultante de estupro', dentro do artigo); CAPÍTULO III (periclitação) com os arts. 135 e 135-A e as rubricas; CAPÍTULO VI e SEÇÃO IV com o art. 154 e a rubrica; TÍTULO VIII e CAPÍTULO III com os arts. 267 a 285 inteiros; fecho (data, duas assinaturas, frase do DOU e asterisco). O que ficou de fora está nas Observações.",
+   "Ajustes à mão no corpo: 'PARTE ESPECIAL — (Vide Lei nº 7.209, de 1984)' virou 'PARTE ESPECIAL (Vide Lei nº 7.209, de 1984)' (a linha seguinte ao rótulo é só anotação, sem nome; D11); assinaturas separadas por <br> em parágrafos próprios. Nenhum título com ' - ' no recorte; links do topo já um por parágrafo. Nenhuma linha de texto seguida de outra sem linha em branco.",
+   "Vigência vigente (nenhuma revogação do decreto-lei; arts. 279 e 281 revogados descritos no status_documental). RE 979.962 (STF, repercussão geral, 24/03/2021; tese estendida em embargos em 2023) citado no status_documental e nas Observações, sem mudar o texto do art. 273; ADPF 54 descrita; ADPF 1207 MC anotada pela página, andamento não conferido.",
+   "Relações: fundamenta-se-em Constituição de 1937, art. 180 (preâmbulo, como no DL 4.657/1942 do acervo); alterada-por Leis 8.072/1990, 9.677/1998, 12.653/2012, 15.425/2026 e, nas redações do art. 281 depois revogadas, Lei 4.451/1964, DL 385/1968 e Lei 5.726/1971; revogada-por Lei 8.137/1990 (art. 279) e Lei 6.368/1976 (art. 281). Nenhuma no acervo (alvo null). Os Vide não são relações.",
+   "Temas: vigilancia-em-saude (principal: epidemia, medida sanitária, notificação compulsória, alimentos e medicamentos), etica-e-exercicio-profissional (sigilo, exercício ilegal, omissão de notificação), urgencia-e-emergencia (art. 135-A, atendimento emergencial) e assistencia-farmaceutica (arts. 273 e 280). Subtemas []: o art. 135-A trata de qualquer atendimento médico-hospitalar emergencial, sem encaixe claro num componente da rede.",
+   "Arquivo final com 45.653 bytes. sem divisão."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "O endereço do manifesto (del2848compilado.htm) traz só a redação atual, sem as redações riscadas; a página com riscados é a del2848.htm.",
+   "Art. 269, pena: 'detenção, de 6 (seis) meses a 2 (dois) anos, e multa' na del2848.htm (transcrita) e 'detenção, de seis meses a dois anos, e multa' na del2848compilado.htm, sem anotação de alteração em nenhuma das duas. Registrada nas Observações, sem correção.",
+   "Preâmbulo: 'O PRESIDENTE DA REPÚBLICA , usando' com espaço antes da vírgula na del2848.htm (o código HTML quebra a linha depois do negrito); mantido como a página mostra.",
+   "Notas de revogação do art. 281 escrevem 'Lei nº 6.368, 1976', sem 'de'; mantidas como na página."
+  ]
+ }
+]
