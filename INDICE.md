@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-31 (Onda 9: 6 decretos-leis federais da saúde pública na pasta 01; espécie decreto-lei criada)
-**Total de arquivos:** 958 (913 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-31 (segurança contra incêndio: 7 normas do DF e do Corpo de Bombeiros na pasta 02)
+**Total de arquivos:** 965 (920 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022) e as das Normas Técnicas do CBMDF nº 10/2015 (56), 12/2016 (80) e 22/2020 (73)
 
 ---
 
@@ -204,7 +204,7 @@
 
 ---
 
-## 02-legislacao-distrital/ (57 documentos)
+## 02-legislacao-distrital/ (64 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
@@ -267,6 +267,13 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `DECRETO-DISTRITAL-47723-2025-REVISAO-PPA-SAUDE.md` | Decreto distrital 47.723/2025 — revisão do PPA 2024–2027 (recorte: alterações do Programa Temático 6202 – Saúde em Movimento) | ~382 |
 | `PORTARIA-SESDF-SN-2007-INSTITUI-CPPAS.md` | Portaria SES-DF de 28/08/2007 (sem número) — altera "Protocolos Clínicos" para "Protocolos de Atenção à Saúde" e institui a CPPAS; arts. 3º a 7º revogados pela Portaria nº 269/2023 (DODF nº 169, 31/08/2007, Seção II) | ~146 |
 | `PORTARIA-SESDF-269-2023-REGIMENTO-INTERNO-CPPAS.md` | Portaria SES-DF 269/2023 — Regimento Interno da CPPAS: natureza, composição, atribuições, elaboração, submissão, consulta pública, deliberação, homologação e vigência dos documentos técnico-normativos assistenciais (DODF nº 149, 08/08/2023) | ~369 |
+| `LEI-DISTRITAL-2747-2001-INFRACOES-SEGURANCA-CONTRA-INCENDIO.md` | Lei distrital 2.747/2001 — infrações às normas de segurança contra incêndio e pânico no DF e penalidades (texto da republicação de 14/08/2001) | ~251 |
+| `DECRETO-DISTRITAL-23154-2002-INFRACOES-SEGURANCA-CONTRA-INCENDIO.md` | Decreto distrital 23.154/2002 — regulamenta a Lei 2.747/2001 (infrações, vistorias e multas) | ~375 |
+| `DECRETO-DISTRITAL-21361-2000-REGULAMENTO-DE-SEGURANCA-CONTRA-INCENDIO.md` | Decreto distrital 21.361/2000 — Regulamento de Segurança contra Incêndio e Pânico do DF (RSIP-DF; texto original, sem as mudanças do Decreto 23.015/2002) | ~447 |
+| `NORMA-TECNICA-CBMDF-01-2016-MEDIDAS-DE-SEGURANCA-CONTRA-INCENDIO.md` | Norma Técnica 01/2016-CBMDF — medidas de segurança contra incêndio exigidas por ocupação (hospitais: item 4.8, grupos 29 a 32), altura e área | ~895 |
+| `NORMA-TECNICA-CBMDF-10-2015-SAIDAS-DE-EMERGENCIA.md` | Norma Técnica 10/2015-CBMDF — saídas de emergência: larguras, distâncias, portas, escadas, rampas, elevadores e áreas de refúgio (11 tabelas e 56 figuras) | ~2248 |
+| `NORMA-TECNICA-CBMDF-12-2016-PADRONIZACAO-GRAFICA-DE-PROJETOS.md` | Norma Técnica 12/2016-CBMDF — padronização gráfica de projetos contra incêndio: carimbo, escalas e 78 símbolos (Anexo C) | ~436 |
+| `NORMA-TECNICA-CBMDF-22-2020-SINALIZACAO-DE-EMERGENCIA.md` | Norma Técnica 22/2020-CBMDF — sinalização de segurança contra incêndio e pânico: placas, códigos 1 a 34, dimensões, alturas e exemplos de instalação | ~763 |
 
 ---
 

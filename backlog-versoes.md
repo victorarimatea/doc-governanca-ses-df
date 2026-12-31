@@ -2,6 +2,41 @@
 
 ---
 
+## v1.97.0 — 2026-12-31
+
+**Tipo de alteração:** Transcrição — segurança contra incêndio: três normas do DF e quatro normas técnicas do Corpo de Bombeiros (CBMDF) na pasta 02
+**Autorizado por:** Victor, nas conversas de 31/12/2026 do projeto das plantas baixas ("A gente pode levar para dentro do nosso arquivo de normativas transcritas, porque isso é de interesse imediato para a segurança hospitalar e unidades de saúde"); os quatro PDFs do CBMDF foram enviados por ele no mesmo dia
+**Status:** ativo
+**Exposição de motivos:** o acervo não tinha norma de segurança contra incêndio. O Victor pediu o levantamento das normas do CBMDF, a transcrição e a guarda das figuras, que também servem ao projeto das plantas baixas (rotas de fuga, saídas, sinalização e símbolos de projeto).
+
+### Alterações
+- 7 transcrições novas em `02-legislacao-distrital/`:
+  - `LEI-DISTRITAL-2747-2001-INFRACOES-SEGURANCA-CONTRA-INCENDIO`: Lei distrital 2.747/2001 — infrações às normas de segurança contra incêndio e pânico no DF e penalidades (texto da republicação de 14/08/2001) (1.539 palavras);
+  - `DECRETO-DISTRITAL-23154-2002-INFRACOES-SEGURANCA-CONTRA-INCENDIO`: Decreto distrital 23.154/2002 — regulamenta a Lei 2.747/2001 (infrações, vistorias e multas) (3.146 palavras);
+  - `DECRETO-DISTRITAL-21361-2000-REGULAMENTO-DE-SEGURANCA-CONTRA-INCENDIO`: Decreto distrital 21.361/2000 — Regulamento de Segurança contra Incêndio e Pânico do DF (RSIP-DF; texto original, sem as mudanças do Decreto 23.015/2002) (2.976 palavras);
+  - `NORMA-TECNICA-CBMDF-01-2016-MEDIDAS-DE-SEGURANCA-CONTRA-INCENDIO`: Norma Técnica 01/2016-CBMDF — medidas de segurança contra incêndio exigidas por ocupação (hospitais: item 4.8, grupos 29 a 32), altura e área (6.719 palavras);
+  - `NORMA-TECNICA-CBMDF-10-2015-SAIDAS-DE-EMERGENCIA`: Norma Técnica 10/2015-CBMDF — saídas de emergência: larguras, distâncias, portas, escadas, rampas, elevadores e áreas de refúgio (11 tabelas e 56 figuras) (19.859 palavras);
+  - `NORMA-TECNICA-CBMDF-12-2016-PADRONIZACAO-GRAFICA-DE-PROJETOS`: Norma Técnica 12/2016-CBMDF — padronização gráfica de projetos contra incêndio: carimbo, escalas e 78 símbolos (Anexo C) (2.082 palavras);
+  - `NORMA-TECNICA-CBMDF-22-2020-SINALIZACAO-DE-EMERGENCIA`: Norma Técnica 22/2020-CBMDF — sinalização de segurança contra incêndio e pânico: placas, códigos 1 a 34, dimensões, alturas e exemplos de instalação (6.429 palavras).
+- Imagens novas em `assets/`: `NORMA-TECNICA-CBMDF-10-2015/` (56), `NORMA-TECNICA-CBMDF-12-2016/` (80, um arquivo por símbolo do Anexo C) e `NORMA-TECNICA-CBMDF-22-2020/` (73, um arquivo por placa).
+- Classificação das normas técnicas: `orgao_emissor: governo-do-df` e `especie: portaria`, porque a lista não tem o CBMDF nem a espécie "norma técnica", e a norma é anexo de portaria. Se vierem mais normas do CBMDF, vale decidir com o Victor um valor próprio.
+- `INDICE.md`, `REVISAO-CONTROLE.md` (seção 02, 64 documentos; total 920 documentos), `README.md` (pasta 02 com 64 documentos) e `TAXONOMIA.md` (E5 recontado).
+
+### Pendências
+- Decreto nº 23.015/2002, que altera os arts. 16, 17 e 23 do Decreto nº 21.361/2000 (não está no DFLegis).
+- Decisões técnicas do CBMDF que tratam das NT 01, 10 e 22, citadas no `status_documental` de cada uma.
+- Demais normas técnicas de interesse hospitalar (NT 02, 15, 21 e outras). A NT 02 de 14/01/2026 está suspensa (DODF nº 89, de 18/05/2026).
+- PDFs: ainda fora da `00-entrada` (o computador do Victor estava desligado); guardados na pasta de arquivos do projeto das plantas baixas.
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência palavra a palavra registrada nas Observações dos sete: nenhuma diferença, salvo na NT 22, em que o PDF não entrega parte das letras de 32 linhas, completadas por leitura visual.
+2. Front matter lido sem erro; tema da `taxonomia-temas.yml`; todo `alvo` aponta para documento existente ou é `null`.
+3. `INDICE.md` e `REVISAO-CONTROLE.md`: 920 documentos, iguais ao número de arquivos.
+4. Nenhum arquivo apagado.
+5. Esta entrada. `hierarquia.py`: todos os arquivos classificados.
+
+---
+
 ## v1.96.0 — 2026-12-31
 
 **Tipo de alteração:** Espécie nova (`decreto-lei`) e transcrição — Onda 9, os seis decretos-leis federais da saúde pública na pasta 01; a Onda 9 termina (149 de 149)
