@@ -6,7 +6,7 @@
 
 ---
 
-Uma linha por documento do acervo (914 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
+Uma linha por documento do acervo (921 linhas, inclusive a nota comparativa do PDS). Atualizar a linha a cada nova versão, conferência de vigência ou revisão.
 
 | Coluna | Conteúdo |
 |---|---|
@@ -257,6 +257,13 @@ Uma linha por documento do acervo (914 linhas, inclusive a nota comparativa do P
 | `PORTARIA-SESDF-542-2025-TELESSAUDE-SESDF` | 1.0 | 2026-12-27 | v1.22 | `PORTARIA-SESDF-542-2025-TELESSAUDE-SESDF.pdf` · 26 KB · `daa1718c3c643fb4` | 2026-12-27 (matéria do DODF e busca de atos posteriores) | 2027-06-27 |
 | `PORTARIA-SESDF-SN-2007-INSTITUI-CPPAS` | 1.0 | 2026-12-21 | v1.22 | `diarios-oficiais/DODF-GDF-169-2007-SECAO2-2007-08-31.pdf` · 80 KB · `3f7c2500d4d4e597` | 2026-12-21 (Portaria nº 269/2023, art. 39, I) | 2027-06-21 |
 | `PORTARIA-SESDF-269-2023-REGIMENTO-INTERNO-CPPAS` | 1.0 | 2026-12-21 | v1.22 | `PORTARIA-SESDF-269-2023-REGIMENTO-INTERNO-CPPAS.pdf` · 746 KB · `5dd9e703ce5fc18f` | 2026-12-21 (texto do DODF nº 149/2023; busca de alterações no DODF pendente) | 2027-03-21 |
+| `LEI-DISTRITAL-2747-2001-INFRACOES-SEGURANCA-CONTRA-INCENDIO` | 1.0 | 2026-12-31 | v1.22 | `LEI-DISTRITAL-2747-2001-INFRACOES-SEGURANCA-CONTRA-INCENDIO.pdf` · 51 KB · `ea2fcaf560274ae8` | 2026-12-31 (DFLegis e lista de normas em vigor do CBMDF) | 2027-06-30 |
+| `DECRETO-DISTRITAL-23154-2002-INFRACOES-SEGURANCA-CONTRA-INCENDIO` | 1.0 | 2026-12-31 | v1.22 | `DECRETO-DISTRITAL-23154-2002-INFRACOES-SEGURANCA-CONTRA-INCENDIO.pdf` · 66 KB · `391ad3626f1fbd69` | 2026-12-31 (DFLegis e lista de normas em vigor do CBMDF) | 2027-06-30 |
+| `DECRETO-DISTRITAL-21361-2000-REGULAMENTO-DE-SEGURANCA-CONTRA-INCENDIO` | 1.0 | 2026-12-31 | v1.22 | `DECRETO-DISTRITAL-21361-2000-REGULAMENTO-DE-SEGURANCA-CONTRA-INCENDIO.pdf` · 71 KB · `191c4e32986573be` | 2026-12-31 (DFLegis e lista de normas em vigor do CBMDF) | 2027-06-30 |
+| `NORMA-TECNICA-CBMDF-01-2016-MEDIDAS-DE-SEGURANCA-CONTRA-INCENDIO` | 1.0 | 2026-12-31 | v1.22 | `NORMA-TECNICA-CBMDF-01-2016-MEDIDAS-DE-SEGURANCA-CONTRA-INCENDIO.pdf` · 376 KB · `6ca03b388db04351` | 2026-12-31 (lista de normas em vigor do CBMDF) | 2027-06-30 |
+| `NORMA-TECNICA-CBMDF-10-2015-SAIDAS-DE-EMERGENCIA` | 1.0 | 2026-12-31 | v1.22 | `NORMA-TECNICA-CBMDF-10-2015-SAIDAS-DE-EMERGENCIA.pdf` · 2992 KB · `9d1e33f9e4df3dd0` | 2026-12-31 (lista de normas em vigor do CBMDF) | 2027-06-30 |
+| `NORMA-TECNICA-CBMDF-12-2016-PADRONIZACAO-GRAFICA-DE-PROJETOS` | 1.0 | 2026-12-31 | v1.22 | `NORMA-TECNICA-CBMDF-12-2016-PADRONIZACAO-GRAFICA-DE-PROJETOS.pdf` · 2007 KB · `2d42195ce86d8a0a` | 2026-12-31 (lista de normas em vigor do CBMDF) | 2027-06-30 |
+| `NORMA-TECNICA-CBMDF-22-2020-SINALIZACAO-DE-EMERGENCIA` | 1.0 | 2026-12-31 | v1.22 | `NORMA-TECNICA-CBMDF-22-2020-SINALIZACAO-DE-EMERGENCIA.pdf` · 1376 KB · `4b9caa04e71e22cb` | 2026-12-31 (lista de normas em vigor do CBMDF) | 2027-06-30 |
 
 ## 03-portarias-ministeriais/
 
