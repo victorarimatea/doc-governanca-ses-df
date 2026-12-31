@@ -84,7 +84,7 @@ subramos:
 # Regras de camada, avaliadas na ordem; vale a primeira que casar
 regras:
   - {natureza: normativa, especie: [constituicao, emenda-constitucional, lei-organica], camada: A}
-  - {natureza: normativa, especie: [lei-complementar, lei, medida-provisoria, decreto-legislativo], camada: B}
+  - {natureza: normativa, especie: [lei-complementar, lei, decreto-lei, medida-provisoria, decreto-legislativo], camada: B}
   - {natureza: normativa, especie: [decreto], camada: C}
   - {natureza: normativa, camada: D}
   - {natureza: assistencial, camada: E}

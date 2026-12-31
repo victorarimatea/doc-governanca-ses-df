@@ -2,6 +2,65 @@
 
 ---
 
+## v1.96.0 — 2026-12-31
+
+**Tipo de alteração:** Espécie nova (`decreto-lei`) e transcrição — Onda 9, os seis decretos-leis federais da saúde pública na pasta 01; a Onda 9 termina (149 de 149)
+**Autorizado por:** Victor, na conversa de 31/12/2026 (decisão ESPECIE-DECRETO-LEI-ONDA9: "Vamos criar o 'decreto-lei' e liberar as transcritas aguardando enviando nesse momento para o GitHub"); `AUTONOMIA.md` §1 (transcrição conferida, metadados, índice, controle, roteiro e backlog) e §3 (regra da skill, aprovada pelo Victor)
+**Status:** ativo
+**Exposição de motivos:** a fila da Onda 9 ficou vazia na noite de 29/12 (v1.95.0) e a da noite de 30/12 rodou sem lote. Faltavam só os seis decretos-leis, presos no manifesto como `aguarda-decisao: ESPECIE-DECRETO-LEI-ONDA9` porque a lista de `especie` da skill não tinha `decreto-lei` e o `hierarquia.yml` não o punha em camada nenhuma. O Victor aprovou a espécie e pediu a publicação na hora. A transcrição foi feita na conversa, pelo mesmo método das noites (fila, quatro agentes em paralelo, consolidador).
+
+### Alterações
+- **Espécie `decreto-lei`:**
+  - skill de transcrição v1.22.1 (ETAPA 4, lista de `especie`, mais a linha do Histórico de Versões), entregue ao Victor como arquivo para salvar na conta;
+  - `hierarquia.yml`: `decreto-lei` na regra da camada B (leis e atos com força de lei), entre `lei` e `medida-provisoria`;
+  - `HIERARQUIA.md`: camada B federal com os decretos-leis, e o valor novo registrado no §5.
+- `revisoes/ONDA-9-MANIFESTO.tsv`: os seis decretos-leis passaram de `aguarda-decisao` a `pendente` e, depois da consolidação, ao caminho do .md. Também mudaram:
+  - R9-097 e R9-098 passaram ao endereço com o histórico riscado (`del5452.htm` e `del2848.htm`), com a razão na coluna `observacao`;
+  - R9-098 ganhou o nome-base novo (`...-CODIGO-PENAL-CRIMES-LIGADOS-A-SAUDE`), porque o recorte passa do Capítulo III do Título VIII.
+- 6 transcrições novas em `01-legislacao-federal/` (32.056 palavras), do texto compilado do Planalto baixado em 31/12/2026 pelo Chromium sem interface, nenhuma dividida:
+  - **Recortes (2, `tipo_documental: "Decreto-Lei Federal (recorte)"`):**
+    - CLT, Decreto-Lei 5.452/1943, Título II, Capítulo V — Da Segurança e da Medicina do Trabalho, arts. 154 a 201, com as Seções I a XVI e os arts. 202 a 223 revogados pela Lei 6.514/1977 que estão dentro do capítulo (R9-097; 18.234 palavras, 340 trechos riscados);
+    - Código Penal, Decreto-Lei 2.848/1940, arts. 128, 135, 135-A e 154 e Título VIII, Capítulo III — Dos crimes contra a saúde pública, arts. 267 a 285 (R9-098; 4.790 palavras, 95 trechos riscados);
+  - **Inteiros (4):**
+    - Decreto-Lei 212/1967, medidas de segurança sanitária (R9-114; `nao-verificada`: só o art. 3º tem revogação expressa, pela Lei 5.348/1967; possível revogação tácita de partes pelo DL 986/1969, pela Lei 6.437/1977 e pela Lei 9.782/1999, não confirmada);
+    - Decreto-Lei 986/1969, normas básicas sobre alimentos (R9-056; 3 trechos riscados; `alvo` na Lei 9.782/1999);
+    - Decreto-Lei 938/1969, profissões de fisioterapeuta e terapeuta ocupacional (R9-080; editado pela Junta Militar, com as assinaturas como na página);
+    - Decreto-Lei 4.657/1942, LINDB (R9-046; arts. 20 a 30 da Lei 13.655/2018; 8 vetos).
+- Cabeçalhos: `especie: decreto-lei`, `orgao_emissor: presidencia-da-republica`, autor "Presidência da República", camada B pelo `hierarquia.py`.
+- Conferência palavra a palavra: as seis sem diferença. Nos recortes, a conferência foi feita com o PDF gerado só do recorte contra o .md, e as Observações trazem também a contagem da página inteira, com as diferenças fora do recorte explicadas:
+  - CLT: 10 palavras faltando e 63 sobrando, valores das tabelas riscadas do antigo art. 580 e palavras do quadro final lidas em outra ordem;
+  - Código Penal: 2 faltando e 1 sobrando, por um hífen na quebra de página do art. 94.
+- Revisão da coordenadora: nenhum título com " - " ou " – " entre rótulo e nome; nenhuma linha de texto colada à seguinte no corpo (o extrator ainda junta as linhas de `<br>`, e os agentes as separaram à mão); as linhas que começam por minúscula são alíneas. A auditoria (`--auditar`) não deu erro nem aviso nos seis.
+- Vigência: 5 `vigente` e 1 `nao-verificada` (DL 212/1967). Decisões do STF que o Planalto não anota ficaram no `status_documental` (CLT: Súmula Vinculante 4, art. 192; Código Penal: RE 979.962, art. 273, § 1º-B), como pede o item VIGENCIA-STF-ONDA9 enquanto não for decidido.
+- `INDICE.md` e `REVISAO-CONTROLE.md` (seção 01, 174 documentos; total 913 documentos), `README.md` (pasta 01 com 174 documentos), `TAXONOMIA.md` (distribuição recontada sobre 913, por diferença), `ROADMAP-ACERVO.md` v1.33 (R9-03 concluído: 149 de 149).
+- Rastro do lote em `revisoes/onda9-lotes/2026-12-31/` (4 relatórios).
+- PDFs gerados (6, 2,7 MB, SHA-256 iguais aos das Observações) guardados no ramo `entrada`, pasta `onda-9-leis-federais/` (149 PDFs ao todo).
+- `ferramentas/onda9_planalto.py` sem mudança: nenhum agente usou cópia ajustada.
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência palavra a palavra registrada nas Observações dos seis (`onda9_consolidar.py`: 6 aprovadas, 0 reprovadas).
+2. Front matter lido sem erro; temas só da `taxonomia-temas.yml`; campos analíticos com valores controlados (`decreto-lei` aprovado nesta versão); todo `alvo` aponta para documento existente ou é `null`.
+3. `INDICE.md` e `REVISAO-CONTROLE.md`: 913 documentos, iguais ao número de arquivos.
+4. Nenhum arquivo apagado.
+5. Esta entrada. `reintegrar.py --verificar-todos`: 7 documentos divididos com SHA-256 conferido; `hierarquia.py`: 914 arquivos classificados, os seis decretos-leis na camada B federal.
+
+### Lições
+- O endereço "compilado" do Planalto não traz o histórico riscado nos códigos grandes: na CLT e no Código Penal, `delNNNNcompilado.htm` traz só a redação atual, e `delNNNN.htm` traz as redações anteriores riscadas (o mesmo caso da Lei 8.213/1991 em 29/12). Vale conferir isso antes de transcrever qualquer código.
+- Na página da CLT, o fecho do decreto-lei (data, assinaturas e frase do DOU) vem antes do texto da Consolidação. O recorte manteve a ordem da página.
+- O extrator não reconhece a grafia "SECÇÃO" (CLT, redação de 1943) nem o brasão `Image4.gif` (LINDB); os dois foram tratados à mão.
+- A página do DL 986/1969 anota "Lei nº 9.782, de 1989" nos arts. 57 e 58; a lei é de 1999. Ficou no corpo como está e nas relações com o ano certo.
+
+### Pendências
+- Caixa de decisões: ESPECIE-DECRETO-LEI-ONDA9 dada por feita. Continuam pendentes:
+  - ENCERRAR-TAREFA-ONDA9 (reservado: a fila agora está vazia de vez);
+  - TITULOS-HIFEN-ONDA9 (prazo 01/01/2027) e QUEBRAS-BR-ONDA9 (prazo 03/01/2027);
+  - VIGENCIA-STF-ONDA9;
+  - TEMAS-ONDA9-2026-12-24, -25, -26 e -28, mais o item novo TEMAS-ONDA9-2026-12-31 (reservado: "Gestão pública e segurança jurídica", com a LINDB e as Leis 9.784/1999 e 8.429/1992 como candidatas).
+- Vigência a conferir na revisão semanal: DL 212/1967 (revogação tácita de partes) e Código Penal (andamento da ADPF 1207 MC, que a página anota).
+- Extrator, propostas não testadas: reconhecer "SECÇÃO" como Seção e o brasão `Image4.gif`; preferir, nos códigos, a página com histórico riscado.
+
+---
+
 ## v1.95.0 — 2026-12-29
 
 **Tipo de alteração:** Transcrição — Onda 9, quinta noite (29/12/2026): 12 leis federais da saúde pública na pasta 01, as últimas da fila

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "R9-114",
+  "arquivo_md": "01-legislacao-federal/DECRETO-LEI-FEDERAL-212-1967-SEGURANCA-SANITARIA.md",
+  "titulo_curto": "Decreto-Lei 212/1967 — Medidas de segurança sanitária do país",
+  "linhas": 121,
+  "temas": [
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 23913,
+  "pdf_sha256": "20e1bec4f90f1954ac49bdb2ab423d37b4dd4ca8e3d1b2c5637151334e148a0d",
+  "html_sha256": "cf01e5b508257914a4ed642fb18386a2106c81178771fc9a6cfbe834231aa3c4",
+  "baixado_em": "2026-12-31 07:35",
+  "palavras_pdf": 360,
+  "palavras_md": 360,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "nao-verificada",
+  "alteracao_mais_recente": "Lei nº 5.348, de 1967 (revogação do art. 3º)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Espécie decreto-lei, autor Presidência da República e orgao_emissor presidencia-da-republica (decisão ESPECIE-DECRETO-LEI-ONDA9).",
+   "Vigência nao-verificada (observação 'Conferir vigência' do manifesto): a página do Planalto não anota revogação do decreto-lei inteiro, só a do art. 3º pela Lei nº 5.348/1967 (página dessa lei conferida: revoga só o art. 3º); a ficha da norma no sistema de legislação do Planalto pediu verificação humana (captcha), não contornada; nenhum documento do acervo cita o DL 212 (a Lei 6.437/1977 revoga expressamente só o DL 785/1969; a Lei 6.259/1975 não trata do assunto). O assunto dos arts. 1º e 5º foi depois tratado pelo DL 986/1969, pela Lei 6.437/1977 e pela Lei 9.782/1999, sem revogação expressa, e o art. 5º cita órgãos extintos: possível revogação tácita de partes, não confirmada (CONCEITOS.md §1).",
+   "Relações: fundamenta-se-em Ato Institucional nº 4/1966 (art. 9º, § 2º), cláusula de competência do preâmbulo; revogada-por Lei nº 5.348/1967 (art. 3º). Ambas com alvo null (fora do acervo).",
+   "Nome do arquivo do manifesto mantido (SEGURANCA-SANITARIA)."
+  ],
+  "erros": [],
+  "inconsistencias": []
+ },
+ {
+  "id": "R9-056",
+  "arquivo_md": "01-legislacao-federal/DECRETO-LEI-FEDERAL-986-1969-NORMAS-BASICAS-SOBRE-ALIMENTOS.md",
+  "titulo_curto": "Decreto-Lei 986/1969 — Normas básicas sobre alimentos",
+  "linhas": 488,
+  "temas": [
+   "vigilancia-em-saude"
+  ],
+  "pdf_bytes": 46997,
+  "pdf_sha256": "547d9f487312481301350eccb688e8cd46569153d343e9e6a5f53e2393703f33",
+  "html_sha256": "4a8617cd839eb4668383beee843bd1a15f425711ca9c20510a08cc2004ca3a17",
+  "baixado_em": "2026-12-31 07:38",
+  "palavras_pdf": 5181,
+  "palavras_md": 5181,
+  "faltando": 0,
+  "sobrando": 0,
+  "explicacao_diferencas": "",
+  "vigencia": "vigente",
+  "alteracao_mais_recente": "Lei nº 13.305, de 2016 (inclusão do art. 19-A)",
+  "dividido": false,
+  "propostas_tema": [],
+  "problemas": "",
+  "ajustes_extrator": [],
+  "decisoes": [
+   "Espécie decreto-lei, autor Presidência da República e orgao_emissor presidencia-da-republica (decisão ESPECIE-DECRETO-LEI-ONDA9); edição pela Junta Militar (AI-16 e AI-5) registrada na Ficha Técnica e nas Observações.",
+   "Vigência vigente, com as revogações parciais no status_documental: art. 4º revogado pela MP nº 2.190/2001; art. 57 com redação dada e art. 58 revogado pela Lei nº 9.782; art. 19-A incluído pela Lei nº 13.305/2016. As redações anteriores aparecem riscadas na própria página (3 trechos por <strike>); não há página à parte com o histórico ou o texto original.",
+   "Relações: fundamenta-se-em AI nº 16/1969 (art. 3º) e AI nº 5/1968 (art. 2º, § 1º); revoga DL nº 209/1967; revogada-por MP nº 2.190/2001 (art. 4º); alterada-por e revogada-por Lei nº 9.782/1999 (arts. 57 e 58), alvo LEI-FEDERAL-9782-1999-SISTEMA-NACIONAL-DE-VIGILANCIA-SANITARIA-E-ANVISA; alterada-por Lei nº 13.305/2016 (art. 19-A). A remissão dos arts. 32, 40 e 42 ao DL 785/1969 (revogado pela Lei 6.437/1977 do acervo) ficou só nas Observações.",
+   "Títulos pela D11: os onze CAPÍTULOS com ####, rótulo e nome reunidos com ' — '; 'CAPíTULO' com í minúsculo nos Capítulos I, II e IV mantido como no HTML."
+  ],
+  "erros": [],
+  "inconsistencias": [
+   "A página do Planalto anota 'Lei nº 9.782, de 1989' nas notas dos arts. 57 e 58; a Lei nº 9.782 é de 26/01/1999. Mantido no corpo; em relacoes a referência está como Lei nº 9.782/1999."
+  ]
+ }
+]

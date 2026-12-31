@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-29 (Onda 9: 12 leis federais da saúde pública na pasta 01)
-**Total de arquivos:** 952 (907 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
+**Última atualização:** 2026-12-31 (Onda 9: 6 decretos-leis federais da saúde pública na pasta 01; espécie decreto-lei criada)
+**Total de arquivos:** 958 (913 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022)
 
 ---
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 01-legislacao-federal/ (168 documentos)
+## 01-legislacao-federal/ (174 documentos)
 
 | Arquivo | Documento | Linhas |
 |---|---|---|
@@ -195,6 +195,12 @@
 | `LEI-FEDERAL-7210-1984-EXECUCAO-PENAL-ASSISTENCIA.md` | Lei 7.210/1984 — Lei de Execução Penal (recorte: Da Assistência, arts. 10 a 27) | ~262 |
 | `LEI-FEDERAL-8213-1991-PREVIDENCIA-SOCIAL-ACIDENTE-DO-TRABALHO.md` | Lei 8.213/1991 — Planos de Benefícios da Previdência Social (recorte: arts. 19 a 23, acidente do trabalho e comunicação de acidente) | ~231 |
 | `LEI-FEDERAL-9982-2000-ASSISTENCIA-RELIGIOSA-NOS-HOSPITAIS.md` | Lei 9.982/2000 — Assistência religiosa nas entidades hospitalares e nos estabelecimentos prisionais | ~118 |
+| `DECRETO-LEI-FEDERAL-212-1967-SEGURANCA-SANITARIA.md` | Decreto-Lei 212/1967 — Medidas de segurança sanitária do país | ~121 |
+| `DECRETO-LEI-FEDERAL-2848-1940-CODIGO-PENAL-CRIMES-LIGADOS-A-SAUDE.md` | Decreto-Lei 2.848/1940 — Código Penal (recorte: arts. 128, 135, 135-A, 154 e 267 a 285, crimes ligados à saúde) | ~563 |
+| `DECRETO-LEI-FEDERAL-4657-1942-LINDB.md` | Decreto-Lei 4.657/1942 — Lei de Introdução às Normas do Direito Brasileiro (LINDB) | ~295 |
+| `DECRETO-LEI-FEDERAL-5452-1943-CLT-SEGURANCA-E-MEDICINA-DO-TRABALHO.md` | Decreto-Lei 5.452/1943 — Consolidação das Leis do Trabalho (recorte: Título II, Capítulo V, Da Segurança e da Medicina do Trabalho, arts. 154 a 201) | ~1169 |
+| `DECRETO-LEI-FEDERAL-938-1969-FISIOTERAPEUTA-E-TERAPEUTA-OCUPACIONAL.md` | Decreto-Lei 938/1969 — Profissões de fisioterapeuta e terapeuta ocupacional | ~147 |
+| `DECRETO-LEI-FEDERAL-986-1969-NORMAS-BASICAS-SOBRE-ALIMENTOS.md` | Decreto-Lei 986/1969 — Normas básicas sobre alimentos | ~488 |
 
 ---
 
