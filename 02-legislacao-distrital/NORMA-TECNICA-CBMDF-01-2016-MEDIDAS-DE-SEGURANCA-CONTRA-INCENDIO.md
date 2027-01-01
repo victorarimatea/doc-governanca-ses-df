@@ -7,7 +7,7 @@ autor: "Comandante-Geral do CBMDF"
 data_criacao: "2016-12-23"
 data_publicacao: "2017-01-05"
 idioma: "Português (Brasil)"
-status_documental: "Vigente (lista de normas em vigor do CBMDF, 31/12/2026); ler com as decisões técnicas nº 08, 12, 14, 16, 19 e 20, ainda não transcritas"
+status_documental: "Vigente (lista de normas em vigor do CBMDF, 31/12/2026); item 4.5.6.2 substituído pela Decisão Técnica nº 14/2021; ler com as decisões técnicas nº 08, 12, 14, 16, 19 e 20, transcritas no acervo"
 arquivo_original: "NORMA-TECNICA-CBMDF-01-2016-MEDIDAS-DE-SEGURANCA-CONTRA-INCENDIO.pdf"
 fonte_externa: "https://segurancacontraincendio.cbm.df.gov.br/wp-content/uploads/2021/11/NT-01-Medidas-de-Seguranca-Contra-Incendio-no-Distrito-Federal-1.pdf"
 data_transcricao: "2026-12-31"
@@ -28,6 +28,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto federal nº 7.163/2010", alvo: null, dispositivo: "art. 7º, III, V e VI"}
   - {tipo: fundamenta-se-em, referencia: "Lei federal nº 8.255/1991", alvo: null, dispositivo: "art. 10-B, I"}
   - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 21.361/2000", alvo: "DECRETO-DISTRITAL-21361-2000", dispositivo: null}
+  - {tipo: alterada-por, referencia: "Decisão Técnica nº 14/2021-CSESCIP/CBMDF", alvo: "DECISAO-TECNICA-CBMDF-14-2021", dispositivo: "item 4.5.6.2"}
 publicacao_oficial:
   publicado: true
   veiculo: "DODF nº 04, de 05/01/2017"
@@ -55,7 +56,7 @@ acesso: publico
 # Observações da Conversão
 
 - **Fonte:** PDF publicado na página de normas em vigor do CBMDF (https://segurancacontraincendio.cbm.df.gov.br/wp-content/uploads/2021/11/NT-01-Medidas-de-Seguranca-Contra-Incendio-no-Distrito-Federal-1.pdf), baixado pelo Victor e recebido em 31/12/2026 (18 páginas, SHA-256 `6ca03b388db04351a282dc3349a10e3c01c0e585534ba8bd9072d623d223eb7c`).
-- **Situação:** a norma está na lista de normas em vigor do CBMDF, consultada em 31/12/2026. A mesma lista traz decisões técnicas que tratam desta norma (nº 08, 12, 14, 16, 19 e 20); elas ainda não foram transcritas e devem ser lidas junto.
+- **Situação:** a norma está na lista de normas em vigor do CBMDF, consultada em 31/12/2026. A mesma lista traz decisões técnicas que tratam desta norma (nº 08, 12, 14, 16, 19 e 20), todas no acervo (`DECISAO-TECNICA-CBMDF-…`), que devem ser lidas junto. **O item 4.5.6.2 (alarme em escolas) deixou de ser aplicado pela Decisão Técnica nº 14/2021.** As medidas de resistência ao fogo, compartimentação e materiais de acabamento, que esta norma não traz, estão nas Normas Técnicas nº 14, 15 e 17/2022.
 - **Classificação:** o acervo não tem o CBMDF na lista de órgãos emissores nem a espécie "norma técnica". A norma foi gravada como `governo-do-df` e `portaria`, porque é anexo da portaria que a aprova.
 - **Método:** texto extraído do PDF com PyMuPDF; títulos pela D11; marcadores de página pela D10; sumário em tabela (o PDF não traz números de página); chamadas de nota sobrescritas com `<sup>`. Os erros de grafia do original foram mantidos.
 - **Saiu do corpo:** a linha "C B M D F" e o rodapé de identificação do fim do documento.

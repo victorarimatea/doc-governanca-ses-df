@@ -2,6 +2,56 @@
 
 ---
 
+## v1.99.0 — 2027-01-01
+
+**Tipo de alteração:** Transcrição — segurança contra incêndio, terceiro lote: dez normas técnicas e 11 decisões técnicas do Corpo de Bombeiros (CBMDF) na pasta 02
+**Autorizado por:** Victor, na conversa de 31/12/2026 do projeto das plantas baixas (pedido do levantamento, da transcrição e da guarda das figuras)
+**Status:** ativo
+**Exposição de motivos:** fecha as decisões técnicas que tratam das normas já transcritas e acrescenta extintores, hidrantes, brigada, acesso de viaturas, chuveiros automáticos, resistência ao fogo, materiais de acabamento, detecção e alarme, usados na segurança dos hospitais e nas plantas.
+
+### Alterações
+- 21 transcrições novas em `02-legislacao-distrital/`:
+  - `NORMA-TECNICA-CBMDF-03-2015-EXTINTORES-DE-INCENDIO`: Norma Técnica 03/2015-CBMDF — extintores de incêndio: tipo, capacidade, distância a percorrer, altura e sinalização (3.235 palavras);
+  - `NORMA-TECNICA-CBMDF-04-2000-HIDRANTES`: Norma Técnica 04/2000-CBMDF — hidrantes: reserva de água, pressão, vazão, abrigos e mangueiras (hospitais: item 4.24.5) (2.632 palavras);
+  - `NORMA-TECNICA-CBMDF-07-2011-BRIGADA-DE-INCENDIO`: Norma Técnica 07/2011-CBMDF — brigada de incêndio: dimensionamento por ocupação, formação, plano de prevenção e fluxograma de emergência (1 figura) (9.429 palavras);
+  - `NORMA-TECNICA-CBMDF-11-2021-ACESSO-DE-VIATURAS`: Norma Técnica 11/2021-CBMDF — acesso de viaturas de socorro: largura, altura, portões e vias internas (2 figuras) (1.765 palavras);
+  - `NORMA-TECNICA-CBMDF-13-2021-CHUVEIROS-AUTOMATICOS`: Norma Técnica 13/2021-CBMDF — chuveiros automáticos: classificação de risco, espaçamento, reserva de água e formulários (11 imagens) (5.145 palavras);
+  - `NORMA-TECNICA-CBMDF-14-2022-RESISTENCIA-AO-FOGO-DOS-ELEMENTOS-CONSTRUTIVOS`: Norma Técnica 14/2022-CBMDF — tempo requerido de resistência ao fogo dos elementos construtivos, por ocupação e altura (2.786 palavras);
+  - `NORMA-TECNICA-CBMDF-17-2022-CONTROLE-DE-MATERIAIS-DE-ACABAMENTO`: Norma Técnica 17/2022-CBMDF — materiais de acabamento e revestimento: classes de reação ao fogo por ocupação e símbolo para a planta (1 figura) (2.428 palavras);
+  - `NORMA-TECNICA-CBMDF-23-2022-DETECCAO-E-ALARME`: Norma Técnica 23/2022-CBMDF — detecção e alarme de incêndio: centrais, detectores, acionadores e avisadores, com regra para hospitais (2 figuras) (3.946 palavras);
+  - `NORMA-TECNICA-CBMDF-26-2025-CONCEITOS-BASICOS-DE-SEGURANCA-CONTRA-INCENDIO`: Norma Técnica 26/2025-CBMDF — conceitos básicos de segurança contra incêndio (16 figuras) (15.102 palavras);
+  - `NORMA-TECNICA-CBMDF-28-2024-TERMINOLOGIA`: Norma Técnica 28/2024-CBMDF — terminologia de segurança contra incêndio (glossário) (23.694 palavras);
+  - `DECISAO-TECNICA-CBMDF-08-2021-RISCO-ISOLADO-EM-QUADRAS-E-POSTOS`: Decisão Técnica 08/2021-CSESCIP/CBMDF — risco isolado em quadras cobertas e postos de combustíveis (NT 01 e 02) (801 palavras);
+  - `DECISAO-TECNICA-CBMDF-10-2021-POPULACAO-EM-QUADRAS-POLIESPORTIVAS`: Decisão Técnica 10/2021-CSESCIP/CBMDF — população em quadras poliesportivas sem arquibancada (NT 10/2015) (873 palavras);
+  - `DECISAO-TECNICA-CBMDF-11-2021-LOTACAO-MAXIMA-EM-BOATES`: Decisão Técnica 11/2021-CSESCIP/CBMDF — placa de lotação máxima em boates e danceterias (NT 22/2020) (595 palavras);
+  - `DECISAO-TECNICA-CBMDF-12-2021-CHUVEIROS-E-DETECCAO-EM-GARAGENS`: Decisão Técnica 12/2021-CSESCIP/CBMDF — detecção e chuveiros automáticos em garagens a partir do 3º subsolo (NT 01/2016) (796 palavras);
+  - `DECISAO-TECNICA-CBMDF-13-2021-POPULACAO-EM-SHOPPING-CENTERS`: Decisão Técnica 13/2021-CSESCIP/CBMDF — população em shopping centers (NT 10/2015) (859 palavras);
+  - `DECISAO-TECNICA-CBMDF-14-2021-ALARME-EM-EDIFICACOES-ESCOLARES`: Decisão Técnica 14/2021-CSESCIP/CBMDF — alarme de incêndio em escolas acima de 9 m ou 750 m², no lugar do item 4.5.6.2 da NT 01/2016 (512 palavras);
+  - `DECISAO-TECNICA-CBMDF-15-2022-CARGA-DE-INCENDIO-EM-DEPOSITOS`: Decisão Técnica 15/2022-CSESCIP/CBMDF — carga de incêndio de depósitos por material e altura de armazenamento (NT 02/2016) (1.787 palavras);
+  - `DECISAO-TECNICA-CBMDF-16-2022-CLASSIFICACAO-DE-RESTAURANTES`: Decisão Técnica 16/2022-CSESCIP/CBMDF — restaurantes como concentração de público, risco baixo (NT 01, 02 e 10) (614 palavras);
+  - `DECISAO-TECNICA-CBMDF-18-2022-SAIDAS-EM-AREA-DE-LAZER-RESIDENCIAL`: Decisão Técnica 18/2022-CSESCIP/CBMDF — saídas de emergência em pavimento de lazer de prédio residencial (NT 10/2015) (916 palavras);
+  - `DECISAO-TECNICA-CBMDF-19-2023-TRANSPORTE-SOBRE-TRILHOS`: Decisão Técnica 19/2023-CSESCIP/CBMDF — adoção da IT 45/2018 de São Paulo para as estações do Metrô (672 palavras);
+  - `DECISAO-TECNICA-CBMDF-20-2023-MEDIDAS-PARA-RESIDENCIAIS-MULTIFAMILIARES`: Decisão Técnica 20/2023-CSESCIP/CBMDF — medidas optativas para prédios de apartamentos acima de 60 m (NT 01, 14, 15 e 17) (1.132 palavras).
+- Imagens novas em `assets/`: `NORMA-TECNICA-CBMDF-07-2011/` (1), `-11-2021/` (2), `-13-2021/` (11), `-17-2022/` (1), `-23-2022/` (2) e `-26-2025/` (16).
+- Situação atualizada nas NT 01, 02, 10, 15 e 22, com as decisões técnicas agora no acervo, e relações `alterada-por` na NT 01 (Decisão nº 14/2021, item 4.5.6.2), na NT 02 (Decisão nº 16/2022, Tabela 2) e na NT 10 (Decisão nº 13/2021, só shopping centers).
+- Classificação: a mesma dos lotes anteriores (`portaria` e `deliberacao`, com `orgao_emissor: governo-do-df` e `unidade_emissora: "CBMDF"`).
+- `INDICE.md`, `REVISAO-CONTROLE.md` (seção 02, 96 documentos; total 952 documentos), `README.md` e `TAXONOMIA.md` (E5 recontado).
+
+### Pendências
+- Com o Victor: valor próprio de `orgao_emissor` para o CBMDF e espécies "norma técnica" e "decisão técnica". São 36 documentos com classificação aproximada.
+- NT 11, 13 e 26: o PDF não traz o número do DODF; a data de publicação e a de vigência foram contadas pelo Boletim Geral.
+- NT 14/2022: os números de grupo do Anexo A não coincidem com os da NT 01/2016 (hospitais: 34 a 36 contra 29 a 31). Registrado nas Observações, sem correção.
+- Outras decisões da lista do CBMDF, sem relação direta com hospitais ou ainda não examinadas: nº 21/2024, 22/2025 e 24/2026.
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência registrada nas Observações dos 21. Na NT 17, que é só imagem, leitura visual conferida com duas leituras por OCR; nas NT 03, 14 e 26, trechos lidos à vista.
+2. Front matter lido sem erro; tema da `taxonomia-temas.yml`; todo `alvo` aponta para documento existente ou é `null`.
+3. `INDICE.md` e `REVISAO-CONTROLE.md`: 952 documentos, iguais ao número de arquivos.
+4. Nenhum arquivo apagado.
+5. Esta entrada. `hierarquia.py`: todos os arquivos classificados.
+
+---
+
 ## v1.98.0 — 2027-01-01
 
 **Tipo de alteração:** Transcrição — segurança contra incêndio, segundo lote: Decreto 23.015/2002, três normas técnicas e sete decisões técnicas do Corpo de Bombeiros (CBMDF) na pasta 02

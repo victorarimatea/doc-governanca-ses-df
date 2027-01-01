@@ -7,7 +7,7 @@ autor: "Comandante-Geral do CBMDF"
 data_criacao: "2016-12-23"
 data_publicacao: "2017-01-05"
 idioma: "Português (Brasil)"
-status_documental: "Vigente (lista de normas em vigor do CBMDF, 31/12/2026); ler com as decisões técnicas nº 08, 15 e 16, ainda não transcritas"
+status_documental: "Vigente (lista de normas em vigor do CBMDF, 31/12/2026); ler com as decisões técnicas nº 08, 15 e 16, transcritas no acervo"
 arquivo_original: "NORMA-TECNICA-CBMDF-02-2016-RISCO-E-CARGA-DE-INCENDIO.pdf"
 fonte_externa: "https://segurancacontraincendio.cbm.df.gov.br/wp-content/uploads/2021/11/NT-02-Risco-de-Incendio-e-Carga-de-Incendio.pdf"
 data_transcricao: "2027-01-01"
@@ -27,6 +27,7 @@ vigencia:
 relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto federal nº 7.163/2010", alvo: null, dispositivo: "art. 7º, III, V e VI"}
   - {tipo: fundamenta-se-em, referencia: "Lei federal nº 8.255/1991", alvo: null, dispositivo: "art. 10-B, I"}
+  - {tipo: alterada-por, referencia: "Decisão Técnica nº 16/2022-CSESCIP/CBMDF", alvo: "DECISAO-TECNICA-CBMDF-16-2022", dispositivo: "Tabela 2, classificação de restaurantes"}
 publicacao_oficial:
   publicado: true
   veiculo: "DODF nº 04, de 05/01/2017"
@@ -54,7 +55,7 @@ acesso: publico
 # Observações da Conversão
 
 - **Fonte:** PDF publicado na página de normas em vigor do CBMDF (https://segurancacontraincendio.cbm.df.gov.br/wp-content/uploads/2021/11/NT-02-Risco-de-Incendio-e-Carga-de-Incendio.pdf), salvo pelo Victor e recebido em 01/01/2027 (15 páginas, SHA-256 `b958ba9af9eae95d38216154c0b384f2c4ac7f3ca661a99ab179b579289bea43`).
-- **Situação:** o documento está na lista de normas em vigor do CBMDF, consultada em 31/12/2026. A lista traz três decisões técnicas sobre ela (nº 08, 15 e 16), ainda não transcritas, que devem ser lidas junto.
+- **Situação:** o documento está na lista de normas em vigor do CBMDF, consultada em 31/12/2026. A lista traz três decisões técnicas sobre ela (nº 08, 15 e 16), todas no acervo (`DECISAO-TECNICA-CBMDF-…`), que devem ser lidas junto.
 - **Classificação:** o acervo não tem o CBMDF na lista de órgãos emissores nem a espécie "norma técnica". A norma foi gravada como `governo-do-df` e `portaria`, porque é anexo da portaria que a aprova.
 - **Método:** texto extraído do PDF com PyMuPDF; títulos pela D11; marcadores de página pela D10; índices e chamadas de nota com `<sub>` e `<sup>`. Os erros de grafia do original foram mantidos.
 - **Versão de 2026 suspensa:** o CBMDF publicou nova versão desta norma em 14/01/2026 e a suspendeu (DODF nº 89, de 18/05/2026). A lista de normas em vigor mantém esta, de 2016.

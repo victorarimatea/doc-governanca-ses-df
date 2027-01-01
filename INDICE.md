@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2027-01-01 (segurança contra incêndio: 18 normas e decisões do DF e do Corpo de Bombeiros na pasta 02)
-**Total de arquivos:** 976 (931 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022) e as das Normas Técnicas do CBMDF nº 02/2016 (1), 10/2015 (56), 12/2016 (80), 15/2022 (5), 21/2020 (3) e 22/2020 (73) e da Decisão Técnica nº 23/2025 (1)
+**Última atualização:** 2027-01-01 (segurança contra incêndio: 39 normas e decisões do DF e do Corpo de Bombeiros na pasta 02)
+**Total de arquivos:** 997 (952 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022) e as das Normas Técnicas do CBMDF nº 02/2016 (1), 07/2011 (1), 10/2015 (56), 11/2021 (2), 12/2016 (80), 13/2021 (11), 15/2022 (5), 17/2022 (1), 21/2020 (3), 22/2020 (73), 23/2022 (2) e 26/2025 (16) e da Decisão Técnica nº 23/2025 (1)
 
 ---
 
@@ -204,7 +204,7 @@
 
 ---
 
-## 02-legislacao-distrital/ (75 documentos)
+## 02-legislacao-distrital/ (96 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
@@ -285,6 +285,27 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `DECISAO-TECNICA-CBMDF-09-2021-LARGURAS-MINIMAS-DE-ACESSOS.md` | Decisão Técnica 09/2021-CSESCIP/CBMDF — larguras mínimas de acessos e corredores secundários (NT 10/2015) | ~153 |
 | `DECISAO-TECNICA-CBMDF-17-2022-FIXACAO-DA-POPULACAO-EM-EDIFICACOES-EXISTENTES.md` | Decisão Técnica 17/2022-CSESCIP/CBMDF — fixação da população por pavimento em edificações existentes, para adequar as saídas de emergência (NT 10/2015) | ~164 |
 | `DECISAO-TECNICA-CBMDF-23-2025-SINALIZACAO-DE-ELEVADORES-DE-EMERGENCIA.md` | Decisão Técnica 23/2025-CSESCIP/CBMDF — placas obrigatórias para elevadores de emergência e seus comandos (NT 10/2015 e 22/2020) | ~164 |
+| `NORMA-TECNICA-CBMDF-03-2015-EXTINTORES-DE-INCENDIO.md` | Norma Técnica 03/2015-CBMDF — extintores de incêndio: tipo, capacidade, distância a percorrer, altura e sinalização | ~497 |
+| `NORMA-TECNICA-CBMDF-04-2000-HIDRANTES.md` | Norma Técnica 04/2000-CBMDF — hidrantes: reserva de água, pressão, vazão, abrigos e mangueiras (hospitais: item 4.24.5) | ~382 |
+| `NORMA-TECNICA-CBMDF-07-2011-BRIGADA-DE-INCENDIO.md` | Norma Técnica 07/2011-CBMDF — brigada de incêndio: dimensionamento por ocupação, formação, plano de prevenção e fluxograma de emergência (1 figura) | ~1135 |
+| `NORMA-TECNICA-CBMDF-11-2021-ACESSO-DE-VIATURAS.md` | Norma Técnica 11/2021-CBMDF — acesso de viaturas de socorro: largura, altura, portões e vias internas (2 figuras) | ~253 |
+| `NORMA-TECNICA-CBMDF-13-2021-CHUVEIROS-AUTOMATICOS.md` | Norma Técnica 13/2021-CBMDF — chuveiros automáticos: classificação de risco, espaçamento, reserva de água e formulários (11 imagens) | ~677 |
+| `NORMA-TECNICA-CBMDF-14-2022-RESISTENCIA-AO-FOGO-DOS-ELEMENTOS-CONSTRUTIVOS.md` | Norma Técnica 14/2022-CBMDF — tempo requerido de resistência ao fogo dos elementos construtivos, por ocupação e altura | ~404 |
+| `NORMA-TECNICA-CBMDF-17-2022-CONTROLE-DE-MATERIAIS-DE-ACABAMENTO.md` | Norma Técnica 17/2022-CBMDF — materiais de acabamento e revestimento: classes de reação ao fogo por ocupação e símbolo para a planta (1 figura) | ~346 |
+| `NORMA-TECNICA-CBMDF-23-2022-DETECCAO-E-ALARME.md` | Norma Técnica 23/2022-CBMDF — detecção e alarme de incêndio: centrais, detectores, acionadores e avisadores, com regra para hospitais (2 figuras) | ~403 |
+| `NORMA-TECNICA-CBMDF-26-2025-CONCEITOS-BASICOS-DE-SEGURANCA-CONTRA-INCENDIO.md` | Norma Técnica 26/2025-CBMDF — conceitos básicos de segurança contra incêndio (16 figuras) | ~1695 |
+| `NORMA-TECNICA-CBMDF-28-2024-TERMINOLOGIA.md` | Norma Técnica 28/2024-CBMDF — terminologia de segurança contra incêndio (glossário) | ~1831 |
+| `DECISAO-TECNICA-CBMDF-08-2021-RISCO-ISOLADO-EM-QUADRAS-E-POSTOS.md` | Decisão Técnica 08/2021-CSESCIP/CBMDF — risco isolado em quadras cobertas e postos de combustíveis (NT 01 e 02) | ~163 |
+| `DECISAO-TECNICA-CBMDF-10-2021-POPULACAO-EM-QUADRAS-POLIESPORTIVAS.md` | Decisão Técnica 10/2021-CSESCIP/CBMDF — população em quadras poliesportivas sem arquibancada (NT 10/2015) | ~167 |
+| `DECISAO-TECNICA-CBMDF-11-2021-LOTACAO-MAXIMA-EM-BOATES.md` | Decisão Técnica 11/2021-CSESCIP/CBMDF — placa de lotação máxima em boates e danceterias (NT 22/2020) | ~148 |
+| `DECISAO-TECNICA-CBMDF-12-2021-CHUVEIROS-E-DETECCAO-EM-GARAGENS.md` | Decisão Técnica 12/2021-CSESCIP/CBMDF — detecção e chuveiros automáticos em garagens a partir do 3º subsolo (NT 01/2016) | ~160 |
+| `DECISAO-TECNICA-CBMDF-13-2021-POPULACAO-EM-SHOPPING-CENTERS.md` | Decisão Técnica 13/2021-CSESCIP/CBMDF — população em shopping centers (NT 10/2015) | ~162 |
+| `DECISAO-TECNICA-CBMDF-14-2021-ALARME-EM-EDIFICACOES-ESCOLARES.md` | Decisão Técnica 14/2021-CSESCIP/CBMDF — alarme de incêndio em escolas acima de 9 m ou 750 m², no lugar do item 4.5.6.2 da NT 01/2016 | ~129 |
+| `DECISAO-TECNICA-CBMDF-15-2022-CARGA-DE-INCENDIO-EM-DEPOSITOS.md` | Decisão Técnica 15/2022-CSESCIP/CBMDF — carga de incêndio de depósitos por material e altura de armazenamento (NT 02/2016) | ~260 |
+| `DECISAO-TECNICA-CBMDF-16-2022-CLASSIFICACAO-DE-RESTAURANTES.md` | Decisão Técnica 16/2022-CSESCIP/CBMDF — restaurantes como concentração de público, risco baixo (NT 01, 02 e 10) | ~151 |
+| `DECISAO-TECNICA-CBMDF-18-2022-SAIDAS-EM-AREA-DE-LAZER-RESIDENCIAL.md` | Decisão Técnica 18/2022-CSESCIP/CBMDF — saídas de emergência em pavimento de lazer de prédio residencial (NT 10/2015) | ~158 |
+| `DECISAO-TECNICA-CBMDF-19-2023-TRANSPORTE-SOBRE-TRILHOS.md` | Decisão Técnica 19/2023-CSESCIP/CBMDF — adoção da IT 45/2018 de São Paulo para as estações do Metrô | ~145 |
+| `DECISAO-TECNICA-CBMDF-20-2023-MEDIDAS-PARA-RESIDENCIAIS-MULTIFAMILIARES.md` | Decisão Técnica 20/2023-CSESCIP/CBMDF — medidas optativas para prédios de apartamentos acima de 60 m (NT 01, 14, 15 e 17) | ~182 |
 
 ---
 

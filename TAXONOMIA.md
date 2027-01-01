@@ -8,7 +8,7 @@
 
 ## Temas e distribuição do acervo
 
-6 eixos e 59 temas. Contagem em 01/01/2027 sobre os 931 arquivos do acervo, depois das 18 normas e decisões de segurança contra incêndio (v1.98.0) (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
+6 eixos e 59 temas. Contagem em 01/01/2027 sobre os 952 arquivos do acervo, depois das 39 normas e decisões de segurança contra incêndio (v1.99.0) (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
 
 | Código | Tema | Slug | O que reúne | Tema principal | Total |
 |---|---|---|---|---|---|
@@ -64,7 +64,7 @@
 | E2 | Documentos médicos | `documentos-medicos` | Atestados, declarações de óbito, assinaturas eletrônicas e demais documentos emitidos pelo médico | 8 | 16 |
 | E3 | Prescrição e receituário | `prescricao-e-receituario` | Regras de prescrição, receitas de controle especial e receituário eletrônico | 13 | 26 |
 | E4 | Segurança do paciente | `seguranca-do-paciente` | Núcleos de segurança do paciente, notificação de eventos e qualidade | 21 | 44 |
-| E5 | Funcionamento e infraestrutura de serviços | `funcionamento-e-infraestrutura-de-servicos` | Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde | 29 | 48 |
+| E5 | Funcionamento e infraestrutura de serviços | `funcionamento-e-infraestrutura-de-servicos` | Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde | 50 | 69 |
 | E6 | Nutrição clínica | `nutricao-clinica` | Avaliação e terapia nutricional, enteral e parenteral, de pacientes internados e ambulatoriais | 15 | 21 |
 | F1 | Telessaúde | `telessaude` | Telemedicina, teleconsulta e procedimentos de telessaúde | 11 | 15 |
 | F2 | Estratégia de saúde digital | `estrategia-de-saude-digital` | Estratégias, programas e índices de maturidade em saúde digital | 7 | 11 |
@@ -172,3 +172,4 @@ Os nove temas propostos nos lotes noturnos da Onda 6 de 01, 02 e 03/12/2026 com 
 | v2.5 (contagem) | 2026-12-31 | Distribuição recontada depois dos seis decretos-leis da Onda 9 (v1.96.0), sobre 913 documentos (6 decretos-leis federais novos na pasta 01, dois deles em recorte), por diferença, somando os temas dos 6 aos números de 29/12: A1 de 19 a 20 como tema principal e de 28 a 29 no total; B13 de 9 a 10 como tema principal e de 39 a 40 no total; B2 de 60 a 61 no total; B31 de 6 a 7 como tema principal e de 7 a 8 no total; B4 de 136 a 137 no total; B5 de 33 a 36 como tema principal e de 136 a 139 no total; D4 de 48 a 50 no total; subtemas sem mudança. Sem tema novo. Proposta nova, com um documento: "Gestão pública e segurança jurídica" (LINDB), levada à caixa no item TEMAS-ONDA9-2026-12-31 (reservado) |
 | v2.5 (contagem) | 2026-12-31 | Distribuição recontada depois das sete normas de segurança contra incêndio (v1.97.0), sobre 920 documentos, por diferença: E5 de 11 a 18 como tema principal e de 30 a 37 no total. Sem tema novo nem proposta nova |
 | v2.5 (contagem) | 2027-01-01 | Distribuição recontada depois do segundo lote de segurança contra incêndio (v1.98.0), sobre 931 documentos, por diferença: E5 de 18 a 29 como tema principal e de 37 a 48 no total. Sem tema novo nem proposta nova |
+| v2.5 (contagem) | 2027-01-01 | Distribuição recontada depois do terceiro lote de segurança contra incêndio (v1.99.0), sobre 952 documentos, por diferença: E5 de 29 a 50 como tema principal e de 48 a 69 no total. Sem tema novo nem proposta nova |

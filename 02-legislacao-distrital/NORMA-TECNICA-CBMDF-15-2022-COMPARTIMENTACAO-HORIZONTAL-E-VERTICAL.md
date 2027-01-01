@@ -56,7 +56,7 @@ acesso: publico
 # Observações da Conversão
 
 - **Fonte:** PDF publicado na página de normas em vigor do CBMDF (https://segurancacontraincendio.cbm.df.gov.br/wp-content/uploads/2023/01/NT-15-CBMDF-COMPARTIMENTAC%CC%A7A%CC%83O.pdf), salvo pelo Victor e recebido em 01/01/2027 (17 páginas, SHA-256 `4acf961229f16c6bf4ea2d6b699a0633bd91f0e3e090574ade4ffd0e8d83bf45`).
-- **Situação:** o documento está na lista de normas em vigor do CBMDF, consultada em 31/12/2026. A Decisão Técnica nº 20, da mesma lista e ainda não transcrita, trata da aplicação desta norma a prédios residenciais multifamiliares (grupo 02); não alcança hospitais.
+- **Situação:** o documento está na lista de normas em vigor do CBMDF, consultada em 31/12/2026. A Decisão Técnica nº 20 (`DECISAO-TECNICA-CBMDF-20-2023`) trata da aplicação desta norma a prédios residenciais multifamiliares (grupo 02); não alcança hospitais.
 - **Classificação:** o acervo não tem o CBMDF na lista de órgãos emissores nem a espécie "norma técnica". A norma foi gravada como `governo-do-df` e `portaria`, porque é anexo da portaria que a aprova.
 - **Método:** texto extraído do PDF com PyMuPDF; títulos pela D11; marcadores de página pela D10. Os erros de grafia do original foram mantidos.
 - **Vigência:** 60 dias depois da publicação (art. 2º da Portaria nº 47/2022), isto é, 06/03/2023. A norma também saiu no Suplemento ao Boletim Geral nº 238, de 28/12/2022.
