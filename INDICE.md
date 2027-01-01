@@ -1,8 +1,8 @@
 # Índice — governanca-ses-df
 
 **Tipo:** Documento (D01)
-**Última atualização:** 2026-12-31 (segurança contra incêndio: 7 normas do DF e do Corpo de Bombeiros na pasta 02)
-**Total de arquivos:** 965 (920 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022) e as das Normas Técnicas do CBMDF nº 10/2015 (56), 12/2016 (80) e 22/2020 (73)
+**Última atualização:** 2027-01-01 (segurança contra incêndio: 18 normas e decisões do DF e do Corpo de Bombeiros na pasta 02)
+**Total de arquivos:** 976 (931 documentos + 1 nota comparativa + README + INDICE + AGENTS + AUTONOMIA + CONCEITOS + WORKFLOW + ROADMAP + REVISAO-CONTROLE + TAXONOMIA + taxonomia-temas.yml + backlog + 2 README de pasta em 09-artigos + 31 partes de 7 documentos divididos; as partes não são documentos), mais `ferramentas/` (reintegrar.py, dividir.py e onda6_sei.py), mais as imagens em `assets/` (273 arquivos, 12,5 MB, pelo critério de guarda da Trilha I: 236 do Relatório de Gestão do IgesDF, 13 do Plano de Ação Regional da RUE, 3 da PAS 2026, 18 das Portarias de Consolidação GM/MS 2 a 5, 1 da RDC ANVISA nº 50/2002, 1 da RDC ANVISA nº 657/2022 e 1 da Portaria de Consolidação SAES/MS nº 1/2022) e as das Normas Técnicas do CBMDF nº 02/2016 (1), 10/2015 (56), 12/2016 (80), 15/2022 (5), 21/2020 (3) e 22/2020 (73) e da Decisão Técnica nº 23/2025 (1)
 
 ---
 
@@ -204,7 +204,7 @@
 
 ---
 
-## 02-legislacao-distrital/ (64 documentos)
+## 02-legislacao-distrital/ (75 documentos)
 
 Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Resultado" entraram na v1.4 (24/10/2026). Os PDFs ficam na pasta compartilhada de normas do Drive, subpasta de mesmo nome; as edições integrais do DODF usadas como prova de publicação ficam na subpasta `diarios-oficiais` (só no Drive, não transcritas).
 
@@ -274,6 +274,17 @@ Normas do Distrito Federal e da SES-DF. As 18 normas do guia "Rotina que Gera Re
 | `NORMA-TECNICA-CBMDF-10-2015-SAIDAS-DE-EMERGENCIA.md` | Norma Técnica 10/2015-CBMDF — saídas de emergência: larguras, distâncias, portas, escadas, rampas, elevadores e áreas de refúgio (11 tabelas e 56 figuras) | ~2248 |
 | `NORMA-TECNICA-CBMDF-12-2016-PADRONIZACAO-GRAFICA-DE-PROJETOS.md` | Norma Técnica 12/2016-CBMDF — padronização gráfica de projetos contra incêndio: carimbo, escalas e 78 símbolos (Anexo C) | ~436 |
 | `NORMA-TECNICA-CBMDF-22-2020-SINALIZACAO-DE-EMERGENCIA.md` | Norma Técnica 22/2020-CBMDF — sinalização de segurança contra incêndio e pânico: placas, códigos 1 a 34, dimensões, alturas e exemplos de instalação | ~763 |
+| `DECRETO-DISTRITAL-23015-2002-ALTERA-REGULAMENTO-DE-INCENDIO.md` | Decreto distrital 23.015/2002 — altera os arts. 16, 17 e 23 do Regulamento de Segurança contra Incêndio (análise de projetos, hidrantes urbanos e regra para projetos já aprovados) | ~130 |
+| `NORMA-TECNICA-CBMDF-02-2016-RISCO-E-CARGA-DE-INCENDIO.md` | Norma Técnica 02/2016-CBMDF — risco e carga de incêndio por ocupação (hospitais: 300 MJ/m²) e distância entre edificações (a versão de 2026 está suspensa) | ~595 |
+| `NORMA-TECNICA-CBMDF-15-2022-COMPARTIMENTACAO-HORIZONTAL-E-VERTICAL.md` | Norma Técnica 15/2022-CBMDF — compartimentação horizontal e vertical: limites de área por ocupação, paredes e portas corta-fogo, shafts, átrios, drywall e alvenaria (5 figuras) | ~800 |
+| `NORMA-TECNICA-CBMDF-21-2020-ILUMINACAO-DE-EMERGENCIA.md` | Norma Técnica 21/2020-CBMDF — iluminação de emergência: pontos de luz, autonomia de 1 hora, 3 lux em locais planos e 5 lux em escadas (3 figuras) | ~293 |
+| `DECISAO-TECNICA-CBMDF-02-2021-CLASSIFICACAO-CONSTRUTIVA-DE-MEZANINOS.md` | Decisão Técnica 02/2021-CSESCIP/CBMDF — código "Z" para mezaninos e pavimentos compartimentados (NT 10/2015) | ~148 |
+| `DECISAO-TECNICA-CBMDF-03-2021-ESCADAS-SECUNDARIAS-COMO-SAIDA-DE-EMERGENCIA.md` | Decisão Técnica 03/2021-CSESCIP/CBMDF — quando a escada secundária vale como única saída de emergência (NT 10/2015) | ~148 |
+| `DECISAO-TECNICA-CBMDF-04-2021-DISTANCIA-MAXIMA-A-PERCORRER.md` | Decisão Técnica 04/2021-CSESCIP/CBMDF — nova Tabela 6 da NT 10/2015: distância máxima a percorrer com detecção e chuveiros automáticos | ~164 |
+| `DECISAO-TECNICA-CBMDF-06-2021-NUMERO-DE-ESCADAS-COM-UM-SUBSOLO.md` | Decisão Técnica 06/2021-CSESCIP/CBMDF — número de escadas em edificação com um só subsolo de até 750 m² (NT 10/2015) | ~150 |
+| `DECISAO-TECNICA-CBMDF-09-2021-LARGURAS-MINIMAS-DE-ACESSOS.md` | Decisão Técnica 09/2021-CSESCIP/CBMDF — larguras mínimas de acessos e corredores secundários (NT 10/2015) | ~153 |
+| `DECISAO-TECNICA-CBMDF-17-2022-FIXACAO-DA-POPULACAO-EM-EDIFICACOES-EXISTENTES.md` | Decisão Técnica 17/2022-CSESCIP/CBMDF — fixação da população por pavimento em edificações existentes, para adequar as saídas de emergência (NT 10/2015) | ~164 |
+| `DECISAO-TECNICA-CBMDF-23-2025-SINALIZACAO-DE-ELEVADORES-DE-EMERGENCIA.md` | Decisão Técnica 23/2025-CSESCIP/CBMDF — placas obrigatórias para elevadores de emergência e seus comandos (NT 10/2015 e 22/2020) | ~164 |
 
 ---
 

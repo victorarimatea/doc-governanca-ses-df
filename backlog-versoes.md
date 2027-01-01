@@ -2,6 +2,47 @@
 
 ---
 
+## v1.98.0 — 2027-01-01
+
+**Tipo de alteração:** Transcrição — segurança contra incêndio, segundo lote: Decreto 23.015/2002, três normas técnicas e sete decisões técnicas do Corpo de Bombeiros (CBMDF) na pasta 02
+**Autorizado por:** Victor, na conversa de 31/12/2026 do projeto das plantas baixas (pedido do levantamento, da transcrição e da guarda das figuras); em 01/01/2027 ele salvou no computador os PDFs das normas em aberto
+**Status:** ativo
+**Exposição de motivos:** completa o primeiro lote (v1.97.0) com o decreto que altera o Regulamento, as decisões técnicas que mudam a leitura das NT 10 e 22 e as normas de risco, compartimentação e iluminação de emergência, usadas nas plantas dos hospitais.
+
+### Alterações
+- 11 transcrições novas em `02-legislacao-distrital/`:
+  - `DECRETO-DISTRITAL-23015-2002-ALTERA-REGULAMENTO-DE-INCENDIO`: Decreto distrital 23.015/2002 — altera os arts. 16, 17 e 23 do Regulamento de Segurança contra Incêndio (análise de projetos, hidrantes urbanos e regra para projetos já aprovados) (519 palavras);
+  - `NORMA-TECNICA-CBMDF-02-2016-RISCO-E-CARGA-DE-INCENDIO`: Norma Técnica 02/2016-CBMDF — risco e carga de incêndio por ocupação (hospitais: 300 MJ/m²) e distância entre edificações (a versão de 2026 está suspensa) (3.657 palavras);
+  - `NORMA-TECNICA-CBMDF-15-2022-COMPARTIMENTACAO-HORIZONTAL-E-VERTICAL`: Norma Técnica 15/2022-CBMDF — compartimentação horizontal e vertical: limites de área por ocupação, paredes e portas corta-fogo, shafts, átrios, drywall e alvenaria (5 figuras) (8.396 palavras);
+  - `NORMA-TECNICA-CBMDF-21-2020-ILUMINACAO-DE-EMERGENCIA`: Norma Técnica 21/2020-CBMDF — iluminação de emergência: pontos de luz, autonomia de 1 hora, 3 lux em locais planos e 5 lux em escadas (3 figuras) (1.836 palavras);
+  - `DECISAO-TECNICA-CBMDF-02-2021-CLASSIFICACAO-CONSTRUTIVA-DE-MEZANINOS`: Decisão Técnica 02/2021-CSESCIP/CBMDF — código "Z" para mezaninos e pavimentos compartimentados (NT 10/2015) (581 palavras);
+  - `DECISAO-TECNICA-CBMDF-03-2021-ESCADAS-SECUNDARIAS-COMO-SAIDA-DE-EMERGENCIA`: Decisão Técnica 03/2021-CSESCIP/CBMDF — quando a escada secundária vale como única saída de emergência (NT 10/2015) (614 palavras);
+  - `DECISAO-TECNICA-CBMDF-04-2021-DISTANCIA-MAXIMA-A-PERCORRER`: Decisão Técnica 04/2021-CSESCIP/CBMDF — nova Tabela 6 da NT 10/2015: distância máxima a percorrer com detecção e chuveiros automáticos (803 palavras);
+  - `DECISAO-TECNICA-CBMDF-06-2021-NUMERO-DE-ESCADAS-COM-UM-SUBSOLO`: Decisão Técnica 06/2021-CSESCIP/CBMDF — número de escadas em edificação com um só subsolo de até 750 m² (NT 10/2015) (670 palavras);
+  - `DECISAO-TECNICA-CBMDF-09-2021-LARGURAS-MINIMAS-DE-ACESSOS`: Decisão Técnica 09/2021-CSESCIP/CBMDF — larguras mínimas de acessos e corredores secundários (NT 10/2015) (681 palavras);
+  - `DECISAO-TECNICA-CBMDF-17-2022-FIXACAO-DA-POPULACAO-EM-EDIFICACOES-EXISTENTES`: Decisão Técnica 17/2022-CSESCIP/CBMDF — fixação da população por pavimento em edificações existentes, para adequar as saídas de emergência (NT 10/2015) (997 palavras);
+  - `DECISAO-TECNICA-CBMDF-23-2025-SINALIZACAO-DE-ELEVADORES-DE-EMERGENCIA`: Decisão Técnica 23/2025-CSESCIP/CBMDF — placas obrigatórias para elevadores de emergência e seus comandos (NT 10/2015 e 22/2020) (641 palavras).
+- Imagens novas em `assets/`: `NORMA-TECNICA-CBMDF-02-2016/` (1), `NORMA-TECNICA-CBMDF-15-2022/` (5), `NORMA-TECNICA-CBMDF-21-2020/` (3) e `DECISAO-TECNICA-CBMDF-23-2025/` (1).
+- `DECRETO-DISTRITAL-21361-2000-…`: a relação `alterada-por` passa a apontar para o Decreto nº 23.015/2002, agora no acervo.
+- `NORMA-TECNICA-CBMDF-10-2015-…`: situação atualizada e relação `alterada-por` (Tabela 6) com a Decisão Técnica nº 04/2021. `NORMA-TECNICA-CBMDF-22-2020-…`: situação atualizada com a Decisão Técnica nº 23/2025.
+- Correção da v1.97.0: retirada a relação `remete-a` das NT 12/2016 e 22/2020, porque esse tipo não existe na lista da skill. A remissão à NT 01 continua no texto das normas.
+- Classificação: normas técnicas como `portaria` (v1.97.0); decisões técnicas como `deliberacao`, com `orgao_emissor: governo-do-df` e `unidade_emissora: "CBMDF"`.
+- `INDICE.md`, `REVISAO-CONTROLE.md` (seção 02, 75 documentos; total 931 documentos), `README.md` e `TAXONOMIA.md` (E5 recontado).
+
+### Pendências
+- Com o Victor: valor próprio de `orgao_emissor` para o CBMDF e espécies "norma técnica" e "decisão técnica". São 15 documentos com classificação aproximada.
+- Decisões técnicas ainda não transcritas que tratam de normas do acervo: nº 08, 12, 14, 15, 16, 19 e 20 (NT 01, 02 e 15), nº 10, 13 e 18 (NT 10) e nº 11 (NT 22).
+- Outras normas técnicas de interesse hospitalar, já baixadas: NT 03, 04, 07, 11, 13, 14, 17, 23, 26 e 28.
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Conferência palavra a palavra registrada nas Observações dos 11: nenhuma diferença de texto; só letras separadas do cabeçalho do boletim reunidas (cinco decisões) e um cabeçalho de página repetido retirado (Decisão nº 17).
+2. Front matter lido sem erro; tema da `taxonomia-temas.yml`; todo `alvo` aponta para documento existente ou é `null`.
+3. `INDICE.md` e `REVISAO-CONTROLE.md`: 931 documentos, iguais ao número de arquivos.
+4. Nenhum arquivo apagado.
+5. Esta entrada. `hierarquia.py`: todos os arquivos classificados.
+
+---
+
 ## v1.97.0 — 2026-12-31
 
 **Tipo de alteração:** Transcrição — segurança contra incêndio: três normas do DF e quatro normas técnicas do Corpo de Bombeiros (CBMDF) na pasta 02
