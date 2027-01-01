@@ -8,7 +8,7 @@
 
 ## Temas e distribuição do acervo
 
-6 eixos e 59 temas. Contagem em 31/12/2026 sobre os 920 arquivos do acervo, depois das sete normas de segurança contra incêndio (v1.97.0) (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
+6 eixos e 59 temas. Contagem em 01/01/2027 sobre os 931 arquivos do acervo, depois das 18 normas e decisões de segurança contra incêndio (v1.98.0) (pares EN/PT e as duas redações da Portaria SAS/MS 118/2014 contam separados; documentos divididos contam uma vez).
 
 | Código | Tema | Slug | O que reúne | Tema principal | Total |
 |---|---|---|---|---|---|
@@ -64,7 +64,7 @@
 | E2 | Documentos médicos | `documentos-medicos` | Atestados, declarações de óbito, assinaturas eletrônicas e demais documentos emitidos pelo médico | 8 | 16 |
 | E3 | Prescrição e receituário | `prescricao-e-receituario` | Regras de prescrição, receitas de controle especial e receituário eletrônico | 13 | 26 |
 | E4 | Segurança do paciente | `seguranca-do-paciente` | Núcleos de segurança do paciente, notificação de eventos e qualidade | 21 | 44 |
-| E5 | Funcionamento e infraestrutura de serviços | `funcionamento-e-infraestrutura-de-servicos` | Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde | 18 | 37 |
+| E5 | Funcionamento e infraestrutura de serviços | `funcionamento-e-infraestrutura-de-servicos` | Requisitos sanitários de funcionamento, boas práticas e projetos físicos de estabelecimentos e unidades de saúde | 29 | 48 |
 | E6 | Nutrição clínica | `nutricao-clinica` | Avaliação e terapia nutricional, enteral e parenteral, de pacientes internados e ambulatoriais | 15 | 21 |
 | F1 | Telessaúde | `telessaude` | Telemedicina, teleconsulta e procedimentos de telessaúde | 11 | 15 |
 | F2 | Estratégia de saúde digital | `estrategia-de-saude-digital` | Estratégias, programas e índices de maturidade em saúde digital | 7 | 11 |
@@ -171,3 +171,4 @@ Os nove temas propostos nos lotes noturnos da Onda 6 de 01, 02 e 03/12/2026 com 
 | v2.5 (contagem) | 2026-12-29 | Distribuição recontada depois da quinta noite da Onda 9 (v1.95.0), sobre 907 documentos (12 leis federais novas na pasta 01, as últimas do lote 3, três delas em recorte), por diferença, somando os temas das 12 leis aos números de 28/12: A7 de 47 a 51 no total; B1 de 11 a 12 como tema principal e de 124 a 125 no total; B3 de 33 a 34 no total; B6 de 77 a 78 no total; B11 de 36 a 37 como tema principal e de 56 a 57 no total; B12 de 15 a 16 como tema principal e de 65 a 66 no total; B14 de 6 a 7 como tema principal e de 44 a 45 no total; B19 de 12 a 13 como tema principal e de 20 a 23 no total; B27 de 8 a 10 como tema principal e de 14 a 16 no total; B31 de 5 a 6 como tema principal e de 6 a 7 no total; D1 de 4 a 5 como tema principal e de 15 a 17 no total; D2 de 3 a 4 como tema principal e de 6 a 7 no total; D3 de 8 a 9 como tema principal e de 11 a 12 no total; D4 de 44 a 48 no total; E6 de 14 a 15 como tema principal e de 20 a 21 no total; subtemas sem mudança. Sem tema novo nem proposta nova |
 | v2.5 (contagem) | 2026-12-31 | Distribuição recontada depois dos seis decretos-leis da Onda 9 (v1.96.0), sobre 913 documentos (6 decretos-leis federais novos na pasta 01, dois deles em recorte), por diferença, somando os temas dos 6 aos números de 29/12: A1 de 19 a 20 como tema principal e de 28 a 29 no total; B13 de 9 a 10 como tema principal e de 39 a 40 no total; B2 de 60 a 61 no total; B31 de 6 a 7 como tema principal e de 7 a 8 no total; B4 de 136 a 137 no total; B5 de 33 a 36 como tema principal e de 136 a 139 no total; D4 de 48 a 50 no total; subtemas sem mudança. Sem tema novo. Proposta nova, com um documento: "Gestão pública e segurança jurídica" (LINDB), levada à caixa no item TEMAS-ONDA9-2026-12-31 (reservado) |
 | v2.5 (contagem) | 2026-12-31 | Distribuição recontada depois das sete normas de segurança contra incêndio (v1.97.0), sobre 920 documentos, por diferença: E5 de 11 a 18 como tema principal e de 30 a 37 no total. Sem tema novo nem proposta nova |
+| v2.5 (contagem) | 2027-01-01 | Distribuição recontada depois do segundo lote de segurança contra incêndio (v1.98.0), sobre 931 documentos, por diferença: E5 de 18 a 29 como tema principal e de 37 a 48 no total. Sem tema novo nem proposta nova |

@@ -26,7 +26,7 @@ vigencia:
 relacoes:
   - {tipo: revoga, referencia: "Decreto distrital nº 11.258/1988", alvo: null, dispositivo: null}
   - {tipo: fundamenta-se-em, referencia: "Lei Orgânica do Distrito Federal", alvo: null, dispositivo: "art. 100, VII e XXVI"}
-  - {tipo: alterada-por, referencia: "Decreto distrital nº 23.015/2002", alvo: null, dispositivo: "arts. 16, 17 e 23 do Regulamento"}
+  - {tipo: alterada-por, referencia: "Decreto distrital nº 23.015/2002", alvo: "DECRETO-DISTRITAL-23015-2002", dispositivo: "arts. 16, 17 e 23 do Regulamento"}
 publicacao_oficial:
   publicado: true
   veiculo: "DODF nº 139, de 21/07/2000, seção I"
@@ -55,7 +55,7 @@ acesso: publico
 
 - **Fonte:** página da norma no DFLegis, portal de legislação da Casa Civil do Governo do Distrito Federal (https://dflegis.df.gov.br/ato.php?p=decreto-21361-de-20-de-julho-de-2000), aberta em 31/12/2026, às 09:22, num navegador Chrome sem interface. O DFLegis monta o texto no navegador; por isso, a página foi transcrita do HTML já montado, e o PDF foi impresso pelo próprio Chrome a partir dessa mesma página (SHA-256 `191c4e32986573bea3d15bdab2886b02513f27b3cebd974a4c0325a24ac010d8`).
 - **Publicação e situação:** ficha do DFLegis: publicação em 21/07/2000, DODF nº 139, de 21/07/2000, seção I; situação "Sem revogação expressa". A norma está na lista de legislação vigente do CBMDF (https://segurancacontraincendio.cbm.df.gov.br/em-vigor/), consultada em 31/12/2026.
-- **Texto não compilado:** o DFLegis mostra a redação original, sem nota de alteração, e a ficha traz o campo "ALTERAÇÃO" vazio. O Decreto nº 23.015, de 11/06/2002 (DODF de 12/06/2002), alterou os §§ 3º e 4º e incluiu o § 5º do art. 16, incluiu os §§ 1º a 3º do art. 17 e os §§ 4º e 5º do art. 23 do Regulamento, segundo as notas da página do LegisWeb (https://www.legisweb.com.br/legislacao/?id=123666, cópia de 16/10/2026). **Consulte o ato alterador antes de citar esses artigos.** A compilação não foi montada à mão (skill, §HTML, item 9).
+- **Texto não compilado:** o DFLegis mostra a redação original, sem nota de alteração, e a ficha traz o campo "ALTERAÇÃO" vazio. O Decreto nº 23.015, de 11/06/2002 (DODF de 12/06/2002), alterou os §§ 3º e 4º e incluiu o § 5º do art. 16, incluiu os §§ 1º a 3º do art. 17 e os §§ 4º e 5º do art. 23 do Regulamento, segundo as notas da página do LegisWeb (https://www.legisweb.com.br/legislacao/?id=123666, cópia de 16/10/2026). **Consulte o ato alterador, transcrito em `DECRETO-DISTRITAL-23015-2002-ALTERA-REGULAMENTO-DE-INCENDIO.md`, antes de citar esses artigos.** A compilação não foi montada à mão (skill, §HTML, item 9).
 - **Método:** títulos pela D11; sem trecho riscado na página; sem marcadores de página. Erros de grafia da página foram mantidos como estão.
 - **Saiu do corpo:** cabeçalho e botões do portal.
 - **Conferência:** palavra a palavra, entre o texto da página e esta transcrição (2.976 palavras): nenhuma diferença.

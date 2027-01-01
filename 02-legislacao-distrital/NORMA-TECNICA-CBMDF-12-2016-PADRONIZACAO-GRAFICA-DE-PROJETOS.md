@@ -28,7 +28,6 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Decreto federal nº 7.163/2010", alvo: null, dispositivo: "art. 7º, III, V e VI"}
   - {tipo: fundamenta-se-em, referencia: "Lei federal nº 8.255/1991", alvo: null, dispositivo: "art. 10-B, I"}
   - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 21.361/2000", alvo: "DECRETO-DISTRITAL-21361-2000", dispositivo: null}
-  - {tipo: remete-a, referencia: "Norma Técnica nº 01/2016-CBMDF", alvo: "NORMA-TECNICA-CBMDF-01-2016", dispositivo: null}
 publicacao_oficial:
   publicado: true
   veiculo: "DODF nº 119, de 23/06/2017, p. 73"
