@@ -7,7 +7,7 @@ autor: "Comandante-Geral do CBMDF"
 data_criacao: "2021-01-19"
 data_publicacao: "2021-02-24"
 idioma: "Português (Brasil)"
-status_documental: "Vigente (lista de normas em vigor do CBMDF, 31/12/2026); ler com as decisões técnicas nº 23, transcrita no acervo, e nº 11, ainda não transcrita"
+status_documental: "Vigente (lista de normas em vigor do CBMDF, 31/12/2026); ler com as decisões técnicas nº 11 e 23, transcritas no acervo"
 arquivo_original: "NORMA-TECNICA-CBMDF-22-2020-SINALIZACAO-DE-EMERGENCIA.pdf"
 fonte_externa: "https://segurancacontraincendio.cbm.df.gov.br/wp-content/uploads/2021/11/NT-22-2020-SINALIZACAO-DE-EMERGENCIA-REEDITADA.pdf"
 data_transcricao: "2026-12-31"
@@ -53,7 +53,7 @@ acesso: publico
 # Observações da Conversão
 
 - **Fonte:** PDF publicado na página de normas em vigor do CBMDF (https://segurancacontraincendio.cbm.df.gov.br/wp-content/uploads/2021/11/NT-22-2020-SINALIZACAO-DE-EMERGENCIA-REEDITADA.pdf), baixado pelo Victor e recebido em 31/12/2026 (33 páginas, SHA-256 `4b9caa04e71e22cb392a7da3b6393ab0e2967d1045c754fecffedd0296c936ae`).
-- **Situação:** a norma está na lista de normas em vigor do CBMDF, consultada em 31/12/2026. A mesma lista traz decisões técnicas que tratam desta norma (nº 11 e 23), que devem ser lidas junto. A de nº 23, sobre elevadores de emergência, está no acervo (`DECISAO-TECNICA-CBMDF-23-2025`); a de nº 11 ainda não foi transcrita.
+- **Situação:** a norma está na lista de normas em vigor do CBMDF, consultada em 31/12/2026. A mesma lista traz decisões técnicas que tratam desta norma (nº 11 e 23), que devem ser lidas junto. As duas estão no acervo: a de nº 11 (`DECISAO-TECNICA-CBMDF-11-2021`), sobre lotação máxima em boates, e a de nº 23 (`DECISAO-TECNICA-CBMDF-23-2025`), sobre elevadores de emergência.
 - **Classificação:** o acervo não tem o CBMDF na lista de órgãos emissores nem a espécie "norma técnica". A norma foi gravada como `governo-do-df` e `portaria`, porque é anexo da portaria que a aprova.
 - **Método:** texto extraído do PDF com PyMuPDF; títulos pela D11; marcadores de página pela D10; sumário em tabela (o PDF não traz números de página); chamadas de nota sobrescritas com `<sup>`. Os erros de grafia do original foram mantidos.
 - **Vigência:** 60 dias depois da publicação (art. 2º da Portaria nº 01/2021), isto é, 25/04/2021. A norma também saiu no Boletim Geral nº 015, de 22/01/2021.

@@ -7,7 +7,7 @@ autor: "Comandante-Geral do CBMDF"
 data_criacao: "2015-01-14"
 data_publicacao: "2015-01-19"
 idioma: "Português (Brasil)"
-status_documental: "Vigente (lista de normas em vigor do CBMDF, 31/12/2026); Tabela 6 modificada pela Decisão Técnica nº 04/2021; ler com as decisões técnicas nº 02, 03, 04, 06, 09, 17 e 23, transcritas no acervo, e nº 10, 13 e 18, ainda não transcritas"
+status_documental: "Vigente (lista de normas em vigor do CBMDF, 31/12/2026); Tabela 6 modificada pela Decisão Técnica nº 04/2021; ler com as decisões técnicas nº 02, 03, 04, 06, 09, 10, 13, 16, 17, 18 e 23, transcritas no acervo"
 arquivo_original: "NORMA-TECNICA-CBMDF-10-2015-SAIDAS-DE-EMERGENCIA.pdf"
 fonte_externa: "https://segurancacontraincendio.cbm.df.gov.br/wp-content/uploads/2021/11/NT-10-Saidas-de-Emergencia.pdf"
 data_transcricao: "2026-12-31"
@@ -29,6 +29,7 @@ relacoes:
   - {tipo: fundamenta-se-em, referencia: "Lei federal nº 8.255/1991", alvo: null, dispositivo: "art. 10-B, I"}
   - {tipo: fundamenta-se-em, referencia: "Decreto distrital nº 21.361/2000", alvo: "DECRETO-DISTRITAL-21361-2000", dispositivo: null}
   - {tipo: alterada-por, referencia: "Decisão Técnica nº 04/2021-CSESCIP/CBMDF", alvo: "DECISAO-TECNICA-CBMDF-04-2021", dispositivo: "Tabela 6"}
+  - {tipo: alterada-por, referencia: "Decisão Técnica nº 13/2021-CSESCIP/CBMDF", alvo: "DECISAO-TECNICA-CBMDF-13-2021", dispositivo: "item 4.1.2.4 e coeficiente de escadas e rampas, só para shopping centers"}
 publicacao_oficial:
   publicado: true
   veiculo: "DODF nº 14, de 19/01/2015"
@@ -56,7 +57,7 @@ acesso: publico
 # Observações da Conversão
 
 - **Fonte:** PDF publicado na página de normas em vigor do CBMDF (https://segurancacontraincendio.cbm.df.gov.br/wp-content/uploads/2021/11/NT-10-Saidas-de-Emergencia.pdf), baixado pelo Victor e recebido em 31/12/2026 (70 páginas, SHA-256 `9d1e33f9e4df3dd002d146a842af99e85b54dffaf4abf73fbce0bfd182aeebb1`).
-- **Situação:** a norma está na lista de normas em vigor do CBMDF, consultada em 31/12/2026. A mesma lista traz decisões técnicas que tratam desta norma (nº 02, 03, 04, 06, 09, 10, 13, 17, 18 e 23), que devem ser lidas junto. As de nº 02, 03, 04, 06, 09, 17 e 23 estão no acervo (`DECISAO-TECNICA-CBMDF-…`); as de nº 10, 13 e 18 ainda não foram transcritas. **A Tabela 6 (distâncias máximas a percorrer) foi modificada pela Decisão Técnica nº 04/2021: use a tabela da decisão.**
+- **Situação:** a norma está na lista de normas em vigor do CBMDF, consultada em 31/12/2026. A mesma lista traz decisões técnicas que tratam desta norma (nº 02, 03, 04, 06, 09, 10, 13, 16, 17, 18 e 23), todas no acervo (`DECISAO-TECNICA-CBMDF-…`), que devem ser lidas junto. **A Tabela 6 (distâncias máximas a percorrer) foi modificada pela Decisão Técnica nº 04/2021: use a tabela da decisão.**
 - **Classificação:** o acervo não tem o CBMDF na lista de órgãos emissores nem a espécie "norma técnica". A norma foi gravada como `governo-do-df` e `portaria`, porque é anexo da portaria que a aprova.
 - **Método:** texto extraído do PDF com PyMuPDF; títulos pela D11; marcadores de página pela D10; sumário em tabela (o PDF não traz números de página); chamadas de nota sobrescritas com `<sup>`. Os erros de grafia do original foram mantidos.
 - **Vigência:** em vigor na data da publicação, com prazo de 180 dias para adoção total pelo Departamento de Segurança Contra Incêndio (art. 2º da Portaria nº 02/2015-CBMDF).
