@@ -2,6 +2,30 @@
 
 ---
 
+## v1.100.0 — 2027-01-01
+
+**Tipo de alteração:** Busca temática mensal — 3º ciclo (M-04); Onda 11 no roadmap
+**Autorizado por:** `AUTONOMIA.md` §1 (inclusão dos candidatos de prioridade alta da busca temática mensal); tarefa agendada mensal
+**Status:** ativo
+**Exposição de motivos:** procurar atos publicados desde o 2º ciclo (01/12/2026), em todos os 59 temas da taxonomia v2.5, e conferir os itens da seção Monitorar.
+
+### Alterações
+- `revisoes/BUSCA-TEMATICA-2027-01-01.md` (novo): 12 candidatos de prioridade alta, 9 de média, 16 itens a monitorar, achados para a revisão e calibração das fontes.
+- `ROADMAP-ACERVO.md` v1.34: Onda 11 (R11-01 a R11-12, situação "Aprovada (AUTONOMIA.md)"; a Onda 10 fica para as leis distritais, R9-04): Leis 15.615/2026 (queimaduras), 15.439/2026 (diabetes tipo 1), 12.629/2012 compilada com a 15.448/2026 (prevenção do TEV nos hospitais), 14.747/2023 compilada com a 15.494/2026 (urgências cardiovasculares e trombólise nas UPAs) e 15.345/2026 (acupuntura); Portaria GM/MS 12.741/2026 (Rename 2026); Decreto 13.225/2026 (Estratégia Nacional do CEIS); Portarias SES-DF 796/2026 (apoio técnico de saúde mental na RAPS) e 251/2026 (APAC eletrônica); LC distrital 1.079/2026 (ESCS); Decreto distrital 50.011/2027 (revisão de contratos da SES-DF e do IGESDF); Perguntas e Respostas de SaMD da ANVISA, 2ª versão. Linha M-04 atualizada.
+- `TAXONOMIA.md`: proposta "Complexo econômico-industrial da saúde" com o segundo documento (Decreto 13.225/2026, ainda não transcrito); taxonomia sem mudança de versão.
+- Caixa de decisões: 9 itens de prioridade média (BT2701-M1 a M9), prazo 08/01/2027, e a proposta de tema BT2701-T1 (reservada).
+- Achados para a revisão semanal: textos compilados desatualizados da Lei 8.080/1990 (Leis 15.571 e 15.573/2026), da Lei 10.741/2003 (15.582/2026), da Lei 13.146/2015 (15.602/2026), da Lei 11.265/2006 (15.566/2026) e das Portarias de Consolidação 5 (Portaria 12.748/2026) e 6 (Portaria 12.502/2026); liminar na ACP 1131318-98.2026.4.01.3400 suspende o Capítulo III da RDC ANVISA 1.002/2025; seis leis de 2026 ficaram fora da Onda 9.
+- Nenhum documento do acervo incluído, alterado ou apagado.
+
+### Checagens (`AUTONOMIA.md` §2)
+1. Sem transcrição nova neste ciclo.
+2. Front matter: nenhum documento mudou; `taxonomia-temas.yml` sem mudança e lido sem erro.
+3. `INDICE.md` e `REVISAO-CONTROLE.md`: 952 documentos e a nota comparativa, 953 arquivos nas pastas de documentos (sem contar as partes e os README), iguais ao `main` antes do ciclo.
+4. Nenhum arquivo apagado.
+5. Esta entrada.
+
+---
+
 ## v1.99.0 — 2027-01-01
 
 **Tipo de alteração:** Transcrição — segurança contra incêndio, terceiro lote: dez normas técnicas e 11 decisões técnicas do Corpo de Bombeiros (CBMDF) na pasta 02
